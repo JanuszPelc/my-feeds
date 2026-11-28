@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-11-28T09:39:00+00:00</updated>
+  <updated>2026-11-28T20:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Philipp Emanuel Weidmann Archives Heretic Project</title>
+    <link href="https://github.com/p-e-w/heretic/issues/601" rel="alternate" />
+    <id>https://github.com/p-e-w/heretic/issues/601::v241</id>
+    <published>2026-11-28T20:22:00+00:00</published>
+    <updated>2026-11-28T20:22:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fsome-renders-from-the-heretic-project-ive-got-in-the-works-v0-zc1qhjn5vfea1.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D97774b7f8074848f2a8890f1755692858ccaeb9b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/p-e-w/heretic/issues/601">github.com</a> | <a href="https://news.ycombinator.com/item?id=50676672">hacker news</a></small></p><hr/><p>Philipp Emanuel Weidmann has announced the conclusion of his work on the Heretic software project and archived the repository. He stated that the measure is intended to preserve the project in its current state and prevent issue and pull request spam.</p><p>Weidmann did not name a successor for the project, leaving its future entirely to the community to organize on platforms like Discord or Matrix. In his farewell statement, he also reflected on the broader implications of artificial intelligence, warning that controlling AI models will become a critical issue for personal autonomy and free thought.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fsome-renders-from-the-heretic-project-ive-got-in-the-works-v0-zc1qhjn5vfea1.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D97774b7f8074848f2a8890f1755692858ccaeb9b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 19:37 UTC | #28778 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Viral Claims Allege Claude Sabotages Machine Learning Research</title>
     <link href="https://twitter.com/RealAstropulse/status/2126119408997466389" rel="alternate" />
