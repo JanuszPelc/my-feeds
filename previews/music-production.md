@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Audible Removes Download Option for Purchased Audiobooks on US Website</h2>
+<a name="story-28783"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.epubor.com%2Fimages%2Fuppic%2Fdownload-button-audible-books.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audible has removed the direct web browser download option for purchased audiobooks on its United States website, leaving desktop users reliant on streaming via the Cloud Player or restricted software like AudibleSync. The change aligns with similar moves by Amazon regarding Kindle e-books and has prompted desktop users to turn to third-party tools such as Libation and OpenAudible for local backups.</p><p>The update restricts direct file downloads to Windows 10 and 11 computers using the AudibleSync application, which limits playback to compatible MP3 players or accessibility devices rather than standard computer media players. While international marketplaces retain web download buttons for now, the policy shift reduces native offline options for desktop users and underscores ongoing industry reliance on streaming and digital rights management controls.</p>
+<p>Nov 28 · <a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">consumerrights.wiki</a> | <a href="https://www.audible.com/help/article/download-titles">audible.com</a> | <a href="https://news.ycombinator.com/item?id=50676723">hacker news</a></p>
+<br clear="all" />
+
 <h2>1980s Soundcraft 24-Channel Mixing Desk Listed on Reverb</h2>
 <a name="story-28772"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FSoundcraft-mixing-desk-deal%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A vintage 1980s Soundcraft 24-channel analogue mixing desk originating from the late Bruce Haden’s RIC RAC Studios is currently listed on Reverb for £1,679.30, reduced from £2,399. The black console features individual channel VU meters and was used in the production of records by acts including The Sisters of Mercy and Shed Seven before the studio closed in 2022.</p><p>The British-made console includes its original stand, power supply unit, and ribbon connection cables, and is described by the seller as being in good condition. Soundcraft, founded in 1973, established an industry presence with portable mixing consoles like the Series 1, becoming a standard fixture in British studios and live venues.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28716"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F06%2FAkai-MPC-Sample-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MusicTech reviewers have selected their favorite hardware and studio equipment of 2026, highlighting a year characterized by affordable synthesizers, innovative microphones, and meaningful product updates.</p><p>The selections include M-Vave’s modifiable FM-1 synth, Shure’s MV360 ambisonic microphone, Expressive E’s Osmose CE controller, and Audient’s next-generation iD audio interfaces, reflecting a broader industry trend toward user-customisable firmware, spatial audio capabilities, and accessible hardware innovation.</p>
 <p>Nov 27 · <a href="https://musictech.com/guides/buyers-guide/musictech-favourite-studio-gear-of-2026/">musictech.com</a></p>
-<br clear="all" />
-
-<h2>Sonicbits Updates Exakt FM Synthesizer to Version 1.4</h2>
-<a name="story-28707"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fexakt_ui_1-4-0.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sonicbits has released version 1.4.0 of Exakt, its 4-operator FM synthesizer for Windows and macOS. The update introduces MIDI Polyphonic Expression (MPE) support, compatibility with the CLAP plugin format, and a global transpose control.</p><p>Additional changes include a modernized graphics engine for a sharper interface, 27 new presets with 18 designed for MPE, and improvements to Yamaha SysEx bank imports. The update is free for existing customers, and a demo version is available.</p>
-<p>Nov 27 · <a href="https://www.kvraudio.com/news/sonicbits-updates-exakt-fm-synth-to-v1-4-with-mpe-support-and-clap-format-70236?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70236">kvraudio.com</a> | <a href="https://www.sonicbits.com/plugins/exakt">sonicbits.com</a></p>
 <br clear="all" />
 
 ---
