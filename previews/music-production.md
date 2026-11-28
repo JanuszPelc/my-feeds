@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Audio Assault Releases MrShall 2026BF Free Amp Model for Black Friday</h2>
+<a name="story-28761"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2FOb_xrH2CgQYIu2hpzTZ-wI0Au3DouWQx-xkjLK7u_t4.jpg%3Fauto%3Dwebp%26s%3D9cac22dcbb059552a619256d0928c390dfa8912e&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audio Assault is offering the MrShall 2026BF guitar amplifier model free of charge for Black Friday. Based on a custom-modified Marshall JMP 2204, the plugin operates inside the free Amp Locker host and features dual voicings, multiple preamp stages, a tight control, and a bright cap switch.</p><p>The plugin includes two distinct modes ranging from a hot-rodded Marshall tone with a heavy midrange to a modern American high-gain sound. It runs on Windows, macOS, and Linux in 64-bit formats including VST3, AU, AAX, and as a standalone application.</p>
+<p>Nov 28 · <a href="https://bedroomproducersblog.com/2026/11/28/audio-assault-mrshall-2026bf/">bedroomproducersblog.com</a> | <a href="https://audioassault.mx/product/MrShall_2026BF">audioassault.mx</a></p>
+<br clear="all" />
+
 <h2>Karanyi Sounds Releases Brigade Free Vocal Multiplier Plugin</h2>
 <a name="story-28762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgregkocis.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fkaranyisounds-free-plugin.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Karanyi Sounds has released Brigade, a vocal multiplier plugin for macOS and Windows, as a permanent free download. Derived from the crowd effect in the company's Voicemax tool, the plugin builds up to 24 harmonic singers around a lead vocal or monophonic instrument line with subtle variations in timing and pitch.</p><p>The plugin interface features a virtual stage where users can position singers, adjust stereo spread, and modify formant depths. It includes built-in hall and cloud reverb options, alongside harmony tracking supporting thirds and octaves. Available in VST3, AU, and AAX formats, Brigade requires email registration to obtain a permanent license key.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28713"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsampleroll.com%2Fshft%2Flfo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sacred Audio has released Mantra, a free LFO shaper and trance gate plugin for macOS and Windows tailored for rolling psytrance basslines and rhythmic pads. The plugin allows users to chop sustained sounds into pulses using custom modulation curves, built-in multi-mode filters, and a dedicated Kick Lock function that automatically ducks the audio to leave room for the kick drum.</p><p>The software features eight pattern slots switchable via MIDI notes, 11 factory banks, and the ability to export patterns as MIDI data directly into a DAW. Mantra is permanently free without trial limitations, though downloading it requires registering a free Sacred Audio account. It supports VST3 and AU formats on macOS and VST3 on Windows.</p>
 <p>Nov 27 · <a href="https://bedroomproducersblog.com/2026/11/27/sacred-audio-mantra/">bedroomproducersblog.com</a> | <a href="https://sacredaudioplugins.com/products/mantra">sacredaudioplugins.com</a></p>
-<br clear="all" />
-
-<h2>Kate McGill Releases Free Vocal Toplines Sample Pack</h2>
-<a name="story-28711"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F65a82b72fe8b944c19a92964%2F1750634454091-GBRQ5H9AOIK8DUSSG5QE%2FGold%2Band%2BWhite%2BReal%2BEstate%2BAgency%2BLogo%2BTemplate%2B%2857%29.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Vocalist and songwriter Kate McGill has released a free sample pack containing three full-length female vocal toplines exclusively for readers of Bedroom Producers Blog. The collection features dry and wet WAV stems, demos, and lyrics designed for electronic music production across various tempos and keys.</p><p>The included toplines are "Cruel," "How’d You Feel About This Love," and "Polar Night," spanning tempos from 120 to 128 BPM in minor keys. The samples are royalty-free and cleared for commercial releases on streaming platforms and labels, operating under non-exclusive usage terms that do not require royalty splits.</p>
-<p>Nov 27 · <a href="https://bedroomproducersblog.com/2026/11/27/kate-mcgill-free-vocal-toplines/">bedroomproducersblog.com</a> | <a href="https://bpb.gumroad.com/l/katemcgill">bpb.gumroad.com</a></p>
 <br clear="all" />
 
 ---
