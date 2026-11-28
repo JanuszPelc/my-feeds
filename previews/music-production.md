@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>1980s Soundcraft 24-Channel Mixing Desk Listed on Reverb</h2>
+<a name="story-28772"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FSoundcraft-mixing-desk-deal%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A vintage 1980s Soundcraft 24-channel analogue mixing desk originating from the late Bruce Haden’s RIC RAC Studios is currently listed on Reverb for £1,679.30, reduced from £2,399. The black console features individual channel VU meters and was used in the production of records by acts including The Sisters of Mercy and Shed Seven before the studio closed in 2022.</p><p>The British-made console includes its original stand, power supply unit, and ribbon connection cables, and is described by the seller as being in good condition. Soundcraft, founded in 1973, established an industry presence with portable mixing consoles like the Series 1, becoming a standard fixture in British studios and live venues.</p>
+<p>Nov 28 · <a href="https://musictech.com/news/gear/get-30-off-a-soundcraft-24-channel-desk-from-the-studio-behind-the-sisters-of-mercy-and-shed-seven-albums/">musictech.com</a> | <a href="https://reverb.com/uk/item/85380812-soundcraft-24-channel-mixing-desk-sisters-of-mercy-shed-seven-1980s-black">reverb.com</a></p>
+<br clear="all" />
+
 <h2>Smart DSP Updates Sublimer and Spatializer to Version 1.5</h2>
 <a name="story-28767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsublimer_present.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Smart DSP has updated its Sublimer loudness enhancer and Spatializer spatialization plugins to version 1.5, introducing native Audio Unit (AU) support for macOS across Intel and Apple Silicon systems. Both plugins feature redesigned user interfaces with in-place A/B comparison and a revamped activation system supporting offline use.</p><p>Sublimer v1.5 adds a new clipper with digital, transformer, and diode character options, alongside improved oversampling and refined gain matching. Meanwhile, Spatializer v1.5 introduces multi-track editing, a level-controlled vertical axis with a frequency-based placement mode, and enhanced performance stability.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28707"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fexakt_ui_1-4-0.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sonicbits has released version 1.4.0 of Exakt, its 4-operator FM synthesizer for Windows and macOS. The update introduces MIDI Polyphonic Expression (MPE) support, compatibility with the CLAP plugin format, and a global transpose control.</p><p>Additional changes include a modernized graphics engine for a sharper interface, 27 new presets with 18 designed for MPE, and improvements to Yamaha SysEx bank imports. The update is free for existing customers, and a demo version is available.</p>
 <p>Nov 27 · <a href="https://www.kvraudio.com/news/sonicbits-updates-exakt-fm-synth-to-v1-4-with-mpe-support-and-clap-format-70236?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70236">kvraudio.com</a> | <a href="https://www.sonicbits.com/plugins/exakt">sonicbits.com</a></p>
-<br clear="all" />
-
-<h2>Zero-G Total Bass Drums Sample Library Available Free</h2>
-<a name="story-28708"><img src="https://wsrv.nl/?url=https%3A%2F%2Fzero-g.co.uk%2Fcdn%2Fshop%2Fproducts%2FTotal_Bass_Drums_1024x1024.jpg%3Fv%3D1559646519&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Zero-G is offering its Total Bass Drums sample library, which normally costs $34.99, as a free download for Bedroom Producers Blog readers through November 30, 2026. Users can obtain the library for free by applying a promotional coupon code during checkout on the Zero-G website.</p><p>The 1.2 GB library includes 10,750 individual kick drum hits spanning genres like acoustic, analog, hip-hop, house, and trance, alongside 4,000 mixed kicks. It also features 215 pre-mapped instrument patches for samplers including Kontakt, EXS24, HALion, and Reason NN-XT, with the audio files provided in Acidized WAV and Apple AIFF formats.</p>
-<p>Nov 27 · <a href="https://bedroomproducersblog.com/2026/11/27/zerog-total-bass-drums-free/">bedroomproducersblog.com</a> | <a href="https://zero-g.co.uk/products/total-bass-drums">zero-g.co.uk</a></p>
 <br clear="all" />
 
 ---
