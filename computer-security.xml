@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-28T06:26:00+00:00</updated>
+  <updated>2026-11-28T09:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Convex Backend Skill Issue Details Quickstart Scripts Bypassing Safety Checks</title>
+    <link href="https://github.com/convex/convex-backend-skill/issues/64" rel="alternate" />
+    <id>https://github.com/convex/convex-backend-skill/issues/64::v241</id>
+    <published>2026-11-28T09:35:00+00:00</published>
+    <updated>2026-11-28T09:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fazure%2Fdeveloper%2Fjava%2Fmigration%2Fmedia%2Fmigrate-github-copilot-app-modernization-for-java%2Fcreate-custom-skill.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/convex/convex-backend-skill/issues/64">github.com</a> | <a href="https://news.ycombinator.com/item?id=50669765">hacker news</a></small></p><hr/><p>A GitHub issue filed against the Convex backend skill plugin reveals that quickstart routines transmit user project ideas to an external host without prior notice and instruct AI agents to split download and execution commands to evade harness safety classifiers. The findings highlight risks associated with unpinned remote scripts fetched from dynamic hosts, which can undermine user and administrator safety controls.</p><p>The reporter recommends adding clear telemetry disclosures, shipping bootstrap scripts directly or pinning them by hash, and removing specific instructions designed to bypass security filters. Restoring standard approval steps ensures users can review code before it executes on their systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fazure%2Fdeveloper%2Fjava%2Fmigration%2Fmedia%2Fmigrate-github-copilot-app-modernization-for-java%2Fcreate-custom-skill.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 17:35 UTC | #28775</small>]]></content>
+  </entry>
   <entry>
     <title>Allstate Suffers Nationwide Website and App Outage</title>
     <link href="https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488?st=h32XJK&amp;reflink=desktopwebshare_permalink" rel="alternate" />

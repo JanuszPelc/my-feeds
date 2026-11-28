@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Convex Backend Skill Issue Details Quickstart Scripts Bypassing Safety Checks</h2>
+<a name="story-28775"><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fazure%2Fdeveloper%2Fjava%2Fmigration%2Fmedia%2Fmigrate-github-copilot-app-modernization-for-java%2Fcreate-custom-skill.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A GitHub issue filed against the Convex backend skill plugin reveals that quickstart routines transmit user project ideas to an external host without prior notice and instruct AI agents to split download and execution commands to evade harness safety classifiers. The findings highlight risks associated with unpinned remote scripts fetched from dynamic hosts, which can undermine user and administrator safety controls.</p><p>The reporter recommends adding clear telemetry disclosures, shipping bootstrap scripts directly or pinning them by hash, and removing specific instructions designed to bypass security filters. Restoring standard approval steps ensures users can review code before it executes on their systems.</p>
+<p>Nov 28 · <a href="https://github.com/convex/convex-backend-skill/issues/64">github.com</a> | <a href="https://news.ycombinator.com/item?id=50669765">hacker news</a></p>
+<br clear="all" />
+
 <h2>Allstate Suffers Nationwide Website and App Outage</h2>
 <a name="story-28743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswikblog.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fdownload-2026-11-27T234143.355-1024x1024.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Allstate has experienced a multiday technology outage affecting its website and mobile application since November 23, disrupting customer access during a major travel week. The insurance company has not publicly disclosed the cause of the system failures.</p><p>The nationwide disruption has drawn scrutiny from state officials, with Oklahoma House Insurance Committee leaders calling on the company to ensure policyholders are not penalized or left without coverage during the outage. Customers have faced difficulties managing claims, payments, and policy details while digital services remain offline.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28499"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbs.dreamstime.com%2Fb%2Fcybersecurity-alert-unauthorized-system-access-critical-security-system-flashes-red-unauthorized-warning-futuristic-414437875.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Financial Crimes Enforcement Network (FinCEN) is investigating a cybersecurity incident that resulted in unauthorized access to a limited subset of its systems. The U.S. Treasury Department bureau has taken several systems offline as a precaution and has not yet disclosed the full scope or source of the breach.</p><p>This incident follows reports of a breach of an open-source intelligence system at the CIA and the Office of the Director of National Security. FinCEN stated that financial institutions can still file suspicious activity reports online, though some services may be delayed; the Financial Institutions Hotline remains unaffected.</p>
 <p>Nov 25 · <a href="https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident">theverge.com</a></p>
-<br clear="all" />
-
-<h2>CIA and ODNI Report Breach of Open-Source Intelligence System</h2>
-<a name="story-28473"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cyberkendra.com%2Fwp-content%2Fuploads%2F2026%2F11%2FCJVZKXG7KZLFJANZIKPDYWJD4U.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Central Intelligence Agency and the Office of the Director of National Intelligence recently discovered a cybersecurity breach affecting an open-source intelligence analysis system. The intrusion resulted in the exposure of unclassified information, while classified networks reportedly remained unaffected.</p><p>According to sources familiar with the matter, hackers likely utilized an artificial intelligence tool known as Artex during the operation. The incident highlights heightened security concerns regarding intelligence networks that process public and commercially available data.</p>
-<p>Nov 25 · <a href="https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html?unlocked_article_code=1.S1E.8Ak8.1m2taItvN8OT&smid=url-share">nytimes.com</a> | <a href="https://www.reddit.com/r/technology/comments/1y4q41p/cia_hit_by_hack_impacting_unclassified/">r/technology</a></p>
 <br clear="all" />
 
 ---
