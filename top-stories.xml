@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-11-28T22:13:00+00:00</updated>
+  <updated>2026-11-28T23:50:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Audible Removes Download Option for Purchased Audiobooks on US Website</title>
+    <link href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks" rel="alternate" />
+    <id>https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks::v241</id>
+    <published>2026-11-28T23:50:00+00:00</published>
+    <updated>2026-11-28T23:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.epubor.com%2Fimages%2Fuppic%2Fdownload-button-audible-books.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">consumerrights.wiki</a> | <a href="https://www.audible.com/help/article/download-titles">audible.com</a> | <a href="https://news.ycombinator.com/item?id=50676723">hacker news</a></small></p><hr/><p>Audible has removed the direct web browser download option for purchased audiobooks on its United States website, leaving desktop users reliant on streaming via the Cloud Player or restricted software like AudibleSync. The change aligns with similar moves by Amazon regarding Kindle e-books and has prompted desktop users to turn to third-party tools such as Libation and OpenAudible for local backups.</p><p>The update restricts direct file downloads to Windows 10 and 11 computers using the AudibleSync application, which limits playback to compatible MP3 players or accessibility devices rather than standard computer media players. While international marketplaces retain web download buttons for now, the policy shift reduces native offline options for desktop users and underscores ongoing industry reliance on streaming and digital rights management controls.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.epubor.com%2Fimages%2Fuppic%2Fdownload-button-audible-books.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 21:28 UTC | #28783 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Paul Campbell Analyzes Unix V6 Context-Switch Comment 'You Are Not Expected to Understand This'</title>
     <link href="https://www.taniwha.com/~paul/not.html" rel="alternate" />
