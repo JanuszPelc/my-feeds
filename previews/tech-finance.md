@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Trustly Completes $60 Million Funding Round</h2>
+<a name="story-28756"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69a5b661930cbe72f36816f9%2F69a5b661930cbe72f3681e74_Frame%2B1321318268%2B%281%29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Swedish fintech Trustly has completed a $60 million funding round backed by main shareholder Nordic Capital, Alfvén &amp; Didrikson, and funds managed by BlackRock. The capital injection follows preliminary equity commitments announced the previous month and brings the company's total historical funding to over $450 million.</p><p>The company plans to use the newly secured funds to accelerate the development of AI-powered products designed to enhance its open banking payment network across the US, Canada, and Europe. This financing follows recent operational restructuring that included workforce reductions after a revenue decline in the previous year.</p>
+<p>Nov 28 · <a href="https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/">tech.eu</a> | <a href="https://mfn.se/a/trustly/trustly-raises-usd-60-million-to-accelerate-its-ai-powered-growth-strategy">mfn.se</a></p>
+<br clear="all" />
+
 <h2>Verizon in Talks to Acquire Fidium Fiber for $6 Billion</h2>
 <a name="story-28735"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2FXOrjRcQy2UZJx6mt4D7G_g--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTk2MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2Feaf09523acd2d562e93af240060099a4&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Verizon is reportedly in discussions to acquire fiber-optic broadband operator Fidium for approximately $6 billion. The potential transaction involves the company owned by Searchlight Capital and Canada's BCI, supporting Verizon's broader strategy to expand its network reach across the United States.</p><p>Fidium operates as a fiber broadband provider with a significant presence in the New England region. If finalized, the acquisition would further bolster Verizon's footprint as the telecommunications company works toward its target of delivering network access to 50 million homes and businesses.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28462"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Ffa099567a4c388053b108c010c53e56404ab751a643a9cc140b15337b1f8d106%2Flightyear_networkapi%2Fresizefit_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_staff_375%2F111cae8e7cc8f1b3bcd01d75d693b6db.jpg_up.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic shares traded as low as $76 on Tuesday, falling roughly 12% below the company's $83 initial public offering price and erasing the gains from its Nasdaq debut less than a week prior. The stock decline coincided with a broader tech market sell-off that also impacted other artificial intelligence companies, including Nvidia.</p><p>Market observers and venture capitalists are closely monitoring Anthropic's trading performance as a barometer for public investor sentiment toward the artificial intelligence sector. A prolonged slump could increase pressure on private startup valuations and hinder upcoming public offerings for other AI firms.</p>
 <p>Nov 24 · <a href="https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>On-Chain Analysis Examines Suspected Polymarket Insider Trade Ahead of Jensen Huang NVIDIA Reinstatement</h2>
-<a name="story-28485"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FbnJVQdMkFHUddjVeGAeNdR.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An on-chain investigation highlights suspicious trading activity on Polymarket involving a newly created wallet that heavily wagered on Jensen Huang returning as NVIDIA CEO hours before any public announcements. The account accumulated over 71,000 shares at low odds in the middle of the night, just before Donald Trump publicly endorsed Huang's return on social media and NVIDIA officially confirmed his reinstatement.</p><p>The transactions were executed in a concentrated burst that absorbed roughly a third of the contract's available sell liquidity using a fresh proxy address with no prior transaction history. While the wallet's anonymity prevents definitive proof of illicit activity, the precise timing and single-market focus illustrate how decentralized prediction markets can expose severe information asymmetries.</p>
-<p>Nov 24 · <a href="https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/">deucalionn.vercel.app</a> | <a href="https://news.ycombinator.com/item?id=50626578">hacker news</a></p>
 <br clear="all" />
 
 ---
