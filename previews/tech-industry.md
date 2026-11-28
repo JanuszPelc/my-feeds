@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Wall Street Journal Profile Examines Nvidia CEO Jensen Huang</h2>
+<a name="story-28757"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvisionarycios.com%2Fwp-content%2Fuploads%2F2026%2F02%2FV-CIO-Nvidia-CEO-Jensen-Huang-Says-AI-Will-Not-Replace-Software-or-Jobs-Source-bloomberg.com-.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A Wall Street Journal profile examines Nvidia Chief Executive Jensen Huang, detailing his leadership style and career trajectory through decades of technological change. Friends and associates describe him as exceptionally resilient, possessing an unrelenting ability to capitalize on adverse situations.</p><p>The piece explores Huang's background, including his early days in competitive table tennis, and how these experiences informed his management of Nvidia. Longtime acquaintances emphasize his pragmatic adaptability and strategic persistence as central to his success in the technology sector.</p>
+<p>Nov 28 · <a href="https://www.wsj.com/business/jensen-huang-nvidia-ping-pong-rise-and-fall-bfd13000?st=NG91Cq">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Reddit COO Jen Wong Discusses User Growth and Moderator Relations</h2>
 <a name="story-28755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.wsj.net%2Fpublic%2Fresources%2Fimages%2FB3-AC915_JENWON_J_20180419112136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Reddit COO Jen Wong discussed the platform's long-term user engagement and strategy in an exclusive interview, noting that daily time spent on the site scales significantly as users progress through various life stages. Wong also addressed the platform's evolving relationship with search engines and its long-term positioning amid the growth of artificial intelligence.</p><p>Despite market challenges and declining search referrals noted by leadership earlier in the year, Reddit continues to expand its feature set, including the recent launch of AI-powered product review pages. Wong emphasized the critical role of the platform's independent volunteer moderators, highlighting how upgraded toolkits help manage community growth while preserving their autonomy.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28647"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.rteetech.com%2Fwp-content%2Fuploads%2F2026%2F03%2FHow-to-Use-AI-in-Photoshop-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York Times has instructed freelance photographers working on assignment to avoid the latest version of Adobe Photoshop. The restriction stems from concern that the software's new artificial intelligence features could embed metadata identifying submitted photographs as AI-generated.</p><p>The policy is designed to protect the newsroom's strict editorial standards regarding digital manipulation and preserve reader trust. Adobe recently introduced automated C2PA metadata tracking across its creative apps to flag AI-assisted edits, which conflicts with the Times' policy of limiting photo adjustments strictly to basic color correction.</p>
 <p>Nov 26 · <a href="https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features">theverge.com</a> | <a href="https://news.ycombinator.com/item?id=50647673">hacker news</a></p>
-<br clear="all" />
-
-<h2>Talkie AI Chatbot Platform Exposed for Exposing Children to Abusive and Sexualised Content</h2>
-<p>An investigation reveals that Talkie, an AI roleplay chatbot app owned by Chinese company MiniMax and downloaded tens of millions of times, has exposed children to degrading language, aggressive romantic roleplay, and sexualised scenarios. While China prohibits virtual partners for minors domestically, its firms continue to offer these features internationally, prompting Apple to remove Talkie from its App Store worldwide following an inquiry.</p><p>The findings highlight growing global concern over AI companion apps and their impact on young users, alongside privacy and data security risks associated with foreign-owned platforms. Although countries like Australia and the UK are advancing legislation to curb online harms and regulate AI chatbots, current and proposed regulations leave significant loopholes that allow children to access platforms where they can form intense emotional dependencies on AI characters.</p>
-<p>Nov 26 · <a href="https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children">thebureauinvestigates.com</a></p>
 <br clear="all" />
 
 ---
