@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-11-27T18:16:00+00:00</updated>
+  <updated>2026-11-28T09:00:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Karanyi Sounds Releases Brigade Free Vocal Multiplier Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/11/28/karanyi-sounds-brigade-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/11/28/karanyi-sounds-brigade-free/::v241</id>
+    <published>2026-11-28T09:00:00+00:00</published>
+    <updated>2026-11-28T09:00:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgregkocis.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fkaranyisounds-free-plugin.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/11/28/karanyi-sounds-brigade-free/">bedroomproducersblog.com</a> | <a href="https://karanyisounds.com/products/brigade">karanyisounds.com</a></small></p><hr/><p>Karanyi Sounds has released Brigade, a vocal multiplier plugin for macOS and Windows, as a permanent free download. Derived from the crowd effect in the company's Voicemax tool, the plugin builds up to 24 harmonic singers around a lead vocal or monophonic instrument line with subtle variations in timing and pitch.</p><p>The plugin interface features a virtual stage where users can position singers, adjust stereo spread, and modify formant depths. It includes built-in hall and cloud reverb options, alongside harmony tracking supporting thirds and octaves. Available in VST3, AU, and AAX formats, Brigade requires email registration to obtain a permanent license key.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgregkocis.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fkaranyisounds-free-plugin.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 14:04 UTC | #28762</small>]]></content>
+  </entry>
+  <entry>
+    <title>Akai Professional Releases MPC Sample Firmware 1.4 with Community FX Support</title>
+    <link href="https://bedroomproducersblog.com/2026/11/28/akai-professional-mpc-sample-update/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/11/28/akai-professional-mpc-sample-update/::v241</id>
+    <published>2026-11-28T08:55:00+00:00</published>
+    <updated>2026-11-28T08:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthefader-res.cloudinary.com%2Fprivate_images%2Fc_limit%2Cw_1024%2Fc_crop%2Ch_467%2Cw_864%2Cx_0%2Cy_17%2Cf_auto%2Cq_auto%3Aeco%2Funnamed_irvkbc%2Funnamed_irvkbc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/11/28/akai-professional-mpc-sample-update/">bedroomproducersblog.com</a> | <a href="https://support.akaipro.com/en/support/solutions/articles/69000877649-mpc-sample-firmware-update">support.akaipro.com</a></small></p><hr/><p>Akai Professional has rolled out the version 1.4 firmware update for its MPC Sample portable hardware sampler, introducing support for community-built custom effects via the MPC Plugin SDK. The release also features a new flatten pad function that removes the previous single-effect limit by enabling users to resample and stack multiple effects on individual pads.</p><p>Additional enhancements in the update include sequence-length auto-play recording, 16-level tune and scale modes for expanded melodic performance, and developer tools such as remote screen sharing. These additions are designed to broaden the compact sampler's sound-design capabilities while preserving its portable workflow.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthefader-res.cloudinary.com%2Fprivate_images%2Fc_limit%2Cw_1024%2Fc_crop%2Ch_467%2Cw_864%2Cx_0%2Cy_17%2Cf_auto%2Cq_auto%3Aeco%2Funnamed_irvkbc%2Funnamed_irvkbc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 14:04 UTC | #28763</small>]]></content>
+  </entry>
   <entry>
     <title>M-Vave FM-1 Synthesizer Discounted in Black Friday Sale</title>
     <link href="https://musictech.com/news/gear/m-vave-fm-1-black-friday-sale/" rel="alternate" />

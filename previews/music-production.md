@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Karanyi Sounds Releases Brigade Free Vocal Multiplier Plugin</h2>
+<a name="story-28762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgregkocis.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fkaranyisounds-free-plugin.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Karanyi Sounds has released Brigade, a vocal multiplier plugin for macOS and Windows, as a permanent free download. Derived from the crowd effect in the company's Voicemax tool, the plugin builds up to 24 harmonic singers around a lead vocal or monophonic instrument line with subtle variations in timing and pitch.</p><p>The plugin interface features a virtual stage where users can position singers, adjust stereo spread, and modify formant depths. It includes built-in hall and cloud reverb options, alongside harmony tracking supporting thirds and octaves. Available in VST3, AU, and AAX formats, Brigade requires email registration to obtain a permanent license key.</p>
+<p>Nov 28 · <a href="https://bedroomproducersblog.com/2026/11/28/karanyi-sounds-brigade-free/">bedroomproducersblog.com</a> | <a href="https://karanyisounds.com/products/brigade">karanyisounds.com</a></p>
+<br clear="all" />
+
+<h2>Akai Professional Releases MPC Sample Firmware 1.4 with Community FX Support</h2>
+<a name="story-28763"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthefader-res.cloudinary.com%2Fprivate_images%2Fc_limit%2Cw_1024%2Fc_crop%2Ch_467%2Cw_864%2Cx_0%2Cy_17%2Cf_auto%2Cq_auto%3Aeco%2Funnamed_irvkbc%2Funnamed_irvkbc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Akai Professional has rolled out the version 1.4 firmware update for its MPC Sample portable hardware sampler, introducing support for community-built custom effects via the MPC Plugin SDK. The release also features a new flatten pad function that removes the previous single-effect limit by enabling users to resample and stack multiple effects on individual pads.</p><p>Additional enhancements in the update include sequence-length auto-play recording, 16-level tune and scale modes for expanded melodic performance, and developer tools such as remote screen sharing. These additions are designed to broaden the compact sampler's sound-design capabilities while preserving its portable workflow.</p>
+<p>Nov 28 · <a href="https://bedroomproducersblog.com/2026/11/28/akai-professional-mpc-sample-update/">bedroomproducersblog.com</a> | <a href="https://support.akaipro.com/en/support/solutions/articles/69000877649-mpc-sample-firmware-update">support.akaipro.com</a></p>
+<br clear="all" />
+
 <h2>M-Vave FM-1 Synthesizer Discounted in Black Friday Sale</h2>
 <a name="story-28732"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fm-vave-fm-1-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The pocket-sized, open-source M-Vave FM-1 synthesizer is available at a 20 percent discount on Reverb for Black Friday. The device features six FM operators, 32 algorithms, and compatibility with patches originally created for the Yamaha DX7.</p><p>Released in 2026, the FM-1 has gained widespread attention for its low price and active community firmware ecosystem. User-created projects allow the hardware to function as a groovebox, virtual analog emulator, or generative instrument through custom firmware and software development kits.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28711"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F65a82b72fe8b944c19a92964%2F1750634454091-GBRQ5H9AOIK8DUSSG5QE%2FGold%2Band%2BWhite%2BReal%2BEstate%2BAgency%2BLogo%2BTemplate%2B%2857%29.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Vocalist and songwriter Kate McGill has released a free sample pack containing three full-length female vocal toplines exclusively for readers of Bedroom Producers Blog. The collection features dry and wet WAV stems, demos, and lyrics designed for electronic music production across various tempos and keys.</p><p>The included toplines are "Cruel," "How’d You Feel About This Love," and "Polar Night," spanning tempos from 120 to 128 BPM in minor keys. The samples are royalty-free and cleared for commercial releases on streaming platforms and labels, operating under non-exclusive usage terms that do not require royalty splits.</p>
 <p>Nov 27 · <a href="https://bedroomproducersblog.com/2026/11/27/kate-mcgill-free-vocal-toplines/">bedroomproducersblog.com</a> | <a href="https://bpb.gumroad.com/l/katemcgill">bpb.gumroad.com</a></p>
-<br clear="all" />
-
-<h2>Tamber Gestures Webcam-Controlled Instrument Plugin Available at Discount for Black Friday</h2>
-<a name="story-28712"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fk6MEHudOsEs%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Tamber is offering its Gestures webcam-controlled instrument and effects plugin for $39.99 instead of its regular $99 price through November 30. The software allows users to play software synthesizers and hardware instruments by moving their hands in front of a standard webcam, utilizing local hand tracking that keeps video data on the user's computer.</p><p>Gestures can host third-party VST3 and AU plugins, enabling producers to control popular virtual instruments like Serum, Vital, or Diva using hand gestures mapped to parameters such as filter cutoffs and wavetable positions. It also includes a built-in four-oscillator synth, a vocal mode for vocoders and harmonizers, MIDI output capabilities, and the ability to record hand movements as DAW automation.</p>
-<p>Nov 27 · <a href="https://bedroomproducersblog.com/2026/11/27/tamber-gestures-black-friday/">bedroomproducersblog.com</a> | <a href="https://tamber.music/gestures">tamber.music</a></p>
-<br clear="all" />
-
-<h2>Smart Audio Plugins Offers Drum Bus Buddy Free to BPB Readers</h2>
-<a name="story-28696"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.sftcdn.net%2Fimages%2Ft_app-cover-l%2Cf_auto%2Fp%2F5496157e-44f9-4c24-90c1-82b08114878e%2F2369870890%2Fdrum-kit-drums-free-screenshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Smart Audio Plugins is offering its Drum Bus Buddy processor for free exclusively to Bedroom Producers Blog readers through December 3, 2026. Normally priced at $39, the plugin can be obtained by entering a promotional code at checkout with a free Audioloom account.</p><p>The plugin combines three-band saturation and parallel compression in a single layout with separate mix controls for each stage. It features advanced frequency shaping for bass, mid, and high bands, three distinct compressor modes, automatic gain matching, and an optional output limiter for 64-bit VST3, AAX, and AU formats on macOS and Windows.</p>
-<p>Nov 27 · <a href="https://bedroomproducersblog.com/2026/11/27/drum-bus-buddy-free/">bedroomproducersblog.com</a> | <a href="https://smartaudioplugins.com/drum-bus-buddy.html">smartaudioplugins.com</a></p>
 <br clear="all" />
 
 ---
