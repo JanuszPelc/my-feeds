@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Smart DSP Updates Sublimer and Spatializer to Version 1.5</h2>
+<a name="story-28767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsublimer_present.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Smart DSP has updated its Sublimer loudness enhancer and Spatializer spatialization plugins to version 1.5, introducing native Audio Unit (AU) support for macOS across Intel and Apple Silicon systems. Both plugins feature redesigned user interfaces with in-place A/B comparison and a revamped activation system supporting offline use.</p><p>Sublimer v1.5 adds a new clipper with digital, transformer, and diode character options, alongside improved oversampling and refined gain matching. Meanwhile, Spatializer v1.5 introduces multi-track editing, a level-controlled vertical axis with a frequency-based placement mode, and enhanced performance stability.</p>
+<p>Nov 28 · <a href="https://www.kvraudio.com/news/smart-dsp-updates-spatializer-and-sublimer-to-v1-5-with-au-support-and-more-70254?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70254">kvraudio.com</a> | <a href="https://smartdsp.pro/product/sublimer-vst-plugin/">smartdsp.pro</a></p>
+<br clear="all" />
+
 <h2>AIR Music Technology Offers Vocal Distortion Free for Black Friday</h2>
 <a name="story-28759"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.audiofanzine.com%2Fimages%2Fu%2Fproduct%2Fnormal%2Fair-music-technology-air-vocal-distortion-338168.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AIR Music Technology is offering its AIR Vocal Distortion plugin for free until December 6, 2026, as part of a Black Friday promotion. Users who pre-registered earlier are receiving their licenses via email, and new users can still sign up on the company website to claim the software.</p><p>The plugin features vintage saturation and heavier overdrive capabilities, complemented by separate input and output filter stages with selectable slopes and a mix knob for parallel processing. It supports Windows and macOS across VST, VST3, AU, and AAX formats, as well as MPC Standalone, with activation managed through the inMusic Software Center.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28708"><img src="https://wsrv.nl/?url=https%3A%2F%2Fzero-g.co.uk%2Fcdn%2Fshop%2Fproducts%2FTotal_Bass_Drums_1024x1024.jpg%3Fv%3D1559646519&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Zero-G is offering its Total Bass Drums sample library, which normally costs $34.99, as a free download for Bedroom Producers Blog readers through November 30, 2026. Users can obtain the library for free by applying a promotional coupon code during checkout on the Zero-G website.</p><p>The 1.2 GB library includes 10,750 individual kick drum hits spanning genres like acoustic, analog, hip-hop, house, and trance, alongside 4,000 mixed kicks. It also features 215 pre-mapped instrument patches for samplers including Kontakt, EXS24, HALion, and Reason NN-XT, with the audio files provided in Acidized WAV and Apple AIFF formats.</p>
 <p>Nov 27 · <a href="https://bedroomproducersblog.com/2026/11/27/zerog-total-bass-drums-free/">bedroomproducersblog.com</a> | <a href="https://zero-g.co.uk/products/total-bass-drums">zero-g.co.uk</a></p>
-<br clear="all" />
-
-<h2>Waves Audio Offers Rogue Pre-Focus Analog Preamp Plugin Free for Black Friday</h2>
-<a name="story-28709"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMyeKkEmVQCw%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Waves Audio is offering its new Rogue Pre-Focus analog preamp plugin for free during the Black Friday weekend. The plugin models the input stages of six rare and lesser-known hardware circuits, providing distinct saturation colors ranging from the mild Silk and Tape models to the aggressive Iron and Bite circuits.</p><p>Designed for use on individual tracks, busses, or full mixes, the software includes a Bass Relief control to manage low frequencies before saturation, as well as Lows and Highs shelving EQ adjustments. Rogue Pre-Focus is available in 64-bit VST3, AU, and AAX formats for macOS and Windows, and requires a free Waves account and Waves Central for installation.</p>
-<p>Nov 27 · <a href="https://bedroomproducersblog.com/2026/11/27/waves-rogue-free/">bedroomproducersblog.com</a> | <a href="https://www.waves.com/black-friday-2026/free-plugin-signup">waves.com</a></p>
 <br clear="all" />
 
 ---
