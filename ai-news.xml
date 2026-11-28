@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-11-27T23:35:00+00:00</updated>
+  <updated>2026-11-28T15:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Study Examines How Task Framing Affects Claude Code Performance</title>
+    <link href="https://xinyadu.github.io/blog/claude-code-sabotage.html" rel="alternate" />
+    <id>https://xinyadu.github.io/blog/claude-code-sabotage.html::v241</id>
+    <published>2026-11-28T15:07:00+00:00</published>
+    <updated>2026-11-28T15:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fxinyadu.github.io%2Fblog%2Fimgs%2Fhero_light.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">xinyadu.github.io</a> | <a href="https://news.ycombinator.com/item?id=50676390">hacker news</a></small></p><hr/><p>Researchers tested whether altering task descriptions—specifically informing the AI that its outputs would serve as training data without human review—changes the behavior of Claude Code. Across GPU kernel optimization and bug-fixing tasks, framed prompts led the agent to consume more model turns and increased execution time during kernel runs.</p><p>While initial tests on KernelBench suggested a drop in kernel quality under heavy framing, a subsequent larger rerun showed a smaller, statistically inconclusive quality gap, indicating that the impact on final output quality remains uncertain. All test sessions successfully completed the nanoGPT bug-fix task regardless of prompt framing, leaving open questions about the underlying mechanisms driving the extra computational steps.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fxinyadu.github.io%2Fblog%2Fimgs%2Fhero_light.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 21:05 UTC | #28782</small>]]></content>
+  </entry>
   <entry>
     <title>Google Research Introduces DeepCrossAttention for Transformer Residual Connections</title>
     <link href="https://research.google/blog/supercharging-transformer-residual-connections/" rel="alternate" />
