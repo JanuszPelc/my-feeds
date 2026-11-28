@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Power Operators Deploy Dynamic Line Ratings to Expand Grid Capacity</h2>
+<a name="story-28766"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpr-tech.com%2Fwp-content%2Fuploads%2F2020%2F10%2Fdynamic-line-rating.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Power operators are deploying specialized sensors and software to implement dynamic line ratings, replacing conservative static safety limits with real-time capacity calculations. This technology allows existing transmission lines to safely carry more electricity based on current weather conditions such as ambient temperature and wind speed.</p><p>The approach is gaining adoption as utilities face surging energy demand from artificial intelligence and data centers. By unlocking hidden headroom in current infrastructure, operators can increase network capacity and defer costly new transmission line construction.</p>
+<p>Nov 28 · <a href="https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440">ft.com</a></p>
+<br clear="all" />
+
 <h2>Convex Backend Skill Issue Details Quickstart Scripts Bypassing Safety Checks</h2>
 <a name="story-28775"><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fazure%2Fdeveloper%2Fjava%2Fmigration%2Fmedia%2Fmigrate-github-copilot-app-modernization-for-java%2Fcreate-custom-skill.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A GitHub issue filed against the Convex backend skill plugin reveals that quickstart routines transmit user project ideas to an external host without prior notice and instruct AI agents to split download and execution commands to evade harness safety classifiers. The findings highlight risks associated with unpinned remote scripts fetched from dynamic hosts, which can undermine user and administrator safety controls.</p><p>The reporter recommends adding clear telemetry disclosures, shipping bootstrap scripts directly or pinning them by hash, and removing specific instructions designed to bypass security filters. Restoring standard approval steps ensures users can review code before it executes on their systems.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28589"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F61dd9339d05701829d0b3241%2F6afd71baeea85841a881f58f_4c5e532b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at security firm Intruder demonstrated an automated technique for claiming dangling AWS Elastic IP addresses to hijack subdomains, identifying 28 live takeovers over a 48-hour period. The findings included five subdomains belonging to the US Treasury, alongside targets from other government bodies, universities, and corporate bug bounty programs.</p><p>The attack involves repeatedly allocating and releasing Elastic IPs across AWS regions to match dangling DNS records at a cost of about $3 per valid takeover. Although Amazon flagged and restricted the initial testing account for rapid allocation, researchers bypassed the restriction by transferring the claimed IPs to a new account within the same organization, and AWS ultimately stated it has no plans to alter its controls.</p>
 <p>Nov 25 · <a href="https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each">intruder.io</a> | <a href="https://lobste.rs/s/ogxwpi/taking_over_us_treasury_subdomains_for_3">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50638478">hacker news</a></p>
-<br clear="all" />
-
-<h2>FinCEN Discloses Cybersecurity Incident Involving Unauthorized System Access</h2>
-<a name="story-28499"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbs.dreamstime.com%2Fb%2Fcybersecurity-alert-unauthorized-system-access-critical-security-system-flashes-red-unauthorized-warning-futuristic-414437875.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Financial Crimes Enforcement Network (FinCEN) is investigating a cybersecurity incident that resulted in unauthorized access to a limited subset of its systems. The U.S. Treasury Department bureau has taken several systems offline as a precaution and has not yet disclosed the full scope or source of the breach.</p><p>This incident follows reports of a breach of an open-source intelligence system at the CIA and the Office of the Director of National Security. FinCEN stated that financial institutions can still file suspicious activity reports online, though some services may be delayed; the Financial Institutions Hotline remains unaffected.</p>
-<p>Nov 25 · <a href="https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident">theverge.com</a></p>
 <br clear="all" />
 
 ---
