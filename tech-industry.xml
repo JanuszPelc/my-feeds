@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-11-27T20:03:00+00:00</updated>
+  <updated>2026-11-28T09:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Embo Launches with $110M Seed Round to Build AI Robot Brains</title>
+    <link href="https://embo.com/introducing-embo" rel="alternate" />
+    <id>https://embo.com/introducing-embo::v241</id>
+    <published>2026-11-28T09:29:00+00:00</published>
+    <updated>2026-11-28T09:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://embo.com/introducing-embo">embo.com</a></small></p><hr/><p>Embo is a new robotics and artificial intelligence startup developing world models and frontier AI to serve as a general-purpose brain for intelligent robots. By pretraining on massive amounts of internet video and simulating motor skills in diverse scenarios, the company aims to give robots a deep understanding of physical reality and the ability to operate reliably in unfamiliar environments.</p><p>The company has raised a $110 million seed round led by Andreessen Horowitz, with participation from Khosla Ventures, DST Global, NVIDIA, and other strategic investors. Embo's founding team brings experience from organizations like Google DeepMind, Meta Superintelligence Labs, NVIDIA Cosmos, UC Berkeley, and MIT, and plans to use the funding to advance its unified model architecture for humanoid and robotic fleets.</p><hr/><small>28 Nov 2026, 15:54 UTC | #28753</small>]]></content>
+  </entry>
   <entry>
     <title>European Central Bank Reports European Workers' AI Use On Par With US Peers</title>
     <link href="https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says" rel="alternate" />
