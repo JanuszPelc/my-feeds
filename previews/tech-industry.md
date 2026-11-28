@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Sakana AI CEO David Ha Details Strategy for Homegrown Sawara Model</h2>
+<a name="story-28770"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsakana.ai%2Fassets%2Fapplied-team-intro%2Fhardmaru-v2.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sakana AI CEO David Ha stated that the startup's upcoming foundational model, Sawara, is designed to support Japan's manufacturing and industrial sectors as well as meet domestic cybersecurity and defense needs. The Tokyo-based company plans to begin training Sawara this month, aiming to release a smaller-scale version in early 2027 followed by a larger iteration.</p><p>Ha noted that while enterprise customers can utilize foreign models or Sakana’s existing Fugu and Namazu systems, sensitive applications such as national defense and on-premises deployment require domestic alternatives. Despite speculation regarding an initial public offering in Japan, Ha clarified that the company has no near-term plans to go public.</p>
+<p>Nov 28 · <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Wall Street Journal Profile Examines Nvidia CEO Jensen Huang</h2>
 <a name="story-28757"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvisionarycios.com%2Fwp-content%2Fuploads%2F2026%2F02%2FV-CIO-Nvidia-CEO-Jensen-Huang-Says-AI-Will-Not-Replace-Software-or-Jobs-Source-bloomberg.com-.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Wall Street Journal profile examines Nvidia Chief Executive Jensen Huang, detailing his leadership style and career trajectory through decades of technological change. Friends and associates describe him as exceptionally resilient, possessing an unrelenting ability to capitalize on adverse situations.</p><p>The piece explores Huang's background, including his early days in competitive table tennis, and how these experiences informed his management of Nvidia. Longtime acquaintances emphasize his pragmatic adaptability and strategic persistence as central to his success in the technology sector.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28614"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.deepnewz.com%2Fimages%2Freliance-retail-relaunches-shein-india-on-february-1-2025-prices-starting-rs-199-953a5d6b%2F654afa60dec315ad10fec8755cda78040b4dd9fd27e4675f498d2fdca3fd6d1f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sensor Tower data indicates Shein's app averaged approximately six million monthly active users in India in October, remaining flat since January and lagging significantly behind market leader Myntra's one hundred million. The slow start follows Shein's return to the Indian market through a partnership with billionaire Mukesh Ambani's Reliance Retail, which manages local operations following a 2020 government ban.</p><p>The sluggish traction highlights the difficulties Reliance faces in scaling fast-fashion e-commerce amid intense competition from established players like Amazon and Flipkart. Under the partnership arrangement, Shein relinquished data and ownership control to comply with Indian regulatory requirements for its market re-entry.</p>
 <p>Nov 26 · <a href="https://www.bloomberg.com/news/articles/2026-11-26/shein-s-slow-india-start-lays-bare-limits-of-billionaire-ambani-s-retail-might">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>The New York Times Warns Photographers Against Using Photoshop 2027 Over AI Metadata</h2>
-<a name="story-28647"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.rteetech.com%2Fwp-content%2Fuploads%2F2026%2F03%2FHow-to-Use-AI-in-Photoshop-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The New York Times has instructed freelance photographers working on assignment to avoid the latest version of Adobe Photoshop. The restriction stems from concern that the software's new artificial intelligence features could embed metadata identifying submitted photographs as AI-generated.</p><p>The policy is designed to protect the newsroom's strict editorial standards regarding digital manipulation and preserve reader trust. Adobe recently introduced automated C2PA metadata tracking across its creative apps to flag AI-assisted edits, which conflicts with the Times' policy of limiting photo adjustments strictly to basic color correction.</p>
-<p>Nov 26 · <a href="https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features">theverge.com</a> | <a href="https://news.ycombinator.com/item?id=50647673">hacker news</a></p>
 <br clear="all" />
 
 ---
