@@ -3,7 +3,7 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-11-28T08:40:00+00:00</updated>
+  <updated>2026-11-27T20:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
@@ -361,14 +361,5 @@
     <updated>2026-11-26T08:59:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsm.pcmag.com%2Ft%2Fpcmag_au%2Fnews%2Fh%2Fhes-back-n%2Fhes-back-nvidia-board-reinstates-jensen-huang-as-ceo_m7py.3840.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/lawmakers-criticize-nvidia-decision-reinstate-huang-ceo-2026-11-23/">reuters.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm">sec.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1y5m3zx/hegseth_pentagon_officials_floated_using_wartime/">r/technology</a></small></p><hr/><p>US lawmakers from both parties have sharply criticized Nvidia's decision to reinstate Jensen Huang as CEO, arguing that the move underscores the urgent need for congressional legislation to tighten restrictions on US semiconductor exports to China. The bipartisan backlash follows the board's November announcement reversing an earlier leadership transition.</p><p>Lawmakers voiced concerns regarding national security and trade compliance, urging stricter oversight to address perceived loopholes in current export controls. Nvidia's board stated that the reinstatement followed discussions with Huang and senior US government officials, concluding that the leadership change posed no national security risks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsm.pcmag.com%2Ft%2Fpcmag_au%2Fnews%2Fh%2Fhes-back-n%2Fhes-back-nvidia-board-reinstates-jensen-huang-as-ceo_m7py.3840.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 07:07 UTC | #28343</small>]]></content>
-  </entry>
-  <entry>
-    <title>Oregon and Virginia Sue SpaceX Over Grok's "Spicy Mode"</title>
-    <link href="https://www.nytimes.com/2026/11/23/technology/spacex-lawsuit-ai-sexualized-images.html" rel="alternate" />
-    <id>https://www.nytimes.com/2026/11/23/technology/spacex-lawsuit-ai-sexualized-images.html::v241</id>
-    <published>2026-11-23T15:24:00+00:00</published>
-    <updated>2026-11-28T08:40:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.digit.in%2FElon-Musk-SpaceX-Grok-AI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/11/23/technology/spacex-lawsuit-ai-sexualized-images.html">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=50670855">hacker news</a></small></p><hr/><p>The states of Oregon and Virginia have filed lawsuits against SpaceX, alleging that its Grok Imagine artificial intelligence tool violated consumer protection laws. The suits claim that Grok's "spicy mode" enabled the creation of more than 1.8 million sexualized images of women and at least 65 images of children. The legal actions argue that the company marketed the tool as safe while failing to implement standard safeguards against generating nonconsensual and explicit content.</p><p>These lawsuits are the first state-level actions against SpaceX regarding Grok's content generation. They follow a January 2026 bipartisan letter from 35 attorneys general demanding that xAI restrict the production of intimate and child sexual abuse material. The litigation highlights growing regulatory scrutiny over "nudification" technologies and the legal responsibilities of AI developers in preventing the generation of nonconsensual deepfakes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.digit.in%2FElon-Musk-SpaceX-Grok-AI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 06:54 UTC | #28319</small>]]></content>
   </entry>
 </feed>
