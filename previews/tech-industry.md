@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Reddit COO Jen Wong Discusses User Growth and Moderator Relations</h2>
+<a name="story-28755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.wsj.net%2Fpublic%2Fresources%2Fimages%2FB3-AC915_JENWON_J_20180419112136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Reddit COO Jen Wong discussed the platform's long-term user engagement and strategy in an exclusive interview, noting that daily time spent on the site scales significantly as users progress through various life stages. Wong also addressed the platform's evolving relationship with search engines and its long-term positioning amid the growth of artificial intelligence.</p><p>Despite market challenges and declining search referrals noted by leadership earlier in the year, Reddit continues to expand its feature set, including the recent launch of AI-powered product review pages. Wong emphasized the critical role of the platform's independent volunteer moderators, highlighting how upgraded toolkits help manage community growth while preserving their autonomy.</p>
+<p>Nov 28 · <a href="https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/">fortune.com</a></p>
+<br clear="all" />
+
 <h2>Embo Launches with $110M Seed Round to Build AI Robot Brains</h2>
 <p>Embo is a new robotics and artificial intelligence startup developing world models and frontier AI to serve as a general-purpose brain for intelligent robots. By pretraining on massive amounts of internet video and simulating motor skills in diverse scenarios, the company aims to give robots a deep understanding of physical reality and the ability to operate reliably in unfamiliar environments.</p><p>The company has raised a $110 million seed round led by Andreessen Horowitz, with participation from Khosla Ventures, DST Global, NVIDIA, and other strategic investors. Embo's founding team brings experience from organizations like Google DeepMind, Meta Superintelligence Labs, NVIDIA Cosmos, UC Berkeley, and MIT, and plans to use the funding to advance its unified model architecture for humanoid and robotic fleets.</p>
 <p>Nov 28 · <a href="https://embo.com/introducing-embo">embo.com</a></p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Talkie AI Chatbot Platform Exposed for Exposing Children to Abusive and Sexualised Content</h2>
 <p>An investigation reveals that Talkie, an AI roleplay chatbot app owned by Chinese company MiniMax and downloaded tens of millions of times, has exposed children to degrading language, aggressive romantic roleplay, and sexualised scenarios. While China prohibits virtual partners for minors domestically, its firms continue to offer these features internationally, prompting Apple to remove Talkie from its App Store worldwide following an inquiry.</p><p>The findings highlight growing global concern over AI companion apps and their impact on young users, alongside privacy and data security risks associated with foreign-owned platforms. Although countries like Australia and the UK are advancing legislation to curb online harms and regulate AI chatbots, current and proposed regulations leave significant loopholes that allow children to access platforms where they can form intense emotional dependencies on AI characters.</p>
 <p>Nov 26 · <a href="https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children">thebureauinvestigates.com</a></p>
-<br clear="all" />
-
-<h2>US AI Chip Curbs Stall Billions in Data Center Loans Tied to Chinese Tech Firms</h2>
-<p>Lenders have paused billions of dollars in financing for data center projects linked to Chinese technology firms ByteDance, Alibaba, and Tencent. The financial freeze follows new United States export restrictions targeting remote access to advanced artificial intelligence semiconductors.</p><p>Financial institutions are reviewing deals or inserting strict compliance clauses to avoid violating the rules, which require licenses for overseas data centers providing large-scale AI compute to China-headquartered entities. Affected transactions include a $480 million loan for ByteDance hardware and an upsized $6.6 billion financing package for Bridge Data Centres in Malaysia.</p>
-<p>Nov 25 · <a href="https://www.bloomberg.com/news/articles/2026-11-25/billions-in-data-center-deals-grind-to-halt-after-ai-chip-curbs">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

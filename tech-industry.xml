@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-11-28T09:29:00+00:00</updated>
+  <updated>2026-11-28T09:30:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Reddit COO Jen Wong Discusses User Growth and Moderator Relations</title>
+    <link href="https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/" rel="alternate" />
+    <id>https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/::v241</id>
+    <published>2026-11-28T09:30:00+00:00</published>
+    <updated>2026-11-28T09:30:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fs.wsj.net%2Fpublic%2Fresources%2Fimages%2FB3-AC915_JENWON_J_20180419112136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/">fortune.com</a></small></p><hr/><p>Reddit COO Jen Wong discussed the platform's long-term user engagement and strategy in an exclusive interview, noting that daily time spent on the site scales significantly as users progress through various life stages. Wong also addressed the platform's evolving relationship with search engines and its long-term positioning amid the growth of artificial intelligence.</p><p>Despite market challenges and declining search referrals noted by leadership earlier in the year, Reddit continues to expand its feature set, including the recent launch of AI-powered product review pages. Wong emphasized the critical role of the platform's independent volunteer moderators, highlighting how upgraded toolkits help manage community growth while preserving their autonomy.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.wsj.net%2Fpublic%2Fresources%2Fimages%2FB3-AC915_JENWON_J_20180419112136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 16:27 UTC | #28755</small>]]></content>
+  </entry>
   <entry>
     <title>Embo Launches with $110M Seed Round to Build AI Robot Brains</title>
     <link href="https://embo.com/introducing-embo" rel="alternate" />
