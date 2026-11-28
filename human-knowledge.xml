@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-11-27T20:11:00+00:00</updated>
+  <updated>2026-11-28T13:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Study Identifies Denisovan and Potential New Human Lineage from Teeth in Southern China</title>
+    <link href="https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/" rel="alternate" />
+    <id>https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/::v241</id>
+    <published>2026-11-28T13:01:00+00:00</published>
+    <updated>2026-11-28T13:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F11%2Fdata-src-image-42732c0f-cebd-445a-b3bc-ddc43e354c84-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/">404media.co</a> | <a href="https://www.nature.com/articles/s41586-026-11341-6">nature.com</a></small></p><hr/><p>Researchers analyzing hominin teeth recovered from two cave sites in southern China's Guangxi region have identified evidence of both Denisovans and a potentially unknown archaic human lineage. Dating to approximately 100,000 years ago, the teeth from the Longchuandong cave display Denisovan affinities, while those from the Chuanshandong cave do not match any known hominin species.</p><p>The findings suggest that subtropical southern China may have hosted multiple archaic Homo populations during the Middle and Late Pleistocene. Because warm, humid climates are typically unfavorable for fossil preservation, these discoveries help clarify the geographic distribution of Denisovans and point to a previously unrecognized diversity among ancient human relatives in mainland East Asia.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F11%2Fdata-src-image-42732c0f-cebd-445a-b3bc-ddc43e354c84-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 18:10 UTC | #28768</small>]]></content>
+  </entry>
   <entry>
     <title>Michael Nielsen Takes Down "Neural Networks and Deep Learning" Book Over AI Risk Concerns</title>
     <link href="https://neuralnetworksanddeeplearning.com/" rel="alternate" />
