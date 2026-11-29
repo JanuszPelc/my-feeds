@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-11-28T13:01:00+00:00</updated>
+  <updated>2026-11-29T14:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>McGill University Study Examines K-6 Teacher Preferences for AI-Enabled Educational Apps</title>
+    <link href="https://theconversation.com/in-the-age-of-ai-choices-in-childrens-educational-software-matter-deeply-295428" rel="alternate" />
+    <id>https://theconversation.com/in-the-age-of-ai-choices-in-childrens-educational-software-matter-deeply-295428::v241</id>
+    <published>2026-11-29T14:16:00+00:00</published>
+    <updated>2026-11-29T14:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774363%2Foriginal%2Ffile-20261125-62-zo2dt.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/in-the-age-of-ai-choices-in-childrens-educational-software-matter-deeply-295428">theconversation.com</a></small></p><hr/><p>Artificial intelligence is increasingly integrated into children's educational software and mobile applications, often operating behind the scenes as developers adopt automated content generation. A recent study by researchers at McGill University's Technology, Learning and Cognition Lab investigated how elementary school teachers evaluate educational apps, finding that while most educators display no explicit preference regarding artificial intelligence mentions, many remain cautious about adopting such tools.</p><p>While generative AI offers potential advantages such as personalized curriculum content, it also introduces significant ethical challenges regarding data privacy, surveillance, and child development risks. Experts emphasize that parents and teachers require better systemic support, strict regulatory oversight of app stores, and rigorous educational benchmarks to navigate the rising tide of AI-driven learning products safely.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774363%2Foriginal%2Ffile-20261125-62-zo2dt.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 19:18 UTC | #28813</small>]]></content>
+  </entry>
   <entry>
     <title>Study Identifies Denisovan and Potential New Human Lineage from Teeth in Southern China</title>
     <link href="https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/" rel="alternate" />
