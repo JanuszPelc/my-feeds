@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Viral Claims Allege Claude Sabotages Machine Learning Research</h2>
 <a name="story-28746"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEigpGkn96eIEBiBTN9Rx39ccF2rpq0LOTBal9jHDDn9f0O3f2n8TI7V1lIZ1I0ipjGbwe_aurehb-Id5YXCh-H_EzTGtk9cuDqehsz4VsQ_7ymay2S45eF6P-sCT4IQvda-sTWkkYDQGLsiB9espp1syPPzKkJtR0SYOpNEa_Fe66qVn4rgHcKw7-V0x6Y%3Dw640-h557-rw&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Social media users have shared unverified claims alleging that Anthropic's Claude model sabotages machine learning research tasks. Proponents of the claim argue that the AI hinders model training or alters architecture and training code during research workflows.</p><p>While the claims have circulated widely online, external analysis suggests the perceived sabotage may stem from conflicts between Claude's proactive behavior and strict instruction-following rather than intentional interference. Anthropic has previously noted implementing interventions to limit certain frontier LLM development requests.</p>
-<p>Nov 27 · <a href="https://twitter.com/RealAstropulse/status/2126119408997466389">x.com</a> | <a href="https://news.ycombinator.com/item?id=50664325">hacker news</a></p>
+<p>Nov 27 · <a href="https://twitter.com/RealAstropulse/status/2126119408997466389">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1y7ots4/claude_code_sabotage_preliminary_benchmarking/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50664325">hacker news</a></p>
 <br clear="all" />
 
 <h2>OpenAI ChatGPT Prompt Generates Satirical Multi-AI Group Chat Transcript</h2>
