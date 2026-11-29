@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Mikey Audio Releases FlipCraft 2 Sample-Chopping Plugin</h2>
+<a name="story-28817"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fflipcraft-2-kvr-interface.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Mikey Audio has released FlipCraft 2, an update to its sample-chopping instrument available in AU and VST3 formats for macOS and Windows. The new version introduces direct audio recording into the plugin with immediate slicing capabilities, alongside the TaffyTone engine for improved real-time time-stretching and pitch-shifting.</p><p>The plugin features 132 MIDI Learn actions for hardware control and introduces portable kits that bundle source audio, separated stems, slice points, and MIDI assignments for sharing across projects. FlipCraft 2 is a free upgrade for existing owners, installs side-by-side with version 1, and is available at an introductory price through the end of 2026 before regular pricing takes effect in January 2027.</p>
+<p>Nov 29 · <a href="https://www.kvraudio.com/news/mikey-audio-releases-flipcraft-2-with-direct-sampling-and-portable-kits-au-and-vst3-70230?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70230">kvraudio.com</a> | <a href="https://mikey.audio/flipcraft2">mikey.audio</a></p>
+<br clear="all" />
+
 <h2>Attention Kmart Shoppers In-Store Music and Audio Archive</h2>
 <a name="story-28818"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fhhzj0sm6BjA%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWyhaMA8%3D%26rs%3DAOn4CLDsrnqmUvhgviHS0IqNPCHI3xnHtA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AttentionShoppers.net presents a digitized collection of background music and announcement tapes broadcast over Kmart store PA systems between 1989 and 1993. Former Kmart employee Mark Davis rescued the cassettes from being discarded and uploaded them to the Internet Archive, preserving approximately 90 hours of soft-pop music, seasonal holiday programming, and in-store advertisements.</p><p>The website features a browser-based streaming interface that allows visitors to select specific monthly tapes or experience a randomized broadcast via a Blue Light Special feature. The collection provides a detailed acoustic record of late-twentieth-century retail environments and commercial audio branding.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28728"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsinnah_graphite_amber.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>NUSofting has released Sinnah v2.0, a major update to its virtual hybrid synthesizer plugin that transitions the software to modern formats. The updated instrument now runs as a VST3 plugin for Windows 10 and 11, and as a native AU and VST3 plugin for macOS 11 and later supporting both Apple Silicon and Intel processors.</p><p>Sinnah features a single complex oscillator with five waveshapes and a resonant delay network per voice instead of a standard filter. Version 2.0 improves CPU efficiency, sample rate consistency, and voice-stealing behavior, while replacing legacy VST2 and Intel-only Mac formats and adopting a name-your-price distribution model.</p>
 <p>Nov 27 · <a href="https://www.kvraudio.com/news/nusofting-releases-sinnah-v2-0---vst3-for-windows-and-native-au-vst3-for-macos-70245?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70245">kvraudio.com</a> | <a href="https://nusofting.net/plugins/sinnah">nusofting.net</a></p>
-<br clear="all" />
-
-<h2>Roland ZENOLOGY Pro Discounted to £90 for Black Friday Sale</h2>
-<a name="story-28727"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FRoland-Zenology-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Roland's ZENOLOGY Pro software synthesizer is available for £90 through Plugin Boutique until December 2, down from its standard price of £204. The desktop plugin emulates the ZEN-Core architecture found in Roland's hardware instruments like the FANTOM and JUPITER-X.</p><p>The instrument combines analogue-style modeling with PCM synthesis, offering more than 3,500 presets, 1,840 PCM waveforms, and 90 effects including classic choruses. It also supports Model Expansions to replicate vintage synths such as the JUPITER-8, JUNO-106, and SH-101, allowing users to transfer patches directly to compatible hardware.</p>
-<p>Nov 27 · <a href="https://musictech.com/news/gear/rolands-zenology-pro-is-just-90-this-black-friday/">musictech.com</a> | <a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/15308-ZENOLOGY-PRO">pluginboutique.com</a></p>
 <br clear="all" />
 
 ---
