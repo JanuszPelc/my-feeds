@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-28T20:53:00+00:00</updated>
+  <updated>2026-11-28T21:23:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Gmail Third-Party 'Send As' Discontinuation Impacts Cloudflare Email Routing Users</title>
+    <link href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing" rel="alternate" />
+    <id>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing::v241</id>
+    <published>2026-11-28T21:23:00+00:00</published>
+    <updated>2026-11-28T21:23:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.mailmeteorusercontent.com%2Fblog%2Fhow-to-change-default-gmail-account%2Fgmail-profile-picture.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">emailfa.st</a> | <a href="https://news.ycombinator.com/item?id=50681509">hacker news</a></small></p><hr/><p>Google plans to remove the 'Send as' feature for third-party accounts, Gmailify, and POP mail fetching in January 2027. This change will prevent users from replying from custom domain addresses forwarded to Gmail via Cloudflare Email Routing, forcing outgoing replies to default to an @gmail.com address unless alternative configurations are adopted.</p><p>To maintain custom-domain addresses for outgoing mail, affected individuals can utilize Cloudflare’s authenticated SMTP server with a desktop mail client, migrate their domain to a dedicated mailbox provider, transition to Google Workspace, or employ a custom inbox solution hosted within Cloudflare. Each workaround involves distinct trade-offs regarding cost, mobile app support, and setup complexity.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.mailmeteorusercontent.com%2Fblog%2Fhow-to-change-default-gmail-account%2Fgmail-profile-picture.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 07:55 UTC | #28807</small>]]></content>
+  </entry>
   <entry>
     <title>Mastodon App Stack Configured With ARM Memory Tagging Extension Exploit Mitigation</title>
     <link href="https://yawn.net/blog/mte-for-mastodon/" rel="alternate" />
