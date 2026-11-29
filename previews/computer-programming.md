@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>BugStage Git Web Server and Discussion Board Introduced for Single Maintainers</h2>
+<p>BugStage is a Git web server and discussion platform built on PocketBase, tailored for single maintainers managing open-source projects. Eschewing traditional pull requests, the platform utilizes a discussion-first model where users contribute bug fixes and improvements through direct inline code or uploaded git patch files.</p><p>The system currently lacks out-of-the-box CI/CD support and Git hooks, though custom workflows can be implemented using PocketBase server-side hooks. Because it relies on the pure-Go go-git library and restricts full management access to a single maintainer role, the software is optimized for individual project owners rather than large repositories or multi-user teams.</p>
+<p>Nov 29 · <a href="https://bugstage.dev">bugstage.dev</a> | <a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions">lobsters</a></p>
+<br clear="all" />
+
 <h2>Eliot Hertenstein Releases Tiny SFO Live Airport Model</h2>
 <a name="story-28805"><img src="https://wsrv.nl/?url=https%3A%2F%2Feliothertenstein.com%2F_next%2Fimage%3Furl%3D%2F_next%2Fstatic%2Fmedia%2Frailmap.471b4f55.png%26w%3D3840%26q%3D75%26dpl%3Ddpl_AFMWkTn2LaJUtajfWAWkQzU5R1BQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tiny SFO is an interactive live model of San Francisco International Airport developed by Eliot Hertenstein that features real-time aircraft, trains, and air traffic control feeds. The simulation integrates various live data sources, including adsb.fi, flysfo.com, and regional transit feeds for BART and Caltrain.</p><p>Users can explore the detailed miniature layout to monitor flight information, airport conditions, and hidden easter eggs scattered throughout the model. The project provides a comprehensive, scaled-down visualization of regional transit and aviation activity centered around the airport.</p>
@@ -88,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28740"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1024%2F1%2A4_Iq_uCKo6bRdg8vxzMi-A.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following the recent stabilization of the core allocator API in Rust 1.100.0, developers can leverage custom allocators to tailor memory management for specific application performance patterns. Practical examples include bump allocators for rapid batch deallocation in burst workloads, accounted allocators for tracking memory usage and triggering thresholds, and specialized placement strategies like stack-first storage or block-aligned allocation for direct file I/O.</p><p>These patterns demonstrate how localized allocation control can reduce system allocator overhead, improve cache efficiency, and avoid issues like page cache overhead in Linux systems. By implementing custom allocator strategies directly through standard traits, developers gain fine-grained control over where and when memory lives without relying solely on third-party data types.</p>
 <p>Nov 27 · <a href="https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/">cetra3.github.io</a> | <a href="https://lobste.rs/s/u746hs/state_allocators_2026_finally">lobsters</a></p>
-<br clear="all" />
-
-<h2>Well-Typed Publishes Haskell Exception Best Practices Guide</h2>
-<p>Well-Typed has published a comprehensive guide detailing best practices for exception handling in Haskell, focusing on three core goals: preventing resource leaks, ensuring program progress, and ensuring failures reach appropriate handlers. The blog post examines foundational concepts such as synchronous versus asynchronous exceptions, safe resource management with the bracket combinator, and the risks associated with catching blanket SomeException types.</p><p>The guide also addresses advanced topics, including avoiding unbounded handler nesting, distinguishing between synchronous and asynchronous exceptions via internal wrappers like SomeAsyncException, and designing cancellable operations. It marks the first installment in a multi-part series on Haskell exceptions by the consultancy.</p>
-<p>Nov 27 · <a href="https://www.well-typed.com/blog/2026/11/exception-best-practices/">well-typed.com</a> | <a href="https://lobste.rs/s/tgihkm/exception_best_practices">lobsters</a></p>
 <br clear="all" />
 
 ---

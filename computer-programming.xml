@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-29T02:16:00+00:00</updated>
+  <updated>2026-11-29T03:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>BugStage Git Web Server and Discussion Board Introduced for Single Maintainers</title>
+    <link href="https://bugstage.dev" rel="alternate" />
+    <id>https://bugstage.dev::v241</id>
+    <published>2026-11-29T03:01:00+00:00</published>
+    <updated>2026-11-29T03:01:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bugstage.dev">bugstage.dev</a> | <a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions">lobsters</a></small></p><hr/><p>BugStage is a Git web server and discussion platform built on PocketBase, tailored for single maintainers managing open-source projects. Eschewing traditional pull requests, the platform utilizes a discussion-first model where users contribute bug fixes and improvements through direct inline code or uploaded git patch files.</p><p>The system currently lacks out-of-the-box CI/CD support and Git hooks, though custom workflows can be implemented using PocketBase server-side hooks. Because it relies on the pure-Go go-git library and restricts full management access to a single maintainer role, the software is optimized for individual project owners rather than large repositories or multi-user teams.</p><hr/><small>29 Nov 2026, 10:15 UTC | #28808</small>]]></content>
+  </entry>
   <entry>
     <title>Eliot Hertenstein Releases Tiny SFO Live Airport Model</title>
     <link href="https://tinysfo.com/" rel="alternate" />
