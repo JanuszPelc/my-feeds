@@ -3,9 +3,26 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-28T15:11:00+00:00</updated>
+  <updated>2026-11-29T02:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Jack Kelly Implements Classic Shift Ciphers in Haskell Using Lens and Finite-Typelits</title>
+    <link href="https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html" rel="alternate" />
+    <id>https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html::v241</id>
+    <published>2026-11-28T20:50:00+00:00</published>
+    <updated>2026-11-28T20:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fcryptography-240604174641-9f21da6d%2F75%2FCryptography-and-its-types-and-Number-Theory-pptx-29-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html">jackkelly.name</a> | <a href="https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite">lobsters</a></small></p><hr/><p>Jack Kelly details a Haskell implementation of classic cryptographic shift ciphers, including Caesar and Vigenère variants, built to solve a capture-the-flag treasure hunt. The code leverages the finite-typelits library to represent letters as modular values within a type-level natural range.</p><p>To manipulate the text cleanly, the implementation employs combinators from the lens package, such as each traversals and partsOf lenses, allowing for concise functional transformations. Kelly also demonstrates how a custom index-based cipher can be factored into a standard Vigenère cipher using least common multiples.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fcryptography-240604174641-9f21da6d%2F75%2FCryptography-and-its-types-and-Number-Theory-pptx-29-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 02:16 UTC | #28792</small>]]></content>
+  </entry>
+  <entry>
+    <title>Nex Implements Rotating Matrix Profile Biographies</title>
+    <link href="https://nexy.blog/2026/11/13/which-bio/" rel="alternate" />
+    <id>https://nexy.blog/2026/11/13/which-bio/::v241</id>
+    <published>2026-11-28T20:49:00+00:00</published>
+    <updated>2026-11-28T20:49:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://nexy.blog/2026/11/13/which-bio/">nexy.blog</a> | <a href="https://lobste.rs/s/lxwds4/rotating_bios_matrix">lobsters</a></small></p><hr/><p>Nex details how they built a system to dynamically rotate over twenty-five different biographies on their Matrix chat profile using custom homeserver modifications. Because Matrix profile biographies are natively static, Nex initially implemented a hardcoded list in their server code before transitioning to sourcing entries from profile key-value stores and eventually account data to bypass size limitations.</p><p>The current implementation selects a random biography template upon each profile request and appends webring navigation links, website references, and entry counters using HTML formatting. Since Matrix servers may cache profile responses, the setup relies on un-cached federated queries to display a fresh biography whenever a user refreshes the profile.</p><hr/><small>29 Nov 2026, 02:15 UTC | #28791</small>]]></content>
+  </entry>
   <entry>
     <title>Immediate Intent Versus Optimistic Updates in User Interface Design</title>
     <link href="https://romshark.github.io/ux-immediate-intent/" rel="alternate" />
@@ -56,9 +73,9 @@
     <link href="https://pub.roddie.digital/3n3aavxi6hc2g" rel="alternate" />
     <id>https://pub.roddie.digital/3n3aavxi6hc2g::v241</id>
     <published>2026-11-27T18:32:00+00:00</published>
-    <updated>2026-11-27T18:32:00+00:00</updated>
+    <updated>2026-11-29T02:16:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.businessworld.in%2Fdsew%2B%281%29_20251225102732_original_image_34.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://pub.roddie.digital/3n3aavxi6hc2g">pub.roddie.digital</a> | <a href="https://newgtldprogram-acf.icann.org/comments">newgtldprogram-acf.icann.org</a> | <a href="https://lobste.rs/s/d0phlt/objections_php_application_being">lobsters</a></small></p><hr/><p>Public comments published on ICANN’s Application Comment Forum show growing opposition to Automattic’s bid to register .php as a generic top-level domain. Developers, security professionals, and community figures have submitted formal objections arguing against granting a single private company control over an established open-source language ecosystem.</p><p>Objectors warn that turning a ubiquitous file extension into a top-level domain introduces severe technical parsing conflicts and heightened phishing and impersonation risks. Critics also note that Automattic lacks governing authority over PHP—which is managed collectively through the PHP project and The PHP Foundation—raising concerns about inappropriate trademark appropriation and market confusion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.businessworld.in%2Fdsew%2B%281%29_20251225102732_original_image_34.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 01:47 UTC | #28747</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://pub.roddie.digital/3n3aavxi6hc2g">pub.roddie.digital</a> | <a href="https://newgtldprogram-acf.icann.org/comments">newgtldprogram-acf.icann.org</a> | <a href="https://lobste.rs/s/d0phlt/objections_php_application_being">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50678845">hacker news</a></small></p><hr/><p>Public comments published on ICANN’s Application Comment Forum show growing opposition to Automattic’s bid to register .php as a generic top-level domain. Developers, security professionals, and community figures have submitted formal objections arguing against granting a single private company control over an established open-source language ecosystem.</p><p>Objectors warn that turning a ubiquitous file extension into a top-level domain introduces severe technical parsing conflicts and heightened phishing and impersonation risks. Critics also note that Automattic lacks governing authority over PHP—which is managed collectively through the PHP project and The PHP Foundation—raising concerns about inappropriate trademark appropriation and market confusion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.businessworld.in%2Fdsew%2B%281%29_20251225102732_original_image_34.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 01:47 UTC | #28747</small>]]></content>
   </entry>
   <entry>
     <title>System76 Releases Pop!_OS 26.04 LTS</title>
