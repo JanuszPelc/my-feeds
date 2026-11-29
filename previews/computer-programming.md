@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Critique of Tufte CSS Sidenotes and Semantic Web Issues</h2>
+<a name="story-28839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.drupal.org%2Ffiles%2Fproject-images%2Fsidenotes_desktop_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An analysis of Tufte CSS examines how its use of inline elements and checkbox hacks for margin notes breaks HTML semantics. This approach leads to complications with browser reader modes, screen readers, text-mode browsers, and intuitive text selection.</p><p>The author argues that collapsing sidenotes into interactive buttons contradicts Tufte's original design philosophy against visual distractions. As an alternative, placing footnote-based notes directly within the text flow provides a more robust and semantically correct implementation.</p>
+<p>Nov 29 · <a href="https://kyo.iroiro.party/en/posts/why-not-tufte-css/">kyo.iroiro.party</a> | <a href="https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css">lobsters</a></p>
+<br clear="all" />
+
 <h2>Fireborn Essay Examines Developer Burnout and User Relations</h2>
 <p>An essay by developer Fireborn argues that imposter syndrome, burnout, and user resentment are interconnected issues affecting both creators and consumers in the software industry. The cycle often begins when developers struggle to release imperfect work and experience exhaustion from managing endless issue queues.</p><p>The essay advises developers to ship imperfect software and establish firm personal boundaries, while encouraging users to direct complaints at institutional systems rather than individuals. It also provides practical guidance on writing clear, actionable bug reports without resorting to entitled demands.</p>
 <p>Nov 29 · <a href="https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/">fireborn.mataroa.blog</a> | <a href="https://lobste.rs/s/xth3j8/everyone_here_is_person">lobsters</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Nex Implements Rotating Matrix Profile Biographies</h2>
 <p>Nex details how they built a system to dynamically rotate over twenty-five different biographies on their Matrix chat profile using custom homeserver modifications. Because Matrix profile biographies are natively static, Nex initially implemented a hardcoded list in their server code before transitioning to sourcing entries from profile key-value stores and eventually account data to bypass size limitations.</p><p>The current implementation selects a random biography template upon each profile request and appends webring navigation links, website references, and entry counters using HTML formatting. Since Matrix servers may cache profile responses, the setup relies on un-cached federated queries to display a fresh biography whenever a user refreshes the profile.</p>
 <p>Nov 28 · <a href="https://nexy.blog/2026/11/13/which-bio/">nexy.blog</a> | <a href="https://lobste.rs/s/lxwds4/rotating_bios_matrix">lobsters</a></p>
-<br clear="all" />
-
-<h2>Immediate Intent Versus Optimistic Updates in User Interface Design</h2>
-<a name="story-28784"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datocms-assets.com%2F22695%2F1774528592-trust-as-part-of-ux-perception.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The article contrasts optimistic updates, where user interfaces assume operations will succeed before server confirmation, with immediate intent, which transparently communicates real-time system status. It argues that false positives from optimistic updates can lead to severe real-world consequences, user distrust, and anxiety, citing examples from medical devices and clinical ordering systems.</p><p>To build reliable systems without sacrificing responsiveness, the essay recommends optimizing backend infrastructure to reduce latency, designing robust queueing strategies, and implementing proper API patterns like idempotency keys and conditional requests. It emphasizes that applications should prioritize honesty and transparency over illusory speed to maintain user trust.</p>
-<p>Nov 28 · <a href="https://romshark.github.io/ux-immediate-intent/">romshark.github.io</a> | <a href="https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50671245">hacker news</a></p>
 <br clear="all" />
 
 ---
