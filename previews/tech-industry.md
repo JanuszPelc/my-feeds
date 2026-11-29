@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>US Law Firms Delay Private Equity Sales Amid AI Billing Uncertainty</h2>
+<p>US law firms considering sales to private equity have delayed their decisions as investors seek assurances that these practices will adapt to artificial intelligence with new billing methods. Investors are questioning whether traditional hourly billing models and annual rate increases will remain viable as AI adoption reshapes legal work.</p><p>The hesitation highlights growing tension between private equity backers and legal institutions over how automation will alter revenue generation and efficiency. Prospective buyers are increasingly demanding clear strategies for integrating technology and modifying billing structures before committing capital to acquisitions.</p>
+<p>Nov 29 · <a href="https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958">ft.com</a></p>
+<br clear="all" />
+
 <h2>US Aerospace and Defense Sector Faces Resource Constraints Amid AI Data Center Boom</h2>
 <a name="story-28773"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ai-infra-link.com%2Fcontent%2Fimages%2Fsize%2Fw960%2F2024%2F06%2Fimage-33.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The US aerospace and defense sector is facing severe production hurdles as it competes with the rapid buildout of AI data centers for critical resources. Leading defense contractors and manufacturers like Boeing are struggling to secure essential components such as memory chips, alongside skilled labor, land, electrical power, and factory infrastructure.</p><p>This resource squeeze coincides with a period of historically high order books and ballooning backlogs driven by a surge in commercial air travel and increased military spending. Industry leaders warn that the intense competition for industrial supplies and infrastructure from technology companies is further straining an already stressed defense industrial base.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28644"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engadget.com%2Fimg%2Fgallery%2Fx-is-adding-its-first-ever-parental-controls%2Fintro-1795684809.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>X has introduced its first-ever parental controls for users aged 13 to 17, enabling parents and guardians to manage teen accounts with features such as daily time limits, follower approval, and restricted direct messaging. Teen accounts automatically default to protected mode, which restricts sensitive media and blocks targeted advertising.</p><p>To link accounts, both the adult and the teen must agree, and adults can oversee up to five accounts at a time. While the tools let parents monitor usage time, filter specific words, and view which accounts their teen has messaged, they do not allow adults to read private messages, view search histories, or access the teen's account directly.</p>
 <p>Nov 26 · <a href="https://www.engadget.com/2329049/x-is-adding-its-first-ever-parental-controls/">engadget.com</a> | <a href="https://x.com/Safety/status/2125709760066670625">x.com</a></p>
-<br clear="all" />
-
-<h2>Elon Musk Doubles Pledge to Two SpaceX Shares for Every US Child</h2>
-<a name="story-28632"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F671024fa1ddf17faf1e64d01%2F3%3A2%2Fw_2560%2Cc_limit%2F101624-Trump-superdonors-elon-musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Elon Musk and SpaceX have announced plans to provide every child in the United States with two shares of SpaceX stock through Trump Accounts, doubling a previous commitment made in October. The combined donation is valued at approximately $18.4 billion.</p><p>Under the plan, one share will be issued directly by SpaceX and the second will come personally from Musk. The initiative builds on earlier stock-gifting proposals involving active Trump Accounts, though parents must take specific action for children to receive the shares.</p>
-<p>Nov 26 · <a href="https://www.bloomberg.com/news/articles/2026-11-26/musk-says-every-us-kid-to-get-two-spacex-shares-doubling-pledge">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
