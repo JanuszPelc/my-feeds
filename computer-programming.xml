@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Jolt Introduces Borrow-Checked Native Regions for Clojure</title>
+    <link href="https://yogthos.net/posts/2026-11-28-native-regions.html" rel="alternate" />
+    <id>https://yogthos.net/posts/2026-11-28-native-regions.html::v241</id>
+    <published>2026-11-28T20:58:00+00:00</published>
+    <updated>2026-11-28T20:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2F5WlgS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://yogthos.net/posts/2026-11-28-native-regions.html">yogthos.net</a> | <a href="https://lobste.rs/s/vx6ovd/native_regions_borrow_checked">lobsters</a></small></p><hr/><p>Jolt has introduced "native regions," a borrow-checked sublanguage embedded within Clojure that compiles numeric code directly to C. By leveraging a design inspired by Carp's ownership tracking and the MIR JIT compiler, native regions execute numerical computations without garbage collection overhead or slow foreign function interface marshaling while safely returning Jolt arrays.</p><p>The feature uses type hints to infer data types and supports customizable compilation options, such as argument specialization and garbage collection handling via the `^:hold-gc` hint. This mechanism allows developers to write performance-critical hot loops in a statically typed, memory-safe manner while maintaining the dynamic flexibility of Clojure for the rest of the application.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2F5WlgS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 04:31 UTC | #28797</small>]]></content>
+  </entry>
+  <entry>
     <title>Z. D. Smith Publishes Blog Series on Shorthand Systems and Abbreviation Engines</title>
     <link href="https://blog.zdsmith.com/series/shorthands.html" rel="alternate" />
     <id>https://blog.zdsmith.com/series/shorthands.html::v241</id>
