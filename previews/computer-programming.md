@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Anton Zhiyanov Releases Go Proposal Tracker</h2>
+<a name="story-28833"><img src="https://wsrv.nl/?url=https%3A%2F%2Fantonz.org%2Fgo-proposals%2Ftracker.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Anton Zhiyanov has released a Go proposal tracker designed to provide concise overviews of accepted and implemented language proposals. The tool aggregates data from Go proposal review meeting minutes and GitHub issue statuses, offering both a condensed title view and a full view with short descriptions.</p><p>The project addresses the friction of navigating long GitHub discussions and slow interfaces to understand upcoming language changes. Summaries are generated using an LLM and manually reviewed, and users can track updates via the dedicated website, an RSS feed, or a weekly email digest.</p>
+<p>Nov 29 · <a href="https://antonz.org/go-proposals/">antonz.org</a> | <a href="https://lobste.rs/s/rrfyeb/go_proposal_tracker">lobsters</a></p>
+<br clear="all" />
+
 <h2>Rakhim Davletkaliyev Releases Quantum Computing for Software Engineers Book</h2>
 <a name="story-28832"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbooks.brightlearn.ai%2FQuantum-Computing-Made-Simple-A-Beginners-Guide-to-acb4dd062-En%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Rakhim Davletkaliyev has released "Quantum Computing for Software Engineers," a book designed to help software developers understand the current realities of the quantum computing industry. The text addresses both the widespread skepticism surrounding the feasibility of quantum technology and the heavy industry investments made by major tech companies and startups alike.</p><p>Available on Leanpub and directly from the author, the publication aims to cut through industry hype to help engineers evaluate potential career opportunities in the field. It explores the landscape of algorithms, control electronics, calibration, and software development frameworks.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28774"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.madrigalgames.com%2Fimages%2Fblog%2F27_so_i_rewrote_my_game_in_c3%2Ftitle_image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Madrigal Games developer Sebastian has ported the codebase of the video game Traction Point from Zig to the C3 programming language. The rewrite was motivated primarily by slow build and linking times in Zig on Windows, whereas C3 reduced full build times from roughly 24 seconds down to approximately 3 seconds.</p><p>Because C3 shares a similar memory model and explicit syntax with Zig, the porting process allowed for a nearly mechanical translation of existing code. Additionally, the developer created SL3—a strict subset of C3 designed for hot-reloadable scripting—to handle rapid iteration in tools like the game's particle editor while maintaining native runtime performance.</p>
 <p>Nov 28 · <a href="https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/">madrigalgames.com</a> | <a href="https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3">lobsters</a></p>
-<br clear="all" />
-
-<h2>Mark Hopkins&#x27;s Analysis Argues x86 Opcodes Are Coded in Octal</h2>
-<a name="story-28764"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F306939815%2Foriginal%2F1b5c781df8%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Originally posted to Usenet in the 1990s by Mark Hopkins, this instructional essay argues that all 80x86 processor opcodes and instruction encodings are fundamentally structured in octal rather than hexadecimal or binary. The text details how bytes can be broken down into three octal digits ranging from 000 to 377, where each group corresponds to specific operation types inherited from earlier 8080, 8085, and Z80 architectures.</p><p>The document provides a comprehensive breakdown of 16-bit and 32-bit addressing modes, register assignments, segment registers, and arithmetic instructions across the 8086 through 80486 processor generations. By recognizing the underlying octal framework, the author demonstrates how programmers can more easily memorize and decode x86 machine language without relying strictly on complex reference tables.</p>
-<p>Nov 27 · <a href="https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da">gist.github.com</a> | <a href="https://lobste.rs/s/kikmfz/x86_is_octal_machine">lobsters</a></p>
 <br clear="all" />
 
 ---

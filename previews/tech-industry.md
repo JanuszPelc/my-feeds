@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Indian Vibe-Coding Startup Rocket to Shut Down</h2>
+<a name="story-28816"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2Frocket-shutdown-notice.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Indian AI startup Rocket, known for its vibe-coding platform, is shutting down operations on December 31. The decision follows the cancellation of a planned funding round after co-founder and CEO Vishal Virani suffered a severe medical emergency in late September.</p><p>Founded in 2021 and backed by Salesforce Ventures and Accel, the startup had limited financial runway remaining and chose to wind down rather than attempt to continue development without its CEO. An external agency has been appointed to oversee the liquidation, verify liabilities, and distribute remaining funds to employees and stakeholders.</p>
+<p>Nov 29 · <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>US Law Firms Delay Private Equity Sales Amid AI Billing Uncertainty</h2>
 <p>US law firms considering sales to private equity have delayed their decisions as investors seek assurances that these practices will adapt to artificial intelligence with new billing methods. Investors are questioning whether traditional hourly billing models and annual rate increases will remain viable as AI adoption reshapes legal work.</p><p>The hesitation highlights growing tension between private equity backers and legal institutions over how automation will alter revenue generation and efficiency. Prospective buyers are increasingly demanding clear strategies for integrating technology and modifying billing structures before committing capital to acquisitions.</p>
 <p>Nov 29 · <a href="https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958">ft.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28646"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.referencecap.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fscreenshot-2026-03-30-at-16.21.24.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Institutional investors, including pension funds and endowments, are selling their stakes in venture capital funds formed during the 2021 investment peak at steep discounts. These limited partners are unloading legacy assets at knockdown prices to generate immediate liquidity and free up capital.</p><p>The rush to sell older fund holdings is driven by a broader liquidity drought and a strategic shift toward backing newly emerging artificial intelligence funds. This trend highlights how the rapid rise of AI is redirecting institutional capital away from older technology portfolios toward next-generation start-ups.</p>
 <p>Nov 26 · <a href="https://www.ft.com/content/0278cbea-a0b6-4a30-80f2-f31ac6657f11">ft.com</a></p>
-<br clear="all" />
-
-<h2>X Introduces Parental Controls for Teen Accounts</h2>
-<a name="story-28644"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engadget.com%2Fimg%2Fgallery%2Fx-is-adding-its-first-ever-parental-controls%2Fintro-1795684809.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>X has introduced its first-ever parental controls for users aged 13 to 17, enabling parents and guardians to manage teen accounts with features such as daily time limits, follower approval, and restricted direct messaging. Teen accounts automatically default to protected mode, which restricts sensitive media and blocks targeted advertising.</p><p>To link accounts, both the adult and the teen must agree, and adults can oversee up to five accounts at a time. While the tools let parents monitor usage time, filter specific words, and view which accounts their teen has messaged, they do not allow adults to read private messages, view search histories, or access the teen's account directly.</p>
-<p>Nov 26 · <a href="https://www.engadget.com/2329049/x-is-adding-its-first-ever-parental-controls/">engadget.com</a> | <a href="https://x.com/Safety/status/2125709760066670625">x.com</a></p>
 <br clear="all" />
 
 ---
