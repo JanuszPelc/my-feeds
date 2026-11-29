@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-11-28T17:54:00+00:00</updated>
+  <updated>2026-11-29T05:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Samsung Electronics Prepares Humanoid Robot Prototype for CES Debut</title>
+    <link href="https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/" rel="alternate" />
+    <id>https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/::v241</id>
+    <published>2026-11-29T05:51:00+00:00</published>
+    <updated>2026-11-29T05:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.global.news.samsung.com%2Fpl%2Fwp-content%2Fuploads%2F2026%2F11%2F20122112%2FSamsung.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/">reuters.com</a></small></p><hr/><p>Samsung Electronics presented a prototype of its first humanoid robot to its board of directors, focusing on full-body control and hand manipulation capabilities. The company plans to publicly unveil the model at the Consumer Electronics Show in January.</p><p>The development reflects growing efforts among major technology firms to advance general-purpose robotics. Samsung's entry positions the company alongside industry competitors developing humanoid systems for commercial and industrial deployment.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.global.news.samsung.com%2Fpl%2Fwp-content%2Fuploads%2F2026%2F11%2F20122112%2FSamsung.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 15:54 UTC | #28800</small>]]></content>
+  </entry>
   <entry>
     <title>Donald Knuth Announces Moratorium on Book Error Reports</title>
     <link href="https://cs.stanford.edu/~knuth/moratorium.html" rel="alternate" />
@@ -176,14 +185,5 @@
     <updated>2026-11-23T19:51:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fkajabi-storefronts-production.kajabi-cdn.com%2Fkajabi-storefronts-production%2Ffile-uploads%2Fsites%2F125332%2Fimages%2Fd6debd7-dcc0-a2c-eaa6-cf011553eda_ae8ea7b4-7811-4f5d-ba41-cdf92dbd668b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning">gamedeveloper.com</a> | <a href="https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6">unrealengine.com</a></small></p><hr/><p>Epic Games has reversed its previous strategy and will completely remove Blueprints and the Actor Gameplay Framework from Unreal Engine 6 at launch rather than phasing them out over time. Instead, the engine will center around Verse and a Scene Graph architecture, with Epic citing rapid advancements in AI tooling to automate or assist project conversion from Unreal Engine 5.</p><p>The decision represents a major shift for developers heavily reliant on Blueprints, which are widely utilized across the industry for scripting and game logic. Industry figures have noted that the pivot toward an AI-driven, prompt-based paradigm complicates cross-disciplinary collaboration, prompting some studios to announce plans to remain on Unreal Engine 5.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fkajabi-storefronts-production.kajabi-cdn.com%2Fkajabi-storefronts-production%2Ffile-uploads%2Fsites%2F125332%2Fimages%2Fd6debd7-dcc0-a2c-eaa6-cf011553eda_ae8ea7b4-7811-4f5d-ba41-cdf92dbd668b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 07:22 UTC | #28362</small>]]></content>
-  </entry>
-  <entry>
-    <title>CyberLeek Releases Executable Files for Alleged GTA 6 Xbox Build</title>
-    <link href="https://www.pcmag.com/news/gta-6-leaker-releases-all-files-for-alleged-xbox-build-of-game" rel="alternate" />
-    <id>https://www.pcmag.com/news/gta-6-leaker-releases-all-files-for-alleged-xbox-build-of-game::v241</id>
-    <published>2026-11-23T18:11:00+00:00</published>
-    <updated>2026-11-23T18:11:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcQcSdknvThM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.pcmag.com/news/gta-6-leaker-releases-all-files-for-alleged-xbox-build-of-game">pcmag.com</a> | <a href="https://www.reddit.com/r/pcgaming/comments/1y3o7eg/gta_6_leaker_cyberleek_reportedly_releases_exe/">r/pcgaming</a></small></p><hr/><p>The hacking group CyberLeek has released an executable program file intended to complete a previously leaked Xbox build of Grand Theft Auto 6. The group claims the new file will enable the open-source modding community to begin recompiling the unreleased game to run on a PC.</p><p>Open-source modding projects, including Leonida, have begun examining the files and using AI tools to attempt reverse-engineering a Windows-compatible port. Meanwhile, Rockstar Games and Take-Two Interactive have not commented on the leaks, while an official PC version of the game is widely rumored for release next year.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcQcSdknvThM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 07:18 UTC | #28355</small>]]></content>
   </entry>
 </feed>

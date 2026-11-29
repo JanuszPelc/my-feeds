@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Samsung Electronics Prepares Humanoid Robot Prototype for CES Debut</h2>
+<a name="story-28800"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.global.news.samsung.com%2Fpl%2Fwp-content%2Fuploads%2F2026%2F11%2F20122112%2FSamsung.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Samsung Electronics presented a prototype of its first humanoid robot to its board of directors, focusing on full-body control and hand manipulation capabilities. The company plans to publicly unveil the model at the Consumer Electronics Show in January.</p><p>The development reflects growing efforts among major technology firms to advance general-purpose robotics. Samsung's entry positions the company alongside industry competitors developing humanoid systems for commercial and industrial deployment.</p>
+<p>Nov 29 · <a href="https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Donald Knuth Announces Moratorium on Book Error Reports</h2>
 <a name="story-28790"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftdp-project-updates.app.cloud.gov%2Fimg%2Ferror-reports%2Fclick-file-name-download.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Donald Knuth has announced a temporary moratorium on accepting new error reports for his books, effective November 25, 2026. He stated that the rise of large language models has enabled readers to submit errata much faster than he can verify them, with a vast majority of recent reports duplicating previously submitted issues.</p><p>Knuth intends to personally review and verify all submitted errors to maintain the accuracy of his publications, but the current volume exceeds his available time. Under the temporary policy, he will not look at reports submitted after the cutoff date until he publishes updated lists of known errors for the affected books.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28541"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F11%2FCleanShot-2026-11-25-at-12.33.44-AM%402x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Treasury Department Chief Information Officer Sam Corcos is developing "Legatum," an open-source turn-based strategy game inspired by Civilization VI, using AI coding agents such as Claude and OpenAI's Codex. Corcos is actively pushing updates to the project, including new music and faction-specific units, while the Financial Crimes Enforcement Network (FinCEN) manages a cybersecurity incident that has taken several bank compliance reporting systems offline.</p><p>Corcos, an AI advocate and former health startup founder, joined the administration as a DOGE hire. His development of Legatum has drawn scrutiny as the Treasury Department faces a series of high-profile hacks involving the Artex AI tool. The article also notes that Corcos was recently removed from Treasury AI policy work by Secretary Scott Bessent after holding unauthorized meetings with OpenAI and Anthropic.</p>
 <p>Nov 25 · <a href="https://www.404media.co/sam-corcos-legatum-treasury-cio-is-vibe-coding-a-civilization-clone-during-treasury-department-hack/">404media.co</a> | <a href="https://github.com/samcorcos/legatum">github.com</a> | <a href="https://news.ycombinator.com/item?id=50638647">hacker news</a></p>
-<br clear="all" />
-
-<h2>Social Media Claims Surface Regarding Grand Theft Auto VI Running on Personal Computers</h2>
-<a name="story-28525"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.iplsc.com%2F000NA5JZS0M4QFWA-C323-F4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Social media posts have emerged claiming that Grand Theft Auto VI is running on personal computers with near-complete shaders. The unverified assertions reflect ongoing community interest in unofficial or leaked software builds of the game.</p><p>Developer Rockstar Games has not officially announced a personal computer version for the title, which is slated for console platforms. Similar speculation frequently circulates within gaming communities following software data leaks and community testing discussions.</p>
-<p>Nov 25 · <a href="https://twitter.com/raul_bs3/status/2125213756238291075">x.com</a> | <a href="https://news.ycombinator.com/item?id=50627783">hacker news</a></p>
 <br clear="all" />
 
 ---
