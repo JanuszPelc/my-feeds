@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Q.ANT Develops Photonic Processors Using Light Waves for AI Models</h2>
+<a name="story-28771"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftelset.id%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Ftelset-media-stg.b-cdn.net%2F2026%2F11%2Fgenerated-image-1795770118123.webp%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>German hardware startup Q.ANT is developing photonic processors that use waves of light instead of electrons to run complex, non-linear calculations for artificial intelligence models. Designed to work alongside traditional GPUs rather than replace them, these coprocessors aim to drastically reduce the massive energy consumption and cooling requirements associated with modern AI data centers.</p><p>While standard GPUs excel at linear math, photonic processors handle complex equations using light waves, potentially achieving a four-to-five-fold reduction in energy consumption under simulation. Q.ANT has deployed its initial chips to cloud provider IONOS for a developer pilot program, though the technology still faces hurdles regarding software adaptation and supply chain scalability for mass production.</p>
+<p>Nov 28 · <a href="https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/">wired.com</a></p>
+<br clear="all" />
+
 <h2>Sakana AI CEO David Ha Details Strategy for Homegrown Sawara Model</h2>
 <a name="story-28770"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsakana.ai%2Fassets%2Fapplied-team-intro%2Fhardmaru-v2.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sakana AI CEO David Ha stated that the startup's upcoming foundational model, Sawara, is designed to support Japan's manufacturing and industrial sectors as well as meet domestic cybersecurity and defense needs. The Tokyo-based company plans to begin training Sawara this month, aiming to release a smaller-scale version in early 2027 followed by a larger iteration.</p><p>Ha noted that while enterprise customers can utilize foreign models or Sakana’s existing Fugu and Namazu systems, sensitive applications such as national defense and on-premises deployment require domestic alternatives. Despite speculation regarding an initial public offering in Japan, Ha clarified that the company has no near-term plans to go public.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28620"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbyteiota.com%2Fwp-content%2Fuploads%2F2026%2F01%2Ffeatured-image-3-1200x600.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A severe global memory chip shortage driven by artificial intelligence demand has forced companies worldwide to establish procurement war rooms to secure vital components. Certain chip prices have surged up to tenfold over the past year, driving up overall electronics prices and leading hardware manufacturers to raise product costs.</p><p>Major technology firms have intensified their supply chain efforts by dispatching procurement executives directly to semiconductor manufacturing hubs in South Korea. Industry leaders note that component availability remains severely constrained, with customers receiving only a fraction of their required memory supply as the market struggles to keep pace with demand.</p>
 <p>Nov 26 · <a href="https://www.wsj.com/tech/memory-chip-shortage-ai-electronics-prices-e58a065a?st=Rx7QaC">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Shein&#x27;s India Relaunch Faces Slow Growth Under Reliance Partnership</h2>
-<a name="story-28614"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.deepnewz.com%2Fimages%2Freliance-retail-relaunches-shein-india-on-february-1-2025-prices-starting-rs-199-953a5d6b%2F654afa60dec315ad10fec8755cda78040b4dd9fd27e4675f498d2fdca3fd6d1f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sensor Tower data indicates Shein's app averaged approximately six million monthly active users in India in October, remaining flat since January and lagging significantly behind market leader Myntra's one hundred million. The slow start follows Shein's return to the Indian market through a partnership with billionaire Mukesh Ambani's Reliance Retail, which manages local operations following a 2020 government ban.</p><p>The sluggish traction highlights the difficulties Reliance faces in scaling fast-fashion e-commerce amid intense competition from established players like Amazon and Flipkart. Under the partnership arrangement, Shein relinquished data and ownership control to comply with Indian regulatory requirements for its market re-entry.</p>
-<p>Nov 26 · <a href="https://www.bloomberg.com/news/articles/2026-11-26/shein-s-slow-india-start-lays-bare-limits-of-billionaire-ambani-s-retail-might">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
