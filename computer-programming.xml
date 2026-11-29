@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-29T03:04:00+00:00</updated>
+  <updated>2026-11-29T04:30:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Lawrence Paulson Recalls Co-Authoring Paper with Leslie Lamport</title>
+    <link href="https://lawrencecpaulson.github.io/2026/08/21/Lamport.html" rel="alternate" />
+    <id>https://lawrencecpaulson.github.io/2026/08/21/Lamport.html::v241</id>
+    <published>2026-11-29T04:30:00+00:00</published>
+    <updated>2026-11-29T04:30:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.slidesharecdn.com%2Fss_thumbnails%2Fg01153739-140429012245-phpapp02-thumbnail.jpg%3Fwidth%3D640%26height%3D640%26fit%3Dbounds&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lawrencecpaulson.github.io/2026/08/21/Lamport.html">lawrencecpaulson.github.io</a> | <a href="https://www.microsoft.com/en-us/research/publication/specification-language-typed/">microsoft.com</a> | <a href="https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport">lobsters</a></small></p><hr/><p>Lawrence Paulson shares the background behind writing the paper "Should Your Specification Language Be Typed?" alongside Leslie Lamport. Initially asked to referee Lamport's anti-types note for ACM TOPLAS, Paulson recommended rejection due to its technical flaws, prompting the journal editor to pair them as co-authors to revise the work.</p><p>Reflecting on the collaboration, Paulson notes the challenges of working with Lamport and navigating a second round of peer review under a new editor. Looking back decades later, he argues that Lamport's anti-types thesis has not aged well, given that type systems have proven their worth across industrial-scale verification projects while set-theoretic formalisms continue to struggle with notation overloading and user errors.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.slidesharecdn.com%2Fss_thumbnails%2Fg01153739-140429012245-phpapp02-thumbnail.jpg%3Fwidth%3D640%26height%3D640%26fit%3Dbounds&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 13:08 UTC | #28811</small>]]></content>
+  </entry>
   <entry>
     <title>Simon Willison Explores Advantages of Code-Driven AI Illustrations Over Bitmap Models</title>
     <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" rel="alternate" />
