@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Verified Garbage Experimental Formally Verified Cryptography Library Announced</h2>
+<a name="story-28810"><img src="https://wsrv.nl/?url=https%3A%2F%2Fverified-garbage.dev%2Fassets%2Fannouncing-verified-garbage%2Fml-kem-ryzen-9950x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Verified Garbage is a new experimental cryptography library that implements algorithms in assembly and formally verifies them in Lean for correctness, well-definedness, and constant-time behavior. The library provides coverage for every cryptographic algorithm used by pyca/cryptography across major instruction sets including x86-64, ARM, PowerPC, and RISC-V.</p><p>Development of the library utilizes large language models to assist with assembly optimization and proof generation across multiple architectures, with core specifications acting as a human-reviewed trusted computing base. Benchmark evaluations against OpenSSL and AWS-LC show competitive performance, and the library is available as Rust crates alongside a provider for integration with rustls.</p>
+<p>Nov 29 · <a href="https://verified-garbage.dev/posts/announcing-verified-garbage/">verified-garbage.dev</a> | <a href="https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally">lobsters</a></p>
+<br clear="all" />
+
 <h2>BugStage Git Web Server and Discussion Board Introduced for Single Maintainers</h2>
 <p>BugStage is a Git web server and discussion platform built on PocketBase, tailored for single maintainers managing open-source projects. Eschewing traditional pull requests, the platform utilizes a discussion-first model where users contribute bug fixes and improvements through direct inline code or uploaded git patch files.</p><p>The system currently lacks out-of-the-box CI/CD support and Git hooks, though custom workflows can be implemented using PocketBase server-side hooks. Because it relies on the pure-Go go-git library and restricts full management access to a single maintainer role, the software is optimized for individual project owners rather than large repositories or multi-user teams.</p>
 <p>Nov 29 · <a href="https://bugstage.dev">bugstage.dev</a> | <a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions">lobsters</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Build Your Own Paint Rust Programming Tutorial Released</h2>
 <p>Build Your Own Paint is a 12-chapter tutorial designed to teach the Rust programming language by guiding learners through the creation of a small, custom drawing application from scratch. Starting from an empty cargo project, readers write approximately 800 lines of code across fifteen files, utilizing only a single external dependency for window management and mouse handling while implementing rasterization, geometric shape drawing, color selection, and image export capabilities themselves.</p><p>Targeting beginners who have basic familiarity with Rust syntax, the project covers concepts such as vectors, pixel manipulation, window creation, mouse event handling, shape selection, toolbars, and file exporting. The curriculum is structured into step-by-step chapters accompanied by optional exercises and a corresponding GitHub repository featuring tags for each stage of development to help learners track progress and troubleshoot code.</p>
 <p>Nov 27 · <a href="https://www.buildyourownpaint.com/en">buildyourownpaint.com</a> | <a href="https://lobste.rs/s/c2zrmq/build_your_own_paint">lobsters</a></p>
-<br clear="all" />
-
-<h2>Exploring Use Cases for Custom Allocators in Rust</h2>
-<a name="story-28740"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1024%2F1%2A4_Iq_uCKo6bRdg8vxzMi-A.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Following the recent stabilization of the core allocator API in Rust 1.100.0, developers can leverage custom allocators to tailor memory management for specific application performance patterns. Practical examples include bump allocators for rapid batch deallocation in burst workloads, accounted allocators for tracking memory usage and triggering thresholds, and specialized placement strategies like stack-first storage or block-aligned allocation for direct file I/O.</p><p>These patterns demonstrate how localized allocation control can reduce system allocator overhead, improve cache efficiency, and avoid issues like page cache overhead in Linux systems. By implementing custom allocator strategies directly through standard traits, developers gain fine-grained control over where and when memory lives without relying solely on third-party data types.</p>
-<p>Nov 27 · <a href="https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/">cetra3.github.io</a> | <a href="https://lobste.rs/s/u746hs/state_allocators_2026_finally">lobsters</a></p>
 <br clear="all" />
 
 ---

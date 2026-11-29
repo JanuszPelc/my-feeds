@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-29T03:01:00+00:00</updated>
+  <updated>2026-11-29T03:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Verified Garbage Experimental Formally Verified Cryptography Library Announced</title>
+    <link href="https://verified-garbage.dev/posts/announcing-verified-garbage/" rel="alternate" />
+    <id>https://verified-garbage.dev/posts/announcing-verified-garbage/::v241</id>
+    <published>2026-11-29T03:03:00+00:00</published>
+    <updated>2026-11-29T03:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fverified-garbage.dev%2Fassets%2Fannouncing-verified-garbage%2Fml-kem-ryzen-9950x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://verified-garbage.dev/posts/announcing-verified-garbage/">verified-garbage.dev</a> | <a href="https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally">lobsters</a></small></p><hr/><p>Verified Garbage is a new experimental cryptography library that implements algorithms in assembly and formally verifies them in Lean for correctness, well-definedness, and constant-time behavior. The library provides coverage for every cryptographic algorithm used by pyca/cryptography across major instruction sets including x86-64, ARM, PowerPC, and RISC-V.</p><p>Development of the library utilizes large language models to assist with assembly optimization and proof generation across multiple architectures, with core specifications acting as a human-reviewed trusted computing base. Benchmark evaluations against OpenSSL and AWS-LC show competitive performance, and the library is available as Rust crates alongside a provider for integration with rustls.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fverified-garbage.dev%2Fassets%2Fannouncing-verified-garbage%2Fml-kem-ryzen-9950x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 12:35 UTC | #28810</small>]]></content>
+  </entry>
   <entry>
     <title>BugStage Git Web Server and Discussion Board Introduced for Single Maintainers</title>
     <link href="https://bugstage.dev" rel="alternate" />
@@ -448,14 +457,5 @@
     <updated>2026-11-24T12:37:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.phoronix.net%2Fimage.php%3Fid%3D2025%26image%3Dlinux_wasm_2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://fzakaria.com/2026/11/23/2035-came-early">fzakaria.com</a> | <a href="https://trynix.dev/">trynix.dev</a> | <a href="https://lobste.rs/s/rkk6o8/2035_came_early">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50624497">hacker news</a></small></p><hr/><p>This platform enables the execution of over 300,000 Nix package versions directly within a web browser. It utilizes unkernel, a project by Pooya Parsa that compiles the Linux kernel to WebAssembly (Wasm), allowing kernel and system components to run at near-native speeds while only emulating user programs. This architecture achieves performance improvements of 2x to 32x compared to previous QEMU-Wasm implementations.</p><p>The environment provides comprehensive functionality including Wayland surfaces for graphical interfaces, Mesa-based 3D rendering via WebGL2, and ALSA audio support. It also supports networking for tools like curl, git, and pip through Wisp relays. By facilitating complex operations such as nested browser instances, trynix.dev demonstrates the practical application of Atwood’s Law, where any application capable of being written in JavaScript eventually becomes a web-based reality.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.phoronix.net%2Fimage.php%3Fid%3D2025%26image%3Dlinux_wasm_2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 18:10 UTC | #28452</small>]]></content>
-  </entry>
-  <entry>
-    <title>Iris Meredith Discusses Literacy and Curiosity in Software Engineering</title>
-    <link href="https://deadsimpletech.com/blog/illiterate-programming" rel="alternate" />
-    <id>https://deadsimpletech.com/blog/illiterate-programming::v241</id>
-    <published>2026-11-24T12:25:00+00:00</published>
-    <updated>2026-11-24T12:25:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Falgocademy.com%2Fblog%2Fwp-content%2Fuploads%2F2025%2F01%2Fcompressed_image-196.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://deadsimpletech.com/blog/illiterate-programming">deadsimpletech.com</a> | <a href="https://lobste.rs/s/xxgezw/illiterate_programming">lobsters</a></small></p><hr/><p>Iris Meredith argues that a lack of reading habits among software engineers correlates with a deficiency in curiosity, which compromises their ability to make responsible decisions in positions of technical power. She frames programming as a primary form of written communication, asserting that the readability and logical structure of a codebase are as critical to its utility as its machine execution. Consequently, developers who do not engage with literature often produce unmaintainable code and struggle to understand the human needs behind the software they build.</p><p>Meredith distinguishes software engineering from manual trades by noting that developers often influence significant societal outcomes, such as financial access and user experience. She suggests that engineers who are well-read are better equipped to empathize with their audience and communicate complex ideas clearly. The essay advocates for a cultural shift within the tech industry to value literary literacy as a necessary skill for producing high-quality, socially responsible software.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Falgocademy.com%2Fblog%2Fwp-content%2Fuploads%2F2025%2F01%2Fcompressed_image-196.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 17:46 UTC | #28447</small>]]></content>
   </entry>
 </feed>
