@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Toybox Audio Releases Thump One 3 Free Wavetable Synth Update</h2>
+<a name="story-28824"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fm%2Fthump_one_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Toybox Audio has released Thump One 3, a major update to its free hybrid wavetable synthesizer for macOS and Windows. The latest version introduces a Utility Strip with a factory library of MIDI and modulation modules, including arpeggiators and note repeaters that can be triggered from single notes and saved within presets.</p><p>Additional updates include a snapshot system capable of storing up to 64 sound variations per preset with adjustable morph times, enhanced envelope editing modes, and per-note expression modulation. The plugin remains available in VST3 and AU formats via a free email registration.</p>
+<p>Nov 29 · <a href="https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/">bedroomproducersblog.com</a> | <a href="https://www.toyboxaudio.com/pages/thump-one">toyboxaudio.com</a></p>
+<br clear="all" />
+
+<h2>Våld Labs Opens Preorders for Ravik Performance Synthesizer</h2>
+<a name="story-28825"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FLNJTy56YJmg%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWihHMA8%3D%26rs%3DAOn4CLBDs8EN5ayA0cMmf8klF52HCB69ig&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Våld Labs has opened desktop preorders for Ravik, an eight-channel performance synthesizer and sequencer, priced at €34.99 ahead of a December 15 deadline. The instrument features over 150 synthesis engine models and variants, allowing users to combine analog, FM, physical modeling, wavetable, speech, and granular sound sources across its eight assignable parts.</p><p>While remaining in public beta, Ravik includes independent channel sequencers with generative algorithms, modulation lanes, LFOs, and performance macros. The software supports macOS and Windows in AU and VST3 formats, alongside an iOS and iPadOS TestFlight version, and provides options for exporting stereo WAV files, aligned stems, and QR-encoded patch videos.</p>
+<p>Nov 29 · <a href="https://bedroomproducersblog.com/2026/11/29/vald-labs-ravik/">bedroomproducersblog.com</a> | <a href="https://valdlabs.com/ravik">valdlabs.com</a></p>
+<br clear="all" />
+
 <h2>Mikey Audio Releases FlipCraft 2 Sample-Chopping Plugin</h2>
 <a name="story-28817"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fflipcraft-2-kvr-interface.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mikey Audio has released FlipCraft 2, an update to its sample-chopping instrument available in AU and VST3 formats for macOS and Windows. The new version introduces direct audio recording into the plugin with immediate slicing capabilities, alongside the TaffyTone engine for improved real-time time-stretching and pitch-shifting.</p><p>The plugin features 132 MIDI Learn actions for hardware control and introduces portable kits that bundle source audio, separated stems, slice points, and MIDI assignments for sharing across projects. FlipCraft 2 is a free upgrade for existing owners, installs side-by-side with version 1, and is available at an introductory price through the end of 2026 before regular pricing takes effect in January 2027.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28729"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FKRK-deal-hero-2%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>KRK Systems' Rokit 8 G5 studio monitors are available at a discounted price of $269 per speaker at Sweetwater through the end of December, marking a $50 reduction from their standard $319 retail price. The sale applies to single units, with bundle options also available for buyers purchasing pairs alongside stands and cables.</p><p>Released as part of the fifth-generation Rokit series, the 8-inch monitors feature three distinct voicing modes—Mix, Create, and Focus—alongside DSP-driven room tuning controlled via a built-in LCD screen with 25 graphic EQ presets. The units utilize a 1-inch silk-dome tweeter, a woven Kevlar woofer, and Class D amplification housed in a front-ported cabinet delivering a frequency response of 42Hz to 36kHz.</p>
 <p>Nov 27 · <a href="https://musictech.com/news/gear/krks-rokit-8-g5-studio-monitors-drop-to-269-each-this-black-friday/">musictech.com</a> | <a href="https://www.sweetwater.com/store/detail/Rokit8G5">sweetwater.com</a></p>
-<br clear="all" />
-
-<h2>Fender Discounts Studio Pro DAW for Black Friday</h2>
-<a name="story-28730"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FFender-studio-pro-deal%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Fender is offering its flagship digital audio workstation, Fender Studio Pro, at a discounted price of £119 down from £169.99 for Black Friday. Built on PreSonus' Studio One platform, the software functions as an all-in-one environment for recording, arranging, mixing, and mastering.</p><p>The DAW incorporates Fender’s Mustang Guitar and Rumble Bass plugins, providing dozens of amp models and effects pedals alongside virtual instruments, stem separation, audio-to-MIDI conversion, and Vocal Tune pitch correction. It also features integration with external platforms like Splice and Moises Studio, plus built-in mastering and live performance tools.</p>
-<p>Nov 27 · <a href="https://musictech.com/news/gear/fender-studio-pro-the-guitar-giants-flagship-daw-is-nearly-30-off-this-black-friday/">musictech.com</a></p>
-<br clear="all" />
-
-<h2>NUSofting Releases Sinnah v2.0 Virtual Synthesizer Plugin</h2>
-<a name="story-28728"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsinnah_graphite_amber.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>NUSofting has released Sinnah v2.0, a major update to its virtual hybrid synthesizer plugin that transitions the software to modern formats. The updated instrument now runs as a VST3 plugin for Windows 10 and 11, and as a native AU and VST3 plugin for macOS 11 and later supporting both Apple Silicon and Intel processors.</p><p>Sinnah features a single complex oscillator with five waveshapes and a resonant delay network per voice instead of a standard filter. Version 2.0 improves CPU efficiency, sample rate consistency, and voice-stealing behavior, while replacing legacy VST2 and Intel-only Mac formats and adopting a name-your-price distribution model.</p>
-<p>Nov 27 · <a href="https://www.kvraudio.com/news/nusofting-releases-sinnah-v2-0---vst3-for-windows-and-native-au-vst3-for-macos-70245?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70245">kvraudio.com</a> | <a href="https://nusofting.net/plugins/sinnah">nusofting.net</a></p>
 <br clear="all" />
 
 ---

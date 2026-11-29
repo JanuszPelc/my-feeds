@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Fireborn Essay Examines Developer Burnout and User Relations</h2>
+<p>An essay by developer Fireborn argues that imposter syndrome, burnout, and user resentment are interconnected issues affecting both creators and consumers in the software industry. The cycle often begins when developers struggle to release imperfect work and experience exhaustion from managing endless issue queues.</p><p>The essay advises developers to ship imperfect software and establish firm personal boundaries, while encouraging users to direct complaints at institutional systems rather than individuals. It also provides practical guidance on writing clear, actionable bug reports without resorting to entitled demands.</p>
+<p>Nov 29 · <a href="https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/">fireborn.mataroa.blog</a> | <a href="https://lobste.rs/s/xth3j8/everyone_here_is_person">lobsters</a></p>
+<br clear="all" />
+
 <h2>Anton Zhiyanov Releases Go Proposal Tracker</h2>
 <a name="story-28833"><img src="https://wsrv.nl/?url=https%3A%2F%2Fantonz.org%2Fgo-proposals%2Ftracker.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Anton Zhiyanov has released a Go proposal tracker designed to provide concise overviews of accepted and implemented language proposals. The tool aggregates data from Go proposal review meeting minutes and GitHub issue statuses, offering both a condensed title view and a full view with short descriptions.</p><p>The project addresses the friction of navigating long GitHub discussions and slow interfaces to understand upcoming language changes. Summaries are generated using an LLM and manually reviewed, and users can track updates via the dedicated website, an RSS feed, or a weekly email digest.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28784"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datocms-assets.com%2F22695%2F1774528592-trust-as-part-of-ux-perception.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The article contrasts optimistic updates, where user interfaces assume operations will succeed before server confirmation, with immediate intent, which transparently communicates real-time system status. It argues that false positives from optimistic updates can lead to severe real-world consequences, user distrust, and anxiety, citing examples from medical devices and clinical ordering systems.</p><p>To build reliable systems without sacrificing responsiveness, the essay recommends optimizing backend infrastructure to reduce latency, designing robust queueing strategies, and implementing proper API patterns like idempotency keys and conditional requests. It emphasizes that applications should prioritize honesty and transparency over illusory speed to maintain user trust.</p>
 <p>Nov 28 · <a href="https://romshark.github.io/ux-immediate-intent/">romshark.github.io</a> | <a href="https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50671245">hacker news</a></p>
-<br clear="all" />
-
-<h2>Madrigal Games Rewrites Traction Point in C3</h2>
-<a name="story-28774"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.madrigalgames.com%2Fimages%2Fblog%2F27_so_i_rewrote_my_game_in_c3%2Ftitle_image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Madrigal Games developer Sebastian has ported the codebase of the video game Traction Point from Zig to the C3 programming language. The rewrite was motivated primarily by slow build and linking times in Zig on Windows, whereas C3 reduced full build times from roughly 24 seconds down to approximately 3 seconds.</p><p>Because C3 shares a similar memory model and explicit syntax with Zig, the porting process allowed for a nearly mechanical translation of existing code. Additionally, the developer created SL3—a strict subset of C3 designed for hot-reloadable scripting—to handle rapid iteration in tools like the game's particle editor while maintaining native runtime performance.</p>
-<p>Nov 28 · <a href="https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/">madrigalgames.com</a> | <a href="https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3">lobsters</a></p>
 <br clear="all" />
 
 ---

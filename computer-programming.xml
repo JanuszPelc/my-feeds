@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-29T14:47:00+00:00</updated>
+  <updated>2026-11-29T16:42:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Fireborn Essay Examines Developer Burnout and User Relations</title>
+    <link href="https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/" rel="alternate" />
+    <id>https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/::v241</id>
+    <published>2026-11-29T16:42:00+00:00</published>
+    <updated>2026-11-29T16:42:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/">fireborn.mataroa.blog</a> | <a href="https://lobste.rs/s/xth3j8/everyone_here_is_person">lobsters</a></small></p><hr/><p>An essay by developer Fireborn argues that imposter syndrome, burnout, and user resentment are interconnected issues affecting both creators and consumers in the software industry. The cycle often begins when developers struggle to release imperfect work and experience exhaustion from managing endless issue queues.</p><p>The essay advises developers to ship imperfect software and establish firm personal boundaries, while encouraging users to direct complaints at institutional systems rather than individuals. It also provides practical guidance on writing clear, actionable bug reports without resorting to entitled demands.</p><hr/><small>29 Nov 2026, 22:50 UTC | #28838</small>]]></content>
+  </entry>
   <entry>
     <title>Anton Zhiyanov Releases Go Proposal Tracker</title>
     <link href="https://antonz.org/go-proposals/" rel="alternate" />

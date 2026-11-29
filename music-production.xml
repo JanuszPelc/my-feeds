@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-11-29T16:37:00+00:00</updated>
+  <updated>2026-11-29T17:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Toybox Audio Releases Thump One 3 Free Wavetable Synth Update</title>
+    <link href="https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/::v241</id>
+    <published>2026-11-29T17:49:00+00:00</published>
+    <updated>2026-11-29T17:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fm%2Fthump_one_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/">bedroomproducersblog.com</a> | <a href="https://www.toyboxaudio.com/pages/thump-one">toyboxaudio.com</a></small></p><hr/><p>Toybox Audio has released Thump One 3, a major update to its free hybrid wavetable synthesizer for macOS and Windows. The latest version introduces a Utility Strip with a factory library of MIDI and modulation modules, including arpeggiators and note repeaters that can be triggered from single notes and saved within presets.</p><p>Additional updates include a snapshot system capable of storing up to 64 sound variations per preset with adjustable morph times, enhanced envelope editing modes, and per-note expression modulation. The plugin remains available in VST3 and AU formats via a free email registration.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fm%2Fthump_one_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 22:51 UTC | #28824</small>]]></content>
+  </entry>
+  <entry>
+    <title>Våld Labs Opens Preorders for Ravik Performance Synthesizer</title>
+    <link href="https://bedroomproducersblog.com/2026/11/29/vald-labs-ravik/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/11/29/vald-labs-ravik/::v241</id>
+    <published>2026-11-29T17:48:00+00:00</published>
+    <updated>2026-11-29T17:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FLNJTy56YJmg%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWihHMA8%3D%26rs%3DAOn4CLBDs8EN5ayA0cMmf8klF52HCB69ig&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/11/29/vald-labs-ravik/">bedroomproducersblog.com</a> | <a href="https://valdlabs.com/ravik">valdlabs.com</a></small></p><hr/><p>Våld Labs has opened desktop preorders for Ravik, an eight-channel performance synthesizer and sequencer, priced at €34.99 ahead of a December 15 deadline. The instrument features over 150 synthesis engine models and variants, allowing users to combine analog, FM, physical modeling, wavetable, speech, and granular sound sources across its eight assignable parts.</p><p>While remaining in public beta, Ravik includes independent channel sequencers with generative algorithms, modulation lanes, LFOs, and performance macros. The software supports macOS and Windows in AU and VST3 formats, alongside an iOS and iPadOS TestFlight version, and provides options for exporting stereo WAV files, aligned stems, and QR-encoded patch videos.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FLNJTy56YJmg%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWihHMA8%3D%26rs%3DAOn4CLBDs8EN5ayA0cMmf8klF52HCB69ig&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 22:51 UTC | #28825</small>]]></content>
+  </entry>
   <entry>
     <title>Mikey Audio Releases FlipCraft 2 Sample-Chopping Plugin</title>
     <link href="https://www.kvraudio.com/news/mikey-audio-releases-flipcraft-2-with-direct-sampling-and-portable-kits-au-and-vst3-70230?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70230" rel="alternate" />
