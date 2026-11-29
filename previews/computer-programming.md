@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Eliot Hertenstein Releases Tiny SFO Live Airport Model</h2>
+<a name="story-28805"><img src="https://wsrv.nl/?url=https%3A%2F%2Feliothertenstein.com%2F_next%2Fimage%3Furl%3D%2F_next%2Fstatic%2Fmedia%2Frailmap.471b4f55.png%26w%3D3840%26q%3D75%26dpl%3Ddpl_AFMWkTn2LaJUtajfWAWkQzU5R1BQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Tiny SFO is an interactive live model of San Francisco International Airport developed by Eliot Hertenstein that features real-time aircraft, trains, and air traffic control feeds. The simulation integrates various live data sources, including adsb.fi, flysfo.com, and regional transit feeds for BART and Caltrain.</p><p>Users can explore the detailed miniature layout to monitor flight information, airport conditions, and hidden easter eggs scattered throughout the model. The project provides a comprehensive, scaled-down visualization of regional transit and aviation activity centered around the airport.</p>
+<p>Nov 28 · <a href="https://tinysfo.com/">tinysfo.com</a> | <a href="https://news.ycombinator.com/item?id=50681616">hacker news</a></p>
+<br clear="all" />
+
 <h2>Jolt Introduces Borrow-Checked Native Regions for Clojure</h2>
 <a name="story-28797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2F5WlgS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jolt has introduced "native regions," a borrow-checked sublanguage embedded within Clojure that compiles numeric code directly to C. By leveraging a design inspired by Carp's ownership tracking and the MIR JIT compiler, native regions execute numerical computations without garbage collection overhead or slow foreign function interface marshaling while safely returning Jolt arrays.</p><p>The feature uses type hints to infer data types and supports customizable compilation options, such as argument specialization and garbage collection handling via the `^:hold-gc` hint. This mechanism allows developers to write performance-critical hot loops in a statically typed, memory-safe manner while maintaining the dynamic flexibility of Clojure for the rest of the application.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Well-Typed Publishes Haskell Exception Best Practices Guide</h2>
 <p>Well-Typed has published a comprehensive guide detailing best practices for exception handling in Haskell, focusing on three core goals: preventing resource leaks, ensuring program progress, and ensuring failures reach appropriate handlers. The blog post examines foundational concepts such as synchronous versus asynchronous exceptions, safe resource management with the bracket combinator, and the risks associated with catching blanket SomeException types.</p><p>The guide also addresses advanced topics, including avoiding unbounded handler nesting, distinguishing between synchronous and asynchronous exceptions via internal wrappers like SomeAsyncException, and designing cancellable operations. It marks the first installment in a multi-part series on Haskell exceptions by the consultancy.</p>
 <p>Nov 27 · <a href="https://www.well-typed.com/blog/2026/11/exception-best-practices/">well-typed.com</a> | <a href="https://lobste.rs/s/tgihkm/exception_best_practices">lobsters</a></p>
-<br clear="all" />
-
-<h2>Tiny Hat Linux Distribution Released for Retro Gaming and Development</h2>
-<p>Tiny Hat is a lightweight Linux distribution built for 32-bit and 64-bit x86 computers, focusing on retro gaming and retro game development. The signed, fully reproducible OS image boots using less than 100 megabytes of RAM and requires just over 600 megabytes of disk space, making it fully functional on a 1GB memory stick.</p><p>The distribution incorporates modern libraries and components such as SDL3, PipeWire, Raylib, the dwl Wayland compositor, and the Orbiton editor. It provides built-in support for compiling and running programs in C, DOS Assembly, GBA, and LÖVE with Fennel, alongside experimental compatibility for aarch64 architectures and the Raspberry Pi 4.</p>
-<p>Nov 27 · <a href="https://roboticoverlords.org/tinyhat">roboticoverlords.org</a> | <a href="https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro">lobsters</a></p>
 <br clear="all" />
 
 ---
