@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-29T07:03:00+00:00</updated>
+  <updated>2026-11-29T14:45:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Rakhim Davletkaliyev Releases Quantum Computing for Software Engineers Book</title>
+    <link href="https://leanpub.com/quantum-computing-for-software-engineers" rel="alternate" />
+    <id>https://leanpub.com/quantum-computing-for-software-engineers::v241</id>
+    <published>2026-11-29T14:45:00+00:00</published>
+    <updated>2026-11-29T14:45:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbooks.brightlearn.ai%2FQuantum-Computing-Made-Simple-A-Beginners-Guide-to-acb4dd062-En%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://leanpub.com/quantum-computing-for-software-engineers">leanpub.com</a> | <a href="https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for">lobsters</a></small></p><hr/><p>Rakhim Davletkaliyev has released "Quantum Computing for Software Engineers," a book designed to help software developers understand the current realities of the quantum computing industry. The text addresses both the widespread skepticism surrounding the feasibility of quantum technology and the heavy industry investments made by major tech companies and startups alike.</p><p>Available on Leanpub and directly from the author, the publication aims to cut through industry hype to help engineers evaluate potential career opportunities in the field. It explores the landscape of algorithms, control electronics, calibration, and software development frameworks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbooks.brightlearn.ai%2FQuantum-Computing-Made-Simple-A-Beginners-Guide-to-acb4dd062-En%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 20:25 UTC | #28832</small>]]></content>
+  </entry>
   <entry>
     <title>PocketBase Repository Moves Away From GitHub</title>
     <link href="https://github.com/pocketbase/pocketbase/issues/7872" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Rakhim Davletkaliyev Releases Quantum Computing for Software Engineers Book</h2>
+<a name="story-28832"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbooks.brightlearn.ai%2FQuantum-Computing-Made-Simple-A-Beginners-Guide-to-acb4dd062-En%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Rakhim Davletkaliyev has released "Quantum Computing for Software Engineers," a book designed to help software developers understand the current realities of the quantum computing industry. The text addresses both the widespread skepticism surrounding the feasibility of quantum technology and the heavy industry investments made by major tech companies and startups alike.</p><p>Available on Leanpub and directly from the author, the publication aims to cut through industry hype to help engineers evaluate potential career opportunities in the field. It explores the landscape of algorithms, control electronics, calibration, and software development frameworks.</p>
+<p>Nov 29 · <a href="https://leanpub.com/quantum-computing-for-software-engineers">leanpub.com</a> | <a href="https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for">lobsters</a></p>
+<br clear="all" />
+
 <h2>PocketBase Repository Moves Away From GitHub</h2>
 <a name="story-28821"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F111022851%2F227057241-07c0b180-29bb-42a4-b96e-2d8a7a411c53.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PocketBase creator Gani Georgiev has announced that the project repository is relocating to a self-hosted platform at ganigeorgiev.com/pocketbase/pocketbase. Future development will occur exclusively at the new address, and the GitHub mirror will no longer be maintained.</p><p>Users who track the repository for releases or security patches must manually resubscribe at the new location. The move shifts the open-source backend project's primary infrastructure away from GitHub.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28764"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F306939815%2Foriginal%2F1b5c781df8%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Originally posted to Usenet in the 1990s by Mark Hopkins, this instructional essay argues that all 80x86 processor opcodes and instruction encodings are fundamentally structured in octal rather than hexadecimal or binary. The text details how bytes can be broken down into three octal digits ranging from 000 to 377, where each group corresponds to specific operation types inherited from earlier 8080, 8085, and Z80 architectures.</p><p>The document provides a comprehensive breakdown of 16-bit and 32-bit addressing modes, register assignments, segment registers, and arithmetic instructions across the 8086 through 80486 processor generations. By recognizing the underlying octal framework, the author demonstrates how programmers can more easily memorize and decode x86 machine language without relying strictly on complex reference tables.</p>
 <p>Nov 27 · <a href="https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da">gist.github.com</a> | <a href="https://lobste.rs/s/kikmfz/x86_is_octal_machine">lobsters</a></p>
-<br clear="all" />
-
-<h2>Paul Campbell Analyzes Unix V6 Context-Switch Comment &#x27;You Are Not Expected to Understand This&#x27;</h2>
-<a name="story-28701"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage2.slideserve.com%2F4733275%2Fslide2-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Paul Campbell provides a technical deep-dive into the infamous "You are not expected to understand this." comment in the Version 6 Unix process-switching code. Drawing on his experience porting Unix V6 to the Vax, he explains how the baroque architecture of early PDP-11 assembly routines—specifically `savu()`, `retu()`, and `aretu()`—managed process states and register restoration.</p><p>Campbell traces the exact execution path triggered when a swapped-out process resumes, detailing how the code restores previous stack and frame pointers before returning control to `newproc()`. By examining early C compiler constraints and register usage, the analysis demystifies the complex control flow behind the historical comment.</p>
-<p>Nov 27 · <a href="https://www.taniwha.com/~paul/not.html">taniwha.com</a> | <a href="https://lobste.rs/s/nkmtqk/understanding_you_are_not_expected">lobsters</a></p>
 <br clear="all" />
 
 ---
