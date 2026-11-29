@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Boz Digital Labs ReCoil and UJAM Finisher NEO Offered in JRRshop Bundle Discount</h2>
+<a name="story-28823"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpluginmax.com%2Fwp-content%2Fuploads%2FBoz-Digital-Labs-ReCoil.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>JRRshop is offering a bundle deal featuring Boz Digital Labs ReCoil spring reverb and UJAM Finisher NEO for a combined price of $0.84. Buyers can apply the coupon code GROUP at checkout to achieve the reduced pricing, provided both plugins are added to the cart together.</p><p>Although the product page for ReCoil may temporarily display a higher price before the coupon is applied, the discount code successfully reduces the total. The promotion also permits substituting UJAM Groovemate ONE for Finisher NEO while retaining the discounted bundle rate.</p>
+<p>Nov 29 · <a href="https://bedroomproducersblog.com/2026/11/29/boz-recoil-spring-reverb-jrr/">bedroomproducersblog.com</a> | <a href="https://www.jrrshop.com/boz-digital-labs-recoil.html">jrrshop.com</a></p>
+<br clear="all" />
+
 <h2>Toybox Audio Releases Thump One 3 Free Wavetable Synth Update</h2>
 <a name="story-28824"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fm%2Fthump_one_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Toybox Audio has released Thump One 3, a major update to its free hybrid wavetable synthesizer for macOS and Windows. The latest version introduces a Utility Strip with a factory library of MIDI and modulation modules, including arpeggiators and note repeaters that can be triggered from single notes and saved within presets.</p><p>Additional updates include a snapshot system capable of storing up to 64 sound variations per preset with adjustable morph times, enhanced envelope editing modes, and per-note expression modulation. The plugin remains available in VST3 and AU formats via a free email registration.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28731"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FOberheim-OB-X-on-Reverb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An original 1979 Oberheim OB-X polyphonic analog synthesizer is currently listed on Reverb with a 15% discount, reducing its price from £16,595 to £14,105. Released as Oberheim's first polyphonic synth, the eight-voice instrument features dual VCOs per voice, a 61-key keyboard, and programmable patch memory.</p><p>Only around 800 units of the original OB-X were manufactured before it was discontinued, making surviving hardware rare. The model gained prominence through use by artists such as Rush, Queen, and Madonna during the early 1980s. The current secondhand listing offers the vintage instrument in excellent condition.</p>
 <p>Nov 27 · <a href="https://musictech.com/news/gear/oberheim-ob-x-synth-black-friday-reverb-sale/">musictech.com</a></p>
-<br clear="all" />
-
-<h2>KRK Rokit 8 G5 Studio Monitors Discounted to $269 for Black Friday</h2>
-<a name="story-28729"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FKRK-deal-hero-2%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>KRK Systems' Rokit 8 G5 studio monitors are available at a discounted price of $269 per speaker at Sweetwater through the end of December, marking a $50 reduction from their standard $319 retail price. The sale applies to single units, with bundle options also available for buyers purchasing pairs alongside stands and cables.</p><p>Released as part of the fifth-generation Rokit series, the 8-inch monitors feature three distinct voicing modes—Mix, Create, and Focus—alongside DSP-driven room tuning controlled via a built-in LCD screen with 25 graphic EQ presets. The units utilize a 1-inch silk-dome tweeter, a woven Kevlar woofer, and Class D amplification housed in a front-ported cabinet delivering a frequency response of 42Hz to 36kHz.</p>
-<p>Nov 27 · <a href="https://musictech.com/news/gear/krks-rokit-8-g5-studio-monitors-drop-to-269-each-this-black-friday/">musictech.com</a> | <a href="https://www.sweetwater.com/store/detail/Rokit8G5">sweetwater.com</a></p>
 <br clear="all" />
 
 ---
