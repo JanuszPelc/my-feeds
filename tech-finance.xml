@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-11-28T20:55:00+00:00</updated>
+  <updated>2026-11-29T06:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Vitaly Bezrodnykh Holds Multibillion-Dollar Stake in Tether, Sources Say</title>
+    <link href="https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?accessToken=zwAAAaImUEFakc8mDN8v-HhLANOeo1JT12l9Ew.MEYCIQCkyTuOg4eerGdcHKyaxTQGhzfDsPCTKr7OblcCu2hIPAIhAJt3bFnsiSSXmzxapf-lwGGkbfzDulrTz3D9GOmVdbxZ&amp;sharetype=gift&amp;token=c58b508c-4042-4063-9c12-464052121c49" rel="alternate" />
+    <id>https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?accessToken=zwAAAaImUEFakc8mDN8v-HhLANOeo1JT12l9Ew.MEYCIQCkyTuOg4eerGdcHKyaxTQGhzfDsPCTKr7OblcCu2hIPAIhAJt3bFnsiSSXmzxapf-lwGGkbfzDulrTz3D9GOmVdbxZ&amp;sharetype=gift&amp;token=c58b508c-4042-4063-9c12-464052121c49::v241</id>
+    <published>2026-11-29T06:26:00+00:00</published>
+    <updated>2026-11-29T06:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.ceoworld.biz%2Fwp-content%2Fuploads%2F2026%2F11%2FTether.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?accessToken=zwAAAaImUEFakc8mDN8v-HhLANOeo1JT12l9Ew.MEYCIQCkyTuOg4eerGdcHKyaxTQGhzfDsPCTKr7OblcCu2hIPAIhAJt3bFnsiSSXmzxapf-lwGGkbfzDulrTz3D9GOmVdbxZ&sharetype=gift&token=c58b508c-4042-4063-9c12-464052121c49">ft.com</a></small></p><hr/><p>Venture capitalist and Fulgur Ventures founder Vitaly Bezrodnykh holds a multibillion-dollar stake in cryptocurrency giant Tether, according to sources cited by the Financial Times. Bezrodnykh was an early investor in the private company, which was valued at approximately $200 billion earlier this year.</p><p>The revelation provides rare insight into the closely held ownership structure of Tether, whose stablecoin commands a dominant share of the digital asset market. While Fulgur Ventures is primarily known for funding early-stage Bitcoin and Lightning Network startups, Bezrodnykh's massive personal holding highlights the substantial private wealth accumulated by early backers of the stablecoin issuer.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.ceoworld.biz%2Fwp-content%2Fuploads%2F2026%2F11%2FTether.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 16:28 UTC | #28803</small>]]></content>
+  </entry>
   <entry>
     <title>World Liberty Financial WLFI Token Drops 50 Percent Following Binance Futures Closures</title>
     <link href="https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/" rel="alternate" />
@@ -174,14 +183,5 @@
     <updated>2026-11-23T15:28:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHI1d0b6WsAA-Oo5.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-23/amazon-is-said-to-pay-7-5-billion-for-ai-startup-decart-s-tech">bloomberg.com</a></small></p><hr/><p>Amazon has agreed to acquire key assets of artificial intelligence startup Decart, including the Decart Optimization Stack, its founding team, and its AI researchers, for approximately $7.5 billion. The transaction aims to bolster the cloud-computing giant's internal AI infrastructure and technical capabilities.</p><p>Decart previously raised $300 million to develop real-time world models designed to run efficiently on Amazon's chips. The acquisition integrates specialized optimization tools and engineering talent into Amazon's operations as major technology companies compete to scale advanced artificial intelligence workloads.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHI1d0b6WsAA-Oo5.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 07:02 UTC | #28333</small>]]></content>
-  </entry>
-  <entry>
-    <title>Marlowe Raises $277 Million to Develop Non-Nvidia AI Infrastructure</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-23/marlowe-raises-277-million-to-bolster-alternatives-to-nvidia-chips" rel="alternate" />
-    <id>https://www.bloomberg.com/news/articles/2026-11-23/marlowe-raises-277-million-to-bolster-alternatives-to-nvidia-chips::v241</id>
-    <published>2026-11-23T15:21:00+00:00</published>
-    <updated>2026-11-23T15:21:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiELbkCdQ34XE%2Fv2%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-23/marlowe-raises-277-million-to-bolster-alternatives-to-nvidia-chips">bloomberg.com</a></small></p><hr/><p>Marlowe, a six-month-old startup co-founded by two former Microsoft vice presidents, has raised $277 million in a seed funding round led by Accel. The investment values the company at $1.15 billion and is intended to support the development of cloud infrastructure and performance tools designed to optimize AI hardware from competitors of Nvidia.</p><p>The company aims to provide high-performance alternatives to Nvidia's dominant market share by building infrastructure specifically around AMD accelerators and other non-Nvidia chips. Marlowe plans to open its first data center by the end of 2026 to facilitate these infrastructure offerings.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiELbkCdQ34XE%2Fv2%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 06:50 UTC | #28309</small>]]></content>
   </entry>
 </feed>
