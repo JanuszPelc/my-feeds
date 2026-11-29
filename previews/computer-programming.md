@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>PocketBase Repository Moves Away From GitHub</h2>
+<a name="story-28821"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F111022851%2F227057241-07c0b180-29bb-42a4-b96e-2d8a7a411c53.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>PocketBase creator Gani Georgiev has announced that the project repository is relocating to a self-hosted platform at ganigeorgiev.com/pocketbase/pocketbase. Future development will occur exclusively at the new address, and the GitHub mirror will no longer be maintained.</p><p>Users who track the repository for releases or security patches must manually resubscribe at the new location. The move shifts the open-source backend project's primary infrastructure away from GitHub.</p>
+<p>Nov 29 · <a href="https://github.com/pocketbase/pocketbase/issues/7872">github.com</a> | <a href="https://news.ycombinator.com/item?id=50682659">hacker news</a></p>
+<br clear="all" />
+
 <h2>JS Barretto on the Importance of Understanding Complex Software Systems</h2>
 <a name="story-28812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F205393_e5b81b1a010d445096fff0e75840ecd3~mv2.png%2Fv1%2Ffill%2Fw_740%2Ch_404%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F205393_e5b81b1a010d445096fff0e75840ecd3~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software engineer JS Barretto argues that the defining trait of a true engineer is the refusal to succumb to mysticism or rely on artificial intelligence shortcuts to bypass debugging complex, undocumented legacy systems. He emphasizes that investigating unexpected behaviors rather than blindly accepting quick fixes is essential for genuine technical growth.</p><p>The author warns that an overreliance on automated solutions and escalating system complexity threatens to create technologies that human operators can no longer comprehend, posing broader risks for technical expertise and societal accountability. He contrasts superficial problem-solving with the deep, accumulated institutional knowledge required to untangle opaque failures across traditional software stacks.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28701"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage2.slideserve.com%2F4733275%2Fslide2-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Paul Campbell provides a technical deep-dive into the infamous "You are not expected to understand this." comment in the Version 6 Unix process-switching code. Drawing on his experience porting Unix V6 to the Vax, he explains how the baroque architecture of early PDP-11 assembly routines—specifically `savu()`, `retu()`, and `aretu()`—managed process states and register restoration.</p><p>Campbell traces the exact execution path triggered when a swapped-out process resumes, detailing how the code restores previous stack and frame pointers before returning control to `newproc()`. By examining early C compiler constraints and register usage, the analysis demystifies the complex control flow behind the historical comment.</p>
 <p>Nov 27 · <a href="https://www.taniwha.com/~paul/not.html">taniwha.com</a> | <a href="https://lobste.rs/s/nkmtqk/understanding_you_are_not_expected">lobsters</a></p>
-<br clear="all" />
-
-<h2>Why Optimistic UI Updates Are Corrosive to User Trust</h2>
-<a name="story-28749"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1200%2Cheight%3D627%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fyyvbc3m75znrkt2z5scc.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Optimistic UI updates normalize software that deceives users by displaying unverified states before server confirmation. When actions like liking a post or flipping a switch appear successful immediately but fail silently in the background, it erodes trust and requires complex reconciliation machinery to manage desynchronization.</p><p>Avoiding optimistic updates ensures that software communicates known truths to users while simplifying development by letting the backend act as the single source of truth. Using tools like Datastar, developers can display precise client-side feedback—such as loading states and blinking indicators—without lying about whether a request has actually succeeded.</p>
-<p>Nov 27 · <a href="https://datastar-instant-intent.ndyg.cross.stream/corrosive/">datastar-instant-intent.ndyg.cross.stream</a> | <a href="https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive">lobsters</a></p>
 <br clear="all" />
 
 ---
