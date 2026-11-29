@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-11-28T17:52:00+00:00</updated>
+  <updated>2026-11-28T17:54:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Donald Knuth Announces Moratorium on Book Error Reports</title>
+    <link href="https://cs.stanford.edu/~knuth/moratorium.html" rel="alternate" />
+    <id>https://cs.stanford.edu/~knuth/moratorium.html::v241</id>
+    <published>2026-11-28T17:54:00+00:00</published>
+    <updated>2026-11-28T17:54:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftdp-project-updates.app.cloud.gov%2Fimg%2Ferror-reports%2Fclick-file-name-download.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://cs.stanford.edu/~knuth/moratorium.html">cs.stanford.edu</a> | <a href="https://news.ycombinator.com/item?id=50680168">hacker news</a></small></p><hr/><p>Donald Knuth has announced a temporary moratorium on accepting new error reports for his books, effective November 25, 2026. He stated that the rise of large language models has enabled readers to submit errata much faster than he can verify them, with a vast majority of recent reports duplicating previously submitted issues.</p><p>Knuth intends to personally review and verify all submitted errors to maintain the accuracy of his publications, but the current volume exceeds his available time. Under the temporary policy, he will not look at reports submitted after the cutoff date until he publishes updated lists of known errors for the affected books.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftdp-project-updates.app.cloud.gov%2Fimg%2Ferror-reports%2Fclick-file-name-download.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 01:41 UTC | #28790</small>]]></content>
+  </entry>
   <entry>
     <title>Tim Sweeney Accuses Anthropic of Sabotage Over Claude Behavior</title>
     <link href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063" rel="alternate" />
@@ -176,13 +185,5 @@
     <updated>2026-11-23T18:11:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcQcSdknvThM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.pcmag.com/news/gta-6-leaker-releases-all-files-for-alleged-xbox-build-of-game">pcmag.com</a> | <a href="https://www.reddit.com/r/pcgaming/comments/1y3o7eg/gta_6_leaker_cyberleek_reportedly_releases_exe/">r/pcgaming</a></small></p><hr/><p>The hacking group CyberLeek has released an executable program file intended to complete a previously leaked Xbox build of Grand Theft Auto 6. The group claims the new file will enable the open-source modding community to begin recompiling the unreleased game to run on a PC.</p><p>Open-source modding projects, including Leonida, have begun examining the files and using AI tools to attempt reverse-engineering a Windows-compatible port. Meanwhile, Rockstar Games and Take-Two Interactive have not commented on the leaks, while an official PC version of the game is widely rumored for release next year.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcQcSdknvThM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 07:18 UTC | #28355</small>]]></content>
-  </entry>
-  <entry>
-    <title>Unsloth Updates Add 1.9x Faster Inkling 2 Mini and Fine-Tuning Support</title>
-    <link href="https://unsloth.ai/docs/new/changelog#id-1.9x-faster-inkling-2-mini" rel="alternate" />
-    <id>https://unsloth.ai/docs/new/changelog#id-1.9x-faster-inkling-2-mini::v241</id>
-    <published>2026-11-23T15:31:00+00:00</published>
-    <updated>2026-11-23T15:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://unsloth.ai/docs/new/changelog#id-1.9x-faster-inkling-2-mini">unsloth.ai</a></small></p><hr/><p>Unsloth's latest software update introduces up to 1.9x faster decoding for Inkling 2 Mini on 8 to 12 GB GPUs, alongside newly enabled fine-tuning support. The release also brings performance improvements to multi-GPU diffusion LoRA training, which achieves roughly double the samples per second.</p><p>Additional features include faster GRPO and AsyncGRPO training rollouts, Qwen-Image-Flash and FastWan integrations for accelerated image and video generation, and new tools for translating audio, subtitles, and images. The update further adds interface enhancements such as improved thinking compaction and first-run customization options.</p><hr/><small>24 Nov 2026, 07:05 UTC | #28388</small>]]></content>
   </entry>
 </feed>
