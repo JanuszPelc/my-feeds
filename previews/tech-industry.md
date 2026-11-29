@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Google Family Accounts Reportedly Banned Following Gemini Session</h2>
+<a name="story-28835"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHEzNex4bcAAbGSr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Following a reported incident involving a 14-year-old's explicit Gemini Live session, a family experienced suspensions across multiple Google accounts linked to their plan. The situation has raised concerns among long-time users regarding the automated enforcement of family-sharing restrictions and account bans.</p><p>Google's policies indicate that enforcement actions typically apply to individual accounts rather than hardware, though penalties can sometimes extend to connected family group accounts. The incident has drawn widespread attention across online platforms, prompting discussions about the risks tied to integrated AI services and shared digital ecosystems.</p>
+<p>Nov 29 · <a href="https://twitter.com/complex_maths/status/2126864616538165581">x.com</a> | <a href="https://news.ycombinator.com/item?id=50687973">hacker news</a></p>
+<br clear="all" />
+
+<h2>Oil and Gas Industry Accelerates AI Adoption for Drilling Automation and Workforce Reduction</h2>
+<a name="story-28809"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F4ZEKSAGFCJNLVLOIDT5IG57SRM.jpg%3Fauth%3D0019929fc187564682943c3cae86e58adc1b739c55a64741d180fbe020a69cf1%26width%3D1080%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Artificial intelligence adoption in the oil and gas sector is accelerating automation, enabling companies to drill wells faster while shrinking team sizes and replacing workers in hazardous roles.</p><p>This technological shift aligns with a broader decade-long trend of workforce reductions in fossil fuel extraction, where production has remained high despite lower overall employment as operators increasingly rely on data-driven systems.</p>
+<p>Nov 29 · <a href="https://www.ft.com/content/da45883c-6612-4071-b363-a826c6edb085">ft.com</a></p>
+<br clear="all" />
+
 <h2>Indian Vibe-Coding Startup Rocket to Shut Down</h2>
 <a name="story-28816"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2Frocket-shutdown-notice.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Indian AI startup Rocket, known for its vibe-coding platform, is shutting down operations on December 31. The decision follows the cancellation of a planned funding round after co-founder and CEO Vishal Virani suffered a severe medical emergency in late September.</p><p>Founded in 2021 and backed by Salesforce Ventures and Accel, the startup had limited financial runway remaining and chose to wind down rather than attempt to continue development without its CEO. An external agency has been appointed to oversee the liquidation, verify liabilities, and distribute remaining funds to employees and stakeholders.</p>
@@ -82,18 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28720"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Flzny33ho1g45%2FCNZepRmEcYbNlGQcRBi6I%2Fa666a8c1e28cc6f352d2c054e52ab0ee%2Fb8831aef6d0a6cad1cdd962463109c74.png%3Fw%3D1400&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Liam Galvin’s blog post proposes the "Emoji Coefficient," a satirical yet systematic formula for measuring company culture by dividing the number of custom Slack emoji in a workspace by the square root of its total users. The metric is designed to bypass traditional HR engagement surveys and corporate values posters in favor of an organic indicator of workplace dynamics.</p><p>To prevent skewed metrics where a single employee uploads all custom graphics, the post introduces a participation rate tracking the percentage of users who have contributed at least one emoji. The scoring system ranges from basic default workspaces to high-engagement environments where custom emoji usage carries layered subtext and inside jokes.</p>
 <p>Nov 27 · <a href="https://lia.mg/posts/measuring-company-culture-with-slack-emoji/">lia.mg</a> | <a href="https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50659640">hacker news</a></p>
-<br clear="all" />
-
-<h2>SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring</h2>
-<a name="story-28666"><img src="https://wsrv.nl/?url=https%3A%2F%2Fm.economictimes.com%2Fthumb%2Fmsid-98189207%2Cwidth-1200%2Cheight-900%2Cresizemode-4%2Cimgsize-1568529%2Fsap-labs-layoffs.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SAP SE is preparing a plan to eliminate at least 10,000 positions, or roughly 9% of its global workforce, as part of a corporate restructuring designed to realign its software business for the artificial intelligence era. The proposed cuts reflect an ongoing shift by enterprise software providers to redirect resources toward automated and generative technologies.</p><p>The initiative follows earlier large-scale restructuring efforts by the company aimed at bolstering its AI capabilities. Because the plans have not yet been officially confirmed by corporate leadership, details regarding the timeline and exact scope of the reductions remain based on internal sources familiar with the discussions.</p>
-<p>Nov 26 · <a href="https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring">bloomberg.com</a> | <a href="https://www.reddit.com/r/technology/comments/1y6693u/sap_weighs_cutting_at_least_10000_positions_in_ai/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Institutional Investors Sell 2021 Venture Fund Stakes at Steep Discounts to Back AI Start-ups</h2>
-<a name="story-28646"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.referencecap.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fscreenshot-2026-03-30-at-16.21.24.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Institutional investors, including pension funds and endowments, are selling their stakes in venture capital funds formed during the 2021 investment peak at steep discounts. These limited partners are unloading legacy assets at knockdown prices to generate immediate liquidity and free up capital.</p><p>The rush to sell older fund holdings is driven by a broader liquidity drought and a strategic shift toward backing newly emerging artificial intelligence funds. This trend highlights how the rapid rise of AI is redirecting institutional capital away from older technology portfolios toward next-generation start-ups.</p>
-<p>Nov 26 · <a href="https://www.ft.com/content/0278cbea-a0b6-4a30-80f2-f31ac6657f11">ft.com</a></p>
 <br clear="all" />
 
 ---

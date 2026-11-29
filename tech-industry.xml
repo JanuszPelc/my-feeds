@@ -3,9 +3,27 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-11-29T15:37:00+00:00</updated>
+  <updated>2026-11-29T16:40:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Google Family Accounts Reportedly Banned Following Gemini Session</title>
+    <link href="https://twitter.com/complex_maths/status/2126864616538165581" rel="alternate" />
+    <id>https://twitter.com/complex_maths/status/2126864616538165581::v241</id>
+    <published>2026-11-29T16:40:00+00:00</published>
+    <updated>2026-11-29T16:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHEzNex4bcAAbGSr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://twitter.com/complex_maths/status/2126864616538165581">x.com</a> | <a href="https://news.ycombinator.com/item?id=50687973">hacker news</a></small></p><hr/><p>Following a reported incident involving a 14-year-old's explicit Gemini Live session, a family experienced suspensions across multiple Google accounts linked to their plan. The situation has raised concerns among long-time users regarding the automated enforcement of family-sharing restrictions and account bans.</p><p>Google's policies indicate that enforcement actions typically apply to individual accounts rather than hardware, though penalties can sometimes extend to connected family group accounts. The incident has drawn widespread attention across online platforms, prompting discussions about the risks tied to integrated AI services and shared digital ecosystems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHEzNex4bcAAbGSr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 22:05 UTC | #28835</small>]]></content>
+  </entry>
+  <entry>
+    <title>Oil and Gas Industry Accelerates AI Adoption for Drilling Automation and Workforce Reduction</title>
+    <link href="https://www.ft.com/content/da45883c-6612-4071-b363-a826c6edb085" rel="alternate" />
+    <id>https://www.ft.com/content/da45883c-6612-4071-b363-a826c6edb085::v241</id>
+    <published>2026-11-29T16:39:00+00:00</published>
+    <updated>2026-11-29T16:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F4ZEKSAGFCJNLVLOIDT5IG57SRM.jpg%3Fauth%3D0019929fc187564682943c3cae86e58adc1b739c55a64741d180fbe020a69cf1%26width%3D1080%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/da45883c-6612-4071-b363-a826c6edb085">ft.com</a></small></p><hr/><p>Artificial intelligence adoption in the oil and gas sector is accelerating automation, enabling companies to drill wells faster while shrinking team sizes and replacing workers in hazardous roles.</p><p>This technological shift aligns with a broader decade-long trend of workforce reductions in fossil fuel extraction, where production has remained high despite lower overall employment as operators increasingly rely on data-driven systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F4ZEKSAGFCJNLVLOIDT5IG57SRM.jpg%3Fauth%3D0019929fc187564682943c3cae86e58adc1b739c55a64741d180fbe020a69cf1%26width%3D1080%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 22:04 UTC | #28809</small>]]></content>
+  </entry>
   <entry>
     <title>Indian Vibe-Coding Startup Rocket to Shut Down</title>
     <link href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" rel="alternate" />
