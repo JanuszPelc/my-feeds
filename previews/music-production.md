@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Attention Kmart Shoppers In-Store Music and Audio Archive</h2>
+<a name="story-28818"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fhhzj0sm6BjA%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWyhaMA8%3D%26rs%3DAOn4CLDsrnqmUvhgviHS0IqNPCHI3xnHtA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AttentionShoppers.net presents a digitized collection of background music and announcement tapes broadcast over Kmart store PA systems between 1989 and 1993. Former Kmart employee Mark Davis rescued the cassettes from being discarded and uploaded them to the Internet Archive, preserving approximately 90 hours of soft-pop music, seasonal holiday programming, and in-store advertisements.</p><p>The website features a browser-based streaming interface that allows visitors to select specific monthly tapes or experience a randomized broadcast via a Blue Light Special feature. The collection provides a detailed acoustic record of late-twentieth-century retail environments and commercial audio branding.</p>
+<p>Nov 29 · <a href="https://www.attentionshoppers.net/">attentionshoppers.net</a> | <a href="https://news.ycombinator.com/item?id=50684400">hacker news</a></p>
+<br clear="all" />
+
 <h2>Audible Removes Download Option for Purchased Audiobooks on US Website</h2>
 <a name="story-28783"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.epubor.com%2Fimages%2Fuppic%2Fdownload-button-audible-books.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audible has removed the direct web browser download option for purchased audiobooks on its United States website, leaving desktop users reliant on streaming via the Cloud Player or restricted software like AudibleSync. The change aligns with similar moves by Amazon regarding Kindle e-books and has prompted desktop users to turn to third-party tools such as Libation and OpenAudible for local backups.</p><p>The update restricts direct file downloads to Windows 10 and 11 computers using the AudibleSync application, which limits playback to compatible MP3 players or accessibility devices rather than standard computer media players. While international marketplaces retain web download buttons for now, the policy shift reduces native offline options for desktop users and underscores ongoing industry reliance on streaming and digital rights management controls.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28727"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FRoland-Zenology-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Roland's ZENOLOGY Pro software synthesizer is available for £90 through Plugin Boutique until December 2, down from its standard price of £204. The desktop plugin emulates the ZEN-Core architecture found in Roland's hardware instruments like the FANTOM and JUPITER-X.</p><p>The instrument combines analogue-style modeling with PCM synthesis, offering more than 3,500 presets, 1,840 PCM waveforms, and 90 effects including classic choruses. It also supports Model Expansions to replicate vintage synths such as the JUPITER-8, JUNO-106, and SH-101, allowing users to transfer patches directly to compatible hardware.</p>
 <p>Nov 27 · <a href="https://musictech.com/news/gear/rolands-zenology-pro-is-just-90-this-black-friday/">musictech.com</a> | <a href="https://www.pluginboutique.com/product/1-Instruments/4-Synth/15308-ZENOLOGY-PRO">pluginboutique.com</a></p>
-<br clear="all" />
-
-<h2>MusicTech Highlights Top Studio Gear of 2026</h2>
-<a name="story-28716"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F06%2FAkai-MPC-Sample-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>MusicTech reviewers have selected their favorite hardware and studio equipment of 2026, highlighting a year characterized by affordable synthesizers, innovative microphones, and meaningful product updates.</p><p>The selections include M-Vave’s modifiable FM-1 synth, Shure’s MV360 ambisonic microphone, Expressive E’s Osmose CE controller, and Audient’s next-generation iD audio interfaces, reflecting a broader industry trend toward user-customisable firmware, spatial audio capabilities, and accessible hardware innovation.</p>
-<p>Nov 27 · <a href="https://musictech.com/guides/buyers-guide/musictech-favourite-studio-gear-of-2026/">musictech.com</a></p>
 <br clear="all" />
 
 ---
