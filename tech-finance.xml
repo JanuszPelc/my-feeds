@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-11-28T09:33:00+00:00</updated>
+  <updated>2026-11-28T20:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>World Liberty Financial WLFI Token Drops 50 Percent Following Binance Futures Closures</title>
+    <link href="https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/" rel="alternate" />
+    <id>https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/::v241</id>
+    <published>2026-11-28T20:55:00+00:00</published>
+    <updated>2026-11-28T20:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.binance.com%2Fbapi%2Ffe%2Fgrowth%2Fcoin-price%2Fassets%2Fen-GB%2Fworld-liberty-financial-wlfi.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/">reuters.com</a></small></p><hr/><p>The cryptocurrency token associated with World Liberty Financial, a project backed by the family of Donald Trump, dropped by approximately 50% overnight following the automatic closure of perpetual futures positions on the Binance exchange. World Liberty Financial stated that it had no involvement or control over Binance's actions, explaining that the exchange independently manages its perpetual markets and auto-deleveraging mechanisms.</p><p>Traders reported that positions showing profits prior to the forced settlement ultimately resulted in unexpected losses, prompting Binance to launch a review of market activity and execution data. The sharp decline highlights ongoing volatility in politically linked digital assets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.binance.com%2Fbapi%2Ffe%2Fgrowth%2Fcoin-price%2Fassets%2Fen-GB%2Fworld-liberty-financial-wlfi.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 03:35 UTC | #28776</small>]]></content>
+  </entry>
   <entry>
     <title>Trustly Completes $60 Million Funding Round</title>
     <link href="https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/" rel="alternate" />
@@ -174,14 +183,5 @@
     <updated>2026-11-23T15:21:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiELbkCdQ34XE%2Fv2%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-23/marlowe-raises-277-million-to-bolster-alternatives-to-nvidia-chips">bloomberg.com</a></small></p><hr/><p>Marlowe, a six-month-old startup co-founded by two former Microsoft vice presidents, has raised $277 million in a seed funding round led by Accel. The investment values the company at $1.15 billion and is intended to support the development of cloud infrastructure and performance tools designed to optimize AI hardware from competitors of Nvidia.</p><p>The company aims to provide high-performance alternatives to Nvidia's dominant market share by building infrastructure specifically around AMD accelerators and other non-Nvidia chips. Marlowe plans to open its first data center by the end of 2026 to facilitate these infrastructure offerings.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiELbkCdQ34XE%2Fv2%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 06:50 UTC | #28309</small>]]></content>
-  </entry>
-  <entry>
-    <title>CrowdStrike Agrees to Acquire Zscaler for $43.9 Billion</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-23/crowdstrike-reaches-44-billion-cybersecurity-deal-for-zscaler" rel="alternate" />
-    <id>https://www.bloomberg.com/news/articles/2026-11-23/crowdstrike-reaches-44-billion-cybersecurity-deal-for-zscaler::v241</id>
-    <published>2026-11-23T15:16:00+00:00</published>
-    <updated>2026-11-23T15:16:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmemeburn.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fcrowdstrike-vs-zscaler-forward-sales-valuation-gap.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-23/crowdstrike-reaches-44-billion-cybersecurity-deal-for-zscaler">bloomberg.com</a> | <a href="https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero">ir.crowdstrike.com</a></small></p><hr/><p>CrowdStrike Holdings Inc. has agreed to acquire cybersecurity provider Zscaler Inc. in an all-stock transaction valued at approximately $43.9 billion. Under the terms of the agreement, each Zscaler share will convert into 1.135 CrowdStrike shares, representing a roughly 34% premium.</p><p>The deal combines CrowdStrike’s Falcon endpoint and cloud security platform with Zscaler's network security and zero-trust capabilities, marking one of the largest acquisitions in the cybersecurity sector. The transaction is expected to close in the second half of CrowdStrike's fiscal 2028, pending regulatory approvals and shareholder votes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmemeburn.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fcrowdstrike-vs-zscaler-forward-sales-valuation-gap.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 06:41 UTC | #28305</small>]]></content>
   </entry>
 </feed>

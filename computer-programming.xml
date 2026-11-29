@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Z. D. Smith Publishes Blog Series on Shorthand Systems and Abbreviation Engines</title>
+    <link href="https://blog.zdsmith.com/series/shorthands.html" rel="alternate" />
+    <id>https://blog.zdsmith.com/series/shorthands.html::v241</id>
+    <published>2026-11-28T20:56:00+00:00</published>
+    <updated>2026-11-28T20:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F867244063%2Foriginal%2Fc6f440785e%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.zdsmith.com/series/shorthands.html">blog.zdsmith.com</a> | <a href="https://lobste.rs/s/vvfww6/subset_park_shorthands">lobsters</a></small></p><hr/><p>Z. D. Smith presents a series of essays exploring various shorthand systems, featuring personal projects like Abba, an abbreviation engine written in Python. The series documents the development of alphabetic and phonetic shorthand methods, examining technical hurdles such as character positioning and non-Unicode glyphs.</p><p>The writings trace the evolution of the author's shorthand systems over the years, detailing how custom rulesets and Unicode private use areas can be leveraged to digitize compact writing forms. It serves as an exploration of both historical shorthand techniques and modern computational approaches to text compression and notation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F867244063%2Foriginal%2Fc6f440785e%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 03:36 UTC | #28795</small>]]></content>
+  </entry>
+  <entry>
     <title>Jack Kelly Implements Classic Shift Ciphers in Haskell Using Lens and Finite-Typelits</title>
     <link href="https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html" rel="alternate" />
     <id>https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html::v241</id>
