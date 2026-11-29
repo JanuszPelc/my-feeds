@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-29T04:30:00+00:00</updated>
+  <updated>2026-11-29T04:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>JS Barretto on the Importance of Understanding Complex Software Systems</title>
+    <link href="https://blog.jsbarretto.com/post/understanding" rel="alternate" />
+    <id>https://blog.jsbarretto.com/post/understanding::v241</id>
+    <published>2026-11-29T04:33:00+00:00</published>
+    <updated>2026-11-29T04:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F205393_e5b81b1a010d445096fff0e75840ecd3~mv2.png%2Fv1%2Ffill%2Fw_740%2Ch_404%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F205393_e5b81b1a010d445096fff0e75840ecd3~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.jsbarretto.com/post/understanding">blog.jsbarretto.com</a> | <a href="https://news.ycombinator.com/item?id=50682381">hacker news</a></small></p><hr/><p>Software engineer JS Barretto argues that the defining trait of a true engineer is the refusal to succumb to mysticism or rely on artificial intelligence shortcuts to bypass debugging complex, undocumented legacy systems. He emphasizes that investigating unexpected behaviors rather than blindly accepting quick fixes is essential for genuine technical growth.</p><p>The author warns that an overreliance on automated solutions and escalating system complexity threatens to create technologies that human operators can no longer comprehend, posing broader risks for technical expertise and societal accountability. He contrasts superficial problem-solving with the deep, accumulated institutional knowledge required to untangle opaque failures across traditional software stacks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F205393_e5b81b1a010d445096fff0e75840ecd3~mv2.png%2Fv1%2Ffill%2Fw_740%2Ch_404%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F205393_e5b81b1a010d445096fff0e75840ecd3~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 14:14 UTC | #28812</small>]]></content>
+  </entry>
   <entry>
     <title>Lawrence Paulson Recalls Co-Authoring Paper with Leslie Lamport</title>
     <link href="https://lawrencecpaulson.github.io/2026/08/21/Lamport.html" rel="alternate" />

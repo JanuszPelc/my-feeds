@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-28T21:23:00+00:00</updated>
+  <updated>2026-11-29T04:32:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Department for Work and Pensions Confirms Cyber-Attack on Systems</title>
+    <link href="https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services" rel="alternate" />
+    <id>https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services::v241</id>
+    <published>2026-11-29T04:32:00+00:00</published>
+    <updated>2026-11-29T04:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpearlsolves.com%2Fwp-content%2Fuploads%2F2023%2F12%2FUnderstanding-Day-to-Day-Impact-of-Cyber-Attacks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services">theguardian.com</a></small></p><hr/><p>The Department for Work and Pensions temporarily suspended several online public services, including universal credit and state pension application portals, following the detection of an attempted cyber-attack. Officials confirmed that benefit and pension payments continued as normal and that there was currently no evidence of personal data compromise.</p><p>The government collaborated with the National Cyber Security Centre to investigate the breach and restore internal systems, while assuring claimants that no one would face penalties for missed conditions during the outage. The incident follows recent government warnings regarding heightened cybersecurity risks and a series of digital disruptions affecting various UK public and private sector organizations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpearlsolves.com%2Fwp-content%2Fuploads%2F2023%2F12%2FUnderstanding-Day-to-Day-Impact-of-Cyber-Attacks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 14:13 UTC | #28796</small>]]></content>
+  </entry>
   <entry>
     <title>Gmail Third-Party 'Send As' Discontinuation Impacts Cloudflare Email Routing Users</title>
     <link href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing" rel="alternate" />
