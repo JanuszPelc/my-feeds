@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>US Aerospace and Defense Sector Faces Resource Constraints Amid AI Data Center Boom</h2>
+<a name="story-28773"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ai-infra-link.com%2Fcontent%2Fimages%2Fsize%2Fw960%2F2024%2F06%2Fimage-33.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The US aerospace and defense sector is facing severe production hurdles as it competes with the rapid buildout of AI data centers for critical resources. Leading defense contractors and manufacturers like Boeing are struggling to secure essential components such as memory chips, alongside skilled labor, land, electrical power, and factory infrastructure.</p><p>This resource squeeze coincides with a period of historically high order books and ballooning backlogs driven by a surge in commercial air travel and increased military spending. Industry leaders warn that the intense competition for industrial supplies and infrastructure from technology companies is further straining an already stressed defense industrial base.</p>
+<p>Nov 28 · <a href="https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0">ft.com</a></p>
+<br clear="all" />
+
 <h2>Q.ANT Develops Photonic Processors Using Light Waves for AI Models</h2>
 <a name="story-28771"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftelset.id%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Ftelset-media-stg.b-cdn.net%2F2026%2F11%2Fgenerated-image-1795770118123.webp%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>German hardware startup Q.ANT is developing photonic processors that use waves of light instead of electrons to run complex, non-linear calculations for artificial intelligence models. Designed to work alongside traditional GPUs rather than replace them, these coprocessors aim to drastically reduce the massive energy consumption and cooling requirements associated with modern AI data centers.</p><p>While standard GPUs excel at linear math, photonic processors handle complex equations using light waves, potentially achieving a four-to-five-fold reduction in energy consumption under simulation. Q.ANT has deployed its initial chips to cloud provider IONOS for a developer pilot program, though the technology still faces hurdles regarding software adaptation and supply chain scalability for mass production.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28632"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F671024fa1ddf17faf1e64d01%2F3%3A2%2Fw_2560%2Cc_limit%2F101624-Trump-superdonors-elon-musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elon Musk and SpaceX have announced plans to provide every child in the United States with two shares of SpaceX stock through Trump Accounts, doubling a previous commitment made in October. The combined donation is valued at approximately $18.4 billion.</p><p>Under the plan, one share will be issued directly by SpaceX and the second will come personally from Musk. The initiative builds on earlier stock-gifting proposals involving active Trump Accounts, though parents must take specific action for children to receive the shares.</p>
 <p>Nov 26 · <a href="https://www.bloomberg.com/news/articles/2026-11-26/musk-says-every-us-kid-to-get-two-spacex-shares-doubling-pledge">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Global Memory Chip Shortage Drives Up Electronics Prices Amid AI Demand</h2>
-<a name="story-28620"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbyteiota.com%2Fwp-content%2Fuploads%2F2026%2F01%2Ffeatured-image-3-1200x600.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A severe global memory chip shortage driven by artificial intelligence demand has forced companies worldwide to establish procurement war rooms to secure vital components. Certain chip prices have surged up to tenfold over the past year, driving up overall electronics prices and leading hardware manufacturers to raise product costs.</p><p>Major technology firms have intensified their supply chain efforts by dispatching procurement executives directly to semiconductor manufacturing hubs in South Korea. Industry leaders note that component availability remains severely constrained, with customers receiving only a fraction of their required memory supply as the market struggles to keep pace with demand.</p>
-<p>Nov 26 · <a href="https://www.wsj.com/tech/memory-chip-shortage-ai-electronics-prices-e58a065a?st=Rx7QaC">wsj.com</a></p>
 <br clear="all" />
 
 ---

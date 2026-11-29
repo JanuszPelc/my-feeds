@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-11-28T17:53:00+00:00</updated>
+  <updated>2026-11-28T20:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>US Aerospace and Defense Sector Faces Resource Constraints Amid AI Data Center Boom</title>
+    <link href="https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&amp;sharetype=gift&amp;token=838699d9-46f1-4d5e-8012-243438eac6c0" rel="alternate" />
+    <id>https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&amp;sharetype=gift&amp;token=838699d9-46f1-4d5e-8012-243438eac6c0::v241</id>
+    <published>2026-11-28T20:51:00+00:00</published>
+    <updated>2026-11-28T20:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.ai-infra-link.com%2Fcontent%2Fimages%2Fsize%2Fw960%2F2024%2F06%2Fimage-33.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0">ft.com</a></small></p><hr/><p>The US aerospace and defense sector is facing severe production hurdles as it competes with the rapid buildout of AI data centers for critical resources. Leading defense contractors and manufacturers like Boeing are struggling to secure essential components such as memory chips, alongside skilled labor, land, electrical power, and factory infrastructure.</p><p>This resource squeeze coincides with a period of historically high order books and ballooning backlogs driven by a surge in commercial air travel and increased military spending. Industry leaders warn that the intense competition for industrial supplies and infrastructure from technology companies is further straining an already stressed defense industrial base.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ai-infra-link.com%2Fcontent%2Fimages%2Fsize%2Fw960%2F2024%2F06%2Fimage-33.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 02:27 UTC | #28773</small>]]></content>
+  </entry>
   <entry>
     <title>Q.ANT Develops Photonic Processors Using Light Waves for AI Models</title>
     <link href="https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/" rel="alternate" />
