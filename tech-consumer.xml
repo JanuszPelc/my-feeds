@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-11-29T05:51:00+00:00</updated>
+  <updated>2026-11-29T06:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>UK Government Considers Extending BBC Licence Fee to Streaming Subscribers</title>
+    <link href="https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68" rel="alternate" />
+    <id>https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68::v241</id>
+    <published>2026-11-29T06:11:00+00:00</published>
+    <updated>2026-11-29T06:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1200x675%2Fp0bvs4dq.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68">thetimes.com</a></small></p><hr/><p>The UK government is reportedly exploring plans under the Labour administration to require subscribers of paid streaming services such as Netflix to pay the annual BBC licence fee. The proposed policy is intended to modernize public broadcaster funding and address declining revenue from traditional television households.</p><p>While media reports have detailed the potential inclusion of streaming platforms, officials have framed the concept as part of ongoing funding considerations rather than a confirmed mandate. The proposal has drawn scrutiny regarding its implementation and the fairness of charging households that do not consume traditional BBC broadcasts.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1200x675%2Fp0bvs4dq.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 16:17 UTC | #28801</small>]]></content>
+  </entry>
   <entry>
     <title>Samsung Electronics Prepares Humanoid Robot Prototype for CES Debut</title>
     <link href="https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/" rel="alternate" />
@@ -176,14 +185,5 @@
     <updated>2026-11-24T13:45:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.abijita.com%2Fwp-content%2Fuploads%2F2026%2F11%2FHX2FTbgXMAA0qYK-1200x675.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/">blog.playstation.com</a></small></p><hr/><p>Sony Interactive Entertainment announced that Grand Theft Auto VI achieved the largest launch in PlayStation history following its release. During its opening window through November 22, 2026, the game drew over 39 million unique players on PlayStation 5 and set a new platform record for concurrent players.</p><p>Players cumulatively logged 683 million hours of gameplay during the launch period, averaging 17.4 hours per user exploring the state of Leonida. The historic release also drove a surge in new hardware activations, with Grand Theft Auto VI serving as the first game played on 70 percent of newly connected PlayStation 5 consoles.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.abijita.com%2Fwp-content%2Fuploads%2F2026%2F11%2FHX2FTbgXMAA0qYK-1200x675.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 20:57 UTC | #28393</small>]]></content>
-  </entry>
-  <entry>
-    <title>Epic Games Revises Unreal Engine 6 Plans to Drop Blueprints and Actor Gameplay Framework</title>
-    <link href="https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning" rel="alternate" />
-    <id>https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning::v241</id>
-    <published>2026-11-23T19:51:00+00:00</published>
-    <updated>2026-11-23T19:51:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fkajabi-storefronts-production.kajabi-cdn.com%2Fkajabi-storefronts-production%2Ffile-uploads%2Fsites%2F125332%2Fimages%2Fd6debd7-dcc0-a2c-eaa6-cf011553eda_ae8ea7b4-7811-4f5d-ba41-cdf92dbd668b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning">gamedeveloper.com</a> | <a href="https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6">unrealengine.com</a></small></p><hr/><p>Epic Games has reversed its previous strategy and will completely remove Blueprints and the Actor Gameplay Framework from Unreal Engine 6 at launch rather than phasing them out over time. Instead, the engine will center around Verse and a Scene Graph architecture, with Epic citing rapid advancements in AI tooling to automate or assist project conversion from Unreal Engine 5.</p><p>The decision represents a major shift for developers heavily reliant on Blueprints, which are widely utilized across the industry for scripting and game logic. Industry figures have noted that the pivot toward an AI-driven, prompt-based paradigm complicates cross-disciplinary collaboration, prompting some studios to announce plans to remain on Unreal Engine 5.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fkajabi-storefronts-production.kajabi-cdn.com%2Fkajabi-storefronts-production%2Ffile-uploads%2Fsites%2F125332%2Fimages%2Fd6debd7-dcc0-a2c-eaa6-cf011553eda_ae8ea7b4-7811-4f5d-ba41-cdf92dbd668b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 07:22 UTC | #28362</small>]]></content>
   </entry>
 </feed>
