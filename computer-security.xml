@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-29T19:14:00+00:00</updated>
+  <updated>2026-11-29T21:32:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Magic Pages Shelves €1 Email Inbox Project Due to EU NIS2 Regulations</title>
+    <link href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" rel="alternate" />
+    <id>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/::v241</id>
+    <published>2026-11-29T21:32:00+00:00</published>
+    <updated>2026-11-29T21:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbusiness.telekom.com%2Fstatic%2Fc3aade85fc5fb28a1c0e0d83293dd0ca%2F19a89%2Fnis2_909x558_300dpi.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">jannis.io</a> | <a href="https://news.ycombinator.com/item?id=50690685">hacker news</a></small></p><hr/><p>Magic Pages founder Jannis Fedoruk-Betschki has abandoned plans to offer customers a €1-per-month European email inbox service. Although fully built and tested using open-source software, the service cannot be launched because European cybersecurity legislation classifies email providers as electronic communications services.</p><p>Under the NIS2 directive and the European Electronic Communications Code, this classification subjects the entire hosting company to strict telecom regulations. Furthermore, because telecom rules require cross-border providers to register in every EU member state where they have customers, offering the service would force the small business to navigate regulatory compliance portals across 25 different countries.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbusiness.telekom.com%2Fstatic%2Fc3aade85fc5fb28a1c0e0d83293dd0ca%2F19a89%2Fnis2_909x558_300dpi.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 02:47 UTC | #28847</small>]]></content>
+  </entry>
   <entry>
     <title>Post-Quantum Cryptography Handshakes Bypass Government Internet Censorship</title>
     <link href="https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors" rel="alternate" />
