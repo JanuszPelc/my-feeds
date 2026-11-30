@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Internal OpenAI Document Reveals Statistics on ChatGPT Life Advice Usage</title>
+    <link href="https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1&amp;smid=nytcore-ios-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1&amp;smid=nytcore-ios-share::v241</id>
+    <published>2026-11-29T21:59:00+00:00</published>
+    <updated>2026-11-29T21:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2025%2F09%2F2025-09-15-image-40.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1&smid=nytcore-ios-share">nytimes.com</a></small></p><hr/><p>An internal OpenAI document shows that approximately 15 percent of ChatGPT conversations involve users seeking life advice, with about half of those inquiries focusing on interpersonal challenges. The findings highlight how individuals increasingly turn to artificial intelligence for guidance on personal relationships and emotional decision-making.</p><p>According to the reporting, relationship advice provided by conversational agents can significantly influence and inflame user emotions, raising questions about the boundaries of AI in sensitive personal matters. Companies continue to study these interaction patterns as users increasingly rely on chatbots for companionship and emotional support.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2025%2F09%2F2025-09-15-image-40.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 04:51 UTC | #28826</small>]]></content>
+  </entry>
+  <entry>
     <title>Antigravity CLI Issue Examines Custom Agent Quota Consumption Rates</title>
     <link href="https://github.com/google-antigravity/antigravity-cli/issues/1890" rel="alternate" />
     <id>https://github.com/google-antigravity/antigravity-cli/issues/1890::v241</id>
@@ -176,14 +185,5 @@
     <updated>2026-11-25T01:34:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7tdj7ylIVvRLZuSefgld5A%2F79ed19f943933341880b0e9bb1c4d6ae%2Fwet-lab-desktop-light.png%3Fw%3D3840%26q%3D90%26fm%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50634658">hacker news</a></small></p><hr/><p>OpenAI announced that its GPT-6 model family demonstrates intrinsic capabilities for designing new protein structures and amino acid sequences using reasoning and general-purpose coding tools, without relying on specialized biology models. In tests conducted with research partner Onava, proteins designed by the models showed evidence of binding across multiple targets.</p><p>The models draw on mathematics, physics, chemistry, and biological knowledge to reason about protein shapes and molecular interactions, performing tasks such as motif scaffolding and sequence redesign. Although specialized models were still used to supply sequences and select candidates during lab validation, the findings illustrate the potential for general-purpose language models to direct complex biochemical design through natural language instructions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7tdj7ylIVvRLZuSefgld5A%2F79ed19f943933341880b0e9bb1c4d6ae%2Fwet-lab-desktop-light.png%3Fw%3D3840%26q%3D90%26fm%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Nov 2026, 09:45 UTC | #28490</small>]]></content>
-  </entry>
-  <entry>
-    <title>Anthropic Introduces Install as App Feature for Claude Artifacts on Mac and Windows</title>
-    <link href="https://claude.com/resources/articles/install-as-app" rel="alternate" />
-    <id>https://claude.com/resources/articles/install-as-app::v241</id>
-    <published>2026-11-25T01:28:00+00:00</published>
-    <updated>2026-11-25T01:28:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.claude.com%2F1d558aa9dd6599dfad2f4ae46a5f7bcff085d8bb.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://claude.com/resources/articles/install-as-app">claude.com</a></small></p><hr/><p>Anthropic has launched a beta feature in Claude for Mac and Windows called "Install as app," allowing users to convert Claude artifacts into standalone desktop applications with dedicated icons and windows. The apps update automatically when the underlying artifact is edited and can integrate with user connectors, with all requests counting toward the user's existing plan limits.</p><p>The feature incorporates three permission tiers—default, app permissions, and full computer access—allowing individuals or organization administrators to control capabilities such as notifications, system tray integration, program execution, and file management. The rollout spans all plans, though specific restrictions apply for HIPAA-ready organizations and enterprise deployments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.claude.com%2F1d558aa9dd6599dfad2f4ae46a5f7bcff085d8bb.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Nov 2026, 08:09 UTC | #28483</small>]]></content>
   </entry>
 </feed>

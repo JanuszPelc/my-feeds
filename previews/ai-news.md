@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Internal OpenAI Document Reveals Statistics on ChatGPT Life Advice Usage</h2>
+<a name="story-28826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2025%2F09%2F2025-09-15-image-40.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An internal OpenAI document shows that approximately 15 percent of ChatGPT conversations involve users seeking life advice, with about half of those inquiries focusing on interpersonal challenges. The findings highlight how individuals increasingly turn to artificial intelligence for guidance on personal relationships and emotional decision-making.</p><p>According to the reporting, relationship advice provided by conversational agents can significantly influence and inflame user emotions, raising questions about the boundaries of AI in sensitive personal matters. Companies continue to study these interaction patterns as users increasingly rely on chatbots for companionship and emotional support.</p>
+<p>Nov 29 · <a href="https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1&smid=nytcore-ios-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Antigravity CLI Issue Examines Custom Agent Quota Consumption Rates</h2>
 <a name="story-28829"><img src="https://wsrv.nl/?url=https%3A%2F%2Fantigravity.google%2Fassets%2Fimage%2Fproduct%2Fantigravity-cli%2Fsubagents-functionality.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of GitHub issue 1890 for the Antigravity CLI examines whether running custom agents via the agy command consumes higher Gemini quota per token compared to default agents. Testing across multiple runs on an Enterprise Plus project indicates that custom-agent requests draw allowance proportional to token usage at rates comparable to default requests.</p><p>The investigation highlights potential discrepancies in quota tracking across project tiers and versions, while noting that documentation lacks clarity on plan-specific rate applications. The findings provide empirical comparisons for developers integrating third-party plugins and tools with the CLI.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28610"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-preprint-reports-9-4-bound-for-matrix-multiplication.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Computer scientist Scott Aaronson reflects on a rapid succession of major complexity-theoretic breakthroughs produced using AI systems from OpenAI and Anthropic. He highlights recent preprints establishing lower and upper bounds for longstanding problems, including proving that the matrix multiplication exponent equals nine-fourths and determining the linear circuit complexity of the Fast Fourier Transform.</p><p>Aaronson argues that these developments signal a fundamental transformation in mathematical research, moving from gradual theoretical progress to automated generation of definitive proofs backed by Lean formal certificates. While acknowledging concerns regarding potential cryptographic implications, he emphasizes that the intellectual scope of these discoveries represents a profound paradigm shift for theoretical computer science.</p>
 <p>Nov 25 · <a href="https://scottaaronson.blog/?p=10379">scottaaronson.blog</a> | <a href="https://news.ycombinator.com/item?id=50646108">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI Says Heavy ChatGPT Users May Hit Limits Sooner Amid Chat and Work Merger</h2>
-<a name="story-28584"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.eyerys.com%2Fsites%2Fdefault%2Ffiles%2Fopenai-chatgpt-45.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has begun rolling out a unified Chat and Work experience for ChatGPT, combining usage allowances under a single meter for Pro subscribers. An OpenAI spokesperson stated that while most users will not experience more frequent usage resets, a small fraction of heavy users may exhaust their limits sooner.</p><p>The integration has drawn criticism from subscribers on social media and community forums who fear reduced access to advanced reasoning models without a reduction in subscription fees. OpenAI plans to expand the shared limits more broadly in December, following a similar move by rival Anthropic to merge conversational and work-focused interfaces.</p>
-<p>Nov 25 · <a href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/">techcrunch.com</a> | <a href="https://help.openai.com/en/articles/20001625">help.openai.com</a> | <a href="https://news.ycombinator.com/item?id=50320588">hacker news</a></p>
 <br clear="all" />
 
 ---
