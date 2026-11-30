@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Introduces Standalone Opt-Out for AI Training on Search History</h2>
+<a name="story-28907"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjoindeleteme.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fturningoffyourgeminiactivity-768x605.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google is rolling out a standalone security setting that allows users to decouple their search history from generative AI training data collection. Previously, users were forced into an all-or-nothing choice where opting out of AI training required disabling search history across Google services entirely.</p><p>The policy shift follows mounting pressure from nonprofit advocacy groups and legal scrutiny regarding user consent and forced data collection practices. The new control will become globally available to users over the coming months.</p>
+<p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">blog.google</a></p>
+<br clear="all" />
+
 <h2>Belfort Labs Releases Bel-0 Fully Homomorphic Encrypted AI Chatbot Research Preview</h2>
 <a name="story-28869"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b05f7489c1c2c0e9c925d88%2Fmaster%2Fw_2560%252Cc_limit%2FSecurity_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Belfort Labs, a KU Leuven spin-off, has launched a research preview of Bel-0, described as the first large language model utilizing fully homomorphic encryption. The prototype enables users to submit prompts that remain encrypted during computation on cloud servers, preventing the host from reading incoming queries or generated responses.</p><p>In its current state, the Bel-0 prototype faces severe performance constraints, operating about 70 times slower and costing over 600 times more to run than conventional unencrypted LLMs, while currently relying on a shared server-side key for its public demonstration. Despite these heavy computational costs and temporary limitations, cryptographers consider the release a significant technical stepping stone toward practical privacy-preserving artificial intelligence.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28635"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbusinessmodelanalyst.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fai-distillation-glm52-benchmark-chart-1024x649.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese artificial intelligence labs Z.ai and Moonshot AI are facing potential development delays for their next-generation flagship models as new U.S. export controls and anti-distillation safeguards take effect. Z.ai's 3-trillion-parameter GLM-5.5 reportedly missed its scheduled November release and could be pushed to early 2027 or later.</p><p>The disruptions stem from a U.S. Department of Commerce rule requiring licenses for large overseas compute rentals, alongside Western AI labs tightening anti-distillation measures. These combined pressures are expected to lengthen release cycles and impact the development timelines of advanced AI models in China.</p>
 <p>Nov 26 · <a href="https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/">reuters.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y5y8po/3_trillion_params_glm55_is_delayed_to_2027_q1_or/">r/LocalLLaMA</a></p>
-<br clear="all" />
-
-<h2>Thariq Shihipar Joins OpenAI From Anthropic</h2>
-<a name="story-28633"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.lumacdn.com%2Fcdn-cgi%2Fimage%2Fformat%3Dauto%2Cfit%3Dcover%2Cdpr%3D2%2Cbackground%3Dwhite%2Cquality%3D75%2Cwidth%3D400%2Cheight%3D400%2Fuploads%2Fjc%2Fdc42cf7e-c468-4da5-9bfb-6b8d10fd8ada.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Thariq Shihipar has announced that he is leaving Anthropic to join OpenAI. In a public statement, he reflected positively on his tenure at Anthropic and expressed support for his former colleagues as both organizations advance artificial intelligence development.</p><p>Prior to his move, Shihipar worked as an engineer on Claude Code at Anthropic. His transition follows a series of notable high-profile talent movements across major artificial intelligence laboratories.</p>
-<p>Nov 26 · <a href="https://x.com/trq212/status/2125675533761671405">x.com</a></p>
 <br clear="all" />
 
 ---

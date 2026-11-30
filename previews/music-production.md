@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Excite Audio Bloom Palette Object Lite Offered Free via Plugin Boutique Beat Challenge</h2>
+<a name="story-28918"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbanners.pluginboutique.com%2F61el7fg2iq8lspmimmwonazf3hzf&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Excite Audio's Bloom Palette Object Lite, a sample-based virtual instrument built around everyday household objects, percussion, and acoustic sounds, is available at no cost through a promotional campaign tied to Plugin Boutique's latest beat challenge. Musicians and producers can acquire the plugin by registering with an artist name and email address on the promotion page.</p><p>The giveaway coincides with a music production competition where entrants are tasked with creating an original track using the plugin alongside a self-recorded sound. Submissions are judged by a joint panel representing Plugin Boutique and Excite Audio, competing for a prize pool exceeding $3,500 based on creative sound choices, musical originality, and arrangement progression.</p>
+<p>Nov 30 · <a href="https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/">bedroomproducersblog.com</a> | <a href="https://marketing.pluginboutique.com/p/6D39-RYT/novbeatchallenge">marketing.pluginboutique.com</a></p>
+<br clear="all" />
+
 <h2>Telepathic Instruments Releases Orchid V Plugin</h2>
 <a name="story-28905"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmagneticmag.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_4819-1536x1152.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Telepathic Instruments has released Orchid V, a software plugin version of its hardware chord generator. Available for $149, the VST3 and AU plugin runs on macOS and Windows, enabling users to generate complex chords and basslines using the company's OrChords technology without external hardware.</p><p>The plugin includes over 70 presets designed by Tame Impala’s Kevin Parker using the redesigned Pistil 2.0 soft synth, which is bundled free with the software. Orchid V features multiple performance modes, key-locking capabilities, and voicing controls, expanding access to the songwriting tool previously restricted to the physical device.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28772"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FSoundcraft-mixing-desk-deal%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A vintage 1980s Soundcraft 24-channel analogue mixing desk originating from the late Bruce Haden’s RIC RAC Studios is currently listed on Reverb for £1,679.30, reduced from £2,399. The black console features individual channel VU meters and was used in the production of records by acts including The Sisters of Mercy and Shed Seven before the studio closed in 2022.</p><p>The British-made console includes its original stand, power supply unit, and ribbon connection cables, and is described by the seller as being in good condition. Soundcraft, founded in 1973, established an industry presence with portable mixing consoles like the Series 1, becoming a standard fixture in British studios and live venues.</p>
 <p>Nov 28 · <a href="https://musictech.com/news/gear/get-30-off-a-soundcraft-24-channel-desk-from-the-studio-behind-the-sisters-of-mercy-and-shed-seven-albums/">musictech.com</a> | <a href="https://reverb.com/uk/item/85380812-soundcraft-24-channel-mixing-desk-sisters-of-mercy-shed-seven-1980s-black">reverb.com</a></p>
-<br clear="all" />
-
-<h2>Smart DSP Updates Sublimer and Spatializer to Version 1.5</h2>
-<a name="story-28767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsublimer_present.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Smart DSP has updated its Sublimer loudness enhancer and Spatializer spatialization plugins to version 1.5, introducing native Audio Unit (AU) support for macOS across Intel and Apple Silicon systems. Both plugins feature redesigned user interfaces with in-place A/B comparison and a revamped activation system supporting offline use.</p><p>Sublimer v1.5 adds a new clipper with digital, transformer, and diode character options, alongside improved oversampling and refined gain matching. Meanwhile, Spatializer v1.5 introduces multi-track editing, a level-controlled vertical axis with a frequency-based placement mode, and enhanced performance stability.</p>
-<p>Nov 28 · <a href="https://www.kvraudio.com/news/smart-dsp-updates-spatializer-and-sublimer-to-v1-5-with-au-support-and-more-70254?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70254">kvraudio.com</a> | <a href="https://smartdsp.pro/product/sublimer-vst-plugin/">smartdsp.pro</a></p>
 <br clear="all" />
 
 ---
