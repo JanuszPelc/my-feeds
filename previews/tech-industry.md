@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Mercor Plans Asia Expansion Amid Growing Demand for AI Training Data</h2>
+<a name="story-28849"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Ftechsauce-prod%2Fugc%2Fuploads%2F2026%2F4%2F1200_630_1776737388_mercor_630.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI startup Mercor is planning an expansion into Asia as demand continues to rise for specialized training data used by artificial intelligence laboratories. The company has experienced rapid growth driven by the booming market for high-quality datasets required to train advanced machine learning models.</p><p>The planned regional expansion reflects broader industry trends where AI data providers are scaling their operations internationally to meet heavy consumption from major tech firms and research labs globally. As competition in the AI sector intensifies, companies like Mercor are positioning themselves closer to emerging talent pools and regional client bases.</p>
+<p>Nov 30 · <a href="https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Microchip Technology to Spin Off Data Center Unit as PMC Solutions</h2>
 <a name="story-28848"><img src="https://wsrv.nl/?url=https%3A%2F%2Fyourtechdiet.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMicrochip-Data-Center-AI-696x418.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microchip Technology has announced plans to separate its data center-focused business unit into a new standalone entity named PMC Solutions Inc. Standalone operations for the new unit are scheduled to begin on April 1, with an initial public offering planned within 12 to 18 months.</p><p>Microchip Technology intends to retain at least 80% ownership of PMC Solutions following the spin-off. The move is designed to better position the data center operations as an independent publicly traded company while maintaining a controlling stake.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.wsj.net%2Fpublic%2Fresources%2Fimages%2FB3-AC915_JENWON_J_20180419112136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Reddit COO Jen Wong discussed the platform's long-term user engagement and strategy in an exclusive interview, noting that daily time spent on the site scales significantly as users progress through various life stages. Wong also addressed the platform's evolving relationship with search engines and its long-term positioning amid the growth of artificial intelligence.</p><p>Despite market challenges and declining search referrals noted by leadership earlier in the year, Reddit continues to expand its feature set, including the recent launch of AI-powered product review pages. Wong emphasized the critical role of the platform's independent volunteer moderators, highlighting how upgraded toolkits help manage community growth while preserving their autonomy.</p>
 <p>Nov 28 · <a href="https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/">fortune.com</a></p>
-<br clear="all" />
-
-<h2>Embo Launches with $110M Seed Round to Build AI Robot Brains</h2>
-<p>Embo is a new robotics and artificial intelligence startup developing world models and frontier AI to serve as a general-purpose brain for intelligent robots. By pretraining on massive amounts of internet video and simulating motor skills in diverse scenarios, the company aims to give robots a deep understanding of physical reality and the ability to operate reliably in unfamiliar environments.</p><p>The company has raised a $110 million seed round led by Andreessen Horowitz, with participation from Khosla Ventures, DST Global, NVIDIA, and other strategic investors. Embo's founding team brings experience from organizations like Google DeepMind, Meta Superintelligence Labs, NVIDIA Cosmos, UC Berkeley, and MIT, and plans to use the funding to advance its unified model architecture for humanoid and robotic fleets.</p>
-<p>Nov 28 · <a href="https://embo.com/introducing-embo">embo.com</a></p>
 <br clear="all" />
 
 ---
