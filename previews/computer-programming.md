@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Roc Programming Language Releases Version 0.1.0</h2>
+<a name="story-28932"><img src="https://wsrv.nl/?url=https%3A%2F%2Foylenshpeegul.gitlab.io%2Fblog%2Fposts%2F20250123%2Froc-in-emacs.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Roc programming language has released version 0.1.0, marking its first numbered release after eight years of development. Designed to be fast, friendly, and functional, the language combines memory safety and reliability guarantees with performance approaching languages like Rust and C++.</p><p>Version 0.1.0 supports compilation to standalone binaries with hot reloading or WebAssembly, integrating Hindley-Milner type inference with purity inference and static dispatch. While not yet a stable 1.0 release, the project features robust tooling, a standard library, and community benchmarks demonstrating fast build feedback loops and high server throughput.</p>
+<p>Nov 30 · <a href="https://rtfeldman.com/roc-0.1.0">rtfeldman.com</a> | <a href="https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50698834">hacker news</a></p>
+<br clear="all" />
+
 <h2>Marcin Wichary Examines the Evolution of Computer Power Buttons and Shutdown Prompts</h2>
 <a name="story-28891"><img src="https://wsrv.nl/?url=https%3A%2F%2Funsung.aresluna.org%2F_media%2Fthis-message-has-been-on-the-screen-for-almost-two-hours-now%2F7.1088w.avif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Designer and writer Marcin Wichary explores the historical evolution of computer power buttons, tracing their shift from physical electrical switches to software-controlled signals. This transition introduced power-by-wire mechanics and standardized hardware failsafes, such as holding the button to force a shutdown when operating systems become unresponsive.</p><p>The essay highlights a modern phenomenon where Windows displays a prompt asking users to release the power button while it attempts to finish background tasks. Wichary notes that this complex behavior can sometimes lead to failure modes where systems freeze indefinitely on the shutdown screen, reflecting the growing intricacy of a once-simple interaction.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28793"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.simonwillison.net%2Fstatic%2F2026%2Fkakapo-poster-neon.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Simon Willison argues that recent frontier large language models capable of generating visual assets through code—such as SVG, HTML, and scripting languages—offer greater utility than dedicated bitmap image models. Because these illustrations are defined programmatically, users can directly edit text, modify layouts, and refine components without the distortions typical of text-to-image generators.</p><p>Illustrating the trend using an SVG conservation poster generated via Gemini 4 Neon, Willison highlights how code-driven graphics overcome traditional flat-bitmap limitations and typographic inconsistencies. He notes that text-based LLMs have evolved to handle complex design tasks natively, diminishing the need for specialized image-generation tools in enterprise and development workflows.</p>
 <p>Nov 29 · <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">simonwillison.net</a></p>
-<br clear="all" />
-
-<h2>Verified Garbage Experimental Formally Verified Cryptography Library Announced</h2>
-<a name="story-28810"><img src="https://wsrv.nl/?url=https%3A%2F%2Fverified-garbage.dev%2Fassets%2Fannouncing-verified-garbage%2Fml-kem-ryzen-9950x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Verified Garbage is a new experimental cryptography library that implements algorithms in assembly and formally verifies them in Lean for correctness, well-definedness, and constant-time behavior. The library provides coverage for every cryptographic algorithm used by pyca/cryptography across major instruction sets including x86-64, ARM, PowerPC, and RISC-V.</p><p>Development of the library utilizes large language models to assist with assembly optimization and proof generation across multiple architectures, with core specifications acting as a human-reviewed trusted computing base. Benchmark evaluations against OpenSSL and AWS-LC show competitive performance, and the library is available as Rust crates alongside a provider for integration with rustls.</p>
-<p>Nov 29 · <a href="https://verified-garbage.dev/posts/announcing-verified-garbage/">verified-garbage.dev</a> | <a href="https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally">lobsters</a></p>
 <br clear="all" />
 
 ---

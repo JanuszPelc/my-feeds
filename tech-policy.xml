@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-11-30T09:24:00+00:00</updated>
+  <updated>2026-11-30T15:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Gigabyte Says Nvidia Server Found in China Was Shipped to Malaysia</title>
+    <link href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/" rel="alternate" />
+    <id>https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/::v241</id>
+    <published>2026-11-30T15:46:00+00:00</published>
+    <updated>2026-11-30T15:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fp16-oec-sg.ibyteimg.com%2Ftos-alisg-i-aphluv4xwc-sg%2F45005d17fcd54506a3b849c7dfd1ef0f~tplv-aphluv4xwc-resize-jpeg%3A700%3A0.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/">techcrunch.com</a></small></p><hr/><p>Taiwanese server maker Gigabyte announced that advanced Nvidia-powered AI servers found in a Shanghai data center were initially shipped to an unnamed customer in Malaysia in late 2025. Gigabyte stated that the initial shipment was conducted under required export permits and that it will halt further supplies if any contractual violations are confirmed.</p><p>The announcement follows a Bloomberg report revealing Nvidia Blackwell GB300 and GB200 systems at a Shanghai site linked to Chinese firms. Amid tighter U.S. export controls and Nvidia's recent pause on deliveries to Southeast Asia, Malaysia's trade ministry is investigating local re-export compliance, while Gigabyte is assisting affected customers through the U.S. licensing process.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fp16-oec-sg.ibyteimg.com%2Ftos-alisg-i-aphluv4xwc-sg%2F45005d17fcd54506a3b849c7dfd1ef0f~tplv-aphluv4xwc-resize-jpeg%3A700%3A0.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 20:52 UTC | #28897</small>]]></content>
+  </entry>
   <entry>
     <title>SpaceX and Tesla Merger Talks Face Regulatory Scrutiny in EU and China</title>
     <link href="https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=YjRsD4" rel="alternate" />

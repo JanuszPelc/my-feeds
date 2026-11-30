@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>The Crow Hill Company Releases GUM Virtual Instrument Plugin</h2>
+<a name="story-28903"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FCrow-Hill-Company-Launches-Marshal-Brass-Virtual-Instrument-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Crow Hill Company has released GUM, a virtual instrument plugin that reimagines the 1991 General MIDI standard's 128-instrument list. Designed as a tribute to MIDI, the plugin provides production-ready sounds organized into banks of eight, launching with an initial bank of acoustic and electric pianos, harpsichords, and clavinet.</p><p>GUM is available in free and Pro editions supporting AU, VST, VST3, and AAX formats on macOS and Windows. While both tiers include the same instrument set, the free version features fewer dynamic layers and omits advanced articulations like round robins, whereas the Pro version utilizes tiered introductory pricing that increases as new instrument banks are added.</p>
+<p>Nov 30 · <a href="https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/">bedroomproducersblog.com</a> | <a href="https://thecrowhillcompany.com/tools/gum-free/">thecrowhillcompany.com</a></p>
+<br clear="all" />
+
+<h2>Sweetwater Offers Discount on Alesis Strata Prime Expanded Electronic Drum Set for Cyber Monday</h2>
+<a name="story-28893"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FAlesis-cm-deal-mt%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sweetwater has reduced the price of the Alesis Strata Prime Expanded Electronic Drum Set by $999 for Cyber Monday, lowering it from $4,498 to $3,499. The retailer also discounted the standard six-piece Alesis Strata Prime Electronic Drum Set by $500, bringing it down to $2,999.</p><p>The Strata Prime Expanded kit is a Sweetwater exclusive featuring seven drum pads, six cymbals, shallow shells, a full-sized bass drum, and a 4-post steel rack system. It incorporates dual-zone mesh heads and three-zone 360-degree cymbals, alongside a Prime module touchscreen display with 440 pre-loaded sounds and 75 preset kits.</p>
+<p>Nov 30 · <a href="https://musictech.com/news/gear/cyber-monday-electronic-drumkit-deal/">musictech.com</a> | <a href="https://www.sweetwater.com/store/detail/StrataPExKit--alesis-strata-prime-expanded-electronic-drum-set">sweetwater.com</a></p>
+<br clear="all" />
+
 <h2>Fracture Sounds Releases Blueprint: String Chords for Kontakt Player</h2>
 <a name="story-28904"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffracturesounds.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ffracture-sounds-blueprint-gentle-strings-gui.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Fracture Sounds has released Blueprint: String Chords, a free chamber string ensemble designed for use with Kontakt Player 8 and later. As the 29th instrument in the company's Blueprint series, the library allows users to trigger major and minor chord performances from single notes using a split keyboard layout.</p><p>The instrument features three play modes—Sustain, Staccato, and Performance—alongside controls for dynamics, stereo width, color, and multiple reverb types including convolution. It also includes adjustable close, mid, and far microphone position mixing options to provide realistic chamber ensemble recordings for compositions.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28759"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.audiofanzine.com%2Fimages%2Fu%2Fproduct%2Fnormal%2Fair-music-technology-air-vocal-distortion-338168.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AIR Music Technology is offering its AIR Vocal Distortion plugin for free until December 6, 2026, as part of a Black Friday promotion. Users who pre-registered earlier are receiving their licenses via email, and new users can still sign up on the company website to claim the software.</p><p>The plugin features vintage saturation and heavier overdrive capabilities, complemented by separate input and output filter stages with selectable slopes and a mix knob for parallel processing. It supports Windows and macOS across VST, VST3, AU, and AAX formats, as well as MPC Standalone, with activation managed through the inMusic Software Center.</p>
 <p>Nov 28 · <a href="https://bedroomproducersblog.com/2026/11/28/air-vocal-distortion-free/">bedroomproducersblog.com</a> | <a href="https://www.airmusictech.com/blackfriday/">airmusictech.com</a></p>
-<br clear="all" />
-
-<h2>Ableton Launches Live 13 Public Beta</h2>
-<a name="story-28760"><img src="https://wsrv.nl/?url=https%3A%2F%2Fableton-production.imgix.net%2Flive%2Fscreenshot-session-view.jpg%3Fauto%3Dcompress%2Cformat%26w%3D1920&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ableton has launched the public beta for Live 13, introducing features such as a new step sequencer, a performance mixer, a drum synth, and contextual browsing, with an official commercial release planned for early 2027. The software update also incorporates ARA 2 support and workflow enhancements for music production.</p><p>Eligible owners of previous Live standard and suite editions can participate in the testing phase through Ableton's beta portal. Ahead of the final release, the company has offered promotional discounts on current software and hardware bundles alongside guaranteed upgrade paths.</p>
-<p>Nov 28 · <a href="https://bedroomproducersblog.com/2026/11/28/ableton-live-13-beta/">bedroomproducersblog.com</a> | <a href="https://www.ableton.com/en/blog/live-13-is-coming/">ableton.com</a></p>
-<br clear="all" />
-
-<h2>Audio Assault Releases MrShall 2026BF Free Amp Model for Black Friday</h2>
-<a name="story-28761"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2FOb_xrH2CgQYIu2hpzTZ-wI0Au3DouWQx-xkjLK7u_t4.jpg%3Fauto%3Dwebp%26s%3D9cac22dcbb059552a619256d0928c390dfa8912e&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Audio Assault is offering the MrShall 2026BF guitar amplifier model free of charge for Black Friday. Based on a custom-modified Marshall JMP 2204, the plugin operates inside the free Amp Locker host and features dual voicings, multiple preamp stages, a tight control, and a bright cap switch.</p><p>The plugin includes two distinct modes ranging from a hot-rodded Marshall tone with a heavy midrange to a modern American high-gain sound. It runs on Windows, macOS, and Linux in 64-bit formats including VST3, AU, AAX, and as a standalone application.</p>
-<p>Nov 28 · <a href="https://bedroomproducersblog.com/2026/11/28/audio-assault-mrshall-2026bf/">bedroomproducersblog.com</a> | <a href="https://audioassault.mx/product/MrShall_2026BF">audioassault.mx</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Gigabyte Says Nvidia Server Found in China Was Shipped to Malaysia</h2>
+<a name="story-28897"><img src="https://wsrv.nl/?url=https%3A%2F%2Fp16-oec-sg.ibyteimg.com%2Ftos-alisg-i-aphluv4xwc-sg%2F45005d17fcd54506a3b849c7dfd1ef0f~tplv-aphluv4xwc-resize-jpeg%3A700%3A0.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Taiwanese server maker Gigabyte announced that advanced Nvidia-powered AI servers found in a Shanghai data center were initially shipped to an unnamed customer in Malaysia in late 2025. Gigabyte stated that the initial shipment was conducted under required export permits and that it will halt further supplies if any contractual violations are confirmed.</p><p>The announcement follows a Bloomberg report revealing Nvidia Blackwell GB300 and GB200 systems at a Shanghai site linked to Chinese firms. Amid tighter U.S. export controls and Nvidia's recent pause on deliveries to Southeast Asia, Malaysia's trade ministry is investigating local re-export compliance, while Gigabyte is assisting affected customers through the U.S. licensing process.</p>
+<p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>SpaceX and Tesla Merger Talks Face Regulatory Scrutiny in EU and China</h2>
 <a name="story-28852"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA24jaGt.img%3Fw%3D1376%26h%3D768%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX and Tesla are advancing toward a potential merger that could become the largest corporate combination in history, with a deal possibly materializing before the end of the year. The proposed consolidation would bring together Elon Musk's two most prominent enterprises to streamline his corporate empire.</p><p>The transaction is expected to encounter significant regulatory scrutiny in the European Union and China. In China, where Tesla maintains a massive market presence, potential complications could arise from SpaceX's status as a United States military contractor.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-28682"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F80334c_b73ba4f08d0d44c19a797d6edb837f1f~mv2.png%2Fv1%2Ffill%2Fw_980%2Ch_653%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F80334c_b73ba4f08d0d44c19a797d6edb837f1f~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bipartisan efforts within the U.S. Congress to implement federal oversight for artificial intelligence are gaining momentum as lawmakers attempt to address rapid technological advancements and a growing patchwork of state-level regulations.</p><p>These legislative initiatives encounter substantial obstacles, including slow procedural paces, jurisdictional turf battles among congressional committees, and sharp disagreements over whether federal legislation should preempt existing state laws.</p>
 <p>Nov 27 · <a href="https://www.nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Florida Man Sentenced to 47 Months in Prison for AI Impersonation of Streamer N3on</h2>
-<a name="story-28675"><img src="https://wsrv.nl/?url=https%3A%2F%2Fondrejkrehel.com%2Fwp-content%2Fuploads%2F2026%2F05%2FVoice-Cloning-Scams-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>David Anthony Sanchez of Port St. Lucie, Florida, has been sentenced to 47 months in prison for using artificial intelligence voice cloning and forged identities to impersonate Kick streamer N3on. Sanchez operated online accounts and sent AI-generated voice recordings to trick organizers of a memecoin project into believing the streamer endorsed their venture.</p><p>The scheme resulted in victims transferring approximately $260,000 in cryptocurrency to accounts controlled by Sanchez, who then laundered the funds into U.S. dollars for personal use. He was also ordered to pay restitution to the victims, highlighting the growing prevalence of AI impersonation scams in digital fraud.</p>
-<p>Nov 26 · <a href="https://aftermath.site/n3on-impersonator-ai-prison-260000-dollars-kick-stream/">aftermath.site</a> | <a href="https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer">justice.gov</a></p>
 <br clear="all" />
 
 ---

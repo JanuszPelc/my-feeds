@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-11-30T15:37:00+00:00</updated>
+  <updated>2026-11-30T15:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>The Crow Hill Company Releases GUM Virtual Instrument Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/::v241</id>
+    <published>2026-11-30T15:49:00+00:00</published>
+    <updated>2026-11-30T15:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FCrow-Hill-Company-Launches-Marshal-Brass-Virtual-Instrument-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/">bedroomproducersblog.com</a> | <a href="https://thecrowhillcompany.com/tools/gum-free/">thecrowhillcompany.com</a></small></p><hr/><p>The Crow Hill Company has released GUM, a virtual instrument plugin that reimagines the 1991 General MIDI standard's 128-instrument list. Designed as a tribute to MIDI, the plugin provides production-ready sounds organized into banks of eight, launching with an initial bank of acoustic and electric pianos, harpsichords, and clavinet.</p><p>GUM is available in free and Pro editions supporting AU, VST, VST3, and AAX formats on macOS and Windows. While both tiers include the same instrument set, the free version features fewer dynamic layers and omits advanced articulations like round robins, whereas the Pro version utilizes tiered introductory pricing that increases as new instrument banks are added.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FCrow-Hill-Company-Launches-Marshal-Brass-Virtual-Instrument-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 20:52 UTC | #28903</small>]]></content>
+  </entry>
+  <entry>
+    <title>Sweetwater Offers Discount on Alesis Strata Prime Expanded Electronic Drum Set for Cyber Monday</title>
+    <link href="https://musictech.com/news/gear/cyber-monday-electronic-drumkit-deal/" rel="alternate" />
+    <id>https://musictech.com/news/gear/cyber-monday-electronic-drumkit-deal/::v241</id>
+    <published>2026-11-30T15:43:00+00:00</published>
+    <updated>2026-11-30T15:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FAlesis-cm-deal-mt%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/gear/cyber-monday-electronic-drumkit-deal/">musictech.com</a> | <a href="https://www.sweetwater.com/store/detail/StrataPExKit--alesis-strata-prime-expanded-electronic-drum-set">sweetwater.com</a></small></p><hr/><p>Sweetwater has reduced the price of the Alesis Strata Prime Expanded Electronic Drum Set by $999 for Cyber Monday, lowering it from $4,498 to $3,499. The retailer also discounted the standard six-piece Alesis Strata Prime Electronic Drum Set by $500, bringing it down to $2,999.</p><p>The Strata Prime Expanded kit is a Sweetwater exclusive featuring seven drum pads, six cymbals, shallow shells, a full-sized bass drum, and a 4-post steel rack system. It incorporates dual-zone mesh heads and three-zone 360-degree cymbals, alongside a Prime module touchscreen display with 440 pre-loaded sounds and 75 preset kits.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FAlesis-cm-deal-mt%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 20:51 UTC | #28893</small>]]></content>
+  </entry>
   <entry>
     <title>Fracture Sounds Releases Blueprint: String Chords for Kontakt Player</title>
     <link href="https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/" rel="alternate" />
