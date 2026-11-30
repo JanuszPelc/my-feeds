@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>404 Media Launches Cyber Monday Subscription Sale</h2>
+<a name="story-28889"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsocinator.com%2Fblog%2Fwp-content%2Fuploads%2F2020%2F11%2Fsocinator-cybermonday.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>404 Media is offering a 25 percent discount on annual subscriptions in celebration of Cyber Monday. The limited-time promotion provides readers with a reduced rate for joining the independent, journalist-owned publication.</p><p>Subscribers receive several benefits, including ad-free access to all articles, commenting privileges, an ad-free weekly podcast with bonus content, full-text RSS feeds, and interactive digital events focused on Freedom of Information Act requests. Funds directly support the outlet's investigative reporting on technology, surveillance, and civil liberties.</p>
+<p>Nov 30 · <a href="https://www.404media.co/support-cyber-journalism-with-our-cyber-monday-sale/">404media.co</a></p>
+<br clear="all" />
+
+<h2>AI Data Center Construction Boom Strains Skilled Labor Supply in Texas and U.S.</h2>
+<a name="story-28861"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabileneaidatacenter.com%2Fassets%2Fstargate.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The rapid expansion of artificial intelligence data centers across the United States is straining the construction industry's labor supply, drawing skilled electricians and plumbers away from traditional projects like residential housing. Tech companies constructing massive facilities in regions such as Abilene, Texas, are offering significantly higher wages and on-the-job training, creating severe staffing challenges for local homebuilders and commercial contractors.</p><p>Major technology firms including Meta, Google, and Amazon are investing millions in workforce training initiatives to help bridge the labor gap, such as Meta's American Workforce Academy. Meanwhile, local regulatory pushback and proposed state-level data center moratoriums in Texas following the 2026 midterms introduce new uncertainties for developers rushing to complete existing infrastructure buildouts amidst the ongoing skilled labor deficit.</p>
+<p>Nov 30 · <a href="https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>Savills and CompStak Report Finds AI Firms Accounted for Over 8 Percent of New Manhattan Office Leases</h2>
 <a name="story-28855"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.metro-manhattan.com%2Fwp-content%2Fuploads%2F2025%2F10%2Finfographic_digital_survey.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>According to a joint report by real estate services firm Savills and data provider CompStak, artificial intelligence companies accounted for more than 8 percent of new Manhattan office leasing in the first half of 2026. AI firms leased 1.7 million square feet of space during the period, surpassing their combined totals for the previous two years.</p><p>This surge in demand from technology tenants is contributing to a broader rebound in New York's commercial real estate market, positioning it on a strong trajectory. Analysts note that the rapid expansion reflects a shift toward more institutional leasing patterns among mature AI developers.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28771"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftelset.id%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Ftelset-media-stg.b-cdn.net%2F2026%2F11%2Fgenerated-image-1795770118123.webp%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>German hardware startup Q.ANT is developing photonic processors that use waves of light instead of electrons to run complex, non-linear calculations for artificial intelligence models. Designed to work alongside traditional GPUs rather than replace them, these coprocessors aim to drastically reduce the massive energy consumption and cooling requirements associated with modern AI data centers.</p><p>While standard GPUs excel at linear math, photonic processors handle complex equations using light waves, potentially achieving a four-to-five-fold reduction in energy consumption under simulation. Q.ANT has deployed its initial chips to cloud provider IONOS for a developer pilot program, though the technology still faces hurdles regarding software adaptation and supply chain scalability for mass production.</p>
 <p>Nov 28 · <a href="https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/">wired.com</a></p>
-<br clear="all" />
-
-<h2>Sakana AI CEO David Ha Details Strategy for Homegrown Sawara Model</h2>
-<a name="story-28770"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsakana.ai%2Fassets%2Fapplied-team-intro%2Fhardmaru-v2.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sakana AI CEO David Ha stated that the startup's upcoming foundational model, Sawara, is designed to support Japan's manufacturing and industrial sectors as well as meet domestic cybersecurity and defense needs. The Tokyo-based company plans to begin training Sawara this month, aiming to release a smaller-scale version in early 2027 followed by a larger iteration.</p><p>Ha noted that while enterprise customers can utilize foreign models or Sakana’s existing Fugu and Namazu systems, sensitive applications such as national defense and on-premises deployment require domestic alternatives. Despite speculation regarding an initial public offering in Japan, Ha clarified that the company has no near-term plans to go public.</p>
-<p>Nov 28 · <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Wall Street Journal Profile Examines Nvidia CEO Jensen Huang</h2>
-<a name="story-28757"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvisionarycios.com%2Fwp-content%2Fuploads%2F2026%2F02%2FV-CIO-Nvidia-CEO-Jensen-Huang-Says-AI-Will-Not-Replace-Software-or-Jobs-Source-bloomberg.com-.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A Wall Street Journal profile examines Nvidia Chief Executive Jensen Huang, detailing his leadership style and career trajectory through decades of technological change. Friends and associates describe him as exceptionally resilient, possessing an unrelenting ability to capitalize on adverse situations.</p><p>The piece explores Huang's background, including his early days in competitive table tennis, and how these experiences informed his management of Nvidia. Longtime acquaintances emphasize his pragmatic adaptability and strategic persistence as central to his success in the technology sector.</p>
-<p>Nov 28 · <a href="https://www.wsj.com/business/jensen-huang-nvidia-ping-pong-rise-and-fall-bfd13000?st=NG91Cq">wsj.com</a></p>
 <br clear="all" />
 
 ---
