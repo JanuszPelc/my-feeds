@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Marcin Wichary Examines the Evolution of Computer Power Buttons and Shutdown Prompts</h2>
+<a name="story-28891"><img src="https://wsrv.nl/?url=https%3A%2F%2Funsung.aresluna.org%2F_media%2Fthis-message-has-been-on-the-screen-for-almost-two-hours-now%2F7.1088w.avif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Designer and writer Marcin Wichary explores the historical evolution of computer power buttons, tracing their shift from physical electrical switches to software-controlled signals. This transition introduced power-by-wire mechanics and standardized hardware failsafes, such as holding the button to force a shutdown when operating systems become unresponsive.</p><p>The essay highlights a modern phenomenon where Windows displays a prompt asking users to release the power button while it attempts to finish background tasks. Wichary notes that this complex behavior can sometimes lead to failure modes where systems freeze indefinitely on the shutdown screen, reflecting the growing intricacy of a once-simple interaction.</p>
+<p>Nov 30 · <a href="https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/">unsung.aresluna.org</a> | <a href="https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50680841">hacker news</a></p>
+<br clear="all" />
+
 <h2>Gram Editor 3.6.1 Released with Smooth Cursor Movement and Bug Fixes</h2>
 <a name="story-28859"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgram-editor.com%2Fscreenshot-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gram 3.6.1 has been released, focusing primarily on resolving build issues from the previous version while introducing an opt-in smooth cursor animation feature. The update also brings new format supports, user interface cleanups, and a migration of the project documentation to mdbook for improved searchability and readability.</p><p>Alongside the software update, developer @krig announced the enablement of Ko-fi donations to support ongoing maintenance and development, alongside code downloads hosted on Codeberg. The release follows recent additions including native SuperHTML support, terminal file-opening shortcuts, and various platform-specific clipboard and startup optimizations.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28810"><img src="https://wsrv.nl/?url=https%3A%2F%2Fverified-garbage.dev%2Fassets%2Fannouncing-verified-garbage%2Fml-kem-ryzen-9950x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Verified Garbage is a new experimental cryptography library that implements algorithms in assembly and formally verifies them in Lean for correctness, well-definedness, and constant-time behavior. The library provides coverage for every cryptographic algorithm used by pyca/cryptography across major instruction sets including x86-64, ARM, PowerPC, and RISC-V.</p><p>Development of the library utilizes large language models to assist with assembly optimization and proof generation across multiple architectures, with core specifications acting as a human-reviewed trusted computing base. Benchmark evaluations against OpenSSL and AWS-LC show competitive performance, and the library is available as Rust crates alongside a provider for integration with rustls.</p>
 <p>Nov 29 · <a href="https://verified-garbage.dev/posts/announcing-verified-garbage/">verified-garbage.dev</a> | <a href="https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally">lobsters</a></p>
-<br clear="all" />
-
-<h2>BugStage Git Web Server and Discussion Board Introduced for Single Maintainers</h2>
-<p>BugStage is a Git web server and discussion platform built on PocketBase, tailored for single maintainers managing open-source projects. Eschewing traditional pull requests, the platform utilizes a discussion-first model where users contribute bug fixes and improvements through direct inline code or uploaded git patch files.</p><p>The system currently lacks out-of-the-box CI/CD support and Git hooks, though custom workflows can be implemented using PocketBase server-side hooks. Because it relies on the pure-Go go-git library and restricts full management access to a single maintainer role, the software is optimized for individual project owners rather than large repositories or multi-user teams.</p>
-<p>Nov 29 · <a href="https://bugstage.dev">bugstage.dev</a> | <a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions">lobsters</a></p>
 <br clear="all" />
 
 ---
