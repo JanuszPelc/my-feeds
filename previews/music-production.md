@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Wire Grind Releases BlizzVerb 2 Plugin for Linux</h2>
+<a name="story-28871"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscreenshot_c.1775752243.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Wire Grind has released its BlizzVerb 2 reverb plugin for Linux platforms, supporting Ubuntu 22–26 and Debian 12–13. Building on the realistic acoustic modeling of the original version, the update introduces auxiliary artistic controls and a new "Replace" freeze mode that overwrites sustained reverb when new audio is received.</p><p>The plugin includes features such as dual stereo models for speakers and headphones, echo fluttering, tempo-synchronized predelay, and a high-DPI mode. BlizzVerb 2 is currently available at a discounted introductory price through December 5, 2026, with free updates for existing version 2 users and discounted upgrades available for owners of the original plugin.</p>
+<p>Nov 30 · <a href="https://www.kvraudio.com/news/wire-grind-releases-blizzverb-2-plugin-for-linux-70229?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70229">kvraudio.com</a> | <a href="https://www.wiregrind.com/blizzverb/">wiregrind.com</a></p>
+<br clear="all" />
+
 <h2>Boz Digital Labs ReCoil and UJAM Finisher NEO Offered in JRRshop Bundle Discount</h2>
 <a name="story-28823"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpluginmax.com%2Fwp-content%2Fuploads%2FBoz-Digital-Labs-ReCoil.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>JRRshop is offering a bundle deal featuring Boz Digital Labs ReCoil spring reverb and UJAM Finisher NEO for a combined price of $0.84. Buyers can apply the coupon code GROUP at checkout to achieve the reduced pricing, provided both plugins are added to the cart together.</p><p>Although the product page for ReCoil may temporarily display a higher price before the coupon is applied, the discount code successfully reduces the total. The promotion also permits substituting UJAM Groovemate ONE for Finisher NEO while retaining the discounted bundle rate.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28732"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fm-vave-fm-1-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The pocket-sized, open-source M-Vave FM-1 synthesizer is available at a 20 percent discount on Reverb for Black Friday. The device features six FM operators, 32 algorithms, and compatibility with patches originally created for the Yamaha DX7.</p><p>Released in 2026, the FM-1 has gained widespread attention for its low price and active community firmware ecosystem. User-created projects allow the hardware to function as a groovebox, virtual analog emulator, or generative instrument through custom firmware and software development kits.</p>
 <p>Nov 27 · <a href="https://musictech.com/news/gear/m-vave-fm-1-black-friday-sale/">musictech.com</a></p>
-<br clear="all" />
-
-<h2>Original 1979 Oberheim OB-X Synthesizer Listed on Reverb at Discounted Price</h2>
-<a name="story-28731"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FOberheim-OB-X-on-Reverb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An original 1979 Oberheim OB-X polyphonic analog synthesizer is currently listed on Reverb with a 15% discount, reducing its price from £16,595 to £14,105. Released as Oberheim's first polyphonic synth, the eight-voice instrument features dual VCOs per voice, a 61-key keyboard, and programmable patch memory.</p><p>Only around 800 units of the original OB-X were manufactured before it was discontinued, making surviving hardware rare. The model gained prominence through use by artists such as Rush, Queen, and Madonna during the early 1980s. The current secondhand listing offers the vintage instrument in excellent condition.</p>
-<p>Nov 27 · <a href="https://musictech.com/news/gear/oberheim-ob-x-synth-black-friday-reverb-sale/">musictech.com</a></p>
 <br clear="all" />
 
 ---
