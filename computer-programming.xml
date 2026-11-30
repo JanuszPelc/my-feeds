@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-29T19:20:00+00:00</updated>
+  <updated>2026-11-30T05:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -170,9 +170,9 @@
     <link href="https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/" rel="alternate" />
     <id>https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/::v241</id>
     <published>2026-11-28T09:32:00+00:00</published>
-    <updated>2026-11-28T09:32:00+00:00</updated>
+    <updated>2026-11-30T05:35:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.madrigalgames.com%2Fimages%2Fblog%2F27_so_i_rewrote_my_game_in_c3%2Ftitle_image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/">madrigalgames.com</a> | <a href="https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3">lobsters</a></small></p><hr/><p>Madrigal Games developer Sebastian has ported the codebase of the video game Traction Point from Zig to the C3 programming language. The rewrite was motivated primarily by slow build and linking times in Zig on Windows, whereas C3 reduced full build times from roughly 24 seconds down to approximately 3 seconds.</p><p>Because C3 shares a similar memory model and explicit syntax with Zig, the porting process allowed for a nearly mechanical translation of existing code. Additionally, the developer created SL3—a strict subset of C3 designed for hot-reloadable scripting—to handle rapid iteration in tools like the game's particle editor while maintaining native runtime performance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.madrigalgames.com%2Fimages%2Fblog%2F27_so_i_rewrote_my_game_in_c3%2Ftitle_image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 16:39 UTC | #28774</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/">madrigalgames.com</a> | <a href="https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50671342">hacker news</a></small></p><hr/><p>Madrigal Games developer Sebastian has ported the codebase of the video game Traction Point from Zig to the C3 programming language. The rewrite was motivated primarily by slow build and linking times in Zig on Windows, whereas C3 reduced full build times from roughly 24 seconds down to approximately 3 seconds.</p><p>Because C3 shares a similar memory model and explicit syntax with Zig, the porting process allowed for a nearly mechanical translation of existing code. Additionally, the developer created SL3—a strict subset of C3 designed for hot-reloadable scripting—to handle rapid iteration in tools like the game's particle editor while maintaining native runtime performance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.madrigalgames.com%2Fimages%2Fblog%2F27_so_i_rewrote_my_game_in_c3%2Ftitle_image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 16:39 UTC | #28774</small>]]></content>
   </entry>
   <entry>
     <title>Mark Hopkins's Analysis Argues x86 Opcodes Are Coded in Octal</title>
