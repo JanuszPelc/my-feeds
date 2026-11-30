@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-29T21:32:00+00:00</updated>
+  <updated>2026-11-29T23:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Australia Can Learn From Europe's Open-Source Alternatives to Big Tech</title>
+    <link href="https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387" rel="alternate" />
+    <id>https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387::v241</id>
+    <published>2026-11-29T23:59:00+00:00</published>
+    <updated>2026-11-29T23:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fksp.ca%2Fwp-content%2Fuploads%2F2026%2F01%2Fmicrosoft-outage-2026.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387">theconversation.com</a></small></p><hr/><p>Recent global tech outages have highlighted Australia's heavy reliance on overseas providers like Microsoft and Google for essential digital infrastructure. This growing digital vulnerability has prompted calls to develop sovereign alternatives that prioritize public needs over corporate profits.</p><p>Several European nations are already mitigating these risks by transitioning to open-source software and localized computing systems, such as Austria's military adopting LibreOffice and France developing collaborative public document tools. Australia could follow this model by forming governmental consortia to share technology costs, reviving local email infrastructure, and backing community-driven digital initiatives.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fksp.ca%2Fwp-content%2Fuploads%2F2026%2F01%2Fmicrosoft-outage-2026.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 05:02 UTC | #28840</small>]]></content>
+  </entry>
   <entry>
     <title>Magic Pages Shelves €1 Email Inbox Project Due to EU NIS2 Regulations</title>
     <link href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" rel="alternate" />
