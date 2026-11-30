@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Amazon Web Services Launches AI-Native Quick Docs, Sheets and Slides</h2>
+<a name="story-28880"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2iwdyl.img%3Fw%3D768%26h%3D536%26m%3D6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon Web Services has announced updates to its AWS Quick workspace, introducing AI-native productivity applications called Quick Docs, Quick Sheets, and Quick Slides. The tools are designed to let human employees and AI agents collaborate directly on cloud files, with agents capable of updating data, leaving comments, making tracked changes, and navigating files using a dedicated cursor.</p><p>The launch expands Amazon's presence in the enterprise productivity market following its earlier discontinued WorkDocs service, positioning AWS against competing AI workspace offerings from Microsoft, Google, OpenAI, and Anthropic. Quick Docs is scheduled to enter preview in December, followed by Quick Sheets and Quick Slides in January 2027, with pricing starting at $20 per user per month.</p>
+<p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/">techcrunch.com</a> | <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">aboutamazon.com</a> | <a href="https://news.ycombinator.com/item?id=50697450">hacker news</a></p>
+<br clear="all" />
+
 <h2>Internal OpenAI Document Reveals Statistics on ChatGPT Life Advice Usage</h2>
 <a name="story-28826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2025%2F09%2F2025-09-15-image-40.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An internal OpenAI document shows that approximately 15 percent of ChatGPT conversations involve users seeking life advice, with about half of those inquiries focusing on interpersonal challenges. The findings highlight how individuals increasingly turn to artificial intelligence for guidance on personal relationships and emotional decision-making.</p><p>According to the reporting, relationship advice provided by conversational agents can significantly influence and inflame user emotions, raising questions about the boundaries of AI in sensitive personal matters. Companies continue to study these interaction patterns as users increasingly rely on chatbots for companionship and emotional support.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28670"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.zuiheikeji.org%2Fwp-content%2Fuploads%2F2023%2F05%2F1683928619-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI corrected a billing error originating from the launch of GPT-6.2 that incorrectly discounted usage of the Astra and Sol models for a majority of users.</p><p>With the mistake resolved, identical workloads will now draw down plan allowances at the intended rate, resulting in users hitting their usage caps up to 40 percent faster compared to the previous week.</p>
 <p>Nov 26 · <a href="https://twitter.com/thsottiaux/status/2125784147889393806">x.com</a> | <a href="https://news.ycombinator.com/item?id=50651117">hacker news</a></p>
-<br clear="all" />
-
-<h2>Scott Aaronson Examines Recent AI-Driven Breakthroughs in Mathematical Complexity</h2>
-<a name="story-28610"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-preprint-reports-9-4-bound-for-matrix-multiplication.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Computer scientist Scott Aaronson reflects on a rapid succession of major complexity-theoretic breakthroughs produced using AI systems from OpenAI and Anthropic. He highlights recent preprints establishing lower and upper bounds for longstanding problems, including proving that the matrix multiplication exponent equals nine-fourths and determining the linear circuit complexity of the Fast Fourier Transform.</p><p>Aaronson argues that these developments signal a fundamental transformation in mathematical research, moving from gradual theoretical progress to automated generation of definitive proofs backed by Lean formal certificates. While acknowledging concerns regarding potential cryptographic implications, he emphasizes that the intellectual scope of these discoveries represents a profound paradigm shift for theoretical computer science.</p>
-<p>Nov 25 · <a href="https://scottaaronson.blog/?p=10379">scottaaronson.blog</a> | <a href="https://news.ycombinator.com/item?id=50646108">hacker news</a></p>
 <br clear="all" />
 
 ---

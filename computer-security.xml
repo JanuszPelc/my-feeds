@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-30T00:10:00+00:00</updated>
+  <updated>2026-11-30T13:40:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Japan Overtakes US in Cyberattacks Per Capita Amid AI-Assisted Surge</title>
+    <link href="https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084" rel="alternate" />
+    <id>https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084::v241</id>
+    <published>2026-11-30T13:40:00+00:00</published>
+    <updated>2026-11-30T13:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcyberint.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fp15.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084">ft.com</a></small></p><hr/><p>Japan has surpassed the United States in cyberattacks per capita, driven by a sharp rise in AI-assisted attacks that have compromised popular websites and applications. Analyst estimates indicate that Japan's per-person data breach rate exceeded US levels by late autumn, with hundreds of millions of personal records potentially exposed throughout the year.</p><p>The surge has triggered emergency warnings and heightened scrutiny over national cybersecurity preparedness as automated threat actors increasingly exploit digital vulnerabilities. Officials and security researchers note that the rapid escalation is testing the country's defense mechanisms and infrastructure against more sophisticated, machine-generated intrusion tactics.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyberint.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fp15.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 18:52 UTC | #28858</small>]]></content>
+  </entry>
   <entry>
     <title>Cryptographers Form Cryptography Incident Review Group Amid AI Encryption Rumors</title>
     <link href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/" rel="alternate" />

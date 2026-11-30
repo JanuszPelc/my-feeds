@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Japan Overtakes US in Cyberattacks Per Capita Amid AI-Assisted Surge</h2>
+<a name="story-28858"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyberint.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fp15.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Japan has surpassed the United States in cyberattacks per capita, driven by a sharp rise in AI-assisted attacks that have compromised popular websites and applications. Analyst estimates indicate that Japan's per-person data breach rate exceeded US levels by late autumn, with hundreds of millions of personal records potentially exposed throughout the year.</p><p>The surge has triggered emergency warnings and heightened scrutiny over national cybersecurity preparedness as automated threat actors increasingly exploit digital vulnerabilities. Officials and security researchers note that the rapid escalation is testing the country's defense mechanisms and infrastructure against more sophisticated, machine-generated intrusion tactics.</p>
+<p>Nov 30 · <a href="https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084">ft.com</a></p>
+<br clear="all" />
+
 <h2>Cryptographers Form Cryptography Incident Review Group Amid AI Encryption Rumors</h2>
 <a name="story-28837"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkingy.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fcryptography-incident-review-group-chart.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A coalition of academic and industry cryptographers has established the Cryptography Incident Review Group to evaluate advances in cryptanalysis and assist organizations in responding to potential encryption vulnerabilities. Announced by security researcher Steve Weis, the independent 21-member panel focuses on disclosure coordination, stakeholder communication, and cryptographic resilience strategies.</p><p>The formation of the group coincides with widespread social media speculation and reporting regarding unconfirmed breakthroughs in artificial intelligence research that could potentially undermine current encryption standards. While major industry stakeholders, such as cryptocurrency platform Coinbase, report no actionable evidence of immediate threats to modern cryptography, the panel's establishment highlights growing proactive preparations for potential mathematical breakthroughs.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswikblog.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fdownload-2026-11-27T234143.355-1024x1024.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Allstate has experienced a multiday technology outage affecting its website and mobile application since November 23, disrupting customer access during a major travel week. The insurance company has not publicly disclosed the cause of the system failures.</p><p>The nationwide disruption has drawn scrutiny from state officials, with Oklahoma House Insurance Committee leaders calling on the company to ensure policyholders are not penalized or left without coverage during the outage. Customers have faced difficulties managing claims, payments, and policy details while digital services remain offline.</p>
 <p>Nov 27 · <a href="https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488?st=h32XJK&reflink=desktopwebshare_permalink">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Jan-Lukas Else Examines How AI Revitalized Self-Hosting</h2>
-<a name="story-28692"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.northflank.com%2Fself_hosting_ai_model_9279371abd.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer Jan-Lukas Else reflects on how artificial intelligence has renewed his enthusiasm for self-hosting by significantly reducing the friction involved in managing server infrastructure. By using AI coding agents to interact with configuration files and Git repositories, he can experiment with new services and automation tools with minimal effort.</p><p>The author notes that AI makes complex technologies like NixOS and custom bootc images more approachable, allowing him to build custom tools and automate routine updates through Renovate and CI/CD pipelines. While acknowledging potential trade-offs such as increased maintenance and dependency management, Else emphasizes that the reduction in tedious work has made tinkering with home lab hardware enjoyable again.</p>
-<p>Nov 27 · <a href="https://janlukas.blog/posts/ai-self-hosting">janlukas.blog</a> | <a href="https://news.ycombinator.com/item?id=50660180">hacker news</a></p>
 <br clear="all" />
 
 ---
