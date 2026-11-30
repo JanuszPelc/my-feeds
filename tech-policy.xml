@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-11-29T07:01:00+00:00</updated>
+  <updated>2026-11-29T19:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Authors Amend Lawsuit to Accuse NVIDIA of Seeding Pirated Books and Sharing With Adobe</title>
+    <link href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/" rel="alternate" />
+    <id>https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/::v241</id>
+    <published>2026-11-29T19:17:00+00:00</published>
+    <updated>2026-11-29T19:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fchatgptiseatingtheworld.com%2Fwp-content%2Fuploads%2F2025%2F10%2FScreenshot-2025-10-23-at-7.20.31-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/">torrentfreak.com</a> | <a href="https://news.ycombinator.com/item?id=50689389">hacker news</a></small></p><hr/><p>Book authors have filed an amended class-action complaint accusing NVIDIA of seeding pirated books via BitTorrent after downloading them from shadow libraries including Anna's Archive and Library Genesis. According to the lawsuit, internal documents show that NVIDIA's torrenting code did not disable uploading, resulting in parts of copyrighted works being shared with third parties during the download process.</p><p>The updated complaint also alleges that NVIDIA shared these pirated books with business partners, including Adobe, Cohere, and Imbue, as part of projects to extract text from PDF files for AI training and model development. The claims expand upon ongoing copyright litigation regarding AI training data, with NVIDIA's response to the amended complaint expected in December.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fchatgptiseatingtheworld.com%2Fwp-content%2Fuploads%2F2025%2F10%2FScreenshot-2025-10-23-at-7.20.31-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 01:50 UTC | #28843</small>]]></content>
+  </entry>
   <entry>
     <title>Vladimir Putin Calls for Expanded AI Integration at Russia's AI Journey Conference</title>
     <link href="https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html?unlocked_article_code=1.T1E.8bjf.M3H3TV1ZBJRu&amp;smid=url-share" rel="alternate" />

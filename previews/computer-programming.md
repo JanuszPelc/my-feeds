@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Tldraw Analyzes Selection-Box Hover Areas Across Design Tools</h2>
+<a name="story-28844"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstudiohelp.bricklink.com%2Fhc%2Farticle_attachments%2F23571169385751&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Tldraw creator Steve Ruiz has published a review mapping the selection-box hover areas, including resize edges, corners, and rotation controls, across approximately 20 different design tools. Using an automated script to sweep mouse positions and record cursor changes, the investigation visualizes how popular and niche applications handle overlapping hit areas and interactive geometries.</p><p>The survey reveals significant divergence among applications such as Figma, Sketch, Framer, and Adobe Illustrator, highlighting how implementation differences affect precision editing. Ruiz notes that tldraw intends to refine its own selection geometries for consistency, potentially influencing downstream applications that rely on its software development kit.</p>
+<p>Nov 29 · <a href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas">tldraw.dev</a> | <a href="https://lobste.rs/s/2u2dbq/exhaustive_review_design_tool_hover">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50678242">hacker news</a></p>
+<br clear="all" />
+
 <h2>Critique of Tufte CSS Sidenotes and Semantic Web Issues</h2>
 <a name="story-28839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.drupal.org%2Ffiles%2Fproject-images%2Fsidenotes_desktop_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of Tufte CSS examines how its use of inline elements and checkbox hacks for margin notes breaks HTML semantics. This approach leads to complications with browser reader modes, screen readers, text-mode browsers, and intuitive text selection.</p><p>The author argues that collapsing sidenotes into interactive buttons contradicts Tufte's original design philosophy against visual distractions. As an alternative, placing footnote-based notes directly within the text flow provides a more robust and semantically correct implementation.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fcryptography-240604174641-9f21da6d%2F75%2FCryptography-and-its-types-and-Number-Theory-pptx-29-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jack Kelly details a Haskell implementation of classic cryptographic shift ciphers, including Caesar and Vigenère variants, built to solve a capture-the-flag treasure hunt. The code leverages the finite-typelits library to represent letters as modular values within a type-level natural range.</p><p>To manipulate the text cleanly, the implementation employs combinators from the lens package, such as each traversals and partsOf lenses, allowing for concise functional transformations. Kelly also demonstrates how a custom index-based cipher can be factored into a standard Vigenère cipher using least common multiples.</p>
 <p>Nov 28 · <a href="https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html">jackkelly.name</a> | <a href="https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite">lobsters</a></p>
-<br clear="all" />
-
-<h2>Nex Implements Rotating Matrix Profile Biographies</h2>
-<p>Nex details how they built a system to dynamically rotate over twenty-five different biographies on their Matrix chat profile using custom homeserver modifications. Because Matrix profile biographies are natively static, Nex initially implemented a hardcoded list in their server code before transitioning to sourcing entries from profile key-value stores and eventually account data to bypass size limitations.</p><p>The current implementation selects a random biography template upon each profile request and appends webring navigation links, website references, and entry counters using HTML formatting. Since Matrix servers may cache profile responses, the setup relies on un-cached federated queries to display a fresh biography whenever a user refreshes the profile.</p>
-<p>Nov 28 · <a href="https://nexy.blog/2026/11/13/which-bio/">nexy.blog</a> | <a href="https://lobste.rs/s/lxwds4/rotating_bios_matrix">lobsters</a></p>
 <br clear="all" />
 
 ---
