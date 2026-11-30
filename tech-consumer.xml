@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-11-29T14:39:00+00:00</updated>
+  <updated>2026-11-30T11:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Advent of Code 2026 Programming Puzzle Event Scheduled</title>
+    <link href="https://adventofcode.com/2026/" rel="alternate" />
+    <id>https://adventofcode.com/2026/::v241</id>
+    <published>2026-11-30T11:59:00+00:00</published>
+    <updated>2026-11-30T11:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://adventofcode.com/2026/">adventofcode.com</a> | <a href="https://lobste.rs/s/ckfcg1/advent_code_2026">lobsters</a></small></p><hr/><p>Advent of Code 2026 is an upcoming annual programming event consisting of a series of small algorithmic puzzles designed for a variety of skill levels. Participants can tackle daily challenges starting on December 1st.</p><p>The event is supported by corporate sponsors, including global proprietary trading firm Alber Blanc, and provides a platform for developers worldwide to test and improve their coding skills through practical problem-solving.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 17:55 UTC | #28920</small>]]></content>
+  </entry>
   <entry>
     <title>Police Agencies' Use of Grand Theft Auto VI Imagery Contrasts With Game's Longstanding Satire of Law Enforcement</title>
     <link href="https://theconversation.com/police-are-borrowing-gta-vis-imagery-but-the-game-has-spent-decades-satirizing-them-297614" rel="alternate" />
@@ -176,14 +185,5 @@
     <updated>2026-11-25T01:22:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic1.thegamerimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2022%2F06%2FMew-Truck.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://wheybags.com/blog/pokemon_childhood_version.html">wheybags.com</a> | <a href="https://lobste.rs/s/em9zdb/pokemon_childhood_version_romhack_where">lobsters</a></small></p><hr/><p>Developer wheybags has released Pokemon Childhood Version, a Generation 1 Pokémon romhack that turns classic playground myths and urban legends into actual game mechanics. The project implements longstanding rumors from the original Game Boy titles, allowing players to experience childhood theories that were previously impossible in the official games.</p><p>Key features in the hack include catching Mew beneath the S.S. Anne truck, accessing Bill's garden to capture starter Pokémon and Pikablu, battling Professor Oak after completing the Pokédex, and giving Magikarp's splash attack a one-in-256 chance to instantly knock out an opponent. The romhack is distributed as a patching tool that modifies a user-supplied original ROM, with its source code publicly available on GitHub.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic1.thegamerimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2022%2F06%2FMew-Truck.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Nov 2026, 07:07 UTC | #28518</small>]]></content>
-  </entry>
-  <entry>
-    <title>Grand Theft Auto VI and World of Warcraft: Forever Highlight Appeal of Mundane Gameplay Tasks</title>
-    <link href="https://www.gamedeveloper.com/design/grand-theft-auto-vi-and-world-of-warcraft-forever-show-that-mundanity-is-having-a-moment" rel="alternate" />
-    <id>https://www.gamedeveloper.com/design/grand-theft-auto-vi-and-world-of-warcraft-forever-show-that-mundanity-is-having-a-moment::v241</id>
-    <published>2026-11-24T15:43:00+00:00</published>
-    <updated>2026-11-24T15:43:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt55d46d9586e2d62a%2F6b006b7e56870f552d68ad55%2FULTIMATE_EDITION_SARAS_SALON_03.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/design/grand-theft-auto-vi-and-world-of-warcraft-forever-show-that-mundanity-is-having-a-moment">gamedeveloper.com</a></small></p><hr/><p>In an opinion piece for Game Developer, Bryant Francis examines how major releases like Grand Theft Auto VI and World of Warcraft: Forever incorporate routine tasks and simulation mechanics into big-budget design. The author argues that players are increasingly drawn to low-stakes activities—such as waiting for in-game transit, painting walls, or crafting items—because these elements provide relaxation and immersion without reproducing the frustrating burdens of real life.</p><p>Francis notes that while the simulation genre has long catered to this interest through titles like News Tower and vehicle simulators, high-profile blockbusters succeed by carefully calibrating the friction of these chores. At the same time, the author cautions developers against blindly copying these mechanics into new projects without understanding the underlying design principles, warning that superficial emulation can result in poor execution.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt55d46d9586e2d62a%2F6b006b7e56870f552d68ad55%2FULTIMATE_EDITION_SARAS_SALON_03.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 21:06 UTC | #28429</small>]]></content>
   </entry>
 </feed>
