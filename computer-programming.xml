@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Gram Editor 3.6.1 Released with Smooth Cursor Movement and Bug Fixes</title>
+    <link href="https://gram-editor.com/posts/release-3.6.1/" rel="alternate" />
+    <id>https://gram-editor.com/posts/release-3.6.1/::v241</id>
+    <published>2026-11-30T00:12:00+00:00</published>
+    <updated>2026-11-30T00:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgram-editor.com%2Fscreenshot-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://gram-editor.com/posts/release-3.6.1/">gram-editor.com</a> | <a href="https://lobste.rs/s/6eokxr/gram_3_6_1_released">lobsters</a></small></p><hr/><p>Gram 3.6.1 has been released, focusing primarily on resolving build issues from the previous version while introducing an opt-in smooth cursor animation feature. The update also brings new format supports, user interface cleanups, and a migration of the project documentation to mdbook for improved searchability and readability.</p><p>Alongside the software update, developer @krig announced the enablement of Ko-fi donations to support ongoing maintenance and development, alongside code downloads hosted on Codeberg. The release follows recent additions including native SuperHTML support, terminal file-opening shortcuts, and various platform-specific clipboard and startup optimizations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgram-editor.com%2Fscreenshot-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 09:31 UTC | #28859</small>]]></content>
+  </entry>
+  <entry>
     <title>Porting a Vulkan Game Engine to macOS Using Zig and Translation Layers</title>
     <link href="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/" rel="alternate" />
     <id>https://gamesbymason.com/blog/2026/porting-nyc-to-macos/::v241</id>

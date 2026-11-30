@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Gram Editor 3.6.1 Released with Smooth Cursor Movement and Bug Fixes</h2>
+<a name="story-28859"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgram-editor.com%2Fscreenshot-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Gram 3.6.1 has been released, focusing primarily on resolving build issues from the previous version while introducing an opt-in smooth cursor animation feature. The update also brings new format supports, user interface cleanups, and a migration of the project documentation to mdbook for improved searchability and readability.</p><p>Alongside the software update, developer @krig announced the enablement of Ko-fi donations to support ongoing maintenance and development, alongside code downloads hosted on Codeberg. The release follows recent additions including native SuperHTML support, terminal file-opening shortcuts, and various platform-specific clipboard and startup optimizations.</p>
+<p>Nov 30 · <a href="https://gram-editor.com/posts/release-3.6.1/">gram-editor.com</a> | <a href="https://lobste.rs/s/6eokxr/gram_3_6_1_released">lobsters</a></p>
+<br clear="all" />
+
 <h2>Porting a Vulkan Game Engine to macOS Using Zig and Translation Layers</h2>
 <a name="story-28857"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgamesbymason.com%2Fblog%2F2026%2Fporting-nyc-to-macos%2Fgraphics-apis.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An independent developer details the process of porting a custom Vulkan-based game engine written in Zig to macOS within a single day. By leveraging translation layers such as MoltenVK and KosmicKrisp alongside bundled Vulkan libraries, the engine runs on Apple hardware without requiring a native Metal backend.</p><p>The build and deployment pipeline utilizes Zig to cross-compile binaries for both x86_64 and aarch64 architectures, which are then combined into a universal binary and packaged into an app bundle. The approach enables developers working on Linux or Windows to build, test, and ship macOS versions of their games without needing regular access to Apple hardware.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>BugStage Git Web Server and Discussion Board Introduced for Single Maintainers</h2>
 <p>BugStage is a Git web server and discussion platform built on PocketBase, tailored for single maintainers managing open-source projects. Eschewing traditional pull requests, the platform utilizes a discussion-first model where users contribute bug fixes and improvements through direct inline code or uploaded git patch files.</p><p>The system currently lacks out-of-the-box CI/CD support and Git hooks, though custom workflows can be implemented using PocketBase server-side hooks. Because it relies on the pure-Go go-git library and restricts full management access to a single maintainer role, the software is optimized for individual project owners rather than large repositories or multi-user teams.</p>
 <p>Nov 29 · <a href="https://bugstage.dev">bugstage.dev</a> | <a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions">lobsters</a></p>
-<br clear="all" />
-
-<h2>Eliot Hertenstein Releases Tiny SFO Live Airport Model</h2>
-<a name="story-28805"><img src="https://wsrv.nl/?url=https%3A%2F%2Feliothertenstein.com%2F_next%2Fimage%3Furl%3D%2F_next%2Fstatic%2Fmedia%2Frailmap.471b4f55.png%26w%3D3840%26q%3D75%26dpl%3Ddpl_AFMWkTn2LaJUtajfWAWkQzU5R1BQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Tiny SFO is an interactive live model of San Francisco International Airport developed by Eliot Hertenstein that features real-time aircraft, trains, and air traffic control feeds. The simulation integrates various live data sources, including adsb.fi, flysfo.com, and regional transit feeds for BART and Caltrain.</p><p>Users can explore the detailed miniature layout to monitor flight information, airport conditions, and hidden easter eggs scattered throughout the model. The project provides a comprehensive, scaled-down visualization of regional transit and aviation activity centered around the airport.</p>
-<p>Nov 28 · <a href="https://tinysfo.com/">tinysfo.com</a> | <a href="https://news.ycombinator.com/item?id=50681616">hacker news</a></p>
 <br clear="all" />
 
 ---
