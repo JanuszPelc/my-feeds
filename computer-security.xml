@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-29T23:59:00+00:00</updated>
+  <updated>2026-11-30T00:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Benjamin Cane on Why Failover Systems Must Be Used Frequently</title>
+    <link href="https://bencane.com/posts/2026-11-25-failover-often/" rel="alternate" />
+    <id>https://bencane.com/posts/2026-11-25-failover-often/::v241</id>
+    <published>2026-11-30T00:02:00+00:00</published>
+    <updated>2026-11-30T00:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20211022080407%2Ffailover2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bencane.com/posts/2026-11-25-failover-often/">bencane.com</a> | <a href="https://news.ycombinator.com/item?id=50689816">hacker news</a></small></p><hr/><p>Benjamin Cane argues that unused failover and standby environments frequently fail during actual emergencies due to accumulated stale connections, altered network rules, and expired credentials. Relying on passive systems without regular use leaves critical vulnerabilities hidden until an outage occurs.</p><p>He recommends integrating planned failover operations into routine software deployment cycles to automate procedures, familiarize operations teams, and expose architectural flaws under controlled conditions. Although planned traffic shifts do not replace testing for unexpected infrastructure failures, routine execution ensures platforms are better prepared when emergencies arise.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20211022080407%2Ffailover2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 05:47 UTC | #28851</small>]]></content>
+  </entry>
   <entry>
     <title>Australia Can Learn From Europe's Open-Source Alternatives to Big Tech</title>
     <link href="https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387" rel="alternate" />

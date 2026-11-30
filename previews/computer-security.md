@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Benjamin Cane on Why Failover Systems Must Be Used Frequently</h2>
+<a name="story-28851"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20211022080407%2Ffailover2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Benjamin Cane argues that unused failover and standby environments frequently fail during actual emergencies due to accumulated stale connections, altered network rules, and expired credentials. Relying on passive systems without regular use leaves critical vulnerabilities hidden until an outage occurs.</p><p>He recommends integrating planned failover operations into routine software deployment cycles to automate procedures, familiarize operations teams, and expose architectural flaws under controlled conditions. Although planned traffic shifts do not replace testing for unexpected infrastructure failures, routine execution ensures platforms are better prepared when emergencies arise.</p>
+<p>Nov 30 · <a href="https://bencane.com/posts/2026-11-25-failover-often/">bencane.com</a> | <a href="https://news.ycombinator.com/item?id=50689816">hacker news</a></p>
+<br clear="all" />
+
 <h2>Australia Can Learn From Europe&#x27;s Open-Source Alternatives to Big Tech</h2>
 <a name="story-28840"><img src="https://wsrv.nl/?url=https%3A%2F%2Fksp.ca%2Fwp-content%2Fuploads%2F2026%2F01%2Fmicrosoft-outage-2026.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent global tech outages have highlighted Australia's heavy reliance on overseas providers like Microsoft and Google for essential digital infrastructure. This growing digital vulnerability has prompted calls to develop sovereign alternatives that prioritize public needs over corporate profits.</p><p>Several European nations are already mitigating these risks by transitioning to open-source software and localized computing systems, such as Austria's military adopting LibreOffice and France developing collaborative public document tools. Australia could follow this model by forming governmental consortia to share technology costs, reviving local email infrastructure, and backing community-driven digital initiatives.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28726"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsecuritybridge.com%2Fwp-content%2Fuploads%2F2023%2F03%2FHow-to-detect-script-based-attacks-against-SAP-7-2048x885.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Enterprise software provider SAP has confirmed it is investigating a cybersecurity incident after threat actors targeted its development infrastructure on GitHub. According to internal communications reviewed by German media, attackers compromised employee authentication tokens to access, copy, and alter source code repositories.</p><p>In response to the breach, SAP has replaced signing keys, restricted access to GitHub, and temporarily halted automated development operations. The company stated that its ongoing investigation has found no evidence of unauthorized access to customer business data or that compromised code was integrated into shipped software.</p>
 <p>Nov 27 · <a href="https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/">securityweek.com</a></p>
-<br clear="all" />
-
-<h2>WebRTC Card-Skimming Scripts Discovered on Major Retailer Checkout Pages Ahead of Black Friday</h2>
-<a name="story-28745"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.infohawk.com%2F_app%2Fimmutable%2Fassets%2Fhero.Bde-_Sb9.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security researchers discovered malicious card-skimming scripts utilizing WebRTC data channels planted on the online checkout pages of several major retailers—including Lascana, Samsonite, American Tourister, Revolve, and FWRD—during the week preceding Black Friday. The scripts were injected via altered marketing pixels, CDN files, and cookie-banner settings to harvest payment credentials and personal information directly from mobile device users without triggering standard network security monitors.</p><p>While all affected retailers removed the unauthorized code following notifications ahead of Black Friday, the incident highlights a growing supply-chain vulnerability involving third-party scripts on sensitive checkout pages. Because the exfiltration bypassed standard network restrictions by routing through WebRTC and Cloudflare relays, cybersecurity experts recommend that online merchants strictly restrict third-party code and tracking pixels on payment and login pages.</p>
-<p>Nov 27 · <a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer">infohawk.com</a> | <a href="https://news.ycombinator.com/item?id=50668145">hacker news</a></p>
 <br clear="all" />
 
 ---
