@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-30T15:26:00+00:00</updated>
+  <updated>2026-11-30T16:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Stephan Hagemann Configures Personal Website as Standalone Fediverse and Bluesky Account</title>
+    <link href="https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account" rel="alternate" />
+    <id>https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account::v241</id>
+    <published>2026-11-30T16:27:00+00:00</published>
+    <updated>2026-11-30T16:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstephanhagemann.com%2Fimages%2Fposts%2F2026-10-15-architecture.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account">stephanhagemann.com</a> | <a href="https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media">lobsters</a></small></p><hr/><p>Stephan Hagemann has reconfigured his static personal website to function as its own self-hosted social media account, removing third-party bridging services like Bridgy Fed and webmention.io. The setup utilizes a Fedify-based ActivityPub service, a self-hosted Bluesky Personal Data Server, and a custom Rust webmention receiver to handle replies, likes, and mentions directly through open protocols.</p><p>While the website continues to operate as a static site built from Markdown files in a Git repository, incoming interactions are stored locally and integrated during regular site builds. Following lists are similarly maintained via a local YAML file, allowing social media publishing and interaction to run entirely through self-hosted infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstephanhagemann.com%2Fimages%2Fposts%2F2026-10-15-architecture.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 21:42 UTC | #28937</small>]]></content>
+  </entry>
   <entry>
     <title>Evaluating AI Trustworthiness and Medical Record Security After Medicare Breach</title>
     <link href="https://theconversation.com/can-ai-be-trusted-with-peoples-medical-records-296233" rel="alternate" />

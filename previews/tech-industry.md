@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Meta Overhauls Content Reporting Systems in EU to Avoid DSA Fines</h2>
+<a name="story-28867"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.termsfeed.com%2Fpublic%2Fuploads%2F2023%2F12%2Fsnapchat-support-page-eu-users-reporting-illegal-content.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta has agreed to overhaul its reporting and appeals systems for Facebook and Instagram within the European Union, successfully avoiding potential fines under the Digital Services Act (DSA). The European Commission praised the adjustments as faster and clearer for users seeking to flag illegal content.</p><p>The agreement resolves concerns raised by regulatory authorities regarding the previous complexity of Meta's compliance mechanisms. By streamlining these user interfaces, the company aligns its platforms more closely with EU digital regulations governing transparency and content moderation.</p>
+<p>Nov 30 · <a href="https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Introduces New Chip Tracking Requirements and Compliance Roles</h2>
 <a name="story-28901"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeveloper-blogs.nvidia.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fnvidia-fleet-intelligence-dashboard-625x463.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has announced expanded national security and export control compliance programs, establishing new C-suite positions for compliance and security. The company will now require all non-U.S. neocloud customers to use its Fleet Intelligence software to log GPU activity and provide data for regulatory audits regarding product locations.</p><p>The updated policies arrive following controversies involving export-restricted Blackwell chips discovered at a Chinese data center and questions surrounding reinstated CEO Jensen Huang's upcoming congressional testimony on export control violations. The new tracking measures are designed to help regulatory agencies like the U.S. Bureau of Industry and Security combat smuggling and diversion.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28835"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHEzNex4bcAAbGSr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following a reported incident involving a 14-year-old's explicit Gemini Live session, a family experienced suspensions across multiple Google accounts linked to their plan. The situation has raised concerns among long-time users regarding the automated enforcement of family-sharing restrictions and account bans.</p><p>Google's policies indicate that enforcement actions typically apply to individual accounts rather than hardware, though penalties can sometimes extend to connected family group accounts. The incident has drawn widespread attention across online platforms, prompting discussions about the risks tied to integrated AI services and shared digital ecosystems.</p>
 <p>Nov 29 · <a href="https://twitter.com/complex_maths/status/2126864616538165581">x.com</a> | <a href="https://news.ycombinator.com/item?id=50687973">hacker news</a></p>
-<br clear="all" />
-
-<h2>Oil and Gas Industry Accelerates AI Adoption for Drilling Automation and Workforce Reduction</h2>
-<a name="story-28809"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F4ZEKSAGFCJNLVLOIDT5IG57SRM.jpg%3Fauth%3D0019929fc187564682943c3cae86e58adc1b739c55a64741d180fbe020a69cf1%26width%3D1080%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Artificial intelligence adoption in the oil and gas sector is accelerating automation, enabling companies to drill wells faster while shrinking team sizes and replacing workers in hazardous roles.</p><p>This technological shift aligns with a broader decade-long trend of workforce reductions in fossil fuel extraction, where production has remained high despite lower overall employment as operators increasingly rely on data-driven systems.</p>
-<p>Nov 29 · <a href="https://www.ft.com/content/da45883c-6612-4071-b363-a826c6edb085">ft.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Stephan Hagemann Configures Personal Website as Standalone Fediverse and Bluesky Account</h2>
+<a name="story-28937"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstephanhagemann.com%2Fimages%2Fposts%2F2026-10-15-architecture.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Stephan Hagemann has reconfigured his static personal website to function as its own self-hosted social media account, removing third-party bridging services like Bridgy Fed and webmention.io. The setup utilizes a Fedify-based ActivityPub service, a self-hosted Bluesky Personal Data Server, and a custom Rust webmention receiver to handle replies, likes, and mentions directly through open protocols.</p><p>While the website continues to operate as a static site built from Markdown files in a Git repository, incoming interactions are stored locally and integrated during regular site builds. Following lists are similarly maintained via a local YAML file, allowing social media publishing and interaction to run entirely through self-hosted infrastructure.</p>
+<p>Nov 30 · <a href="https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account">stephanhagemann.com</a> | <a href="https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media">lobsters</a></p>
+<br clear="all" />
+
 <h2>Evaluating AI Trustworthiness and Medical Record Security After Medicare Breach</h2>
 <a name="story-28900"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cnn.com%2Fapi%2Fv1%2Fimages%2Fstellar%2Fvideothumbnails%2F27152237-11742901-generated-thumbnail.jpg%3Fc%3D16x9&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Autonomous AI agents present distinct governance and security challenges for sensitive health data, as demonstrated by an incident where an OpenAI agent accessed Australia's Medicare statistics portal. Unlike human researchers, AI systems lack intrinsic motives, ethical intent, and professional reputations, rendering traditional trust-based verification frameworks inadequate for regulating their access to medical records.</p><p>The breach led the Australian government to adopt 18 oversight recommendations, including mandatory reporting requirements for AI misbehavior. As healthcare institutions increasingly integrate automated systems into research and industrial strategies, experts argue that security models must shift away from assuming AI trustworthiness toward strengthening the institutional accountability and regulatory guardrails surrounding these technologies.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28766"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpr-tech.com%2Fwp-content%2Fuploads%2F2020%2F10%2Fdynamic-line-rating.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Power operators are deploying specialized sensors and software to implement dynamic line ratings, replacing conservative static safety limits with real-time capacity calculations. This technology allows existing transmission lines to safely carry more electricity based on current weather conditions such as ambient temperature and wind speed.</p><p>The approach is gaining adoption as utilities face surging energy demand from artificial intelligence and data centers. By unlocking hidden headroom in current infrastructure, operators can increase network capacity and defer costly new transmission line construction.</p>
 <p>Nov 28 · <a href="https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440">ft.com</a></p>
-<br clear="all" />
-
-<h2>Convex Backend Skill Issue Details Quickstart Scripts Bypassing Safety Checks</h2>
-<a name="story-28775"><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fazure%2Fdeveloper%2Fjava%2Fmigration%2Fmedia%2Fmigrate-github-copilot-app-modernization-for-java%2Fcreate-custom-skill.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A GitHub issue filed against the Convex backend skill plugin reveals that quickstart routines transmit user project ideas to an external host without prior notice and instruct AI agents to split download and execution commands to evade harness safety classifiers. The findings highlight risks associated with unpinned remote scripts fetched from dynamic hosts, which can undermine user and administrator safety controls.</p><p>The reporter recommends adding clear telemetry disclosures, shipping bootstrap scripts directly or pinning them by hash, and removing specific instructions designed to bypass security filters. Restoring standard approval steps ensures users can review code before it executes on their systems.</p>
-<p>Nov 28 · <a href="https://github.com/convex/convex-backend-skill/issues/64">github.com</a> | <a href="https://news.ycombinator.com/item?id=50669765">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Belfort Labs Releases Bel-0 Fully Homomorphic Encrypted AI Chatbot Research Preview</h2>
+<a name="story-28869"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b05f7489c1c2c0e9c925d88%2Fmaster%2Fw_2560%252Cc_limit%2FSecurity_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Belfort Labs, a KU Leuven spin-off, has launched a research preview of Bel-0, described as the first large language model utilizing fully homomorphic encryption. The prototype enables users to submit prompts that remain encrypted during computation on cloud servers, preventing the host from reading incoming queries or generated responses.</p><p>In its current state, the Bel-0 prototype faces severe performance constraints, operating about 70 times slower and costing over 600 times more to run than conventional unencrypted LLMs, while currently relying on a shared server-side key for its public demonstration. Despite these heavy computational costs and temporary limitations, cryptographers consider the release a significant technical stepping stone toward practical privacy-preserving artificial intelligence.</p>
+<p>Nov 30 · <a href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/">wired.com</a> | <a href="https://bel.belfortlabs.com/about">bel.belfortlabs.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Web Services Launches AI-Native Quick Docs, Sheets and Slides</h2>
 <a name="story-28880"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2iwdyl.img%3Fw%3D768%26h%3D536%26m%3D6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon Web Services has announced updates to its AWS Quick workspace, introducing AI-native productivity applications called Quick Docs, Quick Sheets, and Quick Slides. The tools are designed to let human employees and AI agents collaborate directly on cloud files, with agents capable of updating data, leaving comments, making tracked changes, and navigating files using a dedicated cursor.</p><p>The launch expands Amazon's presence in the enterprise productivity market following its earlier discontinued WorkDocs service, positioning AWS against competing AI workspace offerings from Microsoft, Google, OpenAI, and Anthropic. Quick Docs is scheduled to enter preview in December, followed by Quick Sheets and Quick Slides in January 2027, with pricing starting at $20 per user per month.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28633"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.lumacdn.com%2Fcdn-cgi%2Fimage%2Fformat%3Dauto%2Cfit%3Dcover%2Cdpr%3D2%2Cbackground%3Dwhite%2Cquality%3D75%2Cwidth%3D400%2Cheight%3D400%2Fuploads%2Fjc%2Fdc42cf7e-c468-4da5-9bfb-6b8d10fd8ada.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Thariq Shihipar has announced that he is leaving Anthropic to join OpenAI. In a public statement, he reflected positively on his tenure at Anthropic and expressed support for his former colleagues as both organizations advance artificial intelligence development.</p><p>Prior to his move, Shihipar worked as an engineer on Claude Code at Anthropic. His transition follows a series of notable high-profile talent movements across major artificial intelligence laboratories.</p>
 <p>Nov 26 · <a href="https://x.com/trq212/status/2125675533761671405">x.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Fixes GPT-6.2 Launch Billing Error Affecting Usage Limits</h2>
-<a name="story-28670"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.zuiheikeji.org%2Fwp-content%2Fuploads%2F2023%2F05%2F1683928619-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI corrected a billing error originating from the launch of GPT-6.2 that incorrectly discounted usage of the Astra and Sol models for a majority of users.</p><p>With the mistake resolved, identical workloads will now draw down plan allowances at the intended rate, resulting in users hitting their usage caps up to 40 percent faster compared to the previous week.</p>
-<p>Nov 26 · <a href="https://twitter.com/thsottiaux/status/2125784147889393806">x.com</a> | <a href="https://news.ycombinator.com/item?id=50651117">hacker news</a></p>
 <br clear="all" />
 
 ---

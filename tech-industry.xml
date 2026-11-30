@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-11-30T16:17:00+00:00</updated>
+  <updated>2026-11-30T16:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Meta Overhauls Content Reporting Systems in EU to Avoid DSA Fines</title>
+    <link href="https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/" rel="alternate" />
+    <id>https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/::v241</id>
+    <published>2026-11-30T16:25:00+00:00</published>
+    <updated>2026-11-30T16:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.termsfeed.com%2Fpublic%2Fuploads%2F2023%2F12%2Fsnapchat-support-page-eu-users-reporting-illegal-content.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/">reuters.com</a></small></p><hr/><p>Meta has agreed to overhaul its reporting and appeals systems for Facebook and Instagram within the European Union, successfully avoiding potential fines under the Digital Services Act (DSA). The European Commission praised the adjustments as faster and clearer for users seeking to flag illegal content.</p><p>The agreement resolves concerns raised by regulatory authorities regarding the previous complexity of Meta's compliance mechanisms. By streamlining these user interfaces, the company aligns its platforms more closely with EU digital regulations governing transparency and content moderation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.termsfeed.com%2Fpublic%2Fuploads%2F2023%2F12%2Fsnapchat-support-page-eu-users-reporting-illegal-content.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 21:42 UTC | #28867</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia Introduces New Chip Tracking Requirements and Compliance Roles</title>
     <link href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/" rel="alternate" />
