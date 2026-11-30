@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Microchip Technology to Spin Off Data Center Unit as PMC Solutions</h2>
+<a name="story-28848"><img src="https://wsrv.nl/?url=https%3A%2F%2Fyourtechdiet.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMicrochip-Data-Center-AI-696x418.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microchip Technology has announced plans to separate its data center-focused business unit into a new standalone entity named PMC Solutions Inc. Standalone operations for the new unit are scheduled to begin on April 1, with an initial public offering planned within 12 to 18 months.</p><p>Microchip Technology intends to retain at least 80% ownership of PMC Solutions following the spin-off. The move is designed to better position the data center operations as an independent publicly traded company while maintaining a controlling stake.</p>
+<p>Nov 30 · <a href="https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>UK Business Investment Boosted by AI Software Spending and Data Center Construction</h2>
 <a name="story-28846"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt6b0f74e5591baa03%2Fblte51b75943fa94013%2F63197d64cdee0b4923f509bc%2F7492.png%3Fwidth%3D700%26auto%3Dwebp%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI-driven corporate software spending and data center construction are driving a recovery in UK business investment, helping reverse years of post-Brexit stagnation. This broader surge in corporate capital expenditure has surpassed economic forecasts and renewed optimism regarding a potential long-term productivity revival.</p><p>The recent upswing is reflected in official Office for National Statistics data incorporating redefined digital infrastructure measurements. However, economists and institutions like the Bank of England continue to debate the extent to which these technology-focused investments are immediately translating into broader, measurable productivity gains across the wider economy.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Embo Launches with $110M Seed Round to Build AI Robot Brains</h2>
 <p>Embo is a new robotics and artificial intelligence startup developing world models and frontier AI to serve as a general-purpose brain for intelligent robots. By pretraining on massive amounts of internet video and simulating motor skills in diverse scenarios, the company aims to give robots a deep understanding of physical reality and the ability to operate reliably in unfamiliar environments.</p><p>The company has raised a $110 million seed round led by Andreessen Horowitz, with participation from Khosla Ventures, DST Global, NVIDIA, and other strategic investors. Embo's founding team brings experience from organizations like Google DeepMind, Meta Superintelligence Labs, NVIDIA Cosmos, UC Berkeley, and MIT, and plans to use the funding to advance its unified model architecture for humanoid and robotic fleets.</p>
 <p>Nov 28 · <a href="https://embo.com/introducing-embo">embo.com</a></p>
-<br clear="all" />
-
-<h2>European Central Bank Reports European Workers&#x27; AI Use On Par With US Peers</h2>
-<a name="story-28733"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmyassets.theedgemalaysia.com%2Fpics%2F2026%2Feuchart476710766_20261127193217_enlfau.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>According to a European Central Bank survey, 44% of employed euro area consumers reported using artificial intelligence at least weekly at work in August, matching the adoption rate of their US peers. Furthermore, 18% of European workers indicated they used AI on a daily basis, surpassing levels recorded in the United States.</p><p>The findings stem from the ECB's Consumer Expectations Survey, though officials note that direct comparisons between the ECB and US Gallup surveys carry methodological caveats. While adoption rates have climbed significantly across the region, economists point out that productivity gains and implementation barriers remain unevenly distributed among workers and firms.</p>
-<p>Nov 27 · <a href="https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says">bloomberg.com</a> | <a href="https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html">ecb.europa.eu</a></p>
 <br clear="all" />
 
 ---
