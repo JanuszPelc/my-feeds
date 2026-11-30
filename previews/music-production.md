@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Fracture Sounds Releases Blueprint: String Chords for Kontakt Player</h2>
+<a name="story-28904"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffracturesounds.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ffracture-sounds-blueprint-gentle-strings-gui.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Fracture Sounds has released Blueprint: String Chords, a free chamber string ensemble designed for use with Kontakt Player 8 and later. As the 29th instrument in the company's Blueprint series, the library allows users to trigger major and minor chord performances from single notes using a split keyboard layout.</p><p>The instrument features three play modes—Sustain, Staccato, and Performance—alongside controls for dynamics, stereo width, color, and multiple reverb types including convolution. It also includes adjustable close, mid, and far microphone position mixing options to provide realistic chamber ensemble recordings for compositions.</p>
+<p>Nov 30 · <a href="https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/">bedroomproducersblog.com</a> | <a href="https://fracturesounds.com/product/blueprint-string-chords/">fracturesounds.com</a></p>
+<br clear="all" />
+
 <h2>PSPaudioware Releases PSP stereoEnhancer2 Audio Plugin</h2>
 <a name="story-28876"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpsp_stereoenhancer2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PSPaudioware has launched PSP stereoEnhancer2, an advanced audio plugin designed to create and enhance stereo imaging for both mono and stereo sources. The software incorporates five processing modes that combine transparent side-channel enhancement, classic delay-based algorithms from earlier versions, and a new filter-bank algorithm for frequency-selective manipulation.</p><p>The plugin includes tools for targeted frequency adjustments, high-frequency emphasis, and detailed monitoring options like a goniometer and correlation meter. Available in VST2, VST3, AU, and AAX formats for macOS and Windows, it is currently offered at an introductory price through December 14, 2026, with additional discounts available for registered users of previous PSP stereo tools.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28761"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2FOb_xrH2CgQYIu2hpzTZ-wI0Au3DouWQx-xkjLK7u_t4.jpg%3Fauto%3Dwebp%26s%3D9cac22dcbb059552a619256d0928c390dfa8912e&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio Assault is offering the MrShall 2026BF guitar amplifier model free of charge for Black Friday. Based on a custom-modified Marshall JMP 2204, the plugin operates inside the free Amp Locker host and features dual voicings, multiple preamp stages, a tight control, and a bright cap switch.</p><p>The plugin includes two distinct modes ranging from a hot-rodded Marshall tone with a heavy midrange to a modern American high-gain sound. It runs on Windows, macOS, and Linux in 64-bit formats including VST3, AU, AAX, and as a standalone application.</p>
 <p>Nov 28 · <a href="https://bedroomproducersblog.com/2026/11/28/audio-assault-mrshall-2026bf/">bedroomproducersblog.com</a> | <a href="https://audioassault.mx/product/MrShall_2026BF">audioassault.mx</a></p>
-<br clear="all" />
-
-<h2>Karanyi Sounds Releases Brigade Free Vocal Multiplier Plugin</h2>
-<a name="story-28762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgregkocis.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fkaranyisounds-free-plugin.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Karanyi Sounds has released Brigade, a vocal multiplier plugin for macOS and Windows, as a permanent free download. Derived from the crowd effect in the company's Voicemax tool, the plugin builds up to 24 harmonic singers around a lead vocal or monophonic instrument line with subtle variations in timing and pitch.</p><p>The plugin interface features a virtual stage where users can position singers, adjust stereo spread, and modify formant depths. It includes built-in hall and cloud reverb options, alongside harmony tracking supporting thirds and octaves. Available in VST3, AU, and AAX formats, Brigade requires email registration to obtain a permanent license key.</p>
-<p>Nov 28 · <a href="https://bedroomproducersblog.com/2026/11/28/karanyi-sounds-brigade-free/">bedroomproducersblog.com</a> | <a href="https://karanyisounds.com/products/brigade">karanyisounds.com</a></p>
 <br clear="all" />
 
 ---
