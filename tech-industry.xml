@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-11-30T14:31:00+00:00</updated>
+  <updated>2026-11-30T15:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Apple Strikes Content Partnerships With News Publishers for Siri AI</title>
+    <link href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" rel="alternate" />
+    <id>https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/::v241</id>
+    <published>2026-11-30T15:06:00+00:00</published>
+    <updated>2026-11-30T15:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcio.eletsonline.com%2Fwp-content%2Fuploads%2F2026%2F06%2FSiri-Apple-AI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">techcrunch.com</a> | <a href="https://www.apple.com/cm/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/">apple.com</a></small></p><hr/><p>Apple has announced content partnerships with numerous news publishers to integrate real-time and archival reporting into Siri AI's general-knowledge answers. Participating organizations include the Associated Press, BBC, CNN, The Washington Post, and various regional outlets, with responses providing direct links to sources.</p><p>The collaborations contrast with the copyright lawsuits facing other artificial intelligence companies, reflecting a more collaborative approach by Apple. The expanded news integration supports the upgraded Siri AI launched earlier this year under Apple Intelligence, aiming to provide more reliable and up-to-date responses.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcio.eletsonline.com%2Fwp-content%2Fuploads%2F2026%2F06%2FSiri-Apple-AI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 20:14 UTC | #28892</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon Prepares Direct Sales of Custom AI Chips to Compete With Nvidia</title>
     <link href="https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia" rel="alternate" />
@@ -343,13 +352,5 @@
     <updated>2026-11-25T22:45:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F01%2FGettyImages-2256813240.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/">techcrunch.com</a> | <a href="https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3667832">spglobal.com</a></small></p><hr/><p>S&amp;P Global Ratings is reviewing Nvidia for a potential credit downgrade, which could lower its AA rating to AA- within 90 days. The ratings agency cited governance concerns, weak executive oversight, and key-man risks highlighted by the recent brief ouster and reinstatement of CEO Jensen Huang.</p><p>While Nvidia is expected to maintain its investment-grade status, a lower rating could increase its borrowing expenses. It may also force the company to provide larger financial guarantees for infrastructure partners and neoclods relying on Nvidia-backed debt arrangements to fund massive AI projects.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F01%2FGettyImages-2256813240.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Nov 2026, 03:45 UTC | #28596</small>]]></content>
-  </entry>
-  <entry>
-    <title>US FCC Authorizes SpaceX Starmind Constellation for Space Data Centers</title>
-    <link href="https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/" rel="alternate" />
-    <id>https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/::v241</id>
-    <published>2026-11-25T20:13:00+00:00</published>
-    <updated>2026-11-25T20:13:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/">reuters.com</a> | <a href="https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0">fcc.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1y5jd03/us_authorizes_spacex_to_deploy_1_million/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50644856">hacker news</a></small></p><hr/><p>The US Federal Communications Commission has authorized SpaceX to deploy a constellation of one million "Starmind" satellites designed to operate space-based data centers. The approval permits the company to build out orbital infrastructure intended for advanced data processing in space.</p><p>The decision represents a significant expansion of SpaceX's orbital ambitions beyond its existing broadband networks. The system is subject to specific regulatory requirements, including compliance with orbital debris rules and provisions for radiofrequency tracking and telemetry links.</p><hr/><small>26 Nov 2026, 03:33 UTC | #28573</small>]]></content>
   </entry>
 </feed>

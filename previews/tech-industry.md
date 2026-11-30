@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Apple Strikes Content Partnerships With News Publishers for Siri AI</h2>
+<a name="story-28892"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcio.eletsonline.com%2Fwp-content%2Fuploads%2F2026%2F06%2FSiri-Apple-AI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Apple has announced content partnerships with numerous news publishers to integrate real-time and archival reporting into Siri AI's general-knowledge answers. Participating organizations include the Associated Press, BBC, CNN, The Washington Post, and various regional outlets, with responses providing direct links to sources.</p><p>The collaborations contrast with the copyright lawsuits facing other artificial intelligence companies, reflecting a more collaborative approach by Apple. The expanded news integration supports the upgraded Siri AI launched earlier this year under Apple Intelligence, aiming to provide more reliable and up-to-date responses.</p>
+<p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">techcrunch.com</a> | <a href="https://www.apple.com/cm/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/">apple.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Prepares Direct Sales of Custom AI Chips to Compete With Nvidia</h2>
 <a name="story-28863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2024%2F11%2FAmazon-Takes-on-Nvidia-with-the-Debut-of-Trainium-2-AI-Chip.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon is expanding its custom semiconductor strategy by preparing to sell its Trainium artificial intelligence chips directly to third-party corporate customers by 2027. Developed over the past decade through its Annapurna Labs acquisition, the silicon has primarily been used internally and rented out through Amazon Web Services to support large-scale AI workloads.</p><p>The move escalates Amazon's competition with market leader Nvidia by offering enterprises an alternative hardware supply chain for training and running advanced machine learning models. Executives project the custom chip operations could scale into a multi-billion-dollar business reaching up to $100 billion, depending on broader market adoption and third-party data center integration.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>US Law Firms Delay Private Equity Sales Amid AI Billing Uncertainty</h2>
 <p>US law firms considering sales to private equity have delayed their decisions as investors seek assurances that these practices will adapt to artificial intelligence with new billing methods. Investors are questioning whether traditional hourly billing models and annual rate increases will remain viable as AI adoption reshapes legal work.</p><p>The hesitation highlights growing tension between private equity backers and legal institutions over how automation will alter revenue generation and efficiency. Prospective buyers are increasingly demanding clear strategies for integrating technology and modifying billing structures before committing capital to acquisitions.</p>
 <p>Nov 29 · <a href="https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958">ft.com</a></p>
-<br clear="all" />
-
-<h2>US Aerospace and Defense Sector Faces Resource Constraints Amid AI Data Center Boom</h2>
-<a name="story-28773"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ai-infra-link.com%2Fcontent%2Fimages%2Fsize%2Fw960%2F2024%2F06%2Fimage-33.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The US aerospace and defense sector is facing severe production hurdles as it competes with the rapid buildout of AI data centers for critical resources. Leading defense contractors and manufacturers like Boeing are struggling to secure essential components such as memory chips, alongside skilled labor, land, electrical power, and factory infrastructure.</p><p>This resource squeeze coincides with a period of historically high order books and ballooning backlogs driven by a surge in commercial air travel and increased military spending. Industry leaders warn that the intense competition for industrial supplies and infrastructure from technology companies is further straining an already stressed defense industrial base.</p>
-<p>Nov 28 · <a href="https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0">ft.com</a></p>
 <br clear="all" />
 
 ---
