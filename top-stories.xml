@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-11-30T22:59:00+00:00</updated>
+  <updated>2026-11-30T23:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Anthropic Delays Next AI Model as CEO Dario Amodei Calls for Frontier AI Regulation</title>
+    <link href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" rel="alternate" />
+    <id>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/::v241</id>
+    <published>2026-11-30T23:51:00+00:00</published>
+    <updated>2026-11-30T23:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fe01-elmundo.uecdn.es%2Fassets%2Fmultimedia%2Fimagenes%2F2026%2F05%2F07%2F17781800310332.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">techcrunch.com</a> | <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">darioamodei.com</a> | <a href="https://news.ycombinator.com/item?id=50699609">hacker news</a></small></p><hr/><p>Anthropic has delayed the pre-training of its next major AI model by at least six weeks, shifting the timeline from November to January to focus on model weight security and alignment. In an essay detailing the decision, CEO Dario Amodei also announced a unilateral commitment to a 14-day hold before applying new frontier models to future research, while reiterating his calls for government-backed safety regulations.</p><p>Amodei's proposed legislation includes mandatory capability thresholds overseen by qualified government agencies and waiting periods designed to prevent rapid recursive self-improvement. However, critics have questioned Anthropic's regulatory stance, pointing to past lobbying efforts that sought to preempt state-level safety laws and restrict broad enforcement authority to specific federal departments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fe01-elmundo.uecdn.es%2Fassets%2Fmultimedia%2Fimagenes%2F2026%2F05%2F07%2F17781800310332.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 21:05 UTC | #28899 | t,hr</small>]]></content>
+  </entry>
   <entry>
     <title>N. Kaluđerović Discovers Counterexample to Theorem B in Knuth's Algorithm D</title>
     <link href="https://kolja.rs/algorithm-d/" rel="alternate" />

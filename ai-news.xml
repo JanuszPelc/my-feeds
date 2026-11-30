@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-11-30T17:03:00+00:00</updated>
+  <updated>2026-11-30T17:34:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Google Plans to Evolve Search Into Personal Knowledge Agent</title>
+    <link href="https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11" rel="alternate" />
+    <id>https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11::v241</id>
+    <published>2026-11-30T17:34:00+00:00</published>
+    <updated>2026-11-30T17:34:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fvinoth12940.github.io%2Fblog%2Farticles%2Fgenai-20260520-google-agentic-search%2Fimages%2F04_search_agents_map.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11">businessinsider.com</a></small></p><hr/><p>Google has outlined an internal roadmap to transform its search engine into a proactive personal knowledge agent by 2027 and beyond. According to a document shared with employees by Google Search chief Liz Reid, the vision shifts the platform from link retrieval and AI summaries to an integrated tool that understands user context, preferences, and subscriptions to complete tasks on their behalf.</p><p>The strategic pivot comes as Google faces pressure from rival AI agents and financial challenges following a third-quarter search revenue miss. Realizing this vision will require deep user integration with apps and personal data, raising questions about privacy and how Google plans to sustain its massive advertising model as users interact differently with AI-driven search features.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fvinoth12940.github.io%2Fblog%2Farticles%2Fgenai-20260520-google-agentic-search%2Fimages%2F04_search_agents_map.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 23:50 UTC | #28879</small>]]></content>
+  </entry>
   <entry>
     <title>Molecule.one and Google Demonstrate Autonomous AI Chemistry Discovery</title>
     <link href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/" rel="alternate" />
@@ -176,14 +185,5 @@
     <updated>2026-11-25T20:15:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-preprint-reports-9-4-bound-for-matrix-multiplication.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://scottaaronson.blog/?p=10379">scottaaronson.blog</a> | <a href="https://news.ycombinator.com/item?id=50646108">hacker news</a></small></p><hr/><p>Computer scientist Scott Aaronson reflects on a rapid succession of major complexity-theoretic breakthroughs produced using AI systems from OpenAI and Anthropic. He highlights recent preprints establishing lower and upper bounds for longstanding problems, including proving that the matrix multiplication exponent equals nine-fourths and determining the linear circuit complexity of the Fast Fourier Transform.</p><p>Aaronson argues that these developments signal a fundamental transformation in mathematical research, moving from gradual theoretical progress to automated generation of definitive proofs backed by Lean formal certificates. While acknowledging concerns regarding potential cryptographic implications, he emphasizes that the intellectual scope of these discoveries represents a profound paradigm shift for theoretical computer science.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-preprint-reports-9-4-bound-for-matrix-multiplication.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Nov 2026, 03:45 UTC | #28610</small>]]></content>
-  </entry>
-  <entry>
-    <title>OpenAI Says Heavy ChatGPT Users May Hit Limits Sooner Amid Chat and Work Merger</title>
-    <link href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/" rel="alternate" />
-    <id>https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/::v241</id>
-    <published>2026-11-25T20:04:00+00:00</published>
-    <updated>2026-11-25T20:04:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.eyerys.com%2Fsites%2Fdefault%2Ffiles%2Fopenai-chatgpt-45.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/">techcrunch.com</a> | <a href="https://help.openai.com/en/articles/20001625">help.openai.com</a> | <a href="https://news.ycombinator.com/item?id=50320588">hacker news</a></small></p><hr/><p>OpenAI has begun rolling out a unified Chat and Work experience for ChatGPT, combining usage allowances under a single meter for Pro subscribers. An OpenAI spokesperson stated that while most users will not experience more frequent usage resets, a small fraction of heavy users may exhaust their limits sooner.</p><p>The integration has drawn criticism from subscribers on social media and community forums who fear reduced access to advanced reasoning models without a reduction in subscription fees. OpenAI plans to expand the shared limits more broadly in December, following a similar move by rival Anthropic to merge conversational and work-focused interfaces.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.eyerys.com%2Fsites%2Fdefault%2Ffiles%2Fopenai-chatgpt-45.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Nov 2026, 01:05 UTC | #28584</small>]]></content>
   </entry>
 </feed>
