@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>QuixiAI Releases nvdriver Open-Source Rust Kernel Driver for NVIDIA GPUs</h2>
+<a name="story-28938"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffostips.com%2Fwp-content%2Fuploads%2F2021%2F07%2Fadditional-drivers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>QuixiAI/nvdriver (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver built as a drop-in replacement for NVIDIA's proprietary GPU drivers. It maintains compatibility with unmodified NVIDIA userspace libraries, CUDA, PyTorch, and stock companion modules while lifting artificial product-tier software locks and chipset restrictions.</p><p>The driver supports GPU architectures ranging from Maxwell to modern Blackwell and Rubin, enabling features like Resizable BAR1 by default, GPUDirect RDMA, unprivileged profiling, and a memory clock increase for Tesla V100 cards. Tested on multi-GPU hardware configurations, it also provides native Linux `hwmon` telemetry and runtime clock tuning without requiring module reloads.</p>
+<p>Nov 30 · <a href="https://github.com/QuixiAI/nvdriver">github.com</a> | <a href="https://news.ycombinator.com/item?id=50698903">hacker news</a></p>
+<br clear="all" />
+
 <h2>Roc Programming Language Releases Version 0.1.0</h2>
 <a name="story-28932"><img src="https://wsrv.nl/?url=https%3A%2F%2Foylenshpeegul.gitlab.io%2Fblog%2Fposts%2F20250123%2Froc-in-emacs.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Roc programming language has released version 0.1.0, marking its first numbered release after eight years of development. Designed to be fast, friendly, and functional, the language combines memory safety and reliability guarantees with performance approaching languages like Rust and C++.</p><p>Version 0.1.0 supports compilation to standalone binaries with hot reloading or WebAssembly, integrating Hindley-Milner type inference with purity inference and static dispatch. While not yet a stable 1.0 release, the project features robust tooling, a standard library, and community benchmarks demonstrating fast build feedback loops and high server throughput.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28811"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.slidesharecdn.com%2Fss_thumbnails%2Fg01153739-140429012245-phpapp02-thumbnail.jpg%3Fwidth%3D640%26height%3D640%26fit%3Dbounds&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Lawrence Paulson shares the background behind writing the paper "Should Your Specification Language Be Typed?" alongside Leslie Lamport. Initially asked to referee Lamport's anti-types note for ACM TOPLAS, Paulson recommended rejection due to its technical flaws, prompting the journal editor to pair them as co-authors to revise the work.</p><p>Reflecting on the collaboration, Paulson notes the challenges of working with Lamport and navigating a second round of peer review under a new editor. Looking back decades later, he argues that Lamport's anti-types thesis has not aged well, given that type systems have proven their worth across industrial-scale verification projects while set-theoretic formalisms continue to struggle with notation overloading and user errors.</p>
 <p>Nov 29 · <a href="https://lawrencecpaulson.github.io/2026/08/21/Lamport.html">lawrencecpaulson.github.io</a> | <a href="https://www.microsoft.com/en-us/research/publication/specification-language-typed/">microsoft.com</a> | <a href="https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport">lobsters</a></p>
-<br clear="all" />
-
-<h2>Simon Willison Explores Advantages of Code-Driven AI Illustrations Over Bitmap Models</h2>
-<a name="story-28793"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.simonwillison.net%2Fstatic%2F2026%2Fkakapo-poster-neon.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Simon Willison argues that recent frontier large language models capable of generating visual assets through code—such as SVG, HTML, and scripting languages—offer greater utility than dedicated bitmap image models. Because these illustrations are defined programmatically, users can directly edit text, modify layouts, and refine components without the distortions typical of text-to-image generators.</p><p>Illustrating the trend using an SVG conservation poster generated via Gemini 4 Neon, Willison highlights how code-driven graphics overcome traditional flat-bitmap limitations and typographic inconsistencies. He notes that text-based LLMs have evolved to handle complex design tasks natively, diminishing the need for specialized image-generation tools in enterprise and development workflows.</p>
-<p>Nov 29 · <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">simonwillison.net</a></p>
 <br clear="all" />
 
 ---

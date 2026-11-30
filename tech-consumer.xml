@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-11-30T11:59:00+00:00</updated>
+  <updated>2026-11-30T17:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>The Art of the Pitch: Game Audio Professionals Discuss Scoring and Demos at GDC</title>
+    <link href="https://www.youtube.com/watch?v=kZa2nZykmVY" rel="alternate" />
+    <id>https://www.youtube.com/watch?v=kZa2nZykmVY::v241</id>
+    <published>2026-11-30T17:06:00+00:00</published>
+    <updated>2026-11-30T17:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi4.ytimg.com%2Fvi%2FkZa2nZykmVY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.youtube.com/watch?v=kZa2nZykmVY">youtube.com</a> | <a href="https://schedule.gdconf.com/session/the-art-of-the-pitch-how-to-actually-land-a-job/915096">schedule.gdconf.com</a></small></p><hr/><p>At the Game Developers Conference, composer Austin Wintory, Ubisoft music supervisor Simon Landry, and other industry figures examined the mechanics of pitching and demoing music for video games. The panel outlined how studios establish initial audio briefs, define technical parameters, and curate shortlists of potential composers.</p><p>Speakers detailed their workflows after receiving a brief, which include constructing specialized sonic palettes, sourcing period-accurate instruments, and producing mood suites that mimic a vertical slice of the game. They emphasized that the demo process functions as an extended trial for evaluating a composer's communication skills and collaborative partnership over long development cycles.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi4.ytimg.com%2Fvi%2FkZa2nZykmVY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 22:09 UTC | #28911</small>]]></content>
+  </entry>
   <entry>
     <title>Advent of Code 2026 Programming Puzzle Event Scheduled</title>
     <link href="https://adventofcode.com/2026/" rel="alternate" />
@@ -176,14 +185,5 @@
     <updated>2026-11-25T01:27:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.iplsc.com%2F000NA5JZS0M4QFWA-C323-F4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://twitter.com/raul_bs3/status/2125213756238291075">x.com</a> | <a href="https://news.ycombinator.com/item?id=50627783">hacker news</a></small></p><hr/><p>Social media posts have emerged claiming that Grand Theft Auto VI is running on personal computers with near-complete shaders. The unverified assertions reflect ongoing community interest in unofficial or leaked software builds of the game.</p><p>Developer Rockstar Games has not officially announced a personal computer version for the title, which is slated for console platforms. Similar speculation frequently circulates within gaming communities following software data leaks and community testing discussions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.iplsc.com%2F000NA5JZS0M4QFWA-C323-F4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Nov 2026, 07:58 UTC | #28525</small>]]></content>
-  </entry>
-  <entry>
-    <title>Pokemon Childhood Version Romhack Brings Generation 1 Urban Legends to Life</title>
-    <link href="https://wheybags.com/blog/pokemon_childhood_version.html" rel="alternate" />
-    <id>https://wheybags.com/blog/pokemon_childhood_version.html::v241</id>
-    <published>2026-11-25T01:22:00+00:00</published>
-    <updated>2026-11-25T01:22:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic1.thegamerimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2022%2F06%2FMew-Truck.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://wheybags.com/blog/pokemon_childhood_version.html">wheybags.com</a> | <a href="https://lobste.rs/s/em9zdb/pokemon_childhood_version_romhack_where">lobsters</a></small></p><hr/><p>Developer wheybags has released Pokemon Childhood Version, a Generation 1 Pokémon romhack that turns classic playground myths and urban legends into actual game mechanics. The project implements longstanding rumors from the original Game Boy titles, allowing players to experience childhood theories that were previously impossible in the official games.</p><p>Key features in the hack include catching Mew beneath the S.S. Anne truck, accessing Bill's garden to capture starter Pokémon and Pikablu, battling Professor Oak after completing the Pokédex, and giving Magikarp's splash attack a one-in-256 chance to instantly knock out an opponent. The romhack is distributed as a patching tool that modifies a user-supplied original ROM, with its source code publicly available on GitHub.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic1.thegamerimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2022%2F06%2FMew-Truck.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Nov 2026, 07:07 UTC | #28518</small>]]></content>
   </entry>
 </feed>

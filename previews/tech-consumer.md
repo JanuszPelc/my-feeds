@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>The Art of the Pitch: Game Audio Professionals Discuss Scoring and Demos at GDC</h2>
+<a name="story-28911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi4.ytimg.com%2Fvi%2FkZa2nZykmVY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>At the Game Developers Conference, composer Austin Wintory, Ubisoft music supervisor Simon Landry, and other industry figures examined the mechanics of pitching and demoing music for video games. The panel outlined how studios establish initial audio briefs, define technical parameters, and curate shortlists of potential composers.</p><p>Speakers detailed their workflows after receiving a brief, which include constructing specialized sonic palettes, sourcing period-accurate instruments, and producing mood suites that mimic a vertical slice of the game. They emphasized that the demo process functions as an extended trial for evaluating a composer's communication skills and collaborative partnership over long development cycles.</p>
+<p>Nov 30 · <a href="https://www.youtube.com/watch?v=kZa2nZykmVY">youtube.com</a> | <a href="https://schedule.gdconf.com/session/the-art-of-the-pitch-how-to-actually-land-a-job/915096">schedule.gdconf.com</a></p>
+<br clear="all" />
+
 <h2>Advent of Code 2026 Programming Puzzle Event Scheduled</h2>
 <a name="story-28920"><img src="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Advent of Code 2026 is an upcoming annual programming event consisting of a series of small algorithmic puzzles designed for a variety of skill levels. Participants can tackle daily challenges starting on December 1st.</p><p>The event is supported by corporate sponsors, including global proprietary trading firm Alber Blanc, and provides a platform for developers worldwide to test and improve their coding skills through practical problem-solving.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28542"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.insidexbox.de%2Fwp-content%2Fuploads%2F2026%2F07%2Fea-sports-fc-27.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Electronic Arts is introducing the digitally recreated voice of the late commentator John Motson to EA Sports FC 27, utilizing a combination of archival recordings and generative artificial intelligence. Developed with the permission of Motson's widow and son, the synthetic commentary will be included as an optional selection in a game update.</p><p>Motson served as BBC Sport's principal football commentator for decades and was the original voice of EA's football game series from Fifa 96 to Fifa 2005 before passing away in 2023. While EA defended the project as a respectful tribute achieved with family consent, the implementation has drawn criticism from AI voice cloning watchdog groups over the use of a deceased individual's likeness without explicit prior consent.</p>
 <p>Nov 25 · <a href="https://www.bbc.com/news/articles/c65y10j841jpo">bbc.com</a> | <a href="https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-john-motson-tribute">ea.com</a></p>
-<br clear="all" />
-
-<h2>Microdramas Transform Streaming Entertainment Amid Business Model and Regulation Challenges</h2>
-<a name="story-28570"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ottclouds.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fmicrodrama-streaming-app-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Microdramas—serialized, vertical short-form videos lasting a minute or two—have rapidly expanded into a multibillion-dollar global streaming market, generating $11 billion in worldwide revenue in 2025. Originating in China before expanding globally, the format relies on a monetization model where viewers watch initial episodes for free before purchasing virtual coins or subscriptions to unlock subsequent segments, often ending on cliffhangers.</p><p>Despite surging revenues and low production costs, the industry faces significant profitability hurdles, including high customer acquisition expenses, intensifying competition from traditional streaming platforms, and growing regulatory scrutiny. Regulatory challenges in China and consumer protection concerns in various jurisdictions have emerged around aggressive marketing, unclear pricing, and automatic renewals, while the increasing adoption of artificial intelligence in production threatens to drive down costs further while impacting traditional labor.</p>
-<p>Nov 25 · <a href="https://theconversation.com/microdramas-are-transforming-streaming-entertainment-but-can-the-business-model-last-296447">theconversation.com</a></p>
 <br clear="all" />
 
 ---
