@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-11-30T00:00:00+00:00</updated>
+  <updated>2026-11-30T00:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>SpaceX Denies Washington Post Report That Iranian Forces Used Starlink Against U.S. Forces</title>
+    <link href="https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html::v241</id>
+    <published>2026-11-30T00:03:00+00:00</published>
+    <updated>2026-11-30T00:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.pcmag.com%2Fimagery%2Farticles%2F018whUB3d5ALYyDLaHMkwfy-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html">cnbc.com</a> | <a href="https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/">washingtonpost.com</a> | <a href="https://news.ycombinator.com/item?id=50693448">hacker news</a></small></p><hr/><p>SpaceX and the Pentagon have disputed a Washington Post report claiming that Iranian forces utilized the company's Starlink satellite internet service to target U.S. military personnel. SpaceX labeled the report patently false, stating it has found no internal or Pentagon evidence of such usage and demanding a retraction and apology.</p><p>The controversy arrives as congressional Democrats prepare to intensify scrutiny over Elon Musk's businesses and federal contracts when they take control of Congress in January. Lawmakers, including incoming House Intelligence Committee Chairman Jim Himes, have questioned the security and oversight of SpaceX systems following previous reports regarding Starlink speed limits and restrictions in Ukraine.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pcmag.com%2Fimagery%2Farticles%2F018whUB3d5ALYyDLaHMkwfy-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 05:59 UTC | #28831</small>]]></content>
+  </entry>
   <entry>
     <title>Global Crackdown on Meta Smart Glasses Spreads Across Schools, Courts, and Venues</title>
     <link href="https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/" rel="alternate" />
