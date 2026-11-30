@@ -3,9 +3,27 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-29T04:36:00+00:00</updated>
+  <updated>2026-11-29T19:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Post-Quantum Cryptography Handshakes Bypass Government Internet Censorship</title>
+    <link href="https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors" rel="alternate" />
+    <id>https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors::v241</id>
+    <published>2026-11-29T19:14:00+00:00</published>
+    <updated>2026-11-29T19:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.frontiersin.org%2Ffiles%2FArticles%2F1723966%2Fxml-images%2Ffphy-13-1723966-g002.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors">xetera.dev</a> | <a href="https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking">lobsters</a></small></p><hr/><p>Post-quantum cryptographic algorithms implemented in modern TLS handshakes significantly increase packet sizes, frequently exceeding standard Maximum Transmission Unit limits and forcing client-hello messages to split across multiple TCP segments. This packet segmentation exposes parsing vulnerabilities in deep packet inspection middleboxes used by government censors, causing them to misinterpret fragments, fail open, and inadvertently allow blocked traffic to reach users.</p><p>An analysis of network traffic demonstrates that state-level censorship systems struggle with extensions split across TCP boundaries, often resetting their parsing state or ignoring malicious indicators entirely. Although this phenomenon is an accidental byproduct of protocol evolution rather than an intentional circumvention tool, it highlights the structural fragility of centralized internet filtering mechanisms against evolving cryptographic standards.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.frontiersin.org%2Ffiles%2FArticles%2F1723966%2Fxml-images%2Ffphy-13-1723966-g002.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 00:33 UTC | #28842</small>]]></content>
+  </entry>
+  <entry>
+    <title>Terence Eden Proposes Shared Two-Factor Authentication Codes for Families</title>
+    <link href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/" rel="alternate" />
+    <id>https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/::v241</id>
+    <published>2026-11-29T19:13:00+00:00</published>
+    <updated>2026-11-29T19:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.truecaller.com%2Fcms%2Fcab19cce2b686d363549ed5e68edfd84.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/">shkspr.mobi</a> | <a href="https://news.ycombinator.com/item?id=50687538">hacker news</a></small></p><hr/><p>Terence Eden proposes using time-based one-time passwords (TOTP) as a shared family passcode to guard against impersonation and AI-driven voice-cloning scams. By having family members scan the same secret into their authenticator apps, callers can mutually verify their identities by exchanging halves of the current code.</p><p>Eden provides a browser-based tool for generating the shared QR codes locally and outlines key failure modes, such as compromised devices, coercion, clock drift, and man-in-the-middle attacks. While the system is not entirely foolproof, he argues that building a regular verification habit offers a practical defense against modern social engineering threats.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.truecaller.com%2Fcms%2Fcab19cce2b686d363549ed5e68edfd84.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 00:33 UTC | #28841</small>]]></content>
+  </entry>
   <entry>
     <title>DIGIT E-Government Platform Affected by Critical SQL Injection Vulnerability</title>
     <link href="https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449" rel="alternate" />
