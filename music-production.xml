@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-11-30T15:49:00+00:00</updated>
+  <updated>2026-11-30T16:23:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Telepathic Instruments Releases Orchid V Plugin</title>
+    <link href="https://musictech.com/news/gear/telepathic-instruments-orchid-v/" rel="alternate" />
+    <id>https://musictech.com/news/gear/telepathic-instruments-orchid-v/::v241</id>
+    <published>2026-11-30T16:23:00+00:00</published>
+    <updated>2026-11-30T16:23:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmagneticmag.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_4819-1536x1152.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/gear/telepathic-instruments-orchid-v/">musictech.com</a> | <a href="https://telepathicinstruments.com/">telepathicinstruments.com</a></small></p><hr/><p>Telepathic Instruments has released Orchid V, a software plugin version of its hardware chord generator. Available for $149, the VST3 and AU plugin runs on macOS and Windows, enabling users to generate complex chords and basslines using the company's OrChords technology without external hardware.</p><p>The plugin includes over 70 presets designed by Tame Impala’s Kevin Parker using the redesigned Pistil 2.0 soft synth, which is bundled free with the software. Orchid V features multiple performance modes, key-locking capabilities, and voicing controls, expanding access to the songwriting tool previously restricted to the physical device.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmagneticmag.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_4819-1536x1152.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 21:30 UTC | #28905</small>]]></content>
+  </entry>
   <entry>
     <title>The Crow Hill Company Releases GUM Virtual Instrument Plugin</title>
     <link href="https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/" rel="alternate" />

@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-11-30T16:01:00+00:00</updated>
+  <updated>2026-11-30T16:18:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Democratic Lawmakers Propose Legislation to Restrict Grantor Retained Annuity Trusts</title>
+    <link href="https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?accessToken=zwAAAaIoYq-pkc9yXs-g6JREnNOBbRgMsOG0CA.MEQCIHE52veZF9y-tNtOD2vK4hGE5f7R0Pdyo9f1-zAlEQcAAiBmJNXzV20NNqeSxzGfUeYGSILWhLaDolGemBeMHDuV4g&amp;sharetype=gift&amp;token=cf8ed409-3350-45e6-bfeb-1c2245d06330" rel="alternate" />
+    <id>https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?accessToken=zwAAAaIoYq-pkc9yXs-g6JREnNOBbRgMsOG0CA.MEQCIHE52veZF9y-tNtOD2vK4hGE5f7R0Pdyo9f1-zAlEQcAAiBmJNXzV20NNqeSxzGfUeYGSILWhLaDolGemBeMHDuV4g&amp;sharetype=gift&amp;token=cf8ed409-3350-45e6-bfeb-1c2245d06330::v241</id>
+    <published>2026-11-30T16:18:00+00:00</published>
+    <updated>2026-11-30T16:18:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flearn.valur.com%2Fwp-content%2Fuploads%2F2022%2F09%2FHow-GRAT-Works-e1734698799378.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?accessToken=zwAAAaIoYq-pkc9yXs-g6JREnNOBbRgMsOG0CA.MEQCIHE52veZF9y-tNtOD2vK4hGE5f7R0Pdyo9f1-zAlEQcAAiBmJNXzV20NNqeSxzGfUeYGSILWhLaDolGemBeMHDuV4g&sharetype=gift&token=cf8ed409-3350-45e6-bfeb-1c2245d06330">ft.com</a> | <a href="https://www.finance.senate.gov/chairmans-news/wyden-king-introduce-bill-to-close-major-tax-loophole-involving-high-value-trusts">finance.senate.gov</a></small></p><hr/><p>Democratic lawmakers are advancing legislation to restrict Grantor Retained Annuity Trusts (GRATs), a financial mechanism used by high-net-worth individuals to reduce estate and gift tax liabilities. High-profile technology executives, including Elon Musk, Jensen Huang, Satya Nadella, and Lisa Su, have collectively placed billions of dollars in corporate shares into these trusts.</p><p>The proposed rules seek to impose minimum terms and prevent annuity decreases, addressing a strategy that allows wealth to be transferred to heirs with minimal taxation. While proponents argue the reforms target systemic tax avoidance by the ultra-wealthy, tax-planning groups and critics contend the changes would disrupt established estate-planning practices.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn.valur.com%2Fwp-content%2Fuploads%2F2022%2F09%2FHow-GRAT-Works-e1734698799378.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 21:29 UTC | #28868</small>]]></content>
+  </entry>
   <entry>
     <title>Google Expanding SMS Verification to Address False-Positive Account Suspensions</title>
     <link href="https://9to5google.com/2026/11/29/google-account-suspensions-sms/" rel="alternate" />
