@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic Delays Next AI Model as CEO Dario Amodei Calls for Frontier AI Regulation</h2>
+<a name="story-28899"><img src="https://wsrv.nl/?url=https%3A%2F%2Fe01-elmundo.uecdn.es%2Fassets%2Fmultimedia%2Fimagenes%2F2026%2F05%2F07%2F17781800310332.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has delayed the pre-training of its next major AI model by at least six weeks, shifting the timeline from November to January to focus on model weight security and alignment. In an essay detailing the decision, CEO Dario Amodei also announced a unilateral commitment to a 14-day hold before applying new frontier models to future research, while reiterating his calls for government-backed safety regulations.</p><p>Amodei's proposed legislation includes mandatory capability thresholds overseen by qualified government agencies and waiting periods designed to prevent rapid recursive self-improvement. However, critics have questioned Anthropic's regulatory stance, pointing to past lobbying efforts that sought to preempt state-level safety laws and restrict broad enforcement authority to specific federal departments.</p>
+<p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">techcrunch.com</a> | <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">darioamodei.com</a> | <a href="https://news.ycombinator.com/item?id=50699609">hacker news</a></p>
+<br clear="all" />
+
 <h2>Apple Strikes Content Partnerships With News Publishers for Siri AI</h2>
 <a name="story-28892"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcio.eletsonline.com%2Fwp-content%2Fuploads%2F2026%2F06%2FSiri-Apple-AI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has announced content partnerships with numerous news publishers to integrate real-time and archival reporting into Siri AI's general-knowledge answers. Participating organizations include the Associated Press, BBC, CNN, The Washington Post, and various regional outlets, with responses providing direct links to sources.</p><p>The collaborations contrast with the copyright lawsuits facing other artificial intelligence companies, reflecting a more collaborative approach by Apple. The expanded news integration supports the upgraded Siri AI launched earlier this year under Apple Intelligence, aiming to provide more reliable and up-to-date responses.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28816"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2Frocket-shutdown-notice.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Indian AI startup Rocket, known for its vibe-coding platform, is shutting down operations on December 31. The decision follows the cancellation of a planned funding round after co-founder and CEO Vishal Virani suffered a severe medical emergency in late September.</p><p>Founded in 2021 and backed by Salesforce Ventures and Accel, the startup had limited financial runway remaining and chose to wind down rather than attempt to continue development without its CEO. An external agency has been appointed to oversee the liquidation, verify liabilities, and distribute remaining funds to employees and stakeholders.</p>
 <p>Nov 29 · <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>US Law Firms Delay Private Equity Sales Amid AI Billing Uncertainty</h2>
-<p>US law firms considering sales to private equity have delayed their decisions as investors seek assurances that these practices will adapt to artificial intelligence with new billing methods. Investors are questioning whether traditional hourly billing models and annual rate increases will remain viable as AI adoption reshapes legal work.</p><p>The hesitation highlights growing tension between private equity backers and legal institutions over how automation will alter revenue generation and efficiency. Prospective buyers are increasingly demanding clear strategies for integrating technology and modifying billing structures before committing capital to acquisitions.</p>
-<p>Nov 29 · <a href="https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958">ft.com</a></p>
 <br clear="all" />
 
 ---

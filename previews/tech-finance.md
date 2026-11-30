@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Riverlane Raises $140 Million in Series D Funding at $1.2 Billion Valuation</h2>
+<a name="story-28865"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.uktech.news%2Fwp-content%2Fuploads%2F2024%2F05%2FRiver-726x471.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Quantum error correction startup Riverlane has raised $140 million in a Series D funding round led by Planet First Partners, with participation from Nvidia, Advanced Micro Devices, and Rigetti Computing. The investment brings the company's total funding to over $250 million and pushes its valuation past $1.2 billion.</p><p>Based in the United Kingdom, Riverlane develops hardware-agnostic quantum error correction technology, including its Deltaflow real-time error-correction system and Deltakit software development kit. The company will use the new capital to accelerate the deployment of its error-correction tools and expand its presence in the United States and Asia-Pacific as it targets practical, utility-scale quantum computing by the end of the decade.</p>
+<p>Nov 30 · <a href="https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation/">siliconangle.com</a> | <a href="https://www.riverlane.com/press-release/riverlane-raises-140-million-series-d">riverlane.com</a></p>
+<br clear="all" />
+
 <h2>Caelus Space Raises $3 Million to Predict Structural Failures Using Satellite Imagery</h2>
 <a name="story-28888"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E12AQH6RxQrVQFRtQ%2Farticle-cover_image-shrink_720_1280%2FB4EZpYdzEOIwAI-%2F0%2F1762420800634%3Fe%3D2147483647%26v%3Dbeta%26t%3DDqH9BjZNIuZql0i_5PSfI5yP-Y_j9fPswH6NF142Va8&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Caelus Space has secured $3 million in pre-seed funding led by Verdict Capital to develop its AI-driven structural risk assessment platform. Founded by former Israeli military officers, the startup analyzes satellite imagery to detect micro-movements in buildings, bridges, and infrastructure with millimeter-level accuracy.</p><p>The technology provides insurers and infrastructure operators with remote monitoring capabilities to evaluate structural stability without costly on-site inspections. While currently relying on commercial satellite data updated every six days, Caelus plans to deploy its own orbital hardware to capture higher-frequency imagery for real-time tracking and construction monitoring.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28512"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-stf.openforumeurope.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fthumbnail.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The European Union is reportedly planning to mobilize up to €50 billion to establish a Sovereign Tech Equity Fund aimed at making long-term, high-risk investments in European artificial intelligence and quantum computing companies.</p><p>According to reports citing officials familiar with the plans, the initiative is designed to bolster Europe's technological independence and counter the dominance of foreign competitors in critical emerging technology sectors.</p>
 <p>Nov 25 · <a href="https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0">ft.com</a></p>
-<br clear="all" />
-
-<h2>HP Reports Q4 Revenue Growth and AI PC Adoption</h2>
-<p>HP Inc. reported fourth-quarter revenue of $16 billion, a 9.3% year-over-year increase that exceeded analyst estimates of $15.3 billion. The company also provided "prudent" fiscal 2027 guidance that surpassed market expectations and revealed that AI-enabled PCs now represent approximately 60% of its total shipments.</p><p>The company's profit forecast for the current year indicates a better handle on memory costs, suggesting results will likely exceed analyst estimates. These figures underscore HP's progress in integrating AI technology into its hardware lineup while managing production expenses more effectively.</p>
-<p>Nov 25 · <a href="https://www.bloomberg.com/news/articles/2026-11-24/hp-gives-profit-forecast-signaling-better-handle-on-memory-costs">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000047217/000004721726000054/hp103126exhibit991q426.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---
