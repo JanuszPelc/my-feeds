@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-29T19:18:00+00:00</updated>
+  <updated>2026-11-29T19:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>N. Kaluđerović Discovers Counterexample to Theorem B in Knuth's Algorithm D</title>
+    <link href="https://kolja.rs/algorithm-d/" rel="alternate" />
+    <id>https://kolja.rs/algorithm-d/::v241</id>
+    <published>2026-11-29T19:20:00+00:00</published>
+    <updated>2026-11-29T19:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FYDqRi.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://kolja.rs/algorithm-d/">kolja.rs</a> | <a href="https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division">lobsters</a></small></p><hr/><p>While implementing Algorithm D, Donald Knuth's well-known multiprecision long division algorithm from The Art of Computer Programming, developer N. Kaluđerović uncovered a counterexample to Theorem B. This discovery demonstrated that the theorem's bounds contained a flaw that had gone unnoticed for decades, leading to an updated theorem being added to the official TAOCP errata.</p><p>The post details the mechanics of multiprecision long division, examining how the algorithm reduces complex multi-limb division steps while avoiding runtime division instructions in performance-critical cryptographic code. It also explores why the error remained hidden for so long, alongside related observations about LLVM implementations and the limitations of automated tools in catching subtle mathematical oversights.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FYDqRi.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 02:12 UTC | #28845</small>]]></content>
+  </entry>
   <entry>
     <title>Tldraw Analyzes Selection-Box Hover Areas Across Design Tools</title>
     <link href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas" rel="alternate" />

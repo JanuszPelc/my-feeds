@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>N. Kaluđerović Discovers Counterexample to Theorem B in Knuth&#x27;s Algorithm D</h2>
+<a name="story-28845"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FYDqRi.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>While implementing Algorithm D, Donald Knuth's well-known multiprecision long division algorithm from The Art of Computer Programming, developer N. Kaluđerović uncovered a counterexample to Theorem B. This discovery demonstrated that the theorem's bounds contained a flaw that had gone unnoticed for decades, leading to an updated theorem being added to the official TAOCP errata.</p><p>The post details the mechanics of multiprecision long division, examining how the algorithm reduces complex multi-limb division steps while avoiding runtime division instructions in performance-critical cryptographic code. It also explores why the error remained hidden for so long, alongside related observations about LLVM implementations and the limitations of automated tools in catching subtle mathematical oversights.</p>
+<p>Nov 29 · <a href="https://kolja.rs/algorithm-d/">kolja.rs</a> | <a href="https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division">lobsters</a></p>
+<br clear="all" />
+
 <h2>Tldraw Analyzes Selection-Box Hover Areas Across Design Tools</h2>
 <a name="story-28844"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstudiohelp.bricklink.com%2Fhc%2Farticle_attachments%2F23571169385751&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tldraw creator Steve Ruiz has published a review mapping the selection-box hover areas, including resize edges, corners, and rotation controls, across approximately 20 different design tools. Using an automated script to sweep mouse positions and record cursor changes, the investigation visualizes how popular and niche applications handle overlapping hit areas and interactive geometries.</p><p>The survey reveals significant divergence among applications such as Figma, Sketch, Framer, and Adobe Illustrator, highlighting how implementation differences affect precision editing. Ruiz notes that tldraw intends to refine its own selection geometries for consistency, potentially influencing downstream applications that rely on its software development kit.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28795"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F867244063%2Foriginal%2Fc6f440785e%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Z. D. Smith presents a series of essays exploring various shorthand systems, featuring personal projects like Abba, an abbreviation engine written in Python. The series documents the development of alphabetic and phonetic shorthand methods, examining technical hurdles such as character positioning and non-Unicode glyphs.</p><p>The writings trace the evolution of the author's shorthand systems over the years, detailing how custom rulesets and Unicode private use areas can be leveraged to digitize compact writing forms. It serves as an exploration of both historical shorthand techniques and modern computational approaches to text compression and notation.</p>
 <p>Nov 28 · <a href="https://blog.zdsmith.com/series/shorthands.html">blog.zdsmith.com</a> | <a href="https://lobste.rs/s/vvfww6/subset_park_shorthands">lobsters</a></p>
-<br clear="all" />
-
-<h2>Jack Kelly Implements Classic Shift Ciphers in Haskell Using Lens and Finite-Typelits</h2>
-<a name="story-28792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fcryptography-240604174641-9f21da6d%2F75%2FCryptography-and-its-types-and-Number-Theory-pptx-29-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Jack Kelly details a Haskell implementation of classic cryptographic shift ciphers, including Caesar and Vigenère variants, built to solve a capture-the-flag treasure hunt. The code leverages the finite-typelits library to represent letters as modular values within a type-level natural range.</p><p>To manipulate the text cleanly, the implementation employs combinators from the lens package, such as each traversals and partsOf lenses, allowing for concise functional transformations. Kelly also demonstrates how a custom index-based cipher can be factored into a standard Vigenère cipher using least common multiples.</p>
-<p>Nov 28 · <a href="https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html">jackkelly.name</a> | <a href="https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite">lobsters</a></p>
 <br clear="all" />
 
 ---
