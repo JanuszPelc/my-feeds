@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Google Expanding SMS Verification to Address False-Positive Account Suspensions</h2>
+<a name="story-28866"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2021%2F12%2FGoogle-Account-screen.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google is expanding its use of SMS verification to help users quickly resolve automated false-positive account suspensions. The change follows a viral incident in which a developer's dormant account was incorrectly disabled by security systems designed to detect hijacking and bot activity.</p><p>Google clarified that the suspension was unrelated to its Antigravity or Gemini AI tools, noting that policy violations in those services typically result in targeted warnings or service-level blocks rather than full account closures. By broadening SMS verification, the company aims to reduce false positives and streamline the recovery process for legitimate account holders.</p>
+<p>Nov 30 · <a href="https://9to5google.com/2026/11/29/google-account-suspensions-sms/">9to5google.com</a> | <a href="https://x.com/NewsFromGoogle/status/2127222026578563134">x.com</a></p>
+<br clear="all" />
+
 <h2>Gigabyte Says Nvidia Server Found in China Was Shipped to Malaysia</h2>
 <a name="story-28897"><img src="https://wsrv.nl/?url=https%3A%2F%2Fp16-oec-sg.ibyteimg.com%2Ftos-alisg-i-aphluv4xwc-sg%2F45005d17fcd54506a3b849c7dfd1ef0f~tplv-aphluv4xwc-resize-jpeg%3A700%3A0.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Taiwanese server maker Gigabyte announced that advanced Nvidia-powered AI servers found in a Shanghai data center were initially shipped to an unnamed customer in Malaysia in late 2025. Gigabyte stated that the initial shipment was conducted under required export permits and that it will halt further supplies if any contractual violations are confirmed.</p><p>The announcement follows a Bloomberg report revealing Nvidia Blackwell GB300 and GB200 systems at a Shanghai site linked to Chinese firms. Amid tighter U.S. export controls and Nvidia's recent pause on deliveries to Southeast Asia, Malaysia's trade ministry is investigating local re-export compliance, while Gigabyte is assisting affected customers through the U.S. licensing process.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Kansas City Officials Reject Proposal for 20-Story Vertical Data Center</h2>
 <p>As demand for artificial intelligence infrastructure surges, developers are increasingly exploring vertical data centers—multi-story urban facilities designed to bypass the land constraints typical of sprawling suburban campuses. While common in space-constrained international markets like Taiwan, these high-rise developments face significant engineering, cost, and community hurdles.</p><p>Illustrating these local tensions, the Kansas City Plan Commission recently voted down a proposal for a 20-story vertical data center in a historic downtown neighborhood. Residents and city officials raised concerns over the facility's immense power demands, noise, and architectural impact, highlighting the growing friction between expanding tech infrastructure and urban preservation.</p>
 <p>Nov 27 · <a href="https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Bipartisan Congressional AI Regulation Efforts Face Legislative Hurdles</h2>
-<a name="story-28682"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F80334c_b73ba4f08d0d44c19a797d6edb837f1f~mv2.png%2Fv1%2Ffill%2Fw_980%2Ch_653%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F80334c_b73ba4f08d0d44c19a797d6edb837f1f~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bipartisan efforts within the U.S. Congress to implement federal oversight for artificial intelligence are gaining momentum as lawmakers attempt to address rapid technological advancements and a growing patchwork of state-level regulations.</p><p>These legislative initiatives encounter substantial obstacles, including slow procedural paces, jurisdictional turf battles among congressional committees, and sharp disagreements over whether federal legislation should preempt existing state laws.</p>
-<p>Nov 27 · <a href="https://www.nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html">nytimes.com</a></p>
 <br clear="all" />
 
 ---

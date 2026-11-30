@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-11-30T16:00:00+00:00</updated>
+  <updated>2026-11-30T16:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Introduces New Chip Tracking Requirements and Compliance Roles</title>
+    <link href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/" rel="alternate" />
+    <id>https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/::v241</id>
+    <published>2026-11-30T16:17:00+00:00</published>
+    <updated>2026-11-30T16:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdeveloper-blogs.nvidia.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fnvidia-fleet-intelligence-dashboard-625x463.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/">techcrunch.com</a> | <a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">nvidianews.nvidia.com</a></small></p><hr/><p>Nvidia has announced expanded national security and export control compliance programs, establishing new C-suite positions for compliance and security. The company will now require all non-U.S. neocloud customers to use its Fleet Intelligence software to log GPU activity and provide data for regulatory audits regarding product locations.</p><p>The updated policies arrive following controversies involving export-restricted Blackwell chips discovered at a Chinese data center and questions surrounding reinstated CEO Jensen Huang's upcoming congressional testimony on export control violations. The new tracking measures are designed to help regulatory agencies like the U.S. Bureau of Industry and Security combat smuggling and diversion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeveloper-blogs.nvidia.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fnvidia-fleet-intelligence-dashboard-625x463.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 21:17 UTC | #28901</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Delays Next AI Model as CEO Dario Amodei Calls for Frontier AI Regulation</title>
     <link href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" rel="alternate" />

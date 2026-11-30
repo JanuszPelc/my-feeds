@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Introduces New Chip Tracking Requirements and Compliance Roles</h2>
+<a name="story-28901"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeveloper-blogs.nvidia.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fnvidia-fleet-intelligence-dashboard-625x463.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia has announced expanded national security and export control compliance programs, establishing new C-suite positions for compliance and security. The company will now require all non-U.S. neocloud customers to use its Fleet Intelligence software to log GPU activity and provide data for regulatory audits regarding product locations.</p><p>The updated policies arrive following controversies involving export-restricted Blackwell chips discovered at a Chinese data center and questions surrounding reinstated CEO Jensen Huang's upcoming congressional testimony on export control violations. The new tracking measures are designed to help regulatory agencies like the U.S. Bureau of Industry and Security combat smuggling and diversion.</p>
+<p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/">techcrunch.com</a> | <a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">nvidianews.nvidia.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Delays Next AI Model as CEO Dario Amodei Calls for Frontier AI Regulation</h2>
 <a name="story-28899"><img src="https://wsrv.nl/?url=https%3A%2F%2Fe01-elmundo.uecdn.es%2Fassets%2Fmultimedia%2Fimagenes%2F2026%2F05%2F07%2F17781800310332.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has delayed the pre-training of its next major AI model by at least six weeks, shifting the timeline from November to January to focus on model weight security and alignment. In an essay detailing the decision, CEO Dario Amodei also announced a unilateral commitment to a 14-day hold before applying new frontier models to future research, while reiterating his calls for government-backed safety regulations.</p><p>Amodei's proposed legislation includes mandatory capability thresholds overseen by qualified government agencies and waiting periods designed to prevent rapid recursive self-improvement. However, critics have questioned Anthropic's regulatory stance, pointing to past lobbying efforts that sought to preempt state-level safety laws and restrict broad enforcement authority to specific federal departments.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28809"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F4ZEKSAGFCJNLVLOIDT5IG57SRM.jpg%3Fauth%3D0019929fc187564682943c3cae86e58adc1b739c55a64741d180fbe020a69cf1%26width%3D1080%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Artificial intelligence adoption in the oil and gas sector is accelerating automation, enabling companies to drill wells faster while shrinking team sizes and replacing workers in hazardous roles.</p><p>This technological shift aligns with a broader decade-long trend of workforce reductions in fossil fuel extraction, where production has remained high despite lower overall employment as operators increasingly rely on data-driven systems.</p>
 <p>Nov 29 · <a href="https://www.ft.com/content/da45883c-6612-4071-b363-a826c6edb085">ft.com</a></p>
-<br clear="all" />
-
-<h2>Indian Vibe-Coding Startup Rocket to Shut Down</h2>
-<a name="story-28816"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2Frocket-shutdown-notice.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Indian AI startup Rocket, known for its vibe-coding platform, is shutting down operations on December 31. The decision follows the cancellation of a planned funding round after co-founder and CEO Vishal Virani suffered a severe medical emergency in late September.</p><p>Founded in 2021 and backed by Salesforce Ventures and Accel, the startup had limited financial runway remaining and chose to wind down rather than attempt to continue development without its CEO. An external agency has been appointed to oversee the liquidation, verify liabilities, and distribute remaining funds to employees and stakeholders.</p>
-<p>Nov 29 · <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
