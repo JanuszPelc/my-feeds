@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon Prepares Direct Sales of Custom AI Chips to Compete With Nvidia</h2>
+<a name="story-28863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2024%2F11%2FAmazon-Takes-on-Nvidia-with-the-Debut-of-Trainium-2-AI-Chip.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon is expanding its custom semiconductor strategy by preparing to sell its Trainium artificial intelligence chips directly to third-party corporate customers by 2027. Developed over the past decade through its Annapurna Labs acquisition, the silicon has primarily been used internally and rented out through Amazon Web Services to support large-scale AI workloads.</p><p>The move escalates Amazon's competition with market leader Nvidia by offering enterprises an alternative hardware supply chain for training and running advanced machine learning models. Executives project the custom chip operations could scale into a multi-billion-dollar business reaching up to $100 billion, depending on broader market adoption and third-party data center integration.</p>
+<p>Nov 30 · <a href="https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>404 Media Launches Cyber Monday Subscription Sale</h2>
 <a name="story-28889"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsocinator.com%2Fblog%2Fwp-content%2Fuploads%2F2020%2F11%2Fsocinator-cybermonday.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>404 Media is offering a 25 percent discount on annual subscriptions in celebration of Cyber Monday. The limited-time promotion provides readers with a reduced rate for joining the independent, journalist-owned publication.</p><p>Subscribers receive several benefits, including ad-free access to all articles, commenting privileges, an ad-free weekly podcast with bonus content, full-text RSS feeds, and interactive digital events focused on Freedom of Information Act requests. Funds directly support the outlet's investigative reporting on technology, surveillance, and civil liberties.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28773"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ai-infra-link.com%2Fcontent%2Fimages%2Fsize%2Fw960%2F2024%2F06%2Fimage-33.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The US aerospace and defense sector is facing severe production hurdles as it competes with the rapid buildout of AI data centers for critical resources. Leading defense contractors and manufacturers like Boeing are struggling to secure essential components such as memory chips, alongside skilled labor, land, electrical power, and factory infrastructure.</p><p>This resource squeeze coincides with a period of historically high order books and ballooning backlogs driven by a surge in commercial air travel and increased military spending. Industry leaders warn that the intense competition for industrial supplies and infrastructure from technology companies is further straining an already stressed defense industrial base.</p>
 <p>Nov 28 · <a href="https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0">ft.com</a></p>
-<br clear="all" />
-
-<h2>Q.ANT Develops Photonic Processors Using Light Waves for AI Models</h2>
-<a name="story-28771"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftelset.id%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Ftelset-media-stg.b-cdn.net%2F2026%2F11%2Fgenerated-image-1795770118123.webp%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>German hardware startup Q.ANT is developing photonic processors that use waves of light instead of electrons to run complex, non-linear calculations for artificial intelligence models. Designed to work alongside traditional GPUs rather than replace them, these coprocessors aim to drastically reduce the massive energy consumption and cooling requirements associated with modern AI data centers.</p><p>While standard GPUs excel at linear math, photonic processors handle complex equations using light waves, potentially achieving a four-to-five-fold reduction in energy consumption under simulation. Q.ANT has deployed its initial chips to cloud provider IONOS for a developer pilot program, though the technology still faces hurdles regarding software adaptation and supply chain scalability for mass production.</p>
-<p>Nov 28 · <a href="https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/">wired.com</a></p>
 <br clear="all" />
 
 ---
