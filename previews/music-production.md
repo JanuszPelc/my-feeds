@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>MusicTech Highlights Cyber Monday 2026 Audio Gear Deals</h2>
+<a name="story-28862"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2023%2F11%2Fmatrix-pad-cyber-monday-simon-vinall%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MusicTech has published a curated roundup of Cyber Monday discounts on music production gear, featuring price reductions on software plugins, audio interfaces, synthesizers, and studio hardware. The guide highlights selected hardware and software from major audio brands that have received favorable reviews in previous testing or established strong industry reputations.</p><p>Featured promotions include significant price cuts on virtual instruments and mixing tools such as Baby Audio's Crystalline and Universal Audio's Minimoog emulation, alongside hardware discounts on synthesizers like the Moog Muse and audio interfaces from Focusrite. The publication notes that all featured products are sourced through trusted retail partners to ensure reliable customer support and return policies for buyers.</p>
+<p>Nov 30 · <a href="https://musictech.com/news/gear/cyber-monday-deals-music-producers-dj-beatmaker/">musictech.com</a></p>
+<br clear="all" />
+
 <h2>Wire Grind Releases BlizzVerb 2 Plugin for Linux</h2>
 <a name="story-28871"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscreenshot_c.1775752243.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Wire Grind has released its BlizzVerb 2 reverb plugin for Linux platforms, supporting Ubuntu 22–26 and Debian 12–13. Building on the realistic acoustic modeling of the original version, the update introduces auxiliary artistic controls and a new "Replace" freeze mode that overwrites sustained reverb when new audio is received.</p><p>The plugin includes features such as dual stereo models for speakers and headphones, echo fluttering, tempo-synchronized predelay, and a high-DPI mode. BlizzVerb 2 is currently available at a discounted introductory price through December 5, 2026, with free updates for existing version 2 users and discounted upgrades available for owners of the original plugin.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28763"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthefader-res.cloudinary.com%2Fprivate_images%2Fc_limit%2Cw_1024%2Fc_crop%2Ch_467%2Cw_864%2Cx_0%2Cy_17%2Cf_auto%2Cq_auto%3Aeco%2Funnamed_irvkbc%2Funnamed_irvkbc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Akai Professional has rolled out the version 1.4 firmware update for its MPC Sample portable hardware sampler, introducing support for community-built custom effects via the MPC Plugin SDK. The release also features a new flatten pad function that removes the previous single-effect limit by enabling users to resample and stack multiple effects on individual pads.</p><p>Additional enhancements in the update include sequence-length auto-play recording, 16-level tune and scale modes for expanded melodic performance, and developer tools such as remote screen sharing. These additions are designed to broaden the compact sampler's sound-design capabilities while preserving its portable workflow.</p>
 <p>Nov 28 · <a href="https://bedroomproducersblog.com/2026/11/28/akai-professional-mpc-sample-update/">bedroomproducersblog.com</a> | <a href="https://support.akaipro.com/en/support/solutions/articles/69000877649-mpc-sample-firmware-update">support.akaipro.com</a></p>
-<br clear="all" />
-
-<h2>M-Vave FM-1 Synthesizer Discounted in Black Friday Sale</h2>
-<a name="story-28732"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fm-vave-fm-1-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The pocket-sized, open-source M-Vave FM-1 synthesizer is available at a 20 percent discount on Reverb for Black Friday. The device features six FM operators, 32 algorithms, and compatibility with patches originally created for the Yamaha DX7.</p><p>Released in 2026, the FM-1 has gained widespread attention for its low price and active community firmware ecosystem. User-created projects allow the hardware to function as a groovebox, virtual analog emulator, or generative instrument through custom firmware and software development kits.</p>
-<p>Nov 27 · <a href="https://musictech.com/news/gear/m-vave-fm-1-black-friday-sale/">musictech.com</a></p>
 <br clear="all" />
 
 ---

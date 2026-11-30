@@ -3,9 +3,17 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-11-30T00:03:00+00:00</updated>
+  <updated>2026-11-30T04:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>South Korean President Lee Jae Myung Defends State-Backed Chip Industry Against U.S. Tariffs</title>
+    <link href="https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme" rel="alternate" />
+    <id>https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme::v241</id>
+    <published>2026-11-30T04:16:00+00:00</published>
+    <updated>2026-11-30T04:16:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme">koreatimes.co.kr</a> | <a href="https://www.reddit.com/r/technology/comments/1y7mc7v/us_takes_aim_at_koreas_chip_expansion_threatens/">r/technology</a></small></p><hr/><p>South Korean President Lee Jae Myung defended government-backed industrial development during a press briefing, arguing that national competition now requires robust state intervention. The remarks came in response to a U.S. Trade Representative Section 301 report that proposed tariffs on South Korean goods, citing structural overcapacity risks from state support for major semiconductor clusters.</p><p>The U.S. report specifically targeted a planned mega-cluster in southwestern Korea backed by Samsung Electronics and SK hynix, warning that tax breaks and infrastructure subsidies could distort global supply. Meanwhile, the South Korean Ministry of Trade, Industry and Resources disputed the overcapacity findings, confirmed that industrial policies will remain unchanged, and stated that bilateral talks will continue to avert tariff increases.</p><hr/><small>30 Nov 2026, 14:22 UTC | #28850</small>]]></content>
+  </entry>
   <entry>
     <title>SpaceX Denies Washington Post Report That Iranian Forces Used Starlink Against U.S. Forces</title>
     <link href="https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html" rel="alternate" />

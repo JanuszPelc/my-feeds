@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>South Korean President Lee Jae Myung Defends State-Backed Chip Industry Against U.S. Tariffs</h2>
+<p>South Korean President Lee Jae Myung defended government-backed industrial development during a press briefing, arguing that national competition now requires robust state intervention. The remarks came in response to a U.S. Trade Representative Section 301 report that proposed tariffs on South Korean goods, citing structural overcapacity risks from state support for major semiconductor clusters.</p><p>The U.S. report specifically targeted a planned mega-cluster in southwestern Korea backed by Samsung Electronics and SK hynix, warning that tax breaks and infrastructure subsidies could distort global supply. Meanwhile, the South Korean Ministry of Trade, Industry and Resources disputed the overcapacity findings, confirmed that industrial policies will remain unchanged, and stated that bilateral talks will continue to avert tariff increases.</p>
+<p>Nov 30 · <a href="https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme">koreatimes.co.kr</a> | <a href="https://www.reddit.com/r/technology/comments/1y7mc7v/us_takes_aim_at_koreas_chip_expansion_threatens/">r/technology</a></p>
+<br clear="all" />
+
 <h2>SpaceX Denies Washington Post Report That Iranian Forces Used Starlink Against U.S. Forces</h2>
 <a name="story-28831"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pcmag.com%2Fimagery%2Farticles%2F018whUB3d5ALYyDLaHMkwfy-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX and the Pentagon have disputed a Washington Post report claiming that Iranian forces utilized the company's Starlink satellite internet service to target U.S. military personnel. SpaceX labeled the report patently false, stating it has found no internal or Pentagon evidence of such usage and demanding a retraction and apology.</p><p>The controversy arrives as congressional Democrats prepare to intensify scrutiny over Elon Musk's businesses and federal contracts when they take control of Congress in January. Lawmakers, including incoming House Intelligence Committee Chairman Jim Himes, have questioned the security and oversight of SpaceX systems following previous reports regarding Starlink speed limits and restrictions in Ukraine.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-28650"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbitcoinist.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fchainalysis-binance-hack-1140x534.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK Financial Conduct Authority plans to introduce regulations requiring decentralised finance platforms to obtain authorization, establishing a stance that is stricter than those adopted in the United States and the European Union.</p><p>The regulator cited a lack of consumer protections and pointed to the $6.3 billion Binance hack as evidence of heightened money laundering risks and the speed at which illicit funds move through decentralised networks.</p>
 <p>Nov 26 · <a href="https://www.ft.com/content/ec820cb6-4983-4ece-8e7b-de116b57525d">ft.com</a> | <a href="https://www.fca.org.uk/publications/guidance-consultations/gc26-7-decentralised-finance-guidance">fca.org.uk</a></p>
-<br clear="all" />
-
-<h2>Netherlands Vows to Resist US MATCH Act Restrictions on ASML</h2>
-<a name="story-28648"><img src="https://wsrv.nl/?url=https%3A%2F%2Finformedclearly.com%2Fstatic%2Fnews_image%2Fasml-export-controls-semiconductor-2024.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Dutch government announced it will oppose the proposed US MATCH Act, arguing that the legislation poses a significant threat to ASML Holding NV's business operations in China. The planned US rules aim to further restrict sales of advanced semiconductor manufacturing equipment by key allies to Chinese facilities.</p><p>Dutch officials and lawmakers have stepped up lobbying efforts in Washington and Beijing to prevent the bill's passage, warning of severe economic consequences for Europe's most valuable technology company. The proposed legislation would mandate stricter alignment with US export controls or trigger unilateral enforcement, significantly impacting ASML's market position.</p>
-<p>Nov 26 · <a href="https://www.bloomberg.com/news/articles/2026-11-26/netherlands-plans-to-fight-rollout-of-proposed-us-curbs-on-asml">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
