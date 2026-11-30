@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-11-29T19:17:00+00:00</updated>
+  <updated>2026-11-29T21:30:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>New York Times Profile Details Hinge User's Secret AI Date Recordings</title>
+    <link href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/" rel="alternate" />
+    <id>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/::v241</id>
+    <published>2026-11-29T21:30:00+00:00</published>
+    <updated>2026-11-29T21:30:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fcf-images.us-east-1.prod.boltdns.net%2Fv1%2Fstatic%2F694940094001%2Fd2c3c99c-8437-4cea-9b55-70d43a4d5140%2F06bf8512-3a91-4d13-95e5-b0dfad516994%2F1280x720%2Fmatch%2F896%2F500%2Fimage.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/">techcrunch.com</a> | <a href="https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html">nytimes.com</a></small></p><hr/><p>A profile published by The New York Times details a New York hedge fund manager who secretly recorded his dates using the transcription app Granola and submitted the transcripts to Anthropic’s Claude chatbot for feedback. The man, referred to as Kyle, used the AI-generated reports to optimize his romantic pursuits before being banned from Hinge and other Match-owned dating apps in October.</p><p>While New York is a one-party consent state allowing legal audio recording without a partner's knowledge, dates described the practice as creepy and bizarre upon learning about it. Kyle stated he ultimately regretted making the secret recordings, which came to light alongside his broader reliance on artificial intelligence tools throughout his dating life.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fcf-images.us-east-1.prod.boltdns.net%2Fv1%2Fstatic%2F694940094001%2Fd2c3c99c-8437-4cea-9b55-70d43a4d5140%2F06bf8512-3a91-4d13-95e5-b0dfad516994%2F1280x720%2Fmatch%2F896%2F500%2Fimage.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 02:35 UTC | #28834</small>]]></content>
+  </entry>
   <entry>
     <title>Authors Amend Lawsuit to Accuse NVIDIA of Seeding Pirated Books and Sharing With Adobe</title>
     <link href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/" rel="alternate" />
