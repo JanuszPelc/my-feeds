@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Caelus Space Raises $3 Million to Predict Structural Failures Using Satellite Imagery</h2>
+<a name="story-28888"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E12AQH6RxQrVQFRtQ%2Farticle-cover_image-shrink_720_1280%2FB4EZpYdzEOIwAI-%2F0%2F1762420800634%3Fe%3D2147483647%26v%3Dbeta%26t%3DDqH9BjZNIuZql0i_5PSfI5yP-Y_j9fPswH6NF142Va8&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Caelus Space has secured $3 million in pre-seed funding led by Verdict Capital to develop its AI-driven structural risk assessment platform. Founded by former Israeli military officers, the startup analyzes satellite imagery to detect micro-movements in buildings, bridges, and infrastructure with millimeter-level accuracy.</p><p>The technology provides insurers and infrastructure operators with remote monitoring capabilities to evaluate structural stability without costly on-site inspections. While currently relying on commercial satellite data updated every six days, Caelus plans to deploy its own orbital hardware to capture higher-frequency imagery for real-time tracking and construction monitoring.</p>
+<p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/">techcrunch.com</a> | <a href="https://caelus.space/">caelus.space</a></p>
+<br clear="all" />
+
 <h2>Nuvacore Raises $200 Million in Series A Round at $2.2 Billion Valuation</h2>
 <a name="story-28885"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.hd-tecnologia.com%2Fimagenes%2Farticulos%2F2026%2F04%2FEx-ingenieros-de-Apple-y-Qualcomm-crean-Nuvacore-1-800x450.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>CPU startup Nuvacore has raised over $200 million in a Series A funding round led by Coatue, valuing the eight-month-old company at more than $2.2 billion. Founded by former Apple and Qualcomm engineers Gerard Williams, John Bruno, and Ram Srinivasan—who previously built and sold Nuvia—the company aims to design energy-efficient central processing units tailored for AI workloads.</p><p>While the artificial intelligence boom has largely favored graphics processing units, Nuvacore anticipates that the increasing use of AI agents will drive a significant resurgence in demand for general-purpose processors. The startup is currently in the early stages of chip design and intends to compete directly with established industry incumbents like Intel and Arm, with the latter participating in the funding round as a strategic investor.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>HP Reports Q4 Revenue Growth and AI PC Adoption</h2>
 <p>HP Inc. reported fourth-quarter revenue of $16 billion, a 9.3% year-over-year increase that exceeded analyst estimates of $15.3 billion. The company also provided "prudent" fiscal 2027 guidance that surpassed market expectations and revealed that AI-enabled PCs now represent approximately 60% of its total shipments.</p><p>The company's profit forecast for the current year indicates a better handle on memory costs, suggesting results will likely exceed analyst estimates. These figures underscore HP's progress in integrating AI technology into its hardware lineup while managing production expenses more effectively.</p>
 <p>Nov 25 · <a href="https://www.bloomberg.com/news/articles/2026-11-24/hp-gives-profit-forecast-signaling-better-handle-on-memory-costs">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000047217/000004721726000054/hp103126exhibit991q426.htm">sec.gov</a></p>
-<br clear="all" />
-
-<h2>Utah Drops Criminal Charges Against Prediction Platform Kalshi</h2>
-<a name="story-28492"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.nationsonline.org%2Fmaps%2FUSA%2FUtah_map.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Utah prosecutors dropped criminal charges against prediction market company Kalshi and its co-founders on Tuesday after the platform voluntarily suspended its operations in the state. The legal move follows a federal court ruling that allowed Utah to enforce its strict anti-gambling laws against the company, prompting the platform's withdrawal from the state's market.</p><p>The case highlights a growing regulatory conflict as several states move to classify prediction markets as gambling, while the companies involved argue they should be regulated as financial exchanges under federal law. Kalshi's exit from Utah joins a broader trend of state-level enforcement in Nevada, Michigan, Louisiana, and Washington, with many experts anticipating that the Supreme Court will eventually decide the industry's legal status.</p>
-<p>Nov 25 · <a href="https://cnn.com/2026/11/24/politics/utah-criminal-charges-kalshi-dropped">cnn.com</a></p>
 <br clear="all" />
 
 ---

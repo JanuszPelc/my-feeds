@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-11-30T14:13:00+00:00</updated>
+  <updated>2026-11-30T14:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Caelus Space Raises $3 Million to Predict Structural Failures Using Satellite Imagery</title>
+    <link href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/" rel="alternate" />
+    <id>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/::v241</id>
+    <published>2026-11-30T14:24:00+00:00</published>
+    <updated>2026-11-30T14:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E12AQH6RxQrVQFRtQ%2Farticle-cover_image-shrink_720_1280%2FB4EZpYdzEOIwAI-%2F0%2F1762420800634%3Fe%3D2147483647%26v%3Dbeta%26t%3DDqH9BjZNIuZql0i_5PSfI5yP-Y_j9fPswH6NF142Va8&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/">techcrunch.com</a> | <a href="https://caelus.space/">caelus.space</a></small></p><hr/><p>Caelus Space has secured $3 million in pre-seed funding led by Verdict Capital to develop its AI-driven structural risk assessment platform. Founded by former Israeli military officers, the startup analyzes satellite imagery to detect micro-movements in buildings, bridges, and infrastructure with millimeter-level accuracy.</p><p>The technology provides insurers and infrastructure operators with remote monitoring capabilities to evaluate structural stability without costly on-site inspections. While currently relying on commercial satellite data updated every six days, Caelus plans to deploy its own orbital hardware to capture higher-frequency imagery for real-time tracking and construction monitoring.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E12AQH6RxQrVQFRtQ%2Farticle-cover_image-shrink_720_1280%2FB4EZpYdzEOIwAI-%2F0%2F1762420800634%3Fe%3D2147483647%26v%3Dbeta%26t%3DDqH9BjZNIuZql0i_5PSfI5yP-Y_j9fPswH6NF142Va8&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 19:27 UTC | #28888</small>]]></content>
+  </entry>
   <entry>
     <title>Nuvacore Raises $200 Million in Series A Round at $2.2 Billion Valuation</title>
     <link href="https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/" rel="alternate" />
@@ -174,14 +183,5 @@
     <updated>2026-11-24T18:31:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Ffa099567a4c388053b108c010c53e56404ab751a643a9cc140b15337b1f8d106%2Flightyear_networkapi%2Fresizefit_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_staff_375%2F111cae8e7cc8f1b3bcd01d75d693b6db.jpg_up.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/">techcrunch.com</a></small></p><hr/><p>Anthropic shares traded as low as $76 on Tuesday, falling roughly 12% below the company's $83 initial public offering price and erasing the gains from its Nasdaq debut less than a week prior. The stock decline coincided with a broader tech market sell-off that also impacted other artificial intelligence companies, including Nvidia.</p><p>Market observers and venture capitalists are closely monitoring Anthropic's trading performance as a barometer for public investor sentiment toward the artificial intelligence sector. A prolonged slump could increase pressure on private startup valuations and hinder upcoming public offerings for other AI firms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Ffa099567a4c388053b108c010c53e56404ab751a643a9cc140b15337b1f8d106%2Flightyear_networkapi%2Fresizefit_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_staff_375%2F111cae8e7cc8f1b3bcd01d75d693b6db.jpg_up.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 23:32 UTC | #28462</small>]]></content>
-  </entry>
-  <entry>
-    <title>On-Chain Analysis Examines Suspected Polymarket Insider Trade Ahead of Jensen Huang NVIDIA Reinstatement</title>
-    <link href="https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/" rel="alternate" />
-    <id>https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/::v241</id>
-    <published>2026-11-24T17:20:00+00:00</published>
-    <updated>2026-11-24T17:20:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FbnJVQdMkFHUddjVeGAeNdR.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/">deucalionn.vercel.app</a> | <a href="https://news.ycombinator.com/item?id=50626578">hacker news</a></small></p><hr/><p>An on-chain investigation highlights suspicious trading activity on Polymarket involving a newly created wallet that heavily wagered on Jensen Huang returning as NVIDIA CEO hours before any public announcements. The account accumulated over 71,000 shares at low odds in the middle of the night, just before Donald Trump publicly endorsed Huang's return on social media and NVIDIA officially confirmed his reinstatement.</p><p>The transactions were executed in a concentrated burst that absorbed roughly a third of the contract's available sell liquidity using a fresh proxy address with no prior transaction history. While the wallet's anonymity prevents definitive proof of illicit activity, the precise timing and single-market focus illustrate how decentralized prediction markets can expose severe information asymmetries.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FbnJVQdMkFHUddjVeGAeNdR.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Nov 2026, 22:41 UTC | #28485</small>]]></content>
   </entry>
 </feed>
