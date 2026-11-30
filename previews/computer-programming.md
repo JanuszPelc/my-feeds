@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Bannedfromgoogle Provides Step-by-Step Migration Guides for Locked-Out Users</h2>
+<a name="story-28856"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2019%2F11%2Fmarkiplier-fans-google-account-disabled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bannedfromgoogle is an independent online resource that provides step-by-step migration paths for individuals locked out of their Google accounts or planning ahead for potential access loss. The platform offers 19 distinct service guides covering critical dependencies such as Gmail, Google Authenticator, Chrome passwords, and Google Voice.</p><p>The resource emphasizes that while filing an appeal with Google is necessary, account restoration cannot be guaranteed, making a proactive continuity plan essential. It focuses heavily on identity and authentication services, detailing how losing a primary email or two-factor authentication app can cascade into losing access to unrelated third-party accounts.</p>
+<p>Nov 30 · <a href="https://bannedfromgoogle.com/">bannedfromgoogle.com</a> | <a href="https://news.ycombinator.com/item?id=50693315">hacker news</a></p>
+<br clear="all" />
+
 <h2>N. Kaluđerović Discovers Counterexample to Theorem B in Knuth&#x27;s Algorithm D</h2>
 <a name="story-28845"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FYDqRi.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>While implementing Algorithm D, Donald Knuth's well-known multiprecision long division algorithm from The Art of Computer Programming, developer N. Kaluđerović uncovered a counterexample to Theorem B. This discovery demonstrated that the theorem's bounds contained a flaw that had gone unnoticed for decades, leading to an updated theorem being added to the official TAOCP errata.</p><p>The post details the mechanics of multiprecision long division, examining how the algorithm reduces complex multi-limb division steps while avoiding runtime division instructions in performance-critical cryptographic code. It also explores why the error remained hidden for so long, alongside related observations about LLVM implementations and the limitations of automated tools in catching subtle mathematical oversights.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2F5WlgS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jolt has introduced "native regions," a borrow-checked sublanguage embedded within Clojure that compiles numeric code directly to C. By leveraging a design inspired by Carp's ownership tracking and the MIR JIT compiler, native regions execute numerical computations without garbage collection overhead or slow foreign function interface marshaling while safely returning Jolt arrays.</p><p>The feature uses type hints to infer data types and supports customizable compilation options, such as argument specialization and garbage collection handling via the `^:hold-gc` hint. This mechanism allows developers to write performance-critical hot loops in a statically typed, memory-safe manner while maintaining the dynamic flexibility of Clojure for the rest of the application.</p>
 <p>Nov 28 · <a href="https://yogthos.net/posts/2026-11-28-native-regions.html">yogthos.net</a> | <a href="https://lobste.rs/s/vx6ovd/native_regions_borrow_checked">lobsters</a></p>
-<br clear="all" />
-
-<h2>Z. D. Smith Publishes Blog Series on Shorthand Systems and Abbreviation Engines</h2>
-<a name="story-28795"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F867244063%2Foriginal%2Fc6f440785e%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Z. D. Smith presents a series of essays exploring various shorthand systems, featuring personal projects like Abba, an abbreviation engine written in Python. The series documents the development of alphabetic and phonetic shorthand methods, examining technical hurdles such as character positioning and non-Unicode glyphs.</p><p>The writings trace the evolution of the author's shorthand systems over the years, detailing how custom rulesets and Unicode private use areas can be leveraged to digitize compact writing forms. It serves as an exploration of both historical shorthand techniques and modern computational approaches to text compression and notation.</p>
-<p>Nov 28 · <a href="https://blog.zdsmith.com/series/shorthands.html">blog.zdsmith.com</a> | <a href="https://lobste.rs/s/vvfww6/subset_park_shorthands">lobsters</a></p>
 <br clear="all" />
 
 ---

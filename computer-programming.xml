@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Bannedfromgoogle Provides Step-by-Step Migration Guides for Locked-Out Users</title>
+    <link href="https://bannedfromgoogle.com/" rel="alternate" />
+    <id>https://bannedfromgoogle.com/::v241</id>
+    <published>2026-11-30T00:07:00+00:00</published>
+    <updated>2026-11-30T00:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2019%2F11%2Fmarkiplier-fans-google-account-disabled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bannedfromgoogle.com/">bannedfromgoogle.com</a> | <a href="https://news.ycombinator.com/item?id=50693315">hacker news</a></small></p><hr/><p>Bannedfromgoogle is an independent online resource that provides step-by-step migration paths for individuals locked out of their Google accounts or planning ahead for potential access loss. The platform offers 19 distinct service guides covering critical dependencies such as Gmail, Google Authenticator, Chrome passwords, and Google Voice.</p><p>The resource emphasizes that while filing an appeal with Google is necessary, account restoration cannot be guaranteed, making a proactive continuity plan essential. It focuses heavily on identity and authentication services, detailing how losing a primary email or two-factor authentication app can cascade into losing access to unrelated third-party accounts.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2019%2F11%2Fmarkiplier-fans-google-account-disabled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 07:18 UTC | #28856</small>]]></content>
+  </entry>
+  <entry>
     <title>N. Kaluđerović Discovers Counterexample to Theorem B in Knuth's Algorithm D</title>
     <link href="https://kolja.rs/algorithm-d/" rel="alternate" />
     <id>https://kolja.rs/algorithm-d/::v241</id>
