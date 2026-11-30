@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Savills and CompStak Report Finds AI Firms Accounted for Over 8 Percent of New Manhattan Office Leases</h2>
+<a name="story-28855"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.metro-manhattan.com%2Fwp-content%2Fuploads%2F2025%2F10%2Finfographic_digital_survey.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>According to a joint report by real estate services firm Savills and data provider CompStak, artificial intelligence companies accounted for more than 8 percent of new Manhattan office leasing in the first half of 2026. AI firms leased 1.7 million square feet of space during the period, surpassing their combined totals for the previous two years.</p><p>This surge in demand from technology tenants is contributing to a broader rebound in New York's commercial real estate market, positioning it on a strong trajectory. Analysts note that the rapid expansion reflects a shift toward more institutional leasing patterns among mature AI developers.</p>
+<p>Nov 30 · <a href="https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html?unlocked_article_code=1">nytimes.com</a> | <a href="https://www.savills.com/research_articles/255800/394717-0">savills.com</a></p>
+<br clear="all" />
+
 <h2>Mercor Plans Asia Expansion Amid Growing Demand for AI Training Data</h2>
 <a name="story-28849"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Ftechsauce-prod%2Fugc%2Fuploads%2F2026%2F4%2F1200_630_1776737388_mercor_630.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI startup Mercor is planning an expansion into Asia as demand continues to rise for specialized training data used by artificial intelligence laboratories. The company has experienced rapid growth driven by the booming market for high-quality datasets required to train advanced machine learning models.</p><p>The planned regional expansion reflects broader industry trends where AI data providers are scaling their operations internationally to meet heavy consumption from major tech firms and research labs globally. As competition in the AI sector intensifies, companies like Mercor are positioning themselves closer to emerging talent pools and regional client bases.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28757"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvisionarycios.com%2Fwp-content%2Fuploads%2F2026%2F02%2FV-CIO-Nvidia-CEO-Jensen-Huang-Says-AI-Will-Not-Replace-Software-or-Jobs-Source-bloomberg.com-.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Wall Street Journal profile examines Nvidia Chief Executive Jensen Huang, detailing his leadership style and career trajectory through decades of technological change. Friends and associates describe him as exceptionally resilient, possessing an unrelenting ability to capitalize on adverse situations.</p><p>The piece explores Huang's background, including his early days in competitive table tennis, and how these experiences informed his management of Nvidia. Longtime acquaintances emphasize his pragmatic adaptability and strategic persistence as central to his success in the technology sector.</p>
 <p>Nov 28 · <a href="https://www.wsj.com/business/jensen-huang-nvidia-ping-pong-rise-and-fall-bfd13000?st=NG91Cq">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Reddit COO Jen Wong Discusses User Growth and Moderator Relations</h2>
-<a name="story-28755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.wsj.net%2Fpublic%2Fresources%2Fimages%2FB3-AC915_JENWON_J_20180419112136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Reddit COO Jen Wong discussed the platform's long-term user engagement and strategy in an exclusive interview, noting that daily time spent on the site scales significantly as users progress through various life stages. Wong also addressed the platform's evolving relationship with search engines and its long-term positioning amid the growth of artificial intelligence.</p><p>Despite market challenges and declining search referrals noted by leadership earlier in the year, Reddit continues to expand its feature set, including the recent launch of AI-powered product review pages. Wong emphasized the critical role of the platform's independent volunteer moderators, highlighting how upgraded toolkits help manage community growth while preserving their autonomy.</p>
-<p>Nov 28 · <a href="https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/">fortune.com</a></p>
 <br clear="all" />
 
 ---
