@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Porting a Vulkan Game Engine to macOS Using Zig and Translation Layers</title>
+    <link href="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/" rel="alternate" />
+    <id>https://gamesbymason.com/blog/2026/porting-nyc-to-macos/::v241</id>
+    <published>2026-11-30T00:09:00+00:00</published>
+    <updated>2026-11-30T00:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgamesbymason.com%2Fblog%2F2026%2Fporting-nyc-to-macos%2Fgraphics-apis.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/">gamesbymason.com</a> | <a href="https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one">lobsters</a></small></p><hr/><p>An independent developer details the process of porting a custom Vulkan-based game engine written in Zig to macOS within a single day. By leveraging translation layers such as MoltenVK and KosmicKrisp alongside bundled Vulkan libraries, the engine runs on Apple hardware without requiring a native Metal backend.</p><p>The build and deployment pipeline utilizes Zig to cross-compile binaries for both x86_64 and aarch64 architectures, which are then combined into a universal binary and packaged into an app bundle. The approach enables developers working on Linux or Windows to build, test, and ship macOS versions of their games without needing regular access to Apple hardware.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgamesbymason.com%2Fblog%2F2026%2Fporting-nyc-to-macos%2Fgraphics-apis.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 08:24 UTC | #28857</small>]]></content>
+  </entry>
+  <entry>
     <title>Bannedfromgoogle Provides Step-by-Step Migration Guides for Locked-Out Users</title>
     <link href="https://bannedfromgoogle.com/" rel="alternate" />
     <id>https://bannedfromgoogle.com/::v241</id>

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Porting a Vulkan Game Engine to macOS Using Zig and Translation Layers</h2>
+<a name="story-28857"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgamesbymason.com%2Fblog%2F2026%2Fporting-nyc-to-macos%2Fgraphics-apis.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An independent developer details the process of porting a custom Vulkan-based game engine written in Zig to macOS within a single day. By leveraging translation layers such as MoltenVK and KosmicKrisp alongside bundled Vulkan libraries, the engine runs on Apple hardware without requiring a native Metal backend.</p><p>The build and deployment pipeline utilizes Zig to cross-compile binaries for both x86_64 and aarch64 architectures, which are then combined into a universal binary and packaged into an app bundle. The approach enables developers working on Linux or Windows to build, test, and ship macOS versions of their games without needing regular access to Apple hardware.</p>
+<p>Nov 30 · <a href="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/">gamesbymason.com</a> | <a href="https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one">lobsters</a></p>
+<br clear="all" />
+
 <h2>Bannedfromgoogle Provides Step-by-Step Migration Guides for Locked-Out Users</h2>
 <a name="story-28856"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2019%2F11%2Fmarkiplier-fans-google-account-disabled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bannedfromgoogle is an independent online resource that provides step-by-step migration paths for individuals locked out of their Google accounts or planning ahead for potential access loss. The platform offers 19 distinct service guides covering critical dependencies such as Gmail, Google Authenticator, Chrome passwords, and Google Voice.</p><p>The resource emphasizes that while filing an appeal with Google is necessary, account restoration cannot be guaranteed, making a proactive continuity plan essential. It focuses heavily on identity and authentication services, detailing how losing a primary email or two-factor authentication app can cascade into losing access to unrelated third-party accounts.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28805"><img src="https://wsrv.nl/?url=https%3A%2F%2Feliothertenstein.com%2F_next%2Fimage%3Furl%3D%2F_next%2Fstatic%2Fmedia%2Frailmap.471b4f55.png%26w%3D3840%26q%3D75%26dpl%3Ddpl_AFMWkTn2LaJUtajfWAWkQzU5R1BQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tiny SFO is an interactive live model of San Francisco International Airport developed by Eliot Hertenstein that features real-time aircraft, trains, and air traffic control feeds. The simulation integrates various live data sources, including adsb.fi, flysfo.com, and regional transit feeds for BART and Caltrain.</p><p>Users can explore the detailed miniature layout to monitor flight information, airport conditions, and hidden easter eggs scattered throughout the model. The project provides a comprehensive, scaled-down visualization of regional transit and aviation activity centered around the airport.</p>
 <p>Nov 28 · <a href="https://tinysfo.com/">tinysfo.com</a> | <a href="https://news.ycombinator.com/item?id=50681616">hacker news</a></p>
-<br clear="all" />
-
-<h2>Jolt Introduces Borrow-Checked Native Regions for Clojure</h2>
-<a name="story-28797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2F5WlgS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Jolt has introduced "native regions," a borrow-checked sublanguage embedded within Clojure that compiles numeric code directly to C. By leveraging a design inspired by Carp's ownership tracking and the MIR JIT compiler, native regions execute numerical computations without garbage collection overhead or slow foreign function interface marshaling while safely returning Jolt arrays.</p><p>The feature uses type hints to infer data types and supports customizable compilation options, such as argument specialization and garbage collection handling via the `^:hold-gc` hint. This mechanism allows developers to write performance-critical hot loops in a statically typed, memory-safe manner while maintaining the dynamic flexibility of Clojure for the rest of the application.</p>
-<p>Nov 28 · <a href="https://yogthos.net/posts/2026-11-28-native-regions.html">yogthos.net</a> | <a href="https://lobste.rs/s/vx6ovd/native_regions_borrow_checked">lobsters</a></p>
 <br clear="all" />
 
 ---
