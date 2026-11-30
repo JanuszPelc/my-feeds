@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Joshua Wolk and Claude Identify Dwarf Planet Candidate in Rubin Observatory Data</h2>
+<a name="story-28898"><img src="https://wsrv.nl/?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F02_size_blog-K8tXw99IpnPXtemgKeQ3IYRVx9baR7.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researcher Joshua Wolk, working with collaborators Will DePue, Luke Farritor, and the AI model Claude, has identified a dwarf planet candidate in data from the Vera C. Rubin Observatory. The trans-Neptunian object, which ranks as approximately the 50th largest known body in the solar system, was traced across 13 archival images dating from 2013 to 2019 after a bug in the orbit-matching code was corrected.</p><p>Estimated to be roughly 590 kilometers wide, the object features an eccentric orbit ranging from 32 to 79 astronomical units and takes 410 Earth years to complete a revolution. The discovery has been filed with the Minor Planet Center, with future research planned to secure an official designation, determine precise physical dimensions, and check for potential moons.</p>
+<p>Nov 30 · <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">joshuawolk.com</a> | <a href="https://news.ycombinator.com/item?id=50693649">hacker news</a></p>
+<br clear="all" />
+
 <h2>Lattice Frontier Workshop Schedule Updated to Rename Panel Slot</h2>
 <a name="story-28853"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd3f1iyfxxz8i1e.cloudfront.net%2Fcourses%2Fcourse_image%2F703b5260dc68.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent commit to the Lattice Frontier workshop repository updates the event's online schedule by altering a midday panel slot. The 12:00 to 12:30 session, previously titled "Understanding the Anthropic results," has been renamed to a broader "Discussion."</p><p>The original title alluded to Anthropic's recent findings regarding automated cryptanalysis and vulnerabilities in cryptographic schemes. The schedule revision generalizes the session without explicitly tying it to those specific findings.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-28655"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F768462%2Foriginal%2Ffile-20261027-52-rn8zlx.jpeg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D1000%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent study of smallholder sheep farmers in South Africa's Limpopo province reveals that roughly 90% of producers practice uncontrolled mating, significantly limiting flock productivity. Researchers surveyed 70 farmers across two villages to evaluate local breeding habits, finding that while participants prioritize traits like body size and twinning ability, they generally lack structured breeding programs.</p><p>The findings align with broader continental trends showing that unmanaged mating is widespread among African smallholder systems. Incorporating scientific selection metrics—such as evaluating rams for scrotal size and ewes for udder characteristics—alongside community-based breeding schemes could help enhance productivity while preserving locally adapted livestock traits.</p>
 <p>Nov 26 · <a href="https://theconversation.com/african-sheep-farmers-could-improve-their-flocks-by-changing-how-they-choose-breeding-animals-294975">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>University of Waterloo Details Alpöge and Claude Proof of Generalized Riemann Hypothesis in Lean</h2>
-<a name="story-28645"><img src="https://wsrv.nl/?url=https%3A%2F%2Fusers.math.cas.cz%2F~khavkine%2Flean-intro%2Fquanta-tao-zulip.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The University of Waterloo provides documentation on the formalization of the Generalized Riemann Hypothesis in Lean, following an initial release by Alpöge and Claude alongside a subsequent rewrite by Sernau and Anthropic. The original proof spans approximately 17 million lines across 175,187 files, while the compressed rewrite reduces the codebase to about 76,000 lines.</p><p>All 794 modules of the rewritten proof successfully compile, maintaining alignment with the original theorem statements. Discussions regarding the verification, structure, and compression of these large-scale formalizations continue within mathematical and programming communities on platforms like Lean's Zulip chat.</p>
-<p>Nov 26 · <a href="https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366">leanprover.zulipchat.com</a> | <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/">math.uwaterloo.ca</a> | <a href="https://lobste.rs/s/tlwot6/generalized_riemann_hypothesis_proof">lobsters</a></p>
 <br clear="all" />
 
 ---

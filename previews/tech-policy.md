@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>SpaceX and Tesla Merger Talks Face Regulatory Scrutiny in EU and China</h2>
+<a name="story-28852"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA24jaGt.img%3Fw%3D1376%26h%3D768%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SpaceX and Tesla are advancing toward a potential merger that could become the largest corporate combination in history, with a deal possibly materializing before the end of the year. The proposed consolidation would bring together Elon Musk's two most prominent enterprises to streamline his corporate empire.</p><p>The transaction is expected to encounter significant regulatory scrutiny in the European Union and China. In China, where Tesla maintains a massive market presence, potential complications could arise from SpaceX's status as a United States military contractor.</p>
+<p>Nov 30 · <a href="https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=YjRsD4">wsj.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1y8w24z/spacex_and_tesla_close_in_on_merger_to/">r/singularity</a></p>
+<br clear="all" />
+
 <h2>South Korean President Lee Jae Myung Defends State-Backed Chip Industry Against U.S. Tariffs</h2>
 <p>South Korean President Lee Jae Myung defended government-backed industrial development during a press briefing, arguing that national competition now requires robust state intervention. The remarks came in response to a U.S. Trade Representative Section 301 report that proposed tariffs on South Korean goods, citing structural overcapacity risks from state support for major semiconductor clusters.</p><p>The U.S. report specifically targeted a planned mega-cluster in southwestern Korea backed by Samsung Electronics and SK hynix, warning that tax breaks and infrastructure subsidies could distort global supply. Meanwhile, the South Korean Ministry of Trade, Industry and Resources disputed the overcapacity findings, confirmed that industrial policies will remain unchanged, and stated that bilateral talks will continue to avert tariff increases.</p>
 <p>Nov 30 · <a href="https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme">koreatimes.co.kr</a> | <a href="https://www.reddit.com/r/technology/comments/1y7mc7v/us_takes_aim_at_koreas_chip_expansion_threatens/">r/technology</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-28675"><img src="https://wsrv.nl/?url=https%3A%2F%2Fondrejkrehel.com%2Fwp-content%2Fuploads%2F2026%2F05%2FVoice-Cloning-Scams-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>David Anthony Sanchez of Port St. Lucie, Florida, has been sentenced to 47 months in prison for using artificial intelligence voice cloning and forged identities to impersonate Kick streamer N3on. Sanchez operated online accounts and sent AI-generated voice recordings to trick organizers of a memecoin project into believing the streamer endorsed their venture.</p><p>The scheme resulted in victims transferring approximately $260,000 in cryptocurrency to accounts controlled by Sanchez, who then laundered the funds into U.S. dollars for personal use. He was also ordered to pay restitution to the victims, highlighting the growing prevalence of AI impersonation scams in digital fraud.</p>
 <p>Nov 26 · <a href="https://aftermath.site/n3on-impersonator-ai-prison-260000-dollars-kick-stream/">aftermath.site</a> | <a href="https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer">justice.gov</a></p>
-<br clear="all" />
-
-<h2>UK FCA Plans Stricter Authorization Requirements for DeFi Platforms</h2>
-<a name="story-28650"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbitcoinist.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fchainalysis-binance-hack-1140x534.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The UK Financial Conduct Authority plans to introduce regulations requiring decentralised finance platforms to obtain authorization, establishing a stance that is stricter than those adopted in the United States and the European Union.</p><p>The regulator cited a lack of consumer protections and pointed to the $6.3 billion Binance hack as evidence of heightened money laundering risks and the speed at which illicit funds move through decentralised networks.</p>
-<p>Nov 26 · <a href="https://www.ft.com/content/ec820cb6-4983-4ece-8e7b-de116b57525d">ft.com</a> | <a href="https://www.fca.org.uk/publications/guidance-consultations/gc26-7-decentralised-finance-guidance">fca.org.uk</a></p>
 <br clear="all" />
 
 ---

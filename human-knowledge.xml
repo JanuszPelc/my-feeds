@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-11-30T00:05:00+00:00</updated>
+  <updated>2026-11-30T09:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Joshua Wolk and Claude Identify Dwarf Planet Candidate in Rubin Observatory Data</title>
+    <link href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" rel="alternate" />
+    <id>https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate::v241</id>
+    <published>2026-11-30T09:25:00+00:00</published>
+    <updated>2026-11-30T09:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F02_size_blog-K8tXw99IpnPXtemgKeQ3IYRVx9baR7.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">joshuawolk.com</a> | <a href="https://news.ycombinator.com/item?id=50693649">hacker news</a></small></p><hr/><p>Researcher Joshua Wolk, working with collaborators Will DePue, Luke Farritor, and the AI model Claude, has identified a dwarf planet candidate in data from the Vera C. Rubin Observatory. The trans-Neptunian object, which ranks as approximately the 50th largest known body in the solar system, was traced across 13 archival images dating from 2013 to 2019 after a bug in the orbit-matching code was corrected.</p><p>Estimated to be roughly 590 kilometers wide, the object features an eccentric orbit ranging from 32 to 79 astronomical units and takes 410 Earth years to complete a revolution. The discovery has been filed with the Minor Planet Center, with future research planned to secure an official designation, determine precise physical dimensions, and check for potential moons.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F02_size_blog-K8tXw99IpnPXtemgKeQ3IYRVx9baR7.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 16:06 UTC | #28898</small>]]></content>
+  </entry>
   <entry>
     <title>Lattice Frontier Workshop Schedule Updated to Rename Panel Slot</title>
     <link href="https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3" rel="alternate" />
