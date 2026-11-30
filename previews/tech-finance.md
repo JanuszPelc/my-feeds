@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>UAE Fintech Ziina Raises $52 Million in Silicon Valley VC-Led Round</h2>
+<a name="story-28854"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmena.entrepreneur.com%2Fwp-content%2Fuploads%2Fsites%2F11%2F2026%2F07%2FLead-image-25.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>UAE-based fintech Ziina has raised $52 million in a funding round led by Silicon Valley-based Altos Ventures and New York-based Spice Expeditions, pushing its valuation past $500 million. The investment runs counter to a broader decline in international venture capital backing for Gulf startups amid ongoing regional conflicts.</p><p>Co-founder and CEO Faisal Toukan stated that the company will use the capital to launch new banking products and expand into underbanked regional markets including Iraq, Jordan, and Syria. Ziina reported that its annualized payment volumes climbed from $1.5 billion in August to $2 billion in November as the company eyes a future unicorn valuation and potential initial public offering.</p>
+<p>Nov 30 · <a href="https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round">semafor.com</a></p>
+<br clear="all" />
+
 <h2>Vitaly Bezrodnykh Holds Multibillion-Dollar Stake in Tether, Sources Say</h2>
 <a name="story-28803"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.ceoworld.biz%2Fwp-content%2Fuploads%2F2026%2F11%2FTether.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Venture capitalist and Fulgur Ventures founder Vitaly Bezrodnykh holds a multibillion-dollar stake in cryptocurrency giant Tether, according to sources cited by the Financial Times. Bezrodnykh was an early investor in the private company, which was valued at approximately $200 billion earlier this year.</p><p>The revelation provides rare insight into the closely held ownership structure of Tether, whose stablecoin commands a dominant share of the digital asset market. While Fulgur Ventures is primarily known for funding early-stage Bitcoin and Lightning Network startups, Bezrodnykh's massive personal holding highlights the substantial private wealth accumulated by early backers of the stablecoin issuer.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28479"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.dell.com%2Fis%2Fimage%2FDellContent%2Fcontent%2Fdam%2Fss2%2Fproduct-images%2Fpage%2Fportfolio%2Flaptop-promo-module-dell-pro-max.png%3Ffmt%3Dpng-alpha%26wid%3D600%26hei%3D400&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dell Technologies reported third-quarter fiscal 2027 revenue of $54.94 billion, marking a 103% increase year-over-year that surpassed analyst expectations of $49.32 billion, driven by surging demand for artificial intelligence servers. Net income and per-share earnings also saw substantial gains, underpinned by strong momentum across both the Infrastructure Solutions Group and Client Solutions Group.</p><p>Following the record quarterly performance, the company raised its annual revenue and profit forecasts for the third time this year. Management pointed to an expanding AI server backlog and continued enterprise adoption of high-performance computing infrastructure as key drivers for ongoing financial growth.</p>
 <p>Nov 25 · <a href="https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/">reuters.com</a> | <a href="https://www.dell.com/en-us/newsroom/announcements/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results">dell.com</a></p>
-<br clear="all" />
-
-<h2>Maple Raises $5.3M Seed Funding for Privacy-Focused AI Products</h2>
-<a name="story-28474"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.teradata.com%2Fgetmedia%2F2f13baf3-af94-4717-aabd-652f9d9f4ceb%2FPrivate_AI_Architecture_V2.png%3Fwidth%3D1052%26height%3D583&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Privacy-focused AI startup Maple has raised $5.3 million in a seed funding round led by EPIC Ventures, with participation from Draper Associates, Planetary VC, and Epoch VC. The company develops AI applications that utilize hardware-based Trusted Execution Environments and user-managed encryption keys to ensure customer data remains inaccessible even to the company itself.</p><p>Following the release of its mobile chat and desktop agent apps, Maple plans to use the new capital to build a cloud-based agent that operates continuously while maintaining strict data privacy. The startup is currently pursuing SOC 2 compliance in preparation for an upcoming push into the enterprise market.</p>
-<p>Nov 24 · <a href="https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
