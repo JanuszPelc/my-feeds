@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Tech Investors and Executives React to Leopold Aschenbrenner&#x27;s Leaked Q3 AI Investor Letter</h2>
+<a name="story-28820"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6ace75102428f6b4558119c0%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Prominent tech investors, executives, and analysts are reacting to a leaked Q3 investor letter from former OpenAI researcher and Situational Awareness founder Leopold Aschenbrenner. The document outlines bold predictions about artificial intelligence, superintelligence, and humanoid robots reshaping major industries, including claims that real estate prices will crater and gold will become worthless.</p><p>While some venture capitalists praised the letter's focus on frontier AI market dynamics, others dismissed the forecasts as unrealistic or flawed. Figures including Elon Musk, financial analysts Ross Gerber and Brad Freeman, and OpenAI researcher Adam Majmudar questioned the aggressive timelines, structural economic assumptions, and bearish market conclusions presented in the text.</p>
+<p>Nov 29 · <a href="https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11">businessinsider.com</a></p>
+<br clear="all" />
+
 <h2>Substack and Beehiiv Face Slowing Revenue Growth and Executive Departures</h2>
 <a name="story-28819"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Fsacra%2Fee720d61-5cbf-47c3-a20b-6ca907494e49_Group%2B349.jpg%3Fauto%3Dcompress%2Cformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Substack's revenue growth is slowing and the company has experienced departures among top executives, including its chief financial officer and product lead. Meanwhile, competitor Beehiiv missed its third-quarter sales target, with new user sign-ups declining by over twenty percent according to investor notes.</p><p>These developments point to a cooling newsletter boom as platforms confront rising competition and changing monetization trends. Both companies have expanded their operations and sales efforts in recent years to capture market share, but face mounting pressures in sustaining their rapid early expansion.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28715"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2F1020x680%2Fpublic%2Fd8%2Fimages%2Fcanvas%2F2026%2F11%2F27%2Fc4a80a6e-a528-41b8-a0f0-bada993ba2d2_cc6c2579.jpg%3Fitok%3Dzo-bPW5a%26v%3D1795770604&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese food-delivery giant Meituan posted an adjusted net profit of 1.9 billion yuan (US$285.1 million) for the third quarter of 2026, marking its second consecutive profitable quarter. The result slightly missed analysts' expectations of 2.2 billion yuan but contrasted sharply with an adjusted net loss of 16 billion yuan reported a year earlier.</p><p>The return to profitability reflects an easing of China's prolonged food delivery price war following government intervention to curb aggressive subsidies. Despite the stabilizing market conditions, Meituan continues to face intense competition in the instant retail sector from rivals Alibaba Group Holding and JD.com.</p>
 <p>Nov 27 · <a href="https://www.scmp.com/tech/big-tech/article/3376041/meituan-logs-second-straight-quarterly-profit-it-fends-alibaba-jd-instant-retail">scmp.com</a></p>
-<br clear="all" />
-
-<h2>Foreign Investors Offload Record $33.1 Billion in Taiwanese Stocks Amid AI Sell-Off</h2>
-<a name="story-28693"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.moneycontrol.com%2Fstatic-mcnews%2F2026%2F05%2F20260531135737_anishaa-3005263.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Foreign investors sold a record net $33.1 billion of Taiwanese stocks in November, surpassing the previous month's outflow amid escalating valuation fears surrounding artificial intelligence. The sharp capital flight reflects a broader correction across technology equities as global markets reevaluate high tech valuations.</p><p>As a critical hub for semiconductor manufacturing and global AI hardware supply chains, Taiwan's market functions as a key bellwether for the sector. The sustained outflows underscore growing caution among institutional funds regarding capital expenditure returns and tech sector cash-burn risks.</p>
-<p>Nov 27 · <a href="https://www.bloomberg.com/news/articles/2026-11-27/foreign-funds-on-pace-for-record-taiwan-stock-exodus-in-ai-rout">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
