@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-11-29T21:57:00+00:00</updated>
+  <updated>2026-11-29T21:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Imposes Strict Customer and Capacity Requirements for Neocloud Chip Allocations</title>
+    <link href="https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia" rel="alternate" />
+    <id>https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia::v241</id>
+    <published>2026-11-29T21:58:00+00:00</published>
+    <updated>2026-11-29T21:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.rack2cloud.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fneocloud_01.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia">theinformation.com</a></small></p><hr/><p>Nvidia requires specialized cloud providers, or neoclouds, to submit detailed lists of their customers and individual capacity needs before approving chip allocations. The company also maintains the authority to pull chips from providers if data center construction or deployment schedules run behind schedule.</p><p>These oversight measures reflect how Nvidia actively manages its high-demand AI hardware supply amid intense competition for accelerated computing infrastructure. By closely tracking deployment timelines and end-user demand, the company aims to prevent bottlenecks and ensure that scarce processors are directed toward active, reliable projects.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rack2cloud.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fneocloud_01.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 04:17 UTC | #28822</small>]]></content>
+  </entry>
   <entry>
     <title>Tech Investors and Executives React to Leopold Aschenbrenner's Leaked Q3 AI Investor Letter</title>
     <link href="https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11" rel="alternate" />

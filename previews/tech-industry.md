@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Imposes Strict Customer and Capacity Requirements for Neocloud Chip Allocations</h2>
+<a name="story-28822"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rack2cloud.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fneocloud_01.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia requires specialized cloud providers, or neoclouds, to submit detailed lists of their customers and individual capacity needs before approving chip allocations. The company also maintains the authority to pull chips from providers if data center construction or deployment schedules run behind schedule.</p><p>These oversight measures reflect how Nvidia actively manages its high-demand AI hardware supply amid intense competition for accelerated computing infrastructure. By closely tracking deployment timelines and end-user demand, the company aims to prevent bottlenecks and ensure that scarce processors are directed toward active, reliable projects.</p>
+<p>Nov 29 · <a href="https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Tech Investors and Executives React to Leopold Aschenbrenner&#x27;s Leaked Q3 AI Investor Letter</h2>
 <a name="story-28820"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6ace75102428f6b4558119c0%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Prominent tech investors, executives, and analysts are reacting to a leaked Q3 investor letter from former OpenAI researcher and Situational Awareness founder Leopold Aschenbrenner. The document outlines bold predictions about artificial intelligence, superintelligence, and humanoid robots reshaping major industries, including claims that real estate prices will crater and gold will become worthless.</p><p>While some venture capitalists praised the letter's focus on frontier AI market dynamics, others dismissed the forecasts as unrealistic or flawed. Figures including Elon Musk, financial analysts Ross Gerber and Brad Freeman, and OpenAI researcher Adam Majmudar questioned the aggressive timelines, structural economic assumptions, and bearish market conclusions presented in the text.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28723"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mirrorreview.com%2Fwp-content%2Fuploads%2F2026%2F04%2FMetas-Muse-Spark-Turns-AI-Into-a-Multi-Agent-Problem-Solver.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta’s terms of service for its Muse personal AI agent in the U.K. impose higher liability standards on the company compared to the U.S., following discussions with British regulators.</p><p>Unlike U.S. terms that cap liability at $250 and disclaim responsibility for erroneous actions, the U.K. terms lack a financial cap and reflect standard U.K. consumer law requirements for professional diligence, setting a potential precedent as personal AI agents expand globally.</p>
 <p>Nov 27 · <a href="https://www.politico.eu/article/metas-uk-rollout-for-muse-ai-agent-exposes-it-to-more-liability/">politico.eu</a> | <a href="https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/">competitionandmarkets.blog.gov.uk</a></p>
-<br clear="all" />
-
-<h2>Meituan Reports Second Consecutive Quarterly Profit</h2>
-<a name="story-28715"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2F1020x680%2Fpublic%2Fd8%2Fimages%2Fcanvas%2F2026%2F11%2F27%2Fc4a80a6e-a528-41b8-a0f0-bada993ba2d2_cc6c2579.jpg%3Fitok%3Dzo-bPW5a%26v%3D1795770604&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese food-delivery giant Meituan posted an adjusted net profit of 1.9 billion yuan (US$285.1 million) for the third quarter of 2026, marking its second consecutive profitable quarter. The result slightly missed analysts' expectations of 2.2 billion yuan but contrasted sharply with an adjusted net loss of 16 billion yuan reported a year earlier.</p><p>The return to profitability reflects an easing of China's prolonged food delivery price war following government intervention to curb aggressive subsidies. Despite the stabilizing market conditions, Meituan continues to face intense competition in the instant retail sector from rivals Alibaba Group Holding and JD.com.</p>
-<p>Nov 27 · <a href="https://www.scmp.com/tech/big-tech/article/3376041/meituan-logs-second-straight-quarterly-profit-it-fends-alibaba-jd-instant-retail">scmp.com</a></p>
 <br clear="all" />
 
 ---
