@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Nadim Kobeissi Claims Access to Upcoming Anthropic Cryptanalysis Result</h2>
+<a name="story-28873"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwebsite-assets.studocu.com%2Fimg%2Fdocument_thumbnails%2F3bb8a7703a3db76659c5d73e7f623356%2Fthumb_1200_1696.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Security researcher Nadim Kobeissi stated on social media that he has obtained an advance copy of a significant cryptanalytic result that Anthropic plans to publish. Kobeissi described the findings as very significant while declining to share specifics until the company releases its official announcement.</p><p>The claims coincide with unconfirmed industry rumors circulating about a major theoretical cryptanalysis breakthrough by Anthropic. Independent analysts have emphasized that Anthropic has not yet published any official papers or statements regarding the rumored breakthrough.</p>
+<p>Nov 30 · <a href="https://x.com/kaepora/status/2127356379153211694">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1y9im4v/anthropic_to_announce_it_has_cracked_advanced/">r/singularity</a></p>
+<br clear="all" />
+
 <h2>Stephan Hagemann Configures Personal Website as Standalone Fediverse and Bluesky Account</h2>
 <a name="story-28937"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstephanhagemann.com%2Fimages%2Fposts%2F2026-10-15-architecture.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Stephan Hagemann has reconfigured his static personal website to function as its own self-hosted social media account, removing third-party bridging services like Bridgy Fed and webmention.io. The setup utilizes a Fedify-based ActivityPub service, a self-hosted Bluesky Personal Data Server, and a custom Rust webmention receiver to handle replies, likes, and mentions directly through open protocols.</p><p>While the website continues to operate as a static site built from Markdown files in a Git repository, incoming interactions are stored locally and integrated during regular site builds. Following lists are similarly maintained via a local YAML file, allowing social media publishing and interaction to run entirely through self-hosted infrastructure.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28787"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fp762jor363g1%2F3MhnhEoesoL9LYYTMhHy4B%2F3da560070b84288b5d308e3458f50a74%2Fimage1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Spotify has published an incident report detailing a major platform outage on September 29 caused by conflicting deployment-system changes. The updates unintentionally overwrote autoscaler-managed replica counts for key authentication services, repeatedly reducing instances and triggering cascading failures across the platform.</p><p>The disruption affected login availability and led to a severe thundering herd problem as returning applications overwhelmed backend systems during recovery. Spotify is addressing the issues by preventing automation from modifying autoscaler settings, simplifying emergency controls, and improving overload handling and traffic restoration guidance.</p>
 <p>Nov 28 · <a href="https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt">engineering.atspotify.com</a> | <a href="https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt">lobsters</a></p>
-<br clear="all" />
-
-<h2>Power Operators Deploy Dynamic Line Ratings to Expand Grid Capacity</h2>
-<a name="story-28766"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpr-tech.com%2Fwp-content%2Fuploads%2F2020%2F10%2Fdynamic-line-rating.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Power operators are deploying specialized sensors and software to implement dynamic line ratings, replacing conservative static safety limits with real-time capacity calculations. This technology allows existing transmission lines to safely carry more electricity based on current weather conditions such as ambient temperature and wind speed.</p><p>The approach is gaining adoption as utilities face surging energy demand from artificial intelligence and data centers. By unlocking hidden headroom in current infrastructure, operators can increase network capacity and defer costly new transmission line construction.</p>
-<p>Nov 28 · <a href="https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440">ft.com</a></p>
 <br clear="all" />
 
 ---

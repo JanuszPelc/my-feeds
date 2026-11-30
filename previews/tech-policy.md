@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Waymo Investigates After Passenger Finds Loaded Handgun in Autonomous Taxi</h2>
+<a name="story-28917"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F11%2Fphoto-1735402856128-2baadb82f2d3.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A passenger in San Francisco discovered a loaded Colt Model 1908 Vest Pocket handgun in the backseat of a Waymo autonomous taxi. Waymo is currently reviewing trip data to identify the account holder who violated its terms of service by leaving the weapon behind.</p><p>The rider criticized Waymo's customer support and handling of the incident, stating support initially assumed the weapon belonged to him and threatened to inform police that he was riding with a gun, prompting him to call 911 himself. This follows other recent security incidents involving weapons in Waymo vehicles in the area, though the small firearm failed to trigger the company's automated detection features.</p>
+<p>Nov 30 · <a href="https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Marco Rubio Directs US Diplomats to Defend CLOUD Act Amid Foreign Concerns</h2>
 <a name="story-28872"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpixelunion.eu%2Fblog%2F2026%2F03%2Fcloud-act-plain-english%2Fimage.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Secretary of State Marco Rubio instructed U.S. diplomats to push back against international concerns regarding the 2018 CLOUD Act, which permits American authorities to request data from U.S.-based technology companies operating abroad. In a diplomatic cable, Rubio provided talking points emphasizing Department of Justice oversight and judicial review to counter growing pushback over the law's extraterritorial reach.</p><p>The directive reflects ongoing diplomatic tensions over U.S. data access laws and foreign data sovereignty regulations. Critics and foreign governments have increasingly scrutinized the legislation's implications for international privacy and legal jurisdiction, prompting the State Department to mount a defense of the mechanism.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-28734"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.timesnownews.com%2Fthumb%2Fmsid-155085846%2Cthumbsize-2325459%2Cwidth-1280%2Cheight-720%2Cresizemode-75%2F155085846.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has filed a countersuit against Apple, accusing the iPhone maker of misappropriating trade secrets through a staffer who returned to Apple and engaging in coercive tactics against shared hardware suppliers. The legal escalation responds to an earlier lawsuit filed by Apple regarding hardware secrets and employee poaching.</p><p>According to the countersuit, Apple has pressured shared suppliers to undermine OpenAI's independent device development efforts and hinder its hardware initiatives. The widening dispute intensifies the legal conflict between the two companies as they compete across artificial intelligence software and emerging hardware markets.</p>
 <p>Nov 27 · <a href="https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4">ft.com</a></p>
-<br clear="all" />
-
-<h2>Huawei Emerges as Central Pillar of China&#x27;s AI Strategy Following U.S. Restrictions</h2>
-<a name="story-28718"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHEFoUEfaEAASUN0.jpg%3Fname%3Dorig&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Interviews with Huawei CEO Ren Zhengfei and industry figures highlight how U.S. restrictions initiated under the Trump administration inadvertently propelled Huawei toward technological self-reliance. As access to advanced American semiconductors narrows, Huawei has positioned itself at the core of China's artificial intelligence ambitions.</p><p>Despite a persistent technological gap compared to rivals like Nvidia, Huawei has captured a substantial share of the domestic AI chip market. The company's expansion underscores Beijing's broader strategic push for domestic technological independence amid escalating trade and tech curbs from Washington.</p>
-<p>Nov 27 · <a href="https://www.nytimes.com/2026/11/26/business/huawei-trump-china-ai.html?unlocked_article_code=1.TlE.eHV_.2f70GvuLgZxe&smid=nytcore-ios-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
