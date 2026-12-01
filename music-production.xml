@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-01T14:35:00+00:00</updated>
+  <updated>2026-12-01T15:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Universal Audio Plugins Discounted at Plugin Boutique</title>
+    <link href="https://musictech.com/news/gear/these-universal-audio-plugins-are-still-up-to-80-off-at-plugin-boutique-even-after-cyber-monday/" rel="alternate" />
+    <id>https://musictech.com/news/gear/these-universal-audio-plugins-are-still-up-to-80-off-at-plugin-boutique-even-after-cyber-monday/::v241</id>
+    <published>2026-12-01T15:06:00+00:00</published>
+    <updated>2026-12-01T15:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FPB-UA-Cyber-Monday-deals%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/gear/these-universal-audio-plugins-are-still-up-to-80-off-at-plugin-boutique-even-after-cyber-monday/">musictech.com</a> | <a href="https://www.pluginboutique.com/manufacturers/365-Universal-Audio?shortcut=deals&sort=popularity">pluginboutique.com</a></small></p><hr/><p>Plugin Boutique is offering discounts of up to 80 percent on select Universal Audio plugins, including emulations of classic hardware like the 1176 limiter and Minimoog synthesizer. The sale features reduced pricing on software such as Vibe Analog Machines and the Topline Vocal Suite.</p><p>The promotions cover various studio processors and virtual instruments designed to replicate analogue gear within digital audio workstations. These price reductions continue following the Cyber Monday shopping period.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FPB-UA-Cyber-Monday-deals%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 20:05 UTC | #29000</small>]]></content>
+  </entry>
   <entry>
     <title>Push and Groove Releases Beadscape Core Free Granular Effect Plugin</title>
     <link href="https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/" rel="alternate" />
