@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>FoodMarble Raises $8.9 Million in Series A Funding for Gut-Sensing Platform</h2>
+<a name="story-28989"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2F09.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Digestive health startup FoodMarble has raised $8.9 million in a Series A funding round co-led by Kharis Capital and Bramble Investments. The company plans to use the capital to expand its U.S. presence, advance its breath-sensing and AI platform, and conduct further clinical research.</p><p>Founded in Dublin, FoodMarble offers an at-home connected breath-testing device and app designed to help users track gut fermentation and identify individual food triggers. The company also provides a clinical version used by healthcare professionals and has built a large dataset supporting peer-reviewed studies on microbiome health.</p>
+<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Kepler Raises $430 Million in Series D Funding</h2>
 <a name="story-28955"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkepler.space%2Fwp-content%2Fuploads%2F2023%2F11%2FMicrosoftTeams-image-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Satellite developer Kepler Communications has closed a $430 million Series D funding round led by Georgian, bringing its total outside funding to over $650 million. The Toronto-based company plans to use the capital to expand its headcount and scale its space-based optical data relay infrastructure.</p><p>Kepler operates satellites equipped with onboard AI computing hardware and optical devices that process and transmit customer data across an orbital relay network. The company aims to launch its next batch of relay satellites in 2028, targeting 95% low Earth orbit coverage and connection speeds of 100 gigabits per second.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Avicena Raises Over $100 Million in Series C Funding for MicroLED Optical Interconnects</h2>
 <p>Avicena has secured over $100 million in a Series C funding round led by InterVest, with participation from investors including Tiger Global, SK hynix Ventures, Samsung Catalyst Fund, and AMD Ventures. Alongside the funding, the Sunnyvale startup appointed Kevin Pope as its new chief executive officer to succeed Marco Chisari as the company prepares to commercialize its technology next year.</p><p>The company develops the LightBundle platform, which utilizes dense arrays of microLEDs and silicon photodetectors connected by multicore fiber to transfer data between AI accelerators, memory, and switches without requiring lasers. Avicena began shipping 1Tbps evaluation kits earlier in the year and plans to use the new capital for product development, engineering, and hiring as memory and interconnect bottlenecks remain critical to expanding AI infrastructure.</p>
 <p>Nov 26 · <a href="https://thenextweb.com/news/avicena-100m-series-c-microled-optical-interconnects-ai">thenextweb.com</a> | <a href="https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/">avicena.tech</a></p>
-<br clear="all" />
-
-<h2>S&amp;P 500 Software and Semiconductor Subindices Shift Amid AI Market Rotation</h2>
-<a name="story-28619"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Z8X-%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c3f37e3-4182-4844-be28-638f0c16de41_4164x2968.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The S&amp;P 500 software and semiconductor subindices are both down slightly year-to-date, reflecting a shifting market narrative around artificial intelligence. Software shares have outperformed semiconductors as investors rethink potential winners and losers within the technology sector.</p><p>This performance shift brings semiconductor and software valuations nearly neck-and-neck as market participants rotate capital away from previous high-flying chip stocks. Analysts note that the evolving sentiment highlights broader adjustments in how investors assess AI-driven disruption and commercial viability across different technology segments.</p>
-<p>Nov 26 · <a href="https://www.ft.com/content/90b82a64-4f58-45d7-8a6a-4c2730545b65">ft.com</a></p>
 <br clear="all" />
 
 ---

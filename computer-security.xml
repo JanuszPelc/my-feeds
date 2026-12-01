@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-01T09:25:00+00:00</updated>
+  <updated>2026-12-01T14:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>AWS Makes Anthropic Claude Available On-Premises</title>
+    <link href="https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/::v241</id>
+    <published>2026-12-01T14:03:00+00:00</published>
+    <updated>2026-12-01T14:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fd2908q01vomqb2.cloudfront.net%2Ff1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59%2F2024%2F09%2F03%2FML-16643-a2c-image001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">techcrunch.com</a></small></p><hr/><p>Amazon Web Services announced at the AWS re:Invent conference that enterprise customers can run Anthropic's Claude models on-premises in their own data centers for the first time. The deployment is enabled through AWS AI Factories and Amazon Bedrock, utilizing new Nitro v7 hardware to isolate workloads and prevent data access by AWS or Anthropic.</p><p>The offering allows highly regulated organizations with strict security requirements to access advanced AI models without using shared cloud infrastructure. Additionally, AWS and Anthropic introduced Claude Managed Agents for Amazon Bedrock to support enterprise agent workflows on local infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2908q01vomqb2.cloudfront.net%2Ff1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59%2F2024%2F09%2F03%2FML-16643-a2c-image001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 19:05 UTC | #28990</small>]]></content>
+  </entry>
   <entry>
     <title>FBI Launches Countershift Campaign to Combat AI Cyberattacks</title>
     <link href="https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks" rel="alternate" />

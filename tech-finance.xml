@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-01T08:32:00+00:00</updated>
+  <updated>2026-12-01T14:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>FoodMarble Raises $8.9 Million in Series A Funding for Gut-Sensing Platform</title>
+    <link href="https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/::v241</id>
+    <published>2026-12-01T14:02:00+00:00</published>
+    <updated>2026-12-01T14:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2F09.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/">techcrunch.com</a></small></p><hr/><p>Digestive health startup FoodMarble has raised $8.9 million in a Series A funding round co-led by Kharis Capital and Bramble Investments. The company plans to use the capital to expand its U.S. presence, advance its breath-sensing and AI platform, and conduct further clinical research.</p><p>Founded in Dublin, FoodMarble offers an at-home connected breath-testing device and app designed to help users track gut fermentation and identify individual food triggers. The company also provides a clinical version used by healthcare professionals and has built a large dataset supporting peer-reviewed studies on microbiome health.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2F09.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 19:03 UTC | #28989</small>]]></content>
+  </entry>
   <entry>
     <title>Kepler Raises $430 Million in Series D Funding</title>
     <link href="https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/" rel="alternate" />
@@ -175,13 +184,5 @@
     <updated>2026-11-25T09:50:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feu-stf.openforumeurope.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fthumbnail.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0">ft.com</a></small></p><hr/><p>The European Union is reportedly planning to mobilize up to €50 billion to establish a Sovereign Tech Equity Fund aimed at making long-term, high-risk investments in European artificial intelligence and quantum computing companies.</p><p>According to reports citing officials familiar with the plans, the initiative is designed to bolster Europe's technological independence and counter the dominance of foreign competitors in critical emerging technology sectors.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-stf.openforumeurope.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fthumbnail.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Nov 2026, 15:49 UTC | #28512</small>]]></content>
-  </entry>
-  <entry>
-    <title>HP Reports Q4 Revenue Growth and AI PC Adoption</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-24/hp-gives-profit-forecast-signaling-better-handle-on-memory-costs" rel="alternate" />
-    <id>https://www.bloomberg.com/news/articles/2026-11-24/hp-gives-profit-forecast-signaling-better-handle-on-memory-costs::v241</id>
-    <published>2026-11-25T02:31:00+00:00</published>
-    <updated>2026-11-25T02:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-24/hp-gives-profit-forecast-signaling-better-handle-on-memory-costs">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000047217/000004721726000054/hp103126exhibit991q426.htm">sec.gov</a></small></p><hr/><p>HP Inc. reported fourth-quarter revenue of $16 billion, a 9.3% year-over-year increase that exceeded analyst estimates of $15.3 billion. The company also provided "prudent" fiscal 2027 guidance that surpassed market expectations and revealed that AI-enabled PCs now represent approximately 60% of its total shipments.</p><p>The company's profit forecast for the current year indicates a better handle on memory costs, suggesting results will likely exceed analyst estimates. These figures underscore HP's progress in integrating AI technology into its hardware lineup while managing production expenses more effectively.</p><hr/><small>25 Nov 2026, 12:41 UTC | #28502</small>]]></content>
   </entry>
 </feed>
