@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Ohad Ravid Publishes Ranking of Common Code Slop Patterns</h2>
+<a name="story-29058"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgenerate-slides%2Fphotos700%2Fllm-slides%2FSlide26.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software engineer Ohad Ravid has published an essay categorizing and ranking recurring low-value code patterns, or code slop, inspired by automated generation trends and software design anti-patterns. The list evaluates various problematic constructs, ranging from over-engineered god classes and redundant validation checks to paranoia-driven tests and regex-based parsing.</p><p>Each identified pattern is scored according to its perceived sloppiness and potential severity, with specific recommended treatments provided to help developers refactor or remove low-quality code from production codebases. The essay emphasizes identifying root design flaws rather than applying superficial fixes to generated code.</p>
+<p>Dec 1 · <a href="https://ohadravid.github.io/posts/2026-11-list-of-slop/">ohadravid.github.io</a> | <a href="https://lobste.rs/s/5kmyma/big_list_slop">lobsters</a></p>
+<br clear="all" />
+
 <h2>Advent of Code 2026 Programming Event Underway</h2>
 <a name="story-29053"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.realpython.com%2Fmedia%2FAdvent-of-Code_Watermarked.2d5957556c51.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Advent of Code 2026 has launched its annual series of programming puzzles designed for participants of all skill levels. The event offers daily challenges throughout December that can be solved using any programming language.</p><p>The platform relies on corporate partnerships to sustain operations, listing sponsors such as Boot.dev and JPMorgan Chase. Participants can access the daily puzzle calendar directly through the event's official website.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28845"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FYDqRi.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>While implementing Algorithm D, Donald Knuth's well-known multiprecision long division algorithm from The Art of Computer Programming, developer N. Kaluđerović uncovered a counterexample to Theorem B. This discovery demonstrated that the theorem's bounds contained a flaw that had gone unnoticed for decades, leading to an updated theorem being added to the official TAOCP errata.</p><p>The post details the mechanics of multiprecision long division, examining how the algorithm reduces complex multi-limb division steps while avoiding runtime division instructions in performance-critical cryptographic code. It also explores why the error remained hidden for so long, alongside related observations about LLVM implementations and the limitations of automated tools in catching subtle mathematical oversights.</p>
 <p>Nov 29 · <a href="https://kolja.rs/algorithm-d/">kolja.rs</a> | <a href="https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division">lobsters</a></p>
-<br clear="all" />
-
-<h2>Tldraw Analyzes Selection-Box Hover Areas Across Design Tools</h2>
-<a name="story-28844"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstudiohelp.bricklink.com%2Fhc%2Farticle_attachments%2F23571169385751&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Tldraw creator Steve Ruiz has published a review mapping the selection-box hover areas, including resize edges, corners, and rotation controls, across approximately 20 different design tools. Using an automated script to sweep mouse positions and record cursor changes, the investigation visualizes how popular and niche applications handle overlapping hit areas and interactive geometries.</p><p>The survey reveals significant divergence among applications such as Figma, Sketch, Framer, and Adobe Illustrator, highlighting how implementation differences affect precision editing. Ruiz notes that tldraw intends to refine its own selection geometries for consistency, potentially influencing downstream applications that rely on its software development kit.</p>
-<p>Nov 29 · <a href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas">tldraw.dev</a> | <a href="https://lobste.rs/s/2u2dbq/exhaustive_review_design_tool_hover">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50678242">hacker news</a></p>
 <br clear="all" />
 
 ---
