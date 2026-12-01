@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Baidu AI Marketplace Removes OpenAI and Google Models Following Inquiries</h2>
+<a name="story-28986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F10%2Fopenai-top-30-clients.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI and Google models were removed from Chinese tech giant Baidu's newly launched international Token Exchange platform following inquiries from Semafor. The platform, which functions similarly to OpenRouter by allowing developers to access multiple AI models through a single account, had listed dozens of American models via intermediary providers.</p><p>Both OpenAI and Google confirmed that the listings were unauthorized, and the models were promptly taken down as US AI companies intensify efforts against unauthorized reselling and potential model distillation. Although there was no evidence of misuse on Baidu's platform, the incident underscores ongoing friction surrounding international access to advanced American artificial intelligence technology.</p>
+<p>Dec 1 · <a href="https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace">semafor.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Releases First Open-Weight Model Ergo for Enterprise AI Tasks</h2>
 <p>Amazon has announced Ergo, its first internally developed open-weight AI model designed for long-horizon agentic tasks such as coding. The 1.1 trillion-parameter model can be hosted on enterprise infrastructure or accessed via Amazon Bedrock, where it is optimized to run on the company's homegrown Trainium3 chips.</p><p>The release aims to address enterprise security concerns regarding data privacy and context exhaust, allowing companies to protect sensitive prompts from proprietary model providers. By tightly coupling the model architecture with its custom hardware, AWS seeks to deliver high-speed token generation while reducing operational costs for customers.</p>
 <p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">techcrunch.com</a> | <a href="https://www.aboutamazon.com/amazon-ergo">aboutamazon.com</a> | <a href="https://news.ycombinator.com/item?id=50718402">hacker news</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2025%2F09%2F2025-09-15-image-40.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An internal OpenAI document shows that approximately 15 percent of ChatGPT conversations involve users seeking life advice, with about half of those inquiries focusing on interpersonal challenges. The findings highlight how individuals increasingly turn to artificial intelligence for guidance on personal relationships and emotional decision-making.</p><p>According to the reporting, relationship advice provided by conversational agents can significantly influence and inflame user emotions, raising questions about the boundaries of AI in sensitive personal matters. Companies continue to study these interaction patterns as users increasingly rely on chatbots for companionship and emotional support.</p>
 <p>Nov 29 · <a href="https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1&smid=nytcore-ios-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Antigravity CLI Issue Examines Custom Agent Quota Consumption Rates</h2>
-<a name="story-28829"><img src="https://wsrv.nl/?url=https%3A%2F%2Fantigravity.google%2Fassets%2Fimage%2Fproduct%2Fantigravity-cli%2Fsubagents-functionality.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An analysis of GitHub issue 1890 for the Antigravity CLI examines whether running custom agents via the agy command consumes higher Gemini quota per token compared to default agents. Testing across multiple runs on an Enterprise Plus project indicates that custom-agent requests draw allowance proportional to token usage at rates comparable to default requests.</p><p>The investigation highlights potential discrepancies in quota tracking across project tiers and versions, while noting that documentation lacks clarity on plan-specific rate applications. The findings provide empirical comparisons for developers integrating third-party plugins and tools with the CLI.</p>
-<p>Nov 29 · <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">github.com</a> | <a href="https://news.ycombinator.com/item?id=50686688">hacker news</a></p>
 <br clear="all" />
 
 ---
