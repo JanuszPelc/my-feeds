@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>OpenAI Instructs Researchers to Avoid Cryptography-Breaking Mathematics</title>
+    <link href="https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math" rel="alternate" />
+    <id>https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math::v241</id>
+    <published>2026-12-01T01:01:00+00:00</published>
+    <updated>2026-12-01T01:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.technews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F20150256%2F041.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math">theinformation.com</a></small></p><hr/><p>OpenAI Chief Research Officer Mark Chen recently instructed company researchers to refrain from using artificial intelligence on mathematical problems that could potentially break modern cryptography. According to an internal message, Chen warned that a breakthrough in cryptography-breaking math could "melt the internet."</p><p>The directive highlights growing security concerns as advanced AI models demonstrate rapid progress in complex mathematical reasoning and theoretical computer science. While companies push the boundaries of model capabilities to solve longstanding open problems, the potential to compromise global encryption standards poses significant risks to digital infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.technews.tw%2Fwp-content%2Fuploads%2F2025%2F01%2F20150256%2F041.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 10:34 UTC | #28947</small>]]></content>
+  </entry>
+  <entry>
     <title>Cryptography Incident Review Group Publishes Assessment of Anthropic Lattice Cryptography Findings</title>
     <link href="https://cirg.org/statements/1/" rel="alternate" />
     <id>https://cirg.org/statements/1/::v241</id>
