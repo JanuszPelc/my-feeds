@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-30T19:19:00+00:00</updated>
+  <updated>2026-12-01T04:12:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -20,9 +20,9 @@
     <link href="https://healeycodes.com/the-math-behind-counter-strike-surfing" rel="alternate" />
     <id>https://healeycodes.com/the-math-behind-counter-strike-surfing::v241</id>
     <published>2026-11-30T17:38:00+00:00</published>
-    <updated>2026-11-30T17:38:00+00:00</updated>
+    <updated>2026-12-01T04:12:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.gamebanana.com%2Fimg%2Fss%2Fmods%2F5017cb0fb2b96.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://healeycodes.com/the-math-behind-counter-strike-surfing">healeycodes.com</a> | <a href="https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing">lobsters</a></small></p><hr/><p>This article examines the underlying physics and math of surfing in Counter-Strike and other Quake-descended game engines, explaining how velocity vectors, air acceleration, and ramp angles allow players to build and maintain high speeds. It details how surfaces steeper than roughly 45 degrees remove ground friction to simulate perpetual falling, while engine speed limits interact with player trajectory.</p><p>Additionally, the piece explores the history of strafe jumping and details a custom autonomous surfing bot created by the author. Using a beam-search algorithm and thousands of simulated puppet-ticks, the bot successfully navigates complex map geometry and achieves near-record run times.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.gamebanana.com%2Fimg%2Fss%2Fmods%2F5017cb0fb2b96.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 00:03 UTC | #28944</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://healeycodes.com/the-math-behind-counter-strike-surfing">healeycodes.com</a> | <a href="https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50665337">hacker news</a></small></p><hr/><p>This article examines the underlying physics and math of surfing in Counter-Strike and other Quake-descended game engines, explaining how velocity vectors, air acceleration, and ramp angles allow players to build and maintain high speeds. It details how surfaces steeper than roughly 45 degrees remove ground friction to simulate perpetual falling, while engine speed limits interact with player trajectory.</p><p>Additionally, the piece explores the history of strafe jumping and details a custom autonomous surfing bot created by the author. Using a beam-search algorithm and thousands of simulated puppet-ticks, the bot successfully navigates complex map geometry and achieves near-record run times.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.gamebanana.com%2Fimg%2Fss%2Fmods%2F5017cb0fb2b96.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 00:03 UTC | #28944</small>]]></content>
   </entry>
   <entry>
     <title>QuixiAI Releases nvdriver Open-Source Rust Kernel Driver for NVIDIA GPUs</title>

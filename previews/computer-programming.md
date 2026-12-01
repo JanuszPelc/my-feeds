@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>The Math Behind Counter-Strike Surfing</h2>
 <a name="story-28944"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.gamebanana.com%2Fimg%2Fss%2Fmods%2F5017cb0fb2b96.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>This article examines the underlying physics and math of surfing in Counter-Strike and other Quake-descended game engines, explaining how velocity vectors, air acceleration, and ramp angles allow players to build and maintain high speeds. It details how surfaces steeper than roughly 45 degrees remove ground friction to simulate perpetual falling, while engine speed limits interact with player trajectory.</p><p>Additionally, the piece explores the history of strafe jumping and details a custom autonomous surfing bot created by the author. Using a beam-search algorithm and thousands of simulated puppet-ticks, the bot successfully navigates complex map geometry and achieves near-record run times.</p>
-<p>Nov 30 · <a href="https://healeycodes.com/the-math-behind-counter-strike-surfing">healeycodes.com</a> | <a href="https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing">lobsters</a></p>
+<p>Nov 30 · <a href="https://healeycodes.com/the-math-behind-counter-strike-surfing">healeycodes.com</a> | <a href="https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50665337">hacker news</a></p>
 <br clear="all" />
 
 <h2>QuixiAI Releases nvdriver Open-Source Rust Kernel Driver for NVIDIA GPUs</h2>
