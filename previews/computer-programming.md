@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Dúnín Browser-Based DNS Resolution Trace Tool</h2>
+<a name="story-29031"><img src="https://wsrv.nl/?url=https%3A%2F%2Frayka-co.com%2Fwp-content%2Fuploads%2F2023%2F12%2F5.-recursive-name-resolution-process.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Dúnín is a browser-based interactive tool designed to illustrate the step-by-step process of a recursive Domain Name System (DNS) lookup, tracing queries from root servers down to the final resolution.</p><p>The utility executes the resolver directly within the user's browser tab and includes an Expert mode that displays flags, Extension mechanisms for DNS (EDNS), response codes, and wire hexadecimal output for detailed analysis.</p>
+<p>Dec 1 · <a href="https://dunin.dundns.eu/">dunin.dundns.eu</a> | <a href="https://lobste.rs/s/owumrh/trace_recursive_dns_lookup_your_browser">lobsters</a></p>
+<br clear="all" />
+
 <h2>Matt Keeter Publishes O(N) Implicit Representation for the Koch Snowflake</h2>
 <a name="story-28966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mattkeeter.com%2Fblog%2F2026-11-23-snowflake%2Fsponge.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Matt Keeter’s blog post details a closed-form signed distance function for the Koch snowflake whose computational complexity grows linearly, rather than exponentially, with the number of levels. By leveraging domain repetition, modulo-based tiling, and geometric clipping, the method avoids the exponential element count typical of traditional recursive fractal generators.</p><p>The approach evolves through several iterations to resolve issues like zero-area butt joints and stray triangles, ultimately incorporating fold-based reflections. This refinement produces an exact signed distance field with uniform gradients, implemented efficiently using common subexpression elimination in implicit modeling tools.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28833"><img src="https://wsrv.nl/?url=https%3A%2F%2Fantonz.org%2Fgo-proposals%2Ftracker.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Anton Zhiyanov has released a Go proposal tracker designed to provide concise overviews of accepted and implemented language proposals. The tool aggregates data from Go proposal review meeting minutes and GitHub issue statuses, offering both a condensed title view and a full view with short descriptions.</p><p>The project addresses the friction of navigating long GitHub discussions and slow interfaces to understand upcoming language changes. Summaries are generated using an LLM and manually reviewed, and users can track updates via the dedicated website, an RSS feed, or a weekly email digest.</p>
 <p>Nov 29 · <a href="https://antonz.org/go-proposals/">antonz.org</a> | <a href="https://lobste.rs/s/rrfyeb/go_proposal_tracker">lobsters</a></p>
-<br clear="all" />
-
-<h2>Rakhim Davletkaliyev Releases Quantum Computing for Software Engineers Book</h2>
-<a name="story-28832"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbooks.brightlearn.ai%2FQuantum-Computing-Made-Simple-A-Beginners-Guide-to-acb4dd062-En%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Rakhim Davletkaliyev has released "Quantum Computing for Software Engineers," a book designed to help software developers understand the current realities of the quantum computing industry. The text addresses both the widespread skepticism surrounding the feasibility of quantum technology and the heavy industry investments made by major tech companies and startups alike.</p><p>Available on Leanpub and directly from the author, the publication aims to cut through industry hype to help engineers evaluate potential career opportunities in the field. It explores the landscape of algorithms, control electronics, calibration, and software development frameworks.</p>
-<p>Nov 29 · <a href="https://leanpub.com/quantum-computing-for-software-engineers">leanpub.com</a> | <a href="https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for">lobsters</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-01T09:00:00+00:00</updated>
+  <updated>2026-12-01T14:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Push and Groove Releases Beadscape Core Free Granular Effect Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/::v241</id>
+    <published>2026-12-01T14:35:00+00:00</published>
+    <updated>2026-12-01T14:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.rekkerd.org%2Fwp-content%2Fuploads%2F2026%2F11%2FPush-and-Groove-Beadscape-Core-700x394.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/">bedroomproducersblog.com</a> | <a href="https://pushandgroove.com/beadscape-core/">pushandgroove.com</a></small></p><hr/><p>Push and Groove has released Beadscape Core, a free granular effect plugin that adapts the open-source DSP code from Mutable Instruments' Beads Eurorack module for digital audio workstations. The plugin allows users to process incoming audio or use an internal wave oscillator, breaking sounds into grains that can be manipulated using controls for time, size, shape, pitch, freeze, and reverse.</p><p>The plugin features independent random controls for grain parameters, free-running or DAW-synced grain clocks, and four texture modes with reverb and stereo-width effects. While the free version does not support audio file importing, a paid Pro version is available for $19 which adds WAV and AIFF import capabilities, two LFOs, a modulation sequencer, and presets. Beadscape Core is available in VST3 format for Windows and macOS, and AU format for macOS.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.rekkerd.org%2Fwp-content%2Fuploads%2F2026%2F11%2FPush-and-Groove-Beadscape-Core-700x394.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 19:42 UTC | #28998</small>]]></content>
+  </entry>
+  <entry>
+    <title>Dubspot Releases SM-1 Semi-Modular Synthesizer for macOS and iOS</title>
+    <link href="https://bedroomproducersblog.com/2026/12/01/dubspot-sm-1/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/01/dubspot-sm-1/::v241</id>
+    <published>2026-12-01T14:32:00+00:00</published>
+    <updated>2026-12-01T14:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.particlenews.com%2Fimg%2Fid%2F0oc9Nj_1Gu9xzSs00&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/01/dubspot-sm-1/">bedroomproducersblog.com</a> | <a href="https://www.dubspot.com/sm-1">dubspot.com</a></small></p><hr/><p>Dubspot has released SM-1, a semi-modular software synthesizer for macOS, iPad, and iPhone that combines architecture inspired by the Moog Grandmother and Matriarch. The instrument features nine independent module sections that can be configured in MK1 or MK2 versions, offering up to four oscillators, monophonic or paraphonic playing modes, and flexible patch routing with adjustable cable levels and polarities.</p><p>The software includes multiple modulation and envelope units, a host-synced arpeggiator and step sequencer, and an effects rack featuring spring reverb, stereo delay, and a granular effect modeled on Mutable Instruments Beads. The macOS version supports AU, VST3, and AAX formats with Windows support planned, while the iOS version operates as a standalone or AUv3 app.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.particlenews.com%2Fimg%2Fid%2F0oc9Nj_1Gu9xzSs00&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 19:42 UTC | #28999</small>]]></content>
+  </entry>
   <entry>
     <title>Swivel Audio Releases HitStrip 2 Channel Strip Plug-in</title>
     <link href="https://www.kvraudio.com/news/swivel-audio-releases-hitstrip-2-channel-strip-plug-in-70279?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70279" rel="alternate" />

@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-01T04:12:00+00:00</updated>
+  <updated>2026-12-01T14:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Dúnín Browser-Based DNS Resolution Trace Tool</title>
+    <link href="https://dunin.dundns.eu/" rel="alternate" />
+    <id>https://dunin.dundns.eu/::v241</id>
+    <published>2026-12-01T14:06:00+00:00</published>
+    <updated>2026-12-01T14:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Frayka-co.com%2Fwp-content%2Fuploads%2F2023%2F12%2F5.-recursive-name-resolution-process.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://dunin.dundns.eu/">dunin.dundns.eu</a> | <a href="https://lobste.rs/s/owumrh/trace_recursive_dns_lookup_your_browser">lobsters</a></small></p><hr/><p>Dúnín is a browser-based interactive tool designed to illustrate the step-by-step process of a recursive Domain Name System (DNS) lookup, tracing queries from root servers down to the final resolution.</p><p>The utility executes the resolver directly within the user's browser tab and includes an Expert mode that displays flags, Extension mechanisms for DNS (EDNS), response codes, and wire hexadecimal output for detailed analysis.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Frayka-co.com%2Fwp-content%2Fuploads%2F2023%2F12%2F5.-recursive-name-resolution-process.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 19:41 UTC | #29031</small>]]></content>
+  </entry>
   <entry>
     <title>Matt Keeter Publishes O(N) Implicit Representation for the Koch Snowflake</title>
     <link href="https://www.mattkeeter.com/blog/2026-11-23-snowflake/" rel="alternate" />
