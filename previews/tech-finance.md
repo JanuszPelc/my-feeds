@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Crux AI Approaches Banks to Expand Chip Loan to $29 Billion</h2>
+<a name="story-28934"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fblackstone-apollo-36-billion-chip-deal-fuels-anthropic-ai-growth-1024x576.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Crux AI, a cloud venture backed by Blackstone Inc. and Alphabet Inc., has approached lenders to increase its existing $22 billion credit facility to as much as $29 billion. The venture purchases specialized chips to lease compute power, leveraging the hardware and customer contracts as financing security.</p><p>The initial $22 billion financing package was lined up by a group of banks to fund Google tensor processing unit purchases. Crux AI's broader infrastructure expansion includes a $5 billion equity commitment from Blackstone aimed at supporting significant data center capacity.</p>
+<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Riverlane Raises $140 Million in Series D Funding at $1.2 Billion Valuation</h2>
 <a name="story-28865"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.uktech.news%2Fwp-content%2Fuploads%2F2024%2F05%2FRiver-726x471.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Quantum error correction startup Riverlane has raised $140 million in a Series D funding round led by Planet First Partners, with participation from Nvidia, Advanced Micro Devices, and Rigetti Computing. The investment brings the company's total funding to over $250 million and pushes its valuation past $1.2 billion.</p><p>Based in the United Kingdom, Riverlane develops hardware-agnostic quantum error correction technology, including its Deltaflow real-time error-correction system and Deltakit software development kit. The company will use the new capital to accelerate the deployment of its error-correction tools and expand its presence in the United States and Asia-Pacific as it targets practical, utility-scale quantum computing by the end of the decade.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28513"><img src="https://wsrv.nl/?url=https%3A%2F%2Flapaasvoice.com%2Fwp-content%2Fuploads%2F2026%2F11%2F3t873yr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Enterprise AI startup AidenAI has secured $32 million in a Series A funding round led by growth investment firm A91 Partners. Founded in 2023, the company provides AI agents and technology modernization solutions to more than 30 enterprise clients across six countries. The fresh capital will be used to expand AidenAI's global enterprise AI business, specifically focusing on platform development and engineering talent.</p><p>AidenAI's proprietary AI Builder Platform and AiDAP tool are designed to help large organizations integrate AI into existing legacy systems and data infrastructures. The company plans to establish a team of over 1,000 frontier AI engineers through its AidenAI Builder Academy to address the growing demand for agentic AI applications. This expansion aligns with a projected growth in the Indian enterprise AI market, which is expected to reach $71 billion by 2030.</p>
 <p>Nov 25 · <a href="https://inc42.com/buzz/aidenai-nets-32-mn-to-scale-enterprise-ai-workflows/">inc42.com</a></p>
-<br clear="all" />
-
-<h2>EU Plans €50 Billion Sovereign Tech Equity Fund for AI and Quantum</h2>
-<a name="story-28512"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-stf.openforumeurope.org%2Fwp-content%2Fuploads%2F2025%2F07%2Fthumbnail.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The European Union is reportedly planning to mobilize up to €50 billion to establish a Sovereign Tech Equity Fund aimed at making long-term, high-risk investments in European artificial intelligence and quantum computing companies.</p><p>According to reports citing officials familiar with the plans, the initiative is designed to bolster Europe's technological independence and counter the dominance of foreign competitors in critical emerging technology sectors.</p>
-<p>Nov 25 · <a href="https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0">ft.com</a></p>
 <br clear="all" />
 
 ---

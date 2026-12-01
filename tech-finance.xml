@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-11-30T15:50:00+00:00</updated>
+  <updated>2026-12-01T00:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Crux AI Approaches Banks to Expand Chip Loan to $29 Billion</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion::v241</id>
+    <published>2026-12-01T00:51:00+00:00</published>
+    <updated>2026-12-01T00:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fblackstone-apollo-36-billion-chip-deal-fuels-anthropic-ai-growth-1024x576.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion">bloomberg.com</a></small></p><hr/><p>Crux AI, a cloud venture backed by Blackstone Inc. and Alphabet Inc., has approached lenders to increase its existing $22 billion credit facility to as much as $29 billion. The venture purchases specialized chips to lease compute power, leveraging the hardware and customer contracts as financing security.</p><p>The initial $22 billion financing package was lined up by a group of banks to fund Google tensor processing unit purchases. Crux AI's broader infrastructure expansion includes a $5 billion equity commitment from Blackstone aimed at supporting significant data center capacity.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fblackstone-apollo-36-billion-chip-deal-fuels-anthropic-ai-growth-1024x576.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 06:56 UTC | #28934</small>]]></content>
+  </entry>
   <entry>
     <title>Riverlane Raises $140 Million in Series D Funding at $1.2 Billion Valuation</title>
     <link href="https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation/" rel="alternate" />
@@ -174,14 +183,5 @@
     <updated>2026-11-24T21:20:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.teradata.com%2Fgetmedia%2F2f13baf3-af94-4717-aabd-652f9d9f4ceb%2FPrivate_AI_Architecture_V2.png%3Fwidth%3D1052%26height%3D583&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/">techcrunch.com</a></small></p><hr/><p>Privacy-focused AI startup Maple has raised $5.3 million in a seed funding round led by EPIC Ventures, with participation from Draper Associates, Planetary VC, and Epoch VC. The company develops AI applications that utilize hardware-based Trusted Execution Environments and user-managed encryption keys to ensure customer data remains inaccessible even to the company itself.</p><p>Following the release of its mobile chat and desktop agent apps, Maple plans to use the new capital to build a cloud-based agent that operates continuously while maintaining strict data privacy. The startup is currently pursuing SOC 2 compliance in preparation for an upcoming push into the enterprise market.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.teradata.com%2Fgetmedia%2F2f13baf3-af94-4717-aabd-652f9d9f4ceb%2FPrivate_AI_Architecture_V2.png%3Fwidth%3D1052%26height%3D583&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Nov 2026, 02:30 UTC | #28474</small>]]></content>
-  </entry>
-  <entry>
-    <title>Nvidia Shares Fall Following Jensen Huang's Reinstatement Rally</title>
-    <link href="https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html" rel="alternate" />
-    <id>https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html::v241</id>
-    <published>2026-11-24T20:12:00+00:00</published>
-    <updated>2026-11-24T20:12:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffotografias-2.larazon.es%2Fclipping%2Fcmsimages01%2F2025%2F07%2F21%2F4FFCB0CB-FD70-4869-8E6A-5941E1F208FF%2Fjensen-huang-ceo-nvidia_98.jpg%3Fcrop%3D1500%2C844%2Cx0%2Cy80%26width%3D1900%26height%3D1069%26optimize%3Dlow%26format%3Dwebply&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html">cnbc.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm">sec.gov</a></small></p><hr/><p>Nvidia shares dropped over 5% in Tuesday trading, paring gains from a major rally sparked by the reinstatement of Jensen Huang as chief executive officer. Huang returned to the role just weeks after resigning following disclosures regarding an extramarital affair, a decision facilitated by discussions with the company's board and the Trump administration.</p><p>Despite Wall Street analysts upgrading ratings to restore confidence in the artificial intelligence sector, the chipmaker continues to face intense political and regulatory scrutiny. Huang is scheduled to testify before congressional committees regarding U.S. export controls and compliance issues concerning Chinese markets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffotografias-2.larazon.es%2Fclipping%2Fcmsimages01%2F2025%2F07%2F21%2F4FFCB0CB-FD70-4869-8E6A-5941E1F208FF%2Fjensen-huang-ceo-nvidia_98.jpg%3Fcrop%3D1500%2C844%2Cx0%2Cy80%26width%3D1900%26height%3D1069%26optimize%3Dlow%26format%3Dwebply&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Nov 2026, 01:32 UTC | #28427</small>]]></content>
   </entry>
 </feed>

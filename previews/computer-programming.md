@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Matt Keeter Publishes O(N) Implicit Representation for the Koch Snowflake</h2>
+<a name="story-28966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mattkeeter.com%2Fblog%2F2026-11-23-snowflake%2Fsponge.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Matt Keeter’s blog post details a closed-form signed distance function for the Koch snowflake whose computational complexity grows linearly, rather than exponentially, with the number of levels. By leveraging domain repetition, modulo-based tiling, and geometric clipping, the method avoids the exponential element count typical of traditional recursive fractal generators.</p><p>The approach evolves through several iterations to resolve issues like zero-area butt joints and stray triangles, ultimately incorporating fold-based reflections. This refinement produces an exact signed distance field with uniform gradients, implemented efficiently using common subexpression elimination in implicit modeling tools.</p>
+<p>Dec 1 · <a href="https://www.mattkeeter.com/blog/2026-11-23-snowflake/">mattkeeter.com</a> | <a href="https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch">lobsters</a></p>
+<br clear="all" />
+
 <h2>Orlp Introduces Optimized Shift-DFA UTF-8 Validator</h2>
 <a name="story-28949"><img src="https://wsrv.nl/?url=https%3A%2F%2Forlp.net%2Fblog%2Futf8-dfa%2Futf8-dfa.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A new scalar UTF-8 validation method utilizes a shift-DFA structure packed into 32-bit magic constants via a Z3 SAT solver. The design reduces lookup table size to 1 kilobyte while supporting branchless transitions, instruction-level parallelism through a synchronization state, and straightforward error recovery.</p><p>Benchmarks show the approach runs about nine times faster than Björn Höhrmann's minimal C UTF-8 validator and roughly 2.5 times slower than SIMD-accelerated libraries on an Apple M5 laptop. The complete state machine implementation requires approximately thirty lines of C code.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28832"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbooks.brightlearn.ai%2FQuantum-Computing-Made-Simple-A-Beginners-Guide-to-acb4dd062-En%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Rakhim Davletkaliyev has released "Quantum Computing for Software Engineers," a book designed to help software developers understand the current realities of the quantum computing industry. The text addresses both the widespread skepticism surrounding the feasibility of quantum technology and the heavy industry investments made by major tech companies and startups alike.</p><p>Available on Leanpub and directly from the author, the publication aims to cut through industry hype to help engineers evaluate potential career opportunities in the field. It explores the landscape of algorithms, control electronics, calibration, and software development frameworks.</p>
 <p>Nov 29 · <a href="https://leanpub.com/quantum-computing-for-software-engineers">leanpub.com</a> | <a href="https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for">lobsters</a></p>
-<br clear="all" />
-
-<h2>PocketBase Repository Moves Away From GitHub</h2>
-<a name="story-28821"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F111022851%2F227057241-07c0b180-29bb-42a4-b96e-2d8a7a411c53.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>PocketBase creator Gani Georgiev has announced that the project repository is relocating to a self-hosted platform at ganigeorgiev.com/pocketbase/pocketbase. Future development will occur exclusively at the new address, and the GitHub mirror will no longer be maintained.</p><p>Users who track the repository for releases or security patches must manually resubscribe at the new location. The move shifts the open-source backend project's primary infrastructure away from GitHub.</p>
-<p>Nov 29 · <a href="https://github.com/pocketbase/pocketbase/issues/7872">github.com</a> | <a href="https://news.ycombinator.com/item?id=50682659">hacker news</a></p>
 <br clear="all" />
 
 ---
