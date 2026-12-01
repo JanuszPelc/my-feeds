@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Singapore Attracts Over Forty Artificial Intelligence Firms for Regional Expansion in 2026</h2>
+<a name="story-28968"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.nw18.com%2Fmedia-assets%2Fwbx6pq%2F05-2026%2F20-2026%2Fswf3B97by4-2005-OPENAIVODjpg-azv4A1EukZ.jpg%3Fim%3DFitAndFill%2Cwidth%3D1200%2Cheight%3D675&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Singapore attracted more than forty artificial intelligence companies that opened or announced new offices throughout 2026. Approximately half of these firms originated in the United States, while around twenty percent came from Europe.</p><p>For the majority of the American companies, the city-state served as the location for their first office established in Asia. This wave of expansion highlights the growing importance of the region as a technology hub for major international developers.</p>
+<p>Dec 1 · <a href="https://www.bloomberg.com/news/features/2026-11-30/singapore-ai-firms-anthropic-mistral-asia-expansion">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>South Korea November Exports Double to Record $121.6 Billion on Chip Demand</h2>
 <p>South Korea's exports more than doubled year-over-year in November to a record $121.6 billion, driven largely by surging global demand for artificial intelligence semiconductors. Semiconductors accounted for 51.8 percent of the total export volume, fueled by major manufacturers including Samsung and SK Hynix.</p><p>Cumulative exports for the first eleven months of the year reached $1.05 trillion, with full-year projections approaching $1.17 trillion. The unprecedented trade performance elevates the country alongside major global export economies such as the United States, China, and Germany.</p>
 <p>Dec 1 · <a href="https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8">ft.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28892"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcio.eletsonline.com%2Fwp-content%2Fuploads%2F2026%2F06%2FSiri-Apple-AI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has announced content partnerships with numerous news publishers to integrate real-time and archival reporting into Siri AI's general-knowledge answers. Participating organizations include the Associated Press, BBC, CNN, The Washington Post, and various regional outlets, with responses providing direct links to sources.</p><p>The collaborations contrast with the copyright lawsuits facing other artificial intelligence companies, reflecting a more collaborative approach by Apple. The expanded news integration supports the upgraded Siri AI launched earlier this year under Apple Intelligence, aiming to provide more reliable and up-to-date responses.</p>
 <p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">techcrunch.com</a> | <a href="https://www.apple.com/cm/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/">apple.com</a> | <a href="https://www.reddit.com/r/apple/comments/1y99ny0/apple_partnerships_expand_access_to_news_content/">r/apple</a></p>
-<br clear="all" />
-
-<h2>Amazon Prepares Direct Sales of Custom AI Chips to Compete With Nvidia</h2>
-<a name="story-28863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2024%2F11%2FAmazon-Takes-on-Nvidia-with-the-Debut-of-Trainium-2-AI-Chip.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon is expanding its custom semiconductor strategy by preparing to sell its Trainium artificial intelligence chips directly to third-party corporate customers by 2027. Developed over the past decade through its Annapurna Labs acquisition, the silicon has primarily been used internally and rented out through Amazon Web Services to support large-scale AI workloads.</p><p>The move escalates Amazon's competition with market leader Nvidia by offering enterprises an alternative hardware supply chain for training and running advanced machine learning models. Executives project the custom chip operations could scale into a multi-billion-dollar business reaching up to $100 billion, depending on broader market adoption and third-party data center integration.</p>
-<p>Nov 30 · <a href="https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
