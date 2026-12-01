@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-01T00:55:00+00:00</updated>
+  <updated>2026-12-01T00:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Financial Disclosures Reveal Multiple Trump Family Ties and Investments Related to Nvidia</title>
+    <link href="https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html?unlocked_article_code=1.UVE.LaGd.LDFWi55JxSS3&amp;smid=nytcore-ios-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html?unlocked_article_code=1.UVE.LaGd.LDFWi55JxSS3&amp;smid=nytcore-ios-share::v241</id>
+    <published>2026-12-01T00:57:00+00:00</published>
+    <updated>2026-12-01T00:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F11%2F17%2Fmultimedia%2FBIZ-TRUMP-JENSEN-1-gpmv%2FBIZ-TRUMP-JENSEN-1-gpmv-videoSixteenByNine3000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html?unlocked_article_code=1.UVE.LaGd.LDFWi55JxSS3&smid=nytcore-ios-share">nytimes.com</a></small></p><hr/><p>Recent financial disclosures reveal nearly a dozen ties between the Trump family and Nvidia, encompassing direct stock ownership and investments in artificial intelligence and data center companies that partner with the chipmaker. These holdings have drawn scrutiny from ethics experts regarding potential conflicts of interest as the administration shapes national artificial intelligence and trade policy.</p><p>The disclosures detail extensive technology-sector holdings among Donald Trump and his family members, intersecting with major policy decisions surrounding domestic infrastructure development and export controls for advanced semiconductor chips. Ethics watchdogs argue that such investments blur the line between personal financial gain and official government actions in the rapidly expanding AI sector.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F11%2F17%2Fmultimedia%2FBIZ-TRUMP-JENSEN-1-gpmv%2FBIZ-TRUMP-JENSEN-1-gpmv-videoSixteenByNine3000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 08:39 UTC | #28942</small>]]></content>
+  </entry>
   <entry>
     <title>Iran Calls Seized Starlink Equipment Lawful Spoils of War</title>
     <link href="https://www.washingtonpost.com/world/2026/11/30/iran-calls-seized-starlink-gear-lawful-spoils-war/" rel="alternate" />
