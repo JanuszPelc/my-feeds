@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-11-30T20:13:00+00:00</updated>
+  <updated>2026-11-30T21:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>China Imposes Export Controls on Certain Legged Robots and Software</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns::v241</id>
+    <published>2026-11-30T21:20:00+00:00</published>
+    <updated>2026-11-30T21:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F04%2F21%2Fmultimedia%2FBiZ-CHINA-AUTOMATION-video4-robotrace-cover-pqwh%2FBiZ-CHINA-AUTOMATION-video4-robotrace-cover-pqwh-square640-v2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns">bloomberg.com</a> | <a href="https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html">english.news.cn</a></small></p><hr/><p>China plans to implement export controls on specific legged robots alongside related components and software, citing national security requirements. The licensing measures are scheduled to take effect on December 29, restricting the outbound transfer of advanced robotic hardware and associated technological systems.</p><p>The export restrictions apply to certain humanoid and legged robotic items, reflecting intensifying strategic competition and regulatory oversight over critical automation supply chains. The policy targets key technologies underlying modern robotics development.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F04%2F21%2Fmultimedia%2FBiZ-CHINA-AUTOMATION-video4-robotrace-cover-pqwh%2FBiZ-CHINA-AUTOMATION-video4-robotrace-cover-pqwh-square640-v2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 03:01 UTC | #28908</small>]]></content>
+  </entry>
   <entry>
     <title>UK Prime Minister Andy Burnham Warns Frontier AI Risks Outpacing Human Control</title>
     <link href="https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/" rel="alternate" />
