@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Apple Establishes Revenue Pool to Pay Publishers for Siri AI News Answers</h2>
+<a name="story-28906"><img src="https://wsrv.nl/?url=https%3A%2F%2Fspecialarad.ro%2Fwp-content%2Fuploads%2F2026%2F01%2Fapple-introduces-ai-chatbot-campos-to-transform-siri-experience-1060x540.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Apple has reportedly established a dedicated revenue pool to compensate news publishers based on how frequently their content is utilized in Siri AI answers. The arrangement aligns with commercial partnerships struck with various news organizations to integrate past and real-time reporting into Apple's digital assistant.</p><p>While Apple officially announced formal agreements with multiple major publishers to expand news access in Siri responses, specific financial terms and compensation models were not publicly disclosed. The reported pay-per-use structure reflects ongoing efforts to compensate media outlets for content consumption as Apple expands its artificial intelligence features.</p>
+<p>Nov 30 · <a href="https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Weighs Board Changes Following Jensen Huang Governance Controversy</h2>
 <a name="story-28902"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Fbb7dc53901f216a5e40b4b3f1705ced7eb37d03ca7ba4813ef6ff96184eaf4fa%2Flightyear_networkapi%2Fresizefill_w1200%3Bquality_80%3Bformat_jpg%2Fhttps%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-09%2F17a29fa2-d306-419f-bfcf-249fbca9e7ae&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia is reportedly considering sweeping changes to its board of directors, including expanding the board or replacing current members. The deliberations are a response to mounting criticism regarding the company's handling of CEO Jensen Huang's recent ouster, return, and extramarital affair controversies.</p><p>The board has faced intense external scrutiny for its long tenures and perceived lack of robust corporate oversight and succession planning. These potential governance shifts aim to address stakeholder concerns about accountability and strengthen leadership oversight at the semiconductor giant.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28820"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6ace75102428f6b4558119c0%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Prominent tech investors, executives, and analysts are reacting to a leaked Q3 investor letter from former OpenAI researcher and Situational Awareness founder Leopold Aschenbrenner. The document outlines bold predictions about artificial intelligence, superintelligence, and humanoid robots reshaping major industries, including claims that real estate prices will crater and gold will become worthless.</p><p>While some venture capitalists praised the letter's focus on frontier AI market dynamics, others dismissed the forecasts as unrealistic or flawed. Figures including Elon Musk, financial analysts Ross Gerber and Brad Freeman, and OpenAI researcher Adam Majmudar questioned the aggressive timelines, structural economic assumptions, and bearish market conclusions presented in the text.</p>
 <p>Nov 29 · <a href="https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11">businessinsider.com</a></p>
-<br clear="all" />
-
-<h2>Substack and Beehiiv Face Slowing Revenue Growth and Executive Departures</h2>
-<a name="story-28819"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Fsacra%2Fee720d61-5cbf-47c3-a20b-6ca907494e49_Group%2B349.jpg%3Fauto%3Dcompress%2Cformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Substack's revenue growth is slowing and the company has experienced departures among top executives, including its chief financial officer and product lead. Meanwhile, competitor Beehiiv missed its third-quarter sales target, with new user sign-ups declining by over twenty percent according to investor notes.</p><p>These developments point to a cooling newsletter boom as platforms confront rising competition and changing monetization trends. Both companies have expanded their operations and sales efforts in recent years to capture market share, but face mounting pressures in sustaining their rapid early expansion.</p>
-<p>Nov 29 · <a href="https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a?st=axDDCg&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---
