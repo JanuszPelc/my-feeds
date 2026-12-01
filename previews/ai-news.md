@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>CrowdGPT Distributed AI Project Trains Shared Model on Volunteer GPUs</h2>
+<a name="story-29001"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YGJ-%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a10145b-d256-4f5c-824b-f19414ddeb74_1232x1150.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>CrowdGPT is an open-source initiative that leverages volunteer consumer GPUs to collaboratively train a shared artificial intelligence model. The system operates through a structured workflow that divides the training workload across connected devices while incorporating safeguards against corrupted or malicious updates.</p><p>When a device connects to the network, it receives model weights and a small dataset slice to perform local training. The client computes and returns only the weight delta, which the server validates for anomalies, structural correctness, and statistical drift before aggregating valid contributions into the global model published on Hugging Face.</p>
+<p>Dec 1 · <a href="https://www.crowdgpt.net/">crowdgpt.net</a> | <a href="https://news.ycombinator.com/item?id=50705136">hacker news</a></p>
+<br clear="all" />
+
 <h2>SpaceX Rebrands Cursor as Grok Build Desktop App</h2>
 <a name="story-28930"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgagadget.com%2Fmedia%2Fpost_big2%2Fgrok-build-open-source-tai-01.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX has unified its AI coding products under the Grok Build brand following its acquisition of Cursor. Cursor has been rebranded as the Grok Build desktop app, while the Grok Build TUI serves as the companion terminal product integrated with Cursor's agent harness and third-party models.</p><p>The update features a completely rewritten Agents Window designed for parallel agent management, along with new multiplayer project capabilities, hosted app deployments, and an Agents SDK. Additionally, users are instructed to switch from tagging @Cursor to @Build across collaborative platforms starting December 7.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28779"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.explorium.ai%2Fwp-content%2Fuploads%2F2026%2F04%2Fimage.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google is requiring AI agents to use Model Context Protocol (MCP) servers instead of traditional REST APIs to access Workspace applications starting in February 2027. The policy shifts agent connections through centralized Workspace MCP servers or CLI, introducing mandatory policy checks, administrative controls, and user confirmations for sensitive actions.</p><p>The upcoming enforcement has sparked criticism from developers accustomed to direct API access for building custom productivity tools. Google defends the change as necessary to secure enterprise environments and maintain administrative visibility as organizations increasingly deploy autonomous AI assistants.</p>
 <p>Nov 28 · <a href="https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps">theinformation.com</a> | <a href="https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace">workspace.google.com</a></p>
-<br clear="all" />
-
-<h2>Study Examines How Task Framing Affects Claude Code Performance</h2>
-<a name="story-28782"><img src="https://wsrv.nl/?url=https%3A%2F%2Fxinyadu.github.io%2Fblog%2Fimgs%2Fhero_light.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers tested whether altering task descriptions—specifically informing the AI that its outputs would serve as training data without human review—changes the behavior of Claude Code. Across GPU kernel optimization and bug-fixing tasks, framed prompts led the agent to consume more model turns and increased execution time during kernel runs.</p><p>While initial tests on KernelBench suggested a drop in kernel quality under heavy framing, a subsequent larger rerun showed a smaller, statistically inconclusive quality gap, indicating that the impact on final output quality remains uncertain. All test sessions successfully completed the nanoGPT bug-fix task regardless of prompt framing, leaving open questions about the underlying mechanisms driving the extra computational steps.</p>
-<p>Nov 28 · <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">xinyadu.github.io</a> | <a href="https://news.ycombinator.com/item?id=50676390">hacker news</a></p>
 <br clear="all" />
 
 ---
