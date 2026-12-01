@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Yager Development Files for Insolvency in Berlin</h2>
+<a name="story-28926"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt6cd41aacb7b48308%2F6b0dbf422ccec96996e49534%2Fduneawakening.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Berlin-based video game developer Yager Development has filed a preliminary notice of insolvency with the Charlottenburg court. Founded in 1999 and majority-owned by Tencent since 2021, the studio has struggled financially following the 2012 release of Spec Ops: The Line.</p><p>Over the past decade, Yager experienced multiple high-profile project disruptions, including being removed from Dead Island 2 development and losing its co-development role on Sega's cancelled online shooter Hyenas. More recently, the studio contributed to Dune: Awakening and assisted Sharkmob with the unreleased extraction shooter Exoborne.</p>
+<p>Nov 30 · <a href="https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>The Art of the Pitch: Game Audio Professionals Discuss Scoring and Demos at GDC</h2>
 <a name="story-28911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi4.ytimg.com%2Fvi%2FkZa2nZykmVY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>At the Game Developers Conference, composer Austin Wintory, Ubisoft music supervisor Simon Landry, and other industry figures examined the mechanics of pitching and demoing music for video games. The panel outlined how studios establish initial audio briefs, define technical parameters, and curate shortlists of potential composers.</p><p>Speakers detailed their workflows after receiving a brief, which include constructing specialized sonic palettes, sourcing period-accurate instruments, and producing mood suites that mimic a vertical slice of the game. They emphasized that the demo process functions as an extended trial for evaluating a composer's communication skills and collaborative partnership over long development cycles.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28642"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F11%2FJason_and_Lucia_20.0cd-.c7jr-5g9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Households playing Grand Theft Auto VI are navigating logistical challenges to experience the massive single-player game on shared hardware. Couples and families are coordinating schedules, sharing console accounts, and balancing gaming time to accommodate the lengthy release without purchasing multiple copies or separate systems.</p><p>Players have adopted various strategies to avoid spoilers and manage responsibilities, from alternating play schedules around work hours to utilizing console account sharing features. While balancing playtime requires communication, many couples find that discussing their experiences and choices within the game adds a collaborative dimension to their shared hobby.</p>
 <p>Nov 26 · <a href="https://www.404media.co/gta-vi-sharing-playstation-console-accounts/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Electronic Arts Adds AI-Generated John Motson Commentary to EA Sports FC 27</h2>
-<a name="story-28542"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.insidexbox.de%2Fwp-content%2Fuploads%2F2026%2F07%2Fea-sports-fc-27.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Electronic Arts is introducing the digitally recreated voice of the late commentator John Motson to EA Sports FC 27, utilizing a combination of archival recordings and generative artificial intelligence. Developed with the permission of Motson's widow and son, the synthetic commentary will be included as an optional selection in a game update.</p><p>Motson served as BBC Sport's principal football commentator for decades and was the original voice of EA's football game series from Fifa 96 to Fifa 2005 before passing away in 2023. While EA defended the project as a respectful tribute achieved with family consent, the implementation has drawn criticism from AI voice cloning watchdog groups over the use of a deceased individual's likeness without explicit prior consent.</p>
-<p>Nov 25 · <a href="https://www.bbc.com/news/articles/c65y10j841jpo">bbc.com</a> | <a href="https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-john-motson-tribute">ea.com</a></p>
 <br clear="all" />
 
 ---
