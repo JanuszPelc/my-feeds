@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Advent of Code 2026 Programming Event Underway</h2>
+<a name="story-29053"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.realpython.com%2Fmedia%2FAdvent-of-Code_Watermarked.2d5957556c51.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Advent of Code 2026 has launched its annual series of programming puzzles designed for participants of all skill levels. The event offers daily challenges throughout December that can be solved using any programming language.</p><p>The platform relies on corporate partnerships to sustain operations, listing sponsors such as Boot.dev and JPMorgan Chase. Participants can access the daily puzzle calendar directly through the event's official website.</p>
+<p>Dec 1 · <a href="https://adventofcode.com/2026">adventofcode.com</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></p>
+<br clear="all" />
+
 <h2>Armin Ronacher Discusses AI-Driven Automation in Small Software Businesses</h2>
 <a name="story-29039"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2Fe2c038_ef312716d8a4437290d7ab85550b4365~mv2.jpg%2Fv1%2Ffill%2Fw_980%2Ch_653%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2Fe2c038_ef312716d8a4437290d7ab85550b4365~mv2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In his essay "Bob’s Company," software engineer Armin Ronacher explores the shifting landscape of small niche software businesses through a fictional owner named Bob. Facing financial strain, Bob replaces most of his engineering staff with AI coding tools like Claude and Codex, relying on automated pull requests to maintain his legacy automotive software products.</p><p>While the owner embraces the ability to rapidly generate code and feels revitalized by the process, the essay highlights the broader vulnerabilities of this approach. As AI models democratize specialized knowledge, the niche market that protected Bob's business for decades becomes increasingly accessible to competitors, leaving his remaining skeleton crew and long-term business viability at risk.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28844"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstudiohelp.bricklink.com%2Fhc%2Farticle_attachments%2F23571169385751&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tldraw creator Steve Ruiz has published a review mapping the selection-box hover areas, including resize edges, corners, and rotation controls, across approximately 20 different design tools. Using an automated script to sweep mouse positions and record cursor changes, the investigation visualizes how popular and niche applications handle overlapping hit areas and interactive geometries.</p><p>The survey reveals significant divergence among applications such as Figma, Sketch, Framer, and Adobe Illustrator, highlighting how implementation differences affect precision editing. Ruiz notes that tldraw intends to refine its own selection geometries for consistency, potentially influencing downstream applications that rely on its software development kit.</p>
 <p>Nov 29 · <a href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas">tldraw.dev</a> | <a href="https://lobste.rs/s/2u2dbq/exhaustive_review_design_tool_hover">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50678242">hacker news</a></p>
-<br clear="all" />
-
-<h2>Critique of Tufte CSS Sidenotes and Semantic Web Issues</h2>
-<a name="story-28839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.drupal.org%2Ffiles%2Fproject-images%2Fsidenotes_desktop_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An analysis of Tufte CSS examines how its use of inline elements and checkbox hacks for margin notes breaks HTML semantics. This approach leads to complications with browser reader modes, screen readers, text-mode browsers, and intuitive text selection.</p><p>The author argues that collapsing sidenotes into interactive buttons contradicts Tufte's original design philosophy against visual distractions. As an alternative, placing footnote-based notes directly within the text flow provides a more robust and semantically correct implementation.</p>
-<p>Nov 29 · <a href="https://kyo.iroiro.party/en/posts/why-not-tufte-css/">kyo.iroiro.party</a> | <a href="https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css">lobsters</a></p>
 <br clear="all" />
 
 ---
