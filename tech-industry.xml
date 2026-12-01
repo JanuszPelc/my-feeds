@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-01T16:03:00+00:00</updated>
+  <updated>2026-12-01T16:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Samsung Heavy Industries Nearing Completion on Design for Texas Floating Data Center</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas::v241</id>
+    <published>2026-12-01T16:05:00+00:00</published>
+    <updated>2026-12-01T16:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcomputeforecast.com%2Fwp-content%2Fuploads%2F2026%2F06%2FFloating-Data-Centers-.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas">bloomberg.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1y9kx7e/samsung_heavy_hopes_to_build_worlds_first_large/">r/hardware</a></small></p><hr/><p>Samsung Heavy Industries is finalizing the basic design for a moored, 100-megawatt floating data center project planned for Texas, which comprises two 50-megawatt units. The South Korean shipbuilder expects to secure an order for the facility from a US hyperscaler client.</p><p>The project addresses land and power constraints associated with high-density artificial intelligence infrastructure by utilizing marine environments. Samsung has previously advanced the concept through engineering partnerships and obtained approval in principle from the American Bureau of Shipping.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcomputeforecast.com%2Fwp-content%2Fuploads%2F2026%2F06%2FFloating-Data-Centers-.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 21:27 UTC | #28984</small>]]></content>
+  </entry>
   <entry>
     <title>Google Expands Publisher Tools, Renames Preferred Sources to Favorites</title>
     <link href="https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/" rel="alternate" />

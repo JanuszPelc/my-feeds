@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Samsung Heavy Industries Nearing Completion on Design for Texas Floating Data Center</h2>
+<a name="story-28984"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcomputeforecast.com%2Fwp-content%2Fuploads%2F2026%2F06%2FFloating-Data-Centers-.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Samsung Heavy Industries is finalizing the basic design for a moored, 100-megawatt floating data center project planned for Texas, which comprises two 50-megawatt units. The South Korean shipbuilder expects to secure an order for the facility from a US hyperscaler client.</p><p>The project addresses land and power constraints associated with high-density artificial intelligence infrastructure by utilizing marine environments. Samsung has previously advanced the concept through engineering partnerships and obtained approval in principle from the American Bureau of Shipping.</p>
+<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas">bloomberg.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1y9kx7e/samsung_heavy_hopes_to_build_worlds_first_large/">r/hardware</a></p>
+<br clear="all" />
+
 <h2>Google Expands Publisher Tools, Renames Preferred Sources to Favorites</h2>
 <a name="story-29005"><img src="https://wsrv.nl/?url=https%3A%2F%2Frfpfmcjkblcfjrgzheeb.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcontent-generator-images%2F709abfaa-baba-453e-a1ed-135051673b64%2Fd3de3aab-455f-42bc-a8ee-fada71b43f19%2Fblk-10%2Fimage.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google is expanding its publisher tools by rebranding its "Preferred Sources" feature to "Favorites," combining it with Discover follows, and rolling it out globally across Search, AI Overviews, AI Mode, Discover, and News. The update aims to help users surface preferred content more prominently as publishers face severe traffic declines driven by the rise of AI-generated search answers.</p><p>Alongside the personalization update, Google is expanding global search profiles and updating Search Console to provide publishers with new analytics. These metrics include clicks, click-through rates, and query groups specifically tracking traffic and impressions from AI Search features like AI Overviews and AI Mode.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28902"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Fbb7dc53901f216a5e40b4b3f1705ced7eb37d03ca7ba4813ef6ff96184eaf4fa%2Flightyear_networkapi%2Fresizefill_w1200%3Bquality_80%3Bformat_jpg%2Fhttps%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-09%2F17a29fa2-d306-419f-bfcf-249fbca9e7ae&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia is reportedly considering sweeping changes to its board of directors, including expanding the board or replacing current members. The deliberations are a response to mounting criticism regarding the company's handling of CEO Jensen Huang's recent ouster, return, and extramarital affair controversies.</p><p>The board has faced intense external scrutiny for its long tenures and perceived lack of robust corporate oversight and succession planning. These potential governance shifts aim to address stakeholder concerns about accountability and strengthen leadership oversight at the semiconductor giant.</p>
 <p>Nov 30 · <a href="https://x.com/rogoswami/status/2127432715947610396">x.com</a> | <a href="https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance">semafor.com</a></p>
-<br clear="all" />
-
-<h2>Meta Overhauls Content Reporting Systems in EU to Avoid DSA Fines</h2>
-<a name="story-28867"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.termsfeed.com%2Fpublic%2Fuploads%2F2023%2F12%2Fsnapchat-support-page-eu-users-reporting-illegal-content.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta has agreed to overhaul its reporting and appeals systems for Facebook and Instagram within the European Union, successfully avoiding potential fines under the Digital Services Act (DSA). The European Commission praised the adjustments as faster and clearer for users seeking to flag illegal content.</p><p>The agreement resolves concerns raised by regulatory authorities regarding the previous complexity of Meta's compliance mechanisms. By streamlining these user interfaces, the company aligns its platforms more closely with EU digital regulations governing transparency and content moderation.</p>
-<p>Nov 30 · <a href="https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/">reuters.com</a></p>
 <br clear="all" />
 
 ---
