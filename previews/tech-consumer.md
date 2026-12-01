@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Valve Cancels February 2027 Steam Next Fest Amid Review Backlogs</h2>
+<a name="story-28941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKzIt0VWEAAxCCw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Valve has canceled the February 2027 installment of Steam Next Fest, citing a significant surge in games shipping on the platform and the resulting strain on its manual review process. The company stated that the overwhelming volume of submissions, particularly around promotional events, has caused routine reviews to stretch from a few days to multiple weeks.</p><p>The cancellation coincides with an unprecedented influx of new releases on Steam, driven partly by a sharp rise in self-reported AI-generated content and development tools. Valve intends to use the pause to hire additional review staff and implement submission tools that allow developers to resolve potential issues independently.</p>
+<p>Nov 30 · <a href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/">arstechnica.com</a> | <a href="https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392">steamcommunity.com</a> | <a href="https://news.ycombinator.com/item?id=50708067">hacker news</a></p>
+<br clear="all" />
+
 <h2>Yager Development Files for Insolvency in Berlin</h2>
 <a name="story-28926"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt6cd41aacb7b48308%2F6b0dbf422ccec96996e49534%2Fduneawakening.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Berlin-based video game developer Yager Development has filed a preliminary notice of insolvency with the Charlottenburg court. Founded in 1999 and majority-owned by Tencent since 2021, the studio has struggled financially following the 2012 release of Spec Ops: The Line.</p><p>Over the past decade, Yager experienced multiple high-profile project disruptions, including being removed from Dead Island 2 development and losing its co-development role on Sega's cancelled online shooter Hyenas. More recently, the studio contributed to Dune: Awakening and assisted Sharkmob with the unreleased extraction shooter Exoborne.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28664"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.fatosdesconhecidos.com.br%2Fwp-content%2Fuploads%2F2023%2F12%2Frockstar.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK employees at Rockstar Games have voted against a formal union recognition deal with the Independent Workers Union of Great Britain (IWGB). Out of 1,544 participating workers representing a 93.2 percent turnout, 75 percent voted to reject the agreement, while 24.7 percent voted in favor.</p><p>The ballot ran from November 12 to November 26, coinciding with the launch of Grand Theft Auto VI. While the rejected deal would have established formal negotiation frameworks for pay, leave, pensions, and AI workplace policies, the union stated that employees remain free to organize and exercise trade union rights without formal management recognition.</p>
 <p>Nov 26 · <a href="https://www.verticalslice.news/rockstar-workers-vote-against-historic-union-recognition-deal/">verticalslice.news</a> | <a href="https://www.reddit.com/r/Games/comments/1y63mnn/75_of_rockstars_workers_have_voted_against/">r/Games</a></p>
-<br clear="all" />
-
-<h2>Grand Theft Auto VI Prompts Households to Share Consoles and Coordinate Playtime</h2>
-<a name="story-28642"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F11%2FJason_and_Lucia_20.0cd-.c7jr-5g9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Households playing Grand Theft Auto VI are navigating logistical challenges to experience the massive single-player game on shared hardware. Couples and families are coordinating schedules, sharing console accounts, and balancing gaming time to accommodate the lengthy release without purchasing multiple copies or separate systems.</p><p>Players have adopted various strategies to avoid spoilers and manage responsibilities, from alternating play schedules around work hours to utilizing console account sharing features. While balancing playtime requires communication, many couples find that discussing their experiences and choices within the game adds a collaborative dimension to their shared hobby.</p>
-<p>Nov 26 · <a href="https://www.404media.co/gta-vi-sharing-playstation-console-accounts/">404media.co</a></p>
 <br clear="all" />
 
 ---
