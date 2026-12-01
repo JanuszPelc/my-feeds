@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Amazon Eero Launches Eero Enterprise Wi-Fi and Networking System for Businesses</title>
+    <link href="https://www.geekwire.com/2026/amazons-eero-wi-fi-unit-expands-into-enterprise-networks-starting-with-its-own-warehouses/" rel="alternate" />
+    <id>https://www.geekwire.com/2026/amazons-eero-wi-fi-unit-expands-into-enterprise-networks-starting-with-its-own-warehouses/::v241</id>
+    <published>2026-12-01T00:56:00+00:00</published>
+    <updated>2026-12-01T00:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.geekwire.com%2Fwp-content%2Fuploads%2F2026%2F11%2Feero-switch-lead.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.geekwire.com/2026/amazons-eero-wi-fi-unit-expands-into-enterprise-networks-starting-with-its-own-warehouses/">geekwire.com</a> | <a href="https://www.aboutamazon.com/news/devices/eero-enterprise-wifi-business">aboutamazon.com</a></small></p><hr/><p>Amazon's Eero unit has launched Eero Enterprise, a cloud-managed Wi-Fi and networking system targeted at medium-sized and large businesses. The expansion introduces a new hardware lineup that includes wall- and ceiling-mounted access points, cellular backup devices, and Eero's first dedicated 24- and 48-port network switches.</p><p>Eero previously tested the system inside a dozen Amazon fulfillment centers to manage warehouse robotics, and early commercial customers include the Boston Celtics and Five Guys. The platform uses a device-based subscription model that bundles cloud management, security, and AI-powered tools built on Amazon Bedrock, positioning Eero to compete with established enterprise networking providers like Cisco and HPE.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.geekwire.com%2Fwp-content%2Fuploads%2F2026%2F11%2Feero-switch-lead.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 08:04 UTC | #28939</small>]]></content>
+  </entry>
+  <entry>
     <title>CDN77 Details Linux Kernel TCP Throttling Bug Caused by Cgroup Memory Pressure</title>
     <link href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution" rel="alternate" />
     <id>https://www.cdn77.com/blog/debugging-nginx-linux-contribution::v241</id>
