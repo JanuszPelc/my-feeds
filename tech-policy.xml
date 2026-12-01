@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-01T00:57:00+00:00</updated>
+  <updated>2026-12-01T14:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Canada Takes Government Web Service Offline Following AI-Assisted Cyberattack</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach::v241</id>
+    <published>2026-12-01T08:56:00+00:00</published>
+    <updated>2026-12-01T08:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnetworkustad.com%2Fwp-content%2Fuploads%2F2022%2F12%2FWorld039s-First-AI-Driven-Cyberattack-Couldn039t-Breach-OT-Systems-news-1200x750.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach">bloomberg.com</a></small></p><hr/><p>Canada temporarily took a government web service offline and warned that additional public platforms might face similar disruptions following a suspected AI-assisted cyberattack. Foreign Affairs Minister Anita Anand noted that the Export Controls system was among the affected platforms before being restored.</p><p>The incident highlights growing concerns over the use of artificial intelligence tools in sophisticated cyber intrusions targeting government infrastructure. Officials have indicated that further precautionary shutdowns may be necessary as security patches are applied across vulnerable digital services.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnetworkustad.com%2Fwp-content%2Fuploads%2F2022%2F12%2FWorld039s-First-AI-Driven-Cyberattack-Couldn039t-Breach-OT-Systems-news-1200x750.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 14:07 UTC | #28958</small>]]></content>
+  </entry>
   <entry>
     <title>Financial Disclosures Reveal Multiple Trump Family Ties and Investments Related to Nvidia</title>
     <link href="https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html?unlocked_article_code=1.UVE.LaGd.LDFWi55JxSS3&amp;smid=nytcore-ios-share" rel="alternate" />
@@ -29,9 +38,9 @@
     <link href="https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop" rel="alternate" />
     <id>https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop::v241</id>
     <published>2026-12-01T00:47:00+00:00</published>
-    <updated>2026-12-01T00:47:00+00:00</updated>
+    <updated>2026-12-01T14:09:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA231km2.img%3Fw%3D1280%26h%3D720%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop">axios.com</a></small></p><hr/><p>House Republicans have excluded the House Intelligence Committee from a closed-door briefing with Nvidia CEO Jensen Huang, restricting attendance to the Foreign Affairs and China Select committees. The decision has drawn sharp criticism from Democratic lawmakers, who argue the Intelligence Committee is uniquely positioned to question Huang regarding chip export controls and advanced semiconductor leakage to China.</p><p>The exclusion highlights ongoing jurisdictional battles on Capitol Hill over AI oversight and national security as legislators grapple with rising AI-fueled cyber threats. With Democrats projected to take the House majority in January, incoming leadership plans to establish a new Select Committee on AI, potentially shifting oversight authority and altering how future technology investigations are conducted.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA231km2.img%3Fw%3D1280%26h%3D720%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 06:20 UTC | #28929</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop">axios.com</a> | <a href="https://www.reddit.com/r/technology/comments/1y9kfok/house_intel_committee_dropped_from_jensen_huang/">r/technology</a></small></p><hr/><p>House Republicans have excluded the House Intelligence Committee from a closed-door briefing with Nvidia CEO Jensen Huang, restricting attendance to the Foreign Affairs and China Select committees. The decision has drawn sharp criticism from Democratic lawmakers, who argue the Intelligence Committee is uniquely positioned to question Huang regarding chip export controls and advanced semiconductor leakage to China.</p><p>The exclusion highlights ongoing jurisdictional battles on Capitol Hill over AI oversight and national security as legislators grapple with rising AI-fueled cyber threats. With Democrats projected to take the House majority in January, incoming leadership plans to establish a new Select Committee on AI, potentially shifting oversight authority and altering how future technology investigations are conducted.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA231km2.img%3Fw%3D1280%26h%3D720%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 06:20 UTC | #28929</small>]]></content>
   </entry>
   <entry>
     <title>China Imposes Export Controls on Certain Legged Robots and Software</title>

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Swivel Audio Releases HitStrip 2 Channel Strip Plug-in</h2>
+<a name="story-28972"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhitstrip-2-main-gui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Swivel Audio has released HitStrip 2, a modular channel strip plug-in designed for shaping tracks and buses with ten processing modules, six of which can be reordered. The update introduces several new features, including upward and downward Resonance EQ, three independent LFOs, an expanded final stage with multiple limiter and compressor models, and A/B Snapshot Morphing for blending settings with a single control.</p><p>Additional enhancements include a retro module for vintage noise and pitch drift, an expanded stereo imaging section, a three-bus sidechain matrix, and multiple meter types with up to 4x oversampling. Available in AU, VST3, and AAX formats for macOS and Windows, HitStrip 2 is currently offered at an introductory price of $89.</p>
+<p>Dec 1 · <a href="https://www.kvraudio.com/news/swivel-audio-releases-hitstrip-2-channel-strip-plug-in-70279?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70279">kvraudio.com</a> | <a href="https://swivel-audio.com/products/hitstrip-2">swivel-audio.com</a></p>
+<br clear="all" />
+
 <h2>U&amp;I Software Releases MetaSynth for Windows</h2>
 <a name="story-28973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fnews_large%2Fs3%2Fimagelibrary%2FU%2FUISoftwareMetasynthXxCTX_04-Kso2XIdWIobjdA9L.G_Ox3XFUFy9PeZm.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>U&amp;I Software has released MetaSynth version 2.0.5 for Windows, bringing its pixel-based sound design and composition software to the operating system for the first time. The Windows release matches the current macOS version feature for feature, allowing users to turn images into sound and manipulate audio across specialized environments like the Image Synth and Spectrum Synth.</p><p>Available for $299 USD with a 21-day full-featured trial, the software requires Windows 10 or 11 with WASAPI audio driver support. Additionally, the companion MIDI composition application Xx is now available for Windows for $149.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28823"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpluginmax.com%2Fwp-content%2Fuploads%2FBoz-Digital-Labs-ReCoil.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>JRRshop is offering a bundle deal featuring Boz Digital Labs ReCoil spring reverb and UJAM Finisher NEO for a combined price of $0.84. Buyers can apply the coupon code GROUP at checkout to achieve the reduced pricing, provided both plugins are added to the cart together.</p><p>Although the product page for ReCoil may temporarily display a higher price before the coupon is applied, the discount code successfully reduces the total. The promotion also permits substituting UJAM Groovemate ONE for Finisher NEO while retaining the discounted bundle rate.</p>
 <p>Nov 29 · <a href="https://bedroomproducersblog.com/2026/11/29/boz-recoil-spring-reverb-jrr/">bedroomproducersblog.com</a> | <a href="https://www.jrrshop.com/boz-digital-labs-recoil.html">jrrshop.com</a></p>
-<br clear="all" />
-
-<h2>Toybox Audio Releases Thump One 3 Free Wavetable Synth Update</h2>
-<a name="story-28824"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fm%2Fthump_one_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Toybox Audio has released Thump One 3, a major update to its free hybrid wavetable synthesizer for macOS and Windows. The latest version introduces a Utility Strip with a factory library of MIDI and modulation modules, including arpeggiators and note repeaters that can be triggered from single notes and saved within presets.</p><p>Additional updates include a snapshot system capable of storing up to 64 sound variations per preset with adjustable morph times, enhanced envelope editing modes, and per-note expression modulation. The plugin remains available in VST3 and AU formats via a free email registration.</p>
-<p>Nov 29 · <a href="https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/">bedroomproducersblog.com</a> | <a href="https://www.toyboxaudio.com/pages/thump-one">toyboxaudio.com</a></p>
 <br clear="all" />
 
 ---
