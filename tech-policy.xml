@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-01T15:19:00+00:00</updated>
+  <updated>2026-12-01T17:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Judge Nancy Rosenstengel Admonishes Lawyer Over Real-Time AI Use in Court</title>
+    <link href="https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/::v241</id>
+    <published>2026-12-01T17:17:00+00:00</published>
+    <updated>2026-12-01T17:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.medianama.com%2Fwp-content%2Fuploads%2F2025%2F07%2FAI-use-in-judiciary-scaled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/">techcrunch.com</a> | <a href="https://fingfx.thomsonreuters.com/gfx/legaldocs/znpnakmkxvl/Huffman%20v%20US%20Steel%2020261130.pdf">fingfx.thomsonreuters.com</a></small></p><hr/><p>During a federal court hearing for a workplace disability dispute, U.S. District Judge Nancy Rosenstengel admonished plaintiff's attorney Tom Applewhite for relying almost entirely on real-time artificial intelligence to answer her questions. Rosenstengel noted that Applewhite continuously consulted his phone and read AI-generated responses rather than arguing the case independently, continuing the behavior even after being questioned about it.</p><p>Although Applewhite defended his usage by explaining he employed an offline AI tool trained on a decade of case records to level the playing field, Rosenstengel emphasized that attorneys must exercise independent human judgment and verify accuracy. The judge did not issue sanctions but subsequently updated her courtroom guidelines to prohibit active AI use during oral arguments, while ultimately ruling against the plaintiff on the merits of the case.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.medianama.com%2Fwp-content%2Fuploads%2F2025%2F07%2FAI-use-in-judiciary-scaled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 22:26 UTC | #29016</small>]]></content>
+  </entry>
   <entry>
     <title>Malaysia Asks US for Nvidia Chip Buyer List to Aid Enforcement</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement" rel="alternate" />

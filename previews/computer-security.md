@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Digital Sovereignty Strategies Must Protect Youth From Cyberwarfare Recruitment</h2>
+<a name="story-29019"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.kidsmentalhealth.ca%2Fwp-content%2Fuploads%2F2025%2F09%2Fchild-digital-privacy-protection-810x500.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>State actors and criminal organizations are increasingly recruiting children and teenagers online through video games, streaming platforms, and social media apps to conduct physical surveillance, espionage, and cyberattacks. Hostile entities from countries such as Russia, North Korea, and Iran, alongside extremist groups, exploit young people's desires for peer connection, adventure, and financial gain, often leaving them unknowingly complicit in serious state-sponsored crimes.</p><p>Integrating child protection into national digital sovereignty frameworks would enable governments, defense ministries, and law enforcement agencies to raise awareness of these online recruitment tactics. Policymakers should incorporate explicit measures to safeguard minors into national digital strategies to shield youth from exploitation and subsequent domestic or international prosecution.</p>
+<p>Dec 1 · <a href="https://theconversation.com/digital-sovereignty-efforts-must-protect-young-people-from-becoming-pawns-in-cyberwarfare-296195">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>AWS Makes Anthropic Claude Available On-Premises</h2>
 <a name="story-28990"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2908q01vomqb2.cloudfront.net%2Ff1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59%2F2024%2F09%2F03%2FML-16643-a2c-image001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon Web Services announced at the AWS re:Invent conference that enterprise customers can run Anthropic's Claude models on-premises in their own data centers for the first time. The deployment is enabled through AWS AI Factories and Amazon Bedrock, utilizing new Nitro v7 hardware to isolate workloads and prevent data access by AWS or Anthropic.</p><p>The offering allows highly regulated organizations with strict security requirements to access advanced AI models without using shared cloud infrastructure. Additionally, AWS and Anthropic introduced Claude Managed Agents for Amazon Bedrock to support enterprise agent workflows on local infrastructure.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28851"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20211022080407%2Ffailover2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Benjamin Cane argues that unused failover and standby environments frequently fail during actual emergencies due to accumulated stale connections, altered network rules, and expired credentials. Relying on passive systems without regular use leaves critical vulnerabilities hidden until an outage occurs.</p><p>He recommends integrating planned failover operations into routine software deployment cycles to automate procedures, familiarize operations teams, and expose architectural flaws under controlled conditions. Although planned traffic shifts do not replace testing for unexpected infrastructure failures, routine execution ensures platforms are better prepared when emergencies arise.</p>
 <p>Nov 30 · <a href="https://bencane.com/posts/2026-11-25-failover-often/">bencane.com</a> | <a href="https://news.ycombinator.com/item?id=50689816">hacker news</a></p>
-<br clear="all" />
-
-<h2>Australia Can Learn From Europe&#x27;s Open-Source Alternatives to Big Tech</h2>
-<a name="story-28840"><img src="https://wsrv.nl/?url=https%3A%2F%2Fksp.ca%2Fwp-content%2Fuploads%2F2026%2F01%2Fmicrosoft-outage-2026.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Recent global tech outages have highlighted Australia's heavy reliance on overseas providers like Microsoft and Google for essential digital infrastructure. This growing digital vulnerability has prompted calls to develop sovereign alternatives that prioritize public needs over corporate profits.</p><p>Several European nations are already mitigating these risks by transitioning to open-source software and localized computing systems, such as Austria's military adopting LibreOffice and France developing collaborative public document tools. Australia could follow this model by forming governmental consortia to share technology costs, reviving local email infrastructure, and backing community-driven digital initiatives.</p>
-<p>Nov 29 · <a href="https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387">theconversation.com</a></p>
 <br clear="all" />
 
 ---
