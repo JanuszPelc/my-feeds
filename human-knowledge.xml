@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-11-30T22:25:00+00:00</updated>
+  <updated>2026-11-30T22:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Scott Aaronson Discusses Anthropic's Research on Quantum Algorithms for Lattice Cryptography</title>
+    <link href="https://scottaaronson.blog/?p=10405" rel="alternate" />
+    <id>https://scottaaronson.blog/?p=10405::v241</id>
+    <published>2026-11-30T22:35:00+00:00</published>
+    <updated>2026-11-30T22:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fcryptography%2Fcryptography-07-00040%2Farticle_deploy%2Fhtml%2Fimages%2Fcryptography-07-00040-g002.png%3F1691998967&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://scottaaronson.blog/?p=10405">scottaaronson.blog</a> | <a href="https://lobste.rs/s/jm6vtf/now_it_can_be_told">lobsters</a></small></p><hr/><p>Computer scientist Scott Aaronson examines Anthropic's research paper detailing a quasi-polynomial quantum algorithm designed to solve structured lattice problems such as RingLWE and ModuleLWE. The findings challenge the asymptotic quantum hardness of several post-quantum cryptographic standards previously recommended by NIST, prompting extensive review across the cryptographic community.</p><p>Aaronson analyzes the technical constraints of the attack, noting its exponential dependence on lattice rank and large constant factors that render it currently impractical for standard parameters like ML-KEM-512. He also addresses criticisms directed at him for acknowledging cryptographic rumors prior to the official paper release, defending his long-standing approach to transparent public discussion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fcryptography%2Fcryptography-07-00040%2Farticle_deploy%2Fhtml%2Fimages%2Fcryptography-07-00040-g002.png%3F1691998967&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 05:13 UTC | #28962</small>]]></content>
+  </entry>
   <entry>
     <title>Cyrus Javan Examines Uniqueness Rules and Deadly Patterns in Sudoku</title>
     <link href="https://cyrusjavan.com/posts/solving-with-uniqueness/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Scott Aaronson Discusses Anthropic&#x27;s Research on Quantum Algorithms for Lattice Cryptography</h2>
+<a name="story-28962"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fcryptography%2Fcryptography-07-00040%2Farticle_deploy%2Fhtml%2Fimages%2Fcryptography-07-00040-g002.png%3F1691998967&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Computer scientist Scott Aaronson examines Anthropic's research paper detailing a quasi-polynomial quantum algorithm designed to solve structured lattice problems such as RingLWE and ModuleLWE. The findings challenge the asymptotic quantum hardness of several post-quantum cryptographic standards previously recommended by NIST, prompting extensive review across the cryptographic community.</p><p>Aaronson analyzes the technical constraints of the attack, noting its exponential dependence on lattice rank and large constant factors that render it currently impractical for standard parameters like ML-KEM-512. He also addresses criticisms directed at him for acknowledging cryptographic rumors prior to the official paper release, defending his long-standing approach to transparent public discussion.</p>
+<p>Nov 30 · <a href="https://scottaaronson.blog/?p=10405">scottaaronson.blog</a> | <a href="https://lobste.rs/s/jm6vtf/now_it_can_be_told">lobsters</a></p>
+<br clear="all" />
+
 <h2>Cyrus Javan Examines Uniqueness Rules and Deadly Patterns in Sudoku</h2>
 <a name="story-28957"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsudokubliss.com%2Fcontent-uploads%2Funique-rectangle-advanced-sudoku-strategy-example.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cyrus Javan's blog post discusses how the unstated rule of Sudoku validity—that a properly constructed puzzle possesses exactly one solution—can be utilized as a logical solving tool. It explores advanced techniques such as deadly patterns and unique rectangles that rely on this underlying uniqueness assumption.</p><p>While some purists view the reliance on puzzle validity as contrary to the spirit of basic Sudoku rules, these strategies provide efficient logical shortcuts for resolving complex grids. The post highlights how leveraging uniqueness enhances the solving process for enthusiasts seeking advanced methods to tackle difficult puzzles.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-28738"><img src="https://wsrv.nl/?url=https%3A%2F%2Fregolo.ai%2Fwp-content%2Fuploads%2F2026%2F02%2FScreenshot-2026-02-22-alle-08.09.56.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dr. Arne Babenhauserheide has published an essay exploring how the European Union can maintain competitiveness in software development if the US and China monopolize large language model infrastructure. He discusses potential low-cost strategies to limit dependency on AI tools and invites community input on resilient development practices.</p><p>The author argues that even if the broader AI market experiences a downturn, implementing these foundational improvements will permanently benefit software development. He suggests directing at least one percent of corporate AI funding toward these protective measures.</p>
 <p>Nov 27 · <a href="https://www.draketo.de/software/curb-ai-impact">draketo.de</a> | <a href="https://lobste.rs/s/lmxpfo/curb_impacts_ai_on_programming_maintain">lobsters</a></p>
-<br clear="all" />
-
-<h2>University of Surrey Researcher Uses Mathematical Modelling to Personalize Sleep Predictions</h2>
-<a name="story-28719"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F772785%2Foriginal%2Ffile-20261118-78-94abyx.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Mathematical models of sleep regulation are being adapted to account for individual differences in sleep timing and brain activity cycles. By analyzing and restructuring the geometric components of existing sleep models, researchers can better simulate diverse sleep patterns, ranging from extreme night-owl tendencies to disrupted rapid eye movement cycles.</p><p>This research supports the development of digital calibration tools designed to help individuals predict how specific lifestyle modifications, such as morning light exposure, impact their rest. These personalized simulations aim to move beyond generic sleep advice and provide tailored strategies for improving sleep health.</p>
-<p>Nov 27 · <a href="https://theconversation.com/dreaming-of-better-sleep-personalised-mathematical-modelling-may-help-turn-that-dream-into-reality-296324">theconversation.com</a> | <a href="https://www.surrey.ac.uk/news/using-maths-improve-sleep-surrey-phd-graduate-reaches-national-three-minute-thesis-final">surrey.ac.uk</a></p>
 <br clear="all" />
 
 ---
