@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-11-30T17:34:00+00:00</updated>
+  <updated>2026-11-30T20:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Youngseong Kim Introduces Weight-Space Programming Language Model Architecture</title>
+    <link href="https://weights-as-code.pages.dev/" rel="alternate" />
+    <id>https://weights-as-code.pages.dev/::v241</id>
+    <published>2026-11-30T20:17:00+00:00</published>
+    <updated>2026-11-30T20:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FHlLf1LXSJXBtVvRPybFY2TAMO_HRQZ_olpHUJOTvOJgrp6O2wF66jFWz3CKGYa_j5pVqBYjivi4WjBn32OWMmGPS9FmuPgT6IfD73oE23zv2c48BqkrpPI6dvu9DpCPMe59ZVtauKaPgmd6G3eeNCtA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://weights-as-code.pages.dev/">weights-as-code.pages.dev</a> | <a href="https://news.ycombinator.com/item?id=50699217">hacker news</a></small></p><hr/><p>Independent researcher Youngseong Kim has proposed a language model architecture that uses a frontier language model to write a compiler, bypassing gradient descent to fill over 97% of its initial weights with corpus statistics. The resulting model combines frozen sparse tables with a small 103M-parameter trained network, achieving lower word-level perplexity and higher zero-shot accuracy than a parameter-matched baseline.</p><p>The architecture incorporates an external edit layer designed for continual knowledge updates without retraining, allowing thousands of facts to be added or modified efficiently while leaving unrelated answers largely unchanged. By compiling tens of billions of corpus tokens into structured tables, the approach demonstrates how weight-space programming can integrate large statistical memory banks directly into neural network designs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FHlLf1LXSJXBtVvRPybFY2TAMO_HRQZ_olpHUJOTvOJgrp6O2wF66jFWz3CKGYa_j5pVqBYjivi4WjBn32OWMmGPS9FmuPgT6IfD73oE23zv2c48BqkrpPI6dvu9DpCPMe59ZVtauKaPgmd6G3eeNCtA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 01:51 UTC | #28951</small>]]></content>
+  </entry>
   <entry>
     <title>Google Plans to Evolve Search Into Personal Knowledge Agent</title>
     <link href="https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11" rel="alternate" />
@@ -176,14 +185,5 @@
     <updated>2026-11-26T14:29:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.zuiheikeji.org%2Fwp-content%2Fuploads%2F2023%2F05%2F1683928619-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://twitter.com/thsottiaux/status/2125784147889393806">x.com</a> | <a href="https://news.ycombinator.com/item?id=50651117">hacker news</a></small></p><hr/><p>OpenAI corrected a billing error originating from the launch of GPT-6.2 that incorrectly discounted usage of the Astra and Sol models for a majority of users.</p><p>With the mistake resolved, identical workloads will now draw down plan allowances at the intended rate, resulting in users hitting their usage caps up to 40 percent faster compared to the previous week.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.zuiheikeji.org%2Fwp-content%2Fuploads%2F2023%2F05%2F1683928619-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Nov 2026, 19:42 UTC | #28670</small>]]></content>
-  </entry>
-  <entry>
-    <title>Scott Aaronson Examines Recent AI-Driven Breakthroughs in Mathematical Complexity</title>
-    <link href="https://scottaaronson.blog/?p=10379" rel="alternate" />
-    <id>https://scottaaronson.blog/?p=10379::v241</id>
-    <published>2026-11-25T20:15:00+00:00</published>
-    <updated>2026-11-25T20:15:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-preprint-reports-9-4-bound-for-matrix-multiplication.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://scottaaronson.blog/?p=10379">scottaaronson.blog</a> | <a href="https://news.ycombinator.com/item?id=50646108">hacker news</a></small></p><hr/><p>Computer scientist Scott Aaronson reflects on a rapid succession of major complexity-theoretic breakthroughs produced using AI systems from OpenAI and Anthropic. He highlights recent preprints establishing lower and upper bounds for longstanding problems, including proving that the matrix multiplication exponent equals nine-fourths and determining the linear circuit complexity of the Fast Fourier Transform.</p><p>Aaronson argues that these developments signal a fundamental transformation in mathematical research, moving from gradual theoretical progress to automated generation of definitive proofs backed by Lean formal certificates. While acknowledging concerns regarding potential cryptographic implications, he emphasizes that the intellectual scope of these discoveries represents a profound paradigm shift for theoretical computer science.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-preprint-reports-9-4-bound-for-matrix-multiplication.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Nov 2026, 03:45 UTC | #28610</small>]]></content>
   </entry>
 </feed>

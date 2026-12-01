@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-30T17:07:00+00:00</updated>
+  <updated>2026-11-30T20:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Andy Burnham Confirms AI-Enabled Cyber Attack on Department for Work and Pensions</title>
+    <link href="https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f" rel="alternate" />
+    <id>https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f::v241</id>
+    <published>2026-11-30T20:16:00+00:00</published>
+    <updated>2026-11-30T20:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.radionewshub.com%2F_media%2Fimages%2Fnews%2Fcategories%2F01M8F4GSTZJEYE0GT52XJWD4NS-a4d4dd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f">ft.com</a> | <a href="https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai">gov.uk</a></small></p><hr/><p>UK Prime Minister Andy Burnham announced that a recent cyber attack targeting the Department for Work and Pensions was "AI-enabled," citing the speed and nature of the malicious activity. Services were temporarily taken offline as a precaution, though preliminary investigations indicate no personal data was compromised.</p><p>Burnham stated that the incident highlights the urgent need to establish strict human controls over artificial intelligence development to prevent severe security harms. The government plans to introduce heightened oversight measures and review cyber defenses across departments following the breach.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.radionewshub.com%2F_media%2Fimages%2Fnews%2Fcategories%2F01M8F4GSTZJEYE0GT52XJWD4NS-a4d4dd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 01:50 UTC | #28894</small>]]></content>
+  </entry>
   <entry>
     <title>Nadim Kobeissi Claims Access to Upcoming Anthropic Cryptanalysis Result</title>
     <link href="https://x.com/kaepora/status/2127356379153211694" rel="alternate" />

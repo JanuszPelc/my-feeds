@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Andy Burnham Confirms AI-Enabled Cyber Attack on Department for Work and Pensions</h2>
+<a name="story-28894"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.radionewshub.com%2F_media%2Fimages%2Fnews%2Fcategories%2F01M8F4GSTZJEYE0GT52XJWD4NS-a4d4dd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>UK Prime Minister Andy Burnham announced that a recent cyber attack targeting the Department for Work and Pensions was "AI-enabled," citing the speed and nature of the malicious activity. Services were temporarily taken offline as a precaution, though preliminary investigations indicate no personal data was compromised.</p><p>Burnham stated that the incident highlights the urgent need to establish strict human controls over artificial intelligence development to prevent severe security harms. The government plans to introduce heightened oversight measures and review cyber defenses across departments following the breach.</p>
+<p>Nov 30 · <a href="https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f">ft.com</a> | <a href="https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai">gov.uk</a></p>
+<br clear="all" />
+
 <h2>Nadim Kobeissi Claims Access to Upcoming Anthropic Cryptanalysis Result</h2>
 <a name="story-28873"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwebsite-assets.studocu.com%2Fimg%2Fdocument_thumbnails%2F3bb8a7703a3db76659c5d73e7f623356%2Fthumb_1200_1696.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Nadim Kobeissi stated on social media that he has obtained an advance copy of a significant cryptanalytic result that Anthropic plans to publish. Kobeissi described the findings as very significant while declining to share specifics until the company releases its official announcement.</p><p>The claims coincide with unconfirmed industry rumors circulating about a major theoretical cryptanalysis breakthrough by Anthropic. Independent analysts have emphasized that Anthropic has not yet published any official papers or statements regarding the rumored breakthrough.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28794"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmagazinmehatronika.com%2Fwp-content%2Fuploads%2F2026%2F05%2FradxaOrionO6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A security engineer has deployed a proof-of-concept Mastodon app stack on a Radxa Orion O6 system board utilizing ARM's hardware-backed Memory Tagging Extension (MTE) in synchronous mode. The configuration protects core services including Puma, Sidekiq, Node.js streaming, Redis, and media processing tools against memory safety vulnerabilities by causing unauthorized memory accesses to trigger immediate application crashes instead of exploits.</p><p>The architecture combines glibc memory tagging controls with a custom Linux kernel compiled with KASAN hardware tags to enforce run-time checks across both user-space applications and the kernel. While relational databases and search backends remain hosted on a separate x86_64 Proxmox virtual machine without native MTE support, the multi-tier separation and staged deployment pipeline secure self-hosted instances against severe buffer overflow and use-after-free bugs.</p>
 <p>Nov 28 · <a href="https://yawn.net/blog/mte-for-mastodon/">yawn.net</a> | <a href="https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit">lobsters</a></p>
-<br clear="all" />
-
-<h2>Spotify Details Causes of September 29 Platform Outage in Incident Report</h2>
-<a name="story-28787"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fp762jor363g1%2F3MhnhEoesoL9LYYTMhHy4B%2F3da560070b84288b5d308e3458f50a74%2Fimage1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Spotify has published an incident report detailing a major platform outage on September 29 caused by conflicting deployment-system changes. The updates unintentionally overwrote autoscaler-managed replica counts for key authentication services, repeatedly reducing instances and triggering cascading failures across the platform.</p><p>The disruption affected login availability and led to a severe thundering herd problem as returning applications overwhelmed backend systems during recovery. Spotify is addressing the issues by preventing automation from modifying autoscaler settings, simplifying emergency controls, and improving overload handling and traffic restoration guidance.</p>
-<p>Nov 28 · <a href="https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt">engineering.atspotify.com</a> | <a href="https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt">lobsters</a></p>
 <br clear="all" />
 
 ---
