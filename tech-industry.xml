@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-01T07:07:00+00:00</updated>
+  <updated>2026-12-01T09:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>SpaceX Plans to Use Bloom Energy Systems for Starbase Data Center in Texas</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center::v241</id>
+    <published>2026-12-01T09:03:00+00:00</published>
+    <updated>2026-12-01T09:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.microgridknowledge.com%2Ffiles%2Fbase%2Febm%2Fmicrogridknowledge%2Fimage%2F2025%2F07%2F6882560afb6715fd37f3beed-bloom_energy_fuel_cells.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center">bloomberg.com</a></small></p><hr/><p>SpaceX plans to utilize Bloom Energy Corp.'s natural gas-powered fuel cells to deploy approximately 4.3 gigawatts of capacity for a $24 billion super-compute facility at its Starbase hub near Brownsville, Texas. A regulatory filing with the Texas Commission on Environmental Quality revealed the proposed infrastructure project to support the company's advanced computing operations.</p><p>Following the disclosure in the state filing, shares of Bloom Energy experienced significant market gains as investors reacted to the massive scale of the planned power capacity. The deployment highlights the growing energy demands of artificial intelligence and large-scale data centers seeking independent power generation solutions outside traditional electrical grids.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.microgridknowledge.com%2Ffiles%2Fbase%2Febm%2Fmicrogridknowledge%2Fimage%2F2025%2F07%2F6882560afb6715fd37f3beed-bloom_energy_fuel_cells.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 14:33 UTC | #28961</small>]]></content>
+  </entry>
   <entry>
     <title>Core Scientific Secures $1.1 Billion Bridge Loan for Data Centers</title>
     <link href="https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers" rel="alternate" />

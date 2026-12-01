@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <h2>Advent of Code 2026 Programming Puzzle Event Scheduled</h2>
 <a name="story-28920"><img src="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Advent of Code 2026 is an upcoming annual programming event consisting of a series of small algorithmic puzzles designed for a variety of skill levels. Participants can tackle daily challenges starting on December 1st.</p><p>The event is supported by corporate sponsors, including global proprietary trading firm Alber Blanc, and provides a platform for developers worldwide to test and improve their coding skills through practical problem-solving.</p>
-<p>Nov 30 · <a href="https://adventofcode.com/2026/">adventofcode.com</a> | <a href="https://lobste.rs/s/ckfcg1/advent_code_2026">lobsters</a></p>
+<p>Nov 30 · <a href="https://adventofcode.com/2026/">adventofcode.com</a> | <a href="https://lobste.rs/s/ckfcg1/advent_code_2026">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></p>
 <br clear="all" />
 
 <h2>Police Agencies&#x27; Use of Grand Theft Auto VI Imagery Contrasts With Game&#x27;s Longstanding Satire of Law Enforcement</h2>

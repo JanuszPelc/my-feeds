@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SpaceX Plans to Use Bloom Energy Systems for Starbase Data Center in Texas</h2>
+<a name="story-28961"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.microgridknowledge.com%2Ffiles%2Fbase%2Febm%2Fmicrogridknowledge%2Fimage%2F2025%2F07%2F6882560afb6715fd37f3beed-bloom_energy_fuel_cells.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SpaceX plans to utilize Bloom Energy Corp.'s natural gas-powered fuel cells to deploy approximately 4.3 gigawatts of capacity for a $24 billion super-compute facility at its Starbase hub near Brownsville, Texas. A regulatory filing with the Texas Commission on Environmental Quality revealed the proposed infrastructure project to support the company's advanced computing operations.</p><p>Following the disclosure in the state filing, shares of Bloom Energy experienced significant market gains as investors reacted to the massive scale of the planned power capacity. The deployment highlights the growing energy demands of artificial intelligence and large-scale data centers seeking independent power generation solutions outside traditional electrical grids.</p>
+<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Core Scientific Secures $1.1 Billion Bridge Loan for Data Centers</h2>
 <a name="story-28954"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fcore-scientific-secures-1-125b-delayed-draw-bridge-credit-agreement-to-develop-ai-data-centers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Core Scientific Inc. has closed a $1.1 billion delayed-draw bridge credit agreement to fund its artificial intelligence infrastructure and data center development costs. The facility includes an initial $925 million draw, with borrowings carrying an interest rate based on SOFR plus 350 basis points.</p><p>The financing comes as elevated yields on artificial intelligence-related debt narrow long-term financing options for companies expanding high-performance computing facilities. Morgan Stanley Senior Funding acts as the administrative agent for the credit agreement.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28855"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.metro-manhattan.com%2Fwp-content%2Fuploads%2F2025%2F10%2Finfographic_digital_survey.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>According to a joint report by real estate services firm Savills and data provider CompStak, artificial intelligence companies accounted for more than 8 percent of new Manhattan office leasing in the first half of 2026. AI firms leased 1.7 million square feet of space during the period, surpassing their combined totals for the previous two years.</p><p>This surge in demand from technology tenants is contributing to a broader rebound in New York's commercial real estate market, positioning it on a strong trajectory. Analysts note that the rapid expansion reflects a shift toward more institutional leasing patterns among mature AI developers.</p>
 <p>Nov 30 · <a href="https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html?unlocked_article_code=1">nytimes.com</a> | <a href="https://www.savills.com/research_articles/255800/394717-0">savills.com</a></p>
-<br clear="all" />
-
-<h2>Mercor Plans Asia Expansion Amid Growing Demand for AI Training Data</h2>
-<a name="story-28849"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Ftechsauce-prod%2Fugc%2Fuploads%2F2026%2F4%2F1200_630_1776737388_mercor_630.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI startup Mercor is planning an expansion into Asia as demand continues to rise for specialized training data used by artificial intelligence laboratories. The company has experienced rapid growth driven by the booming market for high-quality datasets required to train advanced machine learning models.</p><p>The planned regional expansion reflects broader industry trends where AI data providers are scaling their operations internationally to meet heavy consumption from major tech firms and research labs globally. As competition in the AI sector intensifies, companies like Mercor are positioning themselves closer to emerging talent pools and regional client bases.</p>
-<p>Nov 30 · <a href="https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows">theinformation.com</a></p>
 <br clear="all" />
 
 ---
