@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-01T09:07:00+00:00</updated>
+  <updated>2026-12-01T09:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nscale Secures $3 Billion in Compute Leasing Deals with Chinese Clients Including ByteDance and Tencent</title>
+    <link href="https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f" rel="alternate" />
+    <id>https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f::v241</id>
+    <published>2026-12-01T09:09:00+00:00</published>
+    <updated>2026-12-01T09:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.deepnewz.com%2Fimages%2Fbytedance-alibaba-tencent-order-over-16-billion-nvidia-h20-ai-chips-q1-2025-amid-93092ef0%2F36012b51ebb0c2f46151f94b917d1f779e9d59f125793d00e6553cdf4889530e.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f">ft.com</a></small></p><hr/><p>UK-based neocloud provider Nscale has established approximately $3 billion in compute leasing agreements with major Chinese customers, including ByteDance and Tencent. These arrangements provide Chinese firms with extensive access to advanced Nvidia hardware through international data center infrastructure.</p><p>Under the agreements, Tencent will access 6,000 Nvidia GB300 chips in Indonesia, building on previous disclosures revealing that ByteDance accounted for the vast majority of Nscale's 2025 revenue through rentals of Nvidia B200 chips in Norway. While these transactions are structured to comply with current laws, they highlight ongoing regulatory and reputational scrutiny surrounding how Chinese technology companies bypass domestic constraints to utilize restricted US artificial intelligence hardware.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.deepnewz.com%2Fimages%2Fbytedance-alibaba-tencent-order-over-16-billion-nvidia-h20-ai-chips-q1-2025-amid-93092ef0%2F36012b51ebb0c2f46151f94b917d1f779e9d59f125793d00e6553cdf4889530e.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 16:18 UTC | #28964</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Extends Funding Round Deadline After Lowering Target and Valuation</title>
     <link href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26" rel="alternate" />

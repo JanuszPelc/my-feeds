@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nscale Secures $3 Billion in Compute Leasing Deals with Chinese Clients Including ByteDance and Tencent</h2>
+<a name="story-28964"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.deepnewz.com%2Fimages%2Fbytedance-alibaba-tencent-order-over-16-billion-nvidia-h20-ai-chips-q1-2025-amid-93092ef0%2F36012b51ebb0c2f46151f94b917d1f779e9d59f125793d00e6553cdf4889530e.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>UK-based neocloud provider Nscale has established approximately $3 billion in compute leasing agreements with major Chinese customers, including ByteDance and Tencent. These arrangements provide Chinese firms with extensive access to advanced Nvidia hardware through international data center infrastructure.</p><p>Under the agreements, Tencent will access 6,000 Nvidia GB300 chips in Indonesia, building on previous disclosures revealing that ByteDance accounted for the vast majority of Nscale's 2025 revenue through rentals of Nvidia B200 chips in Norway. While these transactions are structured to comply with current laws, they highlight ongoing regulatory and reputational scrutiny surrounding how Chinese technology companies bypass domestic constraints to utilize restricted US artificial intelligence hardware.</p>
+<p>Dec 1 · <a href="https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f">ft.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Extends Funding Round Deadline After Lowering Target and Valuation</h2>
 <a name="story-28963"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatawrapper.dwcdn.net%2FLCGtE%2Ffull.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has extended the deadline for investors to participate in its latest funding round after scaling back its initial goals. The company reduced its fundraising target from $30 billion to $20 billion and lowered its valuation target from over $1.4 trillion to $1.25 trillion.</p><p>The adjustments reflect challenges in closing the massive capital raise amid shifting market conditions and investor sentiment. Despite lowering the financial thresholds, the company has faced difficulties finalizing the round, prompting the timeline extension for interested parties.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28889"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsocinator.com%2Fblog%2Fwp-content%2Fuploads%2F2020%2F11%2Fsocinator-cybermonday.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>404 Media is offering a 25 percent discount on annual subscriptions in celebration of Cyber Monday. The limited-time promotion provides readers with a reduced rate for joining the independent, journalist-owned publication.</p><p>Subscribers receive several benefits, including ad-free access to all articles, commenting privileges, an ad-free weekly podcast with bonus content, full-text RSS feeds, and interactive digital events focused on Freedom of Information Act requests. Funds directly support the outlet's investigative reporting on technology, surveillance, and civil liberties.</p>
 <p>Nov 30 · <a href="https://www.404media.co/support-cyber-journalism-with-our-cyber-monday-sale/">404media.co</a></p>
-<br clear="all" />
-
-<h2>AI Data Center Construction Boom Strains Skilled Labor Supply in Texas and U.S.</h2>
-<a name="story-28861"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabileneaidatacenter.com%2Fassets%2Fstargate.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The rapid expansion of artificial intelligence data centers across the United States is straining the construction industry's labor supply, drawing skilled electricians and plumbers away from traditional projects like residential housing. Tech companies constructing massive facilities in regions such as Abilene, Texas, are offering significantly higher wages and on-the-job training, creating severe staffing challenges for local homebuilders and commercial contractors.</p><p>Major technology firms including Meta, Google, and Amazon are investing millions in workforce training initiatives to help bridge the labor gap, such as Meta's American Workforce Academy. Meanwhile, local regulatory pushback and proposed state-level data center moratoriums in Texas following the 2026 midterms introduce new uncertainties for developers rushing to complete existing infrastructure buildouts amidst the ongoing skilled labor deficit.</p>
-<p>Nov 30 · <a href="https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html">cnbc.com</a></p>
 <br clear="all" />
 
 ---
