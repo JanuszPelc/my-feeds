@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>U&amp;I Software Releases MetaSynth for Windows</h2>
+<a name="story-28973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fnews_large%2Fs3%2Fimagelibrary%2FU%2FUISoftwareMetasynthXxCTX_04-Kso2XIdWIobjdA9L.G_Ox3XFUFy9PeZm.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>U&amp;I Software has released MetaSynth version 2.0.5 for Windows, bringing its pixel-based sound design and composition software to the operating system for the first time. The Windows release matches the current macOS version feature for feature, allowing users to turn images into sound and manipulate audio across specialized environments like the Image Synth and Spectrum Synth.</p><p>Available for $299 USD with a 21-day full-featured trial, the software requires Windows 10 or 11 with WASAPI audio driver support. Additionally, the companion MIDI composition application Xx is now available for Windows for $149.</p>
+<p>Dec 1 · <a href="https://www.kvraudio.com/news/u-and-i-software-releases-metasynth-for-windows-70285?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70285">kvraudio.com</a> | <a href="https://uisoftware.com/metasynth/">uisoftware.com</a></p>
+<br clear="all" />
+
 <h2>Session Loops Releases PitchNet 1.0 with Polyphonic Tuning Support</h2>
 <a name="story-28977"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F881d0d6e255bc2d25157a23b0272d5b2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Session Loops has released version 1.0 of PitchNet, a free, open-source pitch editor designed for vocals and polyphonic audio on Windows, macOS, and Linux. The release introduces polyphonic tuning, allowing users to separate polyphonic recordings such as piano chords and guitar strums into individual notes for independent re-pitching, re-timing, and level adjustments.</p><p>The software utilizes AI resynthesis via hardware acceleration on GPUs or Apple Neural Engines for natural-sounding vocal corrections, alongside a Classic DSP engine for faster, CPU-only tasks. Additional capabilities include breath and sibilance awareness, natural timing adjustments that preserve consonant lengths, a Chord Track feature for re-voicing notes, and ARA integration for major digital audio workstations.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28824"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fm%2Fthump_one_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Toybox Audio has released Thump One 3, a major update to its free hybrid wavetable synthesizer for macOS and Windows. The latest version introduces a Utility Strip with a factory library of MIDI and modulation modules, including arpeggiators and note repeaters that can be triggered from single notes and saved within presets.</p><p>Additional updates include a snapshot system capable of storing up to 64 sound variations per preset with adjustable morph times, enhanced envelope editing modes, and per-note expression modulation. The plugin remains available in VST3 and AU formats via a free email registration.</p>
 <p>Nov 29 · <a href="https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/">bedroomproducersblog.com</a> | <a href="https://www.toyboxaudio.com/pages/thump-one">toyboxaudio.com</a></p>
-<br clear="all" />
-
-<h2>Våld Labs Opens Preorders for Ravik Performance Synthesizer</h2>
-<a name="story-28825"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FLNJTy56YJmg%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWihHMA8%3D%26rs%3DAOn4CLBDs8EN5ayA0cMmf8klF52HCB69ig&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Våld Labs has opened desktop preorders for Ravik, an eight-channel performance synthesizer and sequencer, priced at €34.99 ahead of a December 15 deadline. The instrument features over 150 synthesis engine models and variants, allowing users to combine analog, FM, physical modeling, wavetable, speech, and granular sound sources across its eight assignable parts.</p><p>While remaining in public beta, Ravik includes independent channel sequencers with generative algorithms, modulation lanes, LFOs, and performance macros. The software supports macOS and Windows in AU and VST3 formats, alongside an iOS and iPadOS TestFlight version, and provides options for exporting stereo WAV files, aligned stems, and QR-encoded patch videos.</p>
-<p>Nov 29 · <a href="https://bedroomproducersblog.com/2026/11/29/vald-labs-ravik/">bedroomproducersblog.com</a> | <a href="https://valdlabs.com/ravik">valdlabs.com</a></p>
 <br clear="all" />
 
 ---
