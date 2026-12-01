@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Kevin Buzzard Outlines How to Interpret Math Proofs Checked in Lean</h2>
+<a name="story-29035"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Fleantutor-a-formally-verified-ai-tutor-for-mathematical-proofs-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a post on the Xena Project blog, mathematician Kevin Buzzard examines what it means when a mathematical theorem is claimed to be correct because it was checked in the Lean proof assistant. Focusing particularly on AI-generated repositories from recent large-scale theorem dumps, Buzzard outlines four essential questions required to validate such claims.</p><p>These questions involve verifying whether the Lean code's statement matches the informal theorem, whether the code successfully compiles, whether it uses validation tools like lake comparator to prevent hidden redefinitions, and whether it exploits kernel bugs. Buzzard notes that while passing these tests makes a proof overwhelmingly likely to be correct, discrepancies can still occur between the verified code and the accompanying natural language text.</p>
+<p>Dec 1 · <a href="https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/">xenaproject.wordpress.com</a> | <a href="https://lobste.rs/s/bmrool/proof_is_checked_lean">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50515058">hacker news</a></p>
+<br clear="all" />
+
 <h2>Dúnín Browser-Based DNS Resolution Trace Tool</h2>
 <a name="story-29031"><img src="https://wsrv.nl/?url=https%3A%2F%2Frayka-co.com%2Fwp-content%2Fuploads%2F2023%2F12%2F5.-recursive-name-resolution-process.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dúnín is a browser-based interactive tool designed to illustrate the step-by-step process of a recursive Domain Name System (DNS) lookup, tracing queries from root servers down to the final resolution.</p><p>The utility executes the resolver directly within the user's browser tab and includes an Expert mode that displays flags, Extension mechanisms for DNS (EDNS), response codes, and wire hexadecimal output for detailed analysis.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Fireborn Essay Examines Developer Burnout and User Relations</h2>
 <p>An essay by developer Fireborn argues that imposter syndrome, burnout, and user resentment are interconnected issues affecting both creators and consumers in the software industry. The cycle often begins when developers struggle to release imperfect work and experience exhaustion from managing endless issue queues.</p><p>The essay advises developers to ship imperfect software and establish firm personal boundaries, while encouraging users to direct complaints at institutional systems rather than individuals. It also provides practical guidance on writing clear, actionable bug reports without resorting to entitled demands.</p>
 <p>Nov 29 · <a href="https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/">fireborn.mataroa.blog</a> | <a href="https://lobste.rs/s/xth3j8/everyone_here_is_person">lobsters</a></p>
-<br clear="all" />
-
-<h2>Anton Zhiyanov Releases Go Proposal Tracker</h2>
-<a name="story-28833"><img src="https://wsrv.nl/?url=https%3A%2F%2Fantonz.org%2Fgo-proposals%2Ftracker.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Anton Zhiyanov has released a Go proposal tracker designed to provide concise overviews of accepted and implemented language proposals. The tool aggregates data from Go proposal review meeting minutes and GitHub issue statuses, offering both a condensed title view and a full view with short descriptions.</p><p>The project addresses the friction of navigating long GitHub discussions and slow interfaces to understand upcoming language changes. Summaries are generated using an LLM and manually reviewed, and users can track updates via the dedicated website, an RSS feed, or a weekly email digest.</p>
-<p>Nov 29 · <a href="https://antonz.org/go-proposals/">antonz.org</a> | <a href="https://lobste.rs/s/rrfyeb/go_proposal_tracker">lobsters</a></p>
 <br clear="all" />
 
 ---

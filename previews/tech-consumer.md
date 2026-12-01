@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Marc LeBlanc Discusses Development of DromEd and ShockEd for Thief and System Shock</h2>
+<a name="story-28995"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt2428a430fe27834c%2F6b0ee086c32bfdf9c4f9caf3%2Fmarc_interview.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In an interview with David Lightbown, developer Marc LeBlanc discusses his work on the Dark Engine and the level editors DromEd and ShockEd for Looking Glass Studios classics like Thief and System Shock. LeBlanc details the technical origins of the tools, including their custom constructive solid geometry approach, pre-baked lighting requirements, and early object-oriented architecture.</p><p>The conversation covers the evolution of the software from early concepts like Dark Camelot through to Thief: The Dark Project and System Shock 2. LeBlanc also shares internal development workflows from Looking Glass, including physical version-control tokens like a brain-shaped Nerf football and monochrome debugging setups.</p>
+<p>Dec 1 · <a href="https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>Video Game Terms Increasingly Adopted in Gen Z Slang to Gamify Daily Life</h2>
 <a name="story-28993"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Ffa%2Fed%2Fe7%2Ffaede73c4c02e3fb7c55d649895f8e98.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Video game terminology like "grinding," "NPC," "main character," and "sidequest" has become increasingly prevalent in Gen Z slang through social media and the mainstreaming of gaming culture. According to West Virginia University game design professor Heather Cole, the adoption of these terms reflects a broader human desire to play and gamify everyday life.</p><p>While terms like "grinding" and "sidequest" describe repetitive tasks and mundane distractions, designations like "main character" and "NPC" are used to characterize people's agency or lack thereof in social interactions. As gaming technology evolves and non-playable characters become more sophisticated, the cultural resonance and definitions of these borrowed terms may continue to shift.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28741"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.drz.lazcdn.com%2Fstatic%2Fpk%2Fp%2F02a43aa04a21842c57223db76ad57a38.jpg_720x720q80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>BounceMarket is a points-based prediction game created by developer Minh-Anh Day where players buy shares on opposing Left and Right sides. Share prices dynamically adjust based on purchase volume, and each winning share ultimately pays out one point.</p><p>Built at the Recurse Center, the project features a live balance tracker, a leaderboard, and a reset option. The game allows participants to test prediction strategies using virtual points within a dynamic market environment.</p>
 <p>Nov 27 · <a href="https://bouncemarket.minhanhday.com/">bouncemarket.minhanhday.com</a> | <a href="https://news.ycombinator.com/item?id=50667726">hacker news</a></p>
-<br clear="all" />
-
-<h2>Counterpoint Research Reports US Smartphone Shipments Fell 9% in Q3 2026</h2>
-<a name="story-28690"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.counterpointresearch.com%2F_next%2Fimage%3Furl%3Dhttps%253A%252F%252Fstatic.counterpointresearch.com%252Fstatics%252Fimages%252Fadmin%252F87ff7fe0-e99a-11f1-b3f3-dbeebef6e421.png%26w%3D1200%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>United States smartphone shipments declined 9% year-over-year in the third quarter of 2026, driven by rising memory costs that heavily impacted low-end Android original equipment manufacturers. Apple was the sole major manufacturer to avoid a shipment decline, pushing its market share up to 57%.</p><p>Samsung maintained 25% of the market, while Motorola's share fell to 8% due to component cost pressures on its budget portfolio. Sales across the major three U.S. carriers dropped 4% year-over-year, and analysts expect elevated memory prices and persistent retail price increases to constrain demand through the fourth-quarter holiday season.</p>
-<p>Nov 27 · <a href="https://www.counterpointresearch.com/en/insights/us-smartphone-shipments-fell-9-percent-yoy-as-memory-costs-squeeze-android">counterpointresearch.com</a></p>
 <br clear="all" />
 
 ---

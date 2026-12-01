@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-01T14:09:00+00:00</updated>
+  <updated>2026-12-01T15:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia CEO Jensen Huang Defends China Chip Strategy in Congressional Testimony</title>
+    <link href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/::v241</id>
+    <published>2026-12-01T15:14:00+00:00</published>
+    <updated>2026-12-01T15:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FJensen_Huang_20231109.jpg%2F1280px-Jensen_Huang_20231109.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/">techcrunch.com</a></small></p><hr/><p>Nvidia CEO Jensen Huang defended his company's strategy of selling chips to China during a closed-door congressional hearing, arguing that export restrictions risk empowering competitors like Huawei and expanding foreign influence. In a five-page opening statement, Huang maintained that Nvidia has complied with all export control laws and denied allegations that the company or its partners diverted restricted AI chips to China.</p><p>The testimony also addressed scrutiny over Huang's past interactions with Alice Huang, a former Megaspeed executive suspected by U.S. officials of spying for Beijing. Huang stated that he never believed she was a Chinese intelligence asset and denied sharing sensitive or confidential information with her, adding that he never received a defensive intelligence briefing from the U.S. government regarding her background.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FJensen_Huang_20231109.jpg%2F1280px-Jensen_Huang_20231109.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 20:21 UTC | #28996</small>]]></content>
+  </entry>
   <entry>
     <title>US and China Advance Lunar Programs Ahead of Critical Rocket and Spacecraft Tests</title>
     <link href="https://theconversation.com/the-us-china-moon-race-has-reached-a-critical-stage-as-beijing-prepares-to-test-its-new-rocket-and-lunar-ship-297261" rel="alternate" />

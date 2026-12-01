@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-01T14:06:00+00:00</updated>
+  <updated>2026-12-01T15:12:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Kevin Buzzard Outlines How to Interpret Math Proofs Checked in Lean</title>
+    <link href="https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/" rel="alternate" />
+    <id>https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/::v241</id>
+    <published>2026-12-01T15:12:00+00:00</published>
+    <updated>2026-12-01T15:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Fleantutor-a-formally-verified-ai-tutor-for-mathematical-proofs-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/">xenaproject.wordpress.com</a> | <a href="https://lobste.rs/s/bmrool/proof_is_checked_lean">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50515058">hacker news</a></small></p><hr/><p>In a post on the Xena Project blog, mathematician Kevin Buzzard examines what it means when a mathematical theorem is claimed to be correct because it was checked in the Lean proof assistant. Focusing particularly on AI-generated repositories from recent large-scale theorem dumps, Buzzard outlines four essential questions required to validate such claims.</p><p>These questions involve verifying whether the Lean code's statement matches the informal theorem, whether the code successfully compiles, whether it uses validation tools like lake comparator to prevent hidden redefinitions, and whether it exploits kernel bugs. Buzzard notes that while passing these tests makes a proof overwhelmingly likely to be correct, discrepancies can still occur between the verified code and the accompanying natural language text.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Fleantutor-a-formally-verified-ai-tutor-for-mathematical-proofs-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 20:20 UTC | #29035</small>]]></content>
+  </entry>
   <entry>
     <title>Dúnín Browser-Based DNS Resolution Trace Tool</title>
     <link href="https://dunin.dundns.eu/" rel="alternate" />
@@ -395,31 +404,5 @@
     <updated>2026-11-28T06:59:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.helpndoc.com%2Fnews-and-articles%2F2023-10-31-revitalize-your-help-files-converting-legacy-winhelp-hlp-to-modern-documentation-with-helpndoc%2Fimages%2Fimport-winhelp-hlp-file.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://quin.fyi/posts/how-winhelp-files-work.html">quin.fyi</a> | <a href="https://lobste.rs/s/w4kxiz/how_winhelp_files_work">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50654773">hacker news</a></small></p><hr/><p>The author developed libhlp, a pure-Rust reader designed to open legacy Windows Help (.hlp) files. Because Microsoft never officially documented the format, the implementation relies on reverse-engineered specifications by Manfred Winterhoff and analysis of real help files to understand the internal directory structure, text compression schemes, and topic storage mechanisms.</p><p>The library handles multiple iterations of the format, from early Windows 3.0 uncompressed blocks to later Windows 95 versions utilizing LZ77 and Hall phrase compression. It also accounts for specialized encoding hurdles, such as case-insensitive context-string hashing for links, font-index mapping for styling, and variable-length index decoding quirks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.helpndoc.com%2Fnews-and-articles%2F2023-10-31-revitalize-your-help-files-converting-legacy-winhelp-hlp-to-modern-documentation-with-helpndoc%2Fimages%2Fimport-winhelp-hlp-file.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Nov 2026, 06:16 UTC | #28691</small>]]></content>
-  </entry>
-  <entry>
-    <title>Rust Lock Poisoning Defended in Blog Post</title>
-    <link href="https://sunshowers.io/posts/on-poisoning/" rel="alternate" />
-    <id>https://sunshowers.io/posts/on-poisoning/::v241</id>
-    <published>2026-11-26T20:17:00+00:00</published>
-    <updated>2026-11-26T20:17:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FCelSS20DRGQ%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gUSgTMA8%3D%26rs%3DAOn4CLAvjpH3HMffriIky2444px8LSoZsw&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://sunshowers.io/posts/on-poisoning/">sunshowers.io</a> | <a href="https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025">lobsters</a></small></p><hr/><p>In response to a proposal to make Rust's default mutex non-poisoning by silently unlocking on panic, software engineer sunshowers argues that lock poisoning is an essential mechanism for maintaining system correctness. The article details how unexpected panics and cancellations during critical sections can permanently violate mutex invariants and logically corrupt shared data.</p><p>While many applications abort on panic or handle errors via results rather than panics, default unwinding in multithreaded code creates risks where invariant failures go unnoticed unless detected. The author contends that lock poisoning provides a critical advisory heuristic to catch these corrupted states, drawing parallels to similar risks posed by future cancellations in asynchronous Rust.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FCelSS20DRGQ%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gUSgTMA8%3D%26rs%3DAOn4CLAvjpH3HMffriIky2444px8LSoZsw&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Nov 2026, 04:03 UTC | #28689</small>]]></content>
-  </entry>
-  <entry>
-    <title>John Goerzen Restores and Boots 2002 Tape Backup on DEC Alpha Workstation</title>
-    <link href="https://changelog.complete.org/archives/45268-i-booted-from-my-tape-backup-from-2002" rel="alternate" />
-    <id>https://changelog.complete.org/archives/45268-i-booted-from-my-tape-backup-from-2002::v241</id>
-    <published>2026-11-26T20:13:00+00:00</published>
-    <updated>2026-11-26T20:13:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F11%2Falpha-2002.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://changelog.complete.org/archives/45268-i-booted-from-my-tape-backup-from-2002">changelog.complete.org</a> | <a href="https://lobste.rs/s/2thnmt/i_booted_from_my_tape_backup_from_2002">lobsters</a></small></p><hr/><p>Software engineer John Goerzen successfully restored and booted a Linux system from a 2002 Exabyte tape backup using an original DEC AlphaPC 164LX workstation. The backups, originally created with Amanda, were extracted using an eBay-purchased tape drive and processed inside a customized Docker container to handle bzip2-compressed archives.</p><p>To avoid damaging aging hardware, Goerzen deployed a BlueSCSI emulator with an SD card to host the disk images. After resolving kernel compatibility issues, network configuration, and video card adjustments, the restored environment successfully booted into KDE 2, allowing access to historical files, mailboxes, and period-appropriate web browsing via Protoweb.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F11%2Falpha-2002.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Nov 2026, 03:16 UTC | #28686</small>]]></content>
-  </entry>
-  <entry>
-    <title>Nextcloud Releases Euro-Office-Powered Desktop App</title>
-    <link href="https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/" rel="alternate" />
-    <id>https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/::v241</id>
-    <published>2026-11-26T20:09:00+00:00</published>
-    <updated>2026-11-26T20:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/">nextcloud.com</a> | <a href="https://news.ycombinator.com/item?id=50654289">hacker news</a></small></p><hr/><p>Nextcloud has released the Nextcloud Office Desktop app, bringing its Euro-Office collaborative suite to Windows, macOS, and Linux. The free and open-source application includes editors for text documents, spreadsheets, presentations, and PDFs with high compatibility for both Microsoft Office and open document formats.</p><p>The app supports offline editing, local font integration, digital signatures, and file protection features like password encryption and permission controls. Users can connect the desktop app to their Nextcloud Hub instances to seamlessly access and co-edit files with team members in real time.</p><hr/><small>27 Nov 2026, 02:09 UTC | #28685</small>]]></content>
   </entry>
 </feed>
