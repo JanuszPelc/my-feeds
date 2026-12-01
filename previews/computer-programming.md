@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Armin Ronacher Discusses AI-Driven Automation in Small Software Businesses</h2>
+<a name="story-29039"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2Fe2c038_ef312716d8a4437290d7ab85550b4365~mv2.jpg%2Fv1%2Ffill%2Fw_980%2Ch_653%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2Fe2c038_ef312716d8a4437290d7ab85550b4365~mv2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In his essay "Bob’s Company," software engineer Armin Ronacher explores the shifting landscape of small niche software businesses through a fictional owner named Bob. Facing financial strain, Bob replaces most of his engineering staff with AI coding tools like Claude and Codex, relying on automated pull requests to maintain his legacy automotive software products.</p><p>While the owner embraces the ability to rapidly generate code and feels revitalized by the process, the essay highlights the broader vulnerabilities of this approach. As AI models democratize specialized knowledge, the niche market that protected Bob's business for decades becomes increasingly accessible to competitors, leaving his remaining skeleton crew and long-term business viability at risk.</p>
+<p>Dec 1 · <a href="https://lucumr.pocoo.org/2026/11/28/bob/">lucumr.pocoo.org</a> | <a href="https://news.ycombinator.com/item?id=50712373">hacker news</a></p>
+<br clear="all" />
+
 <h2>Kevin Buzzard Outlines How to Interpret Math Proofs Checked in Lean</h2>
 <a name="story-29035"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Fleantutor-a-formally-verified-ai-tutor-for-mathematical-proofs-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a post on the Xena Project blog, mathematician Kevin Buzzard examines what it means when a mathematical theorem is claimed to be correct because it was checked in the Lean proof assistant. Focusing particularly on AI-generated repositories from recent large-scale theorem dumps, Buzzard outlines four essential questions required to validate such claims.</p><p>These questions involve verifying whether the Lean code's statement matches the informal theorem, whether the code successfully compiles, whether it uses validation tools like lake comparator to prevent hidden redefinitions, and whether it exploits kernel bugs. Buzzard notes that while passing these tests makes a proof overwhelmingly likely to be correct, discrepancies can still occur between the verified code and the accompanying natural language text.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.drupal.org%2Ffiles%2Fproject-images%2Fsidenotes_desktop_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of Tufte CSS examines how its use of inline elements and checkbox hacks for margin notes breaks HTML semantics. This approach leads to complications with browser reader modes, screen readers, text-mode browsers, and intuitive text selection.</p><p>The author argues that collapsing sidenotes into interactive buttons contradicts Tufte's original design philosophy against visual distractions. As an alternative, placing footnote-based notes directly within the text flow provides a more robust and semantically correct implementation.</p>
 <p>Nov 29 · <a href="https://kyo.iroiro.party/en/posts/why-not-tufte-css/">kyo.iroiro.party</a> | <a href="https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css">lobsters</a></p>
-<br clear="all" />
-
-<h2>Fireborn Essay Examines Developer Burnout and User Relations</h2>
-<p>An essay by developer Fireborn argues that imposter syndrome, burnout, and user resentment are interconnected issues affecting both creators and consumers in the software industry. The cycle often begins when developers struggle to release imperfect work and experience exhaustion from managing endless issue queues.</p><p>The essay advises developers to ship imperfect software and establish firm personal boundaries, while encouraging users to direct complaints at institutional systems rather than individuals. It also provides practical guidance on writing clear, actionable bug reports without resorting to entitled demands.</p>
-<p>Nov 29 · <a href="https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/">fireborn.mataroa.blog</a> | <a href="https://lobste.rs/s/xth3j8/everyone_here_is_person">lobsters</a></p>
 <br clear="all" />
 
 ---
