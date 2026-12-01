@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Grand Theft Auto VI: The Album Debuts at Number One on Billboard 200</h2>
+<a name="story-29025"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fbltf0f1899012278709%2F66b6433d22e662fc7d110a01%2Fgta_6.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Grand Theft Auto VI: The Album debuted at number one on the Billboard 200 chart, marking the first time a video game soundtrack has topped the album sales tracker. The 34-song release earned the equivalent of 165,000 sales units in the United States during its opening week, bolstered by streams and physical vinyl variants.</p><p>The soundtrack features unreleased music from mainstream artists including Lana Del Rey, JENNIE, Dua Lipa, and Burna Boy. The game's prominent placement of licensed tracks has also driven renewed interest in older catalog songs, such as Carly Rae Jepsen's "Run Away With Me," which re-entered the Billboard Hot 100 following its feature in the game.</p>
+<p>Dec 1 · <a href="https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so">gamedeveloper.com</a> | <a href="https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/">billboard.com</a></p>
+<br clear="all" />
+
 <h2>Universal Audio Plugins Discounted at Plugin Boutique</h2>
 <a name="story-29000"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FPB-UA-Cyber-Monday-deals%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Plugin Boutique is offering discounts of up to 80 percent on select Universal Audio plugins, including emulations of classic hardware like the 1176 limiter and Minimoog synthesizer. The sale features reduced pricing on software such as Vibe Analog Machines and the Topline Vocal Suite.</p><p>The promotions cover various studio processors and virtual instruments designed to replicate analogue gear within digital audio workstations. These price reductions continue following the Cyber Monday shopping period.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28904"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffracturesounds.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ffracture-sounds-blueprint-gentle-strings-gui.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Fracture Sounds has released Blueprint: String Chords, a free chamber string ensemble designed for use with Kontakt Player 8 and later. As the 29th instrument in the company's Blueprint series, the library allows users to trigger major and minor chord performances from single notes using a split keyboard layout.</p><p>The instrument features three play modes—Sustain, Staccato, and Performance—alongside controls for dynamics, stereo width, color, and multiple reverb types including convolution. It also includes adjustable close, mid, and far microphone position mixing options to provide realistic chamber ensemble recordings for compositions.</p>
 <p>Nov 30 · <a href="https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/">bedroomproducersblog.com</a> | <a href="https://fracturesounds.com/product/blueprint-string-chords/">fracturesounds.com</a></p>
-<br clear="all" />
-
-<h2>PSPaudioware Releases PSP stereoEnhancer2 Audio Plugin</h2>
-<a name="story-28876"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpsp_stereoenhancer2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>PSPaudioware has launched PSP stereoEnhancer2, an advanced audio plugin designed to create and enhance stereo imaging for both mono and stereo sources. The software incorporates five processing modes that combine transparent side-channel enhancement, classic delay-based algorithms from earlier versions, and a new filter-bank algorithm for frequency-selective manipulation.</p><p>The plugin includes tools for targeted frequency adjustments, high-frequency emphasis, and detailed monitoring options like a goniometer and correlation meter. Available in VST2, VST3, AU, and AAX formats for macOS and Windows, it is currently offered at an introductory price through December 14, 2026, with additional discounts available for registered users of previous PSP stereo tools.</p>
-<p>Nov 30 · <a href="https://www.kvraudio.com/news/pspaudioware-releases-psp-stereoenhancer2-70282?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70282">kvraudio.com</a> | <a href="https://www.pspaudioware.com/products/psp-stereoenhancer2">pspaudioware.com</a></p>
 <br clear="all" />
 
 ---

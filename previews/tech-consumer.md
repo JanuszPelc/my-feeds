@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Tacit Unveils Silent Speech Headphones Using Radio Waves and AI</h2>
+<a name="story-28987"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkalinzy.com%2Fcdn%2Fshop%2Ffiles%2FSoundSilence_Wireless_Over_Ear_Noise_Cancelling_Headphones-kalizy_1_800x.jpg%3Fv%3D1766062024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Startup Tacit has introduced a platform for silent speech featuring test headphones that use radar technology to track tongue, lip, and jaw movements. The system employs artificial intelligence to convert silently mouthed words into text, aiming to enable discreet communication and voice-free interaction.</p><p>The company has raised $93.5 million in total funding from backers including Khosla Ventures, General Catalyst, and Amazon's Alexa Fund. Tacit has opened reservations for its Founder Edition headphones, with shipping expected in fall 2027.</p>
+<p>Dec 1 · <a href="https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html?unlocked_article_code=1.UlE.Ev7t.Y5u8Loq-TGoF&smid=url-share">nytimes.com</a> | <a href="https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html">prnewswire.com</a></p>
+<br clear="all" />
+
 <h2>Marc LeBlanc Discusses Development of DromEd and ShockEd for Thief and System Shock</h2>
 <a name="story-28995"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt2428a430fe27834c%2F6b0ee086c32bfdf9c4f9caf3%2Fmarc_interview.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In an interview with David Lightbown, developer Marc LeBlanc discusses his work on the Dark Engine and the level editors DromEd and ShockEd for Looking Glass Studios classics like Thief and System Shock. LeBlanc details the technical origins of the tools, including their custom constructive solid geometry approach, pre-baked lighting requirements, and early object-oriented architecture.</p><p>The conversation covers the evolution of the software from early concepts like Dark Camelot through to Thief: The Dark Project and System Shock 2. LeBlanc also shares internal development workflows from Looking Glass, including physical version-control tokens like a brain-shaped Nerf football and monochrome debugging setups.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28751"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.buynothingday.co.uk%2Fimages%2Fbuy-nothing-day-shop-less-live-more-cup6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Buy Nothing Day is an international 24-hour event that invites individuals to take a break from consumerism and examine the environmental and ethical impacts of shopping. Initiated by Adbusters in the early 1990s and established in the UK in 2000, the campaign challenges consumer culture by encouraging people to spend a day without purchasing anything.</p><p>The UK initiative highlights specific issues associated with modern consumption, including single-use packaging waste, fast fashion's contribution to landfills, and the exploitation of labor in developing nations. Organizers emphasize that reducing consumption is more effective than recycling alone, urging participants to adopt sustainable habits and question the practices of major corporations.</p>
 <p>Nov 27 · <a href="https://www.buynothingday.co.uk/">buynothingday.co.uk</a> | <a href="https://news.ycombinator.com/item?id=50663261">hacker news</a></p>
-<br clear="all" />
-
-<h2>Minh-Anh Day Releases BounceMarket Prediction Game</h2>
-<a name="story-28741"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.drz.lazcdn.com%2Fstatic%2Fpk%2Fp%2F02a43aa04a21842c57223db76ad57a38.jpg_720x720q80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>BounceMarket is a points-based prediction game created by developer Minh-Anh Day where players buy shares on opposing Left and Right sides. Share prices dynamically adjust based on purchase volume, and each winning share ultimately pays out one point.</p><p>Built at the Recurse Center, the project features a live balance tracker, a leaderboard, and a reset option. The game allows participants to test prediction strategies using virtual points within a dynamic market environment.</p>
-<p>Nov 27 · <a href="https://bouncemarket.minhanhday.com/">bouncemarket.minhanhday.com</a> | <a href="https://news.ycombinator.com/item?id=50667726">hacker news</a></p>
 <br clear="all" />
 
 ---
