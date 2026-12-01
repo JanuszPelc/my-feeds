@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-30T20:16:00+00:00</updated>
+  <updated>2026-11-30T22:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Anthropic Prepares Publication on Quantum Algorithms for Lattice Cryptography</title>
+    <link href="https://twitter.com/justalexoki/status/2127397764250456277" rel="alternate" />
+    <id>https://twitter.com/justalexoki/status/2127397764250456277::v241</id>
+    <published>2026-11-30T22:24:00+00:00</published>
+    <updated>2026-11-30T22:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Finsights2techinfo.com%2Fwp-content%2Fuploads%2F2024%2F03%2Fword-image-6913-1-768x592.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://twitter.com/justalexoki/status/2127397764250456277">x.com</a> | <a href="https://news.ycombinator.com/item?id=50701252">hacker news</a></small></p><hr/><p>Security researcher Nadim Kobeissi reported obtaining an unreleased cryptanalytic paper that Anthropic plans to publish, with leaked cryptographic hashes pointing to lattice-based mathematics. Independent researchers subsequently reproduced the SHA3-256 hash matching the title "Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings."</p><p>The upcoming publication focuses on theoretical quantum algorithms targeting structured lattice problems rather than presenting an immediate practical threat to deployed encryption standards. Experts note that exploiting such vulnerabilities would still require a large-scale quantum computer, while highlighting the growing capability of artificial intelligence models in advancing complex mathematical research.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Finsights2techinfo.com%2Fwp-content%2Fuploads%2F2024%2F03%2Fword-image-6913-1-768x592.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 03:49 UTC | #28956</small>]]></content>
+  </entry>
   <entry>
     <title>Andy Burnham Confirms AI-Enabled Cyber Attack on Department for Work and Pensions</title>
     <link href="https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f" rel="alternate" />

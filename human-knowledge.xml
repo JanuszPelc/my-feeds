@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-11-30T19:12:00+00:00</updated>
+  <updated>2026-11-30T22:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Cyrus Javan Examines Uniqueness Rules and Deadly Patterns in Sudoku</title>
+    <link href="https://cyrusjavan.com/posts/solving-with-uniqueness/" rel="alternate" />
+    <id>https://cyrusjavan.com/posts/solving-with-uniqueness/::v241</id>
+    <published>2026-11-30T22:25:00+00:00</published>
+    <updated>2026-11-30T22:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsudokubliss.com%2Fcontent-uploads%2Funique-rectangle-advanced-sudoku-strategy-example.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">cyrusjavan.com</a> | <a href="https://news.ycombinator.com/item?id=50695539">hacker news</a></small></p><hr/><p>Cyrus Javan's blog post discusses how the unstated rule of Sudoku validity—that a properly constructed puzzle possesses exactly one solution—can be utilized as a logical solving tool. It explores advanced techniques such as deadly patterns and unique rectangles that rely on this underlying uniqueness assumption.</p><p>While some purists view the reliance on puzzle validity as contrary to the spirit of basic Sudoku rules, these strategies provide efficient logical shortcuts for resolving complex grids. The post highlights how leveraging uniqueness enhances the solving process for enthusiasts seeking advanced methods to tackle difficult puzzles.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsudokubliss.com%2Fcontent-uploads%2Funique-rectangle-advanced-sudoku-strategy-example.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 03:50 UTC | #28957</small>]]></content>
+  </entry>
   <entry>
     <title>Varda Space Industries Launches W-7 Capsule to Study Cancer Drug Crystallization in Orbit</title>
     <link href="https://theconversation.com/companies-are-manufacturing-medicines-in-space-and-returning-them-to-earth-at-29-000-km-h-296936" rel="alternate" />
