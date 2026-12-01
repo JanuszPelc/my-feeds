@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-11-30T22:24:00+00:00</updated>
+  <updated>2026-11-30T22:28:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>CDN77 Details Linux Kernel TCP Throttling Bug Caused by Cgroup Memory Pressure</title>
+    <link href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution" rel="alternate" />
+    <id>https://www.cdn77.com/blog/debugging-nginx-linux-contribution::v241</id>
+    <published>2026-11-30T22:28:00+00:00</published>
+    <updated>2026-11-30T22:28:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftech.pepabo.com%2Fblog%2F2020%2F06%2F26%2Fkernel-dive-tcp-mem%2F5-memory-pressure.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution">cdn77.com</a> | <a href="https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50699391">hacker news</a></small></p><hr/><p>CDN77 engineers investigated intermittent download speed drops on edge servers running customized nginx and discovered a hidden TCP throttling mechanism in the Linux kernel. The issue exclusively affected HTTP cache misses and caused throughput to collapse for extended periods without triggering standard global memory pressure counters. Using bpftrace, the team tracked the throughput reduction to the rcv_ssthresh variable being clamped.</p><p>The root cause stemmed from the cgroup memory controller's vmpressure() function, which triggers socket-wide throughput throttling whenever memory reclaim fails to meet a specific efficiency ratio over a small two-megabyte window, regardless of total available system RAM. To mitigate the issue, CDN77 moved their nginx processes to the root cgroup and collaborated with Linux kernel maintainers to contribute a new sock_throttled counter to memory.events starting in Linux version 6.19.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftech.pepabo.com%2Fblog%2F2020%2F06%2F26%2Fkernel-dive-tcp-mem%2F5-memory-pressure.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 04:25 UTC | #28959</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Prepares Publication on Quantum Algorithms for Lattice Cryptography</title>
     <link href="https://twitter.com/justalexoki/status/2127397764250456277" rel="alternate" />

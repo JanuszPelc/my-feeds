@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Commits 200,000-Plus Blackwell and Rubin GPUs to Israel AI Infrastructure Buildout</h2>
+<a name="story-28921"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2024%2F06%2F20240602_201516-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia has announced a major expansion of its artificial intelligence infrastructure in Israel, committing over 200,000 Blackwell and Rubin graphics processing units alongside related software. Deployed in phases through 2030 by partner companies including Crusoe, Highrise AI, Nebius, and SDS AI, the new AI factories aim to provide local startups and researchers with the compute power needed for applications in cybersecurity, healthcare, and robotics.</p><p>The initiative builds upon Nvidia’s substantial operational footprint in Israel, which includes development centers and a planned R&amp;D campus in Kiryat Tivon. The announcement comes shortly after Jensen Huang resumed his role as Nvidia's chief executive, receiving support from Israeli officials amid ongoing debates and criticisms regarding tech operations in the region.</p>
+<p>Nov 30 · <a href="https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe">apnews.com</a> | <a href="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout">nvidianews.nvidia.com</a></p>
+<br clear="all" />
+
 <h2>Apple Establishes Revenue Pool to Pay Publishers for Siri AI News Answers</h2>
 <a name="story-28906"><img src="https://wsrv.nl/?url=https%3A%2F%2Fspecialarad.ro%2Fwp-content%2Fuploads%2F2026%2F01%2Fapple-introduces-ai-chatbot-campos-to-transform-siri-experience-1060x540.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has reportedly established a dedicated revenue pool to compensate news publishers based on how frequently their content is utilized in Siri AI answers. The arrangement aligns with commercial partnerships struck with various news organizations to integrate past and real-time reporting into Apple's digital assistant.</p><p>While Apple officially announced formal agreements with multiple major publishers to expand news access in Siri responses, specific financial terms and compensation models were not publicly disclosed. The reported pay-per-use structure reflects ongoing efforts to compensate media outlets for content consumption as Apple expands its artificial intelligence features.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28822"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rack2cloud.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fneocloud_01.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia requires specialized cloud providers, or neoclouds, to submit detailed lists of their customers and individual capacity needs before approving chip allocations. The company also maintains the authority to pull chips from providers if data center construction or deployment schedules run behind schedule.</p><p>These oversight measures reflect how Nvidia actively manages its high-demand AI hardware supply amid intense competition for accelerated computing infrastructure. By closely tracking deployment timelines and end-user demand, the company aims to prevent bottlenecks and ensure that scarce processors are directed toward active, reliable projects.</p>
 <p>Nov 29 · <a href="https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Tech Investors and Executives React to Leopold Aschenbrenner&#x27;s Leaked Q3 AI Investor Letter</h2>
-<a name="story-28820"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6ace75102428f6b4558119c0%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Prominent tech investors, executives, and analysts are reacting to a leaked Q3 investor letter from former OpenAI researcher and Situational Awareness founder Leopold Aschenbrenner. The document outlines bold predictions about artificial intelligence, superintelligence, and humanoid robots reshaping major industries, including claims that real estate prices will crater and gold will become worthless.</p><p>While some venture capitalists praised the letter's focus on frontier AI market dynamics, others dismissed the forecasts as unrealistic or flawed. Figures including Elon Musk, financial analysts Ross Gerber and Brad Freeman, and OpenAI researcher Adam Majmudar questioned the aggressive timelines, structural economic assumptions, and bearish market conclusions presented in the text.</p>
-<p>Nov 29 · <a href="https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11">businessinsider.com</a></p>
 <br clear="all" />
 
 ---
