@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-01T09:26:00+00:00</updated>
+  <updated>2026-12-01T13:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Cryptography Incident Review Group Publishes Assessment of Anthropic Lattice Cryptography Findings</title>
+    <link href="https://cirg.org/statements/1/" rel="alternate" />
+    <id>https://cirg.org/statements/1/::v241</id>
+    <published>2026-12-01T13:21:00+00:00</published>
+    <updated>2026-12-01T13:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fresearch%2Fwp-content%2Fuploads%2F2025%2F05%2FFigure-1-1024x546.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://cirg.org/statements/1/">cirg.org</a> | <a href="https://github.com/anthropics/formal-math/tree/main/lattices">github.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1y9migz/initial_assessment_of_anthropics_findings_on/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50707834">hacker news</a></small></p><hr/><p>The Cryptography Incident Review Group has released an initial assessment of recent mathematical results from Anthropic regarding lattice cryptography, a leading category of post-quantum cryptosystems. The research centers on a quantum quasi-polynomial-time attack algorithm targeting module-lattice problems that underpin NIST standards such as ML-KEM and ML-DSA.</p><p>According to the review, the reported attack currently requires galactic amounts of computation and large-scale quantum resources, rendering it far beyond practical reach against existing NIST standards. While the findings carry important asymptotic implications for how quantum security scales, the assessment advises continuing the ongoing transition to post-quantum cryptography while prioritizing diverse cryptographic designs and hybrid schemes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fresearch%2Fwp-content%2Fuploads%2F2025%2F05%2FFigure-1-1024x546.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 10:21 UTC | #28946 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Prepares Publication on Quantum Algorithms for Lattice Cryptography</title>
     <link href="https://twitter.com/justalexoki/status/2127397764250456277" rel="alternate" />
