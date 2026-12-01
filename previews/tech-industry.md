@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>South Korea November Exports Double to Record $121.6 Billion on Chip Demand</h2>
+<p>South Korea's exports more than doubled year-over-year in November to a record $121.6 billion, driven largely by surging global demand for artificial intelligence semiconductors. Semiconductors accounted for 51.8 percent of the total export volume, fueled by major manufacturers including Samsung and SK Hynix.</p><p>Cumulative exports for the first eleven months of the year reached $1.05 trillion, with full-year projections approaching $1.17 trillion. The unprecedented trade performance elevates the country alongside major global export economies such as the United States, China, and Germany.</p>
+<p>Dec 1 · <a href="https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8">ft.com</a></p>
+<br clear="all" />
+
 <h2>Nscale Secures $3 Billion in Compute Leasing Deals with Chinese Clients Including ByteDance and Tencent</h2>
 <a name="story-28964"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.deepnewz.com%2Fimages%2Fbytedance-alibaba-tencent-order-over-16-billion-nvidia-h20-ai-chips-q1-2025-amid-93092ef0%2F36012b51ebb0c2f46151f94b917d1f779e9d59f125793d00e6553cdf4889530e.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK-based neocloud provider Nscale has established approximately $3 billion in compute leasing agreements with major Chinese customers, including ByteDance and Tencent. These arrangements provide Chinese firms with extensive access to advanced Nvidia hardware through international data center infrastructure.</p><p>Under the agreements, Tencent will access 6,000 Nvidia GB300 chips in Indonesia, building on previous disclosures revealing that ByteDance accounted for the vast majority of Nscale's 2025 revenue through rentals of Nvidia B200 chips in Norway. While these transactions are structured to comply with current laws, they highlight ongoing regulatory and reputational scrutiny surrounding how Chinese technology companies bypass domestic constraints to utilize restricted US artificial intelligence hardware.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2024%2F11%2FAmazon-Takes-on-Nvidia-with-the-Debut-of-Trainium-2-AI-Chip.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon is expanding its custom semiconductor strategy by preparing to sell its Trainium artificial intelligence chips directly to third-party corporate customers by 2027. Developed over the past decade through its Annapurna Labs acquisition, the silicon has primarily been used internally and rented out through Amazon Web Services to support large-scale AI workloads.</p><p>The move escalates Amazon's competition with market leader Nvidia by offering enterprises an alternative hardware supply chain for training and running advanced machine learning models. Executives project the custom chip operations could scale into a multi-billion-dollar business reaching up to $100 billion, depending on broader market adoption and third-party data center integration.</p>
 <p>Nov 30 · <a href="https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>404 Media Launches Cyber Monday Subscription Sale</h2>
-<a name="story-28889"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsocinator.com%2Fblog%2Fwp-content%2Fuploads%2F2020%2F11%2Fsocinator-cybermonday.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>404 Media is offering a 25 percent discount on annual subscriptions in celebration of Cyber Monday. The limited-time promotion provides readers with a reduced rate for joining the independent, journalist-owned publication.</p><p>Subscribers receive several benefits, including ad-free access to all articles, commenting privileges, an ad-free weekly podcast with bonus content, full-text RSS feeds, and interactive digital events focused on Freedom of Information Act requests. Funds directly support the outlet's investigative reporting on technology, surveillance, and civil liberties.</p>
-<p>Nov 30 · <a href="https://www.404media.co/support-cyber-journalism-with-our-cyber-monday-sale/">404media.co</a></p>
 <br clear="all" />
 
 ---
