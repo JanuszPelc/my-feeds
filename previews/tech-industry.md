@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Weighs Board Changes Following Jensen Huang Governance Controversy</h2>
+<a name="story-28902"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Fbb7dc53901f216a5e40b4b3f1705ced7eb37d03ca7ba4813ef6ff96184eaf4fa%2Flightyear_networkapi%2Fresizefill_w1200%3Bquality_80%3Bformat_jpg%2Fhttps%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-09%2F17a29fa2-d306-419f-bfcf-249fbca9e7ae&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia is reportedly considering sweeping changes to its board of directors, including expanding the board or replacing current members. The deliberations are a response to mounting criticism regarding the company's handling of CEO Jensen Huang's recent ouster, return, and extramarital affair controversies.</p><p>The board has faced intense external scrutiny for its long tenures and perceived lack of robust corporate oversight and succession planning. These potential governance shifts aim to address stakeholder concerns about accountability and strengthen leadership oversight at the semiconductor giant.</p>
+<p>Nov 30 · <a href="https://x.com/rogoswami/status/2127432715947610396">x.com</a> | <a href="https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance">semafor.com</a></p>
+<br clear="all" />
+
 <h2>Meta Overhauls Content Reporting Systems in EU to Avoid DSA Fines</h2>
 <a name="story-28867"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.termsfeed.com%2Fpublic%2Fuploads%2F2023%2F12%2Fsnapchat-support-page-eu-users-reporting-illegal-content.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has agreed to overhaul its reporting and appeals systems for Facebook and Instagram within the European Union, successfully avoiding potential fines under the Digital Services Act (DSA). The European Commission praised the adjustments as faster and clearer for users seeking to flag illegal content.</p><p>The agreement resolves concerns raised by regulatory authorities regarding the previous complexity of Meta's compliance mechanisms. By streamlining these user interfaces, the company aligns its platforms more closely with EU digital regulations governing transparency and content moderation.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28819"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Fsacra%2Fee720d61-5cbf-47c3-a20b-6ca907494e49_Group%2B349.jpg%3Fauto%3Dcompress%2Cformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Substack's revenue growth is slowing and the company has experienced departures among top executives, including its chief financial officer and product lead. Meanwhile, competitor Beehiiv missed its third-quarter sales target, with new user sign-ups declining by over twenty percent according to investor notes.</p><p>These developments point to a cooling newsletter boom as platforms confront rising competition and changing monetization trends. Both companies have expanded their operations and sales efforts in recent years to capture market share, but face mounting pressures in sustaining their rapid early expansion.</p>
 <p>Nov 29 · <a href="https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a?st=axDDCg&reflink=desktopwebshare_permalink">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Google Family Accounts Reportedly Banned Following Gemini Session</h2>
-<a name="story-28835"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHEzNex4bcAAbGSr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Following a reported incident involving a 14-year-old's explicit Gemini Live session, a family experienced suspensions across multiple Google accounts linked to their plan. The situation has raised concerns among long-time users regarding the automated enforcement of family-sharing restrictions and account bans.</p><p>Google's policies indicate that enforcement actions typically apply to individual accounts rather than hardware, though penalties can sometimes extend to connected family group accounts. The incident has drawn widespread attention across online platforms, prompting discussions about the risks tied to integrated AI services and shared digital ecosystems.</p>
-<p>Nov 29 · <a href="https://twitter.com/complex_maths/status/2126864616538165581">x.com</a> | <a href="https://news.ycombinator.com/item?id=50687973">hacker news</a></p>
 <br clear="all" />
 
 ---
