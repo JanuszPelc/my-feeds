@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-11-30T17:38:00+00:00</updated>
+  <updated>2026-11-30T19:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Orlp Introduces Optimized Shift-DFA UTF-8 Validator</title>
+    <link href="https://orlp.net/blog/utf8-dfa/" rel="alternate" />
+    <id>https://orlp.net/blog/utf8-dfa/::v241</id>
+    <published>2026-11-30T19:19:00+00:00</published>
+    <updated>2026-11-30T19:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Forlp.net%2Fblog%2Futf8-dfa%2Futf8-dfa.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://orlp.net/blog/utf8-dfa/">orlp.net</a> | <a href="https://lobste.rs/s/mcodii/better_utf_8_automaton">lobsters</a></small></p><hr/><p>A new scalar UTF-8 validation method utilizes a shift-DFA structure packed into 32-bit magic constants via a Z3 SAT solver. The design reduces lookup table size to 1 kilobyte while supporting branchless transitions, instruction-level parallelism through a synchronization state, and straightforward error recovery.</p><p>Benchmarks show the approach runs about nine times faster than Björn Höhrmann's minimal C UTF-8 validator and roughly 2.5 times slower than SIMD-accelerated libraries on an Apple M5 laptop. The complete state machine implementation requires approximately thirty lines of C code.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Forlp.net%2Fblog%2Futf8-dfa%2Futf8-dfa.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 01:09 UTC | #28949</small>]]></content>
+  </entry>
   <entry>
     <title>The Math Behind Counter-Strike Surfing</title>
     <link href="https://healeycodes.com/the-math-behind-counter-strike-surfing" rel="alternate" />

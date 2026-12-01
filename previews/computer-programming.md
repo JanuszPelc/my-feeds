@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Orlp Introduces Optimized Shift-DFA UTF-8 Validator</h2>
+<a name="story-28949"><img src="https://wsrv.nl/?url=https%3A%2F%2Forlp.net%2Fblog%2Futf8-dfa%2Futf8-dfa.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A new scalar UTF-8 validation method utilizes a shift-DFA structure packed into 32-bit magic constants via a Z3 SAT solver. The design reduces lookup table size to 1 kilobyte while supporting branchless transitions, instruction-level parallelism through a synchronization state, and straightforward error recovery.</p><p>Benchmarks show the approach runs about nine times faster than Björn Höhrmann's minimal C UTF-8 validator and roughly 2.5 times slower than SIMD-accelerated libraries on an Apple M5 laptop. The complete state machine implementation requires approximately thirty lines of C code.</p>
+<p>Nov 30 · <a href="https://orlp.net/blog/utf8-dfa/">orlp.net</a> | <a href="https://lobste.rs/s/mcodii/better_utf_8_automaton">lobsters</a></p>
+<br clear="all" />
+
 <h2>The Math Behind Counter-Strike Surfing</h2>
 <a name="story-28944"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.gamebanana.com%2Fimg%2Fss%2Fmods%2F5017cb0fb2b96.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>This article examines the underlying physics and math of surfing in Counter-Strike and other Quake-descended game engines, explaining how velocity vectors, air acceleration, and ramp angles allow players to build and maintain high speeds. It details how surfaces steeper than roughly 45 degrees remove ground friction to simulate perpetual falling, while engine speed limits interact with player trajectory.</p><p>Additionally, the piece explores the history of strafe jumping and details a custom autonomous surfing bot created by the author. Using a beam-search algorithm and thousands of simulated puppet-ticks, the bot successfully navigates complex map geometry and achieves near-record run times.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28821"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F111022851%2F227057241-07c0b180-29bb-42a4-b96e-2d8a7a411c53.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PocketBase creator Gani Georgiev has announced that the project repository is relocating to a self-hosted platform at ganigeorgiev.com/pocketbase/pocketbase. Future development will occur exclusively at the new address, and the GitHub mirror will no longer be maintained.</p><p>Users who track the repository for releases or security patches must manually resubscribe at the new location. The move shifts the open-source backend project's primary infrastructure away from GitHub.</p>
 <p>Nov 29 · <a href="https://github.com/pocketbase/pocketbase/issues/7872">github.com</a> | <a href="https://news.ycombinator.com/item?id=50682659">hacker news</a></p>
-<br clear="all" />
-
-<h2>JS Barretto on the Importance of Understanding Complex Software Systems</h2>
-<a name="story-28812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F205393_e5b81b1a010d445096fff0e75840ecd3~mv2.png%2Fv1%2Ffill%2Fw_740%2Ch_404%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F205393_e5b81b1a010d445096fff0e75840ecd3~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software engineer JS Barretto argues that the defining trait of a true engineer is the refusal to succumb to mysticism or rely on artificial intelligence shortcuts to bypass debugging complex, undocumented legacy systems. He emphasizes that investigating unexpected behaviors rather than blindly accepting quick fixes is essential for genuine technical growth.</p><p>The author warns that an overreliance on automated solutions and escalating system complexity threatens to create technologies that human operators can no longer comprehend, posing broader risks for technical expertise and societal accountability. He contrasts superficial problem-solving with the deep, accumulated institutional knowledge required to untangle opaque failures across traditional software stacks.</p>
-<p>Nov 29 · <a href="https://blog.jsbarretto.com/post/understanding">blog.jsbarretto.com</a> | <a href="https://news.ycombinator.com/item?id=50682381">hacker news</a></p>
 <br clear="all" />
 
 ---
