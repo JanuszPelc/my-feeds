@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Indian Government Leads $27 Million Seed Round for AI Startup Soket AI</h2>
+<a name="story-28971"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fdata-insights%2Fopen-models-threshold%2Fopen-models-threshold.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Indian government has led a $27 million seed financing round for Bengaluru-based AI startup Soket AI, comprising $21 million primarily in government-backed computing and storage resources through the IndiaAI Mission and $6 million from private investors. The funding supports Soket in developing sovereign artificial intelligence models, a goal the startup pursued for two years before securing state backing after private venture capital firms largely balked at its foundation model ambitions.</p><p>Using these state-allocated Nvidia H100 GPUs and resources, Soket recently unveiled Eka-1, a 26.3-billion-parameter open-weight model optimized for math, coding, and reasoning across 22 Indian languages and other Global South languages. The startup is working toward releasing a 120-billion-parameter model in early 2027 and is currently in talks to raise over $200 million for subsequent expansion.</p>
+<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Aries Global Secures $500 Million in Non-Dilutive Financing from General Catalyst</h2>
 <a name="story-28969"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F5abdf4e6c3c16a2a7cfb472b%2F9802c99a-ecbf-4f43-91b4-2674843e7f3c%2FScreenshot%2B2023-11-07%2Bat%2B16.55.10.png%3Fformat%3D2500w&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK-based AI rollup startup Aries Global has raised $500 million in non-dilutive growth financing from General Catalyst’s Customer Value Fund. Founded in 2024 by Michael Mitterlehner and Thibaut Ceyrolle, the company acquires established B2B technology businesses in sectors like healthcare, financial services, and the public sector with the intention of holding them indefinitely.</p><p>Having previously acquired over ten companies with $15 million to $20 million in annual recurring revenue, Aries plans to use the new capital to target significantly larger acquisitions, including a current prospect with $250 million in ARR. Unlike traditional buy-and-hold firms that rely on cost-cutting to drive profitability, Aries embeds forward-deployed engineers to integrate artificial intelligence and accelerate organic revenue growth.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28576"><img src="https://wsrv.nl/?url=https%3A%2F%2Fevery.to%2Fassets%2Fteam%2Fdan-0ff7cf951d07fc086d603ec0b20714678b5c542ef0617518fcb5b6f78af33e0c.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI-focused media and software company Every has raised $17.5 million in a Series A funding round at a post-money valuation of $110 million. IA Ventures led the financing, with participation from Betaworks and The Atlantic CEO Nicholas Thompson, among others.</p><p>Founded in 2020 by Dan Shipper, Every combines a professional publication with corporate consulting and conference production focused on AI adoption. Shipper retained full control of the company through the financing terms and continues to lead the organization as it expands its operations.</p>
 <p>Nov 25 · <a href="https://fortune.com/2026/11/25/every-raises-17-5-million-110-million-valuation-betting-venture-backed-media-can-work/">fortune.com</a> | <a href="https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native">every.to</a></p>
-<br clear="all" />
-
-<h2>US Stocks Recover From Steep Early Losses as Nasdaq 100 Closes Down 0.6 Per Cent</h2>
-<a name="story-28565"><img src="https://wsrv.nl/?url=https%3A%2F%2Flh7-rt.googleusercontent.com%2Fdocsz%2FAD_4nXfFhGGFBOc6FfigDpyPojZ6b2eSVdzl-Ir3AQE3txnU9qxEAhuEmmCFcGAwNwdJ4091MZXjTXA2-Y0ytgaspt4ufyLc9sL9yglEmzsXl-gCFPFr7pqtwc7_e9TBcmaymRvf1Jd0iw%3Fkey%3DUry5N-NOEriVKvGLAPoDqQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>US stocks clawed back steep losses on Wednesday, with the Nasdaq 100 recovering from an early drop of up to 4.7% to close down only 0.6%. Semiconductor manufacturer Nvidia fell 3.9% amid broader weakness in the chip sector.</p><p>Despite declines among major technology stocks, artificial intelligence start-up Anthropic emerged as a bright spot as its shares finished higher. The late-session market rebound significantly reduced the impact of earlier steep downturns.</p>
-<p>Nov 25 · <a href="https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a">ft.com</a></p>
 <br clear="all" />
 
 ---
