@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>FBI Launches Countershift Campaign to Combat AI Cyberattacks</title>
+    <link href="https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks" rel="alternate" />
+    <id>https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks::v241</id>
+    <published>2026-12-01T01:56:00+00:00</published>
+    <updated>2026-12-01T01:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D12AQGOUx-gnWrhlA%2Farticle-cover_image-shrink_720_1280%2FB4DZvqPLOXJMAI-%2F0%2F1769161406324%3Fe%3D2147483647%26v%3Dbeta%26t%3DVj2-mjBGfHUhibtMGhOZRmCGL1bXhxB_fbOqgrerH98&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks">axios.com</a></small></p><hr/><p>The FBI is launching a 90-day cyber defense and resilience campaign called "Countershift" to help businesses, local governments, and utilities protect critical infrastructure against accelerating AI-driven cyberthreats. Running through March 1 with the participation of all 55 field offices, the program aims to improve organizational resilience and establish faster communication channels with federal cyber teams.</p><p>Countershift focuses on six key vulnerability areas, including defending against automated network break-ins at machine speed, securing software updates and machine identities, managing AI security controls, verifying user access through remote hiring safeguards, and maintaining operations during disruptions. The initiative draws on expertise from the FBI, the Cybersecurity and Infrastructure Security Agency, and the National Security Agency to help organizations translate lessons from past investigations into immediate defensive measures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D12AQGOUx-gnWrhlA%2Farticle-cover_image-shrink_720_1280%2FB4DZvqPLOXJMAI-%2F0%2F1769161406324%3Fe%3D2147483647%26v%3Dbeta%26t%3DVj2-mjBGfHUhibtMGhOZRmCGL1bXhxB_fbOqgrerH98&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 12:03 UTC | #28952</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenAI Instructs Researchers to Avoid Cryptography-Breaking Mathematics</title>
     <link href="https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math" rel="alternate" />
     <id>https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math::v241</id>
