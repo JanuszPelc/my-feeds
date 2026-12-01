@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Extends Funding Round Deadline After Lowering Target and Valuation</h2>
+<a name="story-28963"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatawrapper.dwcdn.net%2FLCGtE%2Ffull.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI has extended the deadline for investors to participate in its latest funding round after scaling back its initial goals. The company reduced its fundraising target from $30 billion to $20 billion and lowered its valuation target from over $1.4 trillion to $1.25 trillion.</p><p>The adjustments reflect challenges in closing the massive capital raise amid shifting market conditions and investor sentiment. Despite lowering the financial thresholds, the company has faced difficulties finalizing the round, prompting the timeline extension for interested parties.</p>
+<p>Dec 1 · <a href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26">ft.com</a></p>
+<br clear="all" />
+
 <h2>SpaceX Plans to Use Bloom Energy Systems for Starbase Data Center in Texas</h2>
 <a name="story-28961"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.microgridknowledge.com%2Ffiles%2Fbase%2Febm%2Fmicrogridknowledge%2Fimage%2F2025%2F07%2F6882560afb6715fd37f3beed-bloom_energy_fuel_cells.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX plans to utilize Bloom Energy Corp.'s natural gas-powered fuel cells to deploy approximately 4.3 gigawatts of capacity for a $24 billion super-compute facility at its Starbase hub near Brownsville, Texas. A regulatory filing with the Texas Commission on Environmental Quality revealed the proposed infrastructure project to support the company's advanced computing operations.</p><p>Following the disclosure in the state filing, shares of Bloom Energy experienced significant market gains as investors reacted to the massive scale of the planned power capacity. The deployment highlights the growing energy demands of artificial intelligence and large-scale data centers seeking independent power generation solutions outside traditional electrical grids.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28861"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabileneaidatacenter.com%2Fassets%2Fstargate.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The rapid expansion of artificial intelligence data centers across the United States is straining the construction industry's labor supply, drawing skilled electricians and plumbers away from traditional projects like residential housing. Tech companies constructing massive facilities in regions such as Abilene, Texas, are offering significantly higher wages and on-the-job training, creating severe staffing challenges for local homebuilders and commercial contractors.</p><p>Major technology firms including Meta, Google, and Amazon are investing millions in workforce training initiatives to help bridge the labor gap, such as Meta's American Workforce Academy. Meanwhile, local regulatory pushback and proposed state-level data center moratoriums in Texas following the 2026 midterms introduce new uncertainties for developers rushing to complete existing infrastructure buildouts amidst the ongoing skilled labor deficit.</p>
 <p>Nov 30 · <a href="https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html">cnbc.com</a></p>
-<br clear="all" />
-
-<h2>Savills and CompStak Report Finds AI Firms Accounted for Over 8 Percent of New Manhattan Office Leases</h2>
-<a name="story-28855"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.metro-manhattan.com%2Fwp-content%2Fuploads%2F2025%2F10%2Finfographic_digital_survey.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>According to a joint report by real estate services firm Savills and data provider CompStak, artificial intelligence companies accounted for more than 8 percent of new Manhattan office leasing in the first half of 2026. AI firms leased 1.7 million square feet of space during the period, surpassing their combined totals for the previous two years.</p><p>This surge in demand from technology tenants is contributing to a broader rebound in New York's commercial real estate market, positioning it on a strong trajectory. Analysts note that the rapid expansion reflects a shift toward more institutional leasing patterns among mature AI developers.</p>
-<p>Nov 30 · <a href="https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html?unlocked_article_code=1">nytimes.com</a> | <a href="https://www.savills.com/research_articles/255800/394717-0">savills.com</a></p>
 <br clear="all" />
 
 ---
