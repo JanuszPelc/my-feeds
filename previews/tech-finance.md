@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Aries Global Secures $500 Million in Non-Dilutive Financing from General Catalyst</h2>
+<a name="story-28969"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F5abdf4e6c3c16a2a7cfb472b%2F9802c99a-ecbf-4f43-91b4-2674843e7f3c%2FScreenshot%2B2023-11-07%2Bat%2B16.55.10.png%3Fformat%3D2500w&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>UK-based AI rollup startup Aries Global has raised $500 million in non-dilutive growth financing from General Catalyst’s Customer Value Fund. Founded in 2024 by Michael Mitterlehner and Thibaut Ceyrolle, the company acquires established B2B technology businesses in sectors like healthcare, financial services, and the public sector with the intention of holding them indefinitely.</p><p>Having previously acquired over ten companies with $15 million to $20 million in annual recurring revenue, Aries plans to use the new capital to target significantly larger acquisitions, including a current prospect with $250 million in ARR. Unlike traditional buy-and-hold firms that rely on cost-cutting to drive profitability, Aries embeds forward-deployed engineers to integrate artificial intelligence and accelerate organic revenue growth.</p>
+<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/">techcrunch.com</a> | <a href="https://www.prnewswire.com/news-releases/aries-global-raises-500-million-from-general-catalyst-to-acquire-technology-businesses-and-transform-them-with-ai-302952991.html">prnewswire.com</a></p>
+<br clear="all" />
+
 <h2>Crux AI Approaches Banks to Expand Chip Loan to $29 Billion</h2>
 <a name="story-28934"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fblackstone-apollo-36-billion-chip-deal-fuels-anthropic-ai-growth-1024x576.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Crux AI, a cloud venture backed by Blackstone Inc. and Alphabet Inc., has approached lenders to increase its existing $22 billion credit facility to as much as $29 billion. The venture purchases specialized chips to lease compute power, leveraging the hardware and customer contracts as financing security.</p><p>The initial $22 billion financing package was lined up by a group of banks to fund Google tensor processing unit purchases. Crux AI's broader infrastructure expansion includes a $5 billion equity commitment from Blackstone aimed at supporting significant data center capacity.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28565"><img src="https://wsrv.nl/?url=https%3A%2F%2Flh7-rt.googleusercontent.com%2Fdocsz%2FAD_4nXfFhGGFBOc6FfigDpyPojZ6b2eSVdzl-Ir3AQE3txnU9qxEAhuEmmCFcGAwNwdJ4091MZXjTXA2-Y0ytgaspt4ufyLc9sL9yglEmzsXl-gCFPFr7pqtwc7_e9TBcmaymRvf1Jd0iw%3Fkey%3DUry5N-NOEriVKvGLAPoDqQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US stocks clawed back steep losses on Wednesday, with the Nasdaq 100 recovering from an early drop of up to 4.7% to close down only 0.6%. Semiconductor manufacturer Nvidia fell 3.9% amid broader weakness in the chip sector.</p><p>Despite declines among major technology stocks, artificial intelligence start-up Anthropic emerged as a bright spot as its shares finished higher. The late-session market rebound significantly reduced the impact of earlier steep downturns.</p>
 <p>Nov 25 · <a href="https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a">ft.com</a></p>
-<br clear="all" />
-
-<h2>AidenAI Raises $32 Million Series A to Scale Enterprise AI Workflows</h2>
-<a name="story-28513"><img src="https://wsrv.nl/?url=https%3A%2F%2Flapaasvoice.com%2Fwp-content%2Fuploads%2F2026%2F11%2F3t873yr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Enterprise AI startup AidenAI has secured $32 million in a Series A funding round led by growth investment firm A91 Partners. Founded in 2023, the company provides AI agents and technology modernization solutions to more than 30 enterprise clients across six countries. The fresh capital will be used to expand AidenAI's global enterprise AI business, specifically focusing on platform development and engineering talent.</p><p>AidenAI's proprietary AI Builder Platform and AiDAP tool are designed to help large organizations integrate AI into existing legacy systems and data infrastructures. The company plans to establish a team of over 1,000 frontier AI engineers through its AidenAI Builder Academy to address the growing demand for agentic AI applications. This expansion aligns with a projected growth in the Indian enterprise AI market, which is expected to reach $71 billion by 2030.</p>
-<p>Nov 25 · <a href="https://inc42.com/buzz/aidenai-nets-32-mn-to-scale-enterprise-ai-workflows/">inc42.com</a></p>
 <br clear="all" />
 
 ---

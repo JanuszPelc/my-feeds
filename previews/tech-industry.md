@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Core Scientific Secures $1.1 Billion Bridge Loan for Data Centers</h2>
+<a name="story-28954"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fcore-scientific-secures-1-125b-delayed-draw-bridge-credit-agreement-to-develop-ai-data-centers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Core Scientific Inc. has closed a $1.1 billion delayed-draw bridge credit agreement to fund its artificial intelligence infrastructure and data center development costs. The facility includes an initial $925 million draw, with borrowings carrying an interest rate based on SOFR plus 350 basis points.</p><p>The financing comes as elevated yields on artificial intelligence-related debt narrow long-term financing options for companies expanding high-performance computing facilities. Morgan Stanley Senior Funding acts as the administrative agent for the credit agreement.</p>
+<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001839341/000183934126000033/novemberfinancingfacilit.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>AI Email Agents Change How Workplace Messages Are Read and Written</h2>
 <a name="story-28948"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E10AQFYOFxRWfp1sg%2Fimage-shrink_800%2Fimage-shrink_800%2F0%2F1687846141486%3Fe%3D2147483647%26v%3Dbeta%26t%3DmDDN_Gkoxy7ENvjzm92OnIRuJrohePVuJUXAdUS7wtQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The increasing use of autonomous AI agents to sort, summarize, and draft emails in workplace inboxes is altering how professional messages are written and perceived. Because these software tools prioritize explicit details like absolute dates and clear deliverables, traditional communication styles involving polite indirectness, hedging, and shared contextual history risk being overlooked.</p><p>This technological shift places a heavier adaptation burden on workers whose cultural or professional communication norms rely on indirectness, such as speakers of Aboriginal English or non-native English speakers. Consequently, writing explicitly for AI agents rather than human colleagues threatens to erode relational language and disadvantage workers who do not conform to standardized machine-readable formats.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28849"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Ftechsauce-prod%2Fugc%2Fuploads%2F2026%2F4%2F1200_630_1776737388_mercor_630.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI startup Mercor is planning an expansion into Asia as demand continues to rise for specialized training data used by artificial intelligence laboratories. The company has experienced rapid growth driven by the booming market for high-quality datasets required to train advanced machine learning models.</p><p>The planned regional expansion reflects broader industry trends where AI data providers are scaling their operations internationally to meet heavy consumption from major tech firms and research labs globally. As competition in the AI sector intensifies, companies like Mercor are positioning themselves closer to emerging talent pools and regional client bases.</p>
 <p>Nov 30 · <a href="https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Microchip Technology to Spin Off Data Center Unit as PMC Solutions</h2>
-<a name="story-28848"><img src="https://wsrv.nl/?url=https%3A%2F%2Fyourtechdiet.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMicrochip-Data-Center-AI-696x418.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Microchip Technology has announced plans to separate its data center-focused business unit into a new standalone entity named PMC Solutions Inc. Standalone operations for the new unit are scheduled to begin on April 1, with an initial public offering planned within 12 to 18 months.</p><p>Microchip Technology intends to retain at least 80% ownership of PMC Solutions following the spin-off. The move is designed to better position the data center operations as an independent publicly traded company while maintaining a controlling stake.</p>
-<p>Nov 30 · <a href="https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
