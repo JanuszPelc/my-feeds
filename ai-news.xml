@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-01T09:05:00+00:00</updated>
+  <updated>2026-12-01T15:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Hetzner Launches EU-Hosted AI Inference API</title>
+    <link href="https://www.hetzner.com/ai/inference-api/" rel="alternate" />
+    <id>https://www.hetzner.com/ai/inference-api/::v241</id>
+    <published>2026-12-01T15:20:00+00:00</published>
+    <updated>2026-12-01T15:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.eucloudpatterns.eu%2Fposts%2Fzero-trust-self-hosted-ai%2Fzero-trust-self-hosted-ai-architecture_hu7605901191820066030.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.hetzner.com/ai/inference-api/">hetzner.com</a> | <a href="https://news.ycombinator.com/item?id=50712416">hacker news</a></small></p><hr/><p>Hetzner has introduced its OpenAI-compatible AI Inference API, providing access to open-weight models hosted entirely within its European data centers. The service features transparent, usage-based token pricing with no subscription fees, supporting open-source models such as GLM 5.3, GLM 5.3 Flash, Kolibri 1, and BGE M3.</p><p>The platform enforces a strict zero-data-retention policy, meaning chat histories and generated outputs are neither stored nor used for model training. Designed for seamless migration, developers can integrate the API by swapping the base URL and adding a token, with built-in spending limits, prompt caching, and compatibility with workflows like Open WebUI and n8n.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.eucloudpatterns.eu%2Fposts%2Fzero-trust-self-hosted-ai%2Fzero-trust-self-hosted-ai-architecture_hu7605901191820066030.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 20:47 UTC | #29040</small>]]></content>
+  </entry>
   <entry>
     <title>CrowdGPT Distributed AI Project Trains Shared Model on Volunteer GPUs</title>
     <link href="https://www.crowdgpt.net/" rel="alternate" />

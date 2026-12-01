@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-01T15:14:00+00:00</updated>
+  <updated>2026-12-01T15:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Malaysia Asks US for Nvidia Chip Buyer List to Aid Enforcement</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement::v241</id>
+    <published>2026-12-01T15:19:00+00:00</published>
+    <updated>2026-12-01T15:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.lowyat.net%2Fwp-content%2Fuploads%2F2025%2F01%2FUS-imposes-AI-export-curbs-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement">bloomberg.com</a></small></p><hr/><p>Malaysia has requested a list of companies importing Nvidia Corp.’s artificial intelligence chips from the United States, stating it lacks the foundational information required to enforce tighter export restrictions. Trade officials noted that the country needs this data to monitor local data-centre operators and prevent unauthorized re-exports.</p><p>The request highlights the compliance challenges faced by transit nations as Washington attempts to curb the flow of advanced technology to restricted markets like China. Malaysia previously introduced permit requirements for high-end US AI chips in 2025 amid growing scrutiny over potential smuggling and secondary trade routes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.lowyat.net%2Fwp-content%2Fuploads%2F2025%2F01%2FUS-imposes-AI-export-curbs-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 20:46 UTC | #28982</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia CEO Jensen Huang Defends China Chip Strategy in Congressional Testimony</title>
     <link href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/" rel="alternate" />

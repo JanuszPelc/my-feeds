@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Malaysia Asks US for Nvidia Chip Buyer List to Aid Enforcement</h2>
+<a name="story-28982"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.lowyat.net%2Fwp-content%2Fuploads%2F2025%2F01%2FUS-imposes-AI-export-curbs-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Malaysia has requested a list of companies importing Nvidia Corp.’s artificial intelligence chips from the United States, stating it lacks the foundational information required to enforce tighter export restrictions. Trade officials noted that the country needs this data to monitor local data-centre operators and prevent unauthorized re-exports.</p><p>The request highlights the compliance challenges faced by transit nations as Washington attempts to curb the flow of advanced technology to restricted markets like China. Malaysia previously introduced permit requirements for high-end US AI chips in 2025 amid growing scrutiny over potential smuggling and secondary trade routes.</p>
+<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia CEO Jensen Huang Defends China Chip Strategy in Congressional Testimony</h2>
 <a name="story-28996"><img src="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FJensen_Huang_20231109.jpg%2F1280px-Jensen_Huang_20231109.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia CEO Jensen Huang defended his company's strategy of selling chips to China during a closed-door congressional hearing, arguing that export restrictions risk empowering competitors like Huawei and expanding foreign influence. In a five-page opening statement, Huang maintained that Nvidia has complied with all export control laws and denied allegations that the company or its partners diverted restricted AI chips to China.</p><p>The testimony also addressed scrutiny over Huang's past interactions with Alice Huang, a former Megaspeed executive suspected by U.S. officials of spying for Beijing. Huang stated that he never believed she was a Chinese intelligence asset and denied sharing sensitive or confidential information with her, adding that he never received a defensive intelligence briefing from the U.S. government regarding her background.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-28866"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2021%2F12%2FGoogle-Account-screen.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google is expanding its use of SMS verification to help users quickly resolve automated false-positive account suspensions. The change follows a viral incident in which a developer's dormant account was incorrectly disabled by security systems designed to detect hijacking and bot activity.</p><p>Google clarified that the suspension was unrelated to its Antigravity or Gemini AI tools, noting that policy violations in those services typically result in targeted warnings or service-level blocks rather than full account closures. By broadening SMS verification, the company aims to reduce false positives and streamline the recovery process for legitimate account holders.</p>
 <p>Nov 30 · <a href="https://9to5google.com/2026/11/29/google-account-suspensions-sms/">9to5google.com</a> | <a href="https://x.com/NewsFromGoogle/status/2127222026578563134">x.com</a></p>
-<br clear="all" />
-
-<h2>Gigabyte Says Nvidia Server Found in China Was Shipped to Malaysia</h2>
-<a name="story-28897"><img src="https://wsrv.nl/?url=https%3A%2F%2Fp16-oec-sg.ibyteimg.com%2Ftos-alisg-i-aphluv4xwc-sg%2F45005d17fcd54506a3b849c7dfd1ef0f~tplv-aphluv4xwc-resize-jpeg%3A700%3A0.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Taiwanese server maker Gigabyte announced that advanced Nvidia-powered AI servers found in a Shanghai data center were initially shipped to an unnamed customer in Malaysia in late 2025. Gigabyte stated that the initial shipment was conducted under required export permits and that it will halt further supplies if any contractual violations are confirmed.</p><p>The announcement follows a Bloomberg report revealing Nvidia Blackwell GB300 and GB200 systems at a Shanghai site linked to Chinese firms. Amid tighter U.S. export controls and Nvidia's recent pause on deliveries to Southeast Asia, Malaysia's trade ministry is investigating local re-export compliance, while Gigabyte is assisting affected customers through the U.S. licensing process.</p>
-<p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
