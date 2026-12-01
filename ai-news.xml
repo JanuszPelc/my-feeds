@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-01T15:20:00+00:00</updated>
+  <updated>2026-12-01T15:23:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Nvidia Announces Nemotron 4 Open-Weight AI Model Family</title>
+    <link href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html::v241</id>
+    <published>2026-12-01T15:23:00+00:00</published>
+    <updated>2026-12-01T15:23:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdeveloper-blogs.nvidia.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNemotron-fig-1-png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html">cnbc.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html">globenewswire.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ya1qrk/nemotron_4_super_coming_early_2027/">r/LocalLLaMA</a></small></p><hr/><p>Nvidia has announced the Nemotron 4 family of open-weight artificial intelligence models, continuing its corporate backing of open-source AI development. The upcoming lineup features three variants—Ultra, Super, and Lightning—designed for tasks ranging from advanced planning and coding to routine operations, with the Super model slated to launch in early 2027.</p><p>The announcement coincides with the return of Jensen Huang as Nvidia's chief executive officer following a brief absence. Alongside the model family, Nvidia introduced Nemotron Decision, a model engineered to optimize workflow efficiency by routing tasks to the most appropriate AI system.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeveloper-blogs.nvidia.com%2Fwp-content%2Fuploads%2F2025%2F06%2FNemotron-fig-1-png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 21:11 UTC | #28983</small>]]></content>
+  </entry>
   <entry>
     <title>Hetzner Launches EU-Hosted AI Inference API</title>
     <link href="https://www.hetzner.com/ai/inference-api/" rel="alternate" />

@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-01T09:47:00+00:00</updated>
+  <updated>2026-12-01T15:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>TypeSig Announces Advent of Proof 2026 Competition</title>
+    <link href="https://typesig.pl/2026/11/21/advent-of-proof-2026.html" rel="alternate" />
+    <id>https://typesig.pl/2026/11/21/advent-of-proof-2026.html::v241</id>
+    <published>2026-12-01T15:24:00+00:00</published>
+    <updated>2026-12-01T15:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F963136028%2Foriginal%2F3d969fa37b%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://typesig.pl/2026/11/21/advent-of-proof-2026.html">typesig.pl</a> | <a href="https://lobste.rs/s/k2tzvi/advent_proof_2026_edition">lobsters</a></small></p><hr/><p>TypeSig has announced the return of its Advent of Proof competition for 2026, running daily from December 12 to December 23. Participants are challenged to formalize and prove a daily theorem using either the Lean or Agda proof assistants.</p><p>The competition features a leaderboard based on solution speed and hint usage, with prizes awarded to top-scoring University of Edinburgh students. Competitors require a Discord account for authentication and leaderboard tracking, while past problems from the 2023 edition remain available online for practice.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F963136028%2Foriginal%2F3d969fa37b%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 21:12 UTC | #29043</small>]]></content>
+  </entry>
   <entry>
     <title>Scott Aaronson Discusses Anthropic's Research on Quantum Algorithms for Lattice Cryptography</title>
     <link href="https://scottaaronson.blog/?p=10405" rel="alternate" />
@@ -176,14 +185,5 @@
     <updated>2026-11-26T15:18:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F773423%2Foriginal%2Ffile-20261122-62-y4z802.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/to-move-across-arabia-stone-age-humans-needed-both-water-and-the-right-kinds-of-rock-296900">theconversation.com</a> | <a href="https://www.nature.com/articles/s41586-026-11180-5">nature.com</a></small></p><hr/><p>A new study reveals that early humans required both water and suitable stone for tool-making to inhabit and cross the Arabian Peninsula during the Middle Palaeolithic. While climate models indicate that ancient lakes and grasslands spread across the interior during humid phases, an expedition across the Rub’ al Khali desert found extensive lake deposits but a complete absence of stone tools or knappable rock.</p><p>Computer modeling of the entire peninsula demonstrates that 57% of terrain deemed habitable based on water alone lacked workable stone, shrinking the map of habitable land into fragmented zones. Because early toolmakers depended heavily on materials like chert and flint for daily survival, human dispersal across Arabia was constrained by geology as well as climate, stalling wherever the gaps between resource-rich areas became too wide to cross.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F773423%2Foriginal%2Ffile-20261122-62-y4z802.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Nov 2026, 20:27 UTC | #28659</small>]]></content>
-  </entry>
-  <entry>
-    <title>Researchers Describe New Sauropodomorph Dinosaur Nyana rooiwalensis from South Africa</title>
-    <link href="https://theconversation.com/a-new-fossil-from-south-africa-offers-clues-to-how-giant-plant-eating-dinosaurs-evolved-297204" rel="alternate" />
-    <id>https://theconversation.com/a-new-fossil-from-south-africa-offers-clues-to-how-giant-plant-eating-dinosaurs-evolved-297204::v241</id>
-    <published>2026-11-26T13:46:00+00:00</published>
-    <updated>2026-11-26T13:46:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F773420%2Foriginal%2Ffile-20261122-62-nc0put.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/a-new-fossil-from-south-africa-offers-clues-to-how-giant-plant-eating-dinosaurs-evolved-297204">theconversation.com</a> | <a href="https://royalsocietypublishing.org/rsos/article/13/11/261002/484148/Nyana-rooiwalensis-South-Africa-s-earliest-near">royalsocietypublishing.org</a></small></p><hr/><p>Palaeontologists have described a new species of early sauropodomorph dinosaur named Nyana rooiwalensis from Late Triassic rocks in South Africa's Eastern Cape. Unearthed in the Elliot Formation, the specimen includes an exceptionally well-preserved, near-complete skull from an individual that lived approximately 210 million years ago.</p><p>Although the animal weighed an estimated 400 kilograms, microscopic bone analysis indicates it was still a juvenile when it died, pointing to a rapid growth rate early in sauropodomorph evolution. The discovery provides critical anatomical details and new insights into how the ancestors of giant long-necked dinosaurs developed their massive body sizes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F773420%2Foriginal%2Ffile-20261122-62-nc0put.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Nov 2026, 18:54 UTC | #28654</small>]]></content>
   </entry>
 </feed>

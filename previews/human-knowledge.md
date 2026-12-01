@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>TypeSig Announces Advent of Proof 2026 Competition</h2>
+<a name="story-29043"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F963136028%2Foriginal%2F3d969fa37b%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TypeSig has announced the return of its Advent of Proof competition for 2026, running daily from December 12 to December 23. Participants are challenged to formalize and prove a daily theorem using either the Lean or Agda proof assistants.</p><p>The competition features a leaderboard based on solution speed and hint usage, with prizes awarded to top-scoring University of Edinburgh students. Competitors require a Discord account for authentication and leaderboard tracking, while past problems from the 2023 edition remain available online for practice.</p>
+<p>Dec 1 · <a href="https://typesig.pl/2026/11/21/advent-of-proof-2026.html">typesig.pl</a> | <a href="https://lobste.rs/s/k2tzvi/advent_proof_2026_edition">lobsters</a></p>
+<br clear="all" />
+
 <h2>Scott Aaronson Discusses Anthropic&#x27;s Research on Quantum Algorithms for Lattice Cryptography</h2>
 <a name="story-28962"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fcryptography%2Fcryptography-07-00040%2Farticle_deploy%2Fhtml%2Fimages%2Fcryptography-07-00040-g002.png%3F1691998967&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Computer scientist Scott Aaronson examines Anthropic's research paper detailing a quasi-polynomial quantum algorithm designed to solve structured lattice problems such as RingLWE and ModuleLWE. The findings challenge the asymptotic quantum hardness of several post-quantum cryptographic standards previously recommended by NIST, prompting extensive review across the cryptographic community.</p><p>Aaronson analyzes the technical constraints of the attack, noting its exponential dependence on lattice rank and large constant factors that render it currently impractical for standard parameters like ML-KEM-512. He also addresses criticisms directed at him for acknowledging cryptographic rumors prior to the official paper release, defending his long-standing approach to transparent public discussion.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-28754"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpobierak.jeja.pl%2Fimages%2Fe%2F5%2F6%2F849319_jeden-rabin-powie-tak-a-drugi-powie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Michael Nielsen has removed his foundational online book, Neural Networks and Deep Learning, stating that he no longer wishes to help train people to contribute to frontier artificial intelligence work. He explained that his views on artificial general intelligence timescales and existential risks have drastically shifted due to the rapid acceleration of frontier labs and massive capital deployment, which he believes threaten humanity with potential catastrophe.</p><p>In an accompanying essay, Nielsen challenges the ethical justifications used by researchers at frontier AI labs, arguing that claims of mitigating risk from within are undermined by relentless scaling and broken safety commitments. He contends that the fundamental threat lies in discovering powerful, destructive technologies faster than social institutions can adapt, concluding that employment at frontier labs is an untenable choice and urging practitioners to oppose them.</p>
 <p>Nov 27 · <a href="https://neuralnetworksanddeeplearning.com/">neuralnetworksanddeeplearning.com</a> | <a href="https://news.ycombinator.com/item?id=50670757">hacker news</a></p>
-<br clear="all" />
-
-<h2>Dr. Arne Babenhauserheide Proposes Measures to Curb AI Impact on EU Software Development</h2>
-<a name="story-28738"><img src="https://wsrv.nl/?url=https%3A%2F%2Fregolo.ai%2Fwp-content%2Fuploads%2F2026%2F02%2FScreenshot-2026-02-22-alle-08.09.56.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Dr. Arne Babenhauserheide has published an essay exploring how the European Union can maintain competitiveness in software development if the US and China monopolize large language model infrastructure. He discusses potential low-cost strategies to limit dependency on AI tools and invites community input on resilient development practices.</p><p>The author argues that even if the broader AI market experiences a downturn, implementing these foundational improvements will permanently benefit software development. He suggests directing at least one percent of corporate AI funding toward these protective measures.</p>
-<p>Nov 27 · <a href="https://www.draketo.de/software/curb-ai-impact">draketo.de</a> | <a href="https://lobste.rs/s/lmxpfo/curb_impacts_ai_on_programming_maintain">lobsters</a></p>
 <br clear="all" />
 
 ---
