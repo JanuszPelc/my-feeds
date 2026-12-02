@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Taylor Otwell Releases First Beta of Laravel Rust</h2>
+<a name="story-29083"><img src="https://wsrv.nl/?url=https%3A%2F%2Fitsumarfarooq.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fres.cloudinary.com%2Fdpwobw4um%2Fimage%2Fupload%2Fv1796190291%2Fblogs%2FLaravel_Rust_blog_thumbnail_design_86f89d4b.jpg%26w%3D750%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Laravel creator Taylor Otwell has released the first beta of Laravel Rust, bringing the full-stack philosophy, conventions, and feature set of the PHP framework into idiomatic Rust. Built on Axum and Tokio for an asynchronous, high-performance core, the framework includes built-in routing, database models, typed validation, authentication, queues, durable workflows, mail, and real-time WebSockets via an included Reverb server.</p><p>Designed for the AI era with built-in agent skills and strict compile-time checks, internal benchmarks show Laravel Rust running significantly faster than Laravel PHP while consuming fewer resources. The framework is near feature parity with Laravel PHP upon release, with deployment support available through Laravel Cloud alongside standard binary distribution.</p>
+<p>Dec 2 · <a href="https://laravel.com/blog/introducing-laravel-for-rust">laravel.com</a> | <a href="https://lobste.rs/s/olmjh7/introducing_laravel_rust">lobsters</a></p>
+<br clear="all" />
+
 <h2>Tecolot Open-Source Native Terminal for macOS Released</h2>
 <a name="story-29074"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmac.eltima.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fmacterm.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tecolot is a new open-source, native macOS terminal emulator built with CoreText and Metal rendering, utilizing the SwiftTerm library for terminal emulation. It features native tabs, split panes, Unicode support, TrueColor, bidirectional text, and rich keyboard and mouse protocols.</p><p>Designed for macOS 15.5 and later, the application includes 141 bundled color themes, support for importing iTerm2 color schemes, and extensive profile customization options for shells, fonts, and window behavior. Signed and notarized builds are distributed via GitHub, alongside a separate preview version for early testing.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28859"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgram-editor.com%2Fscreenshot-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gram 3.6.1 has been released, focusing primarily on resolving build issues from the previous version while introducing an opt-in smooth cursor animation feature. The update also brings new format supports, user interface cleanups, and a migration of the project documentation to mdbook for improved searchability and readability.</p><p>Alongside the software update, developer @krig announced the enablement of Ko-fi donations to support ongoing maintenance and development, alongside code downloads hosted on Codeberg. The release follows recent additions including native SuperHTML support, terminal file-opening shortcuts, and various platform-specific clipboard and startup optimizations.</p>
 <p>Nov 30 · <a href="https://gram-editor.com/posts/release-3.6.1/">gram-editor.com</a> | <a href="https://lobste.rs/s/6eokxr/gram_3_6_1_released">lobsters</a></p>
-<br clear="all" />
-
-<h2>Porting a Vulkan Game Engine to macOS Using Zig and Translation Layers</h2>
-<a name="story-28857"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgamesbymason.com%2Fblog%2F2026%2Fporting-nyc-to-macos%2Fgraphics-apis.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An independent developer details the process of porting a custom Vulkan-based game engine written in Zig to macOS within a single day. By leveraging translation layers such as MoltenVK and KosmicKrisp alongside bundled Vulkan libraries, the engine runs on Apple hardware without requiring a native Metal backend.</p><p>The build and deployment pipeline utilizes Zig to cross-compile binaries for both x86_64 and aarch64 architectures, which are then combined into a universal binary and packaged into an app bundle. The approach enables developers working on Linux or Windows to build, test, and ship macOS versions of their games without needing regular access to Apple hardware.</p>
-<p>Nov 30 · <a href="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/">gamesbymason.com</a> | <a href="https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one">lobsters</a></p>
 <br clear="all" />
 
 ---
