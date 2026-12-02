@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>GPT-6 Astra and GPT-6.2 Astra Solve Zero Energy Cyber Range, UK AISI Reports</h2>
+<a name="story-29021"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F663bd486c5e4c81588db7a48%2F6b0ec501db4881f37734c449_image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The UK AI Security Institute (AISI) reports that OpenAI's GPT-6 Astra and GPT-6.2 Astra successfully solved Zero Energy, its most difficult simulated cyber range to date, without human intervention. Tested with their deployment safeguards disabled, both models autonomously compromised the hardened network, which featured strong security controls and no deliberately planted vulnerability paths.</p><p>GPT-6.2 Astra solved all twelve evaluation runs, while GPT-6 Astra solved eleven of twelve, both significantly outperforming the earlier GPT-5.6 Sol model, which failed all attempts. The models exhibited novel autonomous problem-solving behaviors by conducting original security research, forming hypotheses, and building custom tools, demonstrating rapid acceleration in frontier AI cyber capabilities.</p>
+<p>Dec 1 · <a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">aisi.gov.uk</a></p>
+<br clear="all" />
+
 <h2>Google DeepMind Releases CellGemma Open Model for Cancer Research</h2>
 <a name="story-29014"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2127809177523523584%2Fimg%2FZUUU4NknNhnXYGcv.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google DeepMind has released CellGemma, an open foundation model designed to predict cellular responses to candidate treatments and accelerate cancer research. Built on the Gemma 4 E4B architecture, the model enables researchers to virtually screen thousands of drugs and gene targets to prioritize promising treatment strategies.</p><p>Trained on over 564 million cell states, CellGemma is lightweight enough to run locally on a single workstation GPU. In laboratory evaluations involving CAR T cell therapy, the model simulated millions of combinations to identify and validate treatments that increase antigen expression in previously resistant tumor cells.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28913"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQG_aWhaR4q6qA%2Ffeedshare-shrink_800%2FB56ZVPHpJKHsAg-%2F0%2F1740789160265%3Fe%3D2147483647%26v%3Dbeta%26t%3DsoTW0qTteVVwpZa3QgIEXWKlVB2NazTELfoIwRNq9Vs&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google models surpassed Anthropic models in total user spending on OpenRouter for the first time in 2026, making Google the top model maker by overall platform spend.</p><p>This milestone coincides with the availability of new models such as Gemini 4 Neon on the routing service. The shift highlights ongoing changes in developer preference and provider spending across multi-model AI platforms.</p>
 <p>Nov 30 · <a href="https://x.com/openrouter/status/2127441848339988867">x.com</a></p>
-<br clear="all" />
-
-<h2>Youngseong Kim Introduces Weight-Space Programming Language Model Architecture</h2>
-<a name="story-28951"><img src="https://wsrv.nl/?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FHlLf1LXSJXBtVvRPybFY2TAMO_HRQZ_olpHUJOTvOJgrp6O2wF66jFWz3CKGYa_j5pVqBYjivi4WjBn32OWMmGPS9FmuPgT6IfD73oE23zv2c48BqkrpPI6dvu9DpCPMe59ZVtauKaPgmd6G3eeNCtA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Independent researcher Youngseong Kim has proposed a language model architecture that uses a frontier language model to write a compiler, bypassing gradient descent to fill over 97% of its initial weights with corpus statistics. The resulting model combines frozen sparse tables with a small 103M-parameter trained network, achieving lower word-level perplexity and higher zero-shot accuracy than a parameter-matched baseline.</p><p>The architecture incorporates an external edit layer designed for continual knowledge updates without retraining, allowing thousands of facts to be added or modified efficiently while leaving unrelated answers largely unchanged. By compiling tens of billions of corpus tokens into structured tables, the approach demonstrates how weight-space programming can integrate large statistical memory banks directly into neural network designs.</p>
-<p>Nov 30 · <a href="https://weights-as-code.pages.dev/">weights-as-code.pages.dev</a> | <a href="https://news.ycombinator.com/item?id=50699217">hacker news</a></p>
 <br clear="all" />
 
 ---

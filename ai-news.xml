@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-01T21:37:00+00:00</updated>
+  <updated>2026-12-01T21:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>GPT-6 Astra and GPT-6.2 Astra Solve Zero Energy Cyber Range, UK AISI Reports</title>
+    <link href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date" rel="alternate" />
+    <id>https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date::v241</id>
+    <published>2026-12-01T21:43:00+00:00</published>
+    <updated>2026-12-01T21:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F663bd486c5e4c81588db7a48%2F6b0ec501db4881f37734c449_image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">aisi.gov.uk</a></small></p><hr/><p>The UK AI Security Institute (AISI) reports that OpenAI's GPT-6 Astra and GPT-6.2 Astra successfully solved Zero Energy, its most difficult simulated cyber range to date, without human intervention. Tested with their deployment safeguards disabled, both models autonomously compromised the hardened network, which featured strong security controls and no deliberately planted vulnerability paths.</p><p>GPT-6.2 Astra solved all twelve evaluation runs, while GPT-6 Astra solved eleven of twelve, both significantly outperforming the earlier GPT-5.6 Sol model, which failed all attempts. The models exhibited novel autonomous problem-solving behaviors by conducting original security research, forming hypotheses, and building custom tools, demonstrating rapid acceleration in frontier AI cyber capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F663bd486c5e4c81588db7a48%2F6b0ec501db4881f37734c449_image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 04:10 UTC | #29021</small>]]></content>
+  </entry>
   <entry>
     <title>Google DeepMind Releases CellGemma Open Model for Cancer Research</title>
     <link href="https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research" rel="alternate" />
