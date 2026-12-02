@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Mercedes-Benz and Meta Partner to Integrate AI Glasses with Vehicles</h2>
+<a name="story-29017"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.motortradenews.com%2Fwp-content%2Fuploads%2F2026%2F12%2F26c0310_019-1200x800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Mercedes-Benz has announced a strategic collaboration with Meta to integrate Meta AI smart glasses with vehicle infotainment systems. The partnership will initially focus on streamlining audio routing between the glasses and cars equipped with the automaker's MB.OS operating system.</p><p>Drivers will be able to manage where specific audio feeds are directed, allowing private phone calls or navigation instructions to be handled by the glasses while media continues playing through the vehicle's cabin speakers. This capability is designed to accommodate the shared-space environment of a car, enabling more personalized and flexible audio management during transit.</p>
+<p>Dec 1 · <a href="https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration">theverge.com</a> | <a href="https://media.mbusa.com/news/mercedes-benz-and-meta-announce-strategic-collaboration-to-integrate-ai-glasses-into-the-in-car-experience">media.mbusa.com</a></p>
+<br clear="all" />
+
 <h2>Microsoft Nears Sale of Arkane Lyon to Unnamed Buyer</h2>
 <a name="story-29046"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt33037100aeef8169%2F6a440a5eb7e2491d2be8aa27%2Farkanebladefeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft is reportedly close to finalizing a deal to sell Arkane Lyon to an undisclosed buyer, averting the immediate threat of studio closure. The impending transaction follows months of uncertainty after parent company Xbox began widespread layoffs and shuttered several sibling studios earlier in 2026.</p><p>According to reports, the agreement will allow the studio to complete its upcoming game, Marvel's Blade, with a day-one launch on Xbox Game Pass. Finalization of the sale is pending the conclusion of consultations with the company's union council, with potential outcomes including an external acquisition or a management buyout led by creative director Dinga Bakaba.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28801"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1200x675%2Fp0bvs4dq.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK government is reportedly exploring plans under the Labour administration to require subscribers of paid streaming services such as Netflix to pay the annual BBC licence fee. The proposed policy is intended to modernize public broadcaster funding and address declining revenue from traditional television households.</p><p>While media reports have detailed the potential inclusion of streaming platforms, officials have framed the concept as part of ongoing funding considerations rather than a confirmed mandate. The proposal has drawn scrutiny regarding its implementation and the fairness of charging households that do not consume traditional BBC broadcasts.</p>
 <p>Nov 29 · <a href="https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68">thetimes.com</a></p>
-<br clear="all" />
-
-<h2>Samsung Electronics Prepares Humanoid Robot Prototype for CES Debut</h2>
-<a name="story-28800"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.global.news.samsung.com%2Fpl%2Fwp-content%2Fuploads%2F2026%2F11%2F20122112%2FSamsung.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Samsung Electronics presented a prototype of its first humanoid robot to its board of directors, focusing on full-body control and hand manipulation capabilities. The company plans to publicly unveil the model at the Consumer Electronics Show in January.</p><p>The development reflects growing efforts among major technology firms to advance general-purpose robotics. Samsung's entry positions the company alongside industry competitors developing humanoid systems for commercial and industrial deployment.</p>
-<p>Nov 29 · <a href="https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/">reuters.com</a></p>
 <br clear="all" />
 
 ---

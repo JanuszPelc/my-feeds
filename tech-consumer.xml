@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-01T21:14:00+00:00</updated>
+  <updated>2026-12-01T21:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Mercedes-Benz and Meta Partner to Integrate AI Glasses with Vehicles</title>
+    <link href="https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration" rel="alternate" />
+    <id>https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration::v241</id>
+    <published>2026-12-01T21:39:00+00:00</published>
+    <updated>2026-12-01T21:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.motortradenews.com%2Fwp-content%2Fuploads%2F2026%2F12%2F26c0310_019-1200x800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration">theverge.com</a> | <a href="https://media.mbusa.com/news/mercedes-benz-and-meta-announce-strategic-collaboration-to-integrate-ai-glasses-into-the-in-car-experience">media.mbusa.com</a></small></p><hr/><p>Mercedes-Benz has announced a strategic collaboration with Meta to integrate Meta AI smart glasses with vehicle infotainment systems. The partnership will initially focus on streamlining audio routing between the glasses and cars equipped with the automaker's MB.OS operating system.</p><p>Drivers will be able to manage where specific audio feeds are directed, allowing private phone calls or navigation instructions to be handled by the glasses while media continues playing through the vehicle's cabin speakers. This capability is designed to accommodate the shared-space environment of a car, enabling more personalized and flexible audio management during transit.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.motortradenews.com%2Fwp-content%2Fuploads%2F2026%2F12%2F26c0310_019-1200x800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 03:36 UTC | #29017</small>]]></content>
+  </entry>
   <entry>
     <title>Microsoft Nears Sale of Arkane Lyon to Unnamed Buyer</title>
     <link href="https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox" rel="alternate" />
