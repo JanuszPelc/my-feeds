@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-02T13:07:00+00:00</updated>
+  <updated>2026-12-02T13:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Canadian Tech Sector Workforce Transforming Rather Than Declining Under Artificial Intelligence</title>
+    <link href="https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205" rel="alternate" />
+    <id>https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205::v241</id>
+    <published>2026-12-02T13:08:00+00:00</published>
+    <updated>2026-12-02T13:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn-res.keymedia.com%2Fcms%2Fimages%2Fca%2F126%2F0422_638614877353695444.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205">theconversation.com</a></small></p><hr/><p>While international reports warn of an AI-driven tech employment purge, Canada’s tech-talent workforce has grown between 7.6 per cent and 16.6 per cent. Although software-development job postings have declined and coding-intensive roles for workers under 30 remain flat, employment in computing infrastructure, data processing, and web hosting has increased substantially.</p><p>Technical job growth is increasingly occurring outside the traditional high-tech sector, with strong gains recorded in finance, insurance, real estate, and transportation. As artificial intelligence shifts the skills and competencies required across industries, policymakers face the ongoing challenge of monitoring workforce displacement and supporting professional transitions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-res.keymedia.com%2Fcms%2Fimages%2Fca%2F126%2F0422_638614877353695444.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 18:16 UTC | #29105</small>]]></content>
+  </entry>
   <entry>
     <title>Motional Launches Fully Driverless Robotaxi Service in Las Vegas on Uber</title>
     <link href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" rel="alternate" />
