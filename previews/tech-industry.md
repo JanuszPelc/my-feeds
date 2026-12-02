@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Motional Launches Fully Driverless Robotaxi Service in Las Vegas on Uber</h2>
+<a name="story-29101"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fmotional.gif%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Motional, an autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless commercial robotaxi service in Las Vegas through the Uber app. Riders requesting standard trips across the Las Vegas Strip, Downtown District, and Town Square can be matched with a driverless Hyundai Ioniq 5 at no additional cost, with the flexibility to accept the vehicle or opt for a human-driven ride instead.</p><p>The launch follows a strategic restructuring in 2024 where Motional overhauled its software stack to adopt an AI-first foundation model approach. In Las Vegas, Motional joins Amazon-owned Zoox as the second driverless fleet available via Uber, as local transportation authorities expand commercial permits for autonomous vehicle deployments.</p>
+<p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/">techcrunch.com</a> | <a href="https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas">motional.com</a></p>
+<br clear="all" />
+
+<h2>Jio Platforms and Accenture Form $480 Million Joint Venture for Enterprise AI</h2>
+<a name="story-29099"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpressinsider.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fjio-accenture-joint-venture-handshake.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Jio Platforms, a subsidiary of Indian conglomerate Reliance Industries, is partnering with Accenture to establish a $480 million joint venture focused on developing autonomous artificial intelligence products for enterprise operations in the U.S. and Europe. Each company will commit $240 million to the new enterprise, which is expected to begin operations by mid-to-late 2027 and will integrate its software directly into customers' existing systems.</p><p>The venture's products will be tested and proven within Reliance's own telecom, retail, and energy businesses before being rolled out to external customers. Former Accenture executive Senthil Ramani will lead the company, which plans to initially target operations like network management, supply chains, and customer service while keeping human oversight in the loop.</p>
+<p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/">techcrunch.com</a> | <a href="https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide">newsroom.accenture.com</a></p>
+<br clear="all" />
+
 <h2>Waymo Robotaxi Malfunctions Strain Municipal Resources in San Francisco, Austin, and Phoenix</h2>
 <a name="story-29084"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd9s1543upwp3n.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F12%2F12292025-Waymo-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Newly obtained documents reveal that malfunctioning Waymo robotaxis frequently strain city resources across San Francisco, Austin, and Phoenix. Police officers and firefighters are routinely forced to intervene, managing stalled or erratically behaving autonomous vehicles during critical incidents and routine traffic operations.</p><p>The friction highlights growing tensions between municipal authorities and autonomous vehicle operators as commercial fleets expand. Local officials have repeatedly raised concerns over emergency response delays, communication hurdles with company support lines, and the operational burden placed on city personnel when vehicles block streets during emergencies.</p>
@@ -84,17 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28979"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.itforbusiness.fr%2Fwp-content%2Fuploads%2F2026%2F03%2FGTC-2026-NVIDIA-1024x408.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>At its GTC conference in Washington, D.C., Nvidia announced a series of artificial intelligence and infrastructure initiatives, including data center computers built for orbital operations. The company also detailed a partnership with Foxconn to manufacture AI systems in Houston, alongside new enterprise AI safety software.</p><p>The announcements highlight Nvidia's expanding push into both domestic manufacturing and specialized hardware applications. The event underscores the company's efforts to scale U.S. production capacity and deploy advanced computing solutions across diverse environments ranging from terrestrial data centers to outer space.</p>
 <p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo">bloomberg.com</a> | <a href="https://nvidianews.nvidia.com/online-press-kit/gtc-dc-2026-news">nvidianews.nvidia.com</a></p>
-<br clear="all" />
-
-<h2>Singapore Attracts Over Forty Artificial Intelligence Firms for Regional Expansion in 2026</h2>
-<a name="story-28968"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.nw18.com%2Fmedia-assets%2Fwbx6pq%2F05-2026%2F20-2026%2Fswf3B97by4-2005-OPENAIVODjpg-azv4A1EukZ.jpg%3Fim%3DFitAndFill%2Cwidth%3D1200%2Cheight%3D675&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Singapore attracted more than forty artificial intelligence companies that opened or announced new offices throughout 2026. Approximately half of these firms originated in the United States, while around twenty percent came from Europe.</p><p>For the majority of the American companies, the city-state served as the location for their first office established in Asia. This wave of expansion highlights the growing importance of the region as a technology hub for major international developers.</p>
-<p>Dec 1 · <a href="https://www.bloomberg.com/news/features/2026-11-30/singapore-ai-firms-anthropic-mistral-asia-expansion">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>South Korea November Exports Double to Record $121.6 Billion on Chip Demand</h2>
-<p>South Korea's exports more than doubled year-over-year in November to a record $121.6 billion, driven largely by surging global demand for artificial intelligence semiconductors. Semiconductors accounted for 51.8 percent of the total export volume, fueled by major manufacturers including Samsung and SK Hynix.</p><p>Cumulative exports for the first eleven months of the year reached $1.05 trillion, with full-year projections approaching $1.17 trillion. The unprecedented trade performance elevates the country alongside major global export economies such as the United States, China, and Germany.</p>
-<p>Dec 1 · <a href="https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8">ft.com</a></p>
 <br clear="all" />
 
 ---
