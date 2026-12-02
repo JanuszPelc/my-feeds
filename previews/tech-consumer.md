@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>YouTube Releases 2026 Video Recap Feature With Six-Year Scrapbook Timeline</h2>
+<a name="story-28994"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2025%2F12%2FYouTube-Recap-how-to.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>YouTube has rolled out its 2026 video Recap globally, offering users an annual review of their viewing habits alongside a new visual scrapbook timeline. The feature lets viewers look back at how their preferences have evolved since 2020, featuring up to 13 personalized cards covering top music artists, songs, podcasts, movie genres, and Shorts topics.</p><p>Marking the second year of YouTube's video Recap experience, the update also introduces scratch-off trivia questions and top fan badges for creators' most dedicated followers. Similar to Spotify Wrapped and Apple Music Replay's all-time tracking features, the platform's expanded overview provides deeper insights into long-term media consumption trends.</p>
+<p>Dec 1 · <a href="https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features">theverge.com</a> | <a href="https://blog.youtube/news-and-events/youtube-recap-2026/">blog.youtube</a></p>
+<br clear="all" />
+
 <h2>Tacit Unveils Silent Speech Headphones Using Radio Waves and AI</h2>
 <a name="story-28987"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkalinzy.com%2Fcdn%2Fshop%2Ffiles%2FSoundSilence_Wireless_Over_Ear_Noise_Cancelling_Headphones-kalizy_1_800x.jpg%3Fv%3D1766062024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Startup Tacit has introduced a platform for silent speech featuring test headphones that use radar technology to track tongue, lip, and jaw movements. The system employs artificial intelligence to convert silently mouthed words into text, aiming to enable discreet communication and voice-free interaction.</p><p>The company has raised $93.5 million in total funding from backers including Khosla Ventures, General Catalyst, and Amazon's Alexa Fund. Tacit has opened reservations for its Founder Edition headphones, with shipping expected in fall 2027.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28778"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fsome-renders-from-the-heretic-project-ive-got-in-the-works-v0-zc1qhjn5vfea1.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D97774b7f8074848f2a8890f1755692858ccaeb9b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Philipp Emanuel Weidmann has announced the conclusion of his work on the Heretic software project and archived the repository. He stated that the measure is intended to preserve the project in its current state and prevent issue and pull request spam.</p><p>Weidmann did not name a successor for the project, leaving its future entirely to the community to organize on platforms like Discord or Matrix. In his farewell statement, he also reflected on the broader implications of artificial intelligence, warning that controlling AI models will become a critical issue for personal autonomy and free thought.</p>
 <p>Nov 28 · <a href="https://github.com/p-e-w/heretic/issues/601">github.com</a> | <a href="https://news.ycombinator.com/item?id=50676672">hacker news</a></p>
-<br clear="all" />
-
-<h2>UK Buy Nothing Day Campaign Promotes 24-Hour Consumer Detox</h2>
-<a name="story-28751"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.buynothingday.co.uk%2Fimages%2Fbuy-nothing-day-shop-less-live-more-cup6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Buy Nothing Day is an international 24-hour event that invites individuals to take a break from consumerism and examine the environmental and ethical impacts of shopping. Initiated by Adbusters in the early 1990s and established in the UK in 2000, the campaign challenges consumer culture by encouraging people to spend a day without purchasing anything.</p><p>The UK initiative highlights specific issues associated with modern consumption, including single-use packaging waste, fast fashion's contribution to landfills, and the exploitation of labor in developing nations. Organizers emphasize that reducing consumption is more effective than recycling alone, urging participants to adopt sustainable habits and question the practices of major corporations.</p>
-<p>Nov 27 · <a href="https://www.buynothingday.co.uk/">buynothingday.co.uk</a> | <a href="https://news.ycombinator.com/item?id=50663261">hacker news</a></p>
 <br clear="all" />
 
 ---
