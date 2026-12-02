@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-01T23:52:00+00:00</updated>
+  <updated>2026-12-02T01:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Healthcare VP Kimberly Powell on Leave Following Reports of Relationship With CEO Jensen Huang</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjE2MTQ1MSwiZXhwIjoxNzk2NzY2MjUxLCJhcnRpY2xlSWQiOiJUUERPU0pUOTZPU1AwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9._X2NOUsjMV1bIsArgvdPRjKc6YST0IpPiBQfe64y9Ao" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjE2MTQ1MSwiZXhwIjoxNzk2NzY2MjUxLCJhcnRpY2xlSWQiOiJUUERPU0pUOTZPU1AwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9._X2NOUsjMV1bIsArgvdPRjKc6YST0IpPiBQfe64y9Ao::v241</id>
+    <published>2026-12-02T01:27:00+00:00</published>
+    <updated>2026-12-02T01:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.marktechpost.com%2Fwp-content%2Fuploads%2F2022%2F04%2FInterview-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjE2MTQ1MSwiZXhwIjoxNzk2NzY2MjUxLCJhcnRpY2xlSWQiOiJUUERPU0pUOTZPU1AwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9._X2NOUsjMV1bIsArgvdPRjKc6YST0IpPiBQfe64y9Ao">bloomberg.com</a></small></p><hr/><p>Nvidia Corp. Healthcare Vice President Kimberly Powell is on leave and has been absent from the office and internal communication channels following reports of a relationship with Chief Executive Officer Jensen Huang. Powell reported directly to Huang and led the company's healthcare division.</p><p>The situation emerged as internal and external attention focused on the reported relationship, though neither executive has publicly commented. The absence marks a significant development for a key operational leader within the chipmaker's healthcare technology initiatives.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.marktechpost.com%2Fwp-content%2Fuploads%2F2022%2F04%2FInterview-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 07:48 UTC | #29050</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon Web Services to Deploy Two Million Additional Nvidia GPUs</title>
     <link href="https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/" rel="alternate" />

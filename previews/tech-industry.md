@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Healthcare VP Kimberly Powell on Leave Following Reports of Relationship With CEO Jensen Huang</h2>
+<a name="story-29050"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.marktechpost.com%2Fwp-content%2Fuploads%2F2022%2F04%2FInterview-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia Corp. Healthcare Vice President Kimberly Powell is on leave and has been absent from the office and internal communication channels following reports of a relationship with Chief Executive Officer Jensen Huang. Powell reported directly to Huang and led the company's healthcare division.</p><p>The situation emerged as internal and external attention focused on the reported relationship, though neither executive has publicly commented. The absence marks a significant development for a key operational leader within the chipmaker's healthcare technology initiatives.</p>
+<p>Dec 2 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjE2MTQ1MSwiZXhwIjoxNzk2NzY2MjUxLCJhcnRpY2xlSWQiOiJUUERPU0pUOTZPU1AwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9._X2NOUsjMV1bIsArgvdPRjKc6YST0IpPiBQfe64y9Ao">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Web Services to Deploy Two Million Additional Nvidia GPUs</h2>
 <a name="story-29032"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQnVT-bZQcWA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon Web Services plans to deploy two million additional Nvidia GPUs across its platform over the next two years to meet strong customer demand for compute capacity. CEO Matt Garman announced the expansion during a keynote address, noting that the cloud provider currently operates a massive GPU fleet and is installing new AI chips and servers at a rapid pace.</p><p>The expansion aligns with the integration of advanced Nvidia architectures and leverages AWS infrastructure features like Nitro and Elastic Fabric Adapter to maintain network performance. Garman emphasized that customers heavily prefer running high-performance workloads within their existing cloud environments alongside their broader data operations.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28963"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatawrapper.dwcdn.net%2FLCGtE%2Ffull.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has extended the deadline for investors to participate in its latest funding round after scaling back its initial goals. The company reduced its fundraising target from $30 billion to $20 billion and lowered its valuation target from over $1.4 trillion to $1.25 trillion.</p><p>The adjustments reflect challenges in closing the massive capital raise amid shifting market conditions and investor sentiment. Despite lowering the financial thresholds, the company has faced difficulties finalizing the round, prompting the timeline extension for interested parties.</p>
 <p>Dec 1 · <a href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26">ft.com</a></p>
-<br clear="all" />
-
-<h2>SpaceX Plans to Use Bloom Energy Systems for Starbase Data Center in Texas</h2>
-<a name="story-28961"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.microgridknowledge.com%2Ffiles%2Fbase%2Febm%2Fmicrogridknowledge%2Fimage%2F2025%2F07%2F6882560afb6715fd37f3beed-bloom_energy_fuel_cells.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SpaceX plans to utilize Bloom Energy Corp.'s natural gas-powered fuel cells to deploy approximately 4.3 gigawatts of capacity for a $24 billion super-compute facility at its Starbase hub near Brownsville, Texas. A regulatory filing with the Texas Commission on Environmental Quality revealed the proposed infrastructure project to support the company's advanced computing operations.</p><p>Following the disclosure in the state filing, shares of Bloom Energy experienced significant market gains as investors reacted to the massive scale of the planned power capacity. The deployment highlights the growing energy demands of artificial intelligence and large-scale data centers seeking independent power generation solutions outside traditional electrical grids.</p>
-<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

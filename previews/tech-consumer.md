@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Warren Buffett Dies at Age 96</h2>
+<a name="story-29085"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.headtopics.com%2Fimages%2F2026%2F12%2F2%2Fusweekly%2Fwarren-buffett-dies-at-96-marking-end-of-an-era-fo-warren-buffett-dies-at-96-marking-end-of-an-era-fo-FDE8B939D18C16AAD84F55D4EBA09988.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Warren Buffett, the billionaire investor, philanthropist, and former chairman and CEO of Berkshire Hathaway, died Tuesday at the age of 96. His death was announced by Berkshire Hathaway, marking the end of an era for the legendary "Oracle of Omaha," who built a $1.2 trillion conglomerate and amassed a personal fortune of roughly $160 billion.</p><p>Over six decades leading Berkshire Hathaway, Buffett achieved a compounded annual return of nearly 20% by championing a disciplined value-investing and buy-and-hold strategy. Known for his homespun wisdom and annual shareholder meetings dubbed the "Woodstock of Capitalism," he pledged in 2006 to give away 99% of his wealth, accelerating his philanthropic donations in recent months to distribute his fortune entirely by 2034.</p>
+<p>Dec 2 · <a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">cnbc.com</a> | <a href="https://news.ycombinator.com/item?id=50722317">hacker news</a></p>
+<br clear="all" />
+
 <h2>Oscar-Winning Actor Michael Caine Dies at 93</h2>
 <a name="story-29076"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.usmagazine.com%2Fwp-content%2Fuploads%2F2026%2F12%2FGettyImages-2250205842-michael-caine-deaths.jpg%3Fw%3D900%26quality%3D86%26strip%3Dall&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sir Michael Caine, the iconic British actor whose career spanned over six decades and 160 films, died Tuesday in London at the age of 93. His family announced that he passed away peacefully at home surrounded by his wife, children, and grandchildren.</p><p>Caine achieved international renown through diverse roles in classic films such as Alfie, Zulu, The Italian Job, and Get Carter, later earning two Academy Awards for Best Supporting Actor in Hannah and Her Sisters and The Cider House Rules. Known for his distinct screen presence and prolific output, he worked extensively into his later years, including frequent collaborations with director Christopher Nolan before retiring following his final film, The Great Escaper, in 2023.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi4.ytimg.com%2Fvi%2FkZa2nZykmVY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>At the Game Developers Conference, composer Austin Wintory, Ubisoft music supervisor Simon Landry, and other industry figures examined the mechanics of pitching and demoing music for video games. The panel outlined how studios establish initial audio briefs, define technical parameters, and curate shortlists of potential composers.</p><p>Speakers detailed their workflows after receiving a brief, which include constructing specialized sonic palettes, sourcing period-accurate instruments, and producing mood suites that mimic a vertical slice of the game. They emphasized that the demo process functions as an extended trial for evaluating a composer's communication skills and collaborative partnership over long development cycles.</p>
 <p>Nov 30 · <a href="https://www.youtube.com/watch?v=kZa2nZykmVY">youtube.com</a> | <a href="https://schedule.gdconf.com/session/the-art-of-the-pitch-how-to-actually-land-a-job/915096">schedule.gdconf.com</a></p>
-<br clear="all" />
-
-<h2>Advent of Code 2026 Programming Puzzle Event Scheduled</h2>
-<a name="story-28920"><img src="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Advent of Code 2026 is an upcoming annual programming event consisting of a series of small algorithmic puzzles designed for a variety of skill levels. Participants can tackle daily challenges starting on December 1st.</p><p>The event is supported by corporate sponsors, including global proprietary trading firm Alber Blanc, and provides a platform for developers worldwide to test and improve their coding skills through practical problem-solving.</p>
-<p>Nov 30 · <a href="https://adventofcode.com/2026/">adventofcode.com</a> | <a href="https://lobste.rs/s/ckfcg1/advent_code_2026">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></p>
 <br clear="all" />
 
 ---
