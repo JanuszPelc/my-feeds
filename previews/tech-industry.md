@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Waymo Robotaxi Malfunctions Strain Municipal Resources in San Francisco, Austin, and Phoenix</h2>
+<a name="story-29084"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd9s1543upwp3n.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F12%2F12292025-Waymo-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Newly obtained documents reveal that malfunctioning Waymo robotaxis frequently strain city resources across San Francisco, Austin, and Phoenix. Police officers and firefighters are routinely forced to intervene, managing stalled or erratically behaving autonomous vehicles during critical incidents and routine traffic operations.</p><p>The friction highlights growing tensions between municipal authorities and autonomous vehicle operators as commercial fleets expand. Local officials have repeatedly raised concerns over emergency response delays, communication hurdles with company support lines, and the operational burden placed on city personnel when vehicles block streets during emergencies.</p>
+<p>Dec 2 · <a href="https://www.fastcompany.com/91632385/waymo-headaches-new-documents-glitches-san-francisco-austin-phoenix-onion-city-alphabet">fastcompany.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Foundation Holds $167 Billion in Assets to Become Largest U.S. Charity</h2>
 <a name="story-29069"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F10%2F30%2Ftechnology%2F2025-10-07-openai-funding-index%2F2025-10-07-openai-funding-index-videoSixteenByNine3000-v5.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent tax filing indicates that the OpenAI Foundation held rights to $26.8 billion in for-profit OpenAI shares and $140.2 billion in OpenAI equity at the end of 2025. This valuation elevates the nonprofit organization to the status of the largest charity in the United States.</p><p>The massive asset holding highlights the unprecedented intersection of commercial artificial intelligence development and philanthropic structures. The foundation's vast scale has also sparked discussions within the philanthropic sector regarding the governance and influence of mega-nonprofits tied to private tech companies.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>South Korea November Exports Double to Record $121.6 Billion on Chip Demand</h2>
 <p>South Korea's exports more than doubled year-over-year in November to a record $121.6 billion, driven largely by surging global demand for artificial intelligence semiconductors. Semiconductors accounted for 51.8 percent of the total export volume, fueled by major manufacturers including Samsung and SK Hynix.</p><p>Cumulative exports for the first eleven months of the year reached $1.05 trillion, with full-year projections approaching $1.17 trillion. The unprecedented trade performance elevates the country alongside major global export economies such as the United States, China, and Germany.</p>
 <p>Dec 1 · <a href="https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8">ft.com</a></p>
-<br clear="all" />
-
-<h2>Nscale Secures $3 Billion in Compute Leasing Deals with Chinese Clients Including ByteDance and Tencent</h2>
-<a name="story-28964"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.deepnewz.com%2Fimages%2Fbytedance-alibaba-tencent-order-over-16-billion-nvidia-h20-ai-chips-q1-2025-amid-93092ef0%2F36012b51ebb0c2f46151f94b917d1f779e9d59f125793d00e6553cdf4889530e.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>UK-based neocloud provider Nscale has established approximately $3 billion in compute leasing agreements with major Chinese customers, including ByteDance and Tencent. These arrangements provide Chinese firms with extensive access to advanced Nvidia hardware through international data center infrastructure.</p><p>Under the agreements, Tencent will access 6,000 Nvidia GB300 chips in Indonesia, building on previous disclosures revealing that ByteDance accounted for the vast majority of Nscale's 2025 revenue through rentals of Nvidia B200 chips in Norway. While these transactions are structured to comply with current laws, they highlight ongoing regulatory and reputational scrutiny surrounding how Chinese technology companies bypass domestic constraints to utilize restricted US artificial intelligence hardware.</p>
-<p>Dec 1 · <a href="https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f">ft.com</a></p>
 <br clear="all" />
 
 ---
