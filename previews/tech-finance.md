@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>MWM Secures $150 Million in Financing as Management Regains Majority Control</h2>
+<a name="story-29009"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2026%2F12%2FMWM-founder-and-CEO-Jean-Baptiste-Hironde-768x401.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Consumer mobile app publisher MWM has secured $150 million in new financing led by Agila Capital and a syndicate of banks. As part of the transaction, the company’s founder, leadership team, and employees have regained majority control.</p><p>Founded in 2012, MWM manages a portfolio of more than 70 consumer applications spanning music, creativity, and wellbeing, with cumulative downloads exceeding one billion. The new funding will support larger app acquisitions—targeting 10 deals by the end of the year—and expand MWM AI, a platform that provides application development and management tools to external developers.</p>
+<p>Dec 1 · <a href="https://siliconangle.com/2026/12/01/mobile-app-publisher-mwm-secures-150m-as-management-regains-majority-control/">siliconangle.com</a></p>
+<br clear="all" />
+
 <h2>Startup Petual Raises $25 Million in Series A Funding to Automate Sarbanes-Oxley Compliance</h2>
 <a name="story-29008"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQE0jsGtzvuPKQ%2Ffeedshare-shrink_800%2FB56ZzYInrqKsAc-%2F0%2F1773152665385%3Fe%3D2147483647%26v%3Dbeta%26t%3DSlTRBqFtlSV1EUzm6TcYfQpFWSlKul2GYzCCzSLa5aU&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Startup Petual has raised $25 million in a Series A funding round led by ICONIQ to develop AI software designed to automate routine Sarbanes-Oxley control testing. Founded by Snir Kodesh, the San Francisco-based company aims to reduce the heavy compliance burden on internal auditors, who typically spend the majority of their time on tedious regulatory tasks rather than risk investigation.</p><p>The financing brings Petual’s total funding to $45 million following a $20 million seed round in April. While public companies face thousands of hours of compliance work annually under the 2002 law, technology adoption remains low, with industry surveys showing few internal audit teams currently leveraging artificial intelligence despite mounting cost pressures.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28756"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69a5b661930cbe72f36816f9%2F69a5b661930cbe72f3681e74_Frame%2B1321318268%2B%281%29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Swedish fintech Trustly has completed a $60 million funding round backed by main shareholder Nordic Capital, Alfvén &amp; Didrikson, and funds managed by BlackRock. The capital injection follows preliminary equity commitments announced the previous month and brings the company's total historical funding to over $450 million.</p><p>The company plans to use the newly secured funds to accelerate the development of AI-powered products designed to enhance its open banking payment network across the US, Canada, and Europe. This financing follows recent operational restructuring that included workforce reductions after a revenue decline in the previous year.</p>
 <p>Nov 28 · <a href="https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/">tech.eu</a> | <a href="https://mfn.se/a/trustly/trustly-raises-usd-60-million-to-accelerate-its-ai-powered-growth-strategy">mfn.se</a></p>
-<br clear="all" />
-
-<h2>Verizon in Talks to Acquire Fidium Fiber for $6 Billion</h2>
-<a name="story-28735"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2FXOrjRcQy2UZJx6mt4D7G_g--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTk2MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2Feaf09523acd2d562e93af240060099a4&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Verizon is reportedly in discussions to acquire fiber-optic broadband operator Fidium for approximately $6 billion. The potential transaction involves the company owned by Searchlight Capital and Canada's BCI, supporting Verizon's broader strategy to expand its network reach across the United States.</p><p>Fidium operates as a fiber broadband provider with a significant presence in the New England region. If finalized, the acquisition would further bolster Verizon's footprint as the telecommunications company works toward its target of delivering network access to 50 million homes and businesses.</p>
-<p>Nov 27 · <a href="https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398">ft.com</a></p>
 <br clear="all" />
 
 ---
