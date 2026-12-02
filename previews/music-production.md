@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Pssst Instruments Releases Avant-Gardist Prepared Piano Plugin</h2>
+<a name="story-29097"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Favant-gardist-vst-gui-shade-1888x1348.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Pssst Instruments has released version 1.6 of Avant-Gardist, transitioning its tonally prepared cinematic piano from a Kontakt library into a native VST3, AU, and AAX plugin alongside a standalone application for Windows and macOS. The instrument no longer requires Kontakt to operate.</p><p>The update introduces a tight mode for fast playing, single-key tuning, round-robin modes, preset saving and loading, and a new "WOW" effect. Avant-Gardist is currently available for an introductory price of $89, with free updates for existing owners who retain access to the legacy Kontakt version.</p>
+<p>Dec 2 · <a href="https://www.kvraudio.com/news/pssst-instruments-ports-avant-gardist-tonally-prepared-cinematic-piano-to-vst3-au-aax-standalone-70328?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70328">kvraudio.com</a> | <a href="https://pssst-instruments.com/avantgardist/">pssst-instruments.com</a></p>
+<br clear="all" />
+
 <h2>MNTRA Quasar-106 Filter and Chorus Offered Free at Plugin Boutique</h2>
 <a name="story-29093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FkMUg4Ogig84%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MNTRA's Quasar-106, a Juno-inspired filter, chorus, and drive plugin normally priced at $49, is currently available free of charge with any paid purchase at Plugin Boutique. The plugin combines a Juno-106-style 24 dB filter with a 12 dB mode, dual chorus modes, saturation, and a vintage control for analog drift and noise.</p><p>The plugin operates as a 64-bit VST3 on Windows 10 or later, while the macOS version requires Apple Silicon and macOS 13 or later with VST3, AU, and AAX formats. Claiming the promotion requires selecting Quasar-106 in the cart during checkout, logging into a verified MNTRA account within the plugin, and entering a license key.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28903"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FCrow-Hill-Company-Launches-Marshal-Brass-Virtual-Instrument-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Crow Hill Company has released GUM, a virtual instrument plugin that reimagines the 1991 General MIDI standard's 128-instrument list. Designed as a tribute to MIDI, the plugin provides production-ready sounds organized into banks of eight, launching with an initial bank of acoustic and electric pianos, harpsichords, and clavinet.</p><p>GUM is available in free and Pro editions supporting AU, VST, VST3, and AAX formats on macOS and Windows. While both tiers include the same instrument set, the free version features fewer dynamic layers and omits advanced articulations like round robins, whereas the Pro version utilizes tiered introductory pricing that increases as new instrument banks are added.</p>
 <p>Nov 30 · <a href="https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/">bedroomproducersblog.com</a> | <a href="https://thecrowhillcompany.com/tools/gum-free/">thecrowhillcompany.com</a></p>
-<br clear="all" />
-
-<h2>Sweetwater Offers Discount on Alesis Strata Prime Expanded Electronic Drum Set for Cyber Monday</h2>
-<a name="story-28893"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FAlesis-cm-deal-mt%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sweetwater has reduced the price of the Alesis Strata Prime Expanded Electronic Drum Set by $999 for Cyber Monday, lowering it from $4,498 to $3,499. The retailer also discounted the standard six-piece Alesis Strata Prime Electronic Drum Set by $500, bringing it down to $2,999.</p><p>The Strata Prime Expanded kit is a Sweetwater exclusive featuring seven drum pads, six cymbals, shallow shells, a full-sized bass drum, and a 4-post steel rack system. It incorporates dual-zone mesh heads and three-zone 360-degree cymbals, alongside a Prime module touchscreen display with 440 pre-loaded sounds and 75 preset kits.</p>
-<p>Nov 30 · <a href="https://musictech.com/news/gear/cyber-monday-electronic-drumkit-deal/">musictech.com</a> | <a href="https://www.sweetwater.com/store/detail/StrataPExKit--alesis-strata-prime-expanded-electronic-drum-set">sweetwater.com</a></p>
 <br clear="all" />
 
 ---
