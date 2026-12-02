@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Apple Watch Introduces Live Rewind and Siri Recap Ambient Audio Features</h2>
+<a name="story-29107"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2F01-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Apple has introduced new watchOS beta features, Live Rewind and Siri Recap, for the Apple Watch Series 12 and Ultra 4 that continuously listen to, transcribe, and summarize surrounding audio. Designed to help users recall recent remarks or daily conversations, the tools process raw audio on-device inside secure enclaves before deleting it and generating AI summaries via Private Cloud Compute.</p><p>Testing reveals that the features can inadvertently capture nearby conversations that wearers are not participating in, raising significant privacy and social consent concerns. While Apple incorporates privacy protections such as on-device processing, automatic deletion, and exclusion of sensitive identifiers, the ambient nature of the recording means bystanders may be recorded without their knowledge or explicit consent.</p>
+<p>Dec 2 · <a href="https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/">404media.co</a> | <a href="https://support.apple.com/en-us/148354">support.apple.com</a> | <a href="https://news.ycombinator.com/item?id=50729390">hacker news</a></p>
+<br clear="all" />
+
 <h2>NESDev Compo 2026</h2>
 <a name="story-29123"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1nLzMzMTUwNDc5LmdpZg%3D%3D%2Foriginal%2FIq%252BeXT.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The NESDev Compo 2026 is an annual homebrew competition challenging developers to build new games and tools for the original Nintendo Entertainment System and Famicom hardware. Submissions are divided into a competitive Game category requiring Mapper 28 compatibility and up to 64KB of ROM with no PRG-RAM, and a non-competitive Tools and Toys category.</p><p>The event strictly prohibits generative AI tools for any art, code, or music, celebrating human-created content within 1980s technical constraints. Organizers intend to compile top entries into a physical multi-cart release, continuing a long-standing tradition of the NES homebrew community.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKzIt0VWEAAxCCw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Valve has canceled the February 2027 installment of Steam Next Fest, citing a significant surge in games shipping on the platform and the resulting strain on its manual review process. The company stated that the overwhelming volume of submissions, particularly around promotional events, has caused routine reviews to stretch from a few days to multiple weeks.</p><p>The cancellation coincides with an unprecedented influx of new releases on Steam, driven partly by a sharp rise in self-reported AI-generated content and development tools. Valve intends to use the pause to hire additional review staff and implement submission tools that allow developers to resolve potential issues independently.</p>
 <p>Nov 30 · <a href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/">arstechnica.com</a> | <a href="https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392">steamcommunity.com</a> | <a href="https://news.ycombinator.com/item?id=50708067">hacker news</a></p>
-<br clear="all" />
-
-<h2>Yager Development Files for Insolvency in Berlin</h2>
-<a name="story-28926"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt6cd41aacb7b48308%2F6b0dbf422ccec96996e49534%2Fduneawakening.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Berlin-based video game developer Yager Development has filed a preliminary notice of insolvency with the Charlottenburg court. Founded in 1999 and majority-owned by Tencent since 2021, the studio has struggled financially following the 2012 release of Spec Ops: The Line.</p><p>Over the past decade, Yager experienced multiple high-profile project disruptions, including being removed from Dead Island 2 development and losing its co-development role on Sega's cancelled online shooter Hyenas. More recently, the studio contributed to Dune: Awakening and assisted Sharkmob with the unreleased extraction shooter Exoborne.</p>
-<p>Nov 30 · <a href="https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century">gamedeveloper.com</a></p>
 <br clear="all" />
 
 ---
