@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-02T09:09:00+00:00</updated>
+  <updated>2026-12-02T09:10:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia General Counsel Tim Teter Led Lobbying Push for China Chip Sales</title>
+    <link href="https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/" rel="alternate" />
+    <id>https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/::v241</id>
+    <published>2026-12-02T09:10:00+00:00</published>
+    <updated>2026-12-02T09:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets2.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2026%2F12%2F01%2F08ed623e-2c9a-4e5b-b2e0-9d6accdb02ab%2Fthumbnail%2F620x413g1%2F4847be5a687e3d2755ce00bdd8fa5f12%2Fgettyimages-2249150801.jpg%23&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/">cbsnews.com</a></small></p><hr/><p>Nvidia executive vice president and general counsel Tim Teter directed a nearly $10.5 million lobbying effort through the Semiconductor Industry Association to preserve chip sales to China, according to sources familiar with the matter. Teter aggressively pushed federal lawmakers and commerce officials to oppose stricter export controls, overriding national security concerns raised within the industry group and government agencies.</p><p>The lobbying campaign coincided with a massive expansion of Nvidia's government affairs footprint, growing from four lobbyists in 2022 to 34 in 2025 alongside increased spending. Teter's aggressive outreach to Commerce Department leaders and lawmakers is the focus of a closed-door congressional hearing probing potential export control breaches.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets2.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2026%2F12%2F01%2F08ed623e-2c9a-4e5b-b2e0-9d6accdb02ab%2Fthumbnail%2F620x413g1%2F4847be5a687e3d2755ce00bdd8fa5f12%2Fgettyimages-2249150801.jpg%23&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 16:05 UTC | #29081</small>]]></content>
+  </entry>
   <entry>
     <title>Tencent, Alibaba, and ByteDance Shift Nvidia Budgets to Local Suppliers Amid US Export Curbs</title>
     <link href="https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/" rel="alternate" />
