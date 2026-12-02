@@ -8,6 +8,23 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Godlike Loops Releases Loft Piano Free Upright Piano Plugin</h2>
+<a name="story-29130"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplugin-nation.com%2Fwp-content%2Fuploads%2FUpright_Piano_Audiolatry_vst.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Godlike Loops has released Loft Piano, a free upright piano virtual instrument plugin available in AU and VST3 formats for macOS and Windows. The software combines a traditional upright piano sound with looped samples, offering tone-shaping controls such as Age, Wobble, and Dust alongside an Echo effect.</p><p>The plugin also features a Repeat panel equipped with an X/Y pad to blend between echo, ripple, arpeggiated, and scatter effects. It comes with 25 built-in presets designed for various applications ranging from conventional acoustic piano parts to rhythmic lo-fi textures and abstract film scoring.</p>
+<p>Dec 2 · <a href="https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/">bedroomproducersblog.com</a> | <a href="https://godlikeloops.com/product/godlike-loft-piano-free-upright-piano-plugin/?cn-reloaded=1#lp-play-panel">godlikeloops.com</a></p>
+<br clear="all" />
+
+<h2>OD Examer Free Plugin and Hardware Analyzer Available</h2>
+<a name="story-29131"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F4RlLtvhaOi0%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OD Examer is a free standalone analysis application developed by Ohlhorst Digital for Windows, macOS, and Linux that allows users to visually inspect and compare audio plugins and outboard gear. The software operates offline without requiring a DAW session, hosting VST2, VST3, and Audio Units plugins in dedicated windows to measure frequency response, harmonic distortion, aliasing, and dynamics.</p><p>The application includes Live, Harmonic, Dynamics, and Scope views, alongside features for analyzing hardware connected via an audio interface and exporting measurement graphs as PNG images. A personal license key is required to use the software, which can be obtained by subscribing to the Ohlhorst Digital newsletter and redeeming the code through Tokyo Dawn Records.</p>
+<p>Dec 2 · <a href="https://bedroomproducersblog.com/2026/12/02/od-examer/">bedroomproducersblog.com</a> | <a href="https://www.tokyodawn.net/od-examer/">tokyodawn.net</a></p>
+<br clear="all" />
+
+<h2>2B Played Music Offers SlimVerb 2 Reverb Plugin for Free</h2>
+<p>2B Played Music is offering its SlimVerb 2 stereo reverb plugin for free using the promotional code SLIM2FREE at checkout, reducing the regular price from €59.99 to zero. The updated plugin introduces new Bloom and Motion controls alongside a choice between Original and Enhanced reverb engines.</p><p>SlimVerb 2 includes 30 factory presets and features improved delay interpolation for smoother modulation and late tails in the Enhanced mode. The plugin is compatible with 64-bit Windows and macOS systems, supporting VST3, AAX, and AU formats with online or offline activation for up to three devices per license.</p>
+<p>Dec 2 · <a href="https://bedroomproducersblog.com/2026/12/02/slimverb-2-free/">bedroomproducersblog.com</a> | <a href="https://2bplayed.com/product/slimverb-2/">2bplayed.com</a></p>
+<br clear="all" />
+
 <h2>Scaler Music Releases Scaler Liquify Dynamic Musical Processor</h2>
 <a name="story-29119"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscaler-liquify-drums-musical-saturate.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Scaler Music has released Scaler Liquify, a dynamic musical processor designed to combine analog-inspired hardware emulation with the company's patented harmonic technology. Developed under the direction of founder Davide Carbone, the plugin incorporates five distinct processing stages: Harmony, Color, Air, Width, and Space.</p><p>The Harmony stage utilizes key- and scale-aware processing to enhance in-key frequencies, while the remaining stages provide harmonic saturation, high-frequency enhancement, multiband stereo widening, and plate-inspired ambience. Available in VST3, AU, and AAX formats for Windows and macOS, the software is offered at an introductory price of $69 before rising to $99.</p>
@@ -78,24 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28915"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fdaft-punk%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An hour-long Daft Punk DJ mix recorded in February 1997 has been recovered and restored from a damaged digital audio tape. Originally sent to Leeds DJ Ralph Lawson as a guest mix for his Kiss 105 FM show following the duo's 1997 club performance at The Pleasure Rooms, the tape was rediscovered in a storage box in 2024 and successfully restored by Bristol-based tape preservation specialists Greatbear.</p><p>The recording captures the French electronic duo's early club style before they shifted toward headline festival sets. Featuring tracks such as Romanthony's Everybody Dancing, the raw mix has been published to SoundCloud, retaining its original manual transitions and tape crackle alongside minor volume adjustments for modern listening standards.</p>
 <p>Nov 30 · <a href="https://musictech.com/news/music/a-lost-1997-daft-punk-mix-has-been-recovered-from-a-mouldy-dat-tape/">musictech.com</a> | <a href="https://soundcloud.com/ralphlawson/daft-punk-feb-97-dj-mix">soundcloud.com</a></p>
-<br clear="all" />
-
-<h2>Rast Sound Updates World Vocals and Elements Pro</h2>
-<a name="story-28912"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fworld-vocals-5---kvr-thumbnail---16x9-v1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Rast Sound has released version 5.1.1 of World Vocals and version 1.1 of Elements Pro, introducing new performance features and workflow enhancements to both software instruments. Both updates bring Velocity Tone for more expressive playing, newly added room and hall reverb options, and expanded BPM sync and length lock controls.</p><p>In addition to the acoustic updates, the instruments feature redesigned user interfaces and revamped preset managers to streamline browsing. The updates also include stability improvements, and existing project settings remain compatible with the new versions.</p>
-<p>Nov 30 · <a href="https://www.kvraudio.com/news/rast-sound-updates-world-vocals-and-elements-pro-with-velocity-tone-and-new-reverbs-70290?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70290">kvraudio.com</a> | <a href="https://rastsound.com/downloads/world-vocals-bundle/">rastsound.com</a></p>
-<br clear="all" />
-
-<h2>Excite Audio Bloom Palette Object Lite Offered Free via Plugin Boutique Beat Challenge</h2>
-<a name="story-28918"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbanners.pluginboutique.com%2F61el7fg2iq8lspmimmwonazf3hzf&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Excite Audio's Bloom Palette Object Lite, a sample-based virtual instrument built around everyday household objects, percussion, and acoustic sounds, is available at no cost through a promotional campaign tied to Plugin Boutique's latest beat challenge. Musicians and producers can acquire the plugin by registering with an artist name and email address on the promotion page.</p><p>The giveaway coincides with a music production competition where entrants are tasked with creating an original track using the plugin alongside a self-recorded sound. Submissions are judged by a joint panel representing Plugin Boutique and Excite Audio, competing for a prize pool exceeding $3,500 based on creative sound choices, musical originality, and arrangement progression.</p>
-<p>Nov 30 · <a href="https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/">bedroomproducersblog.com</a> | <a href="https://marketing.pluginboutique.com/p/6D39-RYT/novbeatchallenge">marketing.pluginboutique.com</a></p>
-<br clear="all" />
-
-<h2>Telepathic Instruments Releases Orchid V Plugin</h2>
-<a name="story-28905"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmagneticmag.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_4819-1536x1152.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Telepathic Instruments has released Orchid V, a software plugin version of its hardware chord generator. Available for $149, the VST3 and AU plugin runs on macOS and Windows, enabling users to generate complex chords and basslines using the company's OrChords technology without external hardware.</p><p>The plugin includes over 70 presets designed by Tame Impala’s Kevin Parker using the redesigned Pistil 2.0 soft synth, which is bundled free with the software. Orchid V features multiple performance modes, key-locking capabilities, and voicing controls, expanding access to the songwriting tool previously restricted to the physical device.</p>
-<p>Nov 30 · <a href="https://musictech.com/news/gear/telepathic-instruments-orchid-v/">musictech.com</a> | <a href="https://telepathicinstruments.com/">telepathicinstruments.com</a></p>
 <br clear="all" />
 
 ---
