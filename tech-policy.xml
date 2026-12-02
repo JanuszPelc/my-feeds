@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-02T00:04:00+00:00</updated>
+  <updated>2026-12-02T01:00:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Bunnings to Implement Facial Recognition Technology Across Australian Stores</title>
+    <link href="https://theconversation.com/bunnings-will-soon-start-scanning-customers-faces-around-australia-why-is-this-allowed-298002" rel="alternate" />
+    <id>https://theconversation.com/bunnings-will-soon-start-scanning-customers-faces-around-australia-why-is-this-allowed-298002::v241</id>
+    <published>2026-12-02T01:00:00+00:00</published>
+    <updated>2026-12-02T01:00:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwp.thenewdaily.com.au%2Fwp-content%2Fuploads%2F2022%2F06%2F1656484946-Facial-recognition-kmart-bunnings.jpg%3Fresize%3D1200%2C630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/bunnings-will-soon-start-scanning-customers-faces-around-australia-why-is-this-allowed-298002">theconversation.com</a></small></p><hr/><p>Bunnings plans to reintroduce facial recognition technology across its Australian stores starting in early 2027, beginning in South Australia and Victoria. The hardware retailer states the technology is necessary to reduce repeat high-value theft and protect staff from a rising number of violent and threatening incidents.</p><p>The planned rollout follows an Administrative Review Tribunal decision that overturned an earlier finding by Australia’s Privacy Commissioner, which had ruled that Bunnings' previous trials breached privacy laws by collecting biometric data without explicit consent. While the tribunal ruled the collection falls under a legal exception for safety threats, the move continues to raise privacy concerns as Australia considers broader privacy law reforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwp.thenewdaily.com.au%2Fwp-content%2Fuploads%2F2022%2F06%2F1656484946-Facial-recognition-kmart-bunnings.jpg%3Fresize%3D1200%2C630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 06:01 UTC | #29064</small>]]></content>
+  </entry>
   <entry>
     <title>Donald Trump Urges Congress to Allow Nvidia CEO Jensen Huang to Return to Business</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-01/trump-urges-congress-to-allow-huang-to-get-back-to-business" rel="alternate" />
