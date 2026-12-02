@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Hare Programming Language 0.26.3 Released</h2>
+<a name="story-29095"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F68423216%2F97669562-5742bf80-1abf-11eb-8dd2-c5b3688f7135.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Drew DeVault has released Hare 0.26.3, introducing a variety of bug fixes, standard library enhancements, and new language features for the systems programming language. The release maintains compatibility with version 1.3 of QBE while setting the stage for future updates.</p><p>Key additions include concise if..let expressions, flexible module configuration through hare.ini files, compile-time @defined checks, and a new crypto::x509 module for certificate parsing and validation. The release also implements several breaking changes, such as splitting low-level runtime components into rt::, sys::, and arch:: namespaces, alongside a preview of an upcoming mutability overhaul.</p>
+<p>Dec 2 · <a href="https://harelang.org/blog/2026-12-01-hare-0.26.3-released/">harelang.org</a> | <a href="https://lobste.rs/s/ilslmt/hare_0_26_3_released">lobsters</a></p>
+<br clear="all" />
+
 <h2>Taylor Otwell Releases First Beta of Laravel Rust</h2>
 <a name="story-29083"><img src="https://wsrv.nl/?url=https%3A%2F%2Fitsumarfarooq.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fres.cloudinary.com%2Fdpwobw4um%2Fimage%2Fupload%2Fv1796190291%2Fblogs%2FLaravel_Rust_blog_thumbnail_design_86f89d4b.jpg%26w%3D750%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Laravel creator Taylor Otwell has released the first beta of Laravel Rust, bringing the full-stack philosophy, conventions, and feature set of the PHP framework into idiomatic Rust. Built on Axum and Tokio for an asynchronous, high-performance core, the framework includes built-in routing, database models, typed validation, authentication, queues, durable workflows, mail, and real-time WebSockets via an included Reverb server.</p><p>Designed for the AI era with built-in agent skills and strict compile-time checks, internal benchmarks show Laravel Rust running significantly faster than Laravel PHP while consuming fewer resources. The framework is near feature parity with Laravel PHP upon release, with deployment support available through Laravel Cloud alongside standard binary distribution.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28891"><img src="https://wsrv.nl/?url=https%3A%2F%2Funsung.aresluna.org%2F_media%2Fthis-message-has-been-on-the-screen-for-almost-two-hours-now%2F7.1088w.avif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Designer and writer Marcin Wichary explores the historical evolution of computer power buttons, tracing their shift from physical electrical switches to software-controlled signals. This transition introduced power-by-wire mechanics and standardized hardware failsafes, such as holding the button to force a shutdown when operating systems become unresponsive.</p><p>The essay highlights a modern phenomenon where Windows displays a prompt asking users to release the power button while it attempts to finish background tasks. Wichary notes that this complex behavior can sometimes lead to failure modes where systems freeze indefinitely on the shutdown screen, reflecting the growing intricacy of a once-simple interaction.</p>
 <p>Nov 30 · <a href="https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/">unsung.aresluna.org</a> | <a href="https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50680841">hacker news</a></p>
-<br clear="all" />
-
-<h2>Gram Editor 3.6.1 Released with Smooth Cursor Movement and Bug Fixes</h2>
-<a name="story-28859"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgram-editor.com%2Fscreenshot-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Gram 3.6.1 has been released, focusing primarily on resolving build issues from the previous version while introducing an opt-in smooth cursor animation feature. The update also brings new format supports, user interface cleanups, and a migration of the project documentation to mdbook for improved searchability and readability.</p><p>Alongside the software update, developer @krig announced the enablement of Ko-fi donations to support ongoing maintenance and development, alongside code downloads hosted on Codeberg. The release follows recent additions including native SuperHTML support, terminal file-opening shortcuts, and various platform-specific clipboard and startup optimizations.</p>
-<p>Nov 30 · <a href="https://gram-editor.com/posts/release-3.6.1/">gram-editor.com</a> | <a href="https://lobste.rs/s/6eokxr/gram_3_6_1_released">lobsters</a></p>
 <br clear="all" />
 
 ---

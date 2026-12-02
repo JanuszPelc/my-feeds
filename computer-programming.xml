@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-02T01:25:00+00:00</updated>
+  <updated>2026-12-02T03:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Hare Programming Language 0.26.3 Released</title>
+    <link href="https://harelang.org/blog/2026-12-01-hare-0.26.3-released/" rel="alternate" />
+    <id>https://harelang.org/blog/2026-12-01-hare-0.26.3-released/::v241</id>
+    <published>2026-12-02T03:06:00+00:00</published>
+    <updated>2026-12-02T03:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F68423216%2F97669562-5742bf80-1abf-11eb-8dd2-c5b3688f7135.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://harelang.org/blog/2026-12-01-hare-0.26.3-released/">harelang.org</a> | <a href="https://lobste.rs/s/ilslmt/hare_0_26_3_released">lobsters</a></small></p><hr/><p>Drew DeVault has released Hare 0.26.3, introducing a variety of bug fixes, standard library enhancements, and new language features for the systems programming language. The release maintains compatibility with version 1.3 of QBE while setting the stage for future updates.</p><p>Key additions include concise if..let expressions, flexible module configuration through hare.ini files, compile-time @defined checks, and a new crypto::x509 module for certificate parsing and validation. The release also implements several breaking changes, such as splitting low-level runtime components into rt::, sys::, and arch:: namespaces, alongside a preview of an upcoming mutability overhaul.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F68423216%2F97669562-5742bf80-1abf-11eb-8dd2-c5b3688f7135.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 12:09 UTC | #29095</small>]]></content>
+  </entry>
   <entry>
     <title>Taylor Otwell Releases First Beta of Laravel Rust</title>
     <link href="https://laravel.com/blog/introducing-laravel-for-rust" rel="alternate" />
