@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>MongoDB Reports Third-Quarter Fiscal 2027 Financial Results and Raises Guidance</h2>
+<a name="story-29057"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmfam.com.au%2Fwp-content%2Fuploads%2F2026%2F05%2Fmdb_chart2_atlas.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MongoDB reported third-quarter fiscal 2027 revenue of $781.7 million, a 24% year-over-year increase that exceeded analyst expectations of $762 million. The database provider also raised its full-year fiscal 2027 guidance and posted $61 million in net income, improving from a net loss during the same period last year.</p><p>Despite the earnings beat and increased guidance, the revenue growth rate slowed from 30% in the second quarter. The deceleration contributed to a more than 9% decline in MongoDB's stock price during after-hours trading.</p>
+<p>Dec 2 · <a href="https://www.barrons.com/articles/mongodb-earnings-stock-price-f0514c21">barrons.com</a> | <a href="https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-third-quarter-fiscal-2027-financial">investors.mongodb.com</a></p>
+<br clear="all" />
+
 <h2>Marvell Reports Q3 Revenue of $3.16 Billion and Issues Fourth-Quarter Outlook</h2>
 <a name="story-29051"><img src="https://wsrv.nl/?url=https%3A%2F%2F247wallst.com%2Fog%2Fcard%2F01m8ss1pn82m1rfr39r7bnsxjy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Marvell Technology Inc. reported third-quarter revenue of $3.16 billion, marking a 52% increase year-over-year that aligned with market estimates. The chipmaker also provided a sales forecast for the current quarter that surpassed the average analyst estimate while falling short of the highest expectations on Wall Street.</p><p>The financial results underscore the ongoing demand for data infrastructure solutions even as investors watch closely for signs of deceleration. Marvell's performance highlights the company's position within the semiconductor sector amid fluctuating market sentiment surrounding high-growth technology expectations.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28885"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.hd-tecnologia.com%2Fimagenes%2Farticulos%2F2026%2F04%2FEx-ingenieros-de-Apple-y-Qualcomm-crean-Nuvacore-1-800x450.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>CPU startup Nuvacore has raised over $200 million in a Series A funding round led by Coatue, valuing the eight-month-old company at more than $2.2 billion. Founded by former Apple and Qualcomm engineers Gerard Williams, John Bruno, and Ram Srinivasan—who previously built and sold Nuvia—the company aims to design energy-efficient central processing units tailored for AI workloads.</p><p>While the artificial intelligence boom has largely favored graphics processing units, Nuvacore anticipates that the increasing use of AI agents will drive a significant resurgence in demand for general-purpose processors. The startup is currently in the early stages of chip design and intends to compete directly with established industry incumbents like Intel and Arm, with the latter participating in the funding round as a strategic investor.</p>
 <p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/">techcrunch.com</a> | <a href="https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era">nuvacore.ai</a></p>
-<br clear="all" />
-
-<h2>UAE Fintech Ziina Raises $52 Million in Silicon Valley VC-Led Round</h2>
-<a name="story-28854"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmena.entrepreneur.com%2Fwp-content%2Fuploads%2Fsites%2F11%2F2026%2F07%2FLead-image-25.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>UAE-based fintech Ziina has raised $52 million in a funding round led by Silicon Valley-based Altos Ventures and New York-based Spice Expeditions, pushing its valuation past $500 million. The investment runs counter to a broader decline in international venture capital backing for Gulf startups amid ongoing regional conflicts.</p><p>Co-founder and CEO Faisal Toukan stated that the company will use the capital to launch new banking products and expand into underbanked regional markets including Iraq, Jordan, and Syria. Ziina reported that its annualized payment volumes climbed from $1.5 billion in August to $2 billion in November as the company eyes a future unicorn valuation and potential initial public offering.</p>
-<p>Nov 30 · <a href="https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round">semafor.com</a></p>
 <br clear="all" />
 
 ---
