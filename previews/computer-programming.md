@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Trifecta Tech Adds 128-Bit Atomic Support to Cranelift AArch64 Backend</h2>
+<a name="story-29155"><img src="https://wsrv.nl/?url=https%3A%2F%2Fiies.in%2Fwp-content%2Fuploads%2F2024%2F07%2Faarch64.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Trifecta Tech developer Aelin Reidel details the implementation of 128-bit atomic operations in Cranelift's AArch64 backend. Because the ARMv8.0 baseline lacks single instructions for these operations, the implementation utilizes exclusive load-store loops to ensure the sequentially consistent memory ordering required by WebAssembly and Rust.</p><p>This addition enables the rustc_codegen_cranelift compiler backend to build the Rust standard library without external patches. The post covers the integration steps, including ISLE lowering rules, register allocator configurations, and machine instruction definitions for handling 128-bit values.</p>
+<p>Dec 2 · <a href="https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/">trifectatech.org</a> | <a href="https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift">lobsters</a></p>
+<br clear="all" />
+
 <h2>Sonar CEO Tariq Shaukat Discusses Limitations of AI-Driven Software Development</h2>
 <p>In an interview at the AI Dev conference, Sonar CEO Tariq Shaukat argued that while AI has made writing code abundant, verifying its correctness across large, complex codebases remains a significant challenge. He noted that automated code verification tools often lack consistency, producing varying results across repeated runs even on the same code.</p><p>Shaukat explained that fully automated software factories are only viable for low-stakes tasks, while mission-critical systems require rigorous human oversight and well-engineered verification harnesses. Rather than replacing developers entirely, AI shifts human responsibilities toward defining requirements, establishing verification protocols, and ensuring code compatibility.</p>
 <p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/">techcrunch.com</a> | <a href="https://www.sonarsource.com/company/press-releases/sonar-at-ai-engineer-new-york/">sonarsource.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28944"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.gamebanana.com%2Fimg%2Fss%2Fmods%2F5017cb0fb2b96.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>This article examines the underlying physics and math of surfing in Counter-Strike and other Quake-descended game engines, explaining how velocity vectors, air acceleration, and ramp angles allow players to build and maintain high speeds. It details how surfaces steeper than roughly 45 degrees remove ground friction to simulate perpetual falling, while engine speed limits interact with player trajectory.</p><p>Additionally, the piece explores the history of strafe jumping and details a custom autonomous surfing bot created by the author. Using a beam-search algorithm and thousands of simulated puppet-ticks, the bot successfully navigates complex map geometry and achieves near-record run times.</p>
 <p>Nov 30 · <a href="https://healeycodes.com/the-math-behind-counter-strike-surfing">healeycodes.com</a> | <a href="https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50665337">hacker news</a></p>
-<br clear="all" />
-
-<h2>QuixiAI Releases nvdriver Open-Source Rust Kernel Driver for NVIDIA GPUs</h2>
-<a name="story-28938"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffostips.com%2Fwp-content%2Fuploads%2F2021%2F07%2Fadditional-drivers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>QuixiAI/nvdriver (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver built as a drop-in replacement for NVIDIA's proprietary GPU drivers. It maintains compatibility with unmodified NVIDIA userspace libraries, CUDA, PyTorch, and stock companion modules while lifting artificial product-tier software locks and chipset restrictions.</p><p>The driver supports GPU architectures ranging from Maxwell to modern Blackwell and Rubin, enabling features like Resizable BAR1 by default, GPUDirect RDMA, unprivileged profiling, and a memory clock increase for Tesla V100 cards. Tested on multi-GPU hardware configurations, it also provides native Linux `hwmon` telemetry and runtime clock tuning without requiring module reloads.</p>
-<p>Nov 30 · <a href="https://github.com/QuixiAI/nvdriver">github.com</a> | <a href="https://news.ycombinator.com/item?id=50698903">hacker news</a></p>
 <br clear="all" />
 
 ---

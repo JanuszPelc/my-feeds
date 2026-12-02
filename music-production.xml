@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-02T16:35:00+00:00</updated>
+  <updated>2026-12-02T17:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Spotify Launches Wrapped 2026 With Audio Twins and Time Machine</title>
+    <link href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/::v241</id>
+    <published>2026-12-02T17:15:00+00:00</published>
+    <updated>2026-12-02T17:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudio-twin.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/">techcrunch.com</a> | <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience">newsroom.spotify.com</a></small></p><hr/><p>Spotify has released its annual Wrapped 2026 experience, introducing new features designed to connect listeners and visualize their long-term streaming habits. Additions include "Audio Twins" that anonymously match users with someone sharing similar musical tastes, customizable artist trading cards, and a "Time Machine" feature that traces how listening habits have evolved over years of usage.</p><p>Additional updates include "Sound Status" habit categorizations, mood-based "Listening Place" associations, and an audiobook-specific summary titled "Your Year as a Book." The release also expands collaborative tools like Wrapped Party, which now operates asynchronously over a 24-hour window, while bringing back classic metrics such as Listening Age.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudio-twin.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 23:13 UTC | #29104</small>]]></content>
+  </entry>
   <entry>
     <title>Godlike Loops Releases Loft Piano Free Upright Piano Plugin</title>
     <link href="https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/" rel="alternate" />

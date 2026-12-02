@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Spotify Launches Wrapped 2026 With Audio Twins and Time Machine</h2>
+<a name="story-29104"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudio-twin.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Spotify has released its annual Wrapped 2026 experience, introducing new features designed to connect listeners and visualize their long-term streaming habits. Additions include "Audio Twins" that anonymously match users with someone sharing similar musical tastes, customizable artist trading cards, and a "Time Machine" feature that traces how listening habits have evolved over years of usage.</p><p>Additional updates include "Sound Status" habit categorizations, mood-based "Listening Place" associations, and an audiobook-specific summary titled "Your Year as a Book." The release also expands collaborative tools like Wrapped Party, which now operates asynchronously over a 24-hour window, while bringing back classic metrics such as Listening Age.</p>
+<p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/">techcrunch.com</a> | <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience">newsroom.spotify.com</a></p>
+<br clear="all" />
+
 <h2>Godlike Loops Releases Loft Piano Free Upright Piano Plugin</h2>
 <a name="story-29130"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplugin-nation.com%2Fwp-content%2Fuploads%2FUpright_Piano_Audiolatry_vst.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Godlike Loops has released Loft Piano, a free upright piano virtual instrument plugin available in AU and VST3 formats for macOS and Windows. The software combines a traditional upright piano sound with looped samples, offering tone-shaping controls such as Age, Wobble, and Dust alongside an Echo effect.</p><p>The plugin also features a Repeat panel equipped with an X/Y pad to blend between echo, ripple, arpeggiated, and scatter effects. It comes with 25 built-in presets designed for various applications ranging from conventional acoustic piano parts to rhythmic lo-fi textures and abstract film scoring.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28914"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frvps_main.1796046294.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Warsaw Wave has released version 1.1 of its Revolt Patchable Synth, adding new oscillator wave shaping options, two modulators, two effects, and a redesigned preset browser. The update introduces pulse-width modulation, mirror, sync, and quantize modes, alongside an eight-stage multi-segment envelope generator and an XY pad modulator for movement and texture.</p><p>Additional enhancements include the Cloud shimmer reverb and Grain delay effects, plus 61 new factory presets that bring the total library to 461 sounds. The update also incorporates two fresh visual themes, VOLT and VINTAGE. Version 1.1 is available as a free update for existing users, while the full software instrument runs on Windows, macOS, and Linux as a standalone application and in VST3, AU, and LV2 formats.</p>
 <p>Nov 30 · <a href="https://www.kvraudio.com/news/warsaw-wave-updates-revolt-patchable-synth-to-v1-1-70283?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70283">kvraudio.com</a> | <a href="https://warsaw-wave.com/">warsaw-wave.com</a></p>
-<br clear="all" />
-
-<h2>Lost 1997 Daft Punk Mix Recovered From Mouldy DAT Tape</h2>
-<a name="story-28915"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fdaft-punk%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An hour-long Daft Punk DJ mix recorded in February 1997 has been recovered and restored from a damaged digital audio tape. Originally sent to Leeds DJ Ralph Lawson as a guest mix for his Kiss 105 FM show following the duo's 1997 club performance at The Pleasure Rooms, the tape was rediscovered in a storage box in 2024 and successfully restored by Bristol-based tape preservation specialists Greatbear.</p><p>The recording captures the French electronic duo's early club style before they shifted toward headline festival sets. Featuring tracks such as Romanthony's Everybody Dancing, the raw mix has been published to SoundCloud, retaining its original manual transitions and tape crackle alongside minor volume adjustments for modern listening standards.</p>
-<p>Nov 30 · <a href="https://musictech.com/news/music/a-lost-1997-daft-punk-mix-has-been-recovered-from-a-mouldy-dat-tape/">musictech.com</a> | <a href="https://soundcloud.com/ralphlawson/daft-punk-feb-97-dj-mix">soundcloud.com</a></p>
 <br clear="all" />
 
 ---
