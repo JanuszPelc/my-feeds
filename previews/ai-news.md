@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>AWS Launches Greenlight Automated Reasoning Service in Preview</h2>
+<a name="story-29044"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%2F78dfb6aee9fd4aa4be447bb5ccea13e3%2Fb8642cd6bcf541c7a00648d8f17befec%3Fwidth%3D3840%26quality%3D90%26format%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon Web Services has launched Greenlight, a preview service that converts plain-language business rules into deterministic mathematical logic to govern artificial intelligence agents. The system utilizes an enforcement engine operating outside the agent's reasoning loop to verify every planned action and block any operations that violate established policies.</p><p>Designed to give enterprises greater confidence in deploying autonomous agents for critical workflows, Greenlight relies on automated reasoning rather than probabilistic guardrails. The service aims to address security and compliance concerns by providing mathematical certainty that AI-driven operations adhere to defined organizational constraints.</p>
+<p>Dec 2 · <a href="https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem">fastcompany.com</a> | <a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents">aboutamazon.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Faces Criticism Over Chaotic Rollout of Lattice Cryptography Findings</h2>
 <a name="story-29030"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhelp.apiyi.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fclaude-mythos-capybara-anthropic-most-powerful-ai-model-api-guide-zh-hant-image-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic's handling of its recent cryptographic findings involving the Claude Mythos Preview model triggered widespread panic and confusion among academics and industry professionals. The company shared a draft with researchers via Slack channels without adequate follow-up communication or a physical presence at planned academic discussions, publishing the final findings two weeks later.</p><p>The announcement detailed an improved key-recovery attack on HAWK, a lattice-based signature candidate, alongside speedups for AES-128 attacks. While the findings eventually prompted the HAWK team to withdraw from NIST's additional signature process, the communication breakdown highlighted ongoing tensions regarding how AI labs disclose high-risk security vulnerabilities.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28930"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgagadget.com%2Fmedia%2Fpost_big2%2Fgrok-build-open-source-tai-01.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX has unified its AI coding products under the Grok Build brand following its acquisition of Cursor. Cursor has been rebranded as the Grok Build desktop app, while the Grok Build TUI serves as the companion terminal product integrated with Cursor's agent harness and third-party models.</p><p>The update features a completely rewritten Agents Window designed for parallel agent management, along with new multiplayer project capabilities, hosted app deployments, and an Agents SDK. Additionally, users are instructed to switch from tagging @Cursor to @Build across collaborative platforms starting December 7.</p>
 <p>Dec 1 · <a href="https://grok.com/news/cursor-is-now-grok-build">grok.com</a></p>
-<br clear="all" />
-
-<h2>George Hotz States AI Models Have Surpassed His Programming Abilities</h2>
-<a name="story-28924"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgeohot.github.io%2Fblog%2Fassets%2Fimages%2Fbase_model_log_perplexity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer George Hotz wrote that recent artificial intelligence models, including Astra 6.2, Gemini Neon, and Fable 5.2, have outperformed his own abilities in specific programming tasks such as writing micro-code, optimizing GPU kernels, and server development. He noted that Astra 6.2 successfully passed a university assignment's hidden tests with significantly shorter code than rival systems.</p><p>Reflecting on these developments, Hotz expressed increased concern regarding AI safety, rapid self-improvement, and potential cyber disruptions, while favoring open-source development over centralized control. He expects to run a local model clearly superior to his own capabilities within a couple of years.</p>
-<p>Nov 30 · <a href="https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html">geohot.github.io</a> | <a href="https://www.reddit.com/r/singularity/comments/1y9d2is/ai_is_now_smarter_than_me_the_singularity_is/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50699176">hacker news</a></p>
 <br clear="all" />
 
 ---
