@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>NESDev Compo 2026</h2>
+<a name="story-29123"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1nLzMzMTUwNDc5LmdpZg%3D%3D%2Foriginal%2FIq%252BeXT.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The NESDev Compo 2026 is an annual homebrew competition challenging developers to build new games and tools for the original Nintendo Entertainment System and Famicom hardware. Submissions are divided into a competitive Game category requiring Mapper 28 compatibility and up to 64KB of ROM with no PRG-RAM, and a non-competitive Tools and Toys category.</p><p>The event strictly prohibits generative AI tools for any art, code, or music, celebrating human-created content within 1980s technical constraints. Organizers intend to compile top entries into a physical multi-cart release, continuing a long-standing tradition of the NES homebrew community.</p>
+<p>Dec 2 · <a href="https://itch.io/jam/nesdev-compo-2026">itch.io</a> | <a href="https://lobste.rs/s/lxrinx/nesdev_compo_26">lobsters</a></p>
+<br clear="all" />
+
 <h2>Warren Buffett Dies at Age 96</h2>
 <a name="story-29085"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.headtopics.com%2Fimages%2F2026%2F12%2F2%2Fusweekly%2Fwarren-buffett-dies-at-96-marking-end-of-an-era-fo-warren-buffett-dies-at-96-marking-end-of-an-era-fo-FDE8B939D18C16AAD84F55D4EBA09988.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Warren Buffett, the billionaire investor, philanthropist, and former chairman and CEO of Berkshire Hathaway, died Tuesday at the age of 96. His death was announced by Berkshire Hathaway, marking the end of an era for the legendary "Oracle of Omaha," who built a $1.2 trillion conglomerate and amassed a personal fortune of roughly $160 billion.</p><p>Over six decades leading Berkshire Hathaway, Buffett achieved a compounded annual return of nearly 20% by championing a disciplined value-investing and buy-and-hold strategy. Known for his homespun wisdom and annual shareholder meetings dubbed the "Woodstock of Capitalism," he pledged in 2006 to give away 99% of his wealth, accelerating his philanthropic donations in recent months to distribute his fortune entirely by 2034.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28926"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt6cd41aacb7b48308%2F6b0dbf422ccec96996e49534%2Fduneawakening.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Berlin-based video game developer Yager Development has filed a preliminary notice of insolvency with the Charlottenburg court. Founded in 1999 and majority-owned by Tencent since 2021, the studio has struggled financially following the 2012 release of Spec Ops: The Line.</p><p>Over the past decade, Yager experienced multiple high-profile project disruptions, including being removed from Dead Island 2 development and losing its co-development role on Sega's cancelled online shooter Hyenas. More recently, the studio contributed to Dune: Awakening and assisted Sharkmob with the unreleased extraction shooter Exoborne.</p>
 <p>Nov 30 · <a href="https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century">gamedeveloper.com</a></p>
-<br clear="all" />
-
-<h2>The Art of the Pitch: Game Audio Professionals Discuss Scoring and Demos at GDC</h2>
-<a name="story-28911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi4.ytimg.com%2Fvi%2FkZa2nZykmVY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>At the Game Developers Conference, composer Austin Wintory, Ubisoft music supervisor Simon Landry, and other industry figures examined the mechanics of pitching and demoing music for video games. The panel outlined how studios establish initial audio briefs, define technical parameters, and curate shortlists of potential composers.</p><p>Speakers detailed their workflows after receiving a brief, which include constructing specialized sonic palettes, sourcing period-accurate instruments, and producing mood suites that mimic a vertical slice of the game. They emphasized that the demo process functions as an extended trial for evaluating a composer's communication skills and collaborative partnership over long development cycles.</p>
-<p>Nov 30 · <a href="https://www.youtube.com/watch?v=kZa2nZykmVY">youtube.com</a> | <a href="https://schedule.gdconf.com/session/the-art-of-the-pitch-how-to-actually-land-a-job/915096">schedule.gdconf.com</a></p>
 <br clear="all" />
 
 ---
