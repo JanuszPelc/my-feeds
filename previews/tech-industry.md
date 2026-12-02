@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Expects 2026 Cash Burn to Reach $45 Billion</h2>
+<a name="story-29027"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsherwoodnews.imgix.net%2FFCF-OpenAI-netflix-tesla-uber.png%3Fauto%3Dcompress%2Cformat%26cs%3Dsrgb%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI is on track to burn $45 billion in cash this year, representing an increase of roughly 80% over previous projections due to accelerated spending in the second half of the year. The artificial intelligence company also anticipates a cash burn of $40 billion in 2027.</p><p>Simultaneously, OpenAI forecasts its 2026 revenue to reach $35 billion, exceeding earlier estimates by 16%. These financial figures highlight the massive and escalating capital requirements needed to sustain the company's ongoing infrastructure and development scale.</p>
+<p>Dec 1 · <a href="https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Waymo Adopts AMD Processors for Autonomous Driving System</h2>
 <a name="story-29013"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpliki.telepolis.pl%2Ffile%2F242108%2Foriginal.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Robotaxi operator Waymo LLC has signed a multiyear agreement to utilize Advanced Micro Devices Inc.'s x86 embedded processors to power its onboard autonomous driving systems and process incoming sensor data. The partnership extends the companies' existing relationship by integrating AMD hardware more deeply into Waymo's vehicle computing infrastructure.</p><p>The announcement contributed to a more than 7% increase in AMD's shares following the news. Waymo continues to scale its autonomous fleet operations globally, relying on high-performance compute hardware to handle the complex data processing required for real-time robotaxi navigation.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28954"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fcore-scientific-secures-1-125b-delayed-draw-bridge-credit-agreement-to-develop-ai-data-centers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Core Scientific Inc. has closed a $1.1 billion delayed-draw bridge credit agreement to fund its artificial intelligence infrastructure and data center development costs. The facility includes an initial $925 million draw, with borrowings carrying an interest rate based on SOFR plus 350 basis points.</p><p>The financing comes as elevated yields on artificial intelligence-related debt narrow long-term financing options for companies expanding high-performance computing facilities. Morgan Stanley Senior Funding acts as the administrative agent for the credit agreement.</p>
 <p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001839341/000183934126000033/novemberfinancingfacilit.htm">sec.gov</a></p>
-<br clear="all" />
-
-<h2>AI Email Agents Change How Workplace Messages Are Read and Written</h2>
-<a name="story-28948"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E10AQFYOFxRWfp1sg%2Fimage-shrink_800%2Fimage-shrink_800%2F0%2F1687846141486%3Fe%3D2147483647%26v%3Dbeta%26t%3DmDDN_Gkoxy7ENvjzm92OnIRuJrohePVuJUXAdUS7wtQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The increasing use of autonomous AI agents to sort, summarize, and draft emails in workplace inboxes is altering how professional messages are written and perceived. Because these software tools prioritize explicit details like absolute dates and clear deliverables, traditional communication styles involving polite indirectness, hedging, and shared contextual history risk being overlooked.</p><p>This technological shift places a heavier adaptation burden on workers whose cultural or professional communication norms rely on indirectness, such as speakers of Aboriginal English or non-native English speakers. Consequently, writing explicitly for AI agents rather than human colleagues threatens to erode relational language and disadvantage workers who do not conform to standardized machine-readable formats.</p>
-<p>Dec 1 · <a href="https://theconversation.com/your-email-may-be-read-by-an-ai-agent-instead-of-a-human-should-you-write-for-the-machine-297829">theconversation.com</a></p>
 <br clear="all" />
 
 ---

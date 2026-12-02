@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-01T21:38:00+00:00</updated>
+  <updated>2026-12-01T23:48:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>OpenAI Expects 2026 Cash Burn to Reach $45 Billion</title>
+    <link href="https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts" rel="alternate" />
+    <id>https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts::v241</id>
+    <published>2026-12-01T23:48:00+00:00</published>
+    <updated>2026-12-01T23:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsherwoodnews.imgix.net%2FFCF-OpenAI-netflix-tesla-uber.png%3Fauto%3Dcompress%2Cformat%26cs%3Dsrgb%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts">theinformation.com</a></small></p><hr/><p>OpenAI is on track to burn $45 billion in cash this year, representing an increase of roughly 80% over previous projections due to accelerated spending in the second half of the year. The artificial intelligence company also anticipates a cash burn of $40 billion in 2027.</p><p>Simultaneously, OpenAI forecasts its 2026 revenue to reach $35 billion, exceeding earlier estimates by 16%. These financial figures highlight the massive and escalating capital requirements needed to sustain the company's ongoing infrastructure and development scale.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsherwoodnews.imgix.net%2FFCF-OpenAI-netflix-tesla-uber.png%3Fauto%3Dcompress%2Cformat%26cs%3Dsrgb%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 05:03 UTC | #29027</small>]]></content>
+  </entry>
   <entry>
     <title>Waymo Adopts AMD Processors for Autonomous Driving System</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system" rel="alternate" />
