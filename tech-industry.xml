@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-01T16:52:00+00:00</updated>
+  <updated>2026-12-01T20:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Hut 8 Signs $7.2 Billion Data Center Lease and Launches In-House AI Build-Out</title>
+    <link href="https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243" rel="alternate" />
+    <id>https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243::v241</id>
+    <published>2026-12-01T20:20:00+00:00</published>
+    <updated>2026-12-01T20:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.news.bitcoin.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fhu88888.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243">theblock.co</a> | <a href="https://www.prnewswire.com/news-releases/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out-302953517.html">prnewswire.com</a></small></p><hr/><p>Hut 8 signed an 18-year, $7.2 billion lease agreement with an unnamed frontier AI model developer to launch its first in-house data center build-out. The project will utilize approximately 200 megawatts of energized utility capacity and is scheduled for completion in the second quarter of 2027.</p><p>The agreement is projected to generate an average of $400 million in annual net operating income, with two 10-year renewal options that could extend the total contract value to $21.3 billion. The transaction increases Hut 8's total contracted AI lease value to $35.4 billion as the former bitcoin miner expands its footprint in AI infrastructure hosting.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.news.bitcoin.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fhu88888.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 01:54 UTC | #29004</small>]]></content>
+  </entry>
   <entry>
     <title>Recent Tech Advertisements Reflect Disconnect Between Silicon Valley and Consumers</title>
     <link href="https://www.404media.co/the-golden-era-of-bad-tech-ads/" rel="alternate" />

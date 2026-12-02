@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Hugging Face Report Shows Surge in Open-Source Robotics Data</h2>
+<a name="story-29041"><img src="https://wsrv.nl/?url=https%3A%2F%2Fiottechnews.com%2Fwp-content%2Fuploads%2F2025%2F07%2Fhugging-face-reachy-mini-open-source-ai-robots-artificial-intelligence-robotics-open-source-development.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hugging Face's Fall 2026 State of Open Source report reveals that robotics data has become the second most popular form of dataset on the platform, trailing only text generation. The surge is driven by individuals recording telemetry from their own robots and uploading it online for training physical AI models.</p><p>This growth represents a major shift from previous years, expanding the resources available for robotics projects seeking autonomy. The influx of crowd-sourced telemetry and data enables more independent developers to train and experiment with physical AI systems.</p>
+<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/">techcrunch.com</a> | <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">huggingface.co</a></p>
+<br clear="all" />
+
 <h2>Astral Releases ty 1.0 Python Type Checker and Language Server</h2>
 <a name="story-29066"><img src="https://wsrv.nl/?url=https%3A%2F%2Fastral.sh%2F_next%2Fimage%3Furl%3D%2Fstatic%2FPNG%2FTyDiagnostic2Dark.png%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Astral has released version 1.0 of ty, a Rust-based Python type checker and language server designed as a high-performance alternative to tools like mypy and Pyright. The tool has been deployed widely at OpenAI, where it achieved median speedups and substantial reductions in memory usage compared to previous internal setups.</p><p>Built around fine-grained incrementality, gradual typing, and set-theoretic typing, ty offers advanced type inference, built-in support for major libraries like Pydantic, and an integrated diagnostic system with automatic fix features. Astral plans to use the tool's core type engine to expand into type-aware linting, dead-code elimination, and other developer utilities.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28907"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjoindeleteme.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fturningoffyourgeminiactivity-768x605.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google is rolling out a standalone security setting that allows users to decouple their search history from generative AI training data collection. Previously, users were forced into an all-or-nothing choice where opting out of AI training required disabling search history across Google services entirely.</p><p>The policy shift follows mounting pressure from nonprofit advocacy groups and legal scrutiny regarding user consent and forced data collection practices. The new control will become globally available to users over the coming months.</p>
 <p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">blog.google</a></p>
-<br clear="all" />
-
-<h2>Belfort Labs Releases Bel-0 Fully Homomorphic Encrypted AI Chatbot Research Preview</h2>
-<a name="story-28869"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b05f7489c1c2c0e9c925d88%2Fmaster%2Fw_2560%252Cc_limit%2FSecurity_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Belfort Labs, a KU Leuven spin-off, has launched a research preview of Bel-0, described as the first large language model utilizing fully homomorphic encryption. The prototype enables users to submit prompts that remain encrypted during computation on cloud servers, preventing the host from reading incoming queries or generated responses.</p><p>In its current state, the Bel-0 prototype faces severe performance constraints, operating about 70 times slower and costing over 600 times more to run than conventional unencrypted LLMs, while currently relying on a shared server-side key for its public demonstration. Despite these heavy computational costs and temporary limitations, cryptographers consider the release a significant technical stepping stone toward practical privacy-preserving artificial intelligence.</p>
-<p>Nov 30 · <a href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/">wired.com</a> | <a href="https://bel.belfortlabs.com/about">bel.belfortlabs.com</a></p>
 <br clear="all" />
 
 ---
