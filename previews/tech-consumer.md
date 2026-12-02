@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Anthropic Launches Claude App for Apple Watch</h2>
+<a name="story-29056"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.zdnet.fr%2Fwp-content%2Fuploads%2Fzdnet%2F2026%2F01%2Fhow-claude-code-helped-me-build-an-apple-watch-app-and-saved-me-months-of-work4-750x410.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has released a dedicated Claude app for the Apple Watch, enabling users to interact with the AI assistant using voice commands. Available across all subscription tiers, the application allows users to customize voice settings, model selection, and audio speed directly from their wrist.</p><p>The watch interface displays real-time status indicators showing whether the assistant is listening, thinking, or responding. Operating on watchOS 26 or later alongside a paired iPhone, the application also integrates with device features like the calendar, reminders, and location services under user-managed permissions.</p>
+<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/">techcrunch.com</a> | <a href="https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch">support.claude.com</a></p>
+<br clear="all" />
+
 <h2>Mercedes-Benz and Meta Partner to Integrate AI Glasses with Vehicles</h2>
 <a name="story-29017"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.motortradenews.com%2Fwp-content%2Fuploads%2F2026%2F12%2F26c0310_019-1200x800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mercedes-Benz has announced a strategic collaboration with Meta to integrate Meta AI smart glasses with vehicle infotainment systems. The partnership will initially focus on streamlining audio routing between the glasses and cars equipped with the automaker's MB.OS operating system.</p><p>Drivers will be able to manage where specific audio feeds are directed, allowing private phone calls or navigation instructions to be handled by the glasses while media continues playing through the vehicle's cabin speakers. This capability is designed to accommodate the shared-space environment of a car, enabling more personalized and flexible audio management during transit.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28815"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774802%2Foriginal%2Ffile-20261128-62-ftu0o4.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Police agencies across North America have incorporated Grand Theft Auto VI imagery and iconography into social media posts, recruitment campaigns, and public safety warnings following the game's release. These campaigns have ranged from cartoonish depictions of militarized policing to warnings instructing gamers not to replicate criminal behavior in real life.</p><p>This trend highlights a notable paradox, given that the Grand Theft Auto franchise has spent decades satirizing police corruption, systemic racism, and the justice system. Critics point out that real-world law enforcement advocacy for harsher sentencing and restrictive bail conditions often contradicts the socioeconomic critiques embedded in the games while exacerbating issues within the penal system.</p>
 <p>Nov 29 · <a href="https://theconversation.com/police-are-borrowing-gta-vis-imagery-but-the-game-has-spent-decades-satirizing-them-297614">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>UK Government Considers Extending BBC Licence Fee to Streaming Subscribers</h2>
-<a name="story-28801"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1200x675%2Fp0bvs4dq.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The UK government is reportedly exploring plans under the Labour administration to require subscribers of paid streaming services such as Netflix to pay the annual BBC licence fee. The proposed policy is intended to modernize public broadcaster funding and address declining revenue from traditional television households.</p><p>While media reports have detailed the potential inclusion of streaming platforms, officials have framed the concept as part of ongoing funding considerations rather than a confirmed mandate. The proposal has drawn scrutiny regarding its implementation and the fairness of charging households that do not consume traditional BBC broadcasts.</p>
-<p>Nov 29 · <a href="https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68">thetimes.com</a></p>
 <br clear="all" />
 
 ---
