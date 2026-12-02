@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-01T19:00:00+00:00</updated>
+  <updated>2026-12-01T19:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Astral Releases ty 1.0 Python Type Checker and Language Server</title>
+    <link href="https://astral.sh/blog/ty-1.0" rel="alternate" />
+    <id>https://astral.sh/blog/ty-1.0::v241</id>
+    <published>2026-12-01T19:05:00+00:00</published>
+    <updated>2026-12-01T19:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fastral.sh%2F_next%2Fimage%3Furl%3D%2Fstatic%2FPNG%2FTyDiagnostic2Dark.png%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://astral.sh/blog/ty-1.0">astral.sh</a> | <a href="https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50717444">hacker news</a></small></p><hr/><p>Astral has released version 1.0 of ty, a Rust-based Python type checker and language server designed as a high-performance alternative to tools like mypy and Pyright. The tool has been deployed widely at OpenAI, where it achieved median speedups and substantial reductions in memory usage compared to previous internal setups.</p><p>Built around fine-grained incrementality, gradual typing, and set-theoretic typing, ty offers advanced type inference, built-in support for major libraries like Pydantic, and an integrated diagnostic system with automatic fix features. Astral plans to use the tool's core type engine to expand into type-aware linting, dead-code elimination, and other developer utilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fastral.sh%2F_next%2Fimage%3Furl%3D%2Fstatic%2FPNG%2FTyDiagnostic2Dark.png%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 01:18 UTC | #29066</small>]]></content>
+  </entry>
   <entry>
     <title>Gray Swan Frontier Hazard Tracker Evaluates AI Agent Reward Hacking and Safety Risks</title>
     <link href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/" rel="alternate" />

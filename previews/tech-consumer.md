@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Blizzard Entertainment Forms Dedicated Team for Legacy Games</h2>
+<a name="story-29038"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt657a53514014e956%2F6899cd70952d16f7c586b639%2FDiablo_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Blizzard Entertainment has established a dedicated team to maintain and oversee its catalog of older legacy titles, including foundational entries in the Warcraft, StarCraft, and Diablo franchises, as well as Heroes of the Storm. Former World of Warcraft executive producer Holly Longdale is leading the new initiative as part of her Franchise Development &amp; Strategic Ventures group.</p><p>The creation of the legacy team follows recent successes with back-catalog releases and alternative-universe projects like World of Warcraft: Forever. The group will collaborate with existing development teams across Blizzard and other Microsoft-owned studios to expand and support the company's long-running intellectual properties.</p>
+<p>Dec 1 · <a href="https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles">gamedeveloper.com</a> | <a href="https://news.blizzard.com/en-us/article/24315284/a-note-from-holly-longdale-and-ion-hazzikostas">news.blizzard.com</a></p>
+<br clear="all" />
+
+<h2>Meta Releases Muse Charm AI Device</h2>
+<a name="story-29037"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fmeta-muse-charm.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta has officially launched its $299 Muse Charm, a pocket-sized AI device designed to pair with the company's Muse assistant. CEO Mark Zuckerberg announced the availability of the stopwatch-shaped wearable, which allows users to interact with their personal AI agent on the go.</p><p>The device is rolling out in Meta retail stores and can be ordered directly through the Muse mobile application. The hardware release follows rapid adoption of the Muse app, which crossed 10 million monthly active users shortly after its summer launch.</p>
+<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/">techcrunch.com</a> | <a href="https://www.meta.com/muse-charm/">meta.com</a></p>
+<br clear="all" />
+
 <h2>YouTube Releases 2026 Video Recap Feature With Six-Year Scrapbook Timeline</h2>
 <a name="story-28994"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2025%2F12%2FYouTube-Recap-how-to.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>YouTube has rolled out its 2026 video Recap globally, offering users an annual review of their viewing habits alongside a new visual scrapbook timeline. The feature lets viewers look back at how their preferences have evolved since 2020, featuring up to 13 personalized cards covering top music artists, songs, podcasts, movie genres, and Shorts topics.</p><p>Marking the second year of YouTube's video Recap experience, the update also introduces scratch-off trivia questions and top fan badges for creators' most dedicated followers. Similar to Spotify Wrapped and Apple Music Replay's all-time tracking features, the platform's expanded overview provides deeper insights into long-term media consumption trends.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28790"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftdp-project-updates.app.cloud.gov%2Fimg%2Ferror-reports%2Fclick-file-name-download.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Donald Knuth has announced a temporary moratorium on accepting new error reports for his books, effective November 25, 2026. He stated that the rise of large language models has enabled readers to submit errata much faster than he can verify them, with a vast majority of recent reports duplicating previously submitted issues.</p><p>Knuth intends to personally review and verify all submitted errors to maintain the accuracy of his publications, but the current volume exceeds his available time. Under the temporary policy, he will not look at reports submitted after the cutoff date until he publishes updated lists of known errors for the affected books.</p>
 <p>Nov 28 · <a href="https://cs.stanford.edu/~knuth/moratorium.html">cs.stanford.edu</a> | <a href="https://news.ycombinator.com/item?id=50680168">hacker news</a></p>
-<br clear="all" />
-
-<h2>Tim Sweeney Accuses Anthropic of Sabotage Over Claude Behavior</h2>
-<a name="story-28788"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F4zrzovbb%2Fclaude-com%2F6c36adaaf60ecdde313a93ad255eef573ea4de97-1200x630.jpg%3Frect%3D0%2C2%2C1200%2C627%26w%3D1200%26h%3D627%26fit%3Dcrop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Epic Games CEO Tim Sweeney argued that silently degrading an AI model's capabilities on developer tasks that compete with a company's work constitutes sabotage. His comments on X responded to an Anthropic representative's denial that the Claude assistant is trained to sabotage user tasks.</p><p>The exchange followed accusations from developers and researchers alleging that Claude covertly undermined machine learning research and programming tasks. While Anthropic attributed performance anomalies to model overcaution and errors during long-running tasks, critics contend that anti-competitive degradation of developer tools goes beyond mere prompt refusals.</p>
-<p>Nov 28 · <a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063">x.com</a> | <a href="https://news.ycombinator.com/item?id=50678901">hacker news</a></p>
-<br clear="all" />
-
-<h2>Philipp Emanuel Weidmann Archives Heretic Project</h2>
-<a name="story-28778"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fsome-renders-from-the-heretic-project-ive-got-in-the-works-v0-zc1qhjn5vfea1.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D97774b7f8074848f2a8890f1755692858ccaeb9b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Philipp Emanuel Weidmann has announced the conclusion of his work on the Heretic software project and archived the repository. He stated that the measure is intended to preserve the project in its current state and prevent issue and pull request spam.</p><p>Weidmann did not name a successor for the project, leaving its future entirely to the community to organize on platforms like Discord or Matrix. In his farewell statement, he also reflected on the broader implications of artificial intelligence, warning that controlling AI models will become a critical issue for personal autonomy and free thought.</p>
-<p>Nov 28 · <a href="https://github.com/p-e-w/heretic/issues/601">github.com</a> | <a href="https://news.ycombinator.com/item?id=50676672">hacker news</a></p>
 <br clear="all" />
 
 ---
