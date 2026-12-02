@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Trump Administration Disbands DOJ and Commerce Department Strike Force Amid AI Espionage Threats</h2>
+<p>The Trump administration has disbanded a joint Department of Justice and Commerce Department strike force that had previously brought charges in 25 national security cases involving advanced technology. The dismantling of the Disruptive Technology Strike Force coincides with growing concerns from intelligence officials and major technology companies regarding foreign espionage threats directed at artificial intelligence laboratories.</p><p>The move arrives amid heightened scrutiny of tech sector security vulnerabilities, including recent high-profile investigations into espionage risks. National security experts and lawmakers are increasingly testing Washington's defenses as foreign adversaries target cutting-edge AI infrastructure and proprietary research.</p>
+<p>Dec 2 · <a href="https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html?unlocked_article_code=1.U1E.Hdag.nCmzIl0xX3y6&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>UK Supreme Court Overturns $502 Million Patent Award Against Apple in Optis Dispute</h2>
 <a name="story-29089"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.lawyer-monthly.com%2Fwp-content%2Fuploads%2F2026%2F03%2FUK-Supreme-Court.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK Supreme Court has overturned an appeals court ruling that required Apple to pay Texas-based patent holding company Optis a $502 million lump sum plus interest for a 4G patent license covering the period from 2013 to 2027. The unanimous ruling sets aside both the previous Court of Appeal award and an earlier lower court decision regarding standard-essential patents.</p><p>Judges found that the lower court's valuation method was flawed because it improperly relied on a separate license agreement involving Google. The Supreme Court has now sent the long-running dispute back to the High Court to reassess and determine a new rate for the fair, reasonable, and non-discriminatory license.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29012"><img src="https://wsrv.nl/?url=https%3A%2F%2Fapp-objects.automater.ai%2Fnewsroom%2Fb3a9322c532797ac8b6e91f9f25d1419161c331967d6e3d5434eaaaa13e5f5f8.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has updated the terms of service for its Antigravity tool to explicitly separate Antigravity access violations from broader Google Account suspensions. The revision follows widespread developer concern after a viral case where an account ban temporarily locked a user out of other core services.</p><p>The updated terms specify that future violations will only result in suspension of Antigravity access—complete with an appeal path—leaving the wider Google account unaffected. Additionally, the updated policy clarifies acceptable use cases, explicitly permitting the execution of the unmodified Antigravity harness through supported interfaces like third-party UIs, headless CLI mode, custom agents, and Model Context Protocol (MCP) servers.</p>
 <p>Dec 1 · <a href="https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/">9to5google.com</a> | <a href="https://antigravity.google/terms/">antigravity.google</a></p>
-<br clear="all" />
-
-<h2>White House Declines to Direct Nvidia CEO Jensen Huang to Claim Executive Privilege</h2>
-<a name="story-29011"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FcM5r9QtdieT3w5puPjcpie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The White House did not instruct Nvidia Corp. Chief Executive Officer Jensen Huang to assert executive privilege ahead of his closed-door testimony before House lawmakers. The decision leaves the tech executive without administration-backed protections as he faces intense congressional questioning regarding export rules and a recent leadership controversy.</p><p>Lawmakers have expressed concern that Huang might navigate the hearing without providing definitive answers to sensitive inquiries. The Capitol Hill probe follows heightened scrutiny over Nvidia's advanced artificial intelligence chip distribution and federal investigations into the executive's conduct.</p>
-<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/white-house-stops-short-of-ordering-huang-to-exert-privilege">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
