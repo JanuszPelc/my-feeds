@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-02T13:08:00+00:00</updated>
+  <updated>2026-12-02T13:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Stripe and Shopify Release Holiday Data on AI Agent Shopping</title>
+    <link href="https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html?unlocked_article_code=1.UlE.lCxz.NOVlqnlA8gr5&amp;smid=url-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html?unlocked_article_code=1.UlE.lCxz.NOVlqnlA8gr5&amp;smid=url-share::v241</id>
+    <published>2026-12-02T13:39:00+00:00</published>
+    <updated>2026-12-02T13:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmemeburn.com%2Fwp-content%2Fuploads%2F2026%2F11%2FStripe-Link-AI-shopping-agent-request-to-spend-10-dollars.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html?unlocked_article_code=1.UlE.lCxz.NOVlqnlA8gr5&smid=url-share">nytimes.com</a></small></p><hr/><p>Autonomous artificial intelligence agents purchased approximately $20 million worth of goods through Stripe’s Link checkout system between Black Friday and Cyber Monday. Concurrently, Shopify reported that orders involving AI-assisted product discovery increased by 560% compared to the same period the previous year.</p><p>The figures highlight the emerging role of agentic commerce during major retail events, though automated transactions still account for a small fraction of total holiday sales. Industry data indicates that while consumer traffic driven by automated tools surged significantly, direct checkouts completed autonomously by AI agents remain in an early stage of adoption.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmemeburn.com%2Fwp-content%2Fuploads%2F2026%2F11%2FStripe-Link-AI-shopping-agent-request-to-spend-10-dollars.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 18:51 UTC | #29086</small>]]></content>
+  </entry>
   <entry>
     <title>Canadian Tech Sector Workforce Transforming Rather Than Declining Under Artificial Intelligence</title>
     <link href="https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205" rel="alternate" />
