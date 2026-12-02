@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Flock Safety Cuts 28 Percent of Staff Following Challenging Year</h2>
+<a name="story-29138"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FFLOCKSCAN_01..jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Flock Safety is laying off 28% of its staff following what executives described as the company's most challenging year yet. The cuts follow widespread public backlash and community votes to remove the company's automated license plate reader cameras amid privacy controversies and unauthorized surveillance by law enforcement officers.</p><p>In an internal email and public blog post signed by CEO Garrett Langley and Chief People Officer Paige Todd, the company announced the workforce reduction alongside plans to consolidate its drone operations and develop new features with anti-misuse safeguards. The layoffs come after months of increasing scrutiny over how police departments access its nationwide vehicle tracking database, which previously prompted the company to offer voluntary employee buyouts.</p>
+<p>Dec 2 · <a href="https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/">404media.co</a> | <a href="https://www.flocksafety.com/blog/an-important-update-on-our-team">flocksafety.com</a></p>
+<br clear="all" />
+
 <h2>Jensen Huang&#x27;s Efforts Unlikely to Help China Overcome Severe AI Constraints</h2>
 <p>Nvidia Chief Executive Jensen Huang's efforts to facilitate Chinese access to advanced hardware face severe obstacles due to tightening U.S. export controls and new remote access restrictions. Despite Huang's advocacy in Washington, stricter federal regulations and impending congressional curbs are systematically closing loopholes that previously allowed Chinese firms to utilize high-end American AI technology.</p><p>The Commerce Department recently implemented interim final rules requiring specific licenses before data centers can grant remote access to entities in restricted destinations like China. Concurrently, bipartisan lawmakers are pushing forward with additional legislation, including the Remote Access Security Act, to further restrict Chinese entities from bypassing hardware embargoes through cloud and remote channels.</p>
 <p>Dec 2 · <a href="https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html?unlocked_article_code=1.U1E.ogAt.NU6-2Cr29ccY&smid=url-share">nytimes.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29029"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FcM5r9QtdieT3w5puPjcpie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>President Donald Trump praised Nvidia Chief Executive Officer Jensen Huang following his closed-door testimony before House lawmakers, describing the executive's statements as truthful. Trump urged Congress to conclude the inquiries and allow Huang to resume his normal business operations.</p><p>The congressional hearings investigated Huang's past relationship with an individual alleged to be a Chinese spy, focusing on whether sensitive information or technology security was compromised. The high-profile probe has drawn intense scrutiny from lawmakers regarding tech executives' associations.</p>
 <p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/trump-urges-congress-to-allow-huang-to-get-back-to-business">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Timeline of Jensen Huang Scandal and Nvidia Leadership Changes</h2>
-<a name="story-29059"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigitalmarketreports.com%2Fwp-content%2Fuploads%2F2025%2F08%2FJensenHuangSC18-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia CEO Jensen Huang admitted to extramarital affairs, including one with an executive at Megaspeed, a Singapore-based AI infrastructure firm investigated by the U.S. and Singapore over suspected illicit chip transfers to China. The revelations prompted congressional scrutiny, multiple internal reports of additional affairs, and Huang's brief resignation and subsequent reinstatement following intervention by President Donald Trump.</p><p>Following his return to the company, Huang testified before congressional committees to defend Nvidia's China chip strategy and denied any national security violations. Meanwhile, Nvidia implemented new compliance and monitoring requirements for non-U.S. customers as the company navigates ongoing geopolitical tensions and export control investigations.</p>
-<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
