@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Sonar CEO Tariq Shaukat Discusses Limitations of AI-Driven Software Development</title>
+    <link href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/::v241</id>
+    <published>2026-12-02T17:03:00+00:00</published>
+    <updated>2026-12-02T17:03:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/">techcrunch.com</a> | <a href="https://www.sonarsource.com/company/press-releases/sonar-at-ai-engineer-new-york/">sonarsource.com</a></small></p><hr/><p>In an interview at the AI Dev conference, Sonar CEO Tariq Shaukat argued that while AI has made writing code abundant, verifying its correctness across large, complex codebases remains a significant challenge. He noted that automated code verification tools often lack consistency, producing varying results across repeated runs even on the same code.</p><p>Shaukat explained that fully automated software factories are only viable for low-stakes tasks, while mission-critical systems require rigorous human oversight and well-engineered verification harnesses. Rather than replacing developers entirely, AI shifts human responsibilities toward defining requirements, establishing verification protocols, and ensuring code compatibility.</p><hr/><small>2 Dec 2026, 22:14 UTC | #29129</small>]]></content>
+  </entry>
+  <entry>
     <title>Continuwuity v26.11.0 Matrix Chat Server Released</title>
     <link href="https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0" rel="alternate" />
     <id>https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0::v241</id>

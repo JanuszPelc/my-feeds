@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Sonar CEO Tariq Shaukat Discusses Limitations of AI-Driven Software Development</h2>
+<p>In an interview at the AI Dev conference, Sonar CEO Tariq Shaukat argued that while AI has made writing code abundant, verifying its correctness across large, complex codebases remains a significant challenge. He noted that automated code verification tools often lack consistency, producing varying results across repeated runs even on the same code.</p><p>Shaukat explained that fully automated software factories are only viable for low-stakes tasks, while mission-critical systems require rigorous human oversight and well-engineered verification harnesses. Rather than replacing developers entirely, AI shifts human responsibilities toward defining requirements, establishing verification protocols, and ensuring code compatibility.</p>
+<p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/">techcrunch.com</a> | <a href="https://www.sonarsource.com/company/press-releases/sonar-at-ai-engineer-new-york/">sonarsource.com</a></p>
+<br clear="all" />
+
 <h2>Continuwuity v26.11.0 Matrix Chat Server Released</h2>
 <a name="story-29147"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdocs.nano.org%2Fassets%2Fimages%2Fsocial%2Freleases%2Frelease-v26-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Continuwuity v26.11.0 has been released, introducing several new features and bug fixes for the community-driven Matrix chat server. Key additions include appservice support for typing indicators and read receipts, QR code login capabilities via MSC4388, and thread read receipt handling.</p><p>The update also enables Continuwuity servers to act as key notaries in the trusted_servers list, adds support for custom DNS servers, switches to the mimalloc memory allocator, and disables experimental features by default. Additionally, the release addresses multiple security advisories and improves database performance.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28938"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffostips.com%2Fwp-content%2Fuploads%2F2021%2F07%2Fadditional-drivers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>QuixiAI/nvdriver (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver built as a drop-in replacement for NVIDIA's proprietary GPU drivers. It maintains compatibility with unmodified NVIDIA userspace libraries, CUDA, PyTorch, and stock companion modules while lifting artificial product-tier software locks and chipset restrictions.</p><p>The driver supports GPU architectures ranging from Maxwell to modern Blackwell and Rubin, enabling features like Resizable BAR1 by default, GPUDirect RDMA, unprivileged profiling, and a memory clock increase for Tesla V100 cards. Tested on multi-GPU hardware configurations, it also provides native Linux `hwmon` telemetry and runtime clock tuning without requiring module reloads.</p>
 <p>Nov 30 · <a href="https://github.com/QuixiAI/nvdriver">github.com</a> | <a href="https://news.ycombinator.com/item?id=50698903">hacker news</a></p>
-<br clear="all" />
-
-<h2>Roc Programming Language Releases Version 0.1.0</h2>
-<a name="story-28932"><img src="https://wsrv.nl/?url=https%3A%2F%2Foylenshpeegul.gitlab.io%2Fblog%2Fposts%2F20250123%2Froc-in-emacs.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Roc programming language has released version 0.1.0, marking its first numbered release after eight years of development. Designed to be fast, friendly, and functional, the language combines memory safety and reliability guarantees with performance approaching languages like Rust and C++.</p><p>Version 0.1.0 supports compilation to standalone binaries with hot reloading or WebAssembly, integrating Hindley-Milner type inference with purity inference and static dispatch. While not yet a stable 1.0 release, the project features robust tooling, a standard library, and community benchmarks demonstrating fast build feedback loops and high server throughput.</p>
-<p>Nov 30 · <a href="https://rtfeldman.com/roc-0.1.0">rtfeldman.com</a> | <a href="https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50698834">hacker news</a></p>
 <br clear="all" />
 
 ---
