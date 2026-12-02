@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Carl Svensson Publishes The Cabinet of Keyboard Curiosities Vintage Keyboard Collection</h2>
+<a name="story-29158"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datagubbe.se%2Fkeycurcab%2Fed%2Fmog-full%2Fed-LSI-ADM3A-full-keyboard.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Carl Svensson's "The Cabinet of Keyboard Curiosities" is a curated web exhibition exploring historical, unusual, and influential computer keyboards spanning from the 1970s to the 1990s. The collection examines how most modern keyboards trace their standard layout back to IBM's 1985 Model M, while highlighting various unorthodox alternatives that preceded or diverged from that design.</p><p>Featured hardware ranges from early terminals like the Lear Siegler ADM-3A and the Lisp-machine Space-cadet—which influenced text editors like vi and Emacs—to cost-cutting home computer designs like the Sinclair ZX80 and Commodore PET 2001. The showcase also details regional oddities, specialized workstations from NeXT and Sun Microsystems, and unique localization choices such as the Swedish school computer COMPIS and its infamous "Obliterate" key.</p>
+<p>Dec 2 · <a href="https://www.datagubbe.se/keycurcab/">datagubbe.se</a> | <a href="https://lobste.rs/s/m91a8e/cabinet_keyboard_curiosities">lobsters</a></p>
+<br clear="all" />
+
 <h2>Trifecta Tech Adds 128-Bit Atomic Support to Cranelift AArch64 Backend</h2>
 <a name="story-29155"><img src="https://wsrv.nl/?url=https%3A%2F%2Fiies.in%2Fwp-content%2Fuploads%2F2024%2F07%2Faarch64.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Trifecta Tech developer Aelin Reidel details the implementation of 128-bit atomic operations in Cranelift's AArch64 backend. Because the ARMv8.0 baseline lacks single instructions for these operations, the implementation utilizes exclusive load-store loops to ensure the sequentially consistent memory ordering required by WebAssembly and Rust.</p><p>This addition enables the rustc_codegen_cranelift compiler backend to build the Rust standard library without external patches. The post covers the integration steps, including ISLE lowering rules, register allocator configurations, and machine instruction definitions for handling 128-bit values.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28949"><img src="https://wsrv.nl/?url=https%3A%2F%2Forlp.net%2Fblog%2Futf8-dfa%2Futf8-dfa.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A new scalar UTF-8 validation method utilizes a shift-DFA structure packed into 32-bit magic constants via a Z3 SAT solver. The design reduces lookup table size to 1 kilobyte while supporting branchless transitions, instruction-level parallelism through a synchronization state, and straightforward error recovery.</p><p>Benchmarks show the approach runs about nine times faster than Björn Höhrmann's minimal C UTF-8 validator and roughly 2.5 times slower than SIMD-accelerated libraries on an Apple M5 laptop. The complete state machine implementation requires approximately thirty lines of C code.</p>
 <p>Nov 30 · <a href="https://orlp.net/blog/utf8-dfa/">orlp.net</a> | <a href="https://lobste.rs/s/mcodii/better_utf_8_automaton">lobsters</a></p>
-<br clear="all" />
-
-<h2>The Math Behind Counter-Strike Surfing</h2>
-<a name="story-28944"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.gamebanana.com%2Fimg%2Fss%2Fmods%2F5017cb0fb2b96.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>This article examines the underlying physics and math of surfing in Counter-Strike and other Quake-descended game engines, explaining how velocity vectors, air acceleration, and ramp angles allow players to build and maintain high speeds. It details how surfaces steeper than roughly 45 degrees remove ground friction to simulate perpetual falling, while engine speed limits interact with player trajectory.</p><p>Additionally, the piece explores the history of strafe jumping and details a custom autonomous surfing bot created by the author. Using a beam-search algorithm and thousands of simulated puppet-ticks, the bot successfully navigates complex map geometry and achieves near-record run times.</p>
-<p>Nov 30 · <a href="https://healeycodes.com/the-math-behind-counter-strike-surfing">healeycodes.com</a> | <a href="https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50665337">hacker news</a></p>
 <br clear="all" />
 
 ---
