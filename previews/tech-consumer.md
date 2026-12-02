@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Oscar-Winning Actor Michael Caine Dies at 93</h2>
+<a name="story-29076"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.usmagazine.com%2Fwp-content%2Fuploads%2F2026%2F12%2FGettyImages-2250205842-michael-caine-deaths.jpg%3Fw%3D900%26quality%3D86%26strip%3Dall&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sir Michael Caine, the iconic British actor whose career spanned over six decades and 160 films, died Tuesday in London at the age of 93. His family announced that he passed away peacefully at home surrounded by his wife, children, and grandchildren.</p><p>Caine achieved international renown through diverse roles in classic films such as Alfie, Zulu, The Italian Job, and Get Carter, later earning two Academy Awards for Best Supporting Actor in Hannah and Her Sisters and The Cider House Rules. Known for his distinct screen presence and prolific output, he worked extensively into his later years, including frequent collaborations with director Christopher Nolan before retiring following his final film, The Great Escaper, in 2023.</p>
+<p>Dec 1 · <a href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/">deadline.com</a> | <a href="https://news.ycombinator.com/item?id=50717648">hacker news</a></p>
+<br clear="all" />
+
 <h2>Anthropic Launches Claude App for Apple Watch</h2>
 <a name="story-29056"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.zdnet.fr%2Fwp-content%2Fuploads%2Fzdnet%2F2026%2F01%2Fhow-claude-code-helped-me-build-an-apple-watch-app-and-saved-me-months-of-work4-750x410.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has released a dedicated Claude app for the Apple Watch, enabling users to interact with the AI assistant using voice commands. Available across all subscription tiers, the application allows users to customize voice settings, model selection, and audio speed directly from their wrist.</p><p>The watch interface displays real-time status indicators showing whether the assistant is listening, thinking, or responding. Operating on watchOS 26 or later alongside a paired iPhone, the application also integrates with device features like the calendar, reminders, and location services under user-managed permissions.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28920"><img src="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Advent of Code 2026 is an upcoming annual programming event consisting of a series of small algorithmic puzzles designed for a variety of skill levels. Participants can tackle daily challenges starting on December 1st.</p><p>The event is supported by corporate sponsors, including global proprietary trading firm Alber Blanc, and provides a platform for developers worldwide to test and improve their coding skills through practical problem-solving.</p>
 <p>Nov 30 · <a href="https://adventofcode.com/2026/">adventofcode.com</a> | <a href="https://lobste.rs/s/ckfcg1/advent_code_2026">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></p>
-<br clear="all" />
-
-<h2>Police Agencies&#x27; Use of Grand Theft Auto VI Imagery Contrasts With Game&#x27;s Longstanding Satire of Law Enforcement</h2>
-<a name="story-28815"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774802%2Foriginal%2Ffile-20261128-62-ftu0o4.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Police agencies across North America have incorporated Grand Theft Auto VI imagery and iconography into social media posts, recruitment campaigns, and public safety warnings following the game's release. These campaigns have ranged from cartoonish depictions of militarized policing to warnings instructing gamers not to replicate criminal behavior in real life.</p><p>This trend highlights a notable paradox, given that the Grand Theft Auto franchise has spent decades satirizing police corruption, systemic racism, and the justice system. Critics point out that real-world law enforcement advocacy for harsher sentencing and restrictive bail conditions often contradicts the socioeconomic critiques embedded in the games while exacerbating issues within the penal system.</p>
-<p>Nov 29 · <a href="https://theconversation.com/police-are-borrowing-gta-vis-imagery-but-the-game-has-spent-decades-satirizing-them-297614">theconversation.com</a></p>
 <br clear="all" />
 
 ---

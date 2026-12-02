@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-01T21:51:00+00:00</updated>
+  <updated>2026-12-01T23:30:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Anthropic Lattice Papers Release Sparks Unfounded Encryption Rumors</title>
+    <link href="https://www.argmin.net/p/cryptopocalypse" rel="alternate" />
+    <id>https://www.argmin.net/p/cryptopocalypse::v241</id>
+    <published>2026-12-01T23:30:00+00:00</published>
+    <updated>2026-12-01T23:30:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsmartscope.blog%2Fblog%2Fanthropic-publishes-4-lattice-cryptography-papers-quantum-attack-2026%2Fimages%2Fanthropic-publishes-4-lattice-cryptography-papers-quantum-attack-2026-overview.en.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.argmin.net/p/cryptopocalypse">argmin.net</a> | <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">github.com</a> | <a href="https://news.ycombinator.com/item?id=50716305">hacker news</a></small></p><hr/><p>Ben Recht critiques the recent media frenzy and rumors surrounding a supposed cryptography bombshell from AI labs, which culminated in Anthropic releasing four theoretical papers on quantum algorithms for structured lattices. The resulting speculation falsely claimed that AI companies were on the verge of breaking standard encryption like RSA, despite the fact that the published algorithms are asymptotic, require a quantum computer larger than the observable universe, and rely on quantum hardware that does not currently exist.</p><p>Recht argues that the panic was unnecessarily fueled by vague hints from researchers and coverage from mainstream outlets and prominent figures before the actual work was made public. He contends that this irresponsible handling of theoretical results highlights a troubling pattern of manufactured hype and reckless communication by major AI corporations, who leverage fear and speculation for attention despite producing practical non-threats.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsmartscope.blog%2Fblog%2Fanthropic-publishes-4-lattice-cryptography-papers-quantum-attack-2026%2Fimages%2Fanthropic-publishes-4-lattice-cryptography-papers-quantum-attack-2026-overview.en.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 04:49 UTC | #29077</small>]]></content>
+  </entry>
   <entry>
     <title>AT Protocol Launches Spaces Public Beta</title>
     <link href="https://atproto.com/blog/the-spaces-public-beta-is-now-live" rel="alternate" />
