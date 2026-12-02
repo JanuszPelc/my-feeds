@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>AI Browser Startup Kernel Raises $60 Million in Series B Funding</h2>
+<a name="story-29042"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcommunity.microsoft.com%2Ft5%2Fs%2Fgxcuf89792%2Fimages%2FbS00MzYzMTIxLWJyZkNwNQ%3Fimage-dimensions%3D999x554%26revision%3D7&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI startup Kernel has secured $60 million in a Series B funding round led by Lightspeed Venture Partners, valuing the San Francisco-based company at $600 million. The company builds cloud-based browsers designed specifically for AI agents to navigate websites, maintain user login sessions, bypass bot blockers, and execute tasks.</p><p>The investment reflects growing venture capital interest in infrastructure for the agentic economy as consumer-facing AI tools increasingly handle online shopping and administrative tasks. Kernel operates alongside payment partners like Visa and Stripe, competing in an emerging category of agent-first browser infrastructure alongside firms like Browserbase.</p>
+<p>Dec 2 · <a href="https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m">semafor.com</a> | <a href="https://www.kernel.sh/blog/series-b-announcement">kernel.sh</a></p>
+<br clear="all" />
+
 <h2>MWM Secures $150 Million in Financing as Management Regains Majority Control</h2>
 <a name="story-29009"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2026%2F12%2FMWM-founder-and-CEO-Jean-Baptiste-Hironde-768x401.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Consumer mobile app publisher MWM has secured $150 million in new financing led by Agila Capital and a syndicate of banks. As part of the transaction, the company’s founder, leadership team, and employees have regained majority control.</p><p>Founded in 2012, MWM manages a portfolio of more than 70 consumer applications spanning music, creativity, and wellbeing, with cumulative downloads exceeding one billion. The new funding will support larger app acquisitions—targeting 10 deals by the end of the year—and expand MWM AI, a platform that provides application development and management tools to external developers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28776"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.binance.com%2Fbapi%2Ffe%2Fgrowth%2Fcoin-price%2Fassets%2Fen-GB%2Fworld-liberty-financial-wlfi.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The cryptocurrency token associated with World Liberty Financial, a project backed by the family of Donald Trump, dropped by approximately 50% overnight following the automatic closure of perpetual futures positions on the Binance exchange. World Liberty Financial stated that it had no involvement or control over Binance's actions, explaining that the exchange independently manages its perpetual markets and auto-deleveraging mechanisms.</p><p>Traders reported that positions showing profits prior to the forced settlement ultimately resulted in unexpected losses, prompting Binance to launch a review of market activity and execution data. The sharp decline highlights ongoing volatility in politically linked digital assets.</p>
 <p>Nov 28 · <a href="https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Trustly Completes $60 Million Funding Round</h2>
-<a name="story-28756"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69a5b661930cbe72f36816f9%2F69a5b661930cbe72f3681e74_Frame%2B1321318268%2B%281%29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Swedish fintech Trustly has completed a $60 million funding round backed by main shareholder Nordic Capital, Alfvén &amp; Didrikson, and funds managed by BlackRock. The capital injection follows preliminary equity commitments announced the previous month and brings the company's total historical funding to over $450 million.</p><p>The company plans to use the newly secured funds to accelerate the development of AI-powered products designed to enhance its open banking payment network across the US, Canada, and Europe. This financing follows recent operational restructuring that included workforce reductions after a revenue decline in the previous year.</p>
-<p>Nov 28 · <a href="https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/">tech.eu</a> | <a href="https://mfn.se/a/trustly/trustly-raises-usd-60-million-to-accelerate-its-ai-powered-growth-strategy">mfn.se</a></p>
 <br clear="all" />
 
 ---
