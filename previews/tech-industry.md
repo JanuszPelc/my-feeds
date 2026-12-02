@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon Web Services to Deploy Two Million Additional Nvidia GPUs</h2>
+<a name="story-29032"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQnVT-bZQcWA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon Web Services plans to deploy two million additional Nvidia GPUs across its platform over the next two years to meet strong customer demand for compute capacity. CEO Matt Garman announced the expansion during a keynote address, noting that the cloud provider currently operates a massive GPU fleet and is installing new AI chips and servers at a rapid pace.</p><p>The expansion aligns with the integration of advanced Nvidia architectures and leverages AWS infrastructure features like Nitro and Elastic Fabric Adapter to maintain network performance. Garman emphasized that customers heavily prefer running high-performance workloads within their existing cloud environments alongside their broader data operations.</p>
+<p>Dec 1 · <a href="https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/">datacenterdynamics.com</a> | <a href="https://press.aboutamazon.com/aws/2026/8/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai">press.aboutamazon.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Expects 2026 Cash Burn to Reach $45 Billion</h2>
 <a name="story-29027"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsherwoodnews.imgix.net%2FFCF-OpenAI-netflix-tesla-uber.png%3Fauto%3Dcompress%2Cformat%26cs%3Dsrgb%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI is on track to burn $45 billion in cash this year, representing an increase of roughly 80% over previous projections due to accelerated spending in the second half of the year. The artificial intelligence company also anticipates a cash burn of $40 billion in 2027.</p><p>Simultaneously, OpenAI forecasts its 2026 revenue to reach $35 billion, exceeding earlier estimates by 16%. These financial figures highlight the massive and escalating capital requirements needed to sustain the company's ongoing infrastructure and development scale.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28961"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.microgridknowledge.com%2Ffiles%2Fbase%2Febm%2Fmicrogridknowledge%2Fimage%2F2025%2F07%2F6882560afb6715fd37f3beed-bloom_energy_fuel_cells.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX plans to utilize Bloom Energy Corp.'s natural gas-powered fuel cells to deploy approximately 4.3 gigawatts of capacity for a $24 billion super-compute facility at its Starbase hub near Brownsville, Texas. A regulatory filing with the Texas Commission on Environmental Quality revealed the proposed infrastructure project to support the company's advanced computing operations.</p><p>Following the disclosure in the state filing, shares of Bloom Energy experienced significant market gains as investors reacted to the massive scale of the planned power capacity. The deployment highlights the growing energy demands of artificial intelligence and large-scale data centers seeking independent power generation solutions outside traditional electrical grids.</p>
 <p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Core Scientific Secures $1.1 Billion Bridge Loan for Data Centers</h2>
-<a name="story-28954"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unite.ai%2Fwp-content%2Fuploads%2F2026%2F11%2Fcore-scientific-secures-1-125b-delayed-draw-bridge-credit-agreement-to-develop-ai-data-centers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Core Scientific Inc. has closed a $1.1 billion delayed-draw bridge credit agreement to fund its artificial intelligence infrastructure and data center development costs. The facility includes an initial $925 million draw, with borrowings carrying an interest rate based on SOFR plus 350 basis points.</p><p>The financing comes as elevated yields on artificial intelligence-related debt narrow long-term financing options for companies expanding high-performance computing facilities. Morgan Stanley Senior Funding acts as the administrative agent for the credit agreement.</p>
-<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001839341/000183934126000033/novemberfinancingfacilit.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---

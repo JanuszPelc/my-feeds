@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-01T23:48:00+00:00</updated>
+  <updated>2026-12-01T23:52:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Amazon Web Services to Deploy Two Million Additional Nvidia GPUs</title>
+    <link href="https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/" rel="alternate" />
+    <id>https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/::v241</id>
+    <published>2026-12-01T23:52:00+00:00</published>
+    <updated>2026-12-01T23:52:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQnVT-bZQcWA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/">datacenterdynamics.com</a> | <a href="https://press.aboutamazon.com/aws/2026/8/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai">press.aboutamazon.com</a></small></p><hr/><p>Amazon Web Services plans to deploy two million additional Nvidia GPUs across its platform over the next two years to meet strong customer demand for compute capacity. CEO Matt Garman announced the expansion during a keynote address, noting that the cloud provider currently operates a massive GPU fleet and is installing new AI chips and servers at a rapid pace.</p><p>The expansion aligns with the integration of advanced Nvidia architectures and leverages AWS infrastructure features like Nitro and Elastic Fabric Adapter to maintain network performance. Garman emphasized that customers heavily prefer running high-performance workloads within their existing cloud environments alongside their broader data operations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQnVT-bZQcWA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 05:37 UTC | #29032</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Expects 2026 Cash Burn to Reach $45 Billion</title>
     <link href="https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts" rel="alternate" />
