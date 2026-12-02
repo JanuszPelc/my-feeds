@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Expands Dots Agent to ChatGPT Plus and International Markets</h2>
+<a name="story-29114"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FActivity-view-coming-soon.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI is rolling out its Dots AI agent to ChatGPT Plus subscribers worldwide, expanding regional availability to include the European Economic Area, the UK, and Switzerland. Operating via a dedicated virtual computer, Dots leverages context from past conversations and more than 10,000 plugins to execute multi-step tasks, monitor pages, and manage schedules across external services.</p><p>The expansion introduces new features including an activity view for tracking ongoing tasks, password manager integration, and support for ChatGPT Wallet to facilitate automated purchases for U.S. subscribers. OpenAI is also updating its mobile interface with a dedicated tab for Dots and extending the agent to business and premium subscription tiers.</p>
+<p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">techcrunch.com</a> | <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">openai.com</a></p>
+<br clear="all" />
+
 <h2>AWS Launches Greenlight Automated Reasoning Service in Preview</h2>
 <a name="story-29044"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%2F78dfb6aee9fd4aa4be447bb5ccea13e3%2Fb8642cd6bcf541c7a00648d8f17befec%3Fwidth%3D3840%26quality%3D90%26format%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon Web Services has launched Greenlight, a preview service that converts plain-language business rules into deterministic mathematical logic to govern artificial intelligence agents. The system utilizes an enforcement engine operating outside the agent's reasoning loop to verify every planned action and block any operations that violate established policies.</p><p>Designed to give enterprises greater confidence in deploying autonomous agents for critical workflows, Greenlight relies on automated reasoning rather than probabilistic guardrails. The service aims to address security and compliance concerns by providing mathematical certainty that AI-driven operations adhere to defined organizational constraints.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29001"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YGJ-%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a10145b-d256-4f5c-824b-f19414ddeb74_1232x1150.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>CrowdGPT is an open-source initiative that leverages volunteer consumer GPUs to collaboratively train a shared artificial intelligence model. The system operates through a structured workflow that divides the training workload across connected devices while incorporating safeguards against corrupted or malicious updates.</p><p>When a device connects to the network, it receives model weights and a small dataset slice to perform local training. The client computes and returns only the weight delta, which the server validates for anomalies, structural correctness, and statistical drift before aggregating valid contributions into the global model published on Hugging Face.</p>
 <p>Dec 1 · <a href="https://www.crowdgpt.net/">crowdgpt.net</a> | <a href="https://news.ycombinator.com/item?id=50705136">hacker news</a></p>
-<br clear="all" />
-
-<h2>SpaceX Rebrands Cursor as Grok Build Desktop App</h2>
-<a name="story-28930"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgagadget.com%2Fmedia%2Fpost_big2%2Fgrok-build-open-source-tai-01.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SpaceX has unified its AI coding products under the Grok Build brand following its acquisition of Cursor. Cursor has been rebranded as the Grok Build desktop app, while the Grok Build TUI serves as the companion terminal product integrated with Cursor's agent harness and third-party models.</p><p>The update features a completely rewritten Agents Window designed for parallel agent management, along with new multiplayer project capabilities, hosted app deployments, and an Agents SDK. Additionally, users are instructed to switch from tagging @Cursor to @Build across collaborative platforms starting December 7.</p>
-<p>Dec 1 · <a href="https://grok.com/news/cursor-is-now-grok-build">grok.com</a></p>
 <br clear="all" />
 
 ---
