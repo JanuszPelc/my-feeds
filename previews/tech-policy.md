@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Commerce Secretary Howard Lutnick to Testify Before Senate Banking Committee on Nvidia</h2>
+<a name="story-29070"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2iESG6.img%3Fw%3D800%26h%3D533%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee regarding Nvidia export enforcement, following confirmation from the White House. The announcement comes after Committee Chair Tim Scott threatened to compel his appearance amid Republican scrutiny over export rules.</p><p>Lawmakers have sought answers from the administration concerning Nvidia-related developments and export oversight, specifically examining how certain entities avoided U.S. export blacklists. The upcoming hearing follows initial disputes between lawmakers and the administration over the terms of the secretary's appearance.</p>
+<p>Dec 2 · <a href="https://www.politico.com/live-updates/2026/12/01/congress/white-house-says-lutnick-will-testify-on-nvidia-after-gop-outrage-01188114">politico.com</a></p>
+<br clear="all" />
+
 <h2>Sen. John Kennedy Says Commerce Secretary Howard Lutnick Withdrawing From Senate Banking Committee Testimony</h2>
 <a name="story-29061"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1WPrJb.img%3Fw%3D749%26h%3D421%26m%3D6%26x%3D394%26y%3D80%26s%3D220%26d%3D220&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Commerce Secretary Howard Lutnick has reportedly reversed his decision and is no longer willing to voluntarily appear before the Senate Banking Committee to discuss U.S. chip exports amid an ongoing controversy regarding Nvidia enforcement.</p><p>Senator John Kennedy stated that Lutnick backed out of the scheduled hearing, prompting committee leadership to threaten subpoenas and intensifying congressional scrutiny over how export restrictions were managed.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-28942"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F11%2F17%2Fmultimedia%2FBIZ-TRUMP-JENSEN-1-gpmv%2FBIZ-TRUMP-JENSEN-1-gpmv-videoSixteenByNine3000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent financial disclosures reveal nearly a dozen ties between the Trump family and Nvidia, encompassing direct stock ownership and investments in artificial intelligence and data center companies that partner with the chipmaker. These holdings have drawn scrutiny from ethics experts regarding potential conflicts of interest as the administration shapes national artificial intelligence and trade policy.</p><p>The disclosures detail extensive technology-sector holdings among Donald Trump and his family members, intersecting with major policy decisions surrounding domestic infrastructure development and export controls for advanced semiconductor chips. Ethics watchdogs argue that such investments blur the line between personal financial gain and official government actions in the rapidly expanding AI sector.</p>
 <p>Dec 1 · <a href="https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html?unlocked_article_code=1.UVE.LaGd.LDFWi55JxSS3&smid=nytcore-ios-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Iran Calls Seized Starlink Equipment Lawful Spoils of War</h2>
-<a name="story-28940"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.us-east-1.amazonaws.com%2Fpublic%2F4BBMZUCAFYI63DDOSODL27GYEY_size-normalized.jpg%26w%3D1440&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Iran stated that Starlink satellite internet terminals seized within its borders constitute lawful spoils of war. The declaration responds to a report alleging that Iranian forces utilized Starlink technology during attacks against U.S. military bases.</p><p>While Iranian officials did not explicitly confirm or deny the operational use of the terminals in military strikes against U.S. forces, the remarks follow heightened scrutiny surrounding telecommunications hardware recovered by security agencies. SpaceX previously disputed allegations that its equipment was used in attacks, while U.S. officials have noted that such usage remains under evaluation.</p>
-<p>Dec 1 · <a href="https://www.washingtonpost.com/world/2026/11/30/iran-calls-seized-starlink-gear-lawful-spoils-war/">washingtonpost.com</a></p>
 <br clear="all" />
 
 ---
