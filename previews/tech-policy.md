@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Sen. John Kennedy Says Commerce Secretary Howard Lutnick Withdrawing From Senate Banking Committee Testimony</h2>
+<a name="story-29061"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1WPrJb.img%3Fw%3D749%26h%3D421%26m%3D6%26x%3D394%26y%3D80%26s%3D220%26d%3D220&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Commerce Secretary Howard Lutnick has reportedly reversed his decision and is no longer willing to voluntarily appear before the Senate Banking Committee to discuss U.S. chip exports amid an ongoing controversy regarding Nvidia enforcement.</p><p>Senator John Kennedy stated that Lutnick backed out of the scheduled hearing, prompting committee leadership to threaten subpoenas and intensifying congressional scrutiny over how export restrictions were managed.</p>
+<p>Dec 2 · <a href="https://www.usatoday.com/story/news/politics/2026/12/01/howard-lutnick-testify-congress-nvidia-john-kennedy/93038660007/">usatoday.com</a></p>
+<br clear="all" />
+
+<h2>US House Passes BAAJA Energy Permitting and Grid Reform Bill</h2>
+<a name="story-29060"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwp.technologyreview.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fbaaja-energy.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The U.S. House passed the Bipartisan American Affordability and Jobs Act, a sweeping overhaul of environmental and permitting laws designed to accelerate energy project development. The legislation also includes provisions requiring data centers to cover a larger portion of electrical grid upgrade costs.</p><p>The measure emerged from extensive bipartisan negotiations and lobbying, marking one of the most significant legislative revisions to federal permitting processes in decades. President Trump stated that he intends to sign the bill into law following congressional approval.</p>
+<p>Dec 2 · <a href="https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html?unlocked_article_code=1.UlE.wgEp.NIcrKizcET9-&smid=url-share">nytimes.com</a> | <a href="https://www.everycrsreport.com/reports/R49506.html">everycrsreport.com</a></p>
+<br clear="all" />
+
 <h2>Marco Rubio Says Potential Nvidia Chip Diversion to China Warrants Investigation</h2>
 <a name="story-29033"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2024%2F12%2Fnvidia-china-probe.jpg%3Fresize%3D260&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Secretary of State Marco Rubio stated that the potential diversion of high-end Nvidia Corp. chips to China represents a serious national security concern that warrants a formal investigation. His comments add to growing scrutiny from lawmakers and regulators regarding the enforcement of U.S. export controls on advanced artificial intelligence hardware.</p><p>The remarks follow related inquiries and subpoenas from federal authorities examining whether restricted technology has reached prohibited markets. As semiconductor companies face mounting pressure to tighten their supply chains, officials continue to evaluate potential loopholes and smuggling risks surrounding advanced processors.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-28940"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.us-east-1.amazonaws.com%2Fpublic%2F4BBMZUCAFYI63DDOSODL27GYEY_size-normalized.jpg%26w%3D1440&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Iran stated that Starlink satellite internet terminals seized within its borders constitute lawful spoils of war. The declaration responds to a report alleging that Iranian forces utilized Starlink technology during attacks against U.S. military bases.</p><p>While Iranian officials did not explicitly confirm or deny the operational use of the terminals in military strikes against U.S. forces, the remarks follow heightened scrutiny surrounding telecommunications hardware recovered by security agencies. SpaceX previously disputed allegations that its equipment was used in attacks, while U.S. officials have noted that such usage remains under evaluation.</p>
 <p>Dec 1 · <a href="https://www.washingtonpost.com/world/2026/11/30/iran-calls-seized-starlink-gear-lawful-spoils-war/">washingtonpost.com</a></p>
-<br clear="all" />
-
-<h2>House Republicans Exclude Intelligence Committee From Jensen Huang Briefing</h2>
-<a name="story-28929"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA231km2.img%3Fw%3D1280%26h%3D720%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>House Republicans have excluded the House Intelligence Committee from a closed-door briefing with Nvidia CEO Jensen Huang, restricting attendance to the Foreign Affairs and China Select committees. The decision has drawn sharp criticism from Democratic lawmakers, who argue the Intelligence Committee is uniquely positioned to question Huang regarding chip export controls and advanced semiconductor leakage to China.</p><p>The exclusion highlights ongoing jurisdictional battles on Capitol Hill over AI oversight and national security as legislators grapple with rising AI-fueled cyber threats. With Democrats projected to take the House majority in January, incoming leadership plans to establish a new Select Committee on AI, potentially shifting oversight authority and altering how future technology investigations are conducted.</p>
-<p>Dec 1 · <a href="https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop">axios.com</a> | <a href="https://www.reddit.com/r/technology/comments/1y9kfok/house_intel_committee_dropped_from_jensen_huang/">r/technology</a></p>
-<br clear="all" />
-
-<h2>China Imposes Export Controls on Certain Legged Robots and Software</h2>
-<a name="story-28908"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F04%2F21%2Fmultimedia%2FBiZ-CHINA-AUTOMATION-video4-robotrace-cover-pqwh%2FBiZ-CHINA-AUTOMATION-video4-robotrace-cover-pqwh-square640-v2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>China plans to implement export controls on specific legged robots alongside related components and software, citing national security requirements. The licensing measures are scheduled to take effect on December 29, restricting the outbound transfer of advanced robotic hardware and associated technological systems.</p><p>The export restrictions apply to certain humanoid and legged robotic items, reflecting intensifying strategic competition and regulatory oversight over critical automation supply chains. The policy targets key technologies underlying modern robotics development.</p>
-<p>Nov 30 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns">bloomberg.com</a> | <a href="https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html">english.news.cn</a></p>
 <br clear="all" />
 
 ---
