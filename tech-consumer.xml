@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-02T13:52:00+00:00</updated>
+  <updated>2026-12-02T16:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Ted Gioia Examines the Rise of Technocratic Jargon in the Entertainment Industry</title>
+    <link href="https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this" rel="alternate" />
+    <id>https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this::v241</id>
+    <published>2026-12-02T16:37:00+00:00</published>
+    <updated>2026-12-02T16:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.hollywoodreporter.com%2Fwp-content%2Fuploads%2F2026%2F05%2FGettyImages-2272991538.jpg%3Fcrop%3D0px%2C134px%2C8090px%2C4527px%26resize%3D2000%2C1126&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this">honest-broker.com</a> | <a href="https://news.ycombinator.com/item?id=50728302">hacker news</a></small></p><hr/><p>Music critic and author Ted Gioia analyzes the increasing dominance of corporate and technocratic language in the entertainment industry, highlighting recent statements by Paramount Skydance CEO David Ellison following his acquisition of Warner Bros. Gioia argues that describing creative works as "content engines" and business operations as "verticals" reflects a troubling shift that reduces art to financial assets while erasing the artist.</p><p>Tracing this transactional jargon back to the dot-com era and contrasting it with historical conceptions of artistic inspiration, Gioia warns that technology interests are steadily taking over the creative economy. He contends that creators and fans must support alternative channels and build independent ecosystems to preserve artistic autonomy against over-rationalized corporate management.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.hollywoodreporter.com%2Fwp-content%2Fuploads%2F2026%2F05%2FGettyImages-2272991538.jpg%3Fcrop%3D0px%2C134px%2C8090px%2C4527px%26resize%3D2000%2C1126&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 21:48 UTC | #29150</small>]]></content>
+  </entry>
   <entry>
     <title>Apple Watch Introduces Live Rewind and Siri Recap Ambient Audio Features</title>
     <link href="https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/" rel="alternate" />
