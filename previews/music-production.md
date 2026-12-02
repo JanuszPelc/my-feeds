@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>MNTRA Quasar-106 Filter and Chorus Offered Free at Plugin Boutique</h2>
+<a name="story-29093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FkMUg4Ogig84%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MNTRA's Quasar-106, a Juno-inspired filter, chorus, and drive plugin normally priced at $49, is currently available free of charge with any paid purchase at Plugin Boutique. The plugin combines a Juno-106-style 24 dB filter with a 12 dB mode, dual chorus modes, saturation, and a vintage control for analog drift and noise.</p><p>The plugin operates as a 64-bit VST3 on Windows 10 or later, while the macOS version requires Apple Silicon and macOS 13 or later with VST3, AU, and AAX formats. Claiming the promotion requires selecting Quasar-106 in the cart during checkout, logging into a verified MNTRA account within the plugin, and entering a license key.</p>
+<p>Dec 2 · <a href="https://bedroomproducersblog.com/2026/12/02/mntra-quasar-106-free/">bedroomproducersblog.com</a> | <a href="https://www.pluginboutique.com/articles/2073-Choose-one-FREE-gift-with-your-purchase">pluginboutique.com</a></p>
+<br clear="all" />
+
 <h2>Grand Theft Auto VI: The Album Debuts at Number One on Billboard 200</h2>
 <a name="story-29025"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fbltf0f1899012278709%2F66b6433d22e662fc7d110a01%2Fgta_6.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Grand Theft Auto VI: The Album debuted at number one on the Billboard 200 chart, marking the first time a video game soundtrack has topped the album sales tracker. The 34-song release earned the equivalent of 165,000 sales units in the United States during its opening week, bolstered by streams and physical vinyl variants.</p><p>The soundtrack features unreleased music from mainstream artists including Lana Del Rey, JENNIE, Dua Lipa, and Burna Boy. The game's prominent placement of licensed tracks has also driven renewed interest in older catalog songs, such as Carly Rae Jepsen's "Run Away With Me," which re-entered the Billboard Hot 100 following its feature in the game.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28893"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FAlesis-cm-deal-mt%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sweetwater has reduced the price of the Alesis Strata Prime Expanded Electronic Drum Set by $999 for Cyber Monday, lowering it from $4,498 to $3,499. The retailer also discounted the standard six-piece Alesis Strata Prime Electronic Drum Set by $500, bringing it down to $2,999.</p><p>The Strata Prime Expanded kit is a Sweetwater exclusive featuring seven drum pads, six cymbals, shallow shells, a full-sized bass drum, and a 4-post steel rack system. It incorporates dual-zone mesh heads and three-zone 360-degree cymbals, alongside a Prime module touchscreen display with 440 pre-loaded sounds and 75 preset kits.</p>
 <p>Nov 30 · <a href="https://musictech.com/news/gear/cyber-monday-electronic-drumkit-deal/">musictech.com</a> | <a href="https://www.sweetwater.com/store/detail/StrataPExKit--alesis-strata-prime-expanded-electronic-drum-set">sweetwater.com</a></p>
-<br clear="all" />
-
-<h2>Fracture Sounds Releases Blueprint: String Chords for Kontakt Player</h2>
-<a name="story-28904"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffracturesounds.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ffracture-sounds-blueprint-gentle-strings-gui.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Fracture Sounds has released Blueprint: String Chords, a free chamber string ensemble designed for use with Kontakt Player 8 and later. As the 29th instrument in the company's Blueprint series, the library allows users to trigger major and minor chord performances from single notes using a split keyboard layout.</p><p>The instrument features three play modes—Sustain, Staccato, and Performance—alongside controls for dynamics, stereo width, color, and multiple reverb types including convolution. It also includes adjustable close, mid, and far microphone position mixing options to provide realistic chamber ensemble recordings for compositions.</p>
-<p>Nov 30 · <a href="https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/">bedroomproducersblog.com</a> | <a href="https://fracturesounds.com/product/blueprint-string-chords/">fracturesounds.com</a></p>
 <br clear="all" />
 
 ---
