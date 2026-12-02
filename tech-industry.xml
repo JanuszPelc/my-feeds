@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-01T21:36:00+00:00</updated>
+  <updated>2026-12-01T21:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Waymo Adopts AMD Processors for Autonomous Driving System</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system::v241</id>
+    <published>2026-12-01T21:38:00+00:00</published>
+    <updated>2026-12-01T21:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpliki.telepolis.pl%2Ffile%2F242108%2Foriginal.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system">bloomberg.com</a></small></p><hr/><p>Robotaxi operator Waymo LLC has signed a multiyear agreement to utilize Advanced Micro Devices Inc.'s x86 embedded processors to power its onboard autonomous driving systems and process incoming sensor data. The partnership extends the companies' existing relationship by integrating AMD hardware more deeply into Waymo's vehicle computing infrastructure.</p><p>The announcement contributed to a more than 7% increase in AMD's shares following the news. Waymo continues to scale its autonomous fleet operations globally, relying on high-performance compute hardware to handle the complex data processing required for real-time robotaxi navigation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpliki.telepolis.pl%2Ffile%2F242108%2Foriginal.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 03:23 UTC | #29013</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon Announces $13 Billion Convertible Senior Notes Offering</title>
     <link href="https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/" rel="alternate" />
