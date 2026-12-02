@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Eugen Rochko Details Objections to Large Language Models</h2>
+<a name="story-29154"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.internazionale.it%2Fimages%2F2023%2F11%2F23%2F201509-md.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Former Mastodon lead developer Eugen Rochko has published a living document outlining his personal objections to large language models across ethical, individual, and societal dimensions. He argues that the technology relies on the industrial-scale exploitation of creative works, consumes excessive energy, and concentrates economic and political power among a small group of billionaires.</p><p>Rochko contends that widespread adoption of generative AI promotes isolation by replacing human collaboration, accelerates skill atrophy through overreliance on automated tools, and degrades cultural diversity by producing homogenized content. He suggests that outsourcing creative and critical thinking processes ultimately threatens educational standards and leaves future generations vulnerable to manipulation.</p>
+<p>Dec 2 · <a href="https://eugenrochko.com/robots">eugenrochko.com</a> | <a href="https://news.ycombinator.com/item?id=50729515">hacker news</a></p>
+<br clear="all" />
+
 <h2>Clay Mathematics Institute Unsure If AI-Assisted Riemann Hypothesis Solution Qualifies for $1M Prize</h2>
 <p>The Clay Mathematics Institute is uncertain whether a mathematician who used Anthropic's unreleased Claude chatbot to make a major breakthrough on the Riemann hypothesis is eligible for its $1 million Millennium Prize. While mathematician Levent Alpöge utilized the AI system to advance the century-old problem, institute president Martin Bridson noted that the prize rules were established in a pre-AI era and discussions remain ongoing.</p><p>This situation highlights growing questions across the scientific community regarding credit, verification, and safety as artificial intelligence begins to outpace human researchers in pure mathematics. Similar AI-driven approaches have been applied to other complex challenges like the Navier-Stokes equation, prompting discussions about how traditional academic and institutional awards should adapt to discoveries generated largely by machine intelligence.</p>
 <p>Dec 2 · <a href="https://www.bbc.com/news/articles/c6wy0pe2g1jdo">bbc.com</a> | <a href="https://www.anthropic.com/research/riemann-zeta">anthropic.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-28853"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd3f1iyfxxz8i1e.cloudfront.net%2Fcourses%2Fcourse_image%2F703b5260dc68.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent commit to the Lattice Frontier workshop repository updates the event's online schedule by altering a midday panel slot. The 12:00 to 12:30 session, previously titled "Understanding the Anthropic results," has been renamed to a broader "Discussion."</p><p>The original title alluded to Anthropic's recent findings regarding automated cryptanalysis and vulnerabilities in cryptographic schemes. The schedule revision generalizes the session without explicitly tying it to those specific findings.</p>
 <p>Nov 30 · <a href="https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3">github.com</a> | <a href="https://news.ycombinator.com/item?id=50692564">hacker news</a></p>
-<br clear="all" />
-
-<h2>Xpanceo and Grapheal Showcase Body-Interface Technologies at Dubai Future Week</h2>
-<a name="story-28836"><img src="https://wsrv.nl/?url=https%3A%2F%2Fen.channeliam.com%2Fwp-content%2Fuploads%2F2023%2F12%2FZRTAZ773NJDINGDQBHB5SLX4W4-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>During a panel discussion at Dubai Future Week, startups Xpanceo and Grapheal highlighted emerging technologies designed to bridge the gap between human biology and computing. Xpanceo is developing smart contact lenses that combine on-eye image displays, connectivity, and health monitoring into a single interface, with a fully integrated prototype scheduled for early 2027.</p><p>Meanwhile, Grapheal presented its near-field communication smart bandages equipped with graphene-based biosensors to monitor wound healing metrics such as pH and temperature in real time. Both companies are working to make medical-grade electronics thin and flexible enough for direct contact with the body, with commercialization and regulatory submissions targeted for the late 2020s.</p>
-<p>Nov 29 · <a href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

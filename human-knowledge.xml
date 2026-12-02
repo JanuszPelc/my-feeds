@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-02T16:02:00+00:00</updated>
+  <updated>2026-12-02T17:12:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Eugen Rochko Details Objections to Large Language Models</title>
+    <link href="https://eugenrochko.com/robots" rel="alternate" />
+    <id>https://eugenrochko.com/robots::v241</id>
+    <published>2026-12-02T17:12:00+00:00</published>
+    <updated>2026-12-02T17:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.internazionale.it%2Fimages%2F2023%2F11%2F23%2F201509-md.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://eugenrochko.com/robots">eugenrochko.com</a> | <a href="https://news.ycombinator.com/item?id=50729515">hacker news</a></small></p><hr/><p>Former Mastodon lead developer Eugen Rochko has published a living document outlining his personal objections to large language models across ethical, individual, and societal dimensions. He argues that the technology relies on the industrial-scale exploitation of creative works, consumes excessive energy, and concentrates economic and political power among a small group of billionaires.</p><p>Rochko contends that widespread adoption of generative AI promotes isolation by replacing human collaboration, accelerates skill atrophy through overreliance on automated tools, and degrades cultural diversity by producing homogenized content. He suggests that outsourcing creative and critical thinking processes ultimately threatens educational standards and leaves future generations vulnerable to manipulation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.internazionale.it%2Fimages%2F2023%2F11%2F23%2F201509-md.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 23:01 UTC | #29154</small>]]></content>
+  </entry>
   <entry>
     <title>Clay Mathematics Institute Unsure If AI-Assisted Riemann Hypothesis Solution Qualifies for $1M Prize</title>
     <link href="https://www.bbc.com/news/articles/c6wy0pe2g1jdo" rel="alternate" />
@@ -173,14 +182,5 @@
     <updated>2026-11-28T13:01:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F11%2Fdata-src-image-42732c0f-cebd-445a-b3bc-ddc43e354c84-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/">404media.co</a> | <a href="https://www.nature.com/articles/s41586-026-11341-6">nature.com</a></small></p><hr/><p>Researchers analyzing hominin teeth recovered from two cave sites in southern China's Guangxi region have identified evidence of both Denisovans and a potentially unknown archaic human lineage. Dating to approximately 100,000 years ago, the teeth from the Longchuandong cave display Denisovan affinities, while those from the Chuanshandong cave do not match any known hominin species.</p><p>The findings suggest that subtropical southern China may have hosted multiple archaic Homo populations during the Middle and Late Pleistocene. Because warm, humid climates are typically unfavorable for fossil preservation, these discoveries help clarify the geographic distribution of Denisovans and point to a previously unrecognized diversity among ancient human relatives in mainland East Asia.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F11%2Fdata-src-image-42732c0f-cebd-445a-b3bc-ddc43e354c84-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 18:10 UTC | #28768</small>]]></content>
-  </entry>
-  <entry>
-    <title>Michael Nielsen Takes Down "Neural Networks and Deep Learning" Book Over AI Risk Concerns</title>
-    <link href="https://neuralnetworksanddeeplearning.com/" rel="alternate" />
-    <id>https://neuralnetworksanddeeplearning.com/::v241</id>
-    <published>2026-11-27T20:11:00+00:00</published>
-    <updated>2026-11-27T20:11:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpobierak.jeja.pl%2Fimages%2Fe%2F5%2F6%2F849319_jeden-rabin-powie-tak-a-drugi-powie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://neuralnetworksanddeeplearning.com/">neuralnetworksanddeeplearning.com</a> | <a href="https://news.ycombinator.com/item?id=50670757">hacker news</a></small></p><hr/><p>Michael Nielsen has removed his foundational online book, Neural Networks and Deep Learning, stating that he no longer wishes to help train people to contribute to frontier artificial intelligence work. He explained that his views on artificial general intelligence timescales and existential risks have drastically shifted due to the rapid acceleration of frontier labs and massive capital deployment, which he believes threaten humanity with potential catastrophe.</p><p>In an accompanying essay, Nielsen challenges the ethical justifications used by researchers at frontier AI labs, arguing that claims of mitigating risk from within are undermined by relentless scaling and broken safety commitments. He contends that the fundamental threat lies in discovering powerful, destructive technologies faster than social institutions can adapt, concluding that employment at frontier labs is an untenable choice and urging practitioners to oppose them.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpobierak.jeja.pl%2Fimages%2Fe%2F5%2F6%2F849319_jeden-rabin-powie-tak-a-drugi-powie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 06:14 UTC | #28754</small>]]></content>
   </entry>
 </feed>
