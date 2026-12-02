@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Microsoft Nears Sale of Arkane Lyon to Unnamed Buyer</h2>
+<a name="story-29046"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt33037100aeef8169%2F6a440a5eb7e2491d2be8aa27%2Farkanebladefeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microsoft is reportedly close to finalizing a deal to sell Arkane Lyon to an undisclosed buyer, averting the immediate threat of studio closure. The impending transaction follows months of uncertainty after parent company Xbox began widespread layoffs and shuttered several sibling studios earlier in 2026.</p><p>According to reports, the agreement will allow the studio to complete its upcoming game, Marvel's Blade, with a day-one launch on Xbox Game Pass. Finalization of the sale is pending the conclusion of consultations with the company's union council, with potential outcomes including an external acquisition or a management buyout led by creative director Dinga Bakaba.</p>
+<p>Dec 1 · <a href="https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox">gamedeveloper.com</a> | <a href="https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad">theverge.com</a></p>
+<br clear="all" />
+
 <h2>Blizzard Entertainment Forms Dedicated Team for Legacy Games</h2>
 <a name="story-29038"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt657a53514014e956%2F6899cd70952d16f7c586b639%2FDiablo_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Blizzard Entertainment has established a dedicated team to maintain and oversee its catalog of older legacy titles, including foundational entries in the Warcraft, StarCraft, and Diablo franchises, as well as Heroes of the Storm. Former World of Warcraft executive producer Holly Longdale is leading the new initiative as part of her Franchise Development &amp; Strategic Ventures group.</p><p>The creation of the legacy team follows recent successes with back-catalog releases and alternative-universe projects like World of Warcraft: Forever. The group will collaborate with existing development teams across Blizzard and other Microsoft-owned studios to expand and support the company's long-running intellectual properties.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28800"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.global.news.samsung.com%2Fpl%2Fwp-content%2Fuploads%2F2026%2F11%2F20122112%2FSamsung.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Samsung Electronics presented a prototype of its first humanoid robot to its board of directors, focusing on full-body control and hand manipulation capabilities. The company plans to publicly unveil the model at the Consumer Electronics Show in January.</p><p>The development reflects growing efforts among major technology firms to advance general-purpose robotics. Samsung's entry positions the company alongside industry competitors developing humanoid systems for commercial and industrial deployment.</p>
 <p>Nov 29 · <a href="https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Donald Knuth Announces Moratorium on Book Error Reports</h2>
-<a name="story-28790"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftdp-project-updates.app.cloud.gov%2Fimg%2Ferror-reports%2Fclick-file-name-download.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Donald Knuth has announced a temporary moratorium on accepting new error reports for his books, effective November 25, 2026. He stated that the rise of large language models has enabled readers to submit errata much faster than he can verify them, with a vast majority of recent reports duplicating previously submitted issues.</p><p>Knuth intends to personally review and verify all submitted errors to maintain the accuracy of his publications, but the current volume exceeds his available time. Under the temporary policy, he will not look at reports submitted after the cutoff date until he publishes updated lists of known errors for the affected books.</p>
-<p>Nov 28 · <a href="https://cs.stanford.edu/~knuth/moratorium.html">cs.stanford.edu</a> | <a href="https://news.ycombinator.com/item?id=50680168">hacker news</a></p>
 <br clear="all" />
 
 ---

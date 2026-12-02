@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-01T20:17:00+00:00</updated>
+  <updated>2026-12-01T21:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Microsoft Nears Sale of Arkane Lyon to Unnamed Buyer</title>
+    <link href="https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox" rel="alternate" />
+    <id>https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox::v241</id>
+    <published>2026-12-01T21:14:00+00:00</published>
+    <updated>2026-12-01T21:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt33037100aeef8169%2F6a440a5eb7e2491d2be8aa27%2Farkanebladefeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox">gamedeveloper.com</a> | <a href="https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad">theverge.com</a></small></p><hr/><p>Microsoft is reportedly close to finalizing a deal to sell Arkane Lyon to an undisclosed buyer, averting the immediate threat of studio closure. The impending transaction follows months of uncertainty after parent company Xbox began widespread layoffs and shuttered several sibling studios earlier in 2026.</p><p>According to reports, the agreement will allow the studio to complete its upcoming game, Marvel's Blade, with a day-one launch on Xbox Game Pass. Finalization of the sale is pending the conclusion of consultations with the company's union council, with potential outcomes including an external acquisition or a management buyout led by creative director Dinga Bakaba.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt33037100aeef8169%2F6a440a5eb7e2491d2be8aa27%2Farkanebladefeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 02:20 UTC | #29046</small>]]></content>
+  </entry>
   <entry>
     <title>Blizzard Entertainment Forms Dedicated Team for Legacy Games</title>
     <link href="https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles" rel="alternate" />

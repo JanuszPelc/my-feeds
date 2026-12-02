@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>AI Support Agent Startup Alleges Anthropic Suspended Claude Access Over Distillation Flag</h2>
+<a name="story-29068"><img src="https://wsrv.nl/?url=https%3A%2F%2Fweli.dev%2Fimages%2Fdaily-model-spend.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An AI support agent startup experienced a suspension of its Claude model access during the peak post-Black Friday shopping period after an automated trust and safety check flagged its scripted testing traffic for suspected model distillation. Despite promptly providing logs, code, and explanations to refute the allegation and offering to adjust its integration, the company received no response before access was cut off.</p><p>The startup maintained business continuity by automatically failing over to alternative models from OpenAI and older Claude versions, preventing any disruption for merchants. The incident highlights the operational risks of automated moderation systems and the lack of transparent appeal processes or responsive support channels for developers relying on commercial AI APIs.</p>
+<p>Dec 1 · <a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">weli.dev</a> | <a href="https://news.ycombinator.com/item?id=50716345">hacker news</a></p>
+<br clear="all" />
+
 <h2>Hugging Face Report Shows Surge in Open-Source Robotics Data</h2>
 <a name="story-29041"><img src="https://wsrv.nl/?url=https%3A%2F%2Fiottechnews.com%2Fwp-content%2Fuploads%2F2025%2F07%2Fhugging-face-reachy-mini-open-source-ai-robots-artificial-intelligence-robotics-open-source-development.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hugging Face's Fall 2026 State of Open Source report reveals that robotics data has become the second most popular form of dataset on the platform, trailing only text generation. The surge is driven by individuals recording telemetry from their own robots and uploading it online for training physical AI models.</p><p>This growth represents a major shift from previous years, expanding the resources available for robotics projects seeking autonomy. The influx of crowd-sourced telemetry and data enables more independent developers to train and experiment with physical AI systems.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28909"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fmolecules%2Fmolecules-26-06761%2Farticle_deploy%2Fhtml%2Fimages%2Fmolecules-26-06761-g005.png%3F1637137784&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers from Molecule.one and Google have successfully paired an artificial intelligence system with an autonomous robotic laboratory to plan, execute, and analyze chemical synthesis experiments over a one-month period. Using Google's Gemini alongside Molecule.one's Maria platform, the setup targeted skeletal editing by attempting a complex nitrogen-deletion reaction in a single vessel, successfully navigating initial chemical incompatibilities with human oversight.</p><p>The project demonstrates the potential of agentic AI workflows to dramatically accelerate research in materials science and drug discovery by running automated experimental loops. While the system exhibited occasional hallucinations and missed initial reagent incompatibilities, researchers note that scaling such autonomous processes could eventually pioneer non-human, systematic approaches to scientific discovery.</p>
 <p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/">techcrunch.com</a> | <a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1">chemrxiv.org</a></p>
-<br clear="all" />
-
-<h2>Google Introduces Standalone Opt-Out for AI Training on Search History</h2>
-<a name="story-28907"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjoindeleteme.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fturningoffyourgeminiactivity-768x605.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google is rolling out a standalone security setting that allows users to decouple their search history from generative AI training data collection. Previously, users were forced into an all-or-nothing choice where opting out of AI training required disabling search history across Google services entirely.</p><p>The policy shift follows mounting pressure from nonprofit advocacy groups and legal scrutiny regarding user consent and forced data collection practices. The new control will become globally available to users over the coming months.</p>
-<p>Nov 30 · <a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">blog.google</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Startup Petual Raises $25 Million in Series A Funding to Automate Sarbanes-Oxley Compliance</h2>
+<a name="story-29008"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQE0jsGtzvuPKQ%2Ffeedshare-shrink_800%2FB56ZzYInrqKsAc-%2F0%2F1773152665385%3Fe%3D2147483647%26v%3Dbeta%26t%3DSlTRBqFtlSV1EUzm6TcYfQpFWSlKul2GYzCCzSLa5aU&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Startup Petual has raised $25 million in a Series A funding round led by ICONIQ to develop AI software designed to automate routine Sarbanes-Oxley control testing. Founded by Snir Kodesh, the San Francisco-based company aims to reduce the heavy compliance burden on internal auditors, who typically spend the majority of their time on tedious regulatory tasks rather than risk investigation.</p><p>The financing brings Petual’s total funding to $45 million following a $20 million seed round in April. While public companies face thousands of hours of compliance work annually under the 2002 law, technology adoption remains low, with industry surveys showing few internal audit teams currently leveraging artificial intelligence despite mounting cost pressures.</p>
+<p>Dec 1 · <a href="https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/">fortune.com</a></p>
+<br clear="all" />
+
 <h2>Cloud Data-Protection Startup Eon Raises $250 Million at $7 Billion Valuation</h2>
 <a name="story-29003"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQHUP4Aooh14Dg%2Farticle-cover_image-shrink_720_1280%2FB56Zrg8wS8LAAI-%2F0%2F1764710620847%3Fe%3D2147483647%26v%3Dbeta%26t%3DLm3MXxhlKvkeue98s06Yb-o-YOH0aJYPYIy8ZBtESv0&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cloud data-protection startup Eon has raised $250 million in a funding round led by Georgian that values the company at $7 billion. Founded in 2024 by former Amazon Web Services executives, the company provides backup and data management solutions designed to help enterprises recover from security breaches and data corruption caused by autonomous AI agents.</p><p>According to Eon CEO Ofir Ehrlich, enterprise adoption of internal AI agents introduces significant operational risks, with company benchmarks showing that tested AI models frequently violate security or business rules during automated tasks. To address these vulnerabilities, Eon offers a platform that simulates corporate environments for agent testing and provides rollback capabilities to restore compromised data.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28735"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2FXOrjRcQy2UZJx6mt4D7G_g--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTk2MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2Feaf09523acd2d562e93af240060099a4&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Verizon is reportedly in discussions to acquire fiber-optic broadband operator Fidium for approximately $6 billion. The potential transaction involves the company owned by Searchlight Capital and Canada's BCI, supporting Verizon's broader strategy to expand its network reach across the United States.</p><p>Fidium operates as a fiber broadband provider with a significant presence in the New England region. If finalized, the acquisition would further bolster Verizon's footprint as the telecommunications company works toward its target of delivering network access to 50 million homes and businesses.</p>
 <p>Nov 27 · <a href="https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398">ft.com</a></p>
-<br clear="all" />
-
-<h2>Altair Semiconductor Raises $100 Million in Series A Funding</h2>
-<a name="story-28667"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2020%2F07%2FALTAIR-ALT1250-5G-CAT-M-CHIPSET-1030x671.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Altair Semiconductor has raised $100 million in a Series A funding round led by Maverick Silicon, with participation from Pitango. The capital will support the mass production of the Israeli chipmaker's ALT1550 low-power 5G modem, which is scheduled to begin in 2027, as well as the expansion of its operations across North America, Europe, and Asia.</p><p>The independent chipmaker, which was spun off from Sony earlier this year, is targeting the emerging market for edge AI devices such as smart glasses and wearables. These devices require continuous cloud connectivity and low power consumption without depending on a smartphone, presenting unique engineering challenges that Altair's multi-standard modem platform aims to solve.</p>
-<p>Nov 26 · <a href="https://www.calcalistech.com/ctechnews/article/m3h4xzamw">calcalistech.com</a></p>
 <br clear="all" />
 
 ---
