@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-01T21:15:00+00:00</updated>
+  <updated>2026-12-01T21:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Google DeepMind Releases CellGemma Open Model for Cancer Research</title>
+    <link href="https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research" rel="alternate" />
+    <id>https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research::v241</id>
+    <published>2026-12-01T21:37:00+00:00</published>
+    <updated>2026-12-01T21:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2127809177523523584%2Fimg%2FZUUU4NknNhnXYGcv.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research">thedeepview.com</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ya9by9/google_deepmind_releases_cellgemma_a_new_open/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50717614">hacker news</a></small></p><hr/><p>Google DeepMind has released CellGemma, an open foundation model designed to predict cellular responses to candidate treatments and accelerate cancer research. Built on the Gemma 4 E4B architecture, the model enables researchers to virtually screen thousands of drugs and gene targets to prioritize promising treatment strategies.</p><p>Trained on over 564 million cell states, CellGemma is lightweight enough to run locally on a single workstation GPU. In laboratory evaluations involving CAR T cell therapy, the model simulated millions of combinations to identify and validate treatments that increase antigen expression in previously resistant tumor cells.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2127809177523523584%2Fimg%2FZUUU4NknNhnXYGcv.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 03:12 UTC | #29014</small>]]></content>
+  </entry>
   <entry>
     <title>Carnegie Mellon University Launches Free Online Computer Science Lectures</title>
     <link href="https://www.cs.cmu.edu/learn/index" rel="alternate" />
