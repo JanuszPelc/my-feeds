@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Thomas Karpiniec Warns Against Redacting Lossy WebP Images</h2>
+<a name="story-29118"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fmax%2F779%2F1%2AGTx_gYCNL9XgM-fIo2PFrw.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Redacting sensitive data in lossy image formats can cause compression artifacts to leak hidden content. While JPEG limits the influence of redacted pixels to 8x8 pixel blocks, lossy WebP compression propagates changes across the entire image.</p><p>A synthetic test comparing redacted lossy WebP files reveals that differences between original text versions remain visible in untouched sections of the image. This demonstrates that using lossy WebP source material for redaction introduces security risks because pixel modifications spread globally rather than remaining contained.</p>
+<p>Dec 2 · <a href="https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html">octet-stream.net</a> | <a href="https://lobste.rs/s/pyhph5/take_care_redacting_webp_images">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50710993">hacker news</a></p>
+<br clear="all" />
+
 <h2>AWS Rebuilds Analytics Portfolio Around DuckDB to Support AI Agents</h2>
 <a name="story-29052"><img src="https://wsrv.nl/?url=https%3A%2F%2Fduckdb.org%2Fimages%2Fblog%2Fui%2Fbasics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon Web Services has announced a comprehensive overhaul of its analytics services, making the open-source analytical database engine DuckDB the underlying engine across its platform. Starting with a preview in Amazon Athena, the integration will extend through 2027 to Amazon EMR and Amazon Redshift following Amazon's acquisition of startup DuckLabs earlier in the year.</p><p>The restructuring is driven by the surge in query volumes from AI agents, which frequently outpace human users by running dozens of concurrent, rapid requests. To handle this workload efficiently without driving up infrastructure costs, AWS is leveraging DuckDB's single-server performance alongside a new open-source plugin called DuckDB Scales, which automatically distributes larger queries across multiple servers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28873"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwebsite-assets.studocu.com%2Fimg%2Fdocument_thumbnails%2F3bb8a7703a3db76659c5d73e7f623356%2Fthumb_1200_1696.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Nadim Kobeissi stated on social media that he has obtained an advance copy of a significant cryptanalytic result that Anthropic plans to publish. Kobeissi described the findings as very significant while declining to share specifics until the company releases its official announcement.</p><p>The claims coincide with unconfirmed industry rumors circulating about a major theoretical cryptanalysis breakthrough by Anthropic. Independent analysts have emphasized that Anthropic has not yet published any official papers or statements regarding the rumored breakthrough.</p>
 <p>Nov 30 · <a href="https://x.com/kaepora/status/2127356379153211694">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1y9im4v/anthropic_to_announce_it_has_cracked_advanced/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>Stephan Hagemann Configures Personal Website as Standalone Fediverse and Bluesky Account</h2>
-<a name="story-28937"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstephanhagemann.com%2Fimages%2Fposts%2F2026-10-15-architecture.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Stephan Hagemann has reconfigured his static personal website to function as its own self-hosted social media account, removing third-party bridging services like Bridgy Fed and webmention.io. The setup utilizes a Fedify-based ActivityPub service, a self-hosted Bluesky Personal Data Server, and a custom Rust webmention receiver to handle replies, likes, and mentions directly through open protocols.</p><p>While the website continues to operate as a static site built from Markdown files in a Git repository, incoming interactions are stored locally and integrated during regular site builds. Following lists are similarly maintained via a local YAML file, allowing social media publishing and interaction to run entirely through self-hosted infrastructure.</p>
-<p>Nov 30 · <a href="https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account">stephanhagemann.com</a> | <a href="https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media">lobsters</a></p>
 <br clear="all" />
 
 ---
