@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Tecolot Open-Source Native Terminal for macOS Released</h2>
+<a name="story-29074"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmac.eltima.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fmacterm.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Tecolot is a new open-source, native macOS terminal emulator built with CoreText and Metal rendering, utilizing the SwiftTerm library for terminal emulation. It features native tabs, split panes, Unicode support, TrueColor, bidirectional text, and rich keyboard and mouse protocols.</p><p>Designed for macOS 15.5 and later, the application includes 141 bundled color themes, support for importing iTerm2 color schemes, and extensive profile customization options for shells, fonts, and window behavior. Signed and notarized builds are distributed via GitHub, alongside a separate preview version for early testing.</p>
+<p>Dec 1 · <a href="https://tecolot.com/">tecolot.com</a> | <a href="https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos">lobsters</a></p>
+<br clear="all" />
+
 <h2>Mutation Coverage as a True Measure of Test Suite Effectiveness</h2>
 <a name="story-29063"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Ff_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F36ada5f5-c609-4e20-b29c-6cacbc778f2f_880x1136.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The article argues that mutation coverage—which measures how often a test suite detects deliberately injected bugs—is a superior metric for test suite effectiveness compared to traditional statement or branch coverage. While statement and branch coverage only confirm which lines or branches are executed, mutation coverage reveals hidden gaps in test logic by checking whether tests fail when small program alterations are introduced.</p><p>To demonstrate this, the essay examines a test suite for an awk expense-splitting script originally written by Ward Cunningham, showing how complete branch coverage still permitted multiple bugs to pass undetected. Although generating mutations can be streamlined using human processes or language models, mutation testing remains largely unused in professional software development despite providing a direct and meaningful measurement of bug detection capabilities.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28857"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgamesbymason.com%2Fblog%2F2026%2Fporting-nyc-to-macos%2Fgraphics-apis.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An independent developer details the process of porting a custom Vulkan-based game engine written in Zig to macOS within a single day. By leveraging translation layers such as MoltenVK and KosmicKrisp alongside bundled Vulkan libraries, the engine runs on Apple hardware without requiring a native Metal backend.</p><p>The build and deployment pipeline utilizes Zig to cross-compile binaries for both x86_64 and aarch64 architectures, which are then combined into a universal binary and packaged into an app bundle. The approach enables developers working on Linux or Windows to build, test, and ship macOS versions of their games without needing regular access to Apple hardware.</p>
 <p>Nov 30 · <a href="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/">gamesbymason.com</a> | <a href="https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one">lobsters</a></p>
-<br clear="all" />
-
-<h2>Bannedfromgoogle Provides Step-by-Step Migration Guides for Locked-Out Users</h2>
-<a name="story-28856"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2019%2F11%2Fmarkiplier-fans-google-account-disabled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bannedfromgoogle is an independent online resource that provides step-by-step migration paths for individuals locked out of their Google accounts or planning ahead for potential access loss. The platform offers 19 distinct service guides covering critical dependencies such as Gmail, Google Authenticator, Chrome passwords, and Google Voice.</p><p>The resource emphasizes that while filing an appeal with Google is necessary, account restoration cannot be guaranteed, making a proactive continuity plan essential. It focuses heavily on identity and authentication services, detailing how losing a primary email or two-factor authentication app can cascade into losing access to unrelated third-party accounts.</p>
-<p>Nov 30 · <a href="https://bannedfromgoogle.com/">bannedfromgoogle.com</a> | <a href="https://news.ycombinator.com/item?id=50693315">hacker news</a></p>
 <br clear="all" />
 
 ---

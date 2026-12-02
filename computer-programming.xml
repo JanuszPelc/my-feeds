@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-01T19:03:00+00:00</updated>
+  <updated>2026-12-01T21:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Tecolot Open-Source Native Terminal for macOS Released</title>
+    <link href="https://tecolot.com/" rel="alternate" />
+    <id>https://tecolot.com/::v241</id>
+    <published>2026-12-01T21:49:00+00:00</published>
+    <updated>2026-12-01T21:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmac.eltima.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fmacterm.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://tecolot.com/">tecolot.com</a> | <a href="https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos">lobsters</a></small></p><hr/><p>Tecolot is a new open-source, native macOS terminal emulator built with CoreText and Metal rendering, utilizing the SwiftTerm library for terminal emulation. It features native tabs, split panes, Unicode support, TrueColor, bidirectional text, and rich keyboard and mouse protocols.</p><p>Designed for macOS 15.5 and later, the application includes 141 bundled color themes, support for importing iTerm2 color schemes, and extensive profile customization options for shells, fonts, and window behavior. Signed and notarized builds are distributed via GitHub, alongside a separate preview version for early testing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmac.eltima.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fmacterm.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 04:24 UTC | #29074</small>]]></content>
+  </entry>
   <entry>
     <title>Mutation Coverage as a True Measure of Test Suite Effectiveness</title>
     <link href="https://entropicthoughts.com/killed-any-mutants-recently" rel="alternate" />
