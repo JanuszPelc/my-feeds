@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Foundation Holds $167 Billion in Assets to Become Largest U.S. Charity</h2>
+<a name="story-29069"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F10%2F30%2Ftechnology%2F2025-10-07-openai-funding-index%2F2025-10-07-openai-funding-index-videoSixteenByNine3000-v5.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A recent tax filing indicates that the OpenAI Foundation held rights to $26.8 billion in for-profit OpenAI shares and $140.2 billion in OpenAI equity at the end of 2025. This valuation elevates the nonprofit organization to the status of the largest charity in the United States.</p><p>The massive asset holding highlights the unprecedented intersection of commercial artificial intelligence development and philanthropic structures. The foundation's vast scale has also sparked discussions within the philanthropic sector regarding the governance and influence of mega-nonprofits tied to private tech companies.</p>
+<p>Dec 2 · <a href="https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html?unlocked_article_code=1.U1E.iTa7.aKVtgREELMc6&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Healthcare VP Kimberly Powell on Leave Following Reports of Relationship With CEO Jensen Huang</h2>
 <a name="story-29050"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.marktechpost.com%2Fwp-content%2Fuploads%2F2022%2F04%2FInterview-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Corp. Healthcare Vice President Kimberly Powell is on leave and has been absent from the office and internal communication channels following reports of a relationship with Chief Executive Officer Jensen Huang. Powell reported directly to Huang and led the company's healthcare division.</p><p>The situation emerged as internal and external attention focused on the reported relationship, though neither executive has publicly commented. The absence marks a significant development for a key operational leader within the chipmaker's healthcare technology initiatives.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-28964"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.deepnewz.com%2Fimages%2Fbytedance-alibaba-tencent-order-over-16-billion-nvidia-h20-ai-chips-q1-2025-amid-93092ef0%2F36012b51ebb0c2f46151f94b917d1f779e9d59f125793d00e6553cdf4889530e.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK-based neocloud provider Nscale has established approximately $3 billion in compute leasing agreements with major Chinese customers, including ByteDance and Tencent. These arrangements provide Chinese firms with extensive access to advanced Nvidia hardware through international data center infrastructure.</p><p>Under the agreements, Tencent will access 6,000 Nvidia GB300 chips in Indonesia, building on previous disclosures revealing that ByteDance accounted for the vast majority of Nscale's 2025 revenue through rentals of Nvidia B200 chips in Norway. While these transactions are structured to comply with current laws, they highlight ongoing regulatory and reputational scrutiny surrounding how Chinese technology companies bypass domestic constraints to utilize restricted US artificial intelligence hardware.</p>
 <p>Dec 1 · <a href="https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f">ft.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Extends Funding Round Deadline After Lowering Target and Valuation</h2>
-<a name="story-28963"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatawrapper.dwcdn.net%2FLCGtE%2Ffull.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has extended the deadline for investors to participate in its latest funding round after scaling back its initial goals. The company reduced its fundraising target from $30 billion to $20 billion and lowered its valuation target from over $1.4 trillion to $1.25 trillion.</p><p>The adjustments reflect challenges in closing the massive capital raise amid shifting market conditions and investor sentiment. Despite lowering the financial thresholds, the company has faced difficulties finalizing the round, prompting the timeline extension for interested parties.</p>
-<p>Dec 1 · <a href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26">ft.com</a></p>
 <br clear="all" />
 
 ---
