@@ -39,7 +39,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Tencent, Alibaba, and ByteDance Shift Nvidia Budgets to Local Suppliers Amid US Export Curbs</h2>
 <a name="story-29080"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.eenewseurope.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fnvidia-ai-processors-us-china-flags-800x600-c-default.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tencent, Alibaba, and ByteDance are redirecting portions of their 2027 Nvidia chip lease and purchase budgets toward domestic suppliers. The shift comes as the United States tightens restrictions on remote access to advanced semiconductors and closes overseas data center loopholes for Chinese firms.</p><p>The reallocation reflects a broader pivot within China's tech sector toward domestic alternatives for artificial intelligence infrastructure. Analysts note that increasing regulatory pressures and limited availability of high-end foreign processors are accelerating the adoption of homegrown AI accelerators.</p>
-<p>Dec 2 · <a href="https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/">reuters.com</a></p>
+<p>Dec 2 · <a href="https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ybb9bx/tencent_alibaba_and_bytedance_shift_nvidia/">r/technology</a></p>
 <br clear="all" />
 
 <h2>US Representative Gregory Meeks States Jensen Huang Acknowledged Nvidia Chip Diversion to China</h2>
