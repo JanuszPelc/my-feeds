@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Continuwuity v26.11.0 Matrix Chat Server Released</h2>
+<a name="story-29147"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdocs.nano.org%2Fassets%2Fimages%2Fsocial%2Freleases%2Frelease-v26-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Continuwuity v26.11.0 has been released, introducing several new features and bug fixes for the community-driven Matrix chat server. Key additions include appservice support for typing indicators and read receipts, QR code login capabilities via MSC4388, and thread read receipt handling.</p><p>The update also enables Continuwuity servers to act as key notaries in the trusted_servers list, adds support for custom DNS servers, switches to the mimalloc memory allocator, and disables experimental features by default. Additionally, the release addresses multiple security advisories and improves database performance.</p>
+<p>Dec 2 · <a href="https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0">forgejo.ellis.link</a> | <a href="https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0">lobsters</a></p>
+<br clear="all" />
+
 <h2>Hare Programming Language 0.26.3 Released</h2>
 <a name="story-29095"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F68423216%2F97669562-5742bf80-1abf-11eb-8dd2-c5b3688f7135.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Drew DeVault has released Hare 0.26.3, introducing a variety of bug fixes, standard library enhancements, and new language features for the systems programming language. The release maintains compatibility with version 1.3 of QBE while setting the stage for future updates.</p><p>Key additions include concise if..let expressions, flexible module configuration through hare.ini files, compile-time @defined checks, and a new crypto::x509 module for certificate parsing and validation. The release also implements several breaking changes, such as splitting low-level runtime components into rt::, sys::, and arch:: namespaces, alongside a preview of an upcoming mutability overhaul.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28932"><img src="https://wsrv.nl/?url=https%3A%2F%2Foylenshpeegul.gitlab.io%2Fblog%2Fposts%2F20250123%2Froc-in-emacs.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Roc programming language has released version 0.1.0, marking its first numbered release after eight years of development. Designed to be fast, friendly, and functional, the language combines memory safety and reliability guarantees with performance approaching languages like Rust and C++.</p><p>Version 0.1.0 supports compilation to standalone binaries with hot reloading or WebAssembly, integrating Hindley-Milner type inference with purity inference and static dispatch. While not yet a stable 1.0 release, the project features robust tooling, a standard library, and community benchmarks demonstrating fast build feedback loops and high server throughput.</p>
 <p>Nov 30 · <a href="https://rtfeldman.com/roc-0.1.0">rtfeldman.com</a> | <a href="https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50698834">hacker news</a></p>
-<br clear="all" />
-
-<h2>Marcin Wichary Examines the Evolution of Computer Power Buttons and Shutdown Prompts</h2>
-<a name="story-28891"><img src="https://wsrv.nl/?url=https%3A%2F%2Funsung.aresluna.org%2F_media%2Fthis-message-has-been-on-the-screen-for-almost-two-hours-now%2F7.1088w.avif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Designer and writer Marcin Wichary explores the historical evolution of computer power buttons, tracing their shift from physical electrical switches to software-controlled signals. This transition introduced power-by-wire mechanics and standardized hardware failsafes, such as holding the button to force a shutdown when operating systems become unresponsive.</p><p>The essay highlights a modern phenomenon where Windows displays a prompt asking users to release the power button while it attempts to finish background tasks. Wichary notes that this complex behavior can sometimes lead to failure modes where systems freeze indefinitely on the shutdown screen, reflecting the growing intricacy of a once-simple interaction.</p>
-<p>Nov 30 · <a href="https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/">unsung.aresluna.org</a> | <a href="https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50680841">hacker news</a></p>
 <br clear="all" />
 
 ---

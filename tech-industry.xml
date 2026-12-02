@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-02T13:39:00+00:00</updated>
+  <updated>2026-12-02T16:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Instagram Limits Reach of Undisclosed Realistic AI-Generated Content</title>
+    <link href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/::v241</id>
+    <published>2026-12-02T16:01:00+00:00</published>
+    <updated>2026-12-02T16:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIG_-AI-metadata-bottom-sheet_1x1-black.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/">techcrunch.com</a> | <a href="https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/">about.fb.com</a></small></p><hr/><p>Instagram has announced policy updates to restrict the reach of realistic AI-generated content that lacks proper disclosure. Posts that could be mistaken for authentic photos must now carry an AI label, while stylized works such as cartoons and minor edits are exempt.</p><p>Under the updated rules, unlabeled realistic AI posts will be excluded from recommendations to new audiences, and repeat offenders risk losing recommendation eligibility for their entire profile. Additionally, Meta is updating Facebook pages to use an "AI-generated Page" label for accounts posting AI content featuring generated people, applying similar distribution restrictions to non-compliant pages.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIG_-AI-metadata-bottom-sheet_1x1-black.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 21:10 UTC | #29126</small>]]></content>
+  </entry>
   <entry>
     <title>Stripe and Shopify Release Holiday Data on AI Agent Shopping</title>
     <link href="https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html?unlocked_article_code=1.UlE.lCxz.NOVlqnlA8gr5&amp;smid=url-share" rel="alternate" />
