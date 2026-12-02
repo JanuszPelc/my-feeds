@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Scaler Music Releases Scaler Liquify Dynamic Musical Processor</h2>
+<a name="story-29119"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscaler-liquify-drums-musical-saturate.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Scaler Music has released Scaler Liquify, a dynamic musical processor designed to combine analog-inspired hardware emulation with the company's patented harmonic technology. Developed under the direction of founder Davide Carbone, the plugin incorporates five distinct processing stages: Harmony, Color, Air, Width, and Space.</p><p>The Harmony stage utilizes key- and scale-aware processing to enhance in-key frequencies, while the remaining stages provide harmonic saturation, high-frequency enhancement, multiband stereo widening, and plate-inspired ambience. Available in VST3, AU, and AAX formats for Windows and macOS, the software is offered at an introductory price of $69 before rising to $99.</p>
+<p>Dec 2 · <a href="https://www.kvraudio.com/news/scaler-music-releases-scaler-liquify-70326?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70326">kvraudio.com</a> | <a href="https://scalermusic.com/products/scaler-liquify/">scalermusic.com</a></p>
+<br clear="all" />
+
 <h2>Pssst Instruments Releases Avant-Gardist Prepared Piano Plugin</h2>
 <a name="story-29097"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Favant-gardist-vst-gui-shade-1888x1348.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Pssst Instruments has released version 1.6 of Avant-Gardist, transitioning its tonally prepared cinematic piano from a Kontakt library into a native VST3, AU, and AAX plugin alongside a standalone application for Windows and macOS. The instrument no longer requires Kontakt to operate.</p><p>The update introduces a tight mode for fast playing, single-key tuning, round-robin modes, preset saving and loading, and a new "WOW" effect. Avant-Gardist is currently available for an introductory price of $89, with free updates for existing owners who retain access to the legacy Kontakt version.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28905"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmagneticmag.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_4819-1536x1152.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Telepathic Instruments has released Orchid V, a software plugin version of its hardware chord generator. Available for $149, the VST3 and AU plugin runs on macOS and Windows, enabling users to generate complex chords and basslines using the company's OrChords technology without external hardware.</p><p>The plugin includes over 70 presets designed by Tame Impala’s Kevin Parker using the redesigned Pistil 2.0 soft synth, which is bundled free with the software. Orchid V features multiple performance modes, key-locking capabilities, and voicing controls, expanding access to the songwriting tool previously restricted to the physical device.</p>
 <p>Nov 30 · <a href="https://musictech.com/news/gear/telepathic-instruments-orchid-v/">musictech.com</a> | <a href="https://telepathicinstruments.com/">telepathicinstruments.com</a></p>
-<br clear="all" />
-
-<h2>The Crow Hill Company Releases GUM Virtual Instrument Plugin</h2>
-<a name="story-28903"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FCrow-Hill-Company-Launches-Marshal-Brass-Virtual-Instrument-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Crow Hill Company has released GUM, a virtual instrument plugin that reimagines the 1991 General MIDI standard's 128-instrument list. Designed as a tribute to MIDI, the plugin provides production-ready sounds organized into banks of eight, launching with an initial bank of acoustic and electric pianos, harpsichords, and clavinet.</p><p>GUM is available in free and Pro editions supporting AU, VST, VST3, and AAX formats on macOS and Windows. While both tiers include the same instrument set, the free version features fewer dynamic layers and omits advanced articulations like round robins, whereas the Pro version utilizes tiered introductory pricing that increases as new instrument banks are added.</p>
-<p>Nov 30 · <a href="https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/">bedroomproducersblog.com</a> | <a href="https://thecrowhillcompany.com/tools/gum-free/">thecrowhillcompany.com</a></p>
 <br clear="all" />
 
 ---
