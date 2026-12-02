@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-02T09:03:00+00:00</updated>
+  <updated>2026-12-02T09:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Tencent, Alibaba, and ByteDance Shift Nvidia Budgets to Local Suppliers Amid US Export Curbs</title>
+    <link href="https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/" rel="alternate" />
+    <id>https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/::v241</id>
+    <published>2026-12-02T09:09:00+00:00</published>
+    <updated>2026-12-02T09:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.eenewseurope.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fnvidia-ai-processors-us-china-flags-800x600-c-default.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/">reuters.com</a></small></p><hr/><p>Tencent, Alibaba, and ByteDance are redirecting portions of their 2027 Nvidia chip lease and purchase budgets toward domestic suppliers. The shift comes as the United States tightens restrictions on remote access to advanced semiconductors and closes overseas data center loopholes for Chinese firms.</p><p>The reallocation reflects a broader pivot within China's tech sector toward domestic alternatives for artificial intelligence infrastructure. Analysts note that increasing regulatory pressures and limited availability of high-end foreign processors are accelerating the adoption of homegrown AI accelerators.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.eenewseurope.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fnvidia-ai-processors-us-china-flags-800x600-c-default.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 15:54 UTC | #29080</small>]]></content>
+  </entry>
   <entry>
     <title>US Representative Gregory Meeks States Jensen Huang Acknowledged Nvidia Chip Diversion to China</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china" rel="alternate" />
