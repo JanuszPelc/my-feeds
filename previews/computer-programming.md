@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Anthropic Evaluates LLM Methods for Finding Software Logic Bugs</h2>
+<a name="story-29189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F987941788%2Foriginal%2F0341b17dab%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic researchers have evaluated several methods for using large language models to identify software logic bugs that lack traditional bug oracles, testing the approaches against a benchmark of 21 historical bugs.</p><p>The evaluation demonstrated that simpler agentic code reviews significantly outperformed complex tooling like LLM-guided fuzzing and symbolic execution, rediscovering a large share of historical bugs without human hints. Building on these findings, the researchers applied agentic code review to uncover previously unknown logic bugs in Caliptra, macOS, eBPF, and the Rust compiler.</p>
+<p>Dec 3 · <a href="https://www.anthropic.com/research/finding-logic-bugs">anthropic.com</a></p>
+<br clear="all" />
+
 <h2>NixOS 26.11 “Zokor” Released</h2>
 <a name="story-29261"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnixos.org%2F_astro%2Fnixos-logo-26.11-zokor-lores.DYizLfOF_ZVV3a9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>NixOS 26.11, codenamed “Zokor,” has been officially released by maintainers Scrumplex and yayayayaka. Built with contributions from thousands of developers, this version introduces thousands of new packages and configuration modules while updating core components like GNOME to version 51 and GCC to version 16.</p><p>This release will receive bug fixes and security updates for seven months until June 30, 2027, replacing the now-deprecated 26.05 “Yarara” release. The update process incorporates substantial package additions, updates, and cleanups to maintain stability and security across the Nixpkgs ecosystem.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29058"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgenerate-slides%2Fphotos700%2Fllm-slides%2FSlide26.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software engineer Ohad Ravid has published an essay categorizing and ranking recurring low-value code patterns, or code slop, inspired by automated generation trends and software design anti-patterns. The list evaluates various problematic constructs, ranging from over-engineered god classes and redundant validation checks to paranoia-driven tests and regex-based parsing.</p><p>Each identified pattern is scored according to its perceived sloppiness and potential severity, with specific recommended treatments provided to help developers refactor or remove low-quality code from production codebases. The essay emphasizes identifying root design flaws rather than applying superficial fixes to generated code.</p>
 <p>Dec 1 · <a href="https://ohadravid.github.io/posts/2026-11-list-of-slop/">ohadravid.github.io</a> | <a href="https://lobste.rs/s/5kmyma/big_list_slop">lobsters</a></p>
-<br clear="all" />
-
-<h2>Advent of Code 2026 Programming Event Underway</h2>
-<a name="story-29053"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.realpython.com%2Fmedia%2FAdvent-of-Code_Watermarked.2d5957556c51.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Advent of Code 2026 has launched its annual series of programming puzzles designed for participants of all skill levels. The event offers daily challenges throughout December that can be solved using any programming language.</p><p>The platform relies on corporate partnerships to sustain operations, listing sponsors such as Boot.dev and JPMorgan Chase. Participants can access the daily puzzle calendar directly through the event's official website.</p>
-<p>Dec 1 · <a href="https://adventofcode.com/2026">adventofcode.com</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></p>
 <br clear="all" />
 
 ---

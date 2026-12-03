@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-03T14:27:00+00:00</updated>
+  <updated>2026-12-03T14:42:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Five Circles Free Vangelis-Inspired Kontakt Instrument Released</title>
+    <link href="https://bedroomproducersblog.com/2026/12/03/five-circles-vangelis-kontakt/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/03/five-circles-vangelis-kontakt/::v241</id>
+    <published>2026-12-03T14:42:00+00:00</published>
+    <updated>2026-12-03T14:42:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fhyperbits.com%2Fimages%2Fblog%2Ffree-kontakt-libraries%2Fhyperbits-free-kontakt-libraries-rev.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/03/five-circles-vangelis-kontakt/">bedroomproducersblog.com</a> | <a href="https://robinibbo6.wixsite.com/digital-meltdown/free-synth">robinibbo6.wixsite.com</a></small></p><hr/><p>Five Circles is a free Kontakt instrument developed by Ibbo as a tribute to composer Vangelis, utilizing sound sources from a Nord Lead synthesizer to emulate classic analog textures. The library is designed to capture vintage synthesizer characteristics and requires the full version of Native Instruments Kontakt to operate.</p><p>The instrument includes a built-in Lexicon 224 convolution reverb and provides an unprotected Kontakt script, allowing users to modify and customize the underlying code. The project is available as a free direct download from the developer's digital distribution page.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fhyperbits.com%2Fimages%2Fblog%2Ffree-kontakt-libraries%2Fhyperbits-free-kontakt-libraries-rev.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 19:48 UTC | #29227</small>]]></content>
+  </entry>
   <entry>
     <title>u-he Announces Tyrell Pro Synthesizer</title>
     <link href="https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/" rel="alternate" />

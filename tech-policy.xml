@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
+    <title>Airwars and AI Now Institute Launch Anatomy of an AI Kill Chain Interactive</title>
+    <link href="https://ai-killchain.airwars.org" rel="alternate" />
+    <id>https://ai-killchain.airwars.org::v241</id>
+    <published>2026-12-03T14:32:00+00:00</published>
+    <updated>2026-12-03T14:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdeveloper-blogs.nvidia.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fimage2-2-png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ai-killchain.airwars.org">ai-killchain.airwars.org</a> | <a href="https://news.ycombinator.com/item?id=50742477">hacker news</a></small></p><hr/><p>Airwars and the AI Now Institute have released a digital interactive project titled "Anatomy of an AI Kill Chain," which examines the integration of artificial intelligence into modern military operations. The project traces a fictional scenario between two warring nations to demonstrate how automated decision support systems, geofencing, natural language translation, and social scoring algorithms are applied across military targeting phases.</p><p>The initiative highlights critical operational hazards, including algorithmic over-classification of civilians, translation errors caused by large language models, and compressed decision-making timelines that promote automation bias. By dissecting these technological vulnerabilities, the project aims to expose the risks of relying on flawed automated data in high-stakes combat environments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeveloper-blogs.nvidia.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fimage2-2-png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 19:46 UTC | #29269</small>]]></content>
+  </entry>
+  <entry>
     <title>U.S. Chipmakers Face Communication Barriers Amid Capitol Hill Export Control Debates</title>
     <link href="https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846" rel="alternate" />
     <id>https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846::v241</id>
