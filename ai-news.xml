@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-02T14:37:00+00:00</updated>
+  <updated>2026-12-02T20:52:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Google Announces Gemini 4 Live and Gemini 4 Live Translate</title>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" rel="alternate" />
+    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/::v241</id>
+    <published>2026-12-02T20:52:00+00:00</published>
+    <updated>2026-12-02T20:52:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.neowin.com%2Fnews%2Fimages%2Fuploaded%2F2025%2F05%2F1746855052_google_gemini_live.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1yb5iic/new_gemini_4_models_are_here_gemini_4_live_over_3/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50732125">hacker news</a></small></p><hr/><p>Google has announced Gemini 4 Live and Gemini 4 Live Translate, two real-time audio models designed to deliver faster conversations and live speech translation. Gemini 4 Live cuts initial audio latency to 0.39 seconds—more than three times faster than its predecessor—while adding adjustable reasoning levels, proactive video capabilities, and custom voice replication. Gemini 4 Live Translate reduces initial translation latency to under two seconds across more than 70 languages and features built-in echo reduction for clearer hands-free usage.</p><p>Both models are rolling out across Google AI Studio, the Gemini Live API, the Gemini app, Search Live, Google Translate, and Google Meet, with upcoming availability in Gemini for business and Google's intelligent eyewear. Developers gain access to over 2,000 expressive preset voices, while all generated audio streams incorporate SynthID watermarking for provenance detection.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.neowin.com%2Fnews%2Fimages%2Fuploaded%2F2025%2F05%2F1746855052_google_gemini_live.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 03:36 UTC | #29135</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Expands Dots Agent to ChatGPT Plus and International Markets</title>
     <link href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/" rel="alternate" />
