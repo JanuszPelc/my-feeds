@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Nvidia General Counsel Tim Teter Testifies Before House Committee on Congressional Scrutiny</h2>
+<a name="story-29163"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.khoahocdoisong.vn%2Fimages%2F8ac35c26b9ee34ca8e0cd1041be7c18a65a05f284a660115194ea261381b790718cdce39736a23a05df25276552fc8fc%2Fg23g-f4acaayrtk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia general counsel Tim Teter testified in a closed-door congressional hearing regarding the company's compliance measures and interactions involving executives and national security concerns. According to lawmakers, Teter's statements contradicted previous testimony provided by Nvidia CEO Jensen Huang, highlighting discrepancies in how leadership addressed questions about export controls and business relationships.</p><p>The inquiry comes as Nvidia faces heightened scrutiny from U.S. lawmakers over advanced semiconductor compliance and potential chip diversions to China. While House committee leaders praised Teter for his forthrightness during the briefing, the conflicting accounts from company leadership have added urgency to ongoing legislative oversight and forthcoming public hearings.</p>
+<p>Dec 3 · <a href="https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>California Sues Kalshi Over Alleged Illegal Sports Gambling</h2>
 <a name="story-29149"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgotravelcalifornia.com%2Fwp-content%2Fuploads%2F2022%2F08%2Flos-angeles-attractions-feature.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>California has filed a lawsuit against prediction markets platform Kalshi, alleging that the company violates state penal laws by operating an illegal sports betting and bookmaking service. Filed in Sacramento Superior Court by Attorney General Rob Bonta, the legal action targets Kalshi's sports event contracts as unlawful gambling.</p><p>Kalshi currently estimates that it has approximately three million users within the state. The lawsuit makes California the largest state to target the platform, following similar legal challenges from other jurisdictions regarding prediction markets offering sports-related contracts.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29061"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1WPrJb.img%3Fw%3D749%26h%3D421%26m%3D6%26x%3D394%26y%3D80%26s%3D220%26d%3D220&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Commerce Secretary Howard Lutnick has reportedly reversed his decision and is no longer willing to voluntarily appear before the Senate Banking Committee to discuss U.S. chip exports amid an ongoing controversy regarding Nvidia enforcement.</p><p>Senator John Kennedy stated that Lutnick backed out of the scheduled hearing, prompting committee leadership to threaten subpoenas and intensifying congressional scrutiny over how export restrictions were managed.</p>
 <p>Dec 2 · <a href="https://www.usatoday.com/story/news/politics/2026/12/01/howard-lutnick-testify-congress-nvidia-john-kennedy/93038660007/">usatoday.com</a></p>
-<br clear="all" />
-
-<h2>US House Passes BAAJA Energy Permitting and Grid Reform Bill</h2>
-<a name="story-29060"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwp.technologyreview.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fbaaja-energy.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The U.S. House passed the Bipartisan American Affordability and Jobs Act, a sweeping overhaul of environmental and permitting laws designed to accelerate energy project development. The legislation also includes provisions requiring data centers to cover a larger portion of electrical grid upgrade costs.</p><p>The measure emerged from extensive bipartisan negotiations and lobbying, marking one of the most significant legislative revisions to federal permitting processes in decades. President Trump stated that he intends to sign the bill into law following congressional approval.</p>
-<p>Dec 2 · <a href="https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html?unlocked_article_code=1.UlE.wgEp.NIcrKizcET9-&smid=url-share">nytimes.com</a> | <a href="https://www.everycrsreport.com/reports/R49506.html">everycrsreport.com</a></p>
 <br clear="all" />
 
 ---
