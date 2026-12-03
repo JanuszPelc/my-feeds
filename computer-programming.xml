@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-03T03:55:00+00:00</updated>
+  <updated>2026-12-03T03:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Difference Between en-GB and en_GB Language Tags in HTML and Open Graph Protocol</title>
+    <link href="https://www.htmhell.dev/adventcalendar/2026/1/" rel="alternate" />
+    <id>https://www.htmhell.dev/adventcalendar/2026/1/::v241</id>
+    <published>2026-12-03T03:59:00+00:00</published>
+    <updated>2026-12-03T03:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.braze.com%2Fdocs%2Fassets%2Fimg%2Fmulti-language_support%2Fselect_locale_type.png%3Fe468b34115905696cc61ddc3ad6167db&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.htmhell.dev/adventcalendar/2026/1/">htmhell.dev</a> | <a href="https://ogp.me/#optional">ogp.me</a> | <a href="https://lobste.rs/s/seegdh/html_esoterica_en_gb_vs_en_gb">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50711763">hacker news</a></small></p><hr/><p>The article explains the technical distinction between the hyphenated `en-GB` format used in HTML's `lang` attribute and the underscored `en_GB` format used in the Open Graph Protocol's `og:locale` meta tag. While `lang` follows BCP 47 standards to specify the primary language of an element's content, `og:locale` is used to define the locale of the metadata itself, which is why it may differ from the page's primary language.</p><p>The author argues that a locale is distinct from a language because it incorporates regional conventions such as collation, currency symbols, and date-time formatting, which are often governed by POSIX standards (ISO/IEC 15897) rather than linguistic standards. Because Open Graph Protocol development has largely stalled, the author suggests that replacing `og:locale` with `lang` attributes on specific meta elements would be a more modern and precise way to handle language specificity.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.braze.com%2Fdocs%2Fassets%2Fimg%2Fmulti-language_support%2Fselect_locale_type.png%3Fe468b34115905696cc61ddc3ad6167db&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 13:32 UTC | #29210</small>]]></content>
+  </entry>
   <entry>
     <title>Marc Hertzog Discusses the Impact of AI on Freelance Web Development</title>
     <link href="https://marcarea.com/weblog/2026/11/04/ai-and-me" rel="alternate" />
