@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-03T03:24:00+00:00</updated>
+  <updated>2026-12-03T09:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Telegram Integrates Gram Staking, Voice AI Agent, and TON Prediction Market Support</title>
+    <link href="https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524" rel="alternate" />
+    <id>https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524::v241</id>
+    <published>2026-12-03T09:20:00+00:00</published>
+    <updated>2026-12-03T09:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fn.sinaimg.cn%2Fspider20260417%2F25%2Fw1080h545%2F20260417%2Fb6c5-277002c450b175c9ea2ec364ecca8953.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524">theblock.co</a></small></p><hr/><p>Telegram has integrated a native liquid staking protocol for Gram tokens, introduced a voice-controlled AI agent named Dictator, and backed the community-built Telemarket prediction market on the TON blockchain. Announced at the Blockchain Life 2026 conference in Dubai, the updates form part of the sixth phase of the "Make TON Great Again" roadmap aimed at expanding onchain utility and network performance.</p><p>Alongside these wallet and AI tool additions, former TON Foundation president Steve Yun announced the creation of the Gram Foundation to oversee governance and decentralization efforts within the ecosystem. The overhaul also includes algorithmic newsfeed promotions, developer tools, and free serverless hosting to encourage further application building on the network.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fn.sinaimg.cn%2Fspider20260417%2F25%2Fw1080h545%2F20260417%2Fb6c5-277002c450b175c9ea2ec364ecca8953.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 16:51 UTC | #29179</small>]]></content>
+  </entry>
   <entry>
     <title>Dwarkesh Patel Proposes Mandatory Public Deployment for Frontier AI Models</title>
     <link href="https://www.dwarkesh.com/p/no-internal-external-gap" rel="alternate" />
