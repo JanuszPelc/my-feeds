@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Jensen Huang Appears at Nvidia GTC Conference Following Capitol Hill Testimony</h2>
+<a name="story-29124"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnvidia-ceo-jensen-huang-arrives-150576668.jpg%3Fquality%3D75%26strip%3Dall%26w%3D2048&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC developer conference in Washington, D.C., following his testimony on Capitol Hill. Huang had missed the opening day of the event due to congressional questioning regarding export control compliance and chip sales to China.</p><p>The conference schedule had been planned before Huang faced inquiries concerning his relationship with a neocloud executive alleged to be an intelligence asset. Attendees noted a distinct shift in atmosphere during his absence on the first day before his unexpected arrival on Wednesday.</p>
+<p>Dec 2 · <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>SpaceX and Tesla Operate Terafab Joint Venture Ahead of Potential Merger</h2>
 <a name="story-29112"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.evshift.com%2Fwp-content%2Fuploads%2F2026%2F03%2F1774324001_musk-768x574.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100 million square feet of semiconductor manufacturing space. The project advances ahead of a potential merger intended to combine Elon Musk’s major business enterprises.</p><p>The initiative aims to scale up advanced chip production to support growing artificial intelligence and hardware demands across Musk's companies. This collaboration reflects the deepening integration of resources and infrastructure between Tesla, SpaceX, and related ventures.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29004"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.news.bitcoin.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fhu88888.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hut 8 signed an 18-year, $7.2 billion lease agreement with an unnamed frontier AI model developer to launch its first in-house data center build-out. The project will utilize approximately 200 megawatts of energized utility capacity and is scheduled for completion in the second quarter of 2027.</p><p>The agreement is projected to generate an average of $400 million in annual net operating income, with two 10-year renewal options that could extend the total contract value to $21.3 billion. The transaction increases Hut 8's total contracted AI lease value to $35.4 billion as the former bitcoin miner expands its footprint in AI infrastructure hosting.</p>
 <p>Dec 1 · <a href="https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243">theblock.co</a> | <a href="https://www.prnewswire.com/news-releases/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out-302953517.html">prnewswire.com</a></p>
-<br clear="all" />
-
-<h2>Recent Tech Advertisements Reflect Disconnect Between Silicon Valley and Consumers</h2>
-<a name="story-29010"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmllehmdz0sx3.i.optimole.com%2Fw%3A1536%2Fh%3A1027%2Fq%3Amauto%2Ff%3Abest%2Fig%3Aavif%2Fhttps%3A%2F%2Ffraudblocker.com%2Fwp-content%2Fuploads%2F2025%2F05%2Ftop-ai-ad-mistakes-artisan-ai-campaign.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Recent marketing campaigns from major technology companies, including OpenAI, Microsoft, Apple, Meta, and Anthropic, increasingly misread consumer desires by portraying humans as inept, helpless, or burdened by inefficient daily tasks. Rather than inspiring users, these advertisements depict AI tools and smart devices rescuing users from mundane challenges or promoting dystopian existential dread, revealing a deep-seated disconnect between Silicon Valley and the public.</p><p>This trend builds on long-standing consumerist strategies analyzed by sociologist Stuart Ewen, where corporations frame technological intrusion as an unavoidable reality while positioning themselves as the sole arbiters of efficiency. While some firms attempt to pivot from apocalyptic messaging toward optimistic healthcare and security promises, these commercials ultimately treat humans as data points and reinforce the perception that users are exiles from their own agency.</p>
-<p>Dec 1 · <a href="https://www.404media.co/the-golden-era-of-bad-tech-ads/">404media.co</a></p>
 <br clear="all" />
 
 ---

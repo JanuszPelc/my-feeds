@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-02T18:58:00+00:00</updated>
+  <updated>2026-12-02T19:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Jensen Huang Appears at Nvidia GTC Conference Following Capitol Hill Testimony</title>
+    <link href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html::v241</id>
+    <published>2026-12-02T19:33:00+00:00</published>
+    <updated>2026-12-02T19:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnvidia-ceo-jensen-huang-arrives-150576668.jpg%3Fquality%3D75%26strip%3Dall%26w%3D2048&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html">cnbc.com</a></small></p><hr/><p>Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC developer conference in Washington, D.C., following his testimony on Capitol Hill. Huang had missed the opening day of the event due to congressional questioning regarding export control compliance and chip sales to China.</p><p>The conference schedule had been planned before Huang faced inquiries concerning his relationship with a neocloud executive alleged to be an intelligence asset. Attendees noted a distinct shift in atmosphere during his absence on the first day before his unexpected arrival on Wednesday.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnvidia-ceo-jensen-huang-arrives-150576668.jpg%3Fquality%3D75%26strip%3Dall%26w%3D2048&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 01:40 UTC | #29124</small>]]></content>
+  </entry>
   <entry>
     <title>SpaceX and Tesla Operate Terafab Joint Venture Ahead of Potential Merger</title>
     <link href="https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms" rel="alternate" />
