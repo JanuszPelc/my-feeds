@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>NixOS 26.11 “Zokor” Released</h2>
+<a name="story-29261"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnixos.org%2F_astro%2Fnixos-logo-26.11-zokor-lores.DYizLfOF_ZVV3a9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>NixOS 26.11, codenamed “Zokor,” has been officially released by maintainers Scrumplex and yayayayaka. Built with contributions from thousands of developers, this version introduces thousands of new packages and configuration modules while updating core components like GNOME to version 51 and GCC to version 16.</p><p>This release will receive bug fixes and security updates for seven months until June 30, 2027, replacing the now-deprecated 26.05 “Yarara” release. The update process incorporates substantial package additions, updates, and cleanups to maintain stability and security across the Nixpkgs ecosystem.</p>
+<p>Dec 3 · <a href="https://nixos.org/blog/announcements/2026/nixos-2611/">nixos.org</a> | <a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released">lobsters</a></p>
+<br clear="all" />
+
 <h2>NixOS Specialisations Explained Through VPN Configuration</h2>
 <a name="story-29213"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbor.forbes.com%2Fthumbor%2Ffit-in%2Fx%2Fhttps%3A%2F%2Fwww.forbes.com%2Fadvisor%2Fwp-content%2Fuploads%2F2023%2F09%2FMullvad2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>NixOS specialisations allow a single machine to run multiple system configurations that inherit from a parent setup and can be switched at runtime without full rebuilds or reboots. Using configuration inheritance, users can override specific files, restart dependent systemd services, and manage distinct service states across different variants.</p><p>The author demonstrates this feature by configuring alternative Mullvad VPN lockdown modes on a single machine, avoiding the need for dual-booting or separate user accounts. By declaring custom options and utilizing persistent state directories, administrators can maintain separate system behaviors while keeping the underlying configuration unified.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29053"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.realpython.com%2Fmedia%2FAdvent-of-Code_Watermarked.2d5957556c51.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Advent of Code 2026 has launched its annual series of programming puzzles designed for participants of all skill levels. The event offers daily challenges throughout December that can be solved using any programming language.</p><p>The platform relies on corporate partnerships to sustain operations, listing sponsors such as Boot.dev and JPMorgan Chase. Participants can access the daily puzzle calendar directly through the event's official website.</p>
 <p>Dec 1 · <a href="https://adventofcode.com/2026">adventofcode.com</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></p>
-<br clear="all" />
-
-<h2>Armin Ronacher Discusses AI-Driven Automation in Small Software Businesses</h2>
-<a name="story-29039"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2Fe2c038_ef312716d8a4437290d7ab85550b4365~mv2.jpg%2Fv1%2Ffill%2Fw_980%2Ch_653%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2Fe2c038_ef312716d8a4437290d7ab85550b4365~mv2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In his essay "Bob’s Company," software engineer Armin Ronacher explores the shifting landscape of small niche software businesses through a fictional owner named Bob. Facing financial strain, Bob replaces most of his engineering staff with AI coding tools like Claude and Codex, relying on automated pull requests to maintain his legacy automotive software products.</p><p>While the owner embraces the ability to rapidly generate code and feels revitalized by the process, the essay highlights the broader vulnerabilities of this approach. As AI models democratize specialized knowledge, the niche market that protected Bob's business for decades becomes increasingly accessible to competitors, leaving his remaining skeleton crew and long-term business viability at risk.</p>
-<p>Dec 1 · <a href="https://lucumr.pocoo.org/2026/11/28/bob/">lucumr.pocoo.org</a> | <a href="https://news.ycombinator.com/item?id=50712373">hacker news</a></p>
 <br clear="all" />
 
 ---
