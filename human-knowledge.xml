@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-03T13:39:00+00:00</updated>
+  <updated>2026-12-03T14:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Study of 516 Giraffe Skulls Reveals Widespread Craniodental Pathologies</title>
+    <link href="https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719" rel="alternate" />
+    <id>https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719::v241</id>
+    <published>2026-12-03T14:03:00+00:00</published>
+    <updated>2026-12-03T14:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.catawiki.com%2Fimage%2Fpr%3Acw_large%2Fplain%2Fassets%2Fcatawiki%2Fassets%2F2018%2F12%2F4%2F9%2F8%2F4%2F984d9355-cf34-4c07-8e74-973e6c24bd48.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719">theconversation.com</a> | <a href="https://sciencepress.mnhn.fr/en/periodiques/zoosystema/48/19">sciencepress.mnhn.fr</a></small></p><hr/><p>Researchers examining a sample of 516 giraffe skulls across all four species found that more than half exhibited at least one pathology or structural irregularity. The study identified high rates of periodontitis, which affected 40% of the skulls and increased sharply with age, alongside numerous dental abnormalities, irregular tooth wear patterns, and rare developmental defects like wry nose.</p><p>The findings also provided insights into giraffe social behavior, noting that broken ossicones and skull fractures were significantly more common in males due to aggressive necking encounters. This comprehensive dataset serves as an unprecedented reference collection for monitoring the health, development, and vulnerabilities of wild giraffe populations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.catawiki.com%2Fimage%2Fpr%3Acw_large%2Fplain%2Fassets%2Fcatawiki%2Fassets%2F2018%2F12%2F4%2F9%2F8%2F4%2F984d9355-cf34-4c07-8e74-973e6c24bd48.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 19:06 UTC | #29226</small>]]></content>
+  </entry>
   <entry>
     <title>Brain Keeps Time Through Collective Neural Activity Rather Than Single Internal Clock</title>
     <link href="https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812" rel="alternate" />
