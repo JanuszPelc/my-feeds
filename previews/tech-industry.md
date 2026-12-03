@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Meta Updates Facebook Dating With AI Features and Instagram Integration</h2>
+<a name="story-29174"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhelios-i.mashable.com%2Fimagery%2Farticles%2F06SOWwcxxnzLHQVa2gmwb8U%2Fhero-image.fill.size_1248x702.v1758636529.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta Platforms is updating its Facebook Dating platform with new artificial intelligence capabilities, including quizzes and long-term memory designed to help its AI assistant generate better matches. The update also introduces a direct Instagram photo and profile import feature to streamline profile creation for users.</p><p>The changes aim to enhance user experience and engagement on the matchmaking service by leveraging advanced conversational and recommendation tools. These additions reflect Meta's ongoing integration of generative artificial intelligence across its core social media ecosystems.</p>
+<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-02/facebook-dating-updated-with-new-ai-features-improved-instagram-integration">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>DayOne Cuts Ties With Megaspeed Unit Following US Chip Curbs</h2>
 <a name="story-29170"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIN9lMsWIAACmC2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Data center operator DayOne Data Centers Ltd. is terminating its contracts with a Malaysian unit of Megaspeed International Pte following the addition of Megaspeed and its subsidiaries to the US Entity List.</p><p>The decision makes DayOne the latest computing landlord to distance itself from the Singaporean cloud company amid heightened US scrutiny and export controls over advanced AI chip distribution in Southeast Asia. DayOne reportedly informed its lenders of the contract termination to comply with the updated trade restrictions.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29084"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd9s1543upwp3n.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F12%2F12292025-Waymo-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Newly obtained documents reveal that malfunctioning Waymo robotaxis frequently strain city resources across San Francisco, Austin, and Phoenix. Police officers and firefighters are routinely forced to intervene, managing stalled or erratically behaving autonomous vehicles during critical incidents and routine traffic operations.</p><p>The friction highlights growing tensions between municipal authorities and autonomous vehicle operators as commercial fleets expand. Local officials have repeatedly raised concerns over emergency response delays, communication hurdles with company support lines, and the operational burden placed on city personnel when vehicles block streets during emergencies.</p>
 <p>Dec 2 · <a href="https://www.fastcompany.com/91632385/waymo-headaches-new-documents-glitches-san-francisco-austin-phoenix-onion-city-alphabet">fastcompany.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Foundation Holds $167 Billion in Assets to Become Largest U.S. Charity</h2>
-<a name="story-29069"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F10%2F30%2Ftechnology%2F2025-10-07-openai-funding-index%2F2025-10-07-openai-funding-index-videoSixteenByNine3000-v5.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A recent tax filing indicates that the OpenAI Foundation held rights to $26.8 billion in for-profit OpenAI shares and $140.2 billion in OpenAI equity at the end of 2025. This valuation elevates the nonprofit organization to the status of the largest charity in the United States.</p><p>The massive asset holding highlights the unprecedented intersection of commercial artificial intelligence development and philanthropic structures. The foundation's vast scale has also sparked discussions within the philanthropic sector regarding the governance and influence of mega-nonprofits tied to private tech companies.</p>
-<p>Dec 2 · <a href="https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html?unlocked_article_code=1.U1E.iTa7.aKVtgREELMc6&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
