@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Reverses Cursor Cutoff After New Deal With SpaceX</h2>
+<a name="story-29166"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F69f102839244129ecb2f8f33%3Fformat%3Djpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI has reversed its plan to cut off SpaceX-owned Grok Build, formerly known as Cursor, from its AI models after reaching a new agreement that maintains access and expands Astra model availability. The deal introduces stricter safeguards regarding model usage and outputs, completely overriding an earlier August decision to phase out the integration.</p><p>The policy shift follows a turbulent period between OpenAI and SpaceX CEO Elon Musk marked by high-profile legal battles. By maintaining model access in a popular developer product, OpenAI retains a major presence as it pursues revenue growth ahead of an anticipated public offering, while SpaceX preserves model flexibility following its acquisition of the platform.</p>
+<p>Dec 3 · <a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/">techcrunch.com</a> | <a href="https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/">openai.com</a></p>
+<br clear="all" />
+
 <h2>Google Plans $17 Billion Data Center Campus in Georgia</h2>
 <a name="story-29148"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.google%2Fstatic%2Fblogv2%2Fimages%2Fgoogle-1440x754.jpg%3Fversion%3Dpr20261117-1738&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google plans to invest $17 billion to build a new data center campus in Columbia County, Georgia. The multi-building project is set to create approximately 450 long-term operational roles alongside thousands of construction positions.</p><p>The announcement follows a similar $17 billion infrastructure project unveiled in Wyoming the previous month, as the company scales its capacity to meet rising demand for digital and artificial intelligence workloads.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29032"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQnVT-bZQcWA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon Web Services plans to deploy two million additional Nvidia GPUs across its platform over the next two years to meet strong customer demand for compute capacity. CEO Matt Garman announced the expansion during a keynote address, noting that the cloud provider currently operates a massive GPU fleet and is installing new AI chips and servers at a rapid pace.</p><p>The expansion aligns with the integration of advanced Nvidia architectures and leverages AWS infrastructure features like Nitro and Elastic Fabric Adapter to maintain network performance. Garman emphasized that customers heavily prefer running high-performance workloads within their existing cloud environments alongside their broader data operations.</p>
 <p>Dec 1 · <a href="https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/">datacenterdynamics.com</a> | <a href="https://press.aboutamazon.com/aws/2026/8/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai">press.aboutamazon.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Expects 2026 Cash Burn to Reach $45 Billion</h2>
-<a name="story-29027"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsherwoodnews.imgix.net%2FFCF-OpenAI-netflix-tesla-uber.png%3Fauto%3Dcompress%2Cformat%26cs%3Dsrgb%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI is on track to burn $45 billion in cash this year, representing an increase of roughly 80% over previous projections due to accelerated spending in the second half of the year. The artificial intelligence company also anticipates a cash burn of $40 billion in 2027.</p><p>Simultaneously, OpenAI forecasts its 2026 revenue to reach $35 billion, exceeding earlier estimates by 16%. These financial figures highlight the massive and escalating capital requirements needed to sustain the company's ongoing infrastructure and development scale.</p>
-<p>Dec 1 · <a href="https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts">theinformation.com</a></p>
 <br clear="all" />
 
 ---
