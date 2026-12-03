@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Noisebud Releases Black Box Mastering System</h2>
+<a name="story-29234"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fv101.1796228421.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Noisebud has released Black Box, a mastering system plugin for Windows and macOS designed to help producers shape a finished master while preserving the character and balance of mouseY the original mix. The software uses a restrained, analysis-based starting point and simplified controls that allow users to make processing decisions by ear rather than relying on conventional compressor or EQ settings.</p><p>Previously available exclusively through Patreon, the plugin is now receiving its public release as version 1.01. It includes a loudness-matched comparison tool to help users evaluate their processing against the original mix, and is offered in VST3 and AU formats for a permanent license price of $84 or via a $7-per-month Patreon subscription, alongside a 30-day trial.</p>
+<p>Dec 3 · <a href="https://www.kvraudio.com/news/noisebud-releases-black-box-mastering-system-for-windows-and-macos-70340?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70340">kvraudio.com</a> | <a href="https://www.noisebud.se/noisebud-black-box/">noisebud.se</a></p>
+<br clear="all" />
+
 <h2>Dystopian Waves Releases Krusis Rhythm Generator and Rheton Free Edition</h2>
 <a name="story-29186"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkrusis-full.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dystopian Waves has released Krusis, an intelligent rhythm and drum generation plugin for Windows and macOS. Alongside Krusis, the developer introduced Rheton Free, a free edition of its generative MIDI performance engine, and transitioned DBot MIDI Humanizer into a native VST3 and AU plugin.</p><p>Krusis features 20 pattern styles, eight drum fill slots, an internal sampler, and algorithmic rhythm transformation tools. Rheton Free provides 14 styles and two generation engines across eight performance pads, while DBot offers timing and velocity humanization features with a dual-layer piano roll display.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28998"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.rekkerd.org%2Fwp-content%2Fuploads%2F2026%2F11%2FPush-and-Groove-Beadscape-Core-700x394.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Push and Groove has released Beadscape Core, a free granular effect plugin that adapts the open-source DSP code from Mutable Instruments' Beads Eurorack module for digital audio workstations. The plugin allows users to process incoming audio or use an internal wave oscillator, breaking sounds into grains that can be manipulated using controls for time, size, shape, pitch, freeze, and reverse.</p><p>The plugin features independent random controls for grain parameters, free-running or DAW-synced grain clocks, and four texture modes with reverb and stereo-width effects. While the free version does not support audio file importing, a paid Pro version is available for $19 which adds WAV and AIFF import capabilities, two LFOs, a modulation sequencer, and presets. Beadscape Core is available in VST3 format for Windows and macOS, and AU format for macOS.</p>
 <p>Dec 1 · <a href="https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/">bedroomproducersblog.com</a> | <a href="https://pushandgroove.com/beadscape-core/">pushandgroove.com</a></p>
-<br clear="all" />
-
-<h2>Dubspot Releases SM-1 Semi-Modular Synthesizer for macOS and iOS</h2>
-<a name="story-28999"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.particlenews.com%2Fimg%2Fid%2F0oc9Nj_1Gu9xzSs00&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Dubspot has released SM-1, a semi-modular software synthesizer for macOS, iPad, and iPhone that combines architecture inspired by the Moog Grandmother and Matriarch. The instrument features nine independent module sections that can be configured in MK1 or MK2 versions, offering up to four oscillators, monophonic or paraphonic playing modes, and flexible patch routing with adjustable cable levels and polarities.</p><p>The software includes multiple modulation and envelope units, a host-synced arpeggiator and step sequencer, and an effects rack featuring spring reverb, stereo delay, and a granular effect modeled on Mutable Instruments Beads. The macOS version supports AU, VST3, and AAX formats with Windows support planned, while the iOS version operates as a standalone or AUv3 app.</p>
-<p>Dec 1 · <a href="https://bedroomproducersblog.com/2026/12/01/dubspot-sm-1/">bedroomproducersblog.com</a> | <a href="https://www.dubspot.com/sm-1">dubspot.com</a></p>
 <br clear="all" />
 
 ---
