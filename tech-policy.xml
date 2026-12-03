@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
+    <title>Chinese AI Companies Consider Nvidia Desktop Chips for AI Training</title>
+    <link href="https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training" rel="alternate" />
+    <id>https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training::v241</id>
+    <published>2026-12-02T20:49:00+00:00</published>
+    <updated>2026-12-02T20:49:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training">theinformation.com</a></small></p><hr/><p>Chinese AI companies, including ByteDance, are considering clustering export-compliant Nvidia desktop-class graphics cards, such as the RTX Pro 5500, to train AI models. This strategy emerges as a fallback option to navigate tightening U.S. export controls on advanced artificial intelligence hardware.</p><p>While developers continue relying heavily on Nvidia's software ecosystem due to advantages like CUDA, restrictions have forced firms to explore alternative hardware configurations. Clustering desktop GPUs allows companies to maintain model training capabilities despite limitations on high-end datacenter chips.</p><hr/><small>3 Dec 2026, 03:01 UTC | #29128</small>]]></content>
+  </entry>
+  <entry>
     <title>Senator Bernie Sanders to Declare AI a National Emergency</title>
     <link href="https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency" rel="alternate" />
     <id>https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency::v241</id>

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Chinese AI Companies Consider Nvidia Desktop Chips for AI Training</h2>
+<p>Chinese AI companies, including ByteDance, are considering clustering export-compliant Nvidia desktop-class graphics cards, such as the RTX Pro 5500, to train AI models. This strategy emerges as a fallback option to navigate tightening U.S. export controls on advanced artificial intelligence hardware.</p><p>While developers continue relying heavily on Nvidia's software ecosystem due to advantages like CUDA, restrictions have forced firms to explore alternative hardware configurations. Clustering desktop GPUs allows companies to maintain model training capabilities despite limitations on high-end datacenter chips.</p>
+<p>Dec 2 · <a href="https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Senator Bernie Sanders to Declare AI a National Emergency</h2>
 <a name="story-29109"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2FCENH2a1kuqebgaCJxVPwgQ--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTUzODtjZj13ZWJw%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F94df599c26a1413cbd9d0530ebec4eeb&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Senator Bernie Sanders will declare artificial intelligence a national emergency during a Senate floor speech, citing existential risks and human survival concerns highlighted by industry pioneers. According to prepared remarks, Sanders will argue that the rapid and unchecked expansion of AI poses threats that extend far beyond economic disruptions to threaten humanity itself.</p><p>The upcoming address outlines a progressive legislative playbook for the 2028 presidential cycle, following voter discontent expressed during recent midterms over AI data centers and job displacement. Sanders plans to reintroduce legislation next year to pause advanced AI development, establish a permanent superintelligence ban, and push for international cooperation on safety measures.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29033"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2024%2F12%2Fnvidia-china-probe.jpg%3Fresize%3D260&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Secretary of State Marco Rubio stated that the potential diversion of high-end Nvidia Corp. chips to China represents a serious national security concern that warrants a formal investigation. His comments add to growing scrutiny from lawmakers and regulators regarding the enforcement of U.S. export controls on advanced artificial intelligence hardware.</p><p>The remarks follow related inquiries and subpoenas from federal authorities examining whether restricted technology has reached prohibited markets. As semiconductor companies face mounting pressure to tighten their supply chains, officials continue to evaluate potential loopholes and smuggling risks surrounding advanced processors.</p>
 <p>Dec 2 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/rubio-says-possible-nvidia-chips-diversion-should-be-probed">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Bunnings to Implement Facial Recognition Technology Across Australian Stores</h2>
-<a name="story-29064"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwp.thenewdaily.com.au%2Fwp-content%2Fuploads%2F2022%2F06%2F1656484946-Facial-recognition-kmart-bunnings.jpg%3Fresize%3D1200%2C630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bunnings plans to reintroduce facial recognition technology across its Australian stores starting in early 2027, beginning in South Australia and Victoria. The hardware retailer states the technology is necessary to reduce repeat high-value theft and protect staff from a rising number of violent and threatening incidents.</p><p>The planned rollout follows an Administrative Review Tribunal decision that overturned an earlier finding by Australia’s Privacy Commissioner, which had ruled that Bunnings' previous trials breached privacy laws by collecting biometric data without explicit consent. While the tribunal ruled the collection falls under a legal exception for safety threats, the move continues to raise privacy concerns as Australia considers broader privacy law reforms.</p>
-<p>Dec 2 · <a href="https://theconversation.com/bunnings-will-soon-start-scanning-customers-faces-around-australia-why-is-this-allowed-298002">theconversation.com</a></p>
 <br clear="all" />
 
 ---
