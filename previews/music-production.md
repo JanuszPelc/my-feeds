@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Veles Audio Adds macOS Support to Free Feedback Emulator Plugin</h2>
+<a name="story-29238"><img src="https://wsrv.nl/?url=https%3A%2F%2Fveles.audio%2FFE.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Veles Audio has released an update for its free Feedback Emulator guitar plugin, adding native support for macOS across both Apple Silicon and Intel architectures in AU and VST3 formats. Previously restricted to Windows systems, the plugin simulates controlled guitar amplifier feedback for producers and musicians.</p><p>Version 1.0.3 also updates the built-in output limiter so that it engages only when signals exceed 0 dBFS. The plugin remains free for both personal and commercial use, though downloading the software requires creating a free user account on the Veles Audio website.</p>
+<p>Dec 3 · <a href="https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/">bedroomproducersblog.com</a> | <a href="https://veles.audio/plugins/feedback-emulator">veles.audio</a></p>
+<br clear="all" />
+
 <h2>fedDSP Releases BOROZ Free Saturation and Character Plugin</h2>
 <a name="story-29239"><img src="https://wsrv.nl/?url=https%3A%2F%2Faudiovat.com%2Fwp-content%2Fuploads%2F2021%2F11%2FFree-Saturation-Plugins-768x512.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>fedDSP has released BOROZ, a permanently free audio plugin designed for saturation, compression, and tone shaping. The plugin features a three-stage architecture comprising SLAM compression, ATTITUDE saturation, and SCULPT tone shaping, accompanied by a parallel mix control.</p><p>BOROZ is available in VST3, AU, and AAX plugin formats for digital audio workstations. The software provides producers with a character tool aimed at adding warmth, dynamics processing, and tonal control to individual tracks and mix buses.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29131"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F4RlLtvhaOi0%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OD Examer is a free standalone analysis application developed by Ohlhorst Digital for Windows, macOS, and Linux that allows users to visually inspect and compare audio plugins and outboard gear. The software operates offline without requiring a DAW session, hosting VST2, VST3, and Audio Units plugins in dedicated windows to measure frequency response, harmonic distortion, aliasing, and dynamics.</p><p>The application includes Live, Harmonic, Dynamics, and Scope views, alongside features for analyzing hardware connected via an audio interface and exporting measurement graphs as PNG images. A personal license key is required to use the software, which can be obtained by subscribing to the Ohlhorst Digital newsletter and redeeming the code through Tokyo Dawn Records.</p>
 <p>Dec 2 · <a href="https://bedroomproducersblog.com/2026/12/02/od-examer/">bedroomproducersblog.com</a> | <a href="https://www.tokyodawn.net/od-examer/">tokyodawn.net</a></p>
-<br clear="all" />
-
-<h2>2B Played Music Offers SlimVerb 2 Reverb Plugin for Free</h2>
-<p>2B Played Music is offering its SlimVerb 2 stereo reverb plugin for free using the promotional code SLIM2FREE at checkout, reducing the regular price from €59.99 to zero. The updated plugin introduces new Bloom and Motion controls alongside a choice between Original and Enhanced reverb engines.</p><p>SlimVerb 2 includes 30 factory presets and features improved delay interpolation for smoother modulation and late tails in the Enhanced mode. The plugin is compatible with 64-bit Windows and macOS systems, supporting VST3, AAX, and AU formats with online or offline activation for up to three devices per license.</p>
-<p>Dec 2 · <a href="https://bedroomproducersblog.com/2026/12/02/slimverb-2-free/">bedroomproducersblog.com</a> | <a href="https://2bplayed.com/product/slimverb-2/">2bplayed.com</a></p>
 <br clear="all" />
 
 ---

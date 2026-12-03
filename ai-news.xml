@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-03T14:23:00+00:00</updated>
+  <updated>2026-12-03T15:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Google Unveils Pillowfort AI Game Creation Tool</title>
+    <link href="https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort" rel="alternate" />
+    <id>https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort::v241</id>
+    <published>2026-12-03T15:58:00+00:00</published>
+    <updated>2026-12-03T15:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt848e41c773c340db%2F6b11b9bfe29fa81af8c31933%2Fmaxresdefault.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort">gamedeveloper.com</a> | <a href="https://labs.google.com/pillowfort/about">labs.google.com</a></small></p><hr/><p>Google has introduced Pillowfort, an experimental generative AI game development tool built by Google Labs on the Gemini 4 model. Designed as a web-based canvas, the platform allows users to build, iterate on, and export playable 2D and 3D games using natural language prompts, sketches, and direct on-screen annotations.</p><p>Studios such as Monument Valley developer Ustwo Games and plai are among the first to test the platform by building original titles to help document its capabilities. While Google states that user-uploaded data will not be used to train its models, the rollout arrives amid ongoing industry debate concerning the adoption of generative AI tools and shifting development strategies across game studios.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt848e41c773c340db%2F6b11b9bfe29fa81af8c31933%2Fmaxresdefault.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 21:04 UTC | #29262</small>]]></content>
+  </entry>
   <entry>
     <title>Automattic Acquires AI Design Tool Miles for WordPress</title>
     <link href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/" rel="alternate" />
@@ -292,14 +301,5 @@
     <updated>2026-11-29T22:27:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FE3KJR5%2Fisolated-young-business-woman-E3KJR5.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?accessToken=zwAAAaImUMRNkdPznKpW3KxKAdOD0mSXnlcJsQ.MEQCIBrofyJzrvBdv_H15RUfPfyMrLNXYb7pDjDGvvViTqMAAiA9Llkp9bD0qtVokpFSu1FBYxhCu6QYAU641vxpHGzR-g&sharetype=gift&token=e0aff548-6e0d-425b-9fb2-e66b3e125716">ft.com</a> | <a href="https://www.reddit.com/r/technology/comments/1y8qb6j/google_deepmind_chief_says_recent_leap_in_ai/">r/technology</a></small></p><hr/><p>Google DeepMind senior vice-president Koray Kavukcuoglu has attributed the artificial intelligence laboratory's recent capability leaps to advancements in recursive self-improvement. In an interview with the Financial Times, Kavukcuoglu stated that the successful rollout of four Gemini models in recent months has reinforced the group's standing as a leader in frontier artificial intelligence.</p><p>The leadership remarks underscore the accelerating development trajectory of Google's models and the increasing role of self-improving techniques in advancing foundational AI capabilities. These technological milestones arrive as the lab continues to expand its model lineup and compete in the rapidly evolving artificial intelligence sector.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FE3KJR5%2Fisolated-young-business-woman-E3KJR5.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 16:05 UTC | #28799</small>]]></content>
-  </entry>
-  <entry>
-    <title>Google Mandates MCP Servers for AI Agent Access to Workspace Apps</title>
-    <link href="https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps" rel="alternate" />
-    <id>https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps::v241</id>
-    <published>2026-11-28T20:59:00+00:00</published>
-    <updated>2026-11-28T20:59:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.explorium.ai%2Fwp-content%2Fuploads%2F2026%2F04%2Fimage.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps">theinformation.com</a> | <a href="https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace">workspace.google.com</a></small></p><hr/><p>Google is requiring AI agents to use Model Context Protocol (MCP) servers instead of traditional REST APIs to access Workspace applications starting in February 2027. The policy shifts agent connections through centralized Workspace MCP servers or CLI, introducing mandatory policy checks, administrative controls, and user confirmations for sensitive actions.</p><p>The upcoming enforcement has sparked criticism from developers accustomed to direct API access for building custom productivity tools. Google defends the change as necessary to secure enterprise environments and maintain administrative visibility as organizations increasingly deploy autonomous AI assistants.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.explorium.ai%2Fwp-content%2Fuploads%2F2026%2F04%2Fimage.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 05:38 UTC | #28779</small>]]></content>
   </entry>
 </feed>

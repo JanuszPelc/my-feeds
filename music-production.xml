@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-03T15:47:00+00:00</updated>
+  <updated>2026-12-03T15:53:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Veles Audio Adds macOS Support to Free Feedback Emulator Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/::v241</id>
+    <published>2026-12-03T15:53:00+00:00</published>
+    <updated>2026-12-03T15:53:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fveles.audio%2FFE.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/">bedroomproducersblog.com</a> | <a href="https://veles.audio/plugins/feedback-emulator">veles.audio</a></small></p><hr/><p>Veles Audio has released an update for its free Feedback Emulator guitar plugin, adding native support for macOS across both Apple Silicon and Intel architectures in AU and VST3 formats. Previously restricted to Windows systems, the plugin simulates controlled guitar amplifier feedback for producers and musicians.</p><p>Version 1.0.3 also updates the built-in output limiter so that it engages only when signals exceed 0 dBFS. The plugin remains free for both personal and commercial use, though downloading the software requires creating a free user account on the Veles Audio website.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fveles.audio%2FFE.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 21:04 UTC | #29238</small>]]></content>
+  </entry>
   <entry>
     <title>fedDSP Releases BOROZ Free Saturation and Character Plugin</title>
     <link href="https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/" rel="alternate" />

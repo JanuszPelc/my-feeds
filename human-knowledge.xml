@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-03T14:03:00+00:00</updated>
+  <updated>2026-12-03T15:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Researchers Detect Phosphoesters in Asteroid Bennu Samples</title>
+    <link href="https://theconversation.com/bennu-asteroid-samples-reveal-some-of-lifes-essential-chemistry-without-life-298088" rel="alternate" />
+    <id>https://theconversation.com/bennu-asteroid-samples-reveal-some-of-lifes-essential-chemistry-without-life-298088::v241</id>
+    <published>2026-12-03T15:59:00+00:00</published>
+    <updated>2026-12-03T15:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F775981%2Foriginal%2Ffile-20261203-62-g5ak3s.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/bennu-asteroid-samples-reveal-some-of-lifes-essential-chemistry-without-life-298088">theconversation.com</a> | <a href="https://www.nature.com/articles/s41586-026-11329-2">nature.com</a></small></p><hr/><p>Researchers analyzing rubble samples returned from asteroid Bennu by NASA’s OSIRIS-REx probe have detected two types of phosphoesters: methyl and ethyl phosphate. Published in Nature, this marks the first time these carbon–oxygen–phosphorus compounds, which are essential for life-supporting molecules like RNA and ATP, have been identified in a natural substance without the presence of biological organisms.</p><p>Because early Earth lacked readily soluble phosphorus and water typically hinders the geochemical formation of carbon–oxygen–phosphorus bonds, these findings support the theory that abiotic phosphorylation can occur through evaporation-driven dehydration processes. The researchers propose that the evaporation of phosphate-, methanol-, and urea-rich fluids on Bennu's parent body facilitated the creation and preservation of these vital chemical linkages, offering new insights into prebiotic chemistry.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F775981%2Foriginal%2Ffile-20261203-62-g5ak3s.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 21:04 UTC | #29246</small>]]></content>
+  </entry>
   <entry>
     <title>Study of 516 Giraffe Skulls Reveals Widespread Craniodental Pathologies</title>
     <link href="https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719" rel="alternate" />

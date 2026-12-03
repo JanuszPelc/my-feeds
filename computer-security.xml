@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-03T15:21:00+00:00</updated>
+  <updated>2026-12-03T15:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Anthropic Cryptographic Discoveries and NSA Warnings Prompt Security Concerns in Crypto Industry</title>
+    <link href="https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?st=JRGYjx&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?st=JRGYjx&amp;reflink=desktopwebshare_permalink::v241</id>
+    <published>2026-12-03T15:49:00+00:00</published>
+    <updated>2026-12-03T15:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.eeworldonline.com%2Fwp-content%2Fuploads%2F2025%2F02%2FWhat-is-the-mathematical-foundation-of-post-quantum-cryptography-Figure-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?st=JRGYjx&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://anthropic.com/research/discovering-cryptographic-weaknesses">anthropic.com</a></small></p><hr/><p>Recent discoveries by Anthropic's AI models regarding cryptographic weaknesses, alongside warnings from the National Security Agency, have heightened concerns across the cryptocurrency sector. Figures within the industry worry that advanced artificial intelligence could eventually undermine the fundamental encryption methods securing digital currencies like Bitcoin and Ethereum.</p><p>Ethereum co-founder Vitalik Buterin has urged developers to transition toward hash-based cryptography and adopt larger key sizes to mitigate potential vulnerabilities. While current findings—such as attacks identified on the HAWK post-quantum signature candidate—have limited scope, experts emphasize the need for long-term cryptographic resilience as computational capabilities advance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.eeworldonline.com%2Fwp-content%2Fuploads%2F2025%2F02%2FWhat-is-the-mathematical-foundation-of-post-quantum-cryptography-Figure-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 21:02 UTC | #29192</small>]]></content>
+  </entry>
   <entry>
     <title>Omer Goldzweig Publishes Collision for 38-Step SHA-256</title>
     <link href="https://eprint.iacr.org/2026/2913" rel="alternate" />
@@ -301,14 +310,5 @@
     <updated>2026-11-28T21:23:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.mailmeteorusercontent.com%2Fblog%2Fhow-to-change-default-gmail-account%2Fgmail-profile-picture.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">emailfa.st</a> | <a href="https://news.ycombinator.com/item?id=50681509">hacker news</a></small></p><hr/><p>Google plans to remove the 'Send as' feature for third-party accounts, Gmailify, and POP mail fetching in January 2027. This change will prevent users from replying from custom domain addresses forwarded to Gmail via Cloudflare Email Routing, forcing outgoing replies to default to an @gmail.com address unless alternative configurations are adopted.</p><p>To maintain custom-domain addresses for outgoing mail, affected individuals can utilize Cloudflare’s authenticated SMTP server with a desktop mail client, migrate their domain to a dedicated mailbox provider, transition to Google Workspace, or employ a custom inbox solution hosted within Cloudflare. Each workaround involves distinct trade-offs regarding cost, mobile app support, and setup complexity.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.mailmeteorusercontent.com%2Fblog%2Fhow-to-change-default-gmail-account%2Fgmail-profile-picture.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 07:55 UTC | #28807</small>]]></content>
-  </entry>
-  <entry>
-    <title>Mastodon App Stack Configured With ARM Memory Tagging Extension Exploit Mitigation</title>
-    <link href="https://yawn.net/blog/mte-for-mastodon/" rel="alternate" />
-    <id>https://yawn.net/blog/mte-for-mastodon/::v241</id>
-    <published>2026-11-28T20:53:00+00:00</published>
-    <updated>2026-11-28T20:53:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmagazinmehatronika.com%2Fwp-content%2Fuploads%2F2026%2F05%2FradxaOrionO6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://yawn.net/blog/mte-for-mastodon/">yawn.net</a> | <a href="https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit">lobsters</a></small></p><hr/><p>A security engineer has deployed a proof-of-concept Mastodon app stack on a Radxa Orion O6 system board utilizing ARM's hardware-backed Memory Tagging Extension (MTE) in synchronous mode. The configuration protects core services including Puma, Sidekiq, Node.js streaming, Redis, and media processing tools against memory safety vulnerabilities by causing unauthorized memory accesses to trigger immediate application crashes instead of exploits.</p><p>The architecture combines glibc memory tagging controls with a custom Linux kernel compiled with KASAN hardware tags to enforce run-time checks across both user-space applications and the kernel. While relational databases and search backends remain hosted on a separate x86_64 Proxmox virtual machine without native MTE support, the multi-tier separation and staged deployment pipeline secure self-hosted instances against severe buffer overflow and use-after-free bugs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmagazinmehatronika.com%2Fwp-content%2Fuploads%2F2026%2F05%2FradxaOrionO6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 03:12 UTC | #28794</small>]]></content>
   </entry>
 </feed>

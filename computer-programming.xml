@@ -371,31 +371,4 @@
     <updated>2026-11-29T03:01:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://bugstage.dev">bugstage.dev</a> | <a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions">lobsters</a></small></p><hr/><p>BugStage is a Git web server and discussion platform built on PocketBase, tailored for single maintainers managing open-source projects. Eschewing traditional pull requests, the platform utilizes a discussion-first model where users contribute bug fixes and improvements through direct inline code or uploaded git patch files.</p><p>The system currently lacks out-of-the-box CI/CD support and Git hooks, though custom workflows can be implemented using PocketBase server-side hooks. Because it relies on the pure-Go go-git library and restricts full management access to a single maintainer role, the software is optimized for individual project owners rather than large repositories or multi-user teams.</p><hr/><small>29 Nov 2026, 10:15 UTC | #28808</small>]]></content>
   </entry>
-  <entry>
-    <title>Eliot Hertenstein Releases Tiny SFO Live Airport Model</title>
-    <link href="https://tinysfo.com/" rel="alternate" />
-    <id>https://tinysfo.com/::v241</id>
-    <published>2026-11-28T21:01:00+00:00</published>
-    <updated>2026-11-28T21:01:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feliothertenstein.com%2F_next%2Fimage%3Furl%3D%2F_next%2Fstatic%2Fmedia%2Frailmap.471b4f55.png%26w%3D3840%26q%3D75%26dpl%3Ddpl_AFMWkTn2LaJUtajfWAWkQzU5R1BQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://tinysfo.com/">tinysfo.com</a> | <a href="https://news.ycombinator.com/item?id=50681616">hacker news</a></small></p><hr/><p>Tiny SFO is an interactive live model of San Francisco International Airport developed by Eliot Hertenstein that features real-time aircraft, trains, and air traffic control feeds. The simulation integrates various live data sources, including adsb.fi, flysfo.com, and regional transit feeds for BART and Caltrain.</p><p>Users can explore the detailed miniature layout to monitor flight information, airport conditions, and hidden easter eggs scattered throughout the model. The project provides a comprehensive, scaled-down visualization of regional transit and aviation activity centered around the airport.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feliothertenstein.com%2F_next%2Fimage%3Furl%3D%2F_next%2Fstatic%2Fmedia%2Frailmap.471b4f55.png%26w%3D3840%26q%3D75%26dpl%3Ddpl_AFMWkTn2LaJUtajfWAWkQzU5R1BQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 06:58 UTC | #28805</small>]]></content>
-  </entry>
-  <entry>
-    <title>Jolt Introduces Borrow-Checked Native Regions for Clojure</title>
-    <link href="https://yogthos.net/posts/2026-11-28-native-regions.html" rel="alternate" />
-    <id>https://yogthos.net/posts/2026-11-28-native-regions.html::v241</id>
-    <published>2026-11-28T20:58:00+00:00</published>
-    <updated>2026-11-28T20:58:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2F5WlgS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://yogthos.net/posts/2026-11-28-native-regions.html">yogthos.net</a> | <a href="https://lobste.rs/s/vx6ovd/native_regions_borrow_checked">lobsters</a></small></p><hr/><p>Jolt has introduced "native regions," a borrow-checked sublanguage embedded within Clojure that compiles numeric code directly to C. By leveraging a design inspired by Carp's ownership tracking and the MIR JIT compiler, native regions execute numerical computations without garbage collection overhead or slow foreign function interface marshaling while safely returning Jolt arrays.</p><p>The feature uses type hints to infer data types and supports customizable compilation options, such as argument specialization and garbage collection handling via the `^:hold-gc` hint. This mechanism allows developers to write performance-critical hot loops in a statically typed, memory-safe manner while maintaining the dynamic flexibility of Clojure for the rest of the application.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2F5WlgS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 04:31 UTC | #28797</small>]]></content>
-  </entry>
-  <entry>
-    <title>Z. D. Smith Publishes Blog Series on Shorthand Systems and Abbreviation Engines</title>
-    <link href="https://blog.zdsmith.com/series/shorthands.html" rel="alternate" />
-    <id>https://blog.zdsmith.com/series/shorthands.html::v241</id>
-    <published>2026-11-28T20:56:00+00:00</published>
-    <updated>2026-11-28T20:56:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F867244063%2Foriginal%2Fc6f440785e%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.zdsmith.com/series/shorthands.html">blog.zdsmith.com</a> | <a href="https://lobste.rs/s/vvfww6/subset_park_shorthands">lobsters</a></small></p><hr/><p>Z. D. Smith presents a series of essays exploring various shorthand systems, featuring personal projects like Abba, an abbreviation engine written in Python. The series documents the development of alphabetic and phonetic shorthand methods, examining technical hurdles such as character positioning and non-Unicode glyphs.</p><p>The writings trace the evolution of the author's shorthand systems over the years, detailing how custom rulesets and Unicode private use areas can be leveraged to digitize compact writing forms. It serves as an exploration of both historical shorthand techniques and modern computational approaches to text compression and notation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F867244063%2Foriginal%2Fc6f440785e%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 03:36 UTC | #28795</small>]]></content>
-  </entry>
 </feed>
