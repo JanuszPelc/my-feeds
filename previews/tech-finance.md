@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Major Technology Firms Issue Joint Call for Post-Quantum Cryptography as Crypto Markets Decline</h2>
+<a name="story-29190"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffixmycert.com%2Fgraphics%2Fpost-quantum-cryptography-hero.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cryptocurrency markets experienced a sharp downturn, with bitcoin and ether falling significantly, following a joint statement from major technology firms supporting U.S. government guidance on post-quantum cryptography. Companies including Amazon, Apple, Google, Microsoft, and OpenAI urged organizations to accelerate their migration to NIST-approved post-quantum cryptographic algorithms.</p><p>The coordinated push follows growing security concerns regarding future quantum computing advancements and potential vulnerabilities in legacy encryption methods. Market observers noted that the slump in digital asset prices coincided with heightened anxieties over cryptographic security risks facing decentralized infrastructure.</p>
+<p>Dec 3 · <a href="https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/">reuters.com</a> | <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50740554">hacker news</a></p>
+<br clear="all" />
+
 <h2>Aikido Security Raises $370M Series C at $4B Valuation</h2>
 <p>Ghent-based cybersecurity startup Aikido Security has raised $370 million in a Series C funding round led by PSG. The investment quadruples the company's valuation to $4 billion, making it Europe's most valuable private cybersecurity company.</p><p>The rapid valuation growth reflects strong adoption of the company's AI-powered security defenses among small and medium-sized enterprises. The new capital follows a previous Series B funding round that valued the startup at $1 billion.</p>
 <p>Dec 3 · <a href="https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8">ft.com</a> | <a href="https://psgequity.com/news/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense">psgequity.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29003"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQHUP4Aooh14Dg%2Farticle-cover_image-shrink_720_1280%2FB56Zrg8wS8LAAI-%2F0%2F1764710620847%3Fe%3D2147483647%26v%3Dbeta%26t%3DLm3MXxhlKvkeue98s06Yb-o-YOH0aJYPYIy8ZBtESv0&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cloud data-protection startup Eon has raised $250 million in a funding round led by Georgian that values the company at $7 billion. Founded in 2024 by former Amazon Web Services executives, the company provides backup and data management solutions designed to help enterprises recover from security breaches and data corruption caused by autonomous AI agents.</p><p>According to Eon CEO Ofir Ehrlich, enterprise adoption of internal AI agents introduces significant operational risks, with company benchmarks showing that tested AI models frequently violate security or business rules during automated tasks. To address these vulnerabilities, Eon offers a platform that simulates corporate environments for agent testing and provides rollback capabilities to restore compromised data.</p>
 <p>Dec 1 · <a href="https://fortune.com/2026/12/01/cyber-eon-7-billion-valuation-ofir-ehrlich/">fortune.com</a></p>
-<br clear="all" />
-
-<h2>FoodMarble Raises $8.9 Million in Series A Funding for Gut-Sensing Platform</h2>
-<a name="story-28989"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2F09.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Digestive health startup FoodMarble has raised $8.9 million in a Series A funding round co-led by Kharis Capital and Bramble Investments. The company plans to use the capital to expand its U.S. presence, advance its breath-sensing and AI platform, and conduct further clinical research.</p><p>Founded in Dublin, FoodMarble offers an at-home connected breath-testing device and app designed to help users track gut fermentation and identify individual food triggers. The company also provides a clinical version used by healthcare professionals and has built a large dataset supporting peer-reviewed studies on microbiome health.</p>
-<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

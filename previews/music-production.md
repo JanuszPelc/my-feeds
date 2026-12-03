@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Ueberschall Releases Funk Beats Multitrack Drum Loop Library</h2>
+<a name="story-29233"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffunk-beats-ueberschall-1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ueberschall has released Funk Beats, a 7 GB multitrack drum loop library designed for its Elastik player. Aimed at authentic funk productions, the collection features over 3,000 individual loops across 15 tempo-based folders ranging from 96 to 134 BPM.</p><p>The library provides both ready-to-use mixes and complete multitrack recordings—including individual mic tracks for kick, snare, hi-hat, toms, overheads, and room—allowing producers to rebuild drum sounds from scratch. Priced at €59, the loops are structured into 4-bar phrases with distinct intros, breaks, and outros to facilitate arrangement.</p>
+<p>Dec 3 · <a href="https://www.kvraudio.com/news/ueberschall-releases-funk-beats-drum-multitrack-loop-library-for-elastik-70358?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70358">kvraudio.com</a> | <a href="https://www.ueberschall.com/goto/797/Funk_Beats/">ueberschall.com</a></p>
+<br clear="all" />
+
 <h2>Five Circles Free Vangelis-Inspired Kontakt Instrument Released</h2>
 <a name="story-29227"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhyperbits.com%2Fimages%2Fblog%2Ffree-kontakt-libraries%2Fhyperbits-free-kontakt-libraries-rev.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Five Circles is a free Kontakt instrument developed by Ibbo as a tribute to composer Vangelis, utilizing sound sources from a Nord Lead synthesizer to emulate classic analog textures. The library is designed to capture vintage synthesizer characteristics and requires the full version of Native Instruments Kontakt to operate.</p><p>The instrument includes a built-in Lexicon 224 convolution reverb and provides an unprotected Kontakt script, allowing users to modify and customize the underlying code. The project is available as a free direct download from the developer's digital distribution page.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29119"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscaler-liquify-drums-musical-saturate.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Scaler Music has released Scaler Liquify, a dynamic musical processor designed to combine analog-inspired hardware emulation with the company's patented harmonic technology. Developed under the direction of founder Davide Carbone, the plugin incorporates five distinct processing stages: Harmony, Color, Air, Width, and Space.</p><p>The Harmony stage utilizes key- and scale-aware processing to enhance in-key frequencies, while the remaining stages provide harmonic saturation, high-frequency enhancement, multiband stereo widening, and plate-inspired ambience. Available in VST3, AU, and AAX formats for Windows and macOS, the software is offered at an introductory price of $69 before rising to $99.</p>
 <p>Dec 2 · <a href="https://www.kvraudio.com/news/scaler-music-releases-scaler-liquify-70326?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70326">kvraudio.com</a> | <a href="https://scalermusic.com/products/scaler-liquify/">scalermusic.com</a></p>
-<br clear="all" />
-
-<h2>Pssst Instruments Releases Avant-Gardist Prepared Piano Plugin</h2>
-<a name="story-29097"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Favant-gardist-vst-gui-shade-1888x1348.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Pssst Instruments has released version 1.6 of Avant-Gardist, transitioning its tonally prepared cinematic piano from a Kontakt library into a native VST3, AU, and AAX plugin alongside a standalone application for Windows and macOS. The instrument no longer requires Kontakt to operate.</p><p>The update introduces a tight mode for fast playing, single-key tuning, round-robin modes, preset saving and loading, and a new "WOW" effect. Avant-Gardist is currently available for an introductory price of $89, with free updates for existing owners who retain access to the legacy Kontakt version.</p>
-<p>Dec 2 · <a href="https://www.kvraudio.com/news/pssst-instruments-ports-avant-gardist-tonally-prepared-cinematic-piano-to-vst3-au-aax-standalone-70328?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70328">kvraudio.com</a> | <a href="https://pssst-instruments.com/avantgardist/">pssst-instruments.com</a></p>
 <br clear="all" />
 
 ---

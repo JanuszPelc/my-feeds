@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-03T14:29:00+00:00</updated>
+  <updated>2026-12-03T15:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Dew Web Browser Launches as Arc Alternative With AI Agents</title>
+    <link href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/::v241</id>
+    <published>2026-12-03T15:19:00+00:00</published>
+    <updated>2026-12-03T15:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftaislife.work%2Fimages%2Fblogs%2Ftool-recommend-arc%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/">techcrunch.com</a> | <a href="https://dewbrowser.com/">dewbrowser.com</a></small></p><hr/><p>Mahyad Ghassemibouyaghchi, former CEO of SigmaOS, has launched Dew, a new web browser positioned as an alternative to the Arc browser. Built using both WebKit and Chromium engines, Dew includes productivity features such as a sidebar, workspaces, pinned sites, split-tab views, and a command bar with site-specific search capabilities.</p><p>The browser integrates AI agents designed for workflow automation, research, and organizing tabs and downloads. Dew is currently available for Macs with Apple Silicon, with Windows and Linux versions planned, and offers a free tier with 500 monthly AI credits alongside a $20-per-month Pro plan.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftaislife.work%2Fimages%2Fblogs%2Ftool-recommend-arc%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 20:25 UTC | #29232</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Evaluates LLM Methods for Finding Software Logic Bugs</title>
     <link href="https://www.anthropic.com/research/finding-logic-bugs" rel="alternate" />

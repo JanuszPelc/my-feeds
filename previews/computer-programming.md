@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Dew Web Browser Launches as Arc Alternative With AI Agents</h2>
+<a name="story-29232"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftaislife.work%2Fimages%2Fblogs%2Ftool-recommend-arc%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Mahyad Ghassemibouyaghchi, former CEO of SigmaOS, has launched Dew, a new web browser positioned as an alternative to the Arc browser. Built using both WebKit and Chromium engines, Dew includes productivity features such as a sidebar, workspaces, pinned sites, split-tab views, and a command bar with site-specific search capabilities.</p><p>The browser integrates AI agents designed for workflow automation, research, and organizing tabs and downloads. Dew is currently available for Macs with Apple Silicon, with Windows and Linux versions planned, and offers a free tier with 500 monthly AI credits alongside a $20-per-month Pro plan.</p>
+<p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/">techcrunch.com</a> | <a href="https://dewbrowser.com/">dewbrowser.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Evaluates LLM Methods for Finding Software Logic Bugs</h2>
 <a name="story-29189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F987941788%2Foriginal%2F0341b17dab%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic researchers have evaluated several methods for using large language models to identify software logic bugs that lack traditional bug oracles, testing the approaches against a benchmark of 21 historical bugs.</p><p>The evaluation demonstrated that simpler agentic code reviews significantly outperformed complex tooling like LLM-guided fuzzing and symbolic execution, rediscovering a large share of historical bugs without human hints. Building on these findings, the researchers applied agentic code review to uncover previously unknown logic bugs in Caliptra, macOS, eBPF, and the Rust compiler.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29063"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Ff_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F36ada5f5-c609-4e20-b29c-6cacbc778f2f_880x1136.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The article argues that mutation coverage—which measures how often a test suite detects deliberately injected bugs—is a superior metric for test suite effectiveness compared to traditional statement or branch coverage. While statement and branch coverage only confirm which lines or branches are executed, mutation coverage reveals hidden gaps in test logic by checking whether tests fail when small program alterations are introduced.</p><p>To demonstrate this, the essay examines a test suite for an awk expense-splitting script originally written by Ward Cunningham, showing how complete branch coverage still permitted multiple bugs to pass undetected. Although generating mutations can be streamlined using human processes or language models, mutation testing remains largely unused in professional software development despite providing a direct and meaningful measurement of bug detection capabilities.</p>
 <p>Dec 1 · <a href="https://entropicthoughts.com/killed-any-mutants-recently">entropicthoughts.com</a> | <a href="https://lobste.rs/s/t9cnft/killed_any_mutants_lately">lobsters</a></p>
-<br clear="all" />
-
-<h2>Ohad Ravid Publishes Ranking of Common Code Slop Patterns</h2>
-<a name="story-29058"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgenerate-slides%2Fphotos700%2Fllm-slides%2FSlide26.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software engineer Ohad Ravid has published an essay categorizing and ranking recurring low-value code patterns, or code slop, inspired by automated generation trends and software design anti-patterns. The list evaluates various problematic constructs, ranging from over-engineered god classes and redundant validation checks to paranoia-driven tests and regex-based parsing.</p><p>Each identified pattern is scored according to its perceived sloppiness and potential severity, with specific recommended treatments provided to help developers refactor or remove low-quality code from production codebases. The essay emphasizes identifying root design flaws rather than applying superficial fixes to generated code.</p>
-<p>Dec 1 · <a href="https://ohadravid.github.io/posts/2026-11-list-of-slop/">ohadravid.github.io</a> | <a href="https://lobste.rs/s/5kmyma/big_list_slop">lobsters</a></p>
 <br clear="all" />
 
 ---
