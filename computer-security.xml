@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-02T19:30:00+00:00</updated>
+  <updated>2026-12-03T05:10:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -20,8 +20,8 @@
     <link href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" rel="alternate" />
     <id>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/::v241</id>
     <published>2026-12-02T18:59:00+00:00</published>
-    <updated>2026-12-02T18:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">nsa.gov</a> | <a href="https://news.ycombinator.com/item?id=50730738">hacker news</a></small></p><hr/><p>The National Security Agency has urged organizations to accelerate their transition to post-quantum cryptography following recent artificial intelligence discoveries related to cryptographic systems. While federal agencies noted that current AI advancements do not present an immediate or widespread threat, officials emphasized that modernizing digital infrastructure is critical before vulnerabilities become exploitable.</p><p>This guidance aligns with a joint statement involving the Office of the National Cyber Director, the NSA, and the Cybersecurity and Infrastructure Security Agency. Cybersecurity experts stress that preparing systems for advanced cryptographic analysis requires long-term planning, prompting authorities to press businesses and government entities to adopt post-quantum standards proactively.</p><hr/><small>3 Dec 2026, 00:17 UTC | #29160</small>]]></content>
+    <updated>2026-12-03T05:10:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">nsa.gov</a> | <a href="https://www.reddit.com/r/singularity/comments/1ybjdby/joint_statement_on_transition_to_postquantum/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50730738">hacker news</a></small></p><hr/><p>The National Security Agency has urged organizations to accelerate their transition to post-quantum cryptography following recent artificial intelligence discoveries related to cryptographic systems. While federal agencies noted that current AI advancements do not present an immediate or widespread threat, officials emphasized that modernizing digital infrastructure is critical before vulnerabilities become exploitable.</p><p>This guidance aligns with a joint statement involving the Office of the National Cyber Director, the NSA, and the Cybersecurity and Infrastructure Security Agency. Cybersecurity experts stress that preparing systems for advanced cryptographic analysis requires long-term planning, prompting authorities to press businesses and government entities to adopt post-quantum standards proactively.</p><hr/><small>3 Dec 2026, 00:17 UTC | #29160</small>]]></content>
   </entry>
   <entry>
     <title>Cyber Attacks on the Rise in New Zealand, Raising Risks for Businesses and Households</title>
