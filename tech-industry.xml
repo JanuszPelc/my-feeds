@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-03T09:24:00+00:00</updated>
+  <updated>2026-12-03T14:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Zankore $3.1 Billion Nvidia-Backed AI Chip Loan Stalls Amid Unfinalized Terms</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop::v241</id>
+    <published>2026-12-03T14:04:00+00:00</published>
+    <updated>2026-12-03T14:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bjgL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7e7aa7d-03f6-4dab-82be-cb51c1726a26_1811x410.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop">bloomberg.com</a></small></p><hr/><p>Syndication for a $3.1 billion Nvidia-backed loan to Indonesian AI firm Zankore has encountered significant roadblocks while being marketed to lenders. The financing, intended to fund the acquisition of Nvidia graphics processing units for data center infrastructure, has stalled primarily because the specific terms of Nvidia's credit backstop remain unfinalized.</p><p>Zankore previously lined up the multi-billion-dollar debt facility to support the development of large-scale artificial intelligence infrastructure in Indonesia. The delay highlights potential friction in deploying novel corporate credit structures where hardware manufacturers act as financial backstops to unlock capital-intensive technology projects.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bjgL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7e7aa7d-03f6-4dab-82be-cb51c1726a26_1811x410.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 19:19 UTC | #29188</small>]]></content>
+  </entry>
   <entry>
     <title>ChangXin Memory Technologies to Acquire Stake in ASR Microelectronics Edge AI Subsidiary</title>
     <link href="https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs" rel="alternate" />
