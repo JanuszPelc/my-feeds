@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Infinite Digits Releases NEMABREAK Sample Mangler Plugin</h2>
+<a name="story-29204"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNEMABREAK-VST.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Infinite Digits has released NEMABREAK, a companion plugin to its earlier AMENBREAK VST designed for precise audio slicing and sample manipulation. Developed by Zackary Scholl, the software provides deliberate control over clip placement, retriggering, reversing, timestretching, and bitcrushing without the traditional tedium of loop editing.</p><p>The tool operates as both a standalone application and an AU or VST3 instrument, allowing producers to work outside a digital audio workstation if desired. NEMABREAK is available immediately under a free trial model that limits projects to three source files, with the full version unlocking unlimited sources for a one-time fee of $19.</p>
+<p>Dec 3 · <a href="https://musictech.com/news/gear/nemabreak-vst/">musictech.com</a> | <a href="https://nemabreak.com/">nemabreak.com</a></p>
+<br clear="all" />
+
 <h2>Noisebud Releases Black Box Mastering System</h2>
 <a name="story-29234"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fv101.1796228421.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Noisebud has released Black Box, a mastering system plugin for Windows and macOS designed to help producers shape a finished master while preserving the character and balance of mouseY the original mix. The software uses a restrained, analysis-based starting point and simplified controls that allow users to make processing decisions by ear rather than relying on conventional compressor or EQ settings.</p><p>Previously available exclusively through Patreon, the plugin is now receiving its public release as version 1.01. It includes a loudness-matched comparison tool to help users evaluate their processing against the original mix, and is offered in VST3 and AU formats for a permanent license price of $84 or via a $7-per-month Patreon subscription, alongside a 30-day trial.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29000"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FPB-UA-Cyber-Monday-deals%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Plugin Boutique is offering discounts of up to 80 percent on select Universal Audio plugins, including emulations of classic hardware like the 1176 limiter and Minimoog synthesizer. The sale features reduced pricing on software such as Vibe Analog Machines and the Topline Vocal Suite.</p><p>The promotions cover various studio processors and virtual instruments designed to replicate analogue gear within digital audio workstations. These price reductions continue following the Cyber Monday shopping period.</p>
 <p>Dec 1 · <a href="https://musictech.com/news/gear/these-universal-audio-plugins-are-still-up-to-80-off-at-plugin-boutique-even-after-cyber-monday/">musictech.com</a> | <a href="https://www.pluginboutique.com/manufacturers/365-Universal-Audio?shortcut=deals&sort=popularity">pluginboutique.com</a></p>
-<br clear="all" />
-
-<h2>Push and Groove Releases Beadscape Core Free Granular Effect Plugin</h2>
-<a name="story-28998"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.rekkerd.org%2Fwp-content%2Fuploads%2F2026%2F11%2FPush-and-Groove-Beadscape-Core-700x394.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Push and Groove has released Beadscape Core, a free granular effect plugin that adapts the open-source DSP code from Mutable Instruments' Beads Eurorack module for digital audio workstations. The plugin allows users to process incoming audio or use an internal wave oscillator, breaking sounds into grains that can be manipulated using controls for time, size, shape, pitch, freeze, and reverse.</p><p>The plugin features independent random controls for grain parameters, free-running or DAW-synced grain clocks, and four texture modes with reverb and stereo-width effects. While the free version does not support audio file importing, a paid Pro version is available for $19 which adds WAV and AIFF import capabilities, two LFOs, a modulation sequencer, and presets. Beadscape Core is available in VST3 format for Windows and macOS, and AU format for macOS.</p>
-<p>Dec 1 · <a href="https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/">bedroomproducersblog.com</a> | <a href="https://pushandgroove.com/beadscape-core/">pushandgroove.com</a></p>
 <br clear="all" />
 
 ---
