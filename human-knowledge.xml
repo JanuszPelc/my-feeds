@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-03T16:03:00+00:00</updated>
+  <updated>2026-12-03T17:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Four Satoshi-Era Bitcoin Wallets Transfer 200 BTC After Nearly 17 Years</title>
+    <link href="https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years" rel="alternate" />
+    <id>https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years::v241</id>
+    <published>2026-12-03T17:07:00+00:00</published>
+    <updated>2026-12-03T17:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.cryptoninjas.net%2Fwp-content%2Fuploads%2Funnamed-22-13.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years">coindesk.com</a> | <a href="https://news.ycombinator.com/item?id=50744304">hacker news</a></small></p><hr/><p>Four Bitcoin wallets that had been dormant since around 2010 transferred 50 BTC each, totaling 200 BTC valued at approximately $11 million, to modern P2WSH SegWit addresses. The transactions mark the activation of funds that had remained untouched for nearly 17 years since the network's early years.</p><p>On-chain tracking data captured the series of movements from the early mining-era addresses. Such movements of dormant Satoshi-era funds periodically attract market attention due to the age of the coins and the historical context surrounding early Bitcoin distribution.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cryptoninjas.net%2Fwp-content%2Fuploads%2Funnamed-22-13.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 22:19 UTC | #29200</small>]]></content>
+  </entry>
   <entry>
     <title>Karin Verspoor Discusses AI's Impact on Scientific and Mathematical Discovery</title>
     <link href="https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030" rel="alternate" />

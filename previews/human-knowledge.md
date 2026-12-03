@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Four Satoshi-Era Bitcoin Wallets Transfer 200 BTC After Nearly 17 Years</h2>
+<a name="story-29200"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cryptoninjas.net%2Fwp-content%2Fuploads%2Funnamed-22-13.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Four Bitcoin wallets that had been dormant since around 2010 transferred 50 BTC each, totaling 200 BTC valued at approximately $11 million, to modern P2WSH SegWit addresses. The transactions mark the activation of funds that had remained untouched for nearly 17 years since the network's early years.</p><p>On-chain tracking data captured the series of movements from the early mining-era addresses. Such movements of dormant Satoshi-era funds periodically attract market attention due to the age of the coins and the historical context surrounding early Bitcoin distribution.</p>
+<p>Dec 3 · <a href="https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years">coindesk.com</a> | <a href="https://news.ycombinator.com/item?id=50744304">hacker news</a></p>
+<br clear="all" />
+
 <h2>Karin Verspoor Discusses AI&#x27;s Impact on Scientific and Mathematical Discovery</h2>
 <a name="story-29245"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D10AQHtu_yAoe8Fow%2Fimage-shrink_800%2FB4DZwfo2jtHEAg-%2F0%2F1770057329218%3Fe%3D2147483647%26v%3Dbeta%26t%3DArpwKKIPpOBIpN5B9b1w6hRqHlBRPpzfY9KzHSBQ8cg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI models are generating autonomous scientific breakthroughs, including the identification of novel enzyme systems and mathematical proofs. These tools assist researchers in synthesizing academic literature and navigating complex discovery paths, creating a new pressure for scientists to adopt AI to maintain competitiveness in publishing.</p><p>The rapid pace of AI-driven discovery has sparked concerns regarding data privacy, specifically whether private research shared with commercial AI tools is used for model training. Experts emphasize the need for enterprise-level privacy agreements to protect intellectual property while maintaining the human-centric "interrogation" of science that defines the research process.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-28957"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsudokubliss.com%2Fcontent-uploads%2Funique-rectangle-advanced-sudoku-strategy-example.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cyrus Javan's blog post discusses how the unstated rule of Sudoku validity—that a properly constructed puzzle possesses exactly one solution—can be utilized as a logical solving tool. It explores advanced techniques such as deadly patterns and unique rectangles that rely on this underlying uniqueness assumption.</p><p>While some purists view the reliance on puzzle validity as contrary to the spirit of basic Sudoku rules, these strategies provide efficient logical shortcuts for resolving complex grids. The post highlights how leveraging uniqueness enhances the solving process for enthusiasts seeking advanced methods to tackle difficult puzzles.</p>
 <p>Nov 30 · <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">cyrusjavan.com</a> | <a href="https://news.ycombinator.com/item?id=50695539">hacker news</a></p>
-<br clear="all" />
-
-<h2>Varda Space Industries Launches W-7 Capsule to Study Cancer Drug Crystallization in Orbit</h2>
-<a name="story-28927"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69737782e8f70a763e5f85d4%2F699c56f3e8348696ba4ad062_888fbabda1e0c1c158e01297378b674f_microgravity-crystals.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Varda Space Industries launched its W-7 capsule into low Earth orbit to test the manufacturing and crystallization of a new cancer treatment under microgravity conditions. The mission examines whether space-based processing can improve the solubility and molecular structure of complex drugs like PROTACs before the payload is returned to Earth via high-speed atmospheric re-entry.</p><p>Microgravity environments enable the growth of larger, more uniform protein crystals than terrestrial conditions, which can help optimize drug delivery methods such as converting prolonged infusions into rapid injections. Several aerospace companies are developing autonomous, reusable re-entry capsules to make commercial space manufacturing more scalable and independent of the International Space Station.</p>
-<p>Nov 30 · <a href="https://theconversation.com/companies-are-manufacturing-medicines-in-space-and-returning-them-to-earth-at-29-000-km-h-296936">theconversation.com</a> | <a href="https://www.varda.com/mission/w-7">varda.com</a></p>
 <br clear="all" />
 
 ---
