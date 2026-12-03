@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>fedDSP Releases BOROZ Free Saturation and Character Plugin</h2>
+<a name="story-29239"><img src="https://wsrv.nl/?url=https%3A%2F%2Faudiovat.com%2Fwp-content%2Fuploads%2F2021%2F11%2FFree-Saturation-Plugins-768x512.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>fedDSP has released BOROZ, a permanently free audio plugin designed for saturation, compression, and tone shaping. The plugin features a three-stage architecture comprising SLAM compression, ATTITUDE saturation, and SCULPT tone shaping, accompanied by a parallel mix control.</p><p>BOROZ is available in VST3, AU, and AAX plugin formats for digital audio workstations. The software provides producers with a character tool aimed at adding warmth, dynamics processing, and tonal control to individual tracks and mix buses.</p>
+<p>Dec 3 · <a href="https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/">bedroomproducersblog.com</a> | <a href="https://feddsp.com/products/boroz/">feddsp.com</a></p>
+<br clear="all" />
+
 <h2>Ueberschall Releases Funk Beats Multitrack Drum Loop Library</h2>
 <a name="story-29233"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffunk-beats-ueberschall-1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ueberschall has released Funk Beats, a 7 GB multitrack drum loop library designed for its Elastik player. Aimed at authentic funk productions, the collection features over 3,000 individual loops across 15 tempo-based folders ranging from 96 to 134 BPM.</p><p>The library provides both ready-to-use mixes and complete multitrack recordings—including individual mic tracks for kick, snare, hi-hat, toms, overheads, and room—allowing producers to rebuild drum sounds from scratch. Priced at €59, the loops are structured into 4-bar phrases with distinct intros, breaks, and outros to facilitate arrangement.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>2B Played Music Offers SlimVerb 2 Reverb Plugin for Free</h2>
 <p>2B Played Music is offering its SlimVerb 2 stereo reverb plugin for free using the promotional code SLIM2FREE at checkout, reducing the regular price from €59.99 to zero. The updated plugin introduces new Bloom and Motion controls alongside a choice between Original and Enhanced reverb engines.</p><p>SlimVerb 2 includes 30 factory presets and features improved delay interpolation for smoother modulation and late tails in the Enhanced mode. The plugin is compatible with 64-bit Windows and macOS systems, supporting VST3, AAX, and AU formats with online or offline activation for up to three devices per license.</p>
 <p>Dec 2 · <a href="https://bedroomproducersblog.com/2026/12/02/slimverb-2-free/">bedroomproducersblog.com</a> | <a href="https://2bplayed.com/product/slimverb-2/">2bplayed.com</a></p>
-<br clear="all" />
-
-<h2>Scaler Music Releases Scaler Liquify Dynamic Musical Processor</h2>
-<a name="story-29119"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscaler-liquify-drums-musical-saturate.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Scaler Music has released Scaler Liquify, a dynamic musical processor designed to combine analog-inspired hardware emulation with the company's patented harmonic technology. Developed under the direction of founder Davide Carbone, the plugin incorporates five distinct processing stages: Harmony, Color, Air, Width, and Space.</p><p>The Harmony stage utilizes key- and scale-aware processing to enhance in-key frequencies, while the remaining stages provide harmonic saturation, high-frequency enhancement, multiband stereo widening, and plate-inspired ambience. Available in VST3, AU, and AAX formats for Windows and macOS, the software is offered at an introductory price of $69 before rising to $99.</p>
-<p>Dec 2 · <a href="https://www.kvraudio.com/news/scaler-music-releases-scaler-liquify-70326?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70326">kvraudio.com</a> | <a href="https://scalermusic.com/products/scaler-liquify/">scalermusic.com</a></p>
 <br clear="all" />
 
 ---

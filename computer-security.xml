@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-03T05:10:00+00:00</updated>
+  <updated>2026-12-03T15:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Omer Goldzweig Publishes Collision for 38-Step SHA-256</title>
+    <link href="https://eprint.iacr.org/2026/2913" rel="alternate" />
+    <id>https://eprint.iacr.org/2026/2913::v241</id>
+    <published>2026-12-03T15:21:00+00:00</published>
+    <updated>2026-12-03T15:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsimg.baai.ac.cn%2Fpapers%2Fconverted_page_f0ddfc3284b67b085ebb0ccb326de46a-01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://eprint.iacr.org/2026/2913">eprint.iacr.org</a> | <a href="https://lobste.rs/s/ltlc5f/collision_for_38_step_sha_256">lobsters</a></small></p><hr/><p>Researcher Omer Goldzweig has published a paper detailing the first known collision for 38-step SHA-256 starting from the standard initial value. The result was achieved using a two-block differential attack that reuses message-difference patterns from earlier semi-free-start collision work.</p><p>The attack relies on precomputed tables taking 7.4 GB of storage and requires an expected work factor of approximately 2^54.8 compression-function calls. Following 52,300 vCPU-hours of preliminary state-word generation, a targeted search lasting 53 GPU-hours successfully located the collision.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsimg.baai.ac.cn%2Fpapers%2Fconverted_page_f0ddfc3284b67b085ebb0ccb326de46a-01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 20:48 UTC | #29277</small>]]></content>
+  </entry>
   <entry>
     <title>Kyle Cascade Demonstrates Handling 1 Billion Concurrent Connections on a Laptop</title>
     <link href="https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/" rel="alternate" />
