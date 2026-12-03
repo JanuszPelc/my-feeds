@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-03T14:04:00+00:00</updated>
+  <updated>2026-12-03T16:31:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>EU Commission Warns Meta to Overhaul AI Scam Ad Safeguards</title>
+    <link href="https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html?unlocked_article_code=1.VFE.3V4W.HiQCABFz6HpW&amp;smid=url-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html?unlocked_article_code=1.VFE.3V4W.HiQCABFz6HpW&amp;smid=url-share::v241</id>
+    <published>2026-12-03T16:31:00+00:00</published>
+    <updated>2026-12-03T16:31:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fefri.io%2Fwp-content%2Fuploads%2F2025%2F11%2FJustice-for-victims-of-cybercrime-reuters.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html?unlocked_article_code=1.VFE.3V4W.HiQCABFz6HpW&smid=url-share">nytimes.com</a></small></p><hr/><p>The European Commission has issued a preliminary ruling warning Meta that it is failing to adequately address deceptive AI-generated scam advertisements on Facebook and Instagram. The commission found that Meta's safeguards are insufficient to prevent financial scams, potentially placing the company in breach of the Digital Services Act (DSA).</p><p>The probe highlights deficiencies in Meta's risk assessment, fake-account detection, and user reporting mechanisms. If Meta fails to rectify these issues, it faces potential fines of up to 6% of its global annual revenue. The investigation followed complaints from consumer groups regarding financial fraud on social media platforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fefri.io%2Fwp-content%2Fuploads%2F2025%2F11%2FJustice-for-victims-of-cybercrime-reuters.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 21:51 UTC | #29199</small>]]></content>
+  </entry>
   <entry>
     <title>Zankore $3.1 Billion Nvidia-Backed AI Chip Loan Stalls Amid Unfinalized Terms</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Xbox Outlines New Developer Initiatives and Overhauled Review Process</h2>
+<a name="story-29243"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblte0b4d3646275cb7b%2F66a9fdab55af506424d0caf3%2FXbox_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Xbox has introduced a series of new initiatives and technical updates aimed at simplifying game development and publishing on its platform. Detailed in an official blog post, the changes include the removal of the upfront concept approval step, support for AMD FSR 4.1.2 upscaling, and the ability to use standard retail Xbox consoles as development kits.</p><p>The twelve-point initiative also features tools such as a new command-line interface for automating setup, shared PlayFab capabilities, updated achievement policies, and single-use Playtest codes for reviewers. These updates arrive as the company looks to streamline workflows for creators of all sizes ahead of upcoming hardware announcements.</p>
+<p>Dec 3 · <a href="https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process">gamedeveloper.com</a> | <a href="https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/">news.xbox.com</a></p>
+<br clear="all" />
+
 <h2>Amber Eye Slay the Spire Engine Achieves 90 Percent Win Rate</h2>
 <a name="story-29184"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkotaku.com%2Fapp%2Fuploads%2F2026%2F03%2F08-slay-the-spire-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amber Eye is an AlphaZero-style neural network engine developed to play Slay the Spire Ironclad Ascension 20 Heart runs. Trained from scratch over a month by playing approximately 13.8 million self-play games on a desktop computer, the engine won 90 out of a sampled set of 100 games.</p><p>The project adapts reinforcement learning methods for single-player card games, demonstrating distinct macro strategies such as forcing looping decks despite occasionally suboptimal micro-level execution. The developer has published full game recordings alongside empirical tier lists derived from the engine's internal win probability estimates.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29037"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fmeta-muse-charm.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has officially launched its $299 Muse Charm, a pocket-sized AI device designed to pair with the company's Muse assistant. CEO Mark Zuckerberg announced the availability of the stopwatch-shaped wearable, which allows users to interact with their personal AI agent on the go.</p><p>The device is rolling out in Meta retail stores and can be ordered directly through the Muse mobile application. The hardware release follows rapid adoption of the Muse app, which crossed 10 million monthly active users shortly after its summer launch.</p>
 <p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/">techcrunch.com</a> | <a href="https://www.meta.com/muse-charm/">meta.com</a></p>
-<br clear="all" />
-
-<h2>YouTube Releases 2026 Video Recap Feature With Six-Year Scrapbook Timeline</h2>
-<a name="story-28994"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2025%2F12%2FYouTube-Recap-how-to.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>YouTube has rolled out its 2026 video Recap globally, offering users an annual review of their viewing habits alongside a new visual scrapbook timeline. The feature lets viewers look back at how their preferences have evolved since 2020, featuring up to 13 personalized cards covering top music artists, songs, podcasts, movie genres, and Shorts topics.</p><p>Marking the second year of YouTube's video Recap experience, the update also introduces scratch-off trivia questions and top fan badges for creators' most dedicated followers. Similar to Spotify Wrapped and Apple Music Replay's all-time tracking features, the platform's expanded overview provides deeper insights into long-term media consumption trends.</p>
-<p>Dec 1 · <a href="https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features">theverge.com</a> | <a href="https://blog.youtube/news-and-events/youtube-recap-2026/">blog.youtube</a></p>
 <br clear="all" />
 
 ---
