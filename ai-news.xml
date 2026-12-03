@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-02T20:52:00+00:00</updated>
+  <updated>2026-12-03T03:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Dwarkesh Patel Proposes Mandatory Public Deployment for Frontier AI Models</title>
+    <link href="https://www.dwarkesh.com/p/no-internal-external-gap" rel="alternate" />
+    <id>https://www.dwarkesh.com/p/no-internal-external-gap::v241</id>
+    <published>2026-12-03T03:24:00+00:00</published>
+    <updated>2026-12-03T03:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21T0K4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7df2b242-ff8a-4217-bbc8-bb4334fccfee_1848x1000.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.dwarkesh.com/p/no-internal-external-gap">dwarkesh.com</a> | <a href="https://news.ycombinator.com/item?id=50735572">hacker news</a></small></p><hr/><p>Dwarkesh Patel argues that leading artificial intelligence laboratories such as Anthropic and OpenAI should be legally required to publicly deploy their frontier models for a minimum of 90 days before utilizing them for internal recursive self-improvement. He contends that companies should not be allowed to employ systems for autonomous software development and capability scaling that are deemed too unsafe or untrusted for general public use.</p><p>Expanding on recent legislative pacing proposals regarding AI development speeds, the essay suggests this external-use mandate is necessary to properly evaluate model alignment in real-world conditions and prevent the public from remaining entirely unaware of rapid capability advancements. Without mandatory public releases, labs risk concentrating immense power while operating behind closed doors during the critical intelligence explosion phase.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21T0K4%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7df2b242-ff8a-4217-bbc8-bb4334fccfee_1848x1000.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 10:24 UTC | #29162</small>]]></content>
+  </entry>
   <entry>
     <title>Google Announces Gemini 4 Live and Gemini 4 Live Translate</title>
     <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" rel="alternate" />
