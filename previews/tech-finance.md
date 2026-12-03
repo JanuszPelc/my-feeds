@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Aikido Security Raises $370M Series C at $4B Valuation</h2>
+<p>Ghent-based cybersecurity startup Aikido Security has raised $370 million in a Series C funding round led by PSG. The investment quadruples the company's valuation to $4 billion, making it Europe's most valuable private cybersecurity company.</p><p>The rapid valuation growth reflects strong adoption of the company's AI-powered security defenses among small and medium-sized enterprises. The new capital follows a previous Series B funding round that valued the startup at $1 billion.</p>
+<p>Dec 3 · <a href="https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8">ft.com</a> | <a href="https://psgequity.com/news/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense">psgequity.com</a></p>
+<br clear="all" />
+
 <h2>Narrative Raises $30 Million for Bank Compliance AI Agents</h2>
 <p>AI startup Narrative has emerged from stealth with $30 million in total funding to build automated AI agents for bank compliance reviews. Co-founded by Gokul Dhingra and Jeff Silver, the company targets risk management and regulatory monitoring for financial institutions and fintech partners.</p><p>Financial institutions face mounting compliance burdens as they expand product offerings and integrate third-party partners, driving demand for automated oversight and explainable decision-making tools for examiners.</p>
 <p>Dec 3 · <a href="https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai">axios.com</a> | <a href="https://narrative.co/blog/series-a">narrative.co</a></p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28989"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2F09.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Digestive health startup FoodMarble has raised $8.9 million in a Series A funding round co-led by Kharis Capital and Bramble Investments. The company plans to use the capital to expand its U.S. presence, advance its breath-sensing and AI platform, and conduct further clinical research.</p><p>Founded in Dublin, FoodMarble offers an at-home connected breath-testing device and app designed to help users track gut fermentation and identify individual food triggers. The company also provides a clinical version used by healthcare professionals and has built a large dataset supporting peer-reviewed studies on microbiome health.</p>
 <p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Kepler Raises $430 Million in Series D Funding</h2>
-<a name="story-28955"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkepler.space%2Fwp-content%2Fuploads%2F2023%2F11%2FMicrosoftTeams-image-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Satellite developer Kepler Communications has closed a $430 million Series D funding round led by Georgian, bringing its total outside funding to over $650 million. The Toronto-based company plans to use the capital to expand its headcount and scale its space-based optical data relay infrastructure.</p><p>Kepler operates satellites equipped with onboard AI computing hardware and optical devices that process and transmit customer data across an orbital relay network. The company aims to launch its next batch of relay satellites in 2028, targeting 95% low Earth orbit coverage and connection speeds of 100 gigabits per second.</p>
-<p>Dec 1 · <a href="https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/">siliconangle.com</a> | <a href="https://www.globenewswire.com/news-release/2026/11/30/3411790/0/en/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure.html">globenewswire.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-03T03:23:00+00:00</updated>
+  <updated>2026-12-03T09:18:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Aikido Security Raises $370M Series C at $4B Valuation</title>
+    <link href="https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8" rel="alternate" />
+    <id>https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8::v241</id>
+    <published>2026-12-03T09:18:00+00:00</published>
+    <updated>2026-12-03T09:18:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8">ft.com</a> | <a href="https://psgequity.com/news/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense">psgequity.com</a></small></p><hr/><p>Ghent-based cybersecurity startup Aikido Security has raised $370 million in a Series C funding round led by PSG. The investment quadruples the company's valuation to $4 billion, making it Europe's most valuable private cybersecurity company.</p><p>The rapid valuation growth reflects strong adoption of the company's AI-powered security defenses among small and medium-sized enterprises. The new capital follows a previous Series B funding round that valued the startup at $1 billion.</p><hr/><small>3 Dec 2026, 16:24 UTC | #29178</small>]]></content>
+  </entry>
   <entry>
     <title>Narrative Raises $30 Million for Bank Compliance AI Agents</title>
     <link href="https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai" rel="alternate" />
