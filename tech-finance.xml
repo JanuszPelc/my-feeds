@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-02T13:05:00+00:00</updated>
+  <updated>2026-12-02T19:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Rangeview Raises $43 Million in Series A Funding Led by Sequoia Capital</title>
+    <link href="https://fortune.com/2026/12/02/rangeview-cameron-schiller-thinks-america-manufacturing-broken-startup-raised-43-million/" rel="alternate" />
+    <id>https://fortune.com/2026/12/02/rangeview-cameron-schiller-thinks-america-manufacturing-broken-startup-raised-43-million/::v241</id>
+    <published>2026-12-02T19:15:00+00:00</published>
+    <updated>2026-12-02T19:15:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fortune.com/2026/12/02/rangeview-cameron-schiller-thinks-america-manufacturing-broken-startup-raised-43-million/">fortune.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html">globenewswire.com</a></small></p><hr/><p>Advanced investment casting startup Rangeview has raised $43 million in a Series A funding round led by Sequoia Capital. Founded by CEO Cameron Schiller, the El Segundo-based company aims to modernize the U.S. metalcasting industry by using 3D-printed ceramic molds and robotics to streamline production and reduce reliance on offshore manufacturing.</p><p>The newly acquired capital will be used to expand Rangeview's existing foundry, construct a second larger facility, and scale its workforce from roughly 40 employees to 100 by the end of 2027. The startup has already secured eight-figure contracts with the U.S. Navy and Kratos to deliver advanced cast components for defense and aerospace applications.</p><hr/><small>3 Dec 2026, 00:28 UTC | #29113</small>]]></content>
+  </entry>
   <entry>
     <title>Ora Raises $75 Million in Funding Led by Sequoia, Index, and Bessemer</title>
     <link href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/" rel="alternate" />
