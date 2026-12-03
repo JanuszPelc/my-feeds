@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-03T15:49:00+00:00</updated>
+  <updated>2026-12-03T16:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Amazon Purchases 120 Additional New Glenn Rocket Launches From Blue Origin</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin::v241</id>
+    <published>2026-12-03T16:44:00+00:00</published>
+    <updated>2026-12-03T16:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fd1o72l87sylvqg.cloudfront.net%2Fblue-origin%2FNew-Glenn-1_01162024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin">bloomberg.com</a> | <a href="https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal">aboutamazon.com</a></small></p><hr/><p>Amazon has signed a contract with Blue Origin to purchase an additional 120 New Glenn rocket launches to deploy more than 5,000 next-generation Amazon Leo low-Earth orbit satellites starting in 2029. The agreement significantly expands Amazon's existing launch manifest for its satellite internet constellation.</p><p>The deal also includes provisions for a dedicated launchpad to support the high cadence of missions. Blue Origin is rebuilding its Cape Canaveral pad and constructing a second pad to handle the expanded flight commitments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fd1o72l87sylvqg.cloudfront.net%2Fblue-origin%2FNew-Glenn-1_01162024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 22:05 UTC | #29197</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Cryptographic Discoveries and NSA Warnings Prompt Security Concerns in Crypto Industry</title>
     <link href="https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?st=JRGYjx&amp;reflink=desktopwebshare_permalink" rel="alternate" />
