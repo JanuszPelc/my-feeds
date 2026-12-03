@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Google Plans $17 Billion Data Center Campus in Georgia</h2>
+<a name="story-29148"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.google%2Fstatic%2Fblogv2%2Fimages%2Fgoogle-1440x754.jpg%3Fversion%3Dpr20261117-1738&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google plans to invest $17 billion to build a new data center campus in Columbia County, Georgia. The multi-building project is set to create approximately 450 long-term operational roles alongside thousands of construction positions.</p><p>The announcement follows a similar $17 billion infrastructure project unveiled in Wyoming the previous month, as the company scales its capacity to meet rising demand for digital and artificial intelligence workloads.</p>
+<p>Dec 2 · <a href="https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/">reuters.com</a> | <a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/">blog.google</a></p>
+<br clear="all" />
+
 <h2>Meta Nears Deals to Lease Google TPUs from Crux AI and Expand Google Cloud Capacity</h2>
 <a name="story-29144"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E12AQF4Rjza9Yo-2g%2Farticle-cover_image-shrink_720_1280%2FB4EZ5C_XrOJMAQ-%2F0%2F1779240369212%3Fe%3D2147483647%26v%3Dbeta%26t%3DneCTTDfiEM-gApJ_t_g_3MdbWd5ZWmP6AGaw_Sjsp6w&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta Platforms Inc. is nearing agreements with potential multi-billion-dollar values to lease approximately 375 megawatts of TPU computing capacity from Crux AI, a Google-Blackstone joint venture, and to secure additional Google Cloud resources. The impending arrangements represent a major expansion of Meta's infrastructure partnerships with Google as the company scales its artificial intelligence workloads.</p><p>Crux AI was established through a collaboration between Blackstone and Google to provide specialized infrastructure powered by Google's Tensor Processing Units. These potential leases highlight the growing adoption of alternative enterprise AI silicon suppliers as major technology firms diversify their infrastructure away from a sole reliance on Nvidia.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29027"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsherwoodnews.imgix.net%2FFCF-OpenAI-netflix-tesla-uber.png%3Fauto%3Dcompress%2Cformat%26cs%3Dsrgb%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI is on track to burn $45 billion in cash this year, representing an increase of roughly 80% over previous projections due to accelerated spending in the second half of the year. The artificial intelligence company also anticipates a cash burn of $40 billion in 2027.</p><p>Simultaneously, OpenAI forecasts its 2026 revenue to reach $35 billion, exceeding earlier estimates by 16%. These financial figures highlight the massive and escalating capital requirements needed to sustain the company's ongoing infrastructure and development scale.</p>
 <p>Dec 1 · <a href="https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Waymo Adopts AMD Processors for Autonomous Driving System</h2>
-<a name="story-29013"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpliki.telepolis.pl%2Ffile%2F242108%2Foriginal.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Robotaxi operator Waymo LLC has signed a multiyear agreement to utilize Advanced Micro Devices Inc.'s x86 embedded processors to power its onboard autonomous driving systems and process incoming sensor data. The partnership extends the companies' existing relationship by integrating AMD hardware more deeply into Waymo's vehicle computing infrastructure.</p><p>The announcement contributed to a more than 7% increase in AMD's shares following the news. Waymo continues to scale its autonomous fleet operations globally, relying on high-performance compute hardware to handle the complex data processing required for real-time robotaxi navigation.</p>
-<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
