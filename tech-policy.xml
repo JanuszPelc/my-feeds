@@ -3,7 +3,7 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-03T09:21:00+00:00</updated>
+  <updated>2026-12-03T18:28:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
@@ -20,9 +20,9 @@
     <link href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" rel="alternate" />
     <id>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography::v241</id>
     <published>2026-12-03T09:11:00+00:00</published>
-    <updated>2026-12-03T09:11:00+00:00</updated>
+    <updated>2026-12-03T18:28:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.thegreenbow.com%2Fwp-content%2Fuploads%2F2023%2F08%2FPQC-Migration.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50740295">hacker news</a></small></p><hr/><p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have issued a joint statement endorsing U.S. government guidance that urges organizations to adopt National Institute of Standards and Technology (NIST) Post-Quantum Cryptography standards. The coalition is working to support governments and businesses in implementing these cryptographic changes across internet infrastructure.</p><p>The joint backing aligns with recent federal directives designed to accelerate quantum-readiness and protect digital systems against anticipated quantum computing threats. By encouraging a swift transition to quantum-resistant algorithms, the companies aim to preemptively secure critical data and global network security protocols.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thegreenbow.com%2Fwp-content%2Fuploads%2F2023%2F08%2FPQC-Migration.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 14:20 UTC | #29172</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50740554">hacker news</a></small></p><hr/><p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have issued a joint statement endorsing U.S. government guidance that urges organizations to adopt National Institute of Standards and Technology (NIST) Post-Quantum Cryptography standards. The coalition is working to support governments and businesses in implementing these cryptographic changes across internet infrastructure.</p><p>The joint backing aligns with recent federal directives designed to accelerate quantum-readiness and protect digital systems against anticipated quantum computing threats. By encouraging a swift transition to quantum-resistant algorithms, the companies aim to preemptively secure critical data and global network security protocols.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thegreenbow.com%2Fwp-content%2Fuploads%2F2023%2F08%2FPQC-Migration.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 14:20 UTC | #29172</small>]]></content>
   </entry>
   <entry>
     <title>Brian Mast Alleges Broader Nvidia China Scandal Involving Commerce Official</title>
