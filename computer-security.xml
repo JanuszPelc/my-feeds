@@ -3,9 +3,27 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-03T17:11:00+00:00</updated>
+  <updated>2026-12-03T17:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>UK Announces Ransomware Payment Ban for Public Sector and Infrastructure</title>
+    <link href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/" rel="alternate" />
+    <id>https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/::v241</id>
+    <published>2026-12-03T17:14:00+00:00</published>
+    <updated>2026-12-03T17:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fhl-images%2F2026%2F12%2F03%2FUK-flag-headpic.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/">bleepingcomputer.com</a> | <a href="https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban">gov.uk</a></small></p><hr/><p>The United Kingdom has announced a forthcoming ban prohibiting public sector organizations and critical national infrastructure providers from paying ransoms following cyberattacks. Set to be unveiled by Security Minister Dan Jarvis as part of the National Cyber Action Plan, the legislation targets institutions such as hospitals, schools, and councils, alongside power stations and transport hubs.</p><p>The measure aims to undercut the business model of ransomware gangs by removing financial incentives in critical sectors. Additionally, the legislation introduces mandatory reporting requirements for medium- and large-sized private-sector businesses, enabling law enforcement and intelligence agencies to better track cybercrime and assist affected organizations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fhl-images%2F2026%2F12%2F03%2FUK-flag-headpic.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 22:46 UTC | #29208</small>]]></content>
+  </entry>
+  <entry>
+    <title>Cloudflare Accelerates Post-Quantum Transition Timeline to 2027</title>
+    <link href="https://blog.cloudflare.com/project-quantum-leap/" rel="alternate" />
+    <id>https://blog.cloudflare.com/project-quantum-leap/::v241</id>
+    <published>2026-12-03T17:13:00+00:00</published>
+    <updated>2026-12-03T17:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.cloudways.com%2Fblog%2Fwp-content%2Fuploads%2Fcloudflare-waf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.cloudflare.com/project-quantum-leap/">blog.cloudflare.com</a> | <a href="https://news.ycombinator.com/item?id=50744609">hacker news</a></small></p><hr/><p>Cloudflare is accelerating its post-quantum transition timeline, moving its target for a fully post-quantum network from 2029 to 2027. The company attributes the acceleration to AI-accelerated cryptographic research and a recent joint statement from the NSA, CISA, and ONCD urging organizations to expeditiously upgrade digital infrastructure against emerging cryptographic risks.</p><p>The revised rollout features milestones extending through 2027, starting with internal component readiness in late 2026, followed by the issuance of post-quantum Merkle Tree Certificates and token support in early 2027, and concluding with full product and infrastructure updates by the end of 2027. Cloudflare notes that approximately 73 percent of human connections to its network already utilize post-quantum encryption, and its upcoming post-quantum certificate authority will be provided to customers at no additional cost.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cloudways.com%2Fblog%2Fwp-content%2Fuploads%2Fcloudflare-waf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 22:46 UTC | #29205</small>]]></content>
+  </entry>
   <entry>
     <title>nmrs Rust Library Fixes WireGuard IPv4 DNS Byte Order Bug</title>
     <link href="https://cachebag.sh/journal/palindrome/" rel="alternate" />
