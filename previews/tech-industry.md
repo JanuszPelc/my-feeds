@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Majestic Labs Secures $600 Million in Orders for Prometheus AI Servers</h2>
+<a name="story-29211"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1558494949-ef010cbdcc31%3Fw%3D1200%26q%3D80%26h%3D630%26fit%3Dcrop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI hardware startup Majestic Labs has secured more than $600 million in customer orders for its Prometheus memory-first AI servers. The company will not book revenue until the machines ship and perform as promised, with lead customers scheduled to receive units in the second half of 2027.</p><p>Founded by former engineers from Google and Meta, Majestic Labs is positioning the Prometheus system as a challenger to Nvidia's GPU dominance in AI workloads. The server pairs Arm cores with up to 128TB of memory to address data bottlenecks in agentic AI processing without relying on traditional graphics processing units.</p>
+<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-rival-majestic-wins-600-million-in-orders-for-ai-server">bloomberg.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-3-majestic-labs-lands-over-600-million-in-customer-orders-as-prometheus-outperforms-leading-servers-for-agentic-ai-workloads">financialcontent.com</a></p>
+<br clear="all" />
+
 <h2>Arm CEO Rene Haas Negotiates New Pay Package Worth Hundreds of Millions</h2>
 <a name="story-29202"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2155382583%2Fphoto%2Fkey-speakers-at-computex-taipei.jpg%3Fs%3D594x594%26w%3Dgi%26k%3D20%26c%3DA16HTxdfxOf-mJ7-u4Q3B1uN4TGsjQ0ihPcEBMXQRTk%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Arm Chief Executive Rene Haas secured a new compensation package worth hundreds of millions of dollars based on the company's current share price. According to sources, Haas negotiated the deal over a weekend after leveraging interest from Nvidia.</p><p>The agreement places Haas among the highest-paid corporate leaders in the United States. The compensation follows previous discussions regarding executive pay structures and valuation milestones at the chip design firm.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29126"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIG_-AI-metadata-bottom-sheet_1x1-black.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Instagram has announced policy updates to restrict the reach of realistic AI-generated content that lacks proper disclosure. Posts that could be mistaken for authentic photos must now carry an AI label, while stylized works such as cartoons and minor edits are exempt.</p><p>Under the updated rules, unlabeled realistic AI posts will be excluded from recommendations to new audiences, and repeat offenders risk losing recommendation eligibility for their entire profile. Additionally, Meta is updating Facebook pages to use an "AI-generated Page" label for accounts posting AI content featuring generated people, applying similar distribution restrictions to non-compliant pages.</p>
 <p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/">techcrunch.com</a> | <a href="https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/">about.fb.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yb35op/instagram_bans_unlabeled_realistic_ai_content/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Stripe and Shopify Release Holiday Data on AI Agent Shopping</h2>
-<a name="story-29086"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmemeburn.com%2Fwp-content%2Fuploads%2F2026%2F11%2FStripe-Link-AI-shopping-agent-request-to-spend-10-dollars.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Autonomous artificial intelligence agents purchased approximately $20 million worth of goods through Stripe’s Link checkout system between Black Friday and Cyber Monday. Concurrently, Shopify reported that orders involving AI-assisted product discovery increased by 560% compared to the same period the previous year.</p><p>The figures highlight the emerging role of agentic commerce during major retail events, though automated transactions still account for a small fraction of total holiday sales. Industry data indicates that while consumer traffic driven by automated tools surged significantly, direct checkouts completed autonomously by AI agents remain in an early stage of adoption.</p>
-<p>Dec 2 · <a href="https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html?unlocked_article_code=1.UlE.lCxz.NOVlqnlA8gr5&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
