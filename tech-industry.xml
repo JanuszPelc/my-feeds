@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-03T03:16:00+00:00</updated>
+  <updated>2026-12-03T04:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>DayOne Cuts Ties With Megaspeed Unit Following US Chip Curbs</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs::v241</id>
+    <published>2026-12-03T04:01:00+00:00</published>
+    <updated>2026-12-03T04:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIN9lMsWIAACmC2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs">bloomberg.com</a></small></p><hr/><p>Data center operator DayOne Data Centers Ltd. is terminating its contracts with a Malaysian unit of Megaspeed International Pte following the addition of Megaspeed and its subsidiaries to the US Entity List.</p><p>The decision makes DayOne the latest computing landlord to distance itself from the Singaporean cloud company amid heightened US scrutiny and export controls over advanced AI chip distribution in Southeast Asia. DayOne reportedly informed its lenders of the contract termination to comply with the updated trade restrictions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIN9lMsWIAACmC2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 13:56 UTC | #29170</small>]]></content>
+  </entry>
   <entry>
     <title>Zoho Halts Software Development Training Citing Poor Job Prospects</title>
     <link href="https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169" rel="alternate" />

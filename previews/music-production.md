@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>EVA Instruments Releases PlusTwo FX Vocal Duet and Trio Plugin</h2>
+<a name="story-29185"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fplustwo-fx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>EVA Instruments has released PlusTwo FX, a vocal effect plugin designed to add one or two backing voices to a recorded lead vocal. The software features duet and trio modes spanning soprano to bass voices, allowing them to sing in unison or across different octaves.</p><p>Users can adjust individual voice timbres, pitch, timing, and formants to either tighten or loosen the ensemble effect. The plugin is available for Windows and macOS in VST3, AU, and AAX formats, with an introductory price offered through January 10, 2026.</p>
+<p>Dec 3 · <a href="https://www.kvraudio.com/news/eva-instruments-releases-plustwo-fx---vocal-duet-and-trio-plug-in-vst3-au-and-aax-70334?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70334">kvraudio.com</a> | <a href="https://evainstruments.com/products/plustwo-fx/">evainstruments.com</a></p>
+<br clear="all" />
+
 <h2>Samba Godschynski Releases Werckmeister MIDI Compiler 1.4.7</h2>
 <a name="story-29187"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwerckmeister-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Samba Godschynski has released version 1.4.7 of Werckmeister, an open-source MIDI compiler. The update introduces new features that allow Lua scripts to generate and modify events within accompaniment tracks.</p><p>Additionally, the release includes adjustable modification arguments enabling users to change parameters of a loaded mod while a piece is running, alongside various minor fixes.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28972"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhitstrip-2-main-gui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Swivel Audio has released HitStrip 2, a modular channel strip plug-in designed for shaping tracks and buses with ten processing modules, six of which can be reordered. The update introduces several new features, including upward and downward Resonance EQ, three independent LFOs, an expanded final stage with multiple limiter and compressor models, and A/B Snapshot Morphing for blending settings with a single control.</p><p>Additional enhancements include a retro module for vintage noise and pitch drift, an expanded stereo imaging section, a three-bus sidechain matrix, and multiple meter types with up to 4x oversampling. Available in AU, VST3, and AAX formats for macOS and Windows, HitStrip 2 is currently offered at an introductory price of $89.</p>
 <p>Dec 1 · <a href="https://www.kvraudio.com/news/swivel-audio-releases-hitstrip-2-channel-strip-plug-in-70279?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70279">kvraudio.com</a> | <a href="https://swivel-audio.com/products/hitstrip-2">swivel-audio.com</a></p>
-<br clear="all" />
-
-<h2>U&amp;I Software Releases MetaSynth for Windows</h2>
-<a name="story-28973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fnews_large%2Fs3%2Fimagelibrary%2FU%2FUISoftwareMetasynthXxCTX_04-Kso2XIdWIobjdA9L.G_Ox3XFUFy9PeZm.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>U&amp;I Software has released MetaSynth version 2.0.5 for Windows, bringing its pixel-based sound design and composition software to the operating system for the first time. The Windows release matches the current macOS version feature for feature, allowing users to turn images into sound and manipulate audio across specialized environments like the Image Synth and Spectrum Synth.</p><p>Available for $299 USD with a 21-day full-featured trial, the software requires Windows 10 or 11 with WASAPI audio driver support. Additionally, the companion MIDI composition application Xx is now available for Windows for $149.</p>
-<p>Dec 1 · <a href="https://www.kvraudio.com/news/u-and-i-software-releases-metasynth-for-windows-70285?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70285">kvraudio.com</a> | <a href="https://uisoftware.com/metasynth/">uisoftware.com</a></p>
 <br clear="all" />
 
 ---

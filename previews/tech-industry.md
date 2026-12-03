@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>DayOne Cuts Ties With Megaspeed Unit Following US Chip Curbs</h2>
+<a name="story-29170"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIN9lMsWIAACmC2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Data center operator DayOne Data Centers Ltd. is terminating its contracts with a Malaysian unit of Megaspeed International Pte following the addition of Megaspeed and its subsidiaries to the US Entity List.</p><p>The decision makes DayOne the latest computing landlord to distance itself from the Singaporean cloud company amid heightened US scrutiny and export controls over advanced AI chip distribution in Southeast Asia. DayOne reportedly informed its lenders of the contract termination to comply with the updated trade restrictions.</p>
+<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Zoho Halts Software Development Training Citing Poor Job Prospects</h2>
 <a name="story-29169"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcareervarta.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fzoho-school.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Indian software company Zoho has ended its software development education program through the Zoho Schools of Learning, citing poor job prospects for graduates. Founder Sridhar Vembu stated that the private institution will instead focus its training efforts on fields such as chip design, robotics, and medical instruments.</p><p>The decision aligns with leadership concerns that artificial intelligence can increasingly produce code correctly, diminishing future human labor demand in software engineering. While industry groups like NASSCOM continue to project robust demand for tech skills, Zoho's pivot reflects growing caution among certain executives regarding the outlook for entry-level developer employment.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29069"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2025%2F10%2F30%2Ftechnology%2F2025-10-07-openai-funding-index%2F2025-10-07-openai-funding-index-videoSixteenByNine3000-v5.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent tax filing indicates that the OpenAI Foundation held rights to $26.8 billion in for-profit OpenAI shares and $140.2 billion in OpenAI equity at the end of 2025. This valuation elevates the nonprofit organization to the status of the largest charity in the United States.</p><p>The massive asset holding highlights the unprecedented intersection of commercial artificial intelligence development and philanthropic structures. The foundation's vast scale has also sparked discussions within the philanthropic sector regarding the governance and influence of mega-nonprofits tied to private tech companies.</p>
 <p>Dec 2 · <a href="https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html?unlocked_article_code=1.U1E.iTa7.aKVtgREELMc6&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Healthcare VP Kimberly Powell on Leave Following Reports of Relationship With CEO Jensen Huang</h2>
-<a name="story-29050"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.marktechpost.com%2Fwp-content%2Fuploads%2F2022%2F04%2FInterview-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia Corp. Healthcare Vice President Kimberly Powell is on leave and has been absent from the office and internal communication channels following reports of a relationship with Chief Executive Officer Jensen Huang. Powell reported directly to Huang and led the company's healthcare division.</p><p>The situation emerged as internal and external attention focused on the reported relationship, though neither executive has publicly commented. The absence marks a significant development for a key operational leader within the chipmaker's healthcare technology initiatives.</p>
-<p>Dec 2 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjE2MTQ1MSwiZXhwIjoxNzk2NzY2MjUxLCJhcnRpY2xlSWQiOiJUUERPU0pUOTZPU1AwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9._X2NOUsjMV1bIsArgvdPRjKc6YST0IpPiBQfe64y9Ao">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
