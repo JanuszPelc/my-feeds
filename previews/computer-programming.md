@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Marc Hertzog Discusses the Impact of AI on Freelance Web Development</h2>
+<a name="story-29196"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcursor.com%2Fmarketing-static%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fptht05hbb1ssoooe.public.blob.vercel-storage.com%2Fassets%2Fblog%2Fproductivity-0-dark.png%26w%3D828%26q%3D70&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>After seventeen years as a freelance web developer, Marc Hertzog plans to shut down his business due to the disruption caused by affordable AI coding agents. He argues that traditional freelance services are no longer sustainable because customers can obtain comparable results at a fraction of the cost using AI tokens, which reduces the developer's role to micromanaging and reviewing automated code.</p><p>Despite the decline of freelance web development, Hertzog details several technical projects enabled by large language models, including building a Japanese-French macOS dictionary, porting an obsolete 2011 edition of the Le Petit Robert French dictionary to modern macOS, and establishing a video subtitle generation workflow. These experiments demonstrate how AI tools allow individual developers to independently execute complex reverse-engineering and data-processing tasks that previously required weeks of work.</p>
+<p>Dec 3 · <a href="https://marcarea.com/weblog/2026/11/04/ai-and-me">marcarea.com</a> | <a href="https://news.ycombinator.com/item?id=50732864">hacker news</a></p>
+<br clear="all" />
+
 <h2>Tony Finch Implements Csűrös Approximate Counting Algorithm</h2>
 <p>Tony Finch examines Miklós Csűrös's 2009 approximate counting algorithm, implementing a binary log-linear floating-point counter as a faster, more concise alternative to Robert Morris's 1978 logarithmic counter.</p><p>The implementation packs exponent and mantissa fields into a custom integer type and uses hardware bit-scan operations on random bit sequences to determine increment probabilities, avoiding the lookup tables required by older methods.</p>
 <p>Dec 3 · <a href="https://dotat.at/@/2026-12-02-approx-count.html">dotat.at</a> | <a href="https://lobste.rs/s/azufox/counting_large_numbers_events_small">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29031"><img src="https://wsrv.nl/?url=https%3A%2F%2Frayka-co.com%2Fwp-content%2Fuploads%2F2023%2F12%2F5.-recursive-name-resolution-process.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dúnín is a browser-based interactive tool designed to illustrate the step-by-step process of a recursive Domain Name System (DNS) lookup, tracing queries from root servers down to the final resolution.</p><p>The utility executes the resolver directly within the user's browser tab and includes an Expert mode that displays flags, Extension mechanisms for DNS (EDNS), response codes, and wire hexadecimal output for detailed analysis.</p>
 <p>Dec 1 · <a href="https://dunin.dundns.eu/">dunin.dundns.eu</a> | <a href="https://lobste.rs/s/owumrh/trace_recursive_dns_lookup_your_browser">lobsters</a></p>
-<br clear="all" />
-
-<h2>Matt Keeter Publishes O(N) Implicit Representation for the Koch Snowflake</h2>
-<a name="story-28966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mattkeeter.com%2Fblog%2F2026-11-23-snowflake%2Fsponge.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Matt Keeter’s blog post details a closed-form signed distance function for the Koch snowflake whose computational complexity grows linearly, rather than exponentially, with the number of levels. By leveraging domain repetition, modulo-based tiling, and geometric clipping, the method avoids the exponential element count typical of traditional recursive fractal generators.</p><p>The approach evolves through several iterations to resolve issues like zero-area butt joints and stray triangles, ultimately incorporating fold-based reflections. This refinement produces an exact signed distance field with uniform gradients, implemented efficiently using common subexpression elimination in implicit modeling tools.</p>
-<p>Dec 1 · <a href="https://www.mattkeeter.com/blog/2026-11-23-snowflake/">mattkeeter.com</a> | <a href="https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch">lobsters</a></p>
 <br clear="all" />
 
 ---
