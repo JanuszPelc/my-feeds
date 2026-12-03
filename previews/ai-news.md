@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Automattic Acquires AI Design Tool Miles for WordPress</h2>
+<a name="story-29215"><img src="https://wsrv.nl/?url=https%3A%2F%2Fautomattic.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fa4a-og-image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Automattic has acquired Miles, an AI design agent for WordPress created by former employee and BuddyPress founder Andy Peatling. The tool uses text prompts, documents, or existing websites to generate design briefs, layouts, and block themes that users can export and edit.</p><p>The acquisition follows Automattic's recent push into AI-focused infrastructure tools as the company navigates a period of internal reorganization, executive departures, and layoffs. Peatling will continue developing Miles while contributing to other Automattic products.</p>
+<p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/">techcrunch.com</a> | <a href="https://ma.tt/2026/12/miles/">ma.tt</a></p>
+<br clear="all" />
+
 <h2>Telegram Integrates Gram Staking, Voice AI Agent, and TON Prediction Market Support</h2>
 <a name="story-29179"><img src="https://wsrv.nl/?url=https%3A%2F%2Fn.sinaimg.cn%2Fspider20260417%2F25%2Fw1080h545%2F20260417%2Fb6c5-277002c450b175c9ea2ec364ecca8953.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Telegram has integrated a native liquid staking protocol for Gram tokens, introduced a voice-controlled AI agent named Dictator, and backed the community-built Telemarket prediction market on the TON blockchain. Announced at the Blockchain Life 2026 conference in Dubai, the updates form part of the sixth phase of the "Make TON Great Again" roadmap aimed at expanding onchain utility and network performance.</p><p>Alongside these wallet and AI tool additions, former TON Foundation president Steve Yun announced the creation of the Gram Foundation to oversee governance and decentralization efforts within the ecosystem. The overhaul also includes algorithmic newsfeed promotions, developer tools, and free serverless hosting to encourage further application building on the network.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F10%2Fopenai-top-30-clients.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI and Google models were removed from Chinese tech giant Baidu's newly launched international Token Exchange platform following inquiries from Semafor. The platform, which functions similarly to OpenRouter by allowing developers to access multiple AI models through a single account, had listed dozens of American models via intermediary providers.</p><p>Both OpenAI and Google confirmed that the listings were unauthorized, and the models were promptly taken down as US AI companies intensify efforts against unauthorized reselling and potential model distillation. Although there was no evidence of misuse on Baidu's platform, the incident underscores ongoing friction surrounding international access to advanced American artificial intelligence technology.</p>
 <p>Dec 1 · <a href="https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace">semafor.com</a></p>
-<br clear="all" />
-
-<h2>Amazon Releases First Open-Weight Model Ergo for Enterprise AI Tasks</h2>
-<p>Amazon has announced Ergo, its first internally developed open-weight AI model designed for long-horizon agentic tasks such as coding. The 1.1 trillion-parameter model can be hosted on enterprise infrastructure or accessed via Amazon Bedrock, where it is optimized to run on the company's homegrown Trainium3 chips.</p><p>The release aims to address enterprise security concerns regarding data privacy and context exhaust, allowing companies to protect sensitive prompts from proprietary model providers. By tightly coupling the model architecture with its custom hardware, AWS seeks to deliver high-speed token generation while reducing operational costs for customers.</p>
-<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">techcrunch.com</a> | <a href="https://www.aboutamazon.com/amazon-ergo">aboutamazon.com</a> | <a href="https://news.ycombinator.com/item?id=50718402">hacker news</a></p>
 <br clear="all" />
 
 ---

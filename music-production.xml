@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-03T12:37:00+00:00</updated>
+  <updated>2026-12-03T14:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>u-he Announces Tyrell Pro Synthesizer</title>
+    <link href="https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/::v241</id>
+    <published>2026-12-03T14:27:00+00:00</published>
+    <updated>2026-12-03T14:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fu-he.com%2Fproducts%2Ftyrelln6%2Fassets%2Fimages%2Fuhe-tyrelln6-splash-photo-studio-setup-1100x350.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/">bedroomproducersblog.com</a> | <a href="https://www.kvraudio.com/forum/viewtopic.php?p=9333413">kvraudio.com</a></small></p><hr/><p>Software developer u-he has announced Tyrell Pro, a paid virtual analog synthesizer that serves as an expanded successor to the company's long-running free Tyrell N6 plugin. Company founder Urs Heckmann confirmed plans to launch a public beta version by mid-December 2026, targeting a one-to-two-month testing phase ahead of a commercial release.</p><p>Tyrell Pro is built as a complete rewrite of the original software rather than a direct port, though it maintains compatibility with roughly 99 percent of existing Tyrell N6 presets. The instrument is designed to preserve a minimal learning curve for users familiar with its predecessor, while u-he has also confirmed that the original Tyrell N6 will remain available as freeware and receive future updates.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fu-he.com%2Fproducts%2Ftyrelln6%2Fassets%2Fimages%2Fuhe-tyrelln6-splash-photo-studio-setup-1100x350.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 19:32 UTC | #29229</small>]]></content>
+  </entry>
+  <entry>
+    <title>Algoriddim Releases djay Pro 6 with TrackSense Track Analysis</title>
+    <link href="https://www.kvraudio.com/news/algoriddim-releases-djay-pro-6-with-tracksense-track-analysis-70356?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70356" rel="alternate" />
+    <id>https://www.kvraudio.com/news/algoriddim-releases-djay-pro-6-with-tracksense-track-analysis-70356?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70356::v241</id>
+    <published>2026-12-03T14:26:00+00:00</published>
+    <updated>2026-12-03T14:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F2-hero-with-background-kopie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/algoriddim-releases-djay-pro-6-with-tracksense-track-analysis-70356?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70356">kvraudio.com</a> | <a href="https://www.algoriddim.com/djay-pro-mac">algoriddim.com</a></small></p><hr/><p>Algoriddim has released djay Pro 6 for macOS and Windows, introducing TrackSense, an on-device music intelligence system that analyses song structure in real time. The software identifies phrases, verses, choruses, drops, and tempo or key changes across local files and streaming libraries, allowing DJs to navigate, loop, and transition based on the actual composition of the track.</p><p>The update includes song structure waveforms, Magic Cue Points, phrase-aligned transitions, pre-triggering, live editing tools, and a rebuilt Automix 2.0. Additionally, djay Pro 6 features a new four-deck mode, refreshed interface design, and deep integration with Apple's M5-chip hardware. The software is available now as a free download with an optional Pro subscription.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F2-hero-with-background-kopie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 19:31 UTC | #29216</small>]]></content>
+  </entry>
   <entry>
     <title>Infinite Digits Releases NEMABREAK Sample Mangler Plugin</title>
     <link href="https://musictech.com/news/gear/nemabreak-vst/" rel="alternate" />
