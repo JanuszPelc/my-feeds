@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-03T09:11:00+00:00</updated>
+  <updated>2026-12-03T09:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>U.S. Chipmakers Face Communication Barriers Amid Capitol Hill Export Control Debates</title>
+    <link href="https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846" rel="alternate" />
+    <id>https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846::v241</id>
+    <published>2026-12-03T09:21:00+00:00</published>
+    <updated>2026-12-03T09:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F624%2Fcpsprodpb%2F176ED%2Fproduction%2F_130518959_gettyimages-1422453695.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846">politico.com</a></small></p><hr/><p>Major American chipmakers, including Nvidia and AMD, are facing growing frustration and isolation on Capitol Hill as lawmakers advance legislation to restrict overseas chip sales. According to industry lobbyists, lawmakers are withholding legislative text, the Commerce Department's export control bureau is unresponsive, and the administration is providing less intervention than expected.</p><p>This closed-door policymaking environment leaves the technology sector struggling to shape export restrictions designed to limit advanced semiconductor access for nations of concern. The breakdown in communication underscores escalating tensions between lawmakers pursuing tighter national security controls and tech companies defending their international market access.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F624%2Fcpsprodpb%2F176ED%2Fproduction%2F_130518959_gettyimages-1422453695.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 17:05 UTC | #29180</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon, Anthropic, Apple, and Other Major Technology Companies Support Post-Quantum Cryptography Transition</title>
     <link href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" rel="alternate" />
