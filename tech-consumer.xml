@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-02T22:52:00+00:00</updated>
+  <updated>2026-12-03T03:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Amber Eye Slay the Spire Engine Achieves 90 Percent Win Rate</title>
+    <link href="https://8e9f.github.io/amber_eye/" rel="alternate" />
+    <id>https://8e9f.github.io/amber_eye/::v241</id>
+    <published>2026-12-03T03:19:00+00:00</published>
+    <updated>2026-12-03T03:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fkotaku.com%2Fapp%2Fuploads%2F2026%2F03%2F08-slay-the-spire-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://8e9f.github.io/amber_eye/">8e9f.github.io</a> | <a href="https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50733552">hacker news</a></small></p><hr/><p>Amber Eye is an AlphaZero-style neural network engine developed to play Slay the Spire Ironclad Ascension 20 Heart runs. Trained from scratch over a month by playing approximately 13.8 million self-play games on a desktop computer, the engine won 90 out of a sampled set of 100 games.</p><p>The project adapts reinforcement learning methods for single-player card games, demonstrating distinct macro strategies such as forcing looping decks despite occasionally suboptimal micro-level execution. The developer has published full game recordings alongside empirical tier lists derived from the engine's internal win probability estimates.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fkotaku.com%2Fapp%2Fuploads%2F2026%2F03%2F08-slay-the-spire-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 09:01 UTC | #29184</small>]]></content>
+  </entry>
   <entry>
     <title>Apple Faces Shortages of iPhone Duo Repair Parts Amid Screen Cracks</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI0MzI2MiwiZXhwIjoxNzk2ODQ4MDYyLCJhcnRpY2xlSWQiOiJUUEZJWEFLSzNOWUQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.LsrXF_VbLEI92TfGIIxjU9tp5jMI1HZsL3t1cQ_QAs0" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Amber Eye Slay the Spire Engine Achieves 90 Percent Win Rate</h2>
+<a name="story-29184"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkotaku.com%2Fapp%2Fuploads%2F2026%2F03%2F08-slay-the-spire-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amber Eye is an AlphaZero-style neural network engine developed to play Slay the Spire Ironclad Ascension 20 Heart runs. Trained from scratch over a month by playing approximately 13.8 million self-play games on a desktop computer, the engine won 90 out of a sampled set of 100 games.</p><p>The project adapts reinforcement learning methods for single-player card games, demonstrating distinct macro strategies such as forcing looping decks despite occasionally suboptimal micro-level execution. The developer has published full game recordings alongside empirical tier lists derived from the engine's internal win probability estimates.</p>
+<p>Dec 3 · <a href="https://8e9f.github.io/amber_eye/">8e9f.github.io</a> | <a href="https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50733552">hacker news</a></p>
+<br clear="all" />
+
 <h2>Apple Faces Shortages of iPhone Duo Repair Parts Amid Screen Cracks</h2>
 <a name="story-29146"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd1nl7v5tzifdth.cloudfront.net%2Fs4ifw8gl49j7yc6fgyvtym32.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple retail stores are experiencing shortages of replacement screens and other components for the iPhone Duo, driven by an influx of damaged units requiring repair. At the same time, the general availability of new iPhone Duo units for purchase has improved.</p><p>These repair parts constraints follow earlier reports concerning display cracking issues on the device, prompting Apple to manage replacement stock while servicing affected hardware. Despite the ongoing difficulties in securing components for repairs, acquiring new devices has become easier for consumers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-28994"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2025%2F12%2FYouTube-Recap-how-to.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>YouTube has rolled out its 2026 video Recap globally, offering users an annual review of their viewing habits alongside a new visual scrapbook timeline. The feature lets viewers look back at how their preferences have evolved since 2020, featuring up to 13 personalized cards covering top music artists, songs, podcasts, movie genres, and Shorts topics.</p><p>Marking the second year of YouTube's video Recap experience, the update also introduces scratch-off trivia questions and top fan badges for creators' most dedicated followers. Similar to Spotify Wrapped and Apple Music Replay's all-time tracking features, the platform's expanded overview provides deeper insights into long-term media consumption trends.</p>
 <p>Dec 1 · <a href="https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features">theverge.com</a> | <a href="https://blog.youtube/news-and-events/youtube-recap-2026/">blog.youtube</a></p>
-<br clear="all" />
-
-<h2>Tacit Unveils Silent Speech Headphones Using Radio Waves and AI</h2>
-<a name="story-28987"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkalinzy.com%2Fcdn%2Fshop%2Ffiles%2FSoundSilence_Wireless_Over_Ear_Noise_Cancelling_Headphones-kalizy_1_800x.jpg%3Fv%3D1766062024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Startup Tacit has introduced a platform for silent speech featuring test headphones that use radar technology to track tongue, lip, and jaw movements. The system employs artificial intelligence to convert silently mouthed words into text, aiming to enable discreet communication and voice-free interaction.</p><p>The company has raised $93.5 million in total funding from backers including Khosla Ventures, General Catalyst, and Amazon's Alexa Fund. Tacit has opened reservations for its Founder Edition headphones, with shipping expected in fall 2027.</p>
-<p>Dec 1 · <a href="https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html?unlocked_article_code=1.UlE.Ev7t.Y5u8Loq-TGoF&smid=url-share">nytimes.com</a> | <a href="https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html">prnewswire.com</a></p>
 <br clear="all" />
 
 ---
