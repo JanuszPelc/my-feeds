@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Narrative Raises $30 Million for Bank Compliance AI Agents</h2>
+<p>AI startup Narrative has emerged from stealth with $30 million in total funding to build automated AI agents for bank compliance reviews. Co-founded by Gokul Dhingra and Jeff Silver, the company targets risk management and regulatory monitoring for financial institutions and fintech partners.</p><p>Financial institutions face mounting compliance burdens as they expand product offerings and integrate third-party partners, driving demand for automated oversight and explainable decision-making tools for examiners.</p>
+<p>Dec 3 · <a href="https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai">axios.com</a> | <a href="https://narrative.co/blog/series-a">narrative.co</a></p>
+<br clear="all" />
+
 <h2>Snowflake Reports Third-Quarter Revenue of $1.74 Billion and Expands Azure Partnership</h2>
 <a name="story-29157"><img src="https://wsrv.nl/?url=https%3A%2F%2Finvestingnews.com%2Fmedia-library%2Fimage.jpg%3Fid%3D68819575%26width%3D480&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Snowflake reported third-quarter fiscal 2027 total revenue of $1.74 billion, surpassing analyst estimates of $1.65 billion and marking a 43% increase year-over-year. The company also raised its full-year product revenue guidance and expanded its partnership with Microsoft Azure to enhance its generative AI and machine learning capabilities.</p><p>Alongside the financial results, Snowflake announced leadership updates, including the appointment of a new chief financial officer. Following the after-hours earnings report, the company's shares jumped more than 7%.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-28955"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkepler.space%2Fwp-content%2Fuploads%2F2023%2F11%2FMicrosoftTeams-image-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Satellite developer Kepler Communications has closed a $430 million Series D funding round led by Georgian, bringing its total outside funding to over $650 million. The Toronto-based company plans to use the capital to expand its headcount and scale its space-based optical data relay infrastructure.</p><p>Kepler operates satellites equipped with onboard AI computing hardware and optical devices that process and transmit customer data across an orbital relay network. The company aims to launch its next batch of relay satellites in 2028, targeting 95% low Earth orbit coverage and connection speeds of 100 gigabits per second.</p>
 <p>Dec 1 · <a href="https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/">siliconangle.com</a> | <a href="https://www.globenewswire.com/news-release/2026/11/30/3411790/0/en/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure.html">globenewswire.com</a></p>
-<br clear="all" />
-
-<h2>Indian Government Leads $27 Million Seed Round for AI Startup Soket AI</h2>
-<a name="story-28971"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fdata-insights%2Fopen-models-threshold%2Fopen-models-threshold.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Indian government has led a $27 million seed financing round for Bengaluru-based AI startup Soket AI, comprising $21 million primarily in government-backed computing and storage resources through the IndiaAI Mission and $6 million from private investors. The funding supports Soket in developing sovereign artificial intelligence models, a goal the startup pursued for two years before securing state backing after private venture capital firms largely balked at its foundation model ambitions.</p><p>Using these state-allocated Nvidia H100 GPUs and resources, Soket recently unveiled Eka-1, a 26.3-billion-parameter open-weight model optimized for math, coding, and reasoning across 22 Indian languages and other Global South languages. The startup is working toward releasing a 120-billion-parameter model in early 2027 and is currently in talks to raise over $200 million for subsequent expansion.</p>
-<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

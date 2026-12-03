@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-03T03:21:00+00:00</updated>
+  <updated>2026-12-03T03:23:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Narrative Raises $30 Million for Bank Compliance AI Agents</title>
+    <link href="https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai" rel="alternate" />
+    <id>https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai::v241</id>
+    <published>2026-12-03T03:23:00+00:00</published>
+    <updated>2026-12-03T03:23:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai">axios.com</a> | <a href="https://narrative.co/blog/series-a">narrative.co</a></small></p><hr/><p>AI startup Narrative has emerged from stealth with $30 million in total funding to build automated AI agents for bank compliance reviews. Co-founded by Gokul Dhingra and Jeff Silver, the company targets risk management and regulatory monitoring for financial institutions and fintech partners.</p><p>Financial institutions face mounting compliance burdens as they expand product offerings and integrate third-party partners, driving demand for automated oversight and explainable decision-making tools for examiners.</p><hr/><small>3 Dec 2026, 09:49 UTC | #29159</small>]]></content>
+  </entry>
   <entry>
     <title>Snowflake Reports Third-Quarter Revenue of $1.74 Billion and Expands Azure Partnership</title>
     <link href="https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/" rel="alternate" />
