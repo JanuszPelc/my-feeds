@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;South Korea November Exports Double to Record $121.6 Billion on Chip Demand</h2>
+<p>South Korea's exports more than doubled year-over-year in November to a record $121.6 billion, driven largely by surging global demand for artificial intelligence semiconductors. Semiconductors accounted for 51.8 percent of the total export volume, fueled by major manufacturers including Samsung and SK Hynix.</p><p>Cumulative exports for the first eleven months of the year reached $1.05 trillion, with full-year projections approaching $1.17 trillion. The unprecedented trade performance elevates the country alongside major global export economies such as the United States, China, and Germany.</p>
+<p>Dec 3 · <a href="https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8">ft.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/computer-security.png" width="28" align="texttop" /> &nbsp;NSA Advises Immediate Transition to Post-Quantum Cryptography</h2>
 <p>The National Security Agency has urged organizations to accelerate their transition to post-quantum cryptography following recent artificial intelligence discoveries related to cryptographic systems. While federal agencies noted that current AI advancements do not present an immediate or widespread threat, officials emphasized that modernizing digital infrastructure is critical before vulnerabilities become exploitable.</p><p>This guidance aligns with a joint statement involving the Office of the National Cyber Director, the NSA, and the Cybersecurity and Infrastructure Security Agency. Cybersecurity experts stress that preparing systems for advanced cryptographic analysis requires long-term planning, prompting authorities to press businesses and government entities to adopt post-quantum standards proactively.</p>
 <p>Dec 3 · <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">nsa.gov</a> | <a href="https://news.ycombinator.com/item?id=50730738">hacker news</a></p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-28938"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffostips.com%2Fwp-content%2Fuploads%2F2021%2F07%2Fadditional-drivers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>QuixiAI/nvdriver (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver built as a drop-in replacement for NVIDIA's proprietary GPU drivers. It maintains compatibility with unmodified NVIDIA userspace libraries, CUDA, PyTorch, and stock companion modules while lifting artificial product-tier software locks and chipset restrictions.</p><p>The driver supports GPU architectures ranging from Maxwell to modern Blackwell and Rubin, enabling features like Resizable BAR1 by default, GPUDirect RDMA, unprivileged profiling, and a memory clock increase for Tesla V100 cards. Tested on multi-GPU hardware configurations, it also provides native Linux `hwmon` telemetry and runtime clock tuning without requiring module reloads.</p>
 <p>Dec 1 · <a href="https://github.com/QuixiAI/nvdriver">github.com</a> | <a href="https://news.ycombinator.com/item?id=50698903">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/computer-programming.png" width="28" align="texttop" /> &nbsp;Bannedfromgoogle Provides Step-by-Step Migration Guides for Locked-Out Users</h2>
-<a name="story-28856"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2019%2F11%2Fmarkiplier-fans-google-account-disabled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bannedfromgoogle is an independent online resource that provides step-by-step migration paths for individuals locked out of their Google accounts or planning ahead for potential access loss. The platform offers 19 distinct service guides covering critical dependencies such as Gmail, Google Authenticator, Chrome passwords, and Google Voice.</p><p>The resource emphasizes that while filing an appeal with Google is necessary, account restoration cannot be guaranteed, making a proactive continuity plan essential. It focuses heavily on identity and authentication services, detailing how losing a primary email or two-factor authentication app can cascade into losing access to unrelated third-party accounts.</p>
-<p>Dec 1 · <a href="https://bannedfromgoogle.com/">bannedfromgoogle.com</a> | <a href="https://news.ycombinator.com/item?id=50693315">hacker news</a></p>
 <br clear="all" />
 
 ---
