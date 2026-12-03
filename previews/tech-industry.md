@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Arm CEO Rene Haas Negotiates New Pay Package Worth Hundreds of Millions</h2>
+<a name="story-29202"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2155382583%2Fphoto%2Fkey-speakers-at-computex-taipei.jpg%3Fs%3D594x594%26w%3Dgi%26k%3D20%26c%3DA16HTxdfxOf-mJ7-u4Q3B1uN4TGsjQ0ihPcEBMXQRTk%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Arm Chief Executive Rene Haas secured a new compensation package worth hundreds of millions of dollars based on the company's current share price. According to sources, Haas negotiated the deal over a weekend after leveraging interest from Nvidia.</p><p>The agreement places Haas among the highest-paid corporate leaders in the United States. The compensation follows previous discussions regarding executive pay structures and valuation milestones at the chip design firm.</p>
+<p>Dec 3 · <a href="https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e">ft.com</a></p>
+<br clear="all" />
+
 <h2>EU Commission Warns Meta to Overhaul AI Scam Ad Safeguards</h2>
 <a name="story-29199"><img src="https://wsrv.nl/?url=https%3A%2F%2Fefri.io%2Fwp-content%2Fuploads%2F2025%2F11%2FJustice-for-victims-of-cybercrime-reuters.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The European Commission has issued a preliminary ruling warning Meta that it is failing to adequately address deceptive AI-generated scam advertisements on Facebook and Instagram. The commission found that Meta's safeguards are insufficient to prevent financial scams, potentially placing the company in breach of the Digital Services Act (DSA).</p><p>The probe highlights deficiencies in Meta's risk assessment, fake-account detection, and user reporting mechanisms. If Meta fails to rectify these issues, it faces potential fines of up to 6% of its global annual revenue. The investigation followed complaints from consumer groups regarding financial fraud on social media platforms.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29086"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmemeburn.com%2Fwp-content%2Fuploads%2F2026%2F11%2FStripe-Link-AI-shopping-agent-request-to-spend-10-dollars.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Autonomous artificial intelligence agents purchased approximately $20 million worth of goods through Stripe’s Link checkout system between Black Friday and Cyber Monday. Concurrently, Shopify reported that orders involving AI-assisted product discovery increased by 560% compared to the same period the previous year.</p><p>The figures highlight the emerging role of agentic commerce during major retail events, though automated transactions still account for a small fraction of total holiday sales. Industry data indicates that while consumer traffic driven by automated tools surged significantly, direct checkouts completed autonomously by AI agents remain in an early stage of adoption.</p>
 <p>Dec 2 · <a href="https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html?unlocked_article_code=1.UlE.lCxz.NOVlqnlA8gr5&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Canadian Tech Sector Workforce Transforming Rather Than Declining Under Artificial Intelligence</h2>
-<a name="story-29105"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-res.keymedia.com%2Fcms%2Fimages%2Fca%2F126%2F0422_638614877353695444.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>While international reports warn of an AI-driven tech employment purge, Canada’s tech-talent workforce has grown between 7.6 per cent and 16.6 per cent. Although software-development job postings have declined and coding-intensive roles for workers under 30 remain flat, employment in computing infrastructure, data processing, and web hosting has increased substantially.</p><p>Technical job growth is increasingly occurring outside the traditional high-tech sector, with strong gains recorded in finance, insurance, real estate, and transportation. As artificial intelligence shifts the skills and competencies required across industries, policymakers face the ongoing challenge of monitoring workforce displacement and supporting professional transitions.</p>
-<p>Dec 2 · <a href="https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205">theconversation.com</a></p>
 <br clear="all" />
 
 ---

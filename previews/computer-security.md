@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>nmrs Rust Library Fixes WireGuard IPv4 DNS Byte Order Bug</h2>
+<a name="story-29284"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FcWMvXVeg.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer akrm al-hakimi details a subtle byte-order bug in nmrs, a Rust library for communicating with NetworkManager that serves as the networking backend for Pop!_OS's COSMIC settings. When importing WireGuard configurations, the library incorrectly stored IPv4 DNS addresses in host byte order rather than network byte order, causing addresses like 10.2.0.1 to be read by NetworkManager as 1.0.2.10.</p><p>The bug remained undetected for seven months because test suites relied on palindromic IP addresses like 1.1.1.1 and 8.8.8.8, which appear identical in both byte orders. The issue was resolved by updating the library to construct integers directly from address octets using from_ne_bytes, alongside revised test cases utilizing non-symmetric IP addresses.</p>
+<p>Dec 3 · <a href="https://cachebag.sh/journal/palindrome/">cachebag.sh</a> | <a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome">lobsters</a></p>
+<br clear="all" />
+
 <h2>Amazon Purchases 120 Additional New Glenn Rocket Launches From Blue Origin</h2>
 <a name="story-29197"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd1o72l87sylvqg.cloudfront.net%2Fblue-origin%2FNew-Glenn-1_01162024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon has signed a contract with Blue Origin to purchase an additional 120 New Glenn rocket launches to deploy more than 5,000 next-generation Amazon Leo low-Earth orbit satellites starting in 2029. The agreement significantly expands Amazon's existing launch manifest for its satellite internet constellation.</p><p>The deal also includes provisions for a dedicated launchpad to support the high cadence of missions. Blue Origin is rebuilding its Cape Canaveral pad and constructing a second pad to handle the expanded flight commitments.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29019"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.kidsmentalhealth.ca%2Fwp-content%2Fuploads%2F2025%2F09%2Fchild-digital-privacy-protection-810x500.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>State actors and criminal organizations are increasingly recruiting children and teenagers online through video games, streaming platforms, and social media apps to conduct physical surveillance, espionage, and cyberattacks. Hostile entities from countries such as Russia, North Korea, and Iran, alongside extremist groups, exploit young people's desires for peer connection, adventure, and financial gain, often leaving them unknowingly complicit in serious state-sponsored crimes.</p><p>Integrating child protection into national digital sovereignty frameworks would enable governments, defense ministries, and law enforcement agencies to raise awareness of these online recruitment tactics. Policymakers should incorporate explicit measures to safeguard minors into national digital strategies to shield youth from exploitation and subsequent domestic or international prosecution.</p>
 <p>Dec 1 · <a href="https://theconversation.com/digital-sovereignty-efforts-must-protect-young-people-from-becoming-pawns-in-cyberwarfare-296195">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>AWS Makes Anthropic Claude Available On-Premises</h2>
-<a name="story-28990"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2908q01vomqb2.cloudfront.net%2Ff1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59%2F2024%2F09%2F03%2FML-16643-a2c-image001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon Web Services announced at the AWS re:Invent conference that enterprise customers can run Anthropic's Claude models on-premises in their own data centers for the first time. The deployment is enabled through AWS AI Factories and Amazon Bedrock, utilizing new Nitro v7 hardware to isolate workloads and prevent data access by AWS or Anthropic.</p><p>The offering allows highly regulated organizations with strict security requirements to access advanced AI models without using shared cloud infrastructure. Additionally, AWS and Anthropic introduced Claude Managed Agents for Amazon Bedrock to support enterprise agent workflows on local infrastructure.</p>
-<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

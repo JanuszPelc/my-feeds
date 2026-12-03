@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-03T16:44:00+00:00</updated>
+  <updated>2026-12-03T17:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>nmrs Rust Library Fixes WireGuard IPv4 DNS Byte Order Bug</title>
+    <link href="https://cachebag.sh/journal/palindrome/" rel="alternate" />
+    <id>https://cachebag.sh/journal/palindrome/::v241</id>
+    <published>2026-12-03T17:11:00+00:00</published>
+    <updated>2026-12-03T17:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FcWMvXVeg.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://cachebag.sh/journal/palindrome/">cachebag.sh</a> | <a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome">lobsters</a></small></p><hr/><p>Developer akrm al-hakimi details a subtle byte-order bug in nmrs, a Rust library for communicating with NetworkManager that serves as the networking backend for Pop!_OS's COSMIC settings. When importing WireGuard configurations, the library incorrectly stored IPv4 DNS addresses in host byte order rather than network byte order, causing addresses like 10.2.0.1 to be read by NetworkManager as 1.0.2.10.</p><p>The bug remained undetected for seven months because test suites relied on palindromic IP addresses like 1.1.1.1 and 8.8.8.8, which appear identical in both byte orders. The issue was resolved by updating the library to construct integers directly from address octets using from_ne_bytes, alongside revised test cases utilizing non-symmetric IP addresses.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FcWMvXVeg.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 22:34 UTC | #29284</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon Purchases 120 Additional New Glenn Rocket Launches From Blue Origin</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin" rel="alternate" />
