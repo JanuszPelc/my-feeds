@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-02T22:41:00+00:00</updated>
+  <updated>2026-12-03T13:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Brain Keeps Time Through Collective Neural Activity Rather Than Single Internal Clock</title>
+    <link href="https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812" rel="alternate" />
+    <id>https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812::v241</id>
+    <published>2026-12-03T13:39:00+00:00</published>
+    <updated>2026-12-03T13:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F775461%2Foriginal%2Ffile-20261201-62-7zj0ua.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812">theconversation.com</a> | <a href="https://doi.org/10.1126/sciadv.aed6417">doi.org</a></small></p><hr/><p>A study led by systems neuroscientist Farzaneh Najafi demonstrates that gradual increases in neural activity, known as neural ramping, reflect recovery from inhibition following past events rather than anticipation of future ones. By recording thousands of individual neurons in the visual and posterior parietal cortices of mice, researchers found that the collective activity of these cells tracks elapsed time through a population code.</p><p>The findings challenge the predictive processing framework, which often interprets neural ramping as evidence that the brain is generating expectations about upcoming stimuli. Because the observed neural patterns occurred independently of temporal predictability and were present even in mice with no prior exposure to regular timing, the ability to encode elapsed time appears to be an inherent property of neural circuits rather than a learned function.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F775461%2Foriginal%2Ffile-20261201-62-7zj0ua.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 18:41 UTC | #29218</small>]]></content>
+  </entry>
   <entry>
     <title>East African Orogen Identified as Largest Mountain Range of the Past Billion Years</title>
     <link href="https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510" rel="alternate" />
