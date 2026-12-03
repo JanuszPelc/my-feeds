@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Cyber Attacks on the Rise in New Zealand, Raising Risks for Businesses and Households</h2>
+<a name="story-29141"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E12AQGZIVkNJSmsjA%2Farticle-cover_image-shrink_720_1280%2FB4EZsKflB_IMAI-%2F0%2F1765407616069%3Fe%3D2147483647%26v%3Dbeta%26t%3DJsDb9XtnRk-xy3lHsxn5deUDNf1OB22ZRY04VzwxV2E&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>New Zealand experienced a significant surge in cyber security incidents between July and September, with nationally significant attacks nearly doubling and direct financial losses increasing sharply. Recent incidents have targeted public and private sector networks, including media outlets, healthcare platforms, and defense infrastructure, amid growing vulnerabilities associated with AI-assisted threats and interconnected supply chains.</p><p>Mitigating these risks requires both households and organizations to implement stronger digital security hygiene, such as unique passphrases, password managers, and multi-factor authentication. Businesses must also establish operational resilience by compartmentalizing networks, maintaining offline backups, and regularly testing emergency procedures to limit the spread of disruptions.</p>
+<p>Dec 2 · <a href="https://theconversation.com/cyber-attacks-are-on-the-rise-in-nz-heres-how-households-and-businesses-can-limit-the-impact-297641">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Thomas Karpiniec Warns Against Redacting Lossy WebP Images</h2>
 <a name="story-29118"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fmax%2F779%2F1%2AGTx_gYCNL9XgM-fIo2PFrw.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Redacting sensitive data in lossy image formats can cause compression artifacts to leak hidden content. While JPEG limits the influence of redacted pixels to 8x8 pixel blocks, lossy WebP compression propagates changes across the entire image.</p><p>A synthetic test comparing redacted lossy WebP files reveals that differences between original text versions remain visible in untouched sections of the image. This demonstrates that using lossy WebP source material for redaction introduces security risks because pixel modifications spread globally rather than remaining contained.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-28894"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.radionewshub.com%2F_media%2Fimages%2Fnews%2Fcategories%2F01M8F4GSTZJEYE0GT52XJWD4NS-a4d4dd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK Prime Minister Andy Burnham announced that a recent cyber attack targeting the Department for Work and Pensions was "AI-enabled," citing the speed and nature of the malicious activity. Services were temporarily taken offline as a precaution, though preliminary investigations indicate no personal data was compromised.</p><p>Burnham stated that the incident highlights the urgent need to establish strict human controls over artificial intelligence development to prevent severe security harms. The government plans to introduce heightened oversight measures and review cyber defenses across departments following the breach.</p>
 <p>Nov 30 · <a href="https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f">ft.com</a> | <a href="https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai">gov.uk</a></p>
-<br clear="all" />
-
-<h2>Nadim Kobeissi Claims Access to Upcoming Anthropic Cryptanalysis Result</h2>
-<a name="story-28873"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwebsite-assets.studocu.com%2Fimg%2Fdocument_thumbnails%2F3bb8a7703a3db76659c5d73e7f623356%2Fthumb_1200_1696.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security researcher Nadim Kobeissi stated on social media that he has obtained an advance copy of a significant cryptanalytic result that Anthropic plans to publish. Kobeissi described the findings as very significant while declining to share specifics until the company releases its official announcement.</p><p>The claims coincide with unconfirmed industry rumors circulating about a major theoretical cryptanalysis breakthrough by Anthropic. Independent analysts have emphasized that Anthropic has not yet published any official papers or statements regarding the rumored breakthrough.</p>
-<p>Nov 30 · <a href="https://x.com/kaepora/status/2127356379153211694">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1y9im4v/anthropic_to_announce_it_has_cracked_advanced/">r/singularity</a></p>
 <br clear="all" />
 
 ---
