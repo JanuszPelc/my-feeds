@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Samba Godschynski Releases Werckmeister MIDI Compiler 1.4.7</h2>
+<a name="story-29187"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwerckmeister-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Samba Godschynski has released version 1.4.7 of Werckmeister, an open-source MIDI compiler. The update introduces new features that allow Lua scripts to generate and modify events within accompaniment tracks.</p><p>Additionally, the release includes adjustable modification arguments enabling users to change parameters of a loaded mod while a piece is running, alongside various minor fixes.</p>
+<p>Dec 3 · <a href="https://www.kvraudio.com/news/samba-godschynski-updates-werckmeister-midi-compiler-to-v1-4-7-70342?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70342">kvraudio.com</a> | <a href="https://github.com/werckme/werckmeister/releases/tag/v1.4.7">github.com</a></p>
+<br clear="all" />
+
 <h2>Spotify Wrapped 2026 Names The Joe Rogan Experience Top Podcast</h2>
 <a name="story-29106"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.presse-citron.net%2Fapp%2Fuploads%2F2025%2F07%2FSpotify-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Spotify has released its 2026 Wrapped podcast and audiobook rankings, with "The Joe Rogan Experience" securing the No. 1 spot globally and in the U.S. for the seventh consecutive year. Rogan’s leading position coincides with his ongoing contract with the streaming platform, which handles ad sales and distribution for the program.</p><p>Alongside the overall rankings, Spotify reported that video episodes accounted for a majority of TV and film podcast consumption hours in the U.S. for the first time in 2026, growing nearly 80% year over year. Other prominent shows on the U.S. chart included "This Past Weekend w/ Theo Von," "Crime Junkie," and "The Shawn Ryan Show."</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fnews_large%2Fs3%2Fimagelibrary%2FU%2FUISoftwareMetasynthXxCTX_04-Kso2XIdWIobjdA9L.G_Ox3XFUFy9PeZm.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>U&amp;I Software has released MetaSynth version 2.0.5 for Windows, bringing its pixel-based sound design and composition software to the operating system for the first time. The Windows release matches the current macOS version feature for feature, allowing users to turn images into sound and manipulate audio across specialized environments like the Image Synth and Spectrum Synth.</p><p>Available for $299 USD with a 21-day full-featured trial, the software requires Windows 10 or 11 with WASAPI audio driver support. Additionally, the companion MIDI composition application Xx is now available for Windows for $149.</p>
 <p>Dec 1 · <a href="https://www.kvraudio.com/news/u-and-i-software-releases-metasynth-for-windows-70285?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70285">kvraudio.com</a> | <a href="https://uisoftware.com/metasynth/">uisoftware.com</a></p>
-<br clear="all" />
-
-<h2>Session Loops Releases PitchNet 1.0 with Polyphonic Tuning Support</h2>
-<a name="story-28977"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F881d0d6e255bc2d25157a23b0272d5b2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Session Loops has released version 1.0 of PitchNet, a free, open-source pitch editor designed for vocals and polyphonic audio on Windows, macOS, and Linux. The release introduces polyphonic tuning, allowing users to separate polyphonic recordings such as piano chords and guitar strums into individual notes for independent re-pitching, re-timing, and level adjustments.</p><p>The software utilizes AI resynthesis via hardware acceleration on GPUs or Apple Neural Engines for natural-sounding vocal corrections, alongside a Classic DSP engine for faster, CPU-only tasks. Additional capabilities include breath and sibilance awareness, natural timing adjustments that preserve consonant lengths, a Chord Track feature for re-voicing notes, and ARA integration for major digital audio workstations.</p>
-<p>Dec 1 · <a href="https://www.kvraudio.com/news/session-loops-releases-pitchnet-1-0-with-polyphonic-tuning-support-70298?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70298">kvraudio.com</a> | <a href="https://www.sessionloops.com/pitchnet">sessionloops.com</a></p>
 <br clear="all" />
 
 ---
