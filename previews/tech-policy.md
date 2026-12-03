@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Rep. Gregory Meeks Says Nvidia General Counsel Tim Teter Testified Alice Huang Sought Company Job</h2>
+<a name="story-29164"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FnQbdiAHvToNbJNYqXzUbqa.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Representative Gregory Meeks stated that Nvidia General Counsel Tim Teter testified during a congressional interview that Alice Huang, a former Megaspeed International executive, asked Nvidia Chief Executive Officer Jensen Huang for a government relations position at the company. Lawmakers noted that Teter's testimony regarding the job request and compliance matters contradicted aspects of Jensen Huang's earlier statements under oath.</p><p>The disclosures emerged from transcribed interviews on Capitol Hill examining Nvidia's operations, compliance practices, and the relationship between Jensen Huang and Alice Huang. Lawmakers have increasingly scrutinized these communications amid broader congressional inquiries into semiconductor distribution and export controls.</p>
+<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia General Counsel Tim Teter Testifies Before House Committee on Congressional Scrutiny</h2>
 <a name="story-29163"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.khoahocdoisong.vn%2Fimages%2F8ac35c26b9ee34ca8e0cd1041be7c18a65a05f284a660115194ea261381b790718cdce39736a23a05df25276552fc8fc%2Fg23g-f4acaayrtk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia general counsel Tim Teter testified in a closed-door congressional hearing regarding the company's compliance measures and interactions involving executives and national security concerns. According to lawmakers, Teter's statements contradicted previous testimony provided by Nvidia CEO Jensen Huang, highlighting discrepancies in how leadership addressed questions about export controls and business relationships.</p><p>The inquiry comes as Nvidia faces heightened scrutiny from U.S. lawmakers over advanced semiconductor compliance and potential chip diversions to China. While House committee leaders praised Teter for his forthrightness during the briefing, the conflicting accounts from company leadership have added urgency to ongoing legislative oversight and forthcoming public hearings.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29070"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2iESG6.img%3Fw%3D800%26h%3D533%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee regarding Nvidia export enforcement, following confirmation from the White House. The announcement comes after Committee Chair Tim Scott threatened to compel his appearance amid Republican scrutiny over export rules.</p><p>Lawmakers have sought answers from the administration concerning Nvidia-related developments and export oversight, specifically examining how certain entities avoided U.S. export blacklists. The upcoming hearing follows initial disputes between lawmakers and the administration over the terms of the secretary's appearance.</p>
 <p>Dec 2 · <a href="https://www.politico.com/live-updates/2026/12/01/congress/white-house-says-lutnick-will-testify-on-nvidia-after-gop-outrage-01188114">politico.com</a></p>
-<br clear="all" />
-
-<h2>Sen. John Kennedy Says Commerce Secretary Howard Lutnick Withdrawing From Senate Banking Committee Testimony</h2>
-<a name="story-29061"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1WPrJb.img%3Fw%3D749%26h%3D421%26m%3D6%26x%3D394%26y%3D80%26s%3D220%26d%3D220&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Commerce Secretary Howard Lutnick has reportedly reversed his decision and is no longer willing to voluntarily appear before the Senate Banking Committee to discuss U.S. chip exports amid an ongoing controversy regarding Nvidia enforcement.</p><p>Senator John Kennedy stated that Lutnick backed out of the scheduled hearing, prompting committee leadership to threaten subpoenas and intensifying congressional scrutiny over how export restrictions were managed.</p>
-<p>Dec 2 · <a href="https://www.usatoday.com/story/news/politics/2026/12/01/howard-lutnick-testify-congress-nvidia-john-kennedy/93038660007/">usatoday.com</a></p>
 <br clear="all" />
 
 ---
