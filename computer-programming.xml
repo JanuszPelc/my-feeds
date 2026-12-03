@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-03T03:59:00+00:00</updated>
+  <updated>2026-12-03T09:12:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>NixOS Specialisations Explained Through VPN Configuration</title>
+    <link href="https://nobe4.fr/posts/nixos-specialisations/" rel="alternate" />
+    <id>https://nobe4.fr/posts/nixos-specialisations/::v241</id>
+    <published>2026-12-03T09:12:00+00:00</published>
+    <updated>2026-12-03T09:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthumbor.forbes.com%2Fthumbor%2Ffit-in%2Fx%2Fhttps%3A%2F%2Fwww.forbes.com%2Fadvisor%2Fwp-content%2Fuploads%2F2023%2F09%2FMullvad2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://nobe4.fr/posts/nixos-specialisations/">nobe4.fr</a> | <a href="https://lobste.rs/s/7d5wao/nixos_specialisations">lobsters</a></small></p><hr/><p>NixOS specialisations allow a single machine to run multiple system configurations that inherit from a parent setup and can be switched at runtime without full rebuilds or reboots. Using configuration inheritance, users can override specific files, restart dependent systemd services, and manage distinct service states across different variants.</p><p>The author demonstrates this feature by configuring alternative Mullvad VPN lockdown modes on a single machine, avoiding the need for dual-booting or separate user accounts. By declaring custom options and utilizing persistent state directories, administrators can maintain separate system behaviors while keeping the underlying configuration unified.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbor.forbes.com%2Fthumbor%2Ffit-in%2Fx%2Fhttps%3A%2F%2Fwww.forbes.com%2Fadvisor%2Fwp-content%2Fuploads%2F2023%2F09%2FMullvad2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 14:21 UTC | #29213</small>]]></content>
+  </entry>
   <entry>
     <title>Difference Between en-GB and en_GB Language Tags in HTML and Open Graph Protocol</title>
     <link href="https://www.htmhell.dev/adventcalendar/2026/1/" rel="alternate" />
