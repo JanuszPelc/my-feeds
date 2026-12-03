@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Tony Finch Implements Csűrös Approximate Counting Algorithm</h2>
+<p>Tony Finch examines Miklós Csűrös's 2009 approximate counting algorithm, implementing a binary log-linear floating-point counter as a faster, more concise alternative to Robert Morris's 1978 logarithmic counter.</p><p>The implementation packs exponent and mantissa fields into a custom integer type and uses hardware bit-scan operations on random bit sequences to determine increment probabilities, avoiding the lookup tables required by older methods.</p>
+<p>Dec 3 · <a href="https://dotat.at/@/2026-12-02-approx-count.html">dotat.at</a> | <a href="https://lobste.rs/s/azufox/counting_large_numbers_events_small">lobsters</a></p>
+<br clear="all" />
+
 <h2>Carl Svensson Publishes The Cabinet of Keyboard Curiosities Vintage Keyboard Collection</h2>
 <a name="story-29158"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datagubbe.se%2Fkeycurcab%2Fed%2Fmog-full%2Fed-LSI-ADM3A-full-keyboard.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Carl Svensson's "The Cabinet of Keyboard Curiosities" is a curated web exhibition exploring historical, unusual, and influential computer keyboards spanning from the 1970s to the 1990s. The collection examines how most modern keyboards trace their standard layout back to IBM's 1985 Model M, while highlighting various unorthodox alternatives that preceded or diverged from that design.</p><p>Featured hardware ranges from early terminals like the Lear Siegler ADM-3A and the Lisp-machine Space-cadet—which influenced text editors like vi and Emacs—to cost-cutting home computer designs like the Sinclair ZX80 and Commodore PET 2001. The showcase also details regional oddities, specialized workstations from NeXT and Sun Microsystems, and unique localization choices such as the Swedish school computer COMPIS and its infamous "Obliterate" key.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-28966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mattkeeter.com%2Fblog%2F2026-11-23-snowflake%2Fsponge.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Matt Keeter’s blog post details a closed-form signed distance function for the Koch snowflake whose computational complexity grows linearly, rather than exponentially, with the number of levels. By leveraging domain repetition, modulo-based tiling, and geometric clipping, the method avoids the exponential element count typical of traditional recursive fractal generators.</p><p>The approach evolves through several iterations to resolve issues like zero-area butt joints and stray triangles, ultimately incorporating fold-based reflections. This refinement produces an exact signed distance field with uniform gradients, implemented efficiently using common subexpression elimination in implicit modeling tools.</p>
 <p>Dec 1 · <a href="https://www.mattkeeter.com/blog/2026-11-23-snowflake/">mattkeeter.com</a> | <a href="https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch">lobsters</a></p>
-<br clear="all" />
-
-<h2>Orlp Introduces Optimized Shift-DFA UTF-8 Validator</h2>
-<a name="story-28949"><img src="https://wsrv.nl/?url=https%3A%2F%2Forlp.net%2Fblog%2Futf8-dfa%2Futf8-dfa.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A new scalar UTF-8 validation method utilizes a shift-DFA structure packed into 32-bit magic constants via a Z3 SAT solver. The design reduces lookup table size to 1 kilobyte while supporting branchless transitions, instruction-level parallelism through a synchronization state, and straightforward error recovery.</p><p>Benchmarks show the approach runs about nine times faster than Björn Höhrmann's minimal C UTF-8 validator and roughly 2.5 times slower than SIMD-accelerated libraries on an Apple M5 laptop. The complete state machine implementation requires approximately thirty lines of C code.</p>
-<p>Nov 30 · <a href="https://orlp.net/blog/utf8-dfa/">orlp.net</a> | <a href="https://lobste.rs/s/mcodii/better_utf_8_automaton">lobsters</a></p>
 <br clear="all" />
 
 ---

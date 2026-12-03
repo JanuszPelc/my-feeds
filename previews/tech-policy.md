@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>California Sues Kalshi Over Alleged Illegal Sports Gambling</h2>
+<a name="story-29149"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgotravelcalifornia.com%2Fwp-content%2Fuploads%2F2022%2F08%2Flos-angeles-attractions-feature.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>California has filed a lawsuit against prediction markets platform Kalshi, alleging that the company violates state penal laws by operating an illegal sports betting and bookmaking service. Filed in Sacramento Superior Court by Attorney General Rob Bonta, the legal action targets Kalshi's sports event contracts as unlawful gambling.</p><p>Kalshi currently estimates that it has approximately three million users within the state. The lawsuit makes California the largest state to target the platform, following similar legal challenges from other jurisdictions regarding prediction markets offering sports-related contracts.</p>
+<p>Dec 3 · <a href="https://www.reuters.com/legal/government/california-sues-kalshi-over-alleged-sports-gambling-2026-12-02/">reuters.com</a> | <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports">oag.ca.gov</a></p>
+<br clear="all" />
+
 <h2>Chinese AI Companies Consider Nvidia Desktop Chips for AI Training</h2>
 <p>Chinese AI companies, including ByteDance, are considering clustering export-compliant Nvidia desktop-class graphics cards, such as the RTX Pro 5500, to train AI models. This strategy emerges as a fallback option to navigate tightening U.S. export controls on advanced artificial intelligence hardware.</p><p>While developers continue relying heavily on Nvidia's software ecosystem due to advantages like CUDA, restrictions have forced firms to explore alternative hardware configurations. Clustering desktop GPUs allows companies to maintain model training capabilities despite limitations on high-end datacenter chips.</p>
 <p>Dec 2 · <a href="https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training">theinformation.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29060"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwp.technologyreview.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fbaaja-energy.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. House passed the Bipartisan American Affordability and Jobs Act, a sweeping overhaul of environmental and permitting laws designed to accelerate energy project development. The legislation also includes provisions requiring data centers to cover a larger portion of electrical grid upgrade costs.</p><p>The measure emerged from extensive bipartisan negotiations and lobbying, marking one of the most significant legislative revisions to federal permitting processes in decades. President Trump stated that he intends to sign the bill into law following congressional approval.</p>
 <p>Dec 2 · <a href="https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html?unlocked_article_code=1.UlE.wgEp.NIcrKizcET9-&smid=url-share">nytimes.com</a> | <a href="https://www.everycrsreport.com/reports/R49506.html">everycrsreport.com</a></p>
-<br clear="all" />
-
-<h2>Marco Rubio Says Potential Nvidia Chip Diversion to China Warrants Investigation</h2>
-<a name="story-29033"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2024%2F12%2Fnvidia-china-probe.jpg%3Fresize%3D260&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Secretary of State Marco Rubio stated that the potential diversion of high-end Nvidia Corp. chips to China represents a serious national security concern that warrants a formal investigation. His comments add to growing scrutiny from lawmakers and regulators regarding the enforcement of U.S. export controls on advanced artificial intelligence hardware.</p><p>The remarks follow related inquiries and subpoenas from federal authorities examining whether restricted technology has reached prohibited markets. As semiconductor companies face mounting pressure to tighten their supply chains, officials continue to evaluate potential loopholes and smuggling risks surrounding advanced processors.</p>
-<p>Dec 2 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/rubio-says-possible-nvidia-chips-diversion-should-be-probed">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
