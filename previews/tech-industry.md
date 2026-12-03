@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SpaceX and Tesla Operate Terafab Joint Venture Ahead of Potential Merger</h2>
+<a name="story-29112"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.evshift.com%2Fwp-content%2Fuploads%2F2026%2F03%2F1774324001_musk-768x574.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100 million square feet of semiconductor manufacturing space. The project advances ahead of a potential merger intended to combine Elon Musk’s major business enterprises.</p><p>The initiative aims to scale up advanced chip production to support growing artificial intelligence and hardware demands across Musk's companies. This collaboration reflects the deepening integration of resources and infrastructure between Tesla, SpaceX, and related ventures.</p>
+<p>Dec 2 · <a href="https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Instagram Limits Reach of Undisclosed Realistic AI-Generated Content</h2>
 <a name="story-29126"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIG_-AI-metadata-bottom-sheet_1x1-black.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Instagram has announced policy updates to restrict the reach of realistic AI-generated content that lacks proper disclosure. Posts that could be mistaken for authentic photos must now carry an AI label, while stylized works such as cartoons and minor edits are exempt.</p><p>Under the updated rules, unlabeled realistic AI posts will be excluded from recommendations to new audiences, and repeat offenders risk losing recommendation eligibility for their entire profile. Additionally, Meta is updating Facebook pages to use an "AI-generated Page" label for accounts posting AI content featuring generated people, applying similar distribution restrictions to non-compliant pages.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29010"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmllehmdz0sx3.i.optimole.com%2Fw%3A1536%2Fh%3A1027%2Fq%3Amauto%2Ff%3Abest%2Fig%3Aavif%2Fhttps%3A%2F%2Ffraudblocker.com%2Fwp-content%2Fuploads%2F2025%2F05%2Ftop-ai-ad-mistakes-artisan-ai-campaign.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent marketing campaigns from major technology companies, including OpenAI, Microsoft, Apple, Meta, and Anthropic, increasingly misread consumer desires by portraying humans as inept, helpless, or burdened by inefficient daily tasks. Rather than inspiring users, these advertisements depict AI tools and smart devices rescuing users from mundane challenges or promoting dystopian existential dread, revealing a deep-seated disconnect between Silicon Valley and the public.</p><p>This trend builds on long-standing consumerist strategies analyzed by sociologist Stuart Ewen, where corporations frame technological intrusion as an unavoidable reality while positioning themselves as the sole arbiters of efficiency. While some firms attempt to pivot from apocalyptic messaging toward optimistic healthcare and security promises, these commercials ultimately treat humans as data points and reinforce the perception that users are exiles from their own agency.</p>
 <p>Dec 1 · <a href="https://www.404media.co/the-golden-era-of-bad-tech-ads/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Samsung Heavy Industries Nearing Completion on Design for Texas Floating Data Center</h2>
-<a name="story-28984"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcomputeforecast.com%2Fwp-content%2Fuploads%2F2026%2F06%2FFloating-Data-Centers-.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Samsung Heavy Industries is finalizing the basic design for a moored, 100-megawatt floating data center project planned for Texas, which comprises two 50-megawatt units. The South Korean shipbuilder expects to secure an order for the facility from a US hyperscaler client.</p><p>The project addresses land and power constraints associated with high-density artificial intelligence infrastructure by utilizing marine environments. Samsung has previously advanced the concept through engineering partnerships and obtained approval in principle from the American Bureau of Shipping.</p>
-<p>Dec 1 · <a href="https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas">bloomberg.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1y9kx7e/samsung_heavy_hopes_to_build_worlds_first_large/">r/hardware</a></p>
 <br clear="all" />
 
 ---

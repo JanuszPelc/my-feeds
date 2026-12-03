@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-02T17:07:00+00:00</updated>
+  <updated>2026-12-02T19:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>State of Decay 3 to Launch in Early Access with Publisher Secret Mode</title>
+    <link href="https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode" rel="alternate" />
+    <id>https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode::v241</id>
+    <published>2026-12-02T19:14:00+00:00</published>
+    <updated>2026-12-02T19:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblta03a2175ca429b08%2F6ab3b6ab81d60e0adffd7daa%2FState_of_Decay_3.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode">gamedeveloper.com</a> | <a href="https://www.stateofdecay.com/state-of-decay-3-early-access-begins-march-2-2027/">stateofdecay.com</a></small></p><hr/><p>Undead Labs has partnered with publisher Secret Mode for the continued development and release of State of Decay 3. The open-world survival game is scheduled to launch into Steam Early Access and Xbox PC Game Preview on March 2, 2027.</p><p>Secret Mode has also assumed publishing rights for the first two titles in the franchise. Following Undead Labs' split from Xbox Game Studios earlier this year, the studio is now operating independently, though the current Early Access release plan is restricted to PC platforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblta03a2175ca429b08%2F6ab3b6ab81d60e0adffd7daa%2FState_of_Decay_3.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 00:17 UTC | #29140</small>]]></content>
+  </entry>
   <entry>
     <title>Build a Rocket Boy Reportedly Sues YouTuber Cyber Boi Over MindsEye Sabotage Allegations</title>
     <link href="https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage" rel="alternate" />
