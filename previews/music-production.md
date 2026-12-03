@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Dystopian Waves Releases Krusis Rhythm Generator and Rheton Free Edition</h2>
+<a name="story-29186"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkrusis-full.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Dystopian Waves has released Krusis, an intelligent rhythm and drum generation plugin for Windows and macOS. Alongside Krusis, the developer introduced Rheton Free, a free edition of its generative MIDI performance engine, and transitioned DBot MIDI Humanizer into a native VST3 and AU plugin.</p><p>Krusis features 20 pattern styles, eight drum fill slots, an internal sampler, and algorithmic rhythm transformation tools. Rheton Free provides 14 styles and two generation engines across eight performance pads, while DBot offers timing and velocity humanization features with a dual-layer piano roll display.</p>
+<p>Dec 3 · <a href="https://www.kvraudio.com/news/dystopian-waves-releases-krusis-introduces-free-version-of-rheton-and-brings-dbot-midi-humanizer-to-vst3-au-70344?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70344">kvraudio.com</a> | <a href="https://dystopianwaves.gumroad.com/l/pkrusis">dystopianwaves.gumroad.com</a></p>
+<br clear="all" />
+
 <h2>EVA Instruments Releases PlusTwo FX Vocal Duet and Trio Plugin</h2>
 <a name="story-29185"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fplustwo-fx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>EVA Instruments has released PlusTwo FX, a vocal effect plugin designed to add one or two backing voices to a recorded lead vocal. The software features duet and trio modes spanning soprano to bass voices, allowing them to sing in unison or across different octaves.</p><p>Users can adjust individual voice timbres, pitch, timing, and formants to either tighten or loosen the ensemble effect. The plugin is available for Windows and macOS in VST3, AU, and AAX formats, with an introductory price offered through January 10, 2026.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-28999"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.particlenews.com%2Fimg%2Fid%2F0oc9Nj_1Gu9xzSs00&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dubspot has released SM-1, a semi-modular software synthesizer for macOS, iPad, and iPhone that combines architecture inspired by the Moog Grandmother and Matriarch. The instrument features nine independent module sections that can be configured in MK1 or MK2 versions, offering up to four oscillators, monophonic or paraphonic playing modes, and flexible patch routing with adjustable cable levels and polarities.</p><p>The software includes multiple modulation and envelope units, a host-synced arpeggiator and step sequencer, and an effects rack featuring spring reverb, stereo delay, and a granular effect modeled on Mutable Instruments Beads. The macOS version supports AU, VST3, and AAX formats with Windows support planned, while the iOS version operates as a standalone or AUv3 app.</p>
 <p>Dec 1 · <a href="https://bedroomproducersblog.com/2026/12/01/dubspot-sm-1/">bedroomproducersblog.com</a> | <a href="https://www.dubspot.com/sm-1">dubspot.com</a></p>
-<br clear="all" />
-
-<h2>Swivel Audio Releases HitStrip 2 Channel Strip Plug-in</h2>
-<a name="story-28972"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhitstrip-2-main-gui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Swivel Audio has released HitStrip 2, a modular channel strip plug-in designed for shaping tracks and buses with ten processing modules, six of which can be reordered. The update introduces several new features, including upward and downward Resonance EQ, three independent LFOs, an expanded final stage with multiple limiter and compressor models, and A/B Snapshot Morphing for blending settings with a single control.</p><p>Additional enhancements include a retro module for vintage noise and pitch drift, an expanded stereo imaging section, a three-bus sidechain matrix, and multiple meter types with up to 4x oversampling. Available in AU, VST3, and AAX formats for macOS and Windows, HitStrip 2 is currently offered at an introductory price of $89.</p>
-<p>Dec 1 · <a href="https://www.kvraudio.com/news/swivel-audio-releases-hitstrip-2-channel-strip-plug-in-70279?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70279">kvraudio.com</a> | <a href="https://swivel-audio.com/products/hitstrip-2">swivel-audio.com</a></p>
 <br clear="all" />
 
 ---
