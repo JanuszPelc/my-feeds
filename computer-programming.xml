@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-03T15:19:00+00:00</updated>
+  <updated>2026-12-03T22:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -29,9 +29,9 @@
     <link href="https://nixos.org/blog/announcements/2026/nixos-2611/" rel="alternate" />
     <id>https://nixos.org/blog/announcements/2026/nixos-2611/::v241</id>
     <published>2026-12-03T13:42:00+00:00</published>
-    <updated>2026-12-03T13:42:00+00:00</updated>
+    <updated>2026-12-03T22:59:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnixos.org%2F_astro%2Fnixos-logo-26.11-zokor-lores.DYizLfOF_ZVV3a9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://nixos.org/blog/announcements/2026/nixos-2611/">nixos.org</a> | <a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released">lobsters</a></small></p><hr/><p>NixOS 26.11, codenamed “Zokor,” has been officially released by maintainers Scrumplex and yayayayaka. Built with contributions from thousands of developers, this version introduces thousands of new packages and configuration modules while updating core components like GNOME to version 51 and GCC to version 16.</p><p>This release will receive bug fixes and security updates for seven months until June 30, 2027, replacing the now-deprecated 26.05 “Yarara” release. The update process incorporates substantial package additions, updates, and cleanups to maintain stability and security across the Nixpkgs ecosystem.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnixos.org%2F_astro%2Fnixos-logo-26.11-zokor-lores.DYizLfOF_ZVV3a9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 18:54 UTC | #29261</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://nixos.org/blog/announcements/2026/nixos-2611/">nixos.org</a> | <a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50751083">hacker news</a></small></p><hr/><p>NixOS 26.11, codenamed “Zokor,” has been officially released by maintainers Scrumplex and yayayayaka. Built with contributions from thousands of developers, this version introduces thousands of new packages and configuration modules while updating core components like GNOME to version 51 and GCC to version 16.</p><p>This release will receive bug fixes and security updates for seven months until June 30, 2027, replacing the now-deprecated 26.05 “Yarara” release. The update process incorporates substantial package additions, updates, and cleanups to maintain stability and security across the Nixpkgs ecosystem.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnixos.org%2F_astro%2Fnixos-logo-26.11-zokor-lores.DYizLfOF_ZVV3a9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 18:54 UTC | #29261</small>]]></content>
   </entry>
   <entry>
     <title>NixOS Specialisations Explained Through VPN Configuration</title>
