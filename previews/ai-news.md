@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>MiniMax Unveils M4 2.74T-Parameter AI Model for Huawei Ascend Chips</h2>
 <a name="story-29247"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHFs9Ak8bIAASTxA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese artificial intelligence lab MiniMax Group has introduced M4, a 2.74-trillion-parameter foundation model designed to operate on domestic hardware. The company states that the model is optimized to run efficiently on Huawei Ascend 950DT chips, performing competitively against models running on hardware from foreign competitors.</p><p>According to MiniMax, the model achieves strong results across multiple industry benchmarks while requiring less high-bandwidth memory than comparable systems. Although the company announced the architecture and performance metrics during its launch, the open-weight release for the model is scheduled to follow at a later date.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips">bloomberg.com</a> | <a href="https://www.minimax.io/blog/m4">minimax.io</a></p>
+<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips">bloomberg.com</a> | <a href="https://www.minimax.io/blog/m4">minimax.io</a> | <a href="https://news.ycombinator.com/item?id=50747624">hacker news</a></p>
 <br clear="all" />
 
 <h2>Mistral AI Releases Crashtral Physics Model for Vehicle Crash Testing</h2>
