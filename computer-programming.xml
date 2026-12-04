@@ -354,13 +354,4 @@
     <updated>2026-11-29T16:42:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/">fireborn.mataroa.blog</a> | <a href="https://lobste.rs/s/xth3j8/everyone_here_is_person">lobsters</a></small></p><hr/><p>An essay by developer Fireborn argues that imposter syndrome, burnout, and user resentment are interconnected issues affecting both creators and consumers in the software industry. The cycle often begins when developers struggle to release imperfect work and experience exhaustion from managing endless issue queues.</p><p>The essay advises developers to ship imperfect software and establish firm personal boundaries, while encouraging users to direct complaints at institutional systems rather than individuals. It also provides practical guidance on writing clear, actionable bug reports without resorting to entitled demands.</p><hr/><small>29 Nov 2026, 22:50 UTC | #28838</small>]]></content>
   </entry>
-  <entry>
-    <title>Anton Zhiyanov Releases Go Proposal Tracker</title>
-    <link href="https://antonz.org/go-proposals/" rel="alternate" />
-    <id>https://antonz.org/go-proposals/::v241</id>
-    <published>2026-11-29T14:47:00+00:00</published>
-    <updated>2026-11-29T14:47:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fantonz.org%2Fgo-proposals%2Ftracker.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://antonz.org/go-proposals/">antonz.org</a> | <a href="https://lobste.rs/s/rrfyeb/go_proposal_tracker">lobsters</a></small></p><hr/><p>Developer Anton Zhiyanov has released a Go proposal tracker designed to provide concise overviews of accepted and implemented language proposals. The tool aggregates data from Go proposal review meeting minutes and GitHub issue statuses, offering both a condensed title view and a full view with short descriptions.</p><p>The project addresses the friction of navigating long GitHub discussions and slow interfaces to understand upcoming language changes. Summaries are generated using an LLM and manually reviewed, and users can track updates via the dedicated website, an RSS feed, or a weekly email digest.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fantonz.org%2Fgo-proposals%2Ftracker.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 20:36 UTC | #28833</small>]]></content>
-  </entry>
 </feed>
