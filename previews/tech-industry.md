@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic to Join Nasdaq 100 Index at Annual Review</h2>
+<a name="story-29296"><img src="https://wsrv.nl/?url=https%3A%2F%2Fprimefinancelab.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fcopertina-10330-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic PBC is set to join the Nasdaq 100 Index ahead of the market open on December 21 as part of Nasdaq's annual index reconstitution. The inclusion is expected to trigger substantial passive buying of the company's shares.</p><p>The addition is made possible by new rules introduced by Nasdaq in May that allow for expedited entry of newly listed companies into benchmark indexes. These provisions streamline the index inclusion process for prominent recent public offerings.</p>
+<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review">bloomberg.com</a> | <a href="https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual">ir.nasdaq.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Issues One-Time Stock Grants to Employees Following Share Decline</h2>
 <a name="story-29287"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Corp. is issuing one-time stock grants that vest in two years to select employees following a significant decline in the company's share price. The special restricted stock units are designed to help retain staff after a market rout reduced share values.</p><p>In addition to the fast-vesting grants, Nvidia accelerated its scheduled timeline for separate equity awards, distributing them in December rather than March 2027. The steps follow a sharp drop from the company's previous market peaks as management acts to secure workforce retention.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29199"><img src="https://wsrv.nl/?url=https%3A%2F%2Fefri.io%2Fwp-content%2Fuploads%2F2025%2F11%2FJustice-for-victims-of-cybercrime-reuters.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The European Commission has issued a preliminary ruling warning Meta that it is failing to adequately address deceptive AI-generated scam advertisements on Facebook and Instagram. The commission found that Meta's safeguards are insufficient to prevent financial scams, potentially placing the company in breach of the Digital Services Act (DSA).</p><p>The probe highlights deficiencies in Meta's risk assessment, fake-account detection, and user reporting mechanisms. If Meta fails to rectify these issues, it faces potential fines of up to 6% of its global annual revenue. The investigation followed complaints from consumer groups regarding financial fraud on social media platforms.</p>
 <p>Dec 3 · <a href="https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html?unlocked_article_code=1.VFE.3V4W.HiQCABFz6HpW&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Zankore $3.1 Billion Nvidia-Backed AI Chip Loan Stalls Amid Unfinalized Terms</h2>
-<a name="story-29188"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bjgL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7e7aa7d-03f6-4dab-82be-cb51c1726a26_1811x410.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Syndication for a $3.1 billion Nvidia-backed loan to Indonesian AI firm Zankore has encountered significant roadblocks while being marketed to lenders. The financing, intended to fund the acquisition of Nvidia graphics processing units for data center infrastructure, has stalled primarily because the specific terms of Nvidia's credit backstop remain unfinalized.</p><p>Zankore previously lined up the multi-billion-dollar debt facility to support the development of large-scale artificial intelligence infrastructure in Indonesia. The delay highlights potential friction in deploying novel corporate credit structures where hardware manufacturers act as financial backstops to unlock capital-intensive technology projects.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
