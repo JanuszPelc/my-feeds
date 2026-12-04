@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-04T13:58:00+00:00</updated>
+  <updated>2026-12-04T16:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Twenty-Year Kenyan Field Trials Reveal Long-Term Impact of Farmyard Manure on Soil Microbiomes</title>
+    <link href="https://theconversation.com/how-does-farmyard-manure-affect-soil-in-the-long-term-20-years-of-kenyan-data-reveals-insights-298376" rel="alternate" />
+    <id>https://theconversation.com/how-does-farmyard-manure-affect-soil-in-the-long-term-20-years-of-kenyan-data-reveals-insights-298376::v241</id>
+    <published>2026-12-04T16:24:00+00:00</published>
+    <updated>2026-12-04T16:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776229%2Foriginal%2Ffile-20261204-76-84mr3s.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/how-does-farmyard-manure-affect-soil-in-the-long-term-20-years-of-kenyan-data-reveals-insights-298376">theconversation.com</a> | <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.71061">onlinelibrary.wiley.com</a></small></p><hr/><p>Researchers analyzing four approximately 20-year field experiments in Kenya examined how organic inputs and mineral fertilizers shape soil microbiomes in tropical agriculture. They found that organic amendments, particularly farmyard manure, exert a substantially greater long-term influence on bacterial and fungal community composition and richness than mineral nitrogen fertilizers alone.</p><p>Farmyard manure significantly increased bacterial richness and altered nitrogen-cycling gene abundances across diverse climates and soil textures, although specific responses depended on local rainfall and soil organic carbon. These findings highlight the importance of integrated soil fertility management, which combines organic resources with mineral fertilizers to support long-term soil health and productivity in sub-Saharan Africa.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776229%2Foriginal%2Ffile-20261204-76-84mr3s.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 21:32 UTC | #29353</small>]]></content>
+  </entry>
   <entry>
     <title>U.S. Government Accountability Office Report Assesses Moon Mining Potential</title>
     <link href="https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/" rel="alternate" />
