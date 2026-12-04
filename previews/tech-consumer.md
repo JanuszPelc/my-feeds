@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Ars Technica Launches 2026 Charity Drive Supporting Child&#x27;s Play and EFF</h2>
+<a name="story-29320"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity-1152x648.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ars Technica has launched its annual charity drive, encouraging readers to contribute to Penny Arcade’s Child’s Play charity and the Electronic Frontier Foundation. The campaign supports initiatives that provide toys and games to hospitalized children worldwide and defend digital rights and internet freedom.</p><p>Participants who submit proof of their donation by January 4, 2027, are entered into a sweepstakes to win hardware, collectibles, and apparel valued at nearly $4,000. This year's drive aims to expand upon a fundraising history that has accumulated nearly $600,000 for charity since 2007.</p>
+<p>Dec 4 · <a href="https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/">arstechnica.com</a></p>
+<br clear="all" />
+
 <h2>Academy of Motion Picture Arts and Sciences Discloses $415 Million YouTube Oscars Rights Deal</h2>
 <p>Financial disclosures from the Academy of Motion Picture Arts and Sciences reveal that YouTube is paying $415 million for exclusive global rights to the Oscars from 2029 through 2033, averaging roughly $83 million annually. This represents a decrease from Disney's previous payment of approximately $149 million in 2028.</p><p>Under the five-year agreement, YouTube is permitted to sell commercials during the broadcast but cannot sell sponsorships, allowing the film academy to manage its own sponsorships directly. The transition forms part of the academy's broader strategy to reach larger and younger audiences via digital platforms.</p>
 <p>Dec 4 · <a href="https://www.wsj.com/articles/why-the-oscars-are-taking-a-60-million-pay-cut-to-go-to-youtube-57a956ec?st=YRQtx8&reflink=article_copyURL_share">wsj.com</a> | <a href="https://press.oscars.org/news/academy-partners-youtube-exclusive-global-rights-oscarsr-and-other-academy-content-starting">press.oscars.org</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29123"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1nLzMzMTUwNDc5LmdpZg%3D%3D%2Foriginal%2FIq%252BeXT.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The NESDev Compo 2026 is an annual homebrew competition challenging developers to build new games and tools for the original Nintendo Entertainment System and Famicom hardware. Submissions are divided into a competitive Game category requiring Mapper 28 compatibility and up to 64KB of ROM with no PRG-RAM, and a non-competitive Tools and Toys category.</p><p>The event strictly prohibits generative AI tools for any art, code, or music, celebrating human-created content within 1980s technical constraints. Organizers intend to compile top entries into a physical multi-cart release, continuing a long-standing tradition of the NES homebrew community.</p>
 <p>Dec 2 · <a href="https://itch.io/jam/nesdev-compo-2026">itch.io</a> | <a href="https://lobste.rs/s/lxrinx/nesdev_compo_26">lobsters</a></p>
-<br clear="all" />
-
-<h2>Warren Buffett Dies at Age 96</h2>
-<a name="story-29085"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.headtopics.com%2Fimages%2F2026%2F12%2F2%2Fusweekly%2Fwarren-buffett-dies-at-96-marking-end-of-an-era-fo-warren-buffett-dies-at-96-marking-end-of-an-era-fo-FDE8B939D18C16AAD84F55D4EBA09988.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Warren Buffett, the billionaire investor, philanthropist, and former chairman and CEO of Berkshire Hathaway, died Tuesday at the age of 96. His death was announced by Berkshire Hathaway, marking the end of an era for the legendary "Oracle of Omaha," who built a $1.2 trillion conglomerate and amassed a personal fortune of roughly $160 billion.</p><p>Over six decades leading Berkshire Hathaway, Buffett achieved a compounded annual return of nearly 20% by championing a disciplined value-investing and buy-and-hold strategy. Known for his homespun wisdom and annual shareholder meetings dubbed the "Woodstock of Capitalism," he pledged in 2006 to give away 99% of his wealth, accelerating his philanthropic donations in recent months to distribute his fortune entirely by 2034.</p>
-<p>Dec 2 · <a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">cnbc.com</a> | <a href="https://news.ycombinator.com/item?id=50722317">hacker news</a></p>
 <br clear="all" />
 
 ---

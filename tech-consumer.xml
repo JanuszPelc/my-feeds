@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-04T00:03:00+00:00</updated>
+  <updated>2026-12-04T12:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Ars Technica Launches 2026 Charity Drive Supporting Child's Play and EFF</title>
+    <link href="https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/" rel="alternate" />
+    <id>https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/::v241</id>
+    <published>2026-12-04T12:01:00+00:00</published>
+    <updated>2026-12-04T12:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity-1152x648.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/">arstechnica.com</a></small></p><hr/><p>Ars Technica has launched its annual charity drive, encouraging readers to contribute to Penny Arcade’s Child’s Play charity and the Electronic Frontier Foundation. The campaign supports initiatives that provide toys and games to hospitalized children worldwide and defend digital rights and internet freedom.</p><p>Participants who submit proof of their donation by January 4, 2027, are entered into a sweepstakes to win hardware, collectibles, and apparel valued at nearly $4,000. This year's drive aims to expand upon a fundraising history that has accumulated nearly $600,000 for charity since 2007.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity-1152x648.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 17:10 UTC | #29320</small>]]></content>
+  </entry>
   <entry>
     <title>Academy of Motion Picture Arts and Sciences Discloses $415 Million YouTube Oscars Rights Deal</title>
     <link href="https://www.wsj.com/articles/why-the-oscars-are-taking-a-60-million-pay-cut-to-go-to-youtube-57a956ec?st=YRQtx8&amp;reflink=article_copyURL_share" rel="alternate" />
