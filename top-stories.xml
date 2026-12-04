@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-04T13:23:00+00:00</updated>
+  <updated>2026-12-04T13:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Major Technology Firms Issue Joint Call for Post-Quantum Cryptography as Crypto Markets Decline</title>
+    <link href="https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/" rel="alternate" />
+    <id>https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/::v241</id>
+    <published>2026-12-04T13:58:00+00:00</published>
+    <updated>2026-12-04T13:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffixmycert.com%2Fgraphics%2Fpost-quantum-cryptography-hero.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/">reuters.com</a> | <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50740554">hacker news</a></small></p><hr/><p>Cryptocurrency markets experienced a sharp downturn, with bitcoin and ether falling significantly, following a joint statement from major technology firms supporting U.S. government guidance on post-quantum cryptography. Companies including Amazon, Apple, Google, Microsoft, and OpenAI urged organizations to accelerate their migration to NIST-approved post-quantum cryptographic algorithms.</p><p>The coordinated push follows growing security concerns regarding future quantum computing advancements and potential vulnerabilities in legacy encryption methods. Market observers noted that the slump in digital asset prices coincided with heightened anxieties over cryptographic security risks facing decentralized infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffixmycert.com%2Fgraphics%2Fpost-quantum-cryptography-hero.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 20:24 UTC | #29190 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Evaluates LLM Methods for Finding Software Logic Bugs</title>
     <link href="https://www.anthropic.com/research/finding-logic-bugs" rel="alternate" />

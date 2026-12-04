@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-03T22:31:00+00:00</updated>
+  <updated>2026-12-04T03:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Coinbase CEO Brian Armstrong Calls Code Red Over Post-Quantum Cryptography</title>
+    <link href="https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12" rel="alternate" />
+    <id>https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12::v241</id>
+    <published>2026-12-04T03:56:00+00:00</published>
+    <updated>2026-12-04T03:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b11d26a8af5445f55e0e93b%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12">businessinsider.com</a></small></p><hr/><p>Coinbase CEO Brian Armstrong issued a code red memo urging employees to make the transition to post-quantum cryptography a top priority. The internal directive followed an advisory from the National Security Agency urging operators of national security systems to accelerate their migration to quantum-resistant security measures.</p><p>Armstrong noted that there is no immediate threat to cryptocurrency and stated that Coinbase has been preparing for these system upgrades for years. The move coincides with broad backing from major technology companies, including Amazon, Apple, Google, and Microsoft, supporting the U.S. government's push toward post-quantum digital defenses.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b11d26a8af5445f55e0e93b%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 13:58 UTC | #29305</small>]]></content>
+  </entry>
   <entry>
     <title>AI Coding Startup Cognition Valued at $78 Billion in New Funding Round</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round" rel="alternate" />

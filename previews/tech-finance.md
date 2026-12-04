@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Coinbase CEO Brian Armstrong Calls Code Red Over Post-Quantum Cryptography</h2>
+<a name="story-29305"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b11d26a8af5445f55e0e93b%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Coinbase CEO Brian Armstrong issued a code red memo urging employees to make the transition to post-quantum cryptography a top priority. The internal directive followed an advisory from the National Security Agency urging operators of national security systems to accelerate their migration to quantum-resistant security measures.</p><p>Armstrong noted that there is no immediate threat to cryptocurrency and stated that Coinbase has been preparing for these system upgrades for years. The move coincides with broad backing from major technology companies, including Amazon, Apple, Google, and Microsoft, supporting the U.S. government's push toward post-quantum digital defenses.</p>
+<p>Dec 4 · <a href="https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12">businessinsider.com</a></p>
+<br clear="all" />
+
 <h2>AI Coding Startup Cognition Valued at $78 Billion in New Funding Round</h2>
 <a name="story-29265"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-08864079%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Artificial intelligence coding startup Cognition AI Inc. has raised more than $3 billion in a new funding round that values the company at $78 billion. The latest investment significantly increases the firm's valuation from $48 billion in September and $26 billion in May, alongside growth in its annualized revenue run rate to over $1.4 billion.</p><p>The rapid surge in valuation reflects surging demand for automated software development tools and AI coding agents. Investors in the financing round include Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures, and Avenir.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29122"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techraisal.com%2Fimg%2Fblog%2Fjeff-dean-and-three-leading-google-ai-researchers-leave-to-launch-discovery-loop-1786018930.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Discovery Loop, an artificial intelligence startup founded by former Google chief scientist Jeff Dean and top researchers, has secured a seed funding round led by Radical Ventures. The company operates as a public benefit corporation focused on using AI to accelerate scientific progress and automate experimental loops.</p><p>The venture aims to tackle complex research and development challenges by streamlining the scientific method through advanced computational models. Backed by prominent investors who view it as a major player in scientific AI, the startup has expanded its team as it begins developing its core technology.</p>
 <p>Dec 2 · <a href="https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?accessToken=zwAAAaI3Senjkc9YyyDnNZ9Lw9OjD-6ycaVyNQ.MEUCIG1UUiotx9tfPpU_3Y3u9y1EShzMkA9ffXbK1Sdjuf-6AiEA_-TuXPWpWmsR236zdibHNKQXhFbdFwZtzID-mukWd2M&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareId=cd374dc1-c39e-450d-bcd0-524fdb8c032c&shareType=enterprise&syn-25a6b1a6=1">ft.com</a> | <a href="https://radical.vc/articles/our-investment-in-discovery-loop/">radical.vc</a></p>
-<br clear="all" />
-
-<h2>Rangeview Raises $43 Million in Series A Funding Led by Sequoia Capital</h2>
-<p>Advanced investment casting startup Rangeview has raised $43 million in a Series A funding round led by Sequoia Capital. Founded by CEO Cameron Schiller, the El Segundo-based company aims to modernize the U.S. metalcasting industry by using 3D-printed ceramic molds and robotics to streamline production and reduce reliance on offshore manufacturing.</p><p>The newly acquired capital will be used to expand Rangeview's existing foundry, construct a second larger facility, and scale its workforce from roughly 40 employees to 100 by the end of 2027. The startup has already secured eight-figure contracts with the U.S. Navy and Kratos to deliver advanced cast components for defense and aerospace applications.</p>
-<p>Dec 2 · <a href="https://fortune.com/2026/12/02/rangeview-cameron-schiller-thinks-america-manufacturing-broken-startup-raised-43-million/">fortune.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html">globenewswire.com</a></p>
 <br clear="all" />
 
 ---
