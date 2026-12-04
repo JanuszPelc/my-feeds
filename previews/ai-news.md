@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 
 <h2>Unsloth Releases Qwen4 35B-A3B Model Support</h2>
 <p>Unsloth has released support for the Qwen4 35B-A3B model, a 35B mixture-of-experts model featuring 3 billion active parameters, vision capabilities, and a one-million-token context window. The update introduces Dynamic v3.1 GGUFs for local execution, alongside multi-token prediction enabled for faster decoding.</p><p>Additional updates include support for LoRA training directly on downloaded GGUFs, the integration of the ExLlamaV3 and Strata inference engines, and text-based image and video search in knowledge bases using EmbeddingGemma 2. The system also optimizes memory usage by maintaining Engram data in RAM when space permits and moving it to SSD storage under resource constraints.</p>
-<p>Dec 4 · <a href="https://unsloth.ai/docs/new/changelog#qwen4">unsloth.ai</a></p>
+<p>Dec 4 · <a href="https://unsloth.ai/docs/new/changelog#qwen4">unsloth.ai</a> | <a href="https://news.ycombinator.com/item?id=50755448">hacker news</a></p>
 <br clear="all" />
 
 <h2>Google Releases MedGemma 2 Open Health AI Model</h2>
