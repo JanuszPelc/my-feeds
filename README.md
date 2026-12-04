@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;OpenEuroLLM Releases Prelude 9B Open Base Model</h2>
+<a name="story-29297"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcisoclub.ru%2F_ipx%2Ff_webp%2Cq_80%2Cw_680%2Fwp-content%2Fuploads%2Fevropejskij-konsorcium-openeurollm-vypustil-otkrytuju-model-prelude-9b-1280x853.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenEuroLLM has launched Prelude 9B, its first official dense, text-only base model. Released fully open under the Apache 2.0 license, the 9-billion-parameter model comes with its pre-anneal and post-anneal checkpoints, training data, code, configurations, and training logs.</p><p>Built on a Qwen 3-style architecture, Prelude 9B was trained on the Leonardo supercomputer using approximately 10 trillion tokens and a custom 256k SentencePiece BPE tokenizer tailored for European languages. The model supports 35 languages with an 80% focus on English, math, and code, and ranks strongly on multilingual benchmarks, though it currently serves only as a raw base model for research rather than an instruction-tuned chatbot.</p>
+<p>Dec 4 · <a href="https://openeurollm.eu/blog/prelude-announcement">openeurollm.eu</a> | <a href="https://news.ycombinator.com/item?id=50749376">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;NSA Asks OpenAI and Anthropic to Pause Cryptography Research</h2>
 <a name="story-29272"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.noelshack.com%2Ffichiers%2F2026%2F49%2F3%2F1796243260-1000017457.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The National Security Agency recently asked artificial intelligence developers OpenAI and Anthropic to pause their cryptography research and restrict further work to a small team coordinating closely with the agency. The request followed recent discoveries and studies by AI firms regarding theoretical vulnerabilities in cryptographic algorithms.</p><p>The confidential warnings and subsequent federal interventions triggered widespread concern across technology and financial sectors, contributing to a sharp decline in Bitcoin and other cryptocurrencies. In response, federal agencies and cybersecurity experts have renewed calls for a rapid transition to quantum-resistant encryption standards.</p>
@@ -97,12 +103,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;Amazon Releases First Open-Weight Model Ergo for Enterprise AI Tasks</h2>
 <p>Amazon has announced Ergo, its first internally developed open-weight AI model designed for long-horizon agentic tasks such as coding. The 1.1 trillion-parameter model can be hosted on enterprise infrastructure or accessed via Amazon Bedrock, where it is optimized to run on the company's homegrown Trainium3 chips.</p><p>The release aims to address enterprise security concerns regarding data privacy and context exhaust, allowing companies to protect sensitive prompts from proprietary model providers. By tightly coupling the model architecture with its custom hardware, AWS seeks to deliver high-speed token generation while reducing operational costs for customers.</p>
 <p>Dec 2 · <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">techcrunch.com</a> | <a href="https://www.aboutamazon.com/amazon-ergo">aboutamazon.com</a> | <a href="https://news.ycombinator.com/item?id=50718402">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="images/computer-programming.png" width="28" align="texttop" /> &nbsp;Advent of Code 2026 Programming Event Underway</h2>
-<a name="story-29053"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.realpython.com%2Fmedia%2FAdvent-of-Code_Watermarked.2d5957556c51.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Advent of Code 2026 has launched its annual series of programming puzzles designed for participants of all skill levels. The event offers daily challenges throughout December that can be solved using any programming language.</p><p>The platform relies on corporate partnerships to sustain operations, listing sponsors such as Boot.dev and JPMorgan Chase. Participants can access the daily puzzle calendar directly through the event's official website.</p>
-<p>Dec 2 · <a href="https://adventofcode.com/2026">adventofcode.com</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></p>
 <br clear="all" />
 
 ---
