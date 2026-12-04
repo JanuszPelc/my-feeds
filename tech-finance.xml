@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-03T19:35:00+00:00</updated>
+  <updated>2026-12-03T20:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Baseten Raises $3 Billion Across Two Tranches at Up to $30 Billion Valuation</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai::v241</id>
+    <published>2026-12-03T20:33:00+00:00</published>
+    <updated>2026-12-03T20:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbeststartup.us%2Fwp-content%2Fuploads%2F2026%2F06%2F2f7875f3-49b4-4e07-bac1-40f250c5b646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai">bloomberg.com</a></small></p><hr/><p>Artificial intelligence startup Baseten has raised $3 billion across two tranches, securing valuations of $26 billion and $30 billion. The new capital more than doubles the company's previous $13 billion valuation from June and brings its total funding past $5 billion.</p><p>Backed by Nvidia, Baseten provides infrastructure for enterprises to run AI inference workloads. The rapid valuation growth highlights sustained investor demand for specialized platforms that facilitate scalable model deployment.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbeststartup.us%2Fwp-content%2Fuploads%2F2026%2F06%2F2f7875f3-49b4-4e07-bac1-40f250c5b646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 02:04 UTC | #29237</small>]]></content>
+  </entry>
   <entry>
     <title>Method Security Raises $140 Million Series B Funding</title>
     <link href="https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?st=nJJqfF&amp;reflink=desktopwebshare_permalink" rel="alternate" />
