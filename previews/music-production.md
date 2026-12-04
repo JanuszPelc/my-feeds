@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Headliner Releases R2 and R4 Mark II Rotary Mixers</h2>
+<a name="story-29349"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fheadliner-r2-mk2-thomann%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Headliner has announced Mark II versions of its R2 and R4 analog rotary DJ mixers, introducing upgraded click-free filters, switchable phono and line inputs, and darker wooden side panels. The updated filter circuits are designed to allow smoother blending between tracks without activation clicks or pops.</p><p>Both models retain core features from the originals, including ALPS potentiometers and three-band isolator EQs, while expanding connectivity by allowing turntables, digital media players, or drum machines to share channels via a toggle switch. The R2 Mark2 is available now through retailers, with the four-channel R4 Mark2 scheduled to arrive in January 2027.</p>
+<p>Dec 4 · <a href="https://musictech.com/news/gear/headliners-budget-friendly-r2-and-r4-rotary-mixers-just-got-a-glow-up/">musictech.com</a></p>
+<br clear="all" />
+
 <h2>Riemann Dub Techno 5 Sample Pack Available for Free</h2>
 <p>Riemann Kollektion is offering its 458 MB sample pack, Riemann Dub Techno 5, as a free download for a limited time. Normally valued at €29.95, the collection includes 293 24-bit WAV files and 36 MIDI files designed for electronic music production.</p><p>The contents feature bass, synth, vocal, and drum loops alongside individual one-shots and MIDI parts for bass and synth tracks. The audio files are provided royalty-free for commercial music releases under a license that prohibits redistribution or resale as part of another sample pack.</p>
 <p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/">bedroomproducersblog.com</a> | <a href="https://riemannkollektion.com/products/riemann-dub-techno-5-loops-oneshots-midi">riemannkollektion.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29216"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F2-hero-with-background-kopie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Algoriddim has released djay Pro 6 for macOS and Windows, introducing TrackSense, an on-device music intelligence system that analyses song structure in real time. The software identifies phrases, verses, choruses, drops, and tempo or key changes across local files and streaming libraries, allowing DJs to navigate, loop, and transition based on the actual composition of the track.</p><p>The update includes song structure waveforms, Magic Cue Points, phrase-aligned transitions, pre-triggering, live editing tools, and a rebuilt Automix 2.0. Additionally, djay Pro 6 features a new four-deck mode, refreshed interface design, and deep integration with Apple's M5-chip hardware. The software is available now as a free download with an optional Pro subscription.</p>
 <p>Dec 3 · <a href="https://www.kvraudio.com/news/algoriddim-releases-djay-pro-6-with-tracksense-track-analysis-70356?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70356">kvraudio.com</a> | <a href="https://www.algoriddim.com/djay-pro-mac">algoriddim.com</a></p>
-<br clear="all" />
-
-<h2>Infinite Digits Releases NEMABREAK Sample Mangler Plugin</h2>
-<a name="story-29204"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNEMABREAK-VST.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Infinite Digits has released NEMABREAK, a companion plugin to its earlier AMENBREAK VST designed for precise audio slicing and sample manipulation. Developed by Zackary Scholl, the software provides deliberate control over clip placement, retriggering, reversing, timestretching, and bitcrushing without the traditional tedium of loop editing.</p><p>The tool operates as both a standalone application and an AU or VST3 instrument, allowing producers to work outside a digital audio workstation if desired. NEMABREAK is available immediately under a free trial model that limits projects to three source files, with the full version unlocking unlimited sources for a one-time fee of $19.</p>
-<p>Dec 3 · <a href="https://musictech.com/news/gear/nemabreak-vst/">musictech.com</a> | <a href="https://nemabreak.com/">nemabreak.com</a></p>
 <br clear="all" />
 
 ---
