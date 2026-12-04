@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-04T06:46:00+00:00</updated>
+  <updated>2026-12-04T10:34:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -11,9 +11,9 @@
     <link href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?unlocked_article_code=1.VFE.f28J.N8JwGPx1-bwU&amp;smid=url-share" rel="alternate" />
     <id>https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?unlocked_article_code=1.VFE.f28J.N8JwGPx1-bwU&amp;smid=url-share::v241</id>
     <published>2026-12-04T00:37:00+00:00</published>
-    <updated>2026-12-04T06:46:00+00:00</updated>
+    <updated>2026-12-04T10:34:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.noelshack.com%2Ffichiers%2F2026%2F49%2F3%2F1796243260-1000017457.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?unlocked_article_code=1.VFE.f28J.N8JwGPx1-bwU&smid=url-share">nytimes.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yc4x72/openai_and_anthropic_disclosures_triggered_us/">r/technology</a></small></p><hr/><p>The National Security Agency recently asked artificial intelligence developers OpenAI and Anthropic to pause their cryptography research and restrict further work to a small team coordinating closely with the agency. The request followed recent discoveries and studies by AI firms regarding theoretical vulnerabilities in cryptographic algorithms.</p><p>The confidential warnings and subsequent federal interventions triggered widespread concern across technology and financial sectors, contributing to a sharp decline in Bitcoin and other cryptocurrencies. In response, federal agencies and cybersecurity experts have renewed calls for a rapid transition to quantum-resistant encryption standards.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.noelshack.com%2Ffichiers%2F2026%2F49%2F3%2F1796243260-1000017457.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 06:01 UTC | #29272</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?unlocked_article_code=1.VFE.f28J.N8JwGPx1-bwU&smid=url-share">nytimes.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yb6uyx/nsa_advises_immediate_transition_to_postquantum/">r/singularity</a></small></p><hr/><p>The National Security Agency recently asked artificial intelligence developers OpenAI and Anthropic to pause their cryptography research and restrict further work to a small team coordinating closely with the agency. The request followed recent discoveries and studies by AI firms regarding theoretical vulnerabilities in cryptographic algorithms.</p><p>The confidential warnings and subsequent federal interventions triggered widespread concern across technology and financial sectors, contributing to a sharp decline in Bitcoin and other cryptocurrencies. In response, federal agencies and cybersecurity experts have renewed calls for a rapid transition to quantum-resistant encryption standards.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.noelshack.com%2Ffichiers%2F2026%2F49%2F3%2F1796243260-1000017457.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 06:01 UTC | #29272</small>]]></content>
   </entry>
   <entry>
     <title>Tabnet Proof-of-Concept Introduces Browser-Based Private Network Joining via Open Tabs</title>
