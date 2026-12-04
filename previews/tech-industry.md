@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Issues One-Time Stock Grants to Employees Following Share Decline</h2>
+<a name="story-29287"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia Corp. is issuing one-time stock grants that vest in two years to select employees following a significant decline in the company's share price. The special restricted stock units are designed to help retain staff after a market rout reduced share values.</p><p>In addition to the fast-vesting grants, Nvidia accelerated its scheduled timeline for separate equity awards, distributing them in December rather than March 2027. The steps follow a sharp drop from the company's previous market peaks as management acts to secure workforce retention.</p>
+<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Waymo Discusses Tender Offer Valuing Company at About $140 Billion</h2>
 <a name="story-29283"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FGND4SH5NT5KCBK4WTHSZYLF65U.jpg%3Fauth%3D9031506f6831b96cced0a4880b41c4a10ac387916462b72f9a8da27500cfcf6b%26width%3D1200%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alphabet Inc.’s Waymo is in discussions regarding a potential employee share sale that would value the autonomous vehicle company at approximately $140 billion. Blackstone Inc. and Sequoia Capital are reportedly in talks to co-lead the tender offer.</p><p>The company is considering raising about $500 million through the transaction, though negotiations remain in early stages and terms are subject to change. The reported valuation follows a previous $16 billion funding round earlier in the year that valued the firm at $126 billion.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29188"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bjgL%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7e7aa7d-03f6-4dab-82be-cb51c1726a26_1811x410.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Syndication for a $3.1 billion Nvidia-backed loan to Indonesian AI firm Zankore has encountered significant roadblocks while being marketed to lenders. The financing, intended to fund the acquisition of Nvidia graphics processing units for data center infrastructure, has stalled primarily because the specific terms of Nvidia's credit backstop remain unfinalized.</p><p>Zankore previously lined up the multi-billion-dollar debt facility to support the development of large-scale artificial intelligence infrastructure in Indonesia. The delay highlights potential friction in deploying novel corporate credit structures where hardware manufacturers act as financial backstops to unlock capital-intensive technology projects.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>ChangXin Memory Technologies to Acquire Stake in ASR Microelectronics Edge AI Subsidiary</h2>
-<a name="story-29181"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfcebe4d-27ed-4f21-900f-12dc762cff62_750x500.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese memory manufacturer ChangXin Memory Technologies (CXMT) plans to invest 900 million yuan (US$135 million) for a 20 per cent stake in the custom chip subsidiary of Shanghai-listed ASR Microelectronics. According to an exchange filing, the transaction establishes a dedicated vehicle to target domestic edge AI chip design amid surging demand for home-grown semiconductors.</p><p>The deal marks CXMT's strategic expansion beyond its core DRAM business as tightening United States export restrictions compel Chinese technology firms to build out local supply chains for artificial intelligence applications. ASR Microelectronics will waive its preemptive rights for the funding round, reducing its ownership stake in the subsidiary accordingly.</p>
-<p>Dec 3 · <a href="https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs">scmp.com</a></p>
 <br clear="all" />
 
 ---

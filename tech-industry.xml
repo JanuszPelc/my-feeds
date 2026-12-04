@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-04T00:43:00+00:00</updated>
+  <updated>2026-12-04T00:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Issues One-Time Stock Grants to Employees Following Share Decline</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout::v241</id>
+    <published>2026-12-04T00:44:00+00:00</published>
+    <updated>2026-12-04T00:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout">bloomberg.com</a></small></p><hr/><p>Nvidia Corp. is issuing one-time stock grants that vest in two years to select employees following a significant decline in the company's share price. The special restricted stock units are designed to help retain staff after a market rout reduced share values.</p><p>In addition to the fast-vesting grants, Nvidia accelerated its scheduled timeline for separate equity awards, distributing them in December rather than March 2027. The steps follow a sharp drop from the company's previous market peaks as management acts to secure workforce retention.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 09:05 UTC | #29287</small>]]></content>
+  </entry>
   <entry>
     <title>Waymo Discusses Tender Offer Valuing Company at About $140 Billion</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer" rel="alternate" />
