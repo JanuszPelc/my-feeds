@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Ford Bringing BlueCruise Hands-Free Driving to Sub-$30,000 Fathom Electric Truck</h2>
+<a name="story-29224"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2Fchorus%2Fuploads%2Fchorus_asset%2Ffile%2F22443198%2FBlueCruise_Mustang_Mach_E_01.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ford plans to equip its upcoming sub-$30,000 Fathom electric truck with the hardware required for its BlueCruise hands-free highway driving system. Developed by Ford subsidiary Latitude AI, the system aims to democratize partial autonomy by avoiding luxury price tags and expensive hardware stacks like lidar or high-end Nvidia chips.</p><p>At launch, the Fathom will support on-ramp-to-off-ramp driving on pre-mapped highways using a camera-and-radar setup, with plans to evolve toward point-to-point navigation through software updates and additional sensors. Ford is leveraging over 1 billion miles of accumulated BlueCruise data and in-house data centers to train its driving models without relying on costly third-party cloud infrastructure.</p>
+<p>Dec 3 · <a href="https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving">theverge.com</a> | <a href="https://www.ford.com/electric/fathom/">ford.com</a></p>
+<br clear="all" />
+
 <h2>Bayer&#x27;s &#x27;Feed a Bee&#x27; Campaign Used to Counter Pesticide Regulations, Documents Show</h2>
 <a name="story-29291"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.croplife.com%2Fwp-content%2Fuploads%2F2014%2F10%2FBayer-Bee-Care-Center.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Leaked public relations documents show that German pesticide manufacturer Bayer utilized its multi-million-dollar "Feed a Bee" campaign and related PR initiatives to stall government regulations on neonicotinoids in the United States. Developed alongside firms like Porter Novelli and BBDO between 2012 and 2019, the campaign aimed to protect the company's public support by shaping opinion, neutralizing critics, and framing safety concerns regarding pollinator declines as junk science.</p><p>The documents reveal that Bayer's strategy successfully surpassed its political objectives by helping lobbyist groups block anti-pesticide legislation across multiple states while generating widespread positive media coverage. Despite mounting scientific evidence linking neonicotinoids to severe pollinator losses and subsequent restrictions in states like New York and Vermont, Bayer continues to lobby against further regulation amid ongoing lawsuits regarding environmental and health damages.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29124"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnvidia-ceo-jensen-huang-arrives-150576668.jpg%3Fquality%3D75%26strip%3Dall%26w%3D2048&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC developer conference in Washington, D.C., following his testimony on Capitol Hill. Huang had missed the opening day of the event due to congressional questioning regarding export control compliance and chip sales to China.</p><p>The conference schedule had been planned before Huang faced inquiries concerning his relationship with a neocloud executive alleged to be an intelligence asset. Attendees noted a distinct shift in atmosphere during his absence on the first day before his unexpected arrival on Wednesday.</p>
 <p>Dec 2 · <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html">cnbc.com</a></p>
-<br clear="all" />
-
-<h2>SpaceX and Tesla Operate Terafab Joint Venture Ahead of Potential Merger</h2>
-<a name="story-29112"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.evshift.com%2Fwp-content%2Fuploads%2F2026%2F03%2F1774324001_musk-768x574.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100 million square feet of semiconductor manufacturing space. The project advances ahead of a potential merger intended to combine Elon Musk’s major business enterprises.</p><p>The initiative aims to scale up advanced chip production to support growing artificial intelligence and hardware demands across Musk's companies. This collaboration reflects the deepening integration of resources and infrastructure between Tesla, SpaceX, and related ventures.</p>
-<p>Dec 2 · <a href="https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms">theinformation.com</a></p>
 <br clear="all" />
 
 ---

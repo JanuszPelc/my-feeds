@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Method Security Raises $140 Million Series B Funding</h2>
+<a name="story-29223"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpinpointsearchgroup.com%2Fwp-content%2Fuploads%2F2021%2F04%2FQ1-2021_Cyber-Security-Funding-Chart-1024x668.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Method Security has raised $140 million in a Series B funding round led by Thrive Capital and Elad Gil, bringing the cybersecurity startup's valuation to $1.4 billion. Founded by former Palantir employees, the company deploys artificial intelligence and forward-deployed engineers to secure critical institutions and infrastructure.</p><p>The latest financing follows previous funding rounds and underscores growing investor interest in AI-driven tools designed to protect essential services. Method Security focuses on building autonomous systems tailored for government agencies and enterprise-level cyber resilience.</p>
+<p>Dec 3 · <a href="https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?st=nJJqfF&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Hiverge Raises $40 Million for AI Algorithm Discovery Engine</h2>
 <a name="story-29219"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datocms-assets.com%2F182050%2F1770303349-68d180f011e5fec3e17b1448_hiverge-20d.webp%3Fauto%3Dformat%2Ccompress%26crop%3Dfocalpoint%26fit%3Dcrop%26w%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI startup Hiverge has raised $40 million in a funding round led by Plural, with participation from Nvidia. Founded by former Google DeepMind researchers in the UK, the company develops an automated discovery engine designed to help businesses create and optimize complex algorithms.</p><p>The platform uses a sandboxed "society of agents" to parallelize the search, testing, and evolution of algorithms for specific corporate use cases. This latest capital injection builds upon earlier seed funding to accelerate the commercial deployment of its automated algorithm-design technology.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29057"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmfam.com.au%2Fwp-content%2Fuploads%2F2026%2F05%2Fmdb_chart2_atlas.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MongoDB reported third-quarter fiscal 2027 revenue of $781.7 million, a 24% year-over-year increase that exceeded analyst expectations of $762 million. The database provider also raised its full-year fiscal 2027 guidance and posted $61 million in net income, improving from a net loss during the same period last year.</p><p>Despite the earnings beat and increased guidance, the revenue growth rate slowed from 30% in the second quarter. The deceleration contributed to a more than 9% decline in MongoDB's stock price during after-hours trading.</p>
 <p>Dec 2 · <a href="https://www.barrons.com/articles/mongodb-earnings-stock-price-f0514c21">barrons.com</a> | <a href="https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-third-quarter-fiscal-2027-financial">investors.mongodb.com</a></p>
-<br clear="all" />
-
-<h2>Marvell Reports Q3 Revenue of $3.16 Billion and Issues Fourth-Quarter Outlook</h2>
-<a name="story-29051"><img src="https://wsrv.nl/?url=https%3A%2F%2F247wallst.com%2Fog%2Fcard%2F01m8ss1pn82m1rfr39r7bnsxjy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Marvell Technology Inc. reported third-quarter revenue of $3.16 billion, marking a 52% increase year-over-year that aligned with market estimates. The chipmaker also provided a sales forecast for the current quarter that surpassed the average analyst estimate while falling short of the highest expectations on Wall Street.</p><p>The financial results underscore the ongoing demand for data infrastructure solutions even as investors watch closely for signs of deceleration. Marvell's performance highlights the company's position within the semiconductor sector amid fluctuating market sentiment surrounding high-growth technology expectations.</p>
-<p>Dec 2 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations">bloomberg.com</a> | <a href="https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction">investor.marvell.com</a></p>
 <br clear="all" />
 
 ---

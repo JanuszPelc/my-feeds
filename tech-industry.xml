@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-03T19:21:00+00:00</updated>
+  <updated>2026-12-03T19:34:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Ford Bringing BlueCruise Hands-Free Driving to Sub-$30,000 Fathom Electric Truck</title>
+    <link href="https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving" rel="alternate" />
+    <id>https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving::v241</id>
+    <published>2026-12-03T19:34:00+00:00</published>
+    <updated>2026-12-03T19:34:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2Fchorus%2Fuploads%2Fchorus_asset%2Ffile%2F22443198%2FBlueCruise_Mustang_Mach_E_01.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving">theverge.com</a> | <a href="https://www.ford.com/electric/fathom/">ford.com</a></small></p><hr/><p>Ford plans to equip its upcoming sub-$30,000 Fathom electric truck with the hardware required for its BlueCruise hands-free highway driving system. Developed by Ford subsidiary Latitude AI, the system aims to democratize partial autonomy by avoiding luxury price tags and expensive hardware stacks like lidar or high-end Nvidia chips.</p><p>At launch, the Fathom will support on-ramp-to-off-ramp driving on pre-mapped highways using a camera-and-radar setup, with plans to evolve toward point-to-point navigation through software updates and additional sensors. Ford is leveraging over 1 billion miles of accumulated BlueCruise data and in-house data centers to train its driving models without relying on costly third-party cloud infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2Fchorus%2Fuploads%2Fchorus_asset%2Ffile%2F22443198%2FBlueCruise_Mustang_Mach_E_01.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 00:50 UTC | #29224</small>]]></content>
+  </entry>
   <entry>
     <title>Bayer's 'Feed a Bee' Campaign Used to Counter Pesticide Regulations, Documents Show</title>
     <link href="https://www.grilled.media/feed-a-bee/" rel="alternate" />

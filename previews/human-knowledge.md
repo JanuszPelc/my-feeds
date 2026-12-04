@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Prehistoric Seafarers Transported Live Wallabies to Indonesian Island 42,000 Years Ago</h2>
+<a name="story-29274"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F775529%2Foriginal%2Ffile-20261202-62-lyizsc.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Archaeological excavations at the Elivavan rockshelter on Fordata Island in eastern Indonesia have revealed abundant remains of agile wallabies and pademelons dating back approximately 42,000 years. Because these marsupials could not have reached the remote island naturally across open sea, researchers conclude that prehistoric humans deliberately transported live breeding pairs over water.</p><p>This discovery pushes back the earliest known evidence of humans moving animals across water by roughly 20,000 years. The findings suggest that early settlers solved resource shortages on small islands by bringing sustainable protein sources with them, highlighting advanced planning and maritime capabilities during the migration through Wallacea.</p>
+<p>Dec 3 · <a href="https://theconversation.com/prehistoric-seafarers-carried-live-wallabies-to-a-remote-indonesian-island-42-000-years-ago-294466">theconversation.com</a> | <a href="https://doi.org/10.1126/science.aeh5214">doi.org</a></p>
+<br clear="all" />
+
 <h2>Squishy Toys Pose Burn Risks Due to Social Media Heating Trend</h2>
 <a name="story-29266"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F775247%2Foriginal%2Ffile-20261201-76-3qpees.jpg%3Fixlib%3Drb-4.1.1%26rect%3D0%252C110%252C2121%252C1193%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Popular sensory toys known as squishies are causing severe burn injuries in children due to a viral social media trend encouraging users to microwave them. Because these sealed items feature malleable outer shells and viscous internal fillings like maltose or polyvinyl alcohol, heating them increases internal pressure and causes them to rupture, splashing hot, slow-flowing fluid onto the skin.</p><p>Pediatric burns centres have reported treating numerous children for hand and facial injuries resulting from exploding toys, mirroring similar surges documented internationally. Healthcare professionals recommend supervising children around these items, keeping them away from heat sources such as microwaves, hot cars, and direct sunlight, and immediately discarding any products that show signs of leaking or damage.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>Tim Hutton Proposes Rule 110 Mechanical Computer Design</h2>
 <p>Tim Hutton has published a design proposal for a mechanical computer that executes Rule 110, a Turing-complete elementary cellular automaton. The concept uses sliding pegs for a data tape, mechanical sensors, and a network of rod-and-gear logic components adapted from Anthony Zhang’s prior rod logic research.</p><p>The proposed architecture utilizes a carriage that moves back and forth across dual tapes, employing actuators and updaters to compute and record successive generations of the cellular automaton. While currently in the digital design and animation stage without physical support structures or a proven knitting output mechanism, the project aims to eventually integrate with a mechanical knitting machine to physicalize the generated patterns.</p>
 <p>Dec 1 · <a href="https://timhutton.github.io/2026/11/30/mechanical-computer.html">timhutton.github.io</a> | <a href="https://lobste.rs/s/uxlier/design_for_mechanical_computer">lobsters</a></p>
-<br clear="all" />
-
-<h2>TypeSig Announces Advent of Proof 2026 Competition</h2>
-<a name="story-29043"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F963136028%2Foriginal%2F3d969fa37b%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TypeSig has announced the return of its Advent of Proof competition for 2026, running daily from December 12 to December 23. Participants are challenged to formalize and prove a daily theorem using either the Lean or Agda proof assistants.</p><p>The competition features a leaderboard based on solution speed and hint usage, with prizes awarded to top-scoring University of Edinburgh students. Competitors require a Discord account for authentication and leaderboard tracking, while past problems from the 2023 edition remain available online for practice.</p>
-<p>Dec 1 · <a href="https://typesig.pl/2026/11/21/advent-of-proof-2026.html">typesig.pl</a> | <a href="https://lobste.rs/s/k2tzvi/advent_proof_2026_edition">lobsters</a></p>
 <br clear="all" />
 
 ---
