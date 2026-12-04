@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-04T02:54:00+00:00</updated>
+  <updated>2026-12-04T04:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>WireGuard Project Explores Post-Quantum Protocol Updates and Version 2</title>
+    <link href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html" rel="alternate" />
+    <id>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html::v241</id>
+    <published>2026-12-04T04:58:00+00:00</published>
+    <updated>2026-12-04T04:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcloudrps.com%2Fimages%2Fblog%2Fwireguard-cloud-native-vpn-explained%2Fnoise-protocol-handshake.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">lists.zx2c4.com</a> | <a href="https://news.ycombinator.com/item?id=50736464">hacker news</a></small></p><hr/><p>The WireGuard project is investigating protocol updates and planning a version 2 in response to recent mathematical and AI-driven advancements impacting cryptographic security. Project lead Jason Donenfeld outlined the developments in a mailing list post, noting that while the current protocol relies on elliptic curve cryptography, future iterations will need to adapt to new post-quantum primitives.</p><p>In the interim, Donenfeld recommends utilizing WireGuard's 256-bit pre-shared key option or running post-quantum key exchanges within an established tunnel to maintain security against emerging threats. Although transitioning away from the ergonomic advantages of elliptic curve cryptography presents challenges, the project intends to leverage WireGuard's versioned crypto design to roll out new primitives as they evolve.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcloudrps.com%2Fimages%2Fblog%2Fwireguard-cloud-native-vpn-explained%2Fnoise-protocol-handshake.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 06:07 UTC | #29176 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia CEO Jensen Huang Testifies Before Senate Banking Committee on Export Controls</title>
     <link href="https://www.bloomberg.com/news/live-blog/2026-12-03/nvidia-ceo-jensen-huang-testifies-before-senate-live-updates?taid=6b1182cb2edcab00010d2ba2" rel="alternate" />
