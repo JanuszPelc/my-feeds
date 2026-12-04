@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-04T14:00:00+00:00</updated>
+  <updated>2026-12-04T17:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>STMicroelectronics Agrees to Acquire Photonics Specialist PICadvanced</title>
+    <link href="https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f" rel="alternate" />
+    <id>https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f::v241</id>
+    <published>2026-12-04T17:04:00+00:00</published>
+    <updated>2026-12-04T17:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.jeppix.eu%2Fwp-content%2Fuploads%2F2024%2F01%2FPICadvanced.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f">wsj.com</a> | <a href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html">newsroom.st.com</a></small></p><hr/><p>STMicroelectronics has agreed to acquire PICadvanced, a Portugal-based photonics specialist, for an undisclosed sum to expand its silicon-photonics design and development capabilities. The transaction is expected to close by the end of the year, subject to customary closing conditions.</p><p>The acquisition will incorporate PICadvanced's expertise in photonic and electronic integrated circuit design, as well as electro-optical validation, to help STMicroelectronics scale its chip production and meet rising data center demand.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jeppix.eu%2Fwp-content%2Fuploads%2F2024%2F01%2FPICadvanced.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 23:02 UTC | #29326</small>]]></content>
+  </entry>
   <entry>
     <title>Kioxia Plans $14 Billion Share Buyback Alongside US Listing</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-04/japan-s-kioxia-to-buy-back-up-to-2-2-trillion-of-shares" rel="alternate" />

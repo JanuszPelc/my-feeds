@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>STMicroelectronics Agrees to Acquire Photonics Specialist PICadvanced</h2>
+<a name="story-29326"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jeppix.eu%2Fwp-content%2Fuploads%2F2024%2F01%2FPICadvanced.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>STMicroelectronics has agreed to acquire PICadvanced, a Portugal-based photonics specialist, for an undisclosed sum to expand its silicon-photonics design and development capabilities. The transaction is expected to close by the end of the year, subject to customary closing conditions.</p><p>The acquisition will incorporate PICadvanced's expertise in photonic and electronic integrated circuit design, as well as electro-optical validation, to help STMicroelectronics scale its chip production and meet rising data center demand.</p>
+<p>Dec 4 · <a href="https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f">wsj.com</a> | <a href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html">newsroom.st.com</a></p>
+<br clear="all" />
+
 <h2>Kioxia Plans $14 Billion Share Buyback Alongside US Listing</h2>
 <a name="story-29318"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fstraitstimes%2Fb2e57468cc1b8afb1e88c11c76313ad2578154772fd8600636dee61cb280972d&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Japanese memory chipmaker Kioxia Holdings Corp. announced plans to buy back up to ¥2.2 trillion ($13.7 billion) of its shares to offset potential dilution from a planned American depositary shares listing in the United States.</p><p>The company intends to repurchase up to 400 million shares between December 21 and March 31, according to a regulatory filing. Alongside the buyback facility, Kioxia submitted a draft registration statement for the US offering, though the final size of the listing remains to be determined.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29236"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstartupsunion.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fnscale.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nscale Plc has delayed its initial public offering to 2027, with a launch likely targeted for March, amid wavering investor confidence in the broader artificial intelligence infrastructure buildout. The postponement increases financial pressure on the British neocloud provider as it attempts to secure the capital necessary to fund its expansion.</p><p>The company requires tens of billions of dollars to construct large-scale data center facilities to support major compute agreements, including a high-profile deal with Anthropic. Delays in locking down binding financing and changing market conditions have complicated its public listing plans.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>GPU Rental Prices Maintain Stability Amid Nvidia Scandals and New Export Curbs</h2>
-<a name="story-29273"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2025%2F12%2FGemini_Generated_Image_yl4xh2yl4xh2yl4x-1-728x397.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Despite recent scandals surrounding Nvidia and new export restrictions on advanced chips destined for China, market indicators show that GPU rental prices and compute demand remain steady. Data from index providers such as SemiAnalysis, SiliconData, and Ornn indicate that spot prices for hardware like Nvidia's B200 chips have remained resilient, showing no widespread collapse in compute demand.</p><p>While some short-term adjustments followed remote access bans and restrictions, neocloud pricing and overall corporate backstops continue to support high utilization rates. However, industry analysts note potential long-term risks, including a widening gap between falling token prices and rising rental costs, alongside concerns over future data center installation bottlenecks.</p>
-<p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
