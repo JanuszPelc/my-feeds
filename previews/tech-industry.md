@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Foundation CEO Sankaet Pathak Fires Co-Founder Mike LeBlanc Amid Loan Dispute and Lawsuit</h2>
+<a name="story-29282"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.therobotreport.com%2Fwp-content%2Fuploads%2F2025%2F12%2FMikeLeBlancHeadshot.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Foundation Future Industries CEO Sankaet Pathak fired co-founder Mike LeBlanc following a dispute over a $4.6 million company loan Pathak used to purchase a California home. LeBlanc subsequently filed a wrongful termination lawsuit in Los Angeles Superior Court, accusing Pathak of making false representations to investors regarding the loan and firing him after he pressed for repayment to ease the startup's cash crunch.</p><p>The leadership shake-up coincides with ongoing financial instability at Foundation, including missed payroll cycles and a loss of employee health coverage. The humanoid robot startup, which has faced scrutiny over Pathak's background with the failed fintech company Synapse and its connections to the Trump family, is currently seeking emergency financing and a major investment from a South Korean conglomerate.</p>
+<p>Dec 4 · <a href="https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>Twitch Names Stephen Gillett as New Chief Executive Officer</h2>
 <a name="story-29280"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.cgames.de%2Fimages%2Fgamestar%2F290%2Ftwitch-ceo-dan-clancy-teaserbild_6223210.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon.com Inc.'s Twitch has appointed Stephen Gillett as its new chief executive officer, effective January 4. Gillett is a technology industry veteran who previously worked at Verily and Google, where he oversaw health-tech and cybersecurity initiatives.</p><p>In his new role, Gillett succeeds outgoing leadership at the live-streaming platform. His background includes executive experience across prominent technology companies, bringing a focus on operational and technical strategy to Twitch's ongoing development.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29174"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhelios-i.mashable.com%2Fimagery%2Farticles%2F06SOWwcxxnzLHQVa2gmwb8U%2Fhero-image.fill.size_1248x702.v1758636529.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta Platforms is updating its Facebook Dating platform with new artificial intelligence capabilities, including quizzes and long-term memory designed to help its AI assistant generate better matches. The update also introduces a direct Instagram photo and profile import feature to streamline profile creation for users.</p><p>The changes aim to enhance user experience and engagement on the matchmaking service by leveraging advanced conversational and recommendation tools. These additions reflect Meta's ongoing integration of generative artificial intelligence across its core social media ecosystems.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-02/facebook-dating-updated-with-new-ai-features-improved-instagram-integration">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>DayOne Cuts Ties With Megaspeed Unit Following US Chip Curbs</h2>
-<a name="story-29170"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIN9lMsWIAACmC2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Data center operator DayOne Data Centers Ltd. is terminating its contracts with a Malaysian unit of Megaspeed International Pte following the addition of Megaspeed and its subsidiaries to the US Entity List.</p><p>The decision makes DayOne the latest computing landlord to distance itself from the Singaporean cloud company amid heightened US scrutiny and export controls over advanced AI chip distribution in Southeast Asia. DayOne reportedly informed its lenders of the contract termination to comply with the updated trade restrictions.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
