@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-03T22:59:00+00:00</updated>
+  <updated>2026-12-04T00:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Terminal Emulators Fail to Support Complex Scripts for Indic and RTL Languages</title>
+    <link href="https://ankursethi.com/blog/terminal-emulators-complex-scripts/" rel="alternate" />
+    <id>https://ankursethi.com/blog/terminal-emulators-complex-scripts/::v241</id>
+    <published>2026-12-04T00:04:00+00:00</published>
+    <updated>2026-12-04T00:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.ankursethi.com%2Foriginal_images%2Frekhta-bood-o-bash.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ankursethi.com/blog/terminal-emulators-complex-scripts/">ankursethi.com</a> | <a href="https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal">lobsters</a></small></p><hr/><p>Modern terminal emulators largely fail to support complex text layout and complex scripts, preventing users from typing or viewing languages like Hindustani, Bengali, Thai, and Arabic without breaking sessions. While graphical user interface applications handle these writing systems seamlessly, the command line remains constrained by legacy grid-based rendering architectures and dependencies on character width functions like wcwidth.</p><p>Although proposals like mode 2027 aim to introduce opt-in grapheme clustering support in select terminals and shells, widespread adoption is limited. Consequently, developers who work with non-Latin scripts face significant barriers in the terminal environment, forcing many to rely on graphical alternatives or extensible text environments like Emacs to maintain their native languages in text-driven workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.ankursethi.com%2Foriginal_images%2Frekhta-bood-o-bash.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 05:23 UTC | #29309</small>]]></content>
+  </entry>
   <entry>
     <title>Exploring Leaked Windows XP Source Code and Abandoned Features</title>
     <link href="https://lr0.org/blog/p/winxp/" rel="alternate" />
