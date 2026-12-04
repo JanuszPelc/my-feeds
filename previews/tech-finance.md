@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Elon Musk Donated Record $486 Million to Super PACs in 2026 Midterms</h2>
+<a name="story-29313"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc4.legalinsurrection.com%2Fwp-content%2Fuploads%2F2025%2F01%2FElon-Musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Elon Musk donated a record $486 million to super PACs and political committees supporting Republican candidates during the 2026 midterm elections. According to Federal Election Commission filings, this spending makes him the cycle's largest individual contributor, surpassing his 2024 campaign donations by nearly $200 million.</p><p>The total includes an additional $41 million spent in the final days before the election, directed toward groups such as America PAC and the Senate Leadership Fund. Final fundraising figures may continue to increase as committees submit their late-cycle financial reports.</p>
+<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/musk-gave-record-486-million-to-super-pacs-in-midterm-elections">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Coinbase CEO Brian Armstrong Calls Code Red Over Post-Quantum Cryptography</h2>
 <a name="story-29305"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b11d26a8af5445f55e0e93b%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Coinbase CEO Brian Armstrong issued a code red memo urging employees to make the transition to post-quantum cryptography a top priority. The internal directive followed an advisory from the National Security Agency urging operators of national security systems to accelerate their migration to quantum-resistant security measures.</p><p>Armstrong noted that there is no immediate threat to cryptocurrency and stated that Coinbase has been preparing for these system upgrades for years. The move coincides with broad backing from major technology companies, including Amazon, Apple, Google, and Microsoft, supporting the U.S. government's push toward post-quantum digital defenses.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29151"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mirrorreview.com%2Fwp-content%2Fuploads%2F2025%2F12%2FSalesforce-Q3-Earnings-2025-Agentforce-Data-360-Become-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Salesforce reported a 13% year-over-year increase in third-quarter revenue to $11.6 billion, outperforming analyst estimates of $11.5 billion. However, the company issued a fourth-quarter revenue forecast ranging from $12.14 billion to $12.29 billion, falling short of the consensus expectation of $12.3 billion.</p><p>The softer-than-expected guidance triggered a drop of more than 10% in Salesforce shares during after-hours trading. The conservative outlook intensified investor concerns regarding the pace of software demand and sales growth amidst broader market anxieties.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise">bloomberg.com</a> | <a href="https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/">salesforce.com</a></p>
-<br clear="all" />
-
-<h2>Jeff Dean&#x27;s AI Startup Discovery Loop Raises Seed Funding Led by Radical Ventures</h2>
-<a name="story-29122"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techraisal.com%2Fimg%2Fblog%2Fjeff-dean-and-three-leading-google-ai-researchers-leave-to-launch-discovery-loop-1786018930.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Discovery Loop, an artificial intelligence startup founded by former Google chief scientist Jeff Dean and top researchers, has secured a seed funding round led by Radical Ventures. The company operates as a public benefit corporation focused on using AI to accelerate scientific progress and automate experimental loops.</p><p>The venture aims to tackle complex research and development challenges by streamlining the scientific method through advanced computational models. Backed by prominent investors who view it as a major player in scientific AI, the startup has expanded its team as it begins developing its core technology.</p>
-<p>Dec 2 · <a href="https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?accessToken=zwAAAaI3Senjkc9YyyDnNZ9Lw9OjD-6ycaVyNQ.MEUCIG1UUiotx9tfPpU_3Y3u9y1EShzMkA9ffXbK1Sdjuf-6AiEA_-TuXPWpWmsR236zdibHNKQXhFbdFwZtzID-mukWd2M&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareId=cd374dc1-c39e-450d-bcd0-524fdb8c032c&shareType=enterprise&syn-25a6b1a6=1">ft.com</a> | <a href="https://radical.vc/articles/our-investment-in-discovery-loop/">radical.vc</a></p>
 <br clear="all" />
 
 ---
