@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-04T13:58:00+00:00</updated>
+  <updated>2026-12-04T20:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Superlogical Makes Rex Terminal and Multiplexer Available to Everyone</title>
+    <link href="https://www.superlogical.com/updates/rex-available-to-everyone" rel="alternate" />
+    <id>https://www.superlogical.com/updates/rex-available-to-everyone::v241</id>
+    <published>2026-12-04T20:27:00+00:00</published>
+    <updated>2026-12-04T20:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.superlogical.com%2Fupdates%2Frex-available-to-everyone%2FMacBook%402x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.superlogical.com/updates/rex-available-to-everyone">superlogical.com</a> | <a href="https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50749139">hacker news</a></small></p><hr/><p>Superlogical has removed the waitlist for Rex, making its terminal and multiplexer application available to everyone without requiring an invite or account. Following a two-month public beta that involved nearly 140,000 testers, the software is now stable and ready for general use.</p><p>Rex includes native clients for macOS and iOS, alongside server support for Linux, Windows, and FreeBSD. The software is distributed free of charge with no telemetry or tracking, and upcoming releases will introduce native clients for Windows and Linux.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.superlogical.com%2Fupdates%2Frex-available-to-everyone%2FMacBook%402x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 03:07 UTC | #29300 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Major Technology Firms Issue Joint Call for Post-Quantum Cryptography as Crypto Markets Decline</title>
     <link href="https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/" rel="alternate" />
