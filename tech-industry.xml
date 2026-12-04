@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-04T02:26:00+00:00</updated>
+  <updated>2026-12-04T03:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>OpenAI Ends November With $50 Billion in Annualized Revenue</title>
+    <link href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv" rel="alternate" />
+    <id>https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv::v241</id>
+    <published>2026-12-04T03:26:00+00:00</published>
+    <updated>2026-12-04T03:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yccbm1/openai_trails_internal_targets_in_yearend_push_to/">r/technology</a></small></p><hr/><p>OpenAI concluded November with $50 billion in annualized revenue, matching the figure from two months prior and falling approximately 20% short of the company's internal projections for the quarter. The numbers reflect a period where revenue growth remained flat relative to previous expectations.</p><p>The figures highlight shifting financial milestones for leading artificial intelligence firms as they scale operations and pursue projected targets. The reported metrics offer insight into OpenAI's current financial trajectory amid broader industry developments.</p><hr/><small>4 Dec 2026, 13:34 UTC | #29304</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic to Join Nasdaq 100 Index at Annual Review</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review" rel="alternate" />

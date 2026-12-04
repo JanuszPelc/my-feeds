@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Ends November With $50 Billion in Annualized Revenue</h2>
+<p>OpenAI concluded November with $50 billion in annualized revenue, matching the figure from two months prior and falling approximately 20% short of the company's internal projections for the quarter. The numbers reflect a period where revenue growth remained flat relative to previous expectations.</p><p>The figures highlight shifting financial milestones for leading artificial intelligence firms as they scale operations and pursue projected targets. The reported metrics offer insight into OpenAI's current financial trajectory amid broader industry developments.</p>
+<p>Dec 4 · <a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yccbm1/openai_trails_internal_targets_in_yearend_push_to/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Anthropic to Join Nasdaq 100 Index at Annual Review</h2>
 <a name="story-29296"><img src="https://wsrv.nl/?url=https%3A%2F%2Fprimefinancelab.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fcopertina-10330-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic PBC is set to join the Nasdaq 100 Index ahead of the market open on December 21 as part of Nasdaq's annual index reconstitution. The inclusion is expected to trigger substantial passive buying of the company's shares.</p><p>The addition is made possible by new rules introduced by Nasdaq in May that allow for expedited entry of newly listed companies into benchmark indexes. These provisions streamline the index inclusion process for prominent recent public offerings.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29202"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2155382583%2Fphoto%2Fkey-speakers-at-computex-taipei.jpg%3Fs%3D594x594%26w%3Dgi%26k%3D20%26c%3DA16HTxdfxOf-mJ7-u4Q3B1uN4TGsjQ0ihPcEBMXQRTk%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Arm Chief Executive Rene Haas secured a new compensation package worth hundreds of millions of dollars based on the company's current share price. According to sources, Haas negotiated the deal over a weekend after leveraging interest from Nvidia.</p><p>The agreement places Haas among the highest-paid corporate leaders in the United States. The compensation follows previous discussions regarding executive pay structures and valuation milestones at the chip design firm.</p>
 <p>Dec 3 · <a href="https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e">ft.com</a></p>
-<br clear="all" />
-
-<h2>EU Commission Warns Meta to Overhaul AI Scam Ad Safeguards</h2>
-<a name="story-29199"><img src="https://wsrv.nl/?url=https%3A%2F%2Fefri.io%2Fwp-content%2Fuploads%2F2025%2F11%2FJustice-for-victims-of-cybercrime-reuters.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The European Commission has issued a preliminary ruling warning Meta that it is failing to adequately address deceptive AI-generated scam advertisements on Facebook and Instagram. The commission found that Meta's safeguards are insufficient to prevent financial scams, potentially placing the company in breach of the Digital Services Act (DSA).</p><p>The probe highlights deficiencies in Meta's risk assessment, fake-account detection, and user reporting mechanisms. If Meta fails to rectify these issues, it faces potential fines of up to 6% of its global annual revenue. The investigation followed complaints from consumer groups regarding financial fraud on social media platforms.</p>
-<p>Dec 3 · <a href="https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html?unlocked_article_code=1.VFE.3V4W.HiQCABFz6HpW&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
