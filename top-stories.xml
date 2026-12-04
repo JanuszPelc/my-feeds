@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-04T20:27:00+00:00</updated>
+  <updated>2026-12-04T21:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Bayer's 'Feed a Bee' Campaign Used to Counter Pesticide Regulations, Documents Show</title>
+    <link href="https://www.grilled.media/feed-a-bee/" rel="alternate" />
+    <id>https://www.grilled.media/feed-a-bee/::v241</id>
+    <published>2026-12-04T21:07:00+00:00</published>
+    <updated>2026-12-04T21:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.croplife.com%2Fwp-content%2Fuploads%2F2014%2F10%2FBayer-Bee-Care-Center.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.grilled.media/feed-a-bee/">grilled.media</a> | <a href="https://news.ycombinator.com/item?id=50746447">hacker news</a></small></p><hr/><p>Leaked public relations documents show that German pesticide manufacturer Bayer utilized its multi-million-dollar "Feed a Bee" campaign and related PR initiatives to stall government regulations on neonicotinoids in the United States. Developed alongside firms like Porter Novelli and BBDO between 2012 and 2019, the campaign aimed to protect the company's public support by shaping opinion, neutralizing critics, and framing safety concerns regarding pollinator declines as junk science.</p><p>The documents reveal that Bayer's strategy successfully surpassed its political objectives by helping lobbyist groups block anti-pesticide legislation across multiple states while generating widespread positive media coverage. Despite mounting scientific evidence linking neonicotinoids to severe pollinator losses and subsequent restrictions in states like New York and Vermont, Bayer continues to lobby against further regulation amid ongoing lawsuits regarding environmental and health damages.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.croplife.com%2Fwp-content%2Fuploads%2F2014%2F10%2FBayer-Bee-Care-Center.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 00:37 UTC | #29291 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Superlogical Makes Rex Terminal and Multiplexer Available to Everyone</title>
     <link href="https://www.superlogical.com/updates/rex-available-to-everyone" rel="alternate" />

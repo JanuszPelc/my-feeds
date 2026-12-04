@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-04T12:22:00+00:00</updated>
+  <updated>2026-12-04T16:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Audiofile Engineering Updates SoundEdit to v1.4 and Fidelia to v2.14 and v2.2</title>
+    <link href="https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70362" rel="alternate" />
+    <id>https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70362::v241</id>
+    <published>2026-12-04T16:01:00+00:00</published>
+    <updated>2026-12-04T16:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F0---lead---soundedit-1-4-and-fidelia-2-14.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70362">kvraudio.com</a> | <a href="https://audiofile.engineering/">audiofile.engineering</a></small></p><hr/><p>Audiofile Engineering has released version 1.4 of its macOS audio editor SoundEdit and version 2.14 of its music player Fidelia for macOS, along with version 2.2 for iOS and iPadOS. The SoundEdit update introduces a suite of spectral repair tools, including a Follow Tone Brush and Spectral Replace, alongside enhanced recording capabilities that support up to 64 channels and MIDI file listing. Fidelia's latest versions feature comprehensive Qobuz integration, allowing users to access favorites, playlists, and purchases directly within the app.</p><p>New features in SoundEdit include sampler-specific improvements like "Save Edit" for writing loop and root note data to WAV files and a "Fit to Device" tool for over 45 hardware samplers. Fidelia updates introduce automated Smart Playlists based on custom rules and a dedicated Services tab for Qobuz on mobile devices. The update also improves performance for large libraries and includes stable network port handling for various firewalls and VPNs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F0---lead---soundedit-1-4-and-fidelia-2-14.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 21:06 UTC | #29345</small>]]></content>
+  </entry>
   <entry>
     <title>Acustica Audio Releases Free VISTA Plugin and Hardware Analyzer</title>
     <link href="https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/" rel="alternate" />

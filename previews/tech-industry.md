@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Kioxia Plans $14 Billion Share Buyback Alongside US Listing</h2>
+<a name="story-29318"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fstraitstimes%2Fb2e57468cc1b8afb1e88c11c76313ad2578154772fd8600636dee61cb280972d&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Japanese memory chipmaker Kioxia Holdings Corp. announced plans to buy back up to ¥2.2 trillion ($13.7 billion) of its shares to offset potential dilution from a planned American depositary shares listing in the United States.</p><p>The company intends to repurchase up to 400 million shares between December 21 and March 31, according to a regulatory filing. Alongside the buyback facility, Kioxia submitted a draft registration statement for the US offering, though the final size of the listing remains to be determined.</p>
+<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/japan-s-kioxia-to-buy-back-up-to-2-2-trillion-of-shares">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>TeraWulf Seeks Debt Financing Led by Morgan Stanley for Kentucky Data Center Leased to Anthropic</h2>
 <a name="story-29312"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2Ffe762a_a3e3fb528adb4ab485d27bfa5c6b9a4d~mv2.jpg%2Fv1%2Ffill%2Fw_980%2Ch_552%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2Ffe762a_a3e3fb528adb4ab485d27bfa5c6b9a4d~mv2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TeraWulf is seeking approximately $5 billion in debt financing led by Morgan Stanley, alongside a $1 billion equity commitment, to fund the construction of a 401-megawatt data center in Kentucky. The facility is tied to a 20-year lease agreement with artificial intelligence company Anthropic.</p><p>The project supports Anthropic's expanding infrastructure requirements and follows TeraWulf's long-term strategy to develop power-intensive data center campuses. The financing package covers the substantial capital expenditure required to bring the Hawesville, Kentucky facility online to meet growing AI computing demands.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29273"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2025%2F12%2FGemini_Generated_Image_yl4xh2yl4xh2yl4x-1-728x397.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Despite recent scandals surrounding Nvidia and new export restrictions on advanced chips destined for China, market indicators show that GPU rental prices and compute demand remain steady. Data from index providers such as SemiAnalysis, SiliconData, and Ornn indicate that spot prices for hardware like Nvidia's B200 chips have remained resilient, showing no widespread collapse in compute demand.</p><p>While some short-term adjustments followed remote access bans and restrictions, neocloud pricing and overall corporate backstops continue to support high utilization rates. However, industry analysts note potential long-term risks, including a widening gap between falling token prices and rising rental costs, alongside concerns over future data center installation bottlenecks.</p>
 <p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Ford Bringing BlueCruise Hands-Free Driving to Sub-$30,000 Fathom Electric Truck</h2>
-<a name="story-29224"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2Fchorus%2Fuploads%2Fchorus_asset%2Ffile%2F22443198%2FBlueCruise_Mustang_Mach_E_01.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ford plans to equip its upcoming sub-$30,000 Fathom electric truck with the hardware required for its BlueCruise hands-free highway driving system. Developed by Ford subsidiary Latitude AI, the system aims to democratize partial autonomy by avoiding luxury price tags and expensive hardware stacks like lidar or high-end Nvidia chips.</p><p>At launch, the Fathom will support on-ramp-to-off-ramp driving on pre-mapped highways using a camera-and-radar setup, with plans to evolve toward point-to-point navigation through software updates and additional sensors. Ford is leveraging over 1 billion miles of accumulated BlueCruise data and in-house data centers to train its driving models without relying on costly third-party cloud infrastructure.</p>
-<p>Dec 3 · <a href="https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving">theverge.com</a> | <a href="https://www.ford.com/electric/fathom/">ford.com</a></p>
 <br clear="all" />
 
 ---
