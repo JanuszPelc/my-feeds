@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Superlogical Makes Rex Terminal and Multiplexer Available to Everyone</title>
+    <link href="https://www.superlogical.com/updates/rex-available-to-everyone" rel="alternate" />
+    <id>https://www.superlogical.com/updates/rex-available-to-everyone::v241</id>
+    <published>2026-12-03T20:46:00+00:00</published>
+    <updated>2026-12-03T20:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.superlogical.com%2Fupdates%2Frex-available-to-everyone%2FMacBook%402x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.superlogical.com/updates/rex-available-to-everyone">superlogical.com</a> | <a href="https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50749139">hacker news</a></small></p><hr/><p>Superlogical has removed the waitlist for Rex, making its terminal and multiplexer application available to everyone without requiring an invite or account. Following a two-month public beta that involved nearly 140,000 testers, the software is now stable and ready for general use.</p><p>Rex includes native clients for macOS and iOS, alongside server support for Linux, Windows, and FreeBSD. The software is distributed free of charge with no telemetry or tracking, and upcoming releases will introduce native clients for Windows and Linux.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.superlogical.com%2Fupdates%2Frex-available-to-everyone%2FMacBook%402x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 03:07 UTC | #29300</small>]]></content>
+  </entry>
+  <entry>
     <title>Kitson P. Kelly Reflects on Deno's Demise and Team's Move to Cloudflare</title>
     <link href="https://kitsonkelly.com/posts/demise-of-deno" rel="alternate" />
     <id>https://kitsonkelly.com/posts/demise-of-deno::v241</id>
@@ -371,31 +380,5 @@
     <updated>2026-11-29T04:30:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.slidesharecdn.com%2Fss_thumbnails%2Fg01153739-140429012245-phpapp02-thumbnail.jpg%3Fwidth%3D640%26height%3D640%26fit%3Dbounds&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://lawrencecpaulson.github.io/2026/08/21/Lamport.html">lawrencecpaulson.github.io</a> | <a href="https://www.microsoft.com/en-us/research/publication/specification-language-typed/">microsoft.com</a> | <a href="https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport">lobsters</a></small></p><hr/><p>Lawrence Paulson shares the background behind writing the paper "Should Your Specification Language Be Typed?" alongside Leslie Lamport. Initially asked to referee Lamport's anti-types note for ACM TOPLAS, Paulson recommended rejection due to its technical flaws, prompting the journal editor to pair them as co-authors to revise the work.</p><p>Reflecting on the collaboration, Paulson notes the challenges of working with Lamport and navigating a second round of peer review under a new editor. Looking back decades later, he argues that Lamport's anti-types thesis has not aged well, given that type systems have proven their worth across industrial-scale verification projects while set-theoretic formalisms continue to struggle with notation overloading and user errors.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.slidesharecdn.com%2Fss_thumbnails%2Fg01153739-140429012245-phpapp02-thumbnail.jpg%3Fwidth%3D640%26height%3D640%26fit%3Dbounds&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 13:08 UTC | #28811</small>]]></content>
-  </entry>
-  <entry>
-    <title>Simon Willison Explores Advantages of Code-Driven AI Illustrations Over Bitmap Models</title>
-    <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" rel="alternate" />
-    <id>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/::v241</id>
-    <published>2026-11-29T03:04:00+00:00</published>
-    <updated>2026-11-29T03:04:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.simonwillison.net%2Fstatic%2F2026%2Fkakapo-poster-neon.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">simonwillison.net</a></small></p><hr/><p>Simon Willison argues that recent frontier large language models capable of generating visual assets through code—such as SVG, HTML, and scripting languages—offer greater utility than dedicated bitmap image models. Because these illustrations are defined programmatically, users can directly edit text, modify layouts, and refine components without the distortions typical of text-to-image generators.</p><p>Illustrating the trend using an SVG conservation poster generated via Gemini 4 Neon, Willison highlights how code-driven graphics overcome traditional flat-bitmap limitations and typographic inconsistencies. He notes that text-based LLMs have evolved to handle complex design tasks natively, diminishing the need for specialized image-generation tools in enterprise and development workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.simonwillison.net%2Fstatic%2F2026%2Fkakapo-poster-neon.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 12:46 UTC | #28793</small>]]></content>
-  </entry>
-  <entry>
-    <title>Verified Garbage Experimental Formally Verified Cryptography Library Announced</title>
-    <link href="https://verified-garbage.dev/posts/announcing-verified-garbage/" rel="alternate" />
-    <id>https://verified-garbage.dev/posts/announcing-verified-garbage/::v241</id>
-    <published>2026-11-29T03:03:00+00:00</published>
-    <updated>2026-11-29T03:03:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fverified-garbage.dev%2Fassets%2Fannouncing-verified-garbage%2Fml-kem-ryzen-9950x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://verified-garbage.dev/posts/announcing-verified-garbage/">verified-garbage.dev</a> | <a href="https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally">lobsters</a></small></p><hr/><p>Verified Garbage is a new experimental cryptography library that implements algorithms in assembly and formally verifies them in Lean for correctness, well-definedness, and constant-time behavior. The library provides coverage for every cryptographic algorithm used by pyca/cryptography across major instruction sets including x86-64, ARM, PowerPC, and RISC-V.</p><p>Development of the library utilizes large language models to assist with assembly optimization and proof generation across multiple architectures, with core specifications acting as a human-reviewed trusted computing base. Benchmark evaluations against OpenSSL and AWS-LC show competitive performance, and the library is available as Rust crates alongside a provider for integration with rustls.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fverified-garbage.dev%2Fassets%2Fannouncing-verified-garbage%2Fml-kem-ryzen-9950x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 12:35 UTC | #28810</small>]]></content>
-  </entry>
-  <entry>
-    <title>BugStage Git Web Server and Discussion Board Introduced for Single Maintainers</title>
-    <link href="https://bugstage.dev" rel="alternate" />
-    <id>https://bugstage.dev::v241</id>
-    <published>2026-11-29T03:01:00+00:00</published>
-    <updated>2026-11-29T03:01:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://bugstage.dev">bugstage.dev</a> | <a href="https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions">lobsters</a></small></p><hr/><p>BugStage is a Git web server and discussion platform built on PocketBase, tailored for single maintainers managing open-source projects. Eschewing traditional pull requests, the platform utilizes a discussion-first model where users contribute bug fixes and improvements through direct inline code or uploaded git patch files.</p><p>The system currently lacks out-of-the-box CI/CD support and Git hooks, though custom workflows can be implemented using PocketBase server-side hooks. Because it relies on the pure-Go go-git library and restricts full management access to a single maintainer role, the software is optimized for individual project owners rather than large repositories or multi-user teams.</p><hr/><small>29 Nov 2026, 10:15 UTC | #28808</small>]]></content>
   </entry>
 </feed>

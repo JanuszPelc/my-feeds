@@ -3,9 +3,27 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-03T20:41:00+00:00</updated>
+  <updated>2026-12-03T20:45:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Sebastian Raschka Analyzes Open-Weight Model Lag Behind Proprietary Frontier</title>
+    <link href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html" rel="alternate" />
+    <id>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html::v241</id>
+    <published>2026-12-03T20:45:00+00:00</published>
+    <updated>2026-12-03T20:45:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsebastianraschka.com%2Fimages%2Fblog%2F2026%2Fhow-far-behind-are-open-weight-models%2Fopen-weight-model-lag.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">sebastianraschka.com</a> | <a href="https://news.ycombinator.com/item?id=50748168">hacker news</a></small></p><hr/><p>Sebastian Raschka analyzes the performance lag between open-weight language models and the proprietary frontier from May 2024 to December 2026 using the Artificial Analysis Progress Index. The analysis tracks the time gap between a public open-weight release and the date when a proprietary model first matched or exceeded its benchmark score.</p><p>Flagship open-weight models typically launch two to six months behind state-of-the-art proprietary systems, with recent leaders like Kimi K3.1 Pro trailing by roughly three months and Amazon Ergo trailing by approximately six months. These findings demonstrate that top-tier open-weight releases continue to maintain a consistent multi-month delay relative to closed frontier models.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsebastianraschka.com%2Fimages%2Fblog%2F2026%2Fhow-far-behind-are-open-weight-models%2Fopen-weight-model-lag.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 03:06 UTC | #29299</small>]]></content>
+  </entry>
+  <entry>
+    <title>DeepSeek Sets Limits on Open-Source Models Citing Safety Concerns</title>
+    <link href="https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/" rel="alternate" />
+    <id>https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/::v241</id>
+    <published>2026-12-03T20:44:00+00:00</published>
+    <updated>2026-12-03T20:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fruslanmv.com%2Fassets%2Fimages%2Fposts%2F2025-01-23-DeepSeek-R1-RL-Driven-Language-Models%2F3b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/">reuters.com</a></small></p><hr/><p>Chinese artificial intelligence startup DeepSeek announced it may withhold its most advanced models from public download, establishing new boundaries for open-source releases. The company cited significant safety concerns, including potential risks related to cyberattacks, chemical or biological threats, and algorithmic manipulation.</p><p>The policy shift marks a notable change for the company, which previously championed open-weight models that disrupted the global AI market. Observers note the decision comes amid growing international scrutiny regarding the security vulnerabilities and safety guardrails of frontier artificial intelligence systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fruslanmv.com%2Fassets%2Fimages%2Fposts%2F2025-01-23-DeepSeek-R1-RL-Driven-Language-Models%2F3b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 03:06 UTC | #29251</small>]]></content>
+  </entry>
   <entry>
     <title>OpenEuroLLM Releases Prelude 9B Open Base Model</title>
     <link href="https://openeurollm.eu/blog/prelude-announcement" rel="alternate" />

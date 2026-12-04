@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Superlogical Makes Rex Terminal and Multiplexer Available to Everyone</h2>
+<a name="story-29300"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.superlogical.com%2Fupdates%2Frex-available-to-everyone%2FMacBook%402x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Superlogical has removed the waitlist for Rex, making its terminal and multiplexer application available to everyone without requiring an invite or account. Following a two-month public beta that involved nearly 140,000 testers, the software is now stable and ready for general use.</p><p>Rex includes native clients for macOS and iOS, alongside server support for Linux, Windows, and FreeBSD. The software is distributed free of charge with no telemetry or tracking, and upcoming releases will introduce native clients for Windows and Linux.</p>
+<p>Dec 3 · <a href="https://www.superlogical.com/updates/rex-available-to-everyone">superlogical.com</a> | <a href="https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50749139">hacker news</a></p>
+<br clear="all" />
+
 <h2>Kitson P. Kelly Reflects on Deno&#x27;s Demise and Team&#x27;s Move to Cloudflare</h2>
 <a name="story-29295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkitsonkelly.com%2Fposts%2Fdemise-of-deno%2Fhero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Former Deno core contributor Kitson P. Kelly reflects on the wind-down of the runtime project following the announcement that its creators are joining Cloudflare. He examines the internal and external pressures that strained the platform, including the compromises required to achieve Node.js compatibility and the shifting dynamics of the developer tooling ecosystem.</p><p>Tracing Deno's evolution from its early days under Ryan Dahl to its focus on edge computing and developer experience, Kelly argues that the platform ultimately struggled to remain viable in an era dominated by agentic coding tools. He concludes that transitioning to Cloudflare is a pragmatic step that gives the core team sustainable organizational support to continue solving difficult technical problems.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29147"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdocs.nano.org%2Fassets%2Fimages%2Fsocial%2Freleases%2Frelease-v26-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Continuwuity v26.11.0 has been released, introducing several new features and bug fixes for the community-driven Matrix chat server. Key additions include appservice support for typing indicators and read receipts, QR code login capabilities via MSC4388, and thread read receipt handling.</p><p>The update also enables Continuwuity servers to act as key notaries in the trusted_servers list, adds support for custom DNS servers, switches to the mimalloc memory allocator, and disables experimental features by default. Additionally, the release addresses multiple security advisories and improves database performance.</p>
 <p>Dec 2 · <a href="https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0">forgejo.ellis.link</a> | <a href="https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0">lobsters</a></p>
-<br clear="all" />
-
-<h2>Hare Programming Language 0.26.3 Released</h2>
-<a name="story-29095"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F68423216%2F97669562-5742bf80-1abf-11eb-8dd2-c5b3688f7135.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Drew DeVault has released Hare 0.26.3, introducing a variety of bug fixes, standard library enhancements, and new language features for the systems programming language. The release maintains compatibility with version 1.3 of QBE while setting the stage for future updates.</p><p>Key additions include concise if..let expressions, flexible module configuration through hare.ini files, compile-time @defined checks, and a new crypto::x509 module for certificate parsing and validation. The release also implements several breaking changes, such as splitting low-level runtime components into rt::, sys::, and arch:: namespaces, alongside a preview of an upcoming mutability overhaul.</p>
-<p>Dec 2 · <a href="https://harelang.org/blog/2026-12-01-hare-0.26.3-released/">harelang.org</a> | <a href="https://lobste.rs/s/ilslmt/hare_0_26_3_released">lobsters</a></p>
 <br clear="all" />
 
 ---
