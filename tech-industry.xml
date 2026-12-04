@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-03T20:00:00+00:00</updated>
+  <updated>2026-12-03T20:32:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nscale Pushes Planned IPO to 2027 Amid AI Financing Pressures</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances::v241</id>
+    <published>2026-12-03T20:32:00+00:00</published>
+    <updated>2026-12-03T20:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstartupsunion.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fnscale.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances">bloomberg.com</a></small></p><hr/><p>Nscale Plc has delayed its initial public offering to 2027, with a launch likely targeted for March, amid wavering investor confidence in the broader artificial intelligence infrastructure buildout. The postponement increases financial pressure on the British neocloud provider as it attempts to secure the capital necessary to fund its expansion.</p><p>The company requires tens of billions of dollars to construct large-scale data center facilities to support major compute agreements, including a high-profile deal with Anthropic. Delays in locking down binding financing and changing market conditions have complicated its public listing plans.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstartupsunion.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fnscale.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 01:52 UTC | #29236</small>]]></content>
+  </entry>
   <entry>
     <title>GPU Rental Prices Maintain Stability Amid Nvidia Scandals and New Export Curbs</title>
     <link href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/" rel="alternate" />
