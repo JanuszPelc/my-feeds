@@ -8,6 +8,24 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Acustica Audio Releases Free VISTA Plugin and Hardware Analyzer</h2>
+<a name="story-29323"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplacid.asia%2FACOUSTIC-MEASUREMENT-ANALYSIS-AND-DOCUMENTATION.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Acustica Audio has launched VISTA, a free standalone application for measuring and comparing the performance of audio plugins and hardware processors. The tool includes "Easy" and "Expert" modes, with the latter supporting two independent signal chains containing up to six processors each. It provides detailed data on frequency response, harmonics, aliasing, and compressor attack/release behavior, alongside a dedicated reverb analysis suite featuring impulse-response captures, energy-decay plots, and automated sweeps.</p><p>Compatible with Windows x64 and Apple Silicon Macs, VISTA supports VST3 plugins and hardware via audio interface connections. The software allows users to export results as PNG graphs or numerical JSON and CSV files. It serves as a free alternative to tools like OD Examer and Plugindoctor, providing a direct download path without requiring a user account or license key.</p>
+<p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/">bedroomproducersblog.com</a> | <a href="https://www.acustica-audio.com/shop/products/VISTA">acustica-audio.com</a></p>
+<br clear="all" />
+
+<h2>The Usual Suspects Releases Jade Free Roland JD-990 Emulation Plugin</h2>
+<a name="story-29324"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsynthanatomy.com%2Fwp-content%2Fuploads%2F2026%2F08%2FThe-Usual-Suspects-JADE-synth.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Usual Suspects has released Jade, a free plugin emulation of the Roland JD-990 synthesizer for macOS, Windows, and Linux. The software offers an accurate replica of the 1993 rackmount synth, which was widely used in 1990s electronic and pop music.</p><p>To function, Jade requires users to supply their own legally acquired original firmware and wave ROMs from the hardware unit. The emulation is designed to provide a modern, performance-friendly workflow featuring a graphical patch editor, serving as an alternative to taking vintage hardware on tour.</p>
+<p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/the-usual-suspects-jade-2/">bedroomproducersblog.com</a> | <a href="https://theusualsuspects.io/downloads/jade">theusualsuspects.io</a></p>
+<br clear="all" />
+
+<h2>Form &amp; Frequency Releases MY DRUM CORE Lite Free Drum Plugin</h2>
+<a name="story-29325"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzG88R2s6r5A%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Form &amp; Frequency has released MY DRUM CORE Lite, a free virtual instrument player for macOS and Windows that includes the 94 CORE acoustic drum kit. Designed primarily for punk rock styles, the sampled kit features a kick, snare, toms, hi-hat, ride, and crashes playable via MIDI.</p><p>The free tier includes the player and the 94 CORE library, while advanced features like separate DAW outputs, processing controls like Flux, and support for additional corepacks require upgrading to the paid full player. Users can obtain the free version by signing up for the developer's mailing list and creating an account on the Form &amp; Frequency website.</p>
+<p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/my-drum-core-lite/">bedroomproducersblog.com</a> | <a href="https://www.formandfrequency.com/#software">formandfrequency.com</a></p>
+<br clear="all" />
+
 <h2>KVR Readers&#x27; Choice Awards 2026 Winners Announced</h2>
 <a name="story-29322"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkvr-rca-2026-16-9-text.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>KVR has released the winners of the 2026 Readers' Choice Awards, featuring results across 29 categories of audio and MIDI hardware and software. The community-voted awards recognize products used by the KVR user base, with Arturia securing its second consecutive title as Favorite Developer while u-he's Zebra 3 was named Most Innovative and Bitwig Studio won Favorite DAW.</p><p>Other notable winners include Steinberg's Dorico for notation, Acon Digital's Acoustica for audio editing, and Tokyo Dawn Labs' TDR Limiter 6 GE for mastering. The awards recognize a blend of new technologies and established industry standards, with several multi-year champions being moved to the Hall of Fame to make room for new winners.</p>
@@ -78,24 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29185"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fplustwo-fx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>EVA Instruments has released PlusTwo FX, a vocal effect plugin designed to add one or two backing voices to a recorded lead vocal. The software features duet and trio modes spanning soprano to bass voices, allowing them to sing in unison or across different octaves.</p><p>Users can adjust individual voice timbres, pitch, timing, and formants to either tighten or loosen the ensemble effect. The plugin is available for Windows and macOS in VST3, AU, and AAX formats, with an introductory price offered through January 10, 2026.</p>
 <p>Dec 3 · <a href="https://www.kvraudio.com/news/eva-instruments-releases-plustwo-fx---vocal-duet-and-trio-plug-in-vst3-au-and-aax-70334?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70334">kvraudio.com</a> | <a href="https://evainstruments.com/products/plustwo-fx/">evainstruments.com</a></p>
-<br clear="all" />
-
-<h2>Samba Godschynski Releases Werckmeister MIDI Compiler 1.4.7</h2>
-<a name="story-29187"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwerckmeister-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Samba Godschynski has released version 1.4.7 of Werckmeister, an open-source MIDI compiler. The update introduces new features that allow Lua scripts to generate and modify events within accompaniment tracks.</p><p>Additionally, the release includes adjustable modification arguments enabling users to change parameters of a loaded mod while a piece is running, alongside various minor fixes.</p>
-<p>Dec 3 · <a href="https://www.kvraudio.com/news/samba-godschynski-updates-werckmeister-midi-compiler-to-v1-4-7-70342?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70342">kvraudio.com</a> | <a href="https://github.com/werckme/werckmeister/releases/tag/v1.4.7">github.com</a></p>
-<br clear="all" />
-
-<h2>Spotify Wrapped 2026 Names The Joe Rogan Experience Top Podcast</h2>
-<a name="story-29106"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.presse-citron.net%2Fapp%2Fuploads%2F2025%2F07%2FSpotify-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Spotify has released its 2026 Wrapped podcast and audiobook rankings, with "The Joe Rogan Experience" securing the No. 1 spot globally and in the U.S. for the seventh consecutive year. Rogan’s leading position coincides with his ongoing contract with the streaming platform, which handles ad sales and distribution for the program.</p><p>Alongside the overall rankings, Spotify reported that video episodes accounted for a majority of TV and film podcast consumption hours in the U.S. for the first time in 2026, growing nearly 80% year over year. Other prominent shows on the U.S. chart included "This Past Weekend w/ Theo Von," "Crime Junkie," and "The Shawn Ryan Show."</p>
-<p>Dec 2 · <a href="https://variety.com/2026/digital/news/spotify-wrapped-2026-podcasts-joe-rogan-1236962222/">variety.com</a></p>
-<br clear="all" />
-
-<h2>Spotify Launches Wrapped 2026 With Audio Twins and Time Machine</h2>
-<a name="story-29104"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudio-twin.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Spotify has released its annual Wrapped 2026 experience, introducing new features designed to connect listeners and visualize their long-term streaming habits. Additions include "Audio Twins" that anonymously match users with someone sharing similar musical tastes, customizable artist trading cards, and a "Time Machine" feature that traces how listening habits have evolved over years of usage.</p><p>Additional updates include "Sound Status" habit categorizations, mood-based "Listening Place" associations, and an audiobook-specific summary titled "Your Year as a Book." The release also expands collaborative tools like Wrapped Party, which now operates asynchronously over a 24-hour window, while bringing back classic metrics such as Listening Age.</p>
-<p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/">techcrunch.com</a> | <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience">newsroom.spotify.com</a></p>
 <br clear="all" />
 
 ---
