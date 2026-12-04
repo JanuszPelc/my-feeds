@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SK Hynix Subsidiary Solidigm Drops Upstate New York NAND Factory Plan</h2>
+<a name="story-29332"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarcynanocenter.com%2Fwp-content%2Fuploads%2F2021%2F06%2Fcree-background-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Solidigm, a US subsidiary of South Korean chipmaker SK Hynix, has abandoned its plan to construct a NAND flash memory manufacturing plant in upstate New York. New York Governor Kathy Hochul’s office confirmed the withdrawal of the project, which sources estimated could have been valued at up to $45 billion.</p><p>The decision to scrap the facility follows stalled US export licenses and shifting corporate strategies tied to SK Hynix's operations. The proposed semiconductor plant was previously a major economic development focus for the region near Utica.</p>
+<p>Dec 4 · <a href="https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/">reuters.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1ycprit/tech_sk_hynix_drops_45_billion_nand_factory_plan/">r/hardware</a></p>
+<br clear="all" />
+
 <h2>STMicroelectronics Agrees to Acquire Photonics Specialist PICadvanced</h2>
 <a name="story-29326"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jeppix.eu%2Fwp-content%2Fuploads%2F2024%2F01%2FPICadvanced.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>STMicroelectronics has agreed to acquire PICadvanced, a Portugal-based photonics specialist, for an undisclosed sum to expand its silicon-photonics design and development capabilities. The transaction is expected to close by the end of the year, subject to customary closing conditions.</p><p>The acquisition will incorporate PICadvanced's expertise in photonic and electronic integrated circuit design, as well as electro-optical validation, to help STMicroelectronics scale its chip production and meet rising data center demand.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29253"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.toiimg.com%2Fthumb%2Fmsid-125012323%2Cwidth-1280%2Cheight-720%2Cimgsize-1451794%2Cresizemode-6%2Coverlay-toi_sw%2Cpt-32%2Cy_pad-600%2Fphoto.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta Platforms Inc. Chief Technology Officer Andrew Bosworth and designer Alan Dye discussed the company's evolving relationship with Apple Inc. and its ongoing artificial intelligence transition in a recent interview. Bosworth characterized the historically tense corporate dynamic between the two tech giants as steadily improving day by day.</p><p>Alan Dye, who previously oversaw design at Apple before moving to Meta to lead a creative studio within Reality Labs, provides a unique perspective on cross-industry collaboration. The discussion highlights how both companies are navigating shifting competitive priorities in spatial computing and advanced software development.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/meta-apple-relationship-thawing-interview-with-meta-cto-bosworth-and-alan-dye?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjMxNTI5MiwiZXhwIjoxNzk2OTIwMDkyLCJhcnRpY2xlSWQiOiJUUEc5WklLR0lGUUwwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.LTpws9EK47L-yrlNUOa-yzSpmfwkqciE-jrSGDDHEVo">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Nscale Pushes Planned IPO to 2027 Amid AI Financing Pressures</h2>
-<a name="story-29236"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstartupsunion.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fnscale.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nscale Plc has delayed its initial public offering to 2027, with a launch likely targeted for March, amid wavering investor confidence in the broader artificial intelligence infrastructure buildout. The postponement increases financial pressure on the British neocloud provider as it attempts to secure the capital necessary to fund its expansion.</p><p>The company requires tens of billions of dollars to construct large-scale data center facilities to support major compute agreements, including a high-profile deal with Anthropic. Delays in locking down binding financing and changing market conditions have complicated its public listing plans.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
