@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Bill Gates Publishes Open Letter Urging Congress to Regulate AI</h2>
+<a name="story-29315"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2FiDQ_BgREuAIgDqFGBygC6w--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTM2MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2FBenzinga%2F562b6e5bfd8a1b8f93f6b7646aa2dc08&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microsoft co-founder Bill Gates published an open letter urging the incoming U.S. Congress to prioritize artificial intelligence regulation during its first 100 days. His recommendations include requiring safety evaluations for advanced models, adjusting tax laws to discourage automating human jobs, and establishing federal protections for children using AI companions.</p><p>The letter outlines a seven-point agenda addressing worker protection, child safety, and frontier model oversight, aligning with growing calls from industry figures and lawmakers for stricter federal oversight. While pushing for rigorous safeguards against risks such as widespread job displacement and cyberattacks, Gates continues to support AI's potential applications in education and health care.</p>
+<p>Dec 4 · <a href="https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation">axios.com</a> | <a href="https://www.gatesnotes.com/an-open-letter-to-congress">gatesnotes.com</a></p>
+<br clear="all" />
+
 <h2>US Congress Nears Stricter China AI Chip Export Curbs in Defense Package</h2>
 <p>US lawmakers are advancing legislation to impose stricter export controls on artificial intelligence chips and semiconductor manufacturing equipment destined for China. Senator Tim Scott has backed the inclusion of three related export control bills into the upcoming defense authorization package.</p><p>The legislative push coincides with heightened congressional scrutiny of advanced hardware shipments and ongoing federal oversight into potential workarounds or unauthorized diversions of processors produced by companies like Nvidia to Chinese markets.</p>
 <p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs">bloomberg.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29180"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F624%2Fcpsprodpb%2F176ED%2Fproduction%2F_130518959_gettyimages-1422453695.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Major American chipmakers, including Nvidia and AMD, are facing growing frustration and isolation on Capitol Hill as lawmakers advance legislation to restrict overseas chip sales. According to industry lobbyists, lawmakers are withholding legislative text, the Commerce Department's export control bureau is unresponsive, and the administration is providing less intervention than expected.</p><p>This closed-door policymaking environment leaves the technology sector struggling to shape export restrictions designed to limit advanced semiconductor access for nations of concern. The breakdown in communication underscores escalating tensions between lawmakers pursuing tighter national security controls and tech companies defending their international market access.</p>
 <p>Dec 3 · <a href="https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846">politico.com</a></p>
-<br clear="all" />
-
-<h2>Amazon, Anthropic, Apple, and Other Major Technology Companies Support Post-Quantum Cryptography Transition</h2>
-<a name="story-29172"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thegreenbow.com%2Fwp-content%2Fuploads%2F2023%2F08%2FPQC-Migration.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have issued a joint statement endorsing U.S. government guidance that urges organizations to adopt National Institute of Standards and Technology (NIST) Post-Quantum Cryptography standards. The coalition is working to support governments and businesses in implementing these cryptographic changes across internet infrastructure.</p><p>The joint backing aligns with recent federal directives designed to accelerate quantum-readiness and protect digital systems against anticipated quantum computing threats. By encouraging a swift transition to quantum-resistant algorithms, the companies aim to preemptively secure critical data and global network security protocols.</p>
-<p>Dec 3 · <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">anthropic.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ycambf/no_longer_a_drill_openai_anthropic_and_microsoft/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50740554">hacker news</a></p>
 <br clear="all" />
 
 ---
