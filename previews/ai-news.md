@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenEuroLLM Releases Prelude 9B Open Base Model</h2>
+<a name="story-29297"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcisoclub.ru%2F_ipx%2Ff_webp%2Cq_80%2Cw_680%2Fwp-content%2Fuploads%2Fevropejskij-konsorcium-openeurollm-vypustil-otkrytuju-model-prelude-9b-1280x853.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenEuroLLM has launched Prelude 9B, its first official dense, text-only base model. Released fully open under the Apache 2.0 license, the 9-billion-parameter model comes with its pre-anneal and post-anneal checkpoints, training data, code, configurations, and training logs.</p><p>Built on a Qwen 3-style architecture, Prelude 9B was trained on the Leonardo supercomputer using approximately 10 trillion tokens and a custom 256k SentencePiece BPE tokenizer tailored for European languages. The model supports 35 languages with an 80% focus on English, math, and code, and ranks strongly on multilingual benchmarks, though it currently serves only as a raw base model for research rather than an instruction-tuned chatbot.</p>
+<p>Dec 3 · <a href="https://openeurollm.eu/blog/prelude-announcement">openeurollm.eu</a> | <a href="https://news.ycombinator.com/item?id=50749376">hacker news</a></p>
+<br clear="all" />
+
+<h2>MiniMax Unveils M4 2.74T-Parameter AI Model for Huawei Ascend Chips</h2>
+<a name="story-29247"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHFs9Ak8bIAASTxA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese artificial intelligence lab MiniMax Group has introduced M4, a 2.74-trillion-parameter foundation model designed to operate on domestic hardware. The company states that the model is optimized to run efficiently on Huawei Ascend 950DT chips, performing competitively against models running on hardware from foreign competitors.</p><p>According to MiniMax, the model achieves strong results across multiple industry benchmarks while requiring less high-bandwidth memory than comparable systems. Although the company announced the architecture and performance metrics during its launch, the open-weight release for the model is scheduled to follow at a later date.</p>
+<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips">bloomberg.com</a> | <a href="https://www.minimax.io/blog/m4">minimax.io</a></p>
+<br clear="all" />
+
 <h2>Mistral AI Releases Crashtral Physics Model for Vehicle Crash Testing</h2>
 <a name="story-29225"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffem.engineering%2Fwp-content%2Fuploads%2F2020%2F01%2Faufprall_energie-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>French artificial intelligence company Mistral has introduced Crashtral, a physics foundation model designed to predict vehicle crash test trajectories in seconds rather than hours. Built using standard transformer architecture, the 1.5-billion-parameter model is trained on numerical simulation data from roughly 40,000 full-vehicle crash tests instead of natural language text.</p><p>The model is aimed at automotive manufacturers seeking to accelerate design cycles and reduce the high computational costs associated with traditional physics-based engineering simulations. While it cannot entirely replace physical crash testing or detailed solvers without further fine-tuning, automakers are exploring its integration to streamline virtual prototyping and physical AI applications.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-28953"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxAcTmDO6NTI%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Carnegie Mellon University has launched CS Learn, an initiative providing free online access to full computer science classroom lectures from its faculty across fields like artificial intelligence, robotics, and systems. The lectures are currently available on YouTube, with additional courses slated to premiere in January 2027.</p><p>In addition to the video lectures, the platform plans to introduce self-paced courseware featuring interactive lessons with instant feedback and badges, alongside AI tutoring capabilities designed to help learners navigate complex problems. The project is developed by students with support from ScottyLabs.</p>
 <p>Dec 1 · <a href="https://www.cs.cmu.edu/learn/index">cs.cmu.edu</a> | <a href="https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer">lobsters</a></p>
-<br clear="all" />
-
-<h2>AI Support Agent Startup Alleges Anthropic Suspended Claude Access Over Distillation Flag</h2>
-<a name="story-29068"><img src="https://wsrv.nl/?url=https%3A%2F%2Fweli.dev%2Fimages%2Fdaily-model-spend.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An AI support agent startup experienced a suspension of its Claude model access during the peak post-Black Friday shopping period after an automated trust and safety check flagged its scripted testing traffic for suspected model distillation. Despite promptly providing logs, code, and explanations to refute the allegation and offering to adjust its integration, the company received no response before access was cut off.</p><p>The startup maintained business continuity by automatically failing over to alternative models from OpenAI and older Claude versions, preventing any disruption for merchants. The incident highlights the operational risks of automated moderation systems and the lack of transparent appeal processes or responsive support channels for developers relying on commercial AI APIs.</p>
-<p>Dec 1 · <a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">weli.dev</a> | <a href="https://news.ycombinator.com/item?id=50716345">hacker news</a></p>
-<br clear="all" />
-
-<h2>Hugging Face Report Shows Surge in Open-Source Robotics Data</h2>
-<a name="story-29041"><img src="https://wsrv.nl/?url=https%3A%2F%2Fiottechnews.com%2Fwp-content%2Fuploads%2F2025%2F07%2Fhugging-face-reachy-mini-open-source-ai-robots-artificial-intelligence-robotics-open-source-development.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hugging Face's Fall 2026 State of Open Source report reveals that robotics data has become the second most popular form of dataset on the platform, trailing only text generation. The surge is driven by individuals recording telemetry from their own robots and uploading it online for training physical AI models.</p><p>This growth represents a major shift from previous years, expanding the resources available for robotics projects seeking autonomy. The influx of crowd-sourced telemetry and data enables more independent developers to train and experiment with physical AI systems.</p>
-<p>Dec 1 · <a href="https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/">techcrunch.com</a> | <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">huggingface.co</a></p>
 <br clear="all" />
 
 ---
