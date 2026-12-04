@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Bethany Ehlmann and Robin Wordsworth Publish Science Review on Martian Habitats</h2>
+<a name="story-29264"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-de09aa07-23f9-4e04-914d-2d84a8f40703-1-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A review published in Science by planetary scientists Bethany Ehlmann and Robin Wordsworth concludes that Mars contains thousands of sites that could hold evidence of ancient life, along with localized niches that may still harbor subterranean habitats today.</p><p>The researchers highlight that Mars's habitability fluctuates significantly over time due to massive shifts in its axial tilt, which periodically increases atmospheric pressure and warms polar regions. They argue that a thorough search for indigenous life must precede any potential future attempts to terraform the planet.</p>
+<p>Dec 3 · <a href="https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/">404media.co</a> | <a href="https://www.science.org/doi/10.1126/science.adp0865?ref=404media.co">science.org</a></p>
+<br clear="all" />
+
 <h2>Four Satoshi-Era Bitcoin Wallets Transfer 200 BTC After Nearly 17 Years</h2>
 <a name="story-29200"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cryptoninjas.net%2Fwp-content%2Fuploads%2Funnamed-22-13.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Four Bitcoin wallets that had been dormant since around 2010 transferred 50 BTC each, totaling 200 BTC valued at approximately $11 million, to modern P2WSH SegWit addresses. The transactions mark the activation of funds that had remained untouched for nearly 17 years since the network's early years.</p><p>On-chain tracking data captured the series of movements from the early mining-era addresses. Such movements of dormant Satoshi-era funds periodically attract market attention due to the age of the coins and the historical context surrounding early Bitcoin distribution.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-28962"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fcryptography%2Fcryptography-07-00040%2Farticle_deploy%2Fhtml%2Fimages%2Fcryptography-07-00040-g002.png%3F1691998967&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Computer scientist Scott Aaronson examines Anthropic's research paper detailing a quasi-polynomial quantum algorithm designed to solve structured lattice problems such as RingLWE and ModuleLWE. The findings challenge the asymptotic quantum hardness of several post-quantum cryptographic standards previously recommended by NIST, prompting extensive review across the cryptographic community.</p><p>Aaronson analyzes the technical constraints of the attack, noting its exponential dependence on lattice rank and large constant factors that render it currently impractical for standard parameters like ML-KEM-512. He also addresses criticisms directed at him for acknowledging cryptographic rumors prior to the official paper release, defending his long-standing approach to transparent public discussion.</p>
 <p>Nov 30 · <a href="https://scottaaronson.blog/?p=10405">scottaaronson.blog</a> | <a href="https://lobste.rs/s/jm6vtf/now_it_can_be_told">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50707834">hacker news</a></p>
-<br clear="all" />
-
-<h2>Cyrus Javan Examines Uniqueness Rules and Deadly Patterns in Sudoku</h2>
-<a name="story-28957"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsudokubliss.com%2Fcontent-uploads%2Funique-rectangle-advanced-sudoku-strategy-example.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cyrus Javan's blog post discusses how the unstated rule of Sudoku validity—that a properly constructed puzzle possesses exactly one solution—can be utilized as a logical solving tool. It explores advanced techniques such as deadly patterns and unique rectangles that rely on this underlying uniqueness assumption.</p><p>While some purists view the reliance on puzzle validity as contrary to the spirit of basic Sudoku rules, these strategies provide efficient logical shortcuts for resolving complex grids. The post highlights how leveraging uniqueness enhances the solving process for enthusiasts seeking advanced methods to tackle difficult puzzles.</p>
-<p>Nov 30 · <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">cyrusjavan.com</a> | <a href="https://news.ycombinator.com/item?id=50695539">hacker news</a></p>
 <br clear="all" />
 
 ---
