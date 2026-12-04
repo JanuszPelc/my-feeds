@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>DoorDash Reports AI-Assisted Data Breach Impacting International Customers</h2>
+<a name="story-29301"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Fba3ade72c28fb90379f00d4b4bd74e4364d14794ec1b50327a7c2275a7c3e643%2Flightyear_networkapi%2Fresizefill_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobal_news_articles_566%2Fe603a67bb3dabbf55a981d3c4d3cdfe2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>DoorDash discovered that unauthorized actors used artificial intelligence tools to access the physical addresses and contact information of users in the United States, Canada, Australia, and New Zealand. The company identified the breach in November, subsequently shut down unauthorized access, patched affected systems, and notified law enforcement.</p><p>The breach compromised customer names, phone numbers, email addresses, and delivery locations, though payment card data, passwords, and government IDs remained secure. The incident highlights the escalating cybersecurity risks posed by AI-powered attacks on large-scale consumer platforms.</p>
+<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia">bloomberg.com</a> | <a href="https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident">help.doordash.com</a></p>
+<br clear="all" />
+
 <h2>NSA Asks OpenAI and Anthropic to Pause Cryptography Research</h2>
 <a name="story-29272"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.noelshack.com%2Ffichiers%2F2026%2F49%2F3%2F1796243260-1000017457.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The National Security Agency recently asked artificial intelligence developers OpenAI and Anthropic to pause their cryptography research and restrict further work to a small team coordinating closely with the agency. The request followed recent discoveries and studies by AI firms regarding theoretical vulnerabilities in cryptographic algorithms.</p><p>The confidential warnings and subsequent federal interventions triggered widespread concern across technology and financial sectors, contributing to a sharp decline in Bitcoin and other cryptocurrencies. In response, federal agencies and cybersecurity experts have renewed calls for a rapid transition to quantum-resistant encryption standards.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29118"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fmax%2F779%2F1%2AGTx_gYCNL9XgM-fIo2PFrw.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Redacting sensitive data in lossy image formats can cause compression artifacts to leak hidden content. While JPEG limits the influence of redacted pixels to 8x8 pixel blocks, lossy WebP compression propagates changes across the entire image.</p><p>A synthetic test comparing redacted lossy WebP files reveals that differences between original text versions remain visible in untouched sections of the image. This demonstrates that using lossy WebP source material for redaction introduces security risks because pixel modifications spread globally rather than remaining contained.</p>
 <p>Dec 2 · <a href="https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html">octet-stream.net</a> | <a href="https://lobste.rs/s/pyhph5/take_care_redacting_webp_images">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50710993">hacker news</a></p>
-<br clear="all" />
-
-<h2>AWS Rebuilds Analytics Portfolio Around DuckDB to Support AI Agents</h2>
-<a name="story-29052"><img src="https://wsrv.nl/?url=https%3A%2F%2Fduckdb.org%2Fimages%2Fblog%2Fui%2Fbasics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon Web Services has announced a comprehensive overhaul of its analytics services, making the open-source analytical database engine DuckDB the underlying engine across its platform. Starting with a preview in Amazon Athena, the integration will extend through 2027 to Amazon EMR and Amazon Redshift following Amazon's acquisition of startup DuckLabs earlier in the year.</p><p>The restructuring is driven by the surge in query volumes from AI agents, which frequently outpace human users by running dozens of concurrent, rapid requests. To handle this workload efficiently without driving up infrastructure costs, AWS is leveraging DuckDB's single-server performance alongside a new open-source plugin called DuckDB Scales, which automatically distributes larger queries across multiple servers.</p>
-<p>Dec 2 · <a href="https://thenewstack.io/aws-duckdb-athena-redshift-emr/">thenewstack.io</a> | <a href="https://ducklabs.com/news/2026/12/01/duckdb-scales">ducklabs.com</a></p>
 <br clear="all" />
 
 ---

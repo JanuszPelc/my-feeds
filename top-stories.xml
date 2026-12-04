@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-04T11:59:00+00:00</updated>
+  <updated>2026-12-04T13:23:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Anthropic Evaluates LLM Methods for Finding Software Logic Bugs</title>
+    <link href="https://www.anthropic.com/research/finding-logic-bugs" rel="alternate" />
+    <id>https://www.anthropic.com/research/finding-logic-bugs::v241</id>
+    <published>2026-12-04T13:23:00+00:00</published>
+    <updated>2026-12-04T13:23:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F987941788%2Foriginal%2F0341b17dab%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/research/finding-logic-bugs">anthropic.com</a></small></p><hr/><p>Anthropic researchers have evaluated several methods for using large language models to identify software logic bugs that lack traditional bug oracles, testing the approaches against a benchmark of 21 historical bugs.</p><p>The evaluation demonstrated that simpler agentic code reviews significantly outperformed complex tooling like LLM-guided fuzzing and symbolic execution, rediscovering a large share of historical bugs without human hints. Building on these findings, the researchers applied agentic code review to uncover previously unknown logic bugs in Caliptra, macOS, eBPF, and the Rust compiler.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F987941788%2Foriginal%2F0341b17dab%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 19:45 UTC | #29189 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>OpenEuroLLM Releases Prelude 9B Open Base Model</title>
     <link href="https://openeurollm.eu/blog/prelude-announcement" rel="alternate" />
