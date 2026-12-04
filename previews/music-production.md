@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Fanan Team Releases Free Zodiak Groove Box VSTi and Updates Sonify DAW</h2>
+<a name="story-29340"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fa1.1796330343.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Fanan team released Zodiak, a free live groove box VSTi inspired by the ReBirth RB-338, and updated the Sonify DAW to version 1.0.5. Zodiak allows users to perform complex arrangements live by hosting eight VSTi channels, each featuring independent patterns, polymetric playback, and a node-based effects graph.</p><p>The Sonify v1.0.5 update includes a new 3D GUI designer for the plugin creator studio, a redesigned Dyn EQ, and integrated AI for mix checks and automation. The team also extended their Black Friday 60% discount on all paid packs through January 31, 2027.</p>
+<p>Dec 4 · <a href="https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70365">kvraudio.com</a> | <a href="https://fanan-team-com.base44.app/">fanan-team-com.base44.app</a></p>
+<br clear="all" />
+
 <h2>Veles Audio Adds macOS Support to Free Feedback Emulator Plugin</h2>
 <a name="story-29238"><img src="https://wsrv.nl/?url=https%3A%2F%2Fveles.audio%2FFE.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Veles Audio has released an update for its free Feedback Emulator guitar plugin, adding native support for macOS across both Apple Silicon and Intel architectures in AU and VST3 formats. Previously restricted to Windows systems, the plugin simulates controlled guitar amplifier feedback for producers and musicians.</p><p>Version 1.0.3 also updates the built-in output limiter so that it engages only when signals exceed 0 dBFS. The plugin remains free for both personal and commercial use, though downloading the software requires creating a free user account on the Veles Audio website.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29130"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplugin-nation.com%2Fwp-content%2Fuploads%2FUpright_Piano_Audiolatry_vst.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Godlike Loops has released Loft Piano, a free upright piano virtual instrument plugin available in AU and VST3 formats for macOS and Windows. The software combines a traditional upright piano sound with looped samples, offering tone-shaping controls such as Age, Wobble, and Dust alongside an Echo effect.</p><p>The plugin also features a Repeat panel equipped with an X/Y pad to blend between echo, ripple, arpeggiated, and scatter effects. It comes with 25 built-in presets designed for various applications ranging from conventional acoustic piano parts to rhythmic lo-fi textures and abstract film scoring.</p>
 <p>Dec 2 · <a href="https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/">bedroomproducersblog.com</a> | <a href="https://godlikeloops.com/product/godlike-loft-piano-free-upright-piano-plugin/?cn-reloaded=1#lp-play-panel">godlikeloops.com</a></p>
-<br clear="all" />
-
-<h2>OD Examer Free Plugin and Hardware Analyzer Available</h2>
-<a name="story-29131"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F4RlLtvhaOi0%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OD Examer is a free standalone analysis application developed by Ohlhorst Digital for Windows, macOS, and Linux that allows users to visually inspect and compare audio plugins and outboard gear. The software operates offline without requiring a DAW session, hosting VST2, VST3, and Audio Units plugins in dedicated windows to measure frequency response, harmonic distortion, aliasing, and dynamics.</p><p>The application includes Live, Harmonic, Dynamics, and Scope views, alongside features for analyzing hardware connected via an audio interface and exporting measurement graphs as PNG images. A personal license key is required to use the software, which can be obtained by subscribing to the Ohlhorst Digital newsletter and redeeming the code through Tokyo Dawn Records.</p>
-<p>Dec 2 · <a href="https://bedroomproducersblog.com/2026/12/02/od-examer/">bedroomproducersblog.com</a> | <a href="https://www.tokyodawn.net/od-examer/">tokyodawn.net</a></p>
 <br clear="all" />
 
 ---
