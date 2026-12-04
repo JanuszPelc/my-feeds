@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Exploring Leaked Windows XP Source Code and Abandoned Features</h2>
+<a name="story-29303"><img src="https://wsrv.nl/?url=https%3A%2F%2Flr0.org%2Fblog%2Fi%2Fwinxp%2Fstartpage%2Fstill.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An examination of the leaked Windows XP and Windows Server 2003 source code reveals several unreleased features and abandoned projects from Microsoft's development history. These include an alternate full-screen Start page prototype behind the FEATURE_STARTPAGE flag, an internal Mac OS X-inspired theme named Candy, and early experiments with web-integrated animation frameworks like ActiveVRML and Chromeffects.</p><p>The source tree also contains an early machine-learned spam filter built into Outlook Express in 1998, which employed a support vector machine and Platt scaling before being pulled following a legal dispute with Blue Mountain Arts. Reconstructions of these dormant software artifacts provide a look into Microsoft's engineering approaches and discarded user interface concepts during a major transitional period for desktop operating systems.</p>
+<p>Dec 3 · <a href="https://lr0.org/blog/p/winxp/">lr0.org</a> | <a href="https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp">lobsters</a></p>
+<br clear="all" />
+
 <h2>Superlogical Makes Rex Terminal and Multiplexer Available to Everyone</h2>
 <a name="story-29300"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.superlogical.com%2Fupdates%2Frex-available-to-everyone%2FMacBook%402x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Superlogical has removed the waitlist for Rex, making its terminal and multiplexer application available to everyone without requiring an invite or account. Following a two-month public beta that involved nearly 140,000 testers, the software is now stable and ready for general use.</p><p>Rex includes native clients for macOS and iOS, alongside server support for Linux, Windows, and FreeBSD. The software is distributed free of charge with no telemetry or tracking, and upcoming releases will introduce native clients for Windows and Linux.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Sonar CEO Tariq Shaukat Discusses Limitations of AI-Driven Software Development</h2>
 <p>In an interview at the AI Dev conference, Sonar CEO Tariq Shaukat argued that while AI has made writing code abundant, verifying its correctness across large, complex codebases remains a significant challenge. He noted that automated code verification tools often lack consistency, producing varying results across repeated runs even on the same code.</p><p>Shaukat explained that fully automated software factories are only viable for low-stakes tasks, while mission-critical systems require rigorous human oversight and well-engineered verification harnesses. Rather than replacing developers entirely, AI shifts human responsibilities toward defining requirements, establishing verification protocols, and ensuring code compatibility.</p>
 <p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/">techcrunch.com</a> | <a href="https://www.sonarsource.com/company/press-releases/sonar-at-ai-engineer-new-york/">sonarsource.com</a></p>
-<br clear="all" />
-
-<h2>Continuwuity v26.11.0 Matrix Chat Server Released</h2>
-<a name="story-29147"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdocs.nano.org%2Fassets%2Fimages%2Fsocial%2Freleases%2Frelease-v26-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Continuwuity v26.11.0 has been released, introducing several new features and bug fixes for the community-driven Matrix chat server. Key additions include appservice support for typing indicators and read receipts, QR code login capabilities via MSC4388, and thread read receipt handling.</p><p>The update also enables Continuwuity servers to act as key notaries in the trusted_servers list, adds support for custom DNS servers, switches to the mimalloc memory allocator, and disables experimental features by default. Additionally, the release addresses multiple security advisories and improves database performance.</p>
-<p>Dec 2 · <a href="https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0">forgejo.ellis.link</a> | <a href="https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0">lobsters</a></p>
 <br clear="all" />
 
 ---

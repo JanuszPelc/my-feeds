@@ -3,9 +3,17 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-03T20:45:00+00:00</updated>
+  <updated>2026-12-03T22:23:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Emergent Launches AI Agent for Automated Google Ads Campaigns</title>
+    <link href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/::v241</id>
+    <published>2026-12-03T22:23:00+00:00</published>
+    <updated>2026-12-03T22:23:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/">techcrunch.com</a></small></p><hr/><p>Vibe-coding startup Emergent has launched an AI agent designed to create, run, and optimize Google Ads campaigns directly for its users. The feature follows a similar integration rolled out by rival platform Replit, marking a broader strategic push among AI coding startups to expand beyond software generation into customer acquisition and business management.</p><p>While the tools aim to create new revenue streams through ad management fees and increased AI token consumption, industry experts warn they could exacerbate digital advertising fraud and flood the web with low-quality, AI-generated sites. Emergent plans to eventually open its advertising tools to businesses outside its platform while absorbing high operating costs and burning cash amid intense market competition.</p><hr/><small>4 Dec 2026, 03:34 UTC | #29285</small>]]></content>
+  </entry>
   <entry>
     <title>Sebastian Raschka Analyzes Open-Weight Model Lag Behind Proprietary Frontier</title>
     <link href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html" rel="alternate" />

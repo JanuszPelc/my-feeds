@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Exploring Leaked Windows XP Source Code and Abandoned Features</title>
+    <link href="https://lr0.org/blog/p/winxp/" rel="alternate" />
+    <id>https://lr0.org/blog/p/winxp/::v241</id>
+    <published>2026-12-03T20:52:00+00:00</published>
+    <updated>2026-12-03T20:52:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flr0.org%2Fblog%2Fi%2Fwinxp%2Fstartpage%2Fstill.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lr0.org/blog/p/winxp/">lr0.org</a> | <a href="https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp">lobsters</a></small></p><hr/><p>An examination of the leaked Windows XP and Windows Server 2003 source code reveals several unreleased features and abandoned projects from Microsoft's development history. These include an alternate full-screen Start page prototype behind the FEATURE_STARTPAGE flag, an internal Mac OS X-inspired theme named Candy, and early experiments with web-integrated animation frameworks like ActiveVRML and Chromeffects.</p><p>The source tree also contains an early machine-learned spam filter built into Outlook Express in 1998, which employed a support vector machine and Platt scaling before being pulled following a legal dispute with Blue Mountain Arts. Reconstructions of these dormant software artifacts provide a look into Microsoft's engineering approaches and discarded user interface concepts during a major transitional period for desktop operating systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flr0.org%2Fblog%2Fi%2Fwinxp%2Fstartpage%2Fstill.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 03:33 UTC | #29303</small>]]></content>
+  </entry>
+  <entry>
     <title>Superlogical Makes Rex Terminal and Multiplexer Available to Everyone</title>
     <link href="https://www.superlogical.com/updates/rex-available-to-everyone" rel="alternate" />
     <id>https://www.superlogical.com/updates/rex-available-to-everyone::v241</id>
