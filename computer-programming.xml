@@ -7,6 +7,24 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Mitos Text Editor Emerges as Successor to Helix</title>
+    <link href="https://ergaster.org/thoughts/mitos-helix-successor/" rel="alternate" />
+    <id>https://ergaster.org/thoughts/mitos-helix-successor/::v241</id>
+    <published>2026-12-03T19:07:00+00:00</published>
+    <updated>2026-12-03T19:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic1.xdaimages.com%2Fwordpress%2Fwp-content%2Fuploads%2Fwm%2F2025%2F04%2Fdownload-helix.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ergaster.org/thoughts/mitos-helix-successor/">ergaster.org</a> | <a href="https://lobste.rs/s/e17sb3/i_realized_mitos_looks_like_appealing">lobsters</a></small></p><hr/><p>Thibault Martin evaluates Mitos, a hard fork of the Helix text editor created by project contributor matoous. Helix has faced extended periods without a release and lacked a clear governance model, leaving the project vulnerable to maintainer burnout and stagnation.</p><p>While Mitos currently trades some stability for rapid feature development, it enables faster experimentation and bolder architectural changes. The project has begun addressing long-term governance structures and is now accessible via Homebrew for broader testing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic1.xdaimages.com%2Fwordpress%2Fwp-content%2Fuploads%2Fwm%2F2025%2F04%2Fdownload-helix.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 00:21 UTC | #29289</small>]]></content>
+  </entry>
+  <entry>
+    <title>Will Crichton Compares Verus and Lean for Proof-Oriented Programming</title>
+    <link href="https://willcrichton.net/notes/verus-lean-bitset/" rel="alternate" />
+    <id>https://willcrichton.net/notes/verus-lean-bitset/::v241</id>
+    <published>2026-12-03T19:06:00+00:00</published>
+    <updated>2026-12-03T19:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsemiengineering.com%2Fwp-content%2Fuploads%2FSiemens_Rethinking-Verification-for-Modern-Era-fig1.webp%3Ffit%3D1183%2C573%26ssl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://willcrichton.net/notes/verus-lean-bitset/">willcrichton.net</a> | <a href="https://lobste.rs/s/du4lhu/proof_oriented_programming_verus_vs_lean">lobsters</a></small></p><hr/><p>Will Crichton explores proof-oriented programming by implementing and verifying a bitset data structure in both Verus and Lean. The case study contrasts how each language handles specifications, data structure invariants, bit-level reasoning, and code style tradeoffs for low-level systems verification.</p><p>The comparison highlights key architectural differences, such as Verus relying on extrinsic verification and SMT solvers for idiomatic Rust code, while Lean utilizes intrinsic verification with dependent types and natural number arithmetic. Both frameworks successfully leverage automated solvers like bitvector decision procedures to verify correctness, though each introduces distinct syntactic and type-system complexities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiengineering.com%2Fwp-content%2Fuploads%2FSiemens_Rethinking-Verification-for-Modern-Era-fig1.webp%3Ffit%3D1183%2C573%26ssl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 00:20 UTC | #29288</small>]]></content>
+  </entry>
+  <entry>
     <title>Dew Web Browser Launches as Arc Alternative With AI Agents</title>
     <link href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/::v241</id>
