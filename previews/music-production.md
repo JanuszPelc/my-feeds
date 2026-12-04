@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Riemann Dub Techno 5 Sample Pack Available for Free</h2>
+<p>Riemann Kollektion is offering its 458 MB sample pack, Riemann Dub Techno 5, as a free download for a limited time. Normally valued at €29.95, the collection includes 293 24-bit WAV files and 36 MIDI files designed for electronic music production.</p><p>The contents feature bass, synth, vocal, and drum loops alongside individual one-shots and MIDI parts for bass and synth tracks. The audio files are provided royalty-free for commercial music releases under a license that prohibits redistribution or resale as part of another sample pack.</p>
+<p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/">bedroomproducersblog.com</a> | <a href="https://riemannkollektion.com/products/riemann-dub-techno-5-loops-oneshots-midi">riemannkollektion.com</a></p>
+<br clear="all" />
+
 <h2>Kenneth Blume Discusses Producing Geese Album Getting Killed and Studio Gear Damage</h2>
 <a name="story-29347"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkenny-beats-newhero-even-tetreault%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Producer Kenneth Blume, formerly known as Kenny Beats, recently reflected on recording the critically acclaimed 2025 album Getting Killed by Brooklyn rock band Geese. Blume described the recording process as performance-based and anti-production, focusing on capturing the band authentically without heavy studio manipulation.</p><p>The sessions marked the first full-length project recorded at Blume's Putnam Hill studio in Los Angeles. The intense recording style resulted in significant equipment wear and damage, including three guitars broken while tracking the solo for the song Bow Down.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29204"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNEMABREAK-VST.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Infinite Digits has released NEMABREAK, a companion plugin to its earlier AMENBREAK VST designed for precise audio slicing and sample manipulation. Developed by Zackary Scholl, the software provides deliberate control over clip placement, retriggering, reversing, timestretching, and bitcrushing without the traditional tedium of loop editing.</p><p>The tool operates as both a standalone application and an AU or VST3 instrument, allowing producers to work outside a digital audio workstation if desired. NEMABREAK is available immediately under a free trial model that limits projects to three source files, with the full version unlocking unlimited sources for a one-time fee of $19.</p>
 <p>Dec 3 · <a href="https://musictech.com/news/gear/nemabreak-vst/">musictech.com</a> | <a href="https://nemabreak.com/">nemabreak.com</a></p>
-<br clear="all" />
-
-<h2>Noisebud Releases Black Box Mastering System</h2>
-<a name="story-29234"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fv101.1796228421.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Noisebud has released Black Box, a mastering system plugin for Windows and macOS designed to help producers shape a finished master while preserving the character and balance of mouseY the original mix. The software uses a restrained, analysis-based starting point and simplified controls that allow users to make processing decisions by ear rather than relying on conventional compressor or EQ settings.</p><p>Previously available exclusively through Patreon, the plugin is now receiving its public release as version 1.01. It includes a loudness-matched comparison tool to help users evaluate their processing against the original mix, and is offered in VST3 and AU formats for a permanent license price of $84 or via a $7-per-month Patreon subscription, alongside a 30-day trial.</p>
-<p>Dec 3 · <a href="https://www.kvraudio.com/news/noisebud-releases-black-box-mastering-system-for-windows-and-macos-70340?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70340">kvraudio.com</a> | <a href="https://www.noisebud.se/noisebud-black-box/">noisebud.se</a></p>
 <br clear="all" />
 
 ---
