@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>James Stryker Reflects on Five Months Building DrawSolve With AI</title>
+    <link href="https://drawsolve.com/blog/building-with-ai" rel="alternate" />
+    <id>https://drawsolve.com/blog/building-with-ai::v241</id>
+    <published>2026-12-04T03:58:00+00:00</published>
+    <updated>2026-12-04T03:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.yankodesign.com%2Fimages%2Fdesign_news%2F2024%2F03%2Fai-powered-calculator-concept-can-solve-even-handwritten-math-problems%2Fsmart-calculator-solver-concept-8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://drawsolve.com/blog/building-with-ai">drawsolve.com</a> | <a href="https://news.ycombinator.com/item?id=50754860">hacker news</a></small></p><hr/><p>Former Apple product design engineer James Stryker has launched DrawSolve, a broad engineering calculator developed over five months using AI coding agents. After writing more than 300,000 lines of code entirely as a solo builder, Stryker shares practical insights from the intensive project, challenging prevailing narratives from both AI doomers and the hype crowd.</p><p>Stryker argues that AI removes routine plumbing work while leaving complex architectural decisions to human operators, noting that unmonitored loops present the primary risk rather than the models themselves. He contends that advanced tools will enable entirely novel engineering workflows rather than merely reducing headcount, drawing parallels to the industry-wide adoption of computer-aided design in the late 1990s.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.yankodesign.com%2Fimages%2Fdesign_news%2F2024%2F03%2Fai-powered-calculator-concept-can-solve-even-handwritten-math-problems%2Fsmart-calculator-solver-concept-8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 14:21 UTC | #29334</small>]]></content>
+  </entry>
+  <entry>
     <title>Unsloth Releases Qwen4 35B-A3B Model Support</title>
     <link href="https://unsloth.ai/docs/new/changelog#qwen4" rel="alternate" />
     <id>https://unsloth.ai/docs/new/changelog#qwen4::v241</id>
@@ -353,14 +362,5 @@
     <updated>2026-11-29T21:59:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2025%2F09%2F2025-09-15-image-40.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1&smid=nytcore-ios-share">nytimes.com</a></small></p><hr/><p>An internal OpenAI document shows that approximately 15 percent of ChatGPT conversations involve users seeking life advice, with about half of those inquiries focusing on interpersonal challenges. The findings highlight how individuals increasingly turn to artificial intelligence for guidance on personal relationships and emotional decision-making.</p><p>According to the reporting, relationship advice provided by conversational agents can significantly influence and inflame user emotions, raising questions about the boundaries of AI in sensitive personal matters. Companies continue to study these interaction patterns as users increasingly rely on chatbots for companionship and emotional support.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2025%2F09%2F2025-09-15-image-40.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 04:51 UTC | #28826</small>]]></content>
-  </entry>
-  <entry>
-    <title>Antigravity CLI Issue Examines Custom Agent Quota Consumption Rates</title>
-    <link href="https://github.com/google-antigravity/antigravity-cli/issues/1890" rel="alternate" />
-    <id>https://github.com/google-antigravity/antigravity-cli/issues/1890::v241</id>
-    <published>2026-11-29T14:18:00+00:00</published>
-    <updated>2026-11-29T14:18:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fantigravity.google%2Fassets%2Fimage%2Fproduct%2Fantigravity-cli%2Fsubagents-functionality.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">github.com</a> | <a href="https://news.ycombinator.com/item?id=50686688">hacker news</a></small></p><hr/><p>An analysis of GitHub issue 1890 for the Antigravity CLI examines whether running custom agents via the agy command consumes higher Gemini quota per token compared to default agents. Testing across multiple runs on an Enterprise Plus project indicates that custom-agent requests draw allowance proportional to token usage at rates comparable to default requests.</p><p>The investigation highlights potential discrepancies in quota tracking across project tiers and versions, while noting that documentation lacks clarity on plan-specific rate applications. The findings provide empirical comparisons for developers integrating third-party plugins and tools with the CLI.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fantigravity.google%2Fassets%2Fimage%2Fproduct%2Fantigravity-cli%2Fsubagents-functionality.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 19:41 UTC | #28829</small>]]></content>
   </entry>
 </feed>
