@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-04T05:03:00+00:00</updated>
+  <updated>2026-12-04T10:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>AirTrunk Plans $19 Billion Investment for Japan Data Center Expansion</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout::v241</id>
+    <published>2026-12-04T10:59:00+00:00</published>
+    <updated>2026-12-04T10:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdcpulse.com%2Fuploads%2Fnews%2Fairtrunk_tokyo_data_center_expansion_financing.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout">bloomberg.com</a></small></p><hr/><p>Blackstone-backed AirTrunk plans to invest approximately ¥3 trillion, or roughly $19 billion, to build out new data centers in Japan. The initiative targets about 900 megawatts of additional computational capacity distributed across Tokyo, Osaka, and regional areas.</p><p>The large-scale infrastructure push is designed to meet accelerating demand for digital services and artificial intelligence workloads across the Asia-Pacific region. This buildout substantially scales the company's existing footprint in the Japanese market, where it has previously established major hyperscale campuses.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdcpulse.com%2Fuploads%2Fnews%2Fairtrunk_tokyo_data_center_expansion_financing.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 16:23 UTC | #29311</small>]]></content>
+  </entry>
   <entry>
     <title>Panthalassa Raises $250 Million for Wave-Powered Floating AI Data Centers</title>
     <link href="https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw" rel="alternate" />
