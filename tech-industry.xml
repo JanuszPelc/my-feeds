@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-04T00:40:00+00:00</updated>
+  <updated>2026-12-04T00:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Twitch Names Stephen Gillett as New Chief Executive Officer</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo::v241</id>
+    <published>2026-12-04T00:41:00+00:00</published>
+    <updated>2026-12-04T00:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.cgames.de%2Fimages%2Fgamestar%2F290%2Ftwitch-ceo-dan-clancy-teaserbild_6223210.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo">bloomberg.com</a></small></p><hr/><p>Amazon.com Inc.'s Twitch has appointed Stephen Gillett as its new chief executive officer, effective January 4. Gillett is a technology industry veteran who previously worked at Verily and Google, where he oversaw health-tech and cybersecurity initiatives.</p><p>In his new role, Gillett succeeds outgoing leadership at the live-streaming platform. His background includes executive experience across prominent technology companies, bringing a focus on operational and technical strategy to Twitch's ongoing development.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.cgames.de%2Fimages%2Fgamestar%2F290%2Ftwitch-ceo-dan-clancy-teaserbild_6223210.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 07:34 UTC | #29280</small>]]></content>
+  </entry>
   <entry>
     <title>CoreWeave Cuts Borrowing Cost on $4.3 Billion AI Chip Loan</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion" rel="alternate" />

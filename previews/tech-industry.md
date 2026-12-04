@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Twitch Names Stephen Gillett as New Chief Executive Officer</h2>
+<a name="story-29280"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.cgames.de%2Fimages%2Fgamestar%2F290%2Ftwitch-ceo-dan-clancy-teaserbild_6223210.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon.com Inc.'s Twitch has appointed Stephen Gillett as its new chief executive officer, effective January 4. Gillett is a technology industry veteran who previously worked at Verily and Google, where he oversaw health-tech and cybersecurity initiatives.</p><p>In his new role, Gillett succeeds outgoing leadership at the live-streaming platform. His background includes executive experience across prominent technology companies, bringing a focus on operational and technical strategy to Twitch's ongoing development.</p>
+<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>CoreWeave Cuts Borrowing Cost on $4.3 Billion AI Chip Loan</h2>
 <a name="story-29279"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQE_7dWikE9mQg%2Ffeedshare-shrink_800%2FB4EZ1y50mgJUAc-%2F0%2F1775749253856%3Fe%3D2147483647%26v%3Dbeta%26t%3DEd0b1yKscw2G2yIIt3S4KioGoPSepSWUFV61GKFPViQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>CoreWeave Inc. has lowered the borrowing cost on its $4.3 billion, six-year investment-grade loan after receiving more than $10 billion in orders from investors. The financing facility is backed by AI graphics processing units deployed for Meta.</p><p>The strong market demand allows the cloud infrastructure provider to secure cheaper capital as it expands its hardware fleet to meet growing artificial intelligence workloads. The deal reflects continued investor appetite for asset-backed debt structures tied to high-demand computing hardware.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29170"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIN9lMsWIAACmC2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Data center operator DayOne Data Centers Ltd. is terminating its contracts with a Malaysian unit of Megaspeed International Pte following the addition of Megaspeed and its subsidiaries to the US Entity List.</p><p>The decision makes DayOne the latest computing landlord to distance itself from the Singaporean cloud company amid heightened US scrutiny and export controls over advanced AI chip distribution in Southeast Asia. DayOne reportedly informed its lenders of the contract termination to comply with the updated trade restrictions.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Zoho Halts Software Development Training Citing Poor Job Prospects</h2>
-<a name="story-29169"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcareervarta.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fzoho-school.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Indian software company Zoho has ended its software development education program through the Zoho Schools of Learning, citing poor job prospects for graduates. Founder Sridhar Vembu stated that the private institution will instead focus its training efforts on fields such as chip design, robotics, and medical instruments.</p><p>The decision aligns with leadership concerns that artificial intelligence can increasingly produce code correctly, diminishing future human labor demand in software engineering. While industry groups like NASSCOM continue to project robust demand for tech skills, Zoho's pivot reflects growing caution among certain executives regarding the outlook for entry-level developer employment.</p>
-<p>Dec 3 · <a href="https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169">theregister.com</a> | <a href="https://x.com/svembu/status/2128041580812726683">x.com</a></p>
 <br clear="all" />
 
 ---
