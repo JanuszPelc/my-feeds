@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-03T20:33:00+00:00</updated>
+  <updated>2026-12-03T22:31:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>AI Coding Startup Cognition Valued at $78 Billion in New Funding Round</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round::v241</id>
+    <published>2026-12-03T22:31:00+00:00</published>
+    <updated>2026-12-03T22:31:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-08864079%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round">bloomberg.com</a> | <a href="https://cognition.com/blog/cognition-at-78b">cognition.com</a></small></p><hr/><p>Artificial intelligence coding startup Cognition AI Inc. has raised more than $3 billion in a new funding round that values the company at $78 billion. The latest investment significantly increases the firm's valuation from $48 billion in September and $26 billion in May, alongside growth in its annualized revenue run rate to over $1.4 billion.</p><p>The rapid surge in valuation reflects surging demand for automated software development tools and AI coding agents. Investors in the financing round include Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures, and Avenir.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-08864079%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 05:10 UTC | #29265</small>]]></content>
+  </entry>
   <entry>
     <title>Baseten Raises $3 Billion Across Two Tranches at Up to $30 Billion Valuation</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai" rel="alternate" />

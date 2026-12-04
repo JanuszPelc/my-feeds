@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Unsloth Releases Qwen4 35B-A3B Model Support</h2>
+<p>Unsloth has released support for the Qwen4 35B-A3B model, a 35B mixture-of-experts model featuring 3 billion active parameters, vision capabilities, and a one-million-token context window. The update introduces Dynamic v3.1 GGUFs for local execution, alongside multi-token prediction enabled for faster decoding.</p><p>Additional updates include support for LoRA training directly on downloaded GGUFs, the integration of the ExLlamaV3 and Strata inference engines, and text-based image and video search in knowledge bases using EmbeddingGemma 2. The system also optimizes memory usage by maintaining Engram data in RAM when space permits and moving it to SSD storage under resource constraints.</p>
+<p>Dec 4 · <a href="https://unsloth.ai/docs/new/changelog#qwen4">unsloth.ai</a></p>
+<br clear="all" />
+
 <h2>Google Releases MedGemma 2 Open Health AI Model</h2>
 <a name="story-29263"><img src="https://wsrv.nl/?url=https%3A%2F%2Fofficechai.com%2Fwp-content%2Fuploads%2F2025%2F07%2Fimage-15.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has released MedGemma 2, an open model designed for health AI developers to build clinical tools that assist practitioners in real-world workflows. Built on Gemma 4, the model features native capabilities for querying electronic health records using FHIR standards, evaluating clinical scores from medical guidelines, and citing institutional literature while operating with clinician oversight.</p><p>The model is available in two configurations, including a 26 billion parameter mixture-of-experts model optimized for server and local hosting, and an E4B version designed for offline on-device deployment on mobile devices and laptops. Developers can access MedGemma 2 through various ecosystems including Hugging Face, Ollama, and Google Cloud's Gemini platform, expanding upon its predecessor used globally in diverse clinical settings.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29114"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FActivity-view-coming-soon.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI is rolling out its Dots AI agent to ChatGPT Plus subscribers worldwide, expanding regional availability to include the European Economic Area, the UK, and Switzerland. Operating via a dedicated virtual computer, Dots leverages context from past conversations and more than 10,000 plugins to execute multi-step tasks, monitor pages, and manage schedules across external services.</p><p>The expansion introduces new features including an activity view for tracking ongoing tasks, password manager integration, and support for ChatGPT Wallet to facilitate automated purchases for U.S. subscribers. OpenAI is also updating its mobile interface with a dedicated tab for Dots and extending the agent to business and premium subscription tiers.</p>
 <p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">techcrunch.com</a> | <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">openai.com</a></p>
-<br clear="all" />
-
-<h2>AWS Launches Greenlight Automated Reasoning Service in Preview</h2>
-<a name="story-29044"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%2F78dfb6aee9fd4aa4be447bb5ccea13e3%2Fb8642cd6bcf541c7a00648d8f17befec%3Fwidth%3D3840%26quality%3D90%26format%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon Web Services has launched Greenlight, a preview service that converts plain-language business rules into deterministic mathematical logic to govern artificial intelligence agents. The system utilizes an enforcement engine operating outside the agent's reasoning loop to verify every planned action and block any operations that violate established policies.</p><p>Designed to give enterprises greater confidence in deploying autonomous agents for critical workflows, Greenlight relies on automated reasoning rather than probabilistic guardrails. The service aims to address security and compliance concerns by providing mathematical certainty that AI-driven operations adhere to defined organizational constraints.</p>
-<p>Dec 2 · <a href="https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem">fastcompany.com</a> | <a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents">aboutamazon.com</a></p>
 <br clear="all" />
 
 ---

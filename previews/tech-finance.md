@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>AI Coding Startup Cognition Valued at $78 Billion in New Funding Round</h2>
+<a name="story-29265"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-08864079%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Artificial intelligence coding startup Cognition AI Inc. has raised more than $3 billion in a new funding round that values the company at $78 billion. The latest investment significantly increases the firm's valuation from $48 billion in September and $26 billion in May, alongside growth in its annualized revenue run rate to over $1.4 billion.</p><p>The rapid surge in valuation reflects surging demand for automated software development tools and AI coding agents. Investors in the financing round include Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures, and Avenir.</p>
+<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round">bloomberg.com</a> | <a href="https://cognition.com/blog/cognition-at-78b">cognition.com</a></p>
+<br clear="all" />
+
 <h2>Baseten Raises $3 Billion Across Two Tranches at Up to $30 Billion Valuation</h2>
 <a name="story-29237"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbeststartup.us%2Fwp-content%2Fuploads%2F2026%2F06%2F2f7875f3-49b4-4e07-bac1-40f250c5b646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Artificial intelligence startup Baseten has raised $3 billion across two tranches, securing valuations of $26 billion and $30 billion. The new capital more than doubles the company's previous $13 billion valuation from June and brings its total funding past $5 billion.</p><p>Backed by Nvidia, Baseten provides infrastructure for enterprises to run AI inference workloads. The rapid valuation growth highlights sustained investor demand for specialized platforms that facilitate scalable model deployment.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Rangeview Raises $43 Million in Series A Funding Led by Sequoia Capital</h2>
 <p>Advanced investment casting startup Rangeview has raised $43 million in a Series A funding round led by Sequoia Capital. Founded by CEO Cameron Schiller, the El Segundo-based company aims to modernize the U.S. metalcasting industry by using 3D-printed ceramic molds and robotics to streamline production and reduce reliance on offshore manufacturing.</p><p>The newly acquired capital will be used to expand Rangeview's existing foundry, construct a second larger facility, and scale its workforce from roughly 40 employees to 100 by the end of 2027. The startup has already secured eight-figure contracts with the U.S. Navy and Kratos to deliver advanced cast components for defense and aerospace applications.</p>
 <p>Dec 2 · <a href="https://fortune.com/2026/12/02/rangeview-cameron-schiller-thinks-america-manufacturing-broken-startup-raised-43-million/">fortune.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html">globenewswire.com</a></p>
-<br clear="all" />
-
-<h2>Ora Raises $75 Million in Funding Led by Sequoia, Index, and Bessemer</h2>
-<a name="story-29100"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Laay%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ebd83dc-9c79-4135-8e0e-6ee1257a432d_2848x1504.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>San Francisco startup Ora has emerged from stealth with $75 million in funding, comprising a seed round led by Sequoia Capital and Index Ventures and a Series A led by Bessemer Venture Partners. The company is valued at $435 million and aims to help businesses adapt their websites for AI agents by identifying where they struggle to access information or complete tasks.</p><p>Founded by Assaf Elovic and Liad Yosef, Ora addresses what it calls the "agent tax," noting that AI agents navigating traditional websites consume significantly more computing power and tokens than those using optimized pages. The startup offers an online scoring tool and works with companies like MongoDB and Vercel, alongside major tech firms, to establish common standards for agentic web interactions.</p>
-<p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/">techcrunch.com</a> | <a href="https://ora.ai/">ora.ai</a></p>
 <br clear="all" />
 
 ---
