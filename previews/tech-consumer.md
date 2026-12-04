@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Grand Theft Auto VI Easter Eggs Illustrate Shifting Cultural Landscape</h2>
+<a name="story-29335"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.beebom.com%2Fwp-content%2Fuploads%2F2025%2F05%2FGatorland-Park.jpg%3Fquality%3D75%26strip%3Dall&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Grand Theft Auto VI features numerous Easter eggs, celebrity cameos, and references that have driven viral online discussion since its release. Players have uncovered hidden radio hosts like Keith Richards and Lana Del Rey, time-travel portals featuring returning characters, and viral phenomena such as a jet-ski-riding canine nicknamed "Cool Dog."</p><p>These concealed features and the ensuing community guides function as modern paratexts, transforming player engagement into a powerful form of organic marketing. This widespread integration highlights the evolution of video games from marginal pastimes into culturally dominant media that increasingly shape broader mainstream culture rather than merely reflecting it.</p>
+<p>Dec 4 · <a href="https://theconversation.com/from-keith-richards-to-cool-dog-gta-6s-easter-eggs-reveal-how-games-have-moved-from-the-edges-of-culture-to-the-centre-298223">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Ars Technica Launches 2026 Charity Drive Supporting Child&#x27;s Play and EFF</h2>
 <a name="story-29320"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity-1152x648.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ars Technica has launched its annual charity drive, encouraging readers to contribute to Penny Arcade’s Child’s Play charity and the Electronic Frontier Foundation. The campaign supports initiatives that provide toys and games to hospitalized children worldwide and defend digital rights and internet freedom.</p><p>Participants who submit proof of their donation by January 4, 2027, are entered into a sweepstakes to win hardware, collectibles, and apparel valued at nearly $4,000. This year's drive aims to expand upon a fundraising history that has accumulated nearly $600,000 for charity since 2007.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29107"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2F01-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has introduced new watchOS beta features, Live Rewind and Siri Recap, for the Apple Watch Series 12 and Ultra 4 that continuously listen to, transcribe, and summarize surrounding audio. Designed to help users recall recent remarks or daily conversations, the tools process raw audio on-device inside secure enclaves before deleting it and generating AI summaries via Private Cloud Compute.</p><p>Testing reveals that the features can inadvertently capture nearby conversations that wearers are not participating in, raising significant privacy and social consent concerns. While Apple incorporates privacy protections such as on-device processing, automatic deletion, and exclusion of sensitive identifiers, the ambient nature of the recording means bystanders may be recorded without their knowledge or explicit consent.</p>
 <p>Dec 2 · <a href="https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/">404media.co</a> | <a href="https://support.apple.com/en-us/148354">support.apple.com</a> | <a href="https://news.ycombinator.com/item?id=50729390">hacker news</a></p>
-<br clear="all" />
-
-<h2>NESDev Compo 2026</h2>
-<a name="story-29123"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1nLzMzMTUwNDc5LmdpZg%3D%3D%2Foriginal%2FIq%252BeXT.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The NESDev Compo 2026 is an annual homebrew competition challenging developers to build new games and tools for the original Nintendo Entertainment System and Famicom hardware. Submissions are divided into a competitive Game category requiring Mapper 28 compatibility and up to 64KB of ROM with no PRG-RAM, and a non-competitive Tools and Toys category.</p><p>The event strictly prohibits generative AI tools for any art, code, or music, celebrating human-created content within 1980s technical constraints. Organizers intend to compile top entries into a physical multi-cart release, continuing a long-standing tradition of the NES homebrew community.</p>
-<p>Dec 2 · <a href="https://itch.io/jam/nesdev-compo-2026">itch.io</a> | <a href="https://lobste.rs/s/lxrinx/nesdev_compo_26">lobsters</a></p>
 <br clear="all" />
 
 ---
