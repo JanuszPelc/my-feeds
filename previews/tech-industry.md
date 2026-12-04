@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>GPU Rental Prices Maintain Stability Amid Nvidia Scandals and New Export Curbs</h2>
+<a name="story-29273"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2025%2F12%2FGemini_Generated_Image_yl4xh2yl4xh2yl4x-1-728x397.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Despite recent scandals surrounding Nvidia and new export restrictions on advanced chips destined for China, market indicators show that GPU rental prices and compute demand remain steady. Data from index providers such as SemiAnalysis, SiliconData, and Ornn indicate that spot prices for hardware like Nvidia's B200 chips have remained resilient, showing no widespread collapse in compute demand.</p><p>While some short-term adjustments followed remote access bans and restrictions, neocloud pricing and overall corporate backstops continue to support high utilization rates. However, industry analysts note potential long-term risks, including a widening gap between falling token prices and rising rental costs, alongside concerns over future data center installation bottlenecks.</p>
+<p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Ford Bringing BlueCruise Hands-Free Driving to Sub-$30,000 Fathom Electric Truck</h2>
 <a name="story-29224"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2Fchorus%2Fuploads%2Fchorus_asset%2Ffile%2F22443198%2FBlueCruise_Mustang_Mach_E_01.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ford plans to equip its upcoming sub-$30,000 Fathom electric truck with the hardware required for its BlueCruise hands-free highway driving system. Developed by Ford subsidiary Latitude AI, the system aims to democratize partial autonomy by avoiding luxury price tags and expensive hardware stacks like lidar or high-end Nvidia chips.</p><p>At launch, the Fathom will support on-ramp-to-off-ramp driving on pre-mapped highways using a camera-and-radar setup, with plans to evolve toward point-to-point navigation through software updates and additional sensors. Ford is leveraging over 1 billion miles of accumulated BlueCruise data and in-house data centers to train its driving models without relying on costly third-party cloud infrastructure.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29136"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd1rldr9jdodfaa.cloudfront.net%2Fimages%2F01K7EZPMQNYNP77FFWGYGVYZ0P%2F20251013_143059_2204180374.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Twitch CEO Dan Clancy has announced that he is stepping down from his role after nearly four years as chief executive and seven years total at the company. He will remain in the position until a successor is found and will assist with the leadership transition before planning to stream regularly on the platform.</p><p>Clancy took over as CEO in March 2023 following the departure of co-founder Emmett Shear, steering the live-streaming platform through a period marked by layoffs, creator revenue disputes, and the implementation of controversial generative AI tools, including content training defaults and AI brand deal evaluations.</p>
 <p>Dec 2 · <a href="https://kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686">kotaku.com</a> | <a href="https://blog.twitch.tv/en/2026/12/02/thank-you-twitch/">blog.twitch.tv</a> | <a href="https://www.reddit.com/r/technology/comments/1yb4xtp/twitch_ceo_dan_clancy_has_resigned/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Jensen Huang Appears at Nvidia GTC Conference Following Capitol Hill Testimony</h2>
-<a name="story-29124"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnvidia-ceo-jensen-huang-arrives-150576668.jpg%3Fquality%3D75%26strip%3Dall%26w%3D2048&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC developer conference in Washington, D.C., following his testimony on Capitol Hill. Huang had missed the opening day of the event due to congressional questioning regarding export control compliance and chip sales to China.</p><p>The conference schedule had been planned before Huang faced inquiries concerning his relationship with a neocloud executive alleged to be an intelligence asset. Attendees noted a distinct shift in atmosphere during his absence on the first day before his unexpected arrival on Wednesday.</p>
-<p>Dec 2 · <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html">cnbc.com</a></p>
 <br clear="all" />
 
 ---
