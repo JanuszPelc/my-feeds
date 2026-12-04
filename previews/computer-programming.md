@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Kitson P. Kelly Reflects on Deno&#x27;s Demise and Team&#x27;s Move to Cloudflare</h2>
+<a name="story-29295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkitsonkelly.com%2Fposts%2Fdemise-of-deno%2Fhero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Former Deno core contributor Kitson P. Kelly reflects on the wind-down of the runtime project following the announcement that its creators are joining Cloudflare. He examines the internal and external pressures that strained the platform, including the compromises required to achieve Node.js compatibility and the shifting dynamics of the developer tooling ecosystem.</p><p>Tracing Deno's evolution from its early days under Ryan Dahl to its focus on edge computing and developer experience, Kelly argues that the platform ultimately struggled to remain viable in an era dominated by agentic coding tools. He concludes that transitioning to Cloudflare is a pragmatic step that gives the core team sustainable organizational support to continue solving difficult technical problems.</p>
+<p>Dec 3 · <a href="https://kitsonkelly.com/posts/demise-of-deno">kitsonkelly.com</a> | <a href="https://lobste.rs/s/ikt7eo/demise_deno">lobsters</a></p>
+<br clear="all" />
+
 <h2>Mitos Text Editor Emerges as Successor to Helix</h2>
 <a name="story-29289"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic1.xdaimages.com%2Fwordpress%2Fwp-content%2Fuploads%2Fwm%2F2025%2F04%2Fdownload-helix.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Thibault Martin evaluates Mitos, a hard fork of the Helix text editor created by project contributor matoous. Helix has faced extended periods without a release and lacked a clear governance model, leaving the project vulnerable to maintainer burnout and stagnation.</p><p>While Mitos currently trades some stability for rapid feature development, it enables faster experimentation and bolder architectural changes. The project has begun addressing long-term governance structures and is now accessible via Homebrew for broader testing.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29095"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F68423216%2F97669562-5742bf80-1abf-11eb-8dd2-c5b3688f7135.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Drew DeVault has released Hare 0.26.3, introducing a variety of bug fixes, standard library enhancements, and new language features for the systems programming language. The release maintains compatibility with version 1.3 of QBE while setting the stage for future updates.</p><p>Key additions include concise if..let expressions, flexible module configuration through hare.ini files, compile-time @defined checks, and a new crypto::x509 module for certificate parsing and validation. The release also implements several breaking changes, such as splitting low-level runtime components into rt::, sys::, and arch:: namespaces, alongside a preview of an upcoming mutability overhaul.</p>
 <p>Dec 2 · <a href="https://harelang.org/blog/2026-12-01-hare-0.26.3-released/">harelang.org</a> | <a href="https://lobste.rs/s/ilslmt/hare_0_26_3_released">lobsters</a></p>
-<br clear="all" />
-
-<h2>Taylor Otwell Releases First Beta of Laravel Rust</h2>
-<a name="story-29083"><img src="https://wsrv.nl/?url=https%3A%2F%2Fitsumarfarooq.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fres.cloudinary.com%2Fdpwobw4um%2Fimage%2Fupload%2Fv1796190291%2Fblogs%2FLaravel_Rust_blog_thumbnail_design_86f89d4b.jpg%26w%3D750%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Laravel creator Taylor Otwell has released the first beta of Laravel Rust, bringing the full-stack philosophy, conventions, and feature set of the PHP framework into idiomatic Rust. Built on Axum and Tokio for an asynchronous, high-performance core, the framework includes built-in routing, database models, typed validation, authentication, queues, durable workflows, mail, and real-time WebSockets via an included Reverb server.</p><p>Designed for the AI era with built-in agent skills and strict compile-time checks, internal benchmarks show Laravel Rust running significantly faster than Laravel PHP while consuming fewer resources. The framework is near feature parity with Laravel PHP upon release, with deployment support available through Laravel Cloud alongside standard binary distribution.</p>
-<p>Dec 2 · <a href="https://laravel.com/blog/introducing-laravel-for-rust">laravel.com</a> | <a href="https://lobste.rs/s/olmjh7/introducing_laravel_rust">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50725980">hacker news</a></p>
 <br clear="all" />
 
 ---
