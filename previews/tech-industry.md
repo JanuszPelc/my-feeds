@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Waymo Discusses Tender Offer Valuing Company at About $140 Billion</h2>
+<a name="story-29283"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FGND4SH5NT5KCBK4WTHSZYLF65U.jpg%3Fauth%3D9031506f6831b96cced0a4880b41c4a10ac387916462b72f9a8da27500cfcf6b%26width%3D1200%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Alphabet Inc.’s Waymo is in discussions regarding a potential employee share sale that would value the autonomous vehicle company at approximately $140 billion. Blackstone Inc. and Sequoia Capital are reportedly in talks to co-lead the tender offer.</p><p>The company is considering raising about $500 million through the transaction, though negotiations remain in early stages and terms are subject to change. The reported valuation follows a previous $16 billion funding round earlier in the year that valued the firm at $126 billion.</p>
+<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Foundation CEO Sankaet Pathak Fires Co-Founder Mike LeBlanc Amid Loan Dispute and Lawsuit</h2>
 <a name="story-29282"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.therobotreport.com%2Fwp-content%2Fuploads%2F2025%2F12%2FMikeLeBlancHeadshot.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Foundation Future Industries CEO Sankaet Pathak fired co-founder Mike LeBlanc following a dispute over a $4.6 million company loan Pathak used to purchase a California home. LeBlanc subsequently filed a wrongful termination lawsuit in Los Angeles Superior Court, accusing Pathak of making false representations to investors regarding the loan and firing him after he pressed for repayment to ease the startup's cash crunch.</p><p>The leadership shake-up coincides with ongoing financial instability at Foundation, including missed payroll cycles and a loss of employee health coverage. The humanoid robot startup, which has faced scrutiny over Pathak's background with the failed fintech company Synapse and its connections to the Trump family, is currently seeking emergency financing and a major investment from a South Korean conglomerate.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29181"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfcebe4d-27ed-4f21-900f-12dc762cff62_750x500.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese memory manufacturer ChangXin Memory Technologies (CXMT) plans to invest 900 million yuan (US$135 million) for a 20 per cent stake in the custom chip subsidiary of Shanghai-listed ASR Microelectronics. According to an exchange filing, the transaction establishes a dedicated vehicle to target domestic edge AI chip design amid surging demand for home-grown semiconductors.</p><p>The deal marks CXMT's strategic expansion beyond its core DRAM business as tightening United States export restrictions compel Chinese technology firms to build out local supply chains for artificial intelligence applications. ASR Microelectronics will waive its preemptive rights for the funding round, reducing its ownership stake in the subsidiary accordingly.</p>
 <p>Dec 3 · <a href="https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs">scmp.com</a></p>
-<br clear="all" />
-
-<h2>Meta Updates Facebook Dating With AI Features and Instagram Integration</h2>
-<a name="story-29174"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhelios-i.mashable.com%2Fimagery%2Farticles%2F06SOWwcxxnzLHQVa2gmwb8U%2Fhero-image.fill.size_1248x702.v1758636529.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta Platforms is updating its Facebook Dating platform with new artificial intelligence capabilities, including quizzes and long-term memory designed to help its AI assistant generate better matches. The update also introduces a direct Instagram photo and profile import feature to streamline profile creation for users.</p><p>The changes aim to enhance user experience and engagement on the matchmaking service by leveraging advanced conversational and recommendation tools. These additions reflect Meta's ongoing integration of generative artificial intelligence across its core social media ecosystems.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-02/facebook-dating-updated-with-new-ai-features-improved-instagram-integration">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
