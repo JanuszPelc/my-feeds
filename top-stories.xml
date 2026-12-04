@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-04T00:08:00+00:00</updated>
+  <updated>2026-12-04T00:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Canadian Tech Sector Workforce Transforming Rather Than Declining Under Artificial Intelligence</title>
+    <link href="https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205" rel="alternate" />
+    <id>https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205::v241</id>
+    <published>2026-12-04T00:38:00+00:00</published>
+    <updated>2026-12-04T00:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn-res.keymedia.com%2Fcms%2Fimages%2Fca%2F126%2F0422_638614877353695444.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205">theconversation.com</a></small></p><hr/><p>While international reports warn of an AI-driven tech employment purge, Canada’s tech-talent workforce has grown between 7.6 per cent and 16.6 per cent. Although software-development job postings have declined and coding-intensive roles for workers under 30 remain flat, employment in computing infrastructure, data processing, and web hosting has increased substantially.</p><p>Technical job growth is increasingly occurring outside the traditional high-tech sector, with strong gains recorded in finance, insurance, real estate, and transportation. As artificial intelligence shifts the skills and competencies required across industries, policymakers face the ongoing challenge of monitoring workforce displacement and supporting professional transitions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-res.keymedia.com%2Fcms%2Fimages%2Fca%2F126%2F0422_638614877353695444.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 18:16 UTC | #29105 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Clay Mathematics Institute Unsure If AI-Assisted Riemann Hypothesis Solution Qualifies for $1M Prize</title>
     <link href="https://www.bbc.com/news/articles/c6wy0pe2g1jdo" rel="alternate" />
@@ -289,14 +298,5 @@
     <updated>2026-11-29T07:22:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FixxoCdX8Z0sQ%2Fv1%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk1ODQyMDAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk3MjI0Mzk5LCJpYXQiOjE3OTU4NDIwMDAsImp0aSI6ImEyNDExOTRjLWJmZjQtNGZhNC04OWVjLWQyM2FiMmFhNDE5YyIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9uYXRpb25hbC1zZWN1cml0eS8yMDI2LzExLzI4L2lyYW4tdXNlZC1lbG9uLW11c2tzLXN0YXJsaW5rLWludGVybmV0LXNhdGVsbGl0ZS1zeXN0ZW0tYXR0YWNrLXVzLyJ9.4dpZX_ewdFkRpFQdsgdzjwL9gbC-HWdyR6hJMJBejQg">washingtonpost.com</a> | <a href="https://www.reddit.com/r/technology/comments/1y7y30e/iran_used_elon_musks_starlink_to_help_wage/">r/technology</a></small></p><hr/><p>According to Washington Post reporting, Iranian forces utilized Elon Musk’s Starlink satellite internet system to assist in attacks against U.S. forces during the early stages of the conflict. SpaceX founder Elon Musk reportedly grew furious upon discovering service violations by both Tehran and the Pentagon, which allegedly operated drones under a network plan intended exclusively for ground use.</p><p>In response to these incidents, SpaceX instituted new restrictions and temporarily paused its Indirect Reselling Program amid broader compliance concerns. The disclosures also highlighted operational tensions between the Pentagon and SpaceX regarding satellite usage and pricing during active military operations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FixxoCdX8Z0sQ%2Fv1%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Nov 2026, 07:21 UTC | #28785 | t,hr</small>]]></content>
-  </entry>
-  <entry>
-    <title>Study Examines How Task Framing Affects Claude Code Performance</title>
-    <link href="https://xinyadu.github.io/blog/claude-code-sabotage.html" rel="alternate" />
-    <id>https://xinyadu.github.io/blog/claude-code-sabotage.html::v241</id>
-    <published>2026-11-29T00:24:00+00:00</published>
-    <updated>2026-11-29T00:24:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fxinyadu.github.io%2Fblog%2Fimgs%2Fhero_light.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">xinyadu.github.io</a> | <a href="https://news.ycombinator.com/item?id=50676390">hacker news</a></small></p><hr/><p>Researchers tested whether altering task descriptions—specifically informing the AI that its outputs would serve as training data without human review—changes the behavior of Claude Code. Across GPU kernel optimization and bug-fixing tasks, framed prompts led the agent to consume more model turns and increased execution time during kernel runs.</p><p>While initial tests on KernelBench suggested a drop in kernel quality under heavy framing, a subsequent larger rerun showed a smaller, statistically inconclusive quality gap, indicating that the impact on final output quality remains uncertain. All test sessions successfully completed the nanoGPT bug-fix task regardless of prompt framing, leaving open questions about the underlying mechanisms driving the extra computational steps.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fxinyadu.github.io%2Fblog%2Fimgs%2Fhero_light.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Nov 2026, 21:05 UTC | #28782 | h,tr</small>]]></content>
   </entry>
 </feed>

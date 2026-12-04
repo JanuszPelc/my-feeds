@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Bayer&#x27;s &#x27;Feed a Bee&#x27; Campaign Used to Counter Pesticide Regulations, Documents Show</h2>
+<a name="story-29291"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.croplife.com%2Fwp-content%2Fuploads%2F2014%2F10%2FBayer-Bee-Care-Center.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Leaked public relations documents show that German pesticide manufacturer Bayer utilized its multi-million-dollar "Feed a Bee" campaign and related PR initiatives to stall government regulations on neonicotinoids in the United States. Developed alongside firms like Porter Novelli and BBDO between 2012 and 2019, the campaign aimed to protect the company's public support by shaping opinion, neutralizing critics, and framing safety concerns regarding pollinator declines as junk science.</p><p>The documents reveal that Bayer's strategy successfully surpassed its political objectives by helping lobbyist groups block anti-pesticide legislation across multiple states while generating widespread positive media coverage. Despite mounting scientific evidence linking neonicotinoids to severe pollinator losses and subsequent restrictions in states like New York and Vermont, Bayer continues to lobby against further regulation amid ongoing lawsuits regarding environmental and health damages.</p>
+<p>Dec 3 · <a href="https://www.grilled.media/feed-a-bee/">grilled.media</a> | <a href="https://news.ycombinator.com/item?id=50746447">hacker news</a></p>
+<br clear="all" />
+
 <h2>Majestic Labs Secures $600 Million in Orders for Prometheus AI Servers</h2>
 <a name="story-29211"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1558494949-ef010cbdcc31%3Fw%3D1200%26q%3D80%26h%3D630%26fit%3Dcrop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI hardware startup Majestic Labs has secured more than $600 million in customer orders for its Prometheus memory-first AI servers. The company will not book revenue until the machines ship and perform as promised, with lead customers scheduled to receive units in the second half of 2027.</p><p>Founded by former engineers from Google and Meta, Majestic Labs is positioning the Prometheus system as a challenger to Nvidia's GPU dominance in AI workloads. The server pairs Arm cores with up to 128TB of memory to address data bottlenecks in agentic AI processing without relying on traditional graphics processing units.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29112"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.evshift.com%2Fwp-content%2Fuploads%2F2026%2F03%2F1774324001_musk-768x574.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100 million square feet of semiconductor manufacturing space. The project advances ahead of a potential merger intended to combine Elon Musk’s major business enterprises.</p><p>The initiative aims to scale up advanced chip production to support growing artificial intelligence and hardware demands across Musk's companies. This collaboration reflects the deepening integration of resources and infrastructure between Tesla, SpaceX, and related ventures.</p>
 <p>Dec 2 · <a href="https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Instagram Limits Reach of Undisclosed Realistic AI-Generated Content</h2>
-<a name="story-29126"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIG_-AI-metadata-bottom-sheet_1x1-black.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Instagram has announced policy updates to restrict the reach of realistic AI-generated content that lacks proper disclosure. Posts that could be mistaken for authentic photos must now carry an AI label, while stylized works such as cartoons and minor edits are exempt.</p><p>Under the updated rules, unlabeled realistic AI posts will be excluded from recommendations to new audiences, and repeat offenders risk losing recommendation eligibility for their entire profile. Additionally, Meta is updating Facebook pages to use an "AI-generated Page" label for accounts posting AI content featuring generated people, applying similar distribution restrictions to non-compliant pages.</p>
-<p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/">techcrunch.com</a> | <a href="https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/">about.fb.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yb35op/instagram_bans_unlabeled_realistic_ai_content/">r/technology</a></p>
 <br clear="all" />
 
 ---

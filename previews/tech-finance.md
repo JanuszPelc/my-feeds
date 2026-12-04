@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Hiverge Raises $40 Million for AI Algorithm Discovery Engine</h2>
+<a name="story-29219"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datocms-assets.com%2F182050%2F1770303349-68d180f011e5fec3e17b1448_hiverge-20d.webp%3Fauto%3Dformat%2Ccompress%26crop%3Dfocalpoint%26fit%3Dcrop%26w%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI startup Hiverge has raised $40 million in a funding round led by Plural, with participation from Nvidia. Founded by former Google DeepMind researchers in the UK, the company develops an automated discovery engine designed to help businesses create and optimize complex algorithms.</p><p>The platform uses a sandboxed "society of agents" to parallelize the search, testing, and evolution of algorithms for specific corporate use cases. This latest capital injection builds upon earlier seed funding to accelerate the commercial deployment of its automated algorithm-design technology.</p>
+<p>Dec 3 · <a href="https://www.forbes.com/sites/timkeary/2026/12/03/ex-deepmind-researchers-raise-40-million-for-an-ai-discovery-engine/">forbes.com</a></p>
+<br clear="all" />
+
+<h2>Antidote Health Raises $200 Million in Series B Funding Led by Flint Capital</h2>
+<a name="story-29221"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5610AQFPeMBvfvIV6A%2Fimage-shrink_1280%2Fimage-shrink_1280%2F0%2F1687104025343%3Fe%3D2147483647%26v%3Dbeta%26t%3D9ys3pqJHDEuqZtjFGrdMOQaRDQzz6i16N68xADSdPiY&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Antidote Health, an AI-powered health insurer offering virtual primary care services, has secured $200 million in a Series B funding round led by Flint Capital. The financing values the company at $1.2 billion.</p><p>The capital injection supports the expansion of the company's virtual health insurance and care delivery model, which integrates artificial intelligence into primary care operations.</p>
+<p>Dec 3 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/03/antidote-200-million-series-b-flint-capital">axios.com</a></p>
+<br clear="all" />
+
 <h2>Roger Healthcare Secures $30 Million Series A Funding for AI Nursing App</h2>
 <a name="story-29207"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.simbo.ai%2Fblog%2Fwp-content%2Fuploads%2F2024%2F08%2F98211-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Roger Healthcare has raised $30 million in a Series A funding round led by M13, with participation from SignalFire, Digital Health Venture Partners, Underdog Labs, and Berkeley SkyDeck. The company develops AI-powered software designed to reduce clinical documentation burdens for home health nurses.</p><p>Founded by individuals with personal experience with nursing administration challenges, the startup's app uses AI to record home visits, filter out background noise, and draft clinical notes while flagging missing details. Roger reports that its technology reduces documentation time from two hours to fifteen minutes, while client agencies have experienced increased revenue capacity and reduced staff turnover.</p>
@@ -81,18 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29051"><img src="https://wsrv.nl/?url=https%3A%2F%2F247wallst.com%2Fog%2Fcard%2F01m8ss1pn82m1rfr39r7bnsxjy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Marvell Technology Inc. reported third-quarter revenue of $3.16 billion, marking a 52% increase year-over-year that aligned with market estimates. The chipmaker also provided a sales forecast for the current quarter that surpassed the average analyst estimate while falling short of the highest expectations on Wall Street.</p><p>The financial results underscore the ongoing demand for data infrastructure solutions even as investors watch closely for signs of deceleration. Marvell's performance highlights the company's position within the semiconductor sector amid fluctuating market sentiment surrounding high-growth technology expectations.</p>
 <p>Dec 2 · <a href="https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations">bloomberg.com</a> | <a href="https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction">investor.marvell.com</a></p>
-<br clear="all" />
-
-<h2>Okta Reports Fiscal Third-Quarter 2027 Results and Light Guidance</h2>
-<a name="story-29047"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.okta.com%2Fcontent%2Fokta-www%2Fus%2Fen-us%2Fnewsroom%2Fpress-releases%2Fokta-announces-third-quarter-fiscal-year-2026-financial-results%2F_jcr_content%2Froot%2Fcontainer_wrapper%2Fcontainer_main%2Fcontainer_right%2Fcontainer%2Fimage.coreimg.gif%2F1771256235901%2Fearnings-q3-fy26-gif.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Okta reported fiscal third-quarter revenue of $834 million and adjusted earnings of $1.04 per share, surpassing Wall Street expectations, while net income rose to $121 million. Despite the beat, the identity management and security platform issued fourth-quarter guidance that fell short of analyst forecasts.</p><p>Following the report, Okta shares declined about 10%. CEO Todd McKinnon emphasized steady demand driven by enterprise investments in security infrastructure and artificial intelligence agents, noting that remaining performance obligations reached $5.02 billion.</p>
-<p>Dec 2 · <a href="https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html">cnbc.com</a> | <a href="https://investor.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx">investor.okta.com</a></p>
-<br clear="all" />
-
-<h2>AI Browser Startup Kernel Raises $60 Million in Series B Funding</h2>
-<a name="story-29042"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcommunity.microsoft.com%2Ft5%2Fs%2Fgxcuf89792%2Fimages%2FbS00MzYzMTIxLWJyZkNwNQ%3Fimage-dimensions%3D999x554%26revision%3D7&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI startup Kernel has secured $60 million in a Series B funding round led by Lightspeed Venture Partners, valuing the San Francisco-based company at $600 million. The company builds cloud-based browsers designed specifically for AI agents to navigate websites, maintain user login sessions, bypass bot blockers, and execute tasks.</p><p>The investment reflects growing venture capital interest in infrastructure for the agentic economy as consumer-facing AI tools increasingly handle online shopping and administrative tasks. Kernel operates alongside payment partners like Visa and Stripe, competing in an emerging category of agent-first browser infrastructure alongside firms like Browserbase.</p>
-<p>Dec 2 · <a href="https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m">semafor.com</a> | <a href="https://www.kernel.sh/blog/series-b-announcement">kernel.sh</a></p>
 <br clear="all" />
 
 ---
