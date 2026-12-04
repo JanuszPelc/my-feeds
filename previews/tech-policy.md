@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>New York Times Profiles Financier Kang Wei Amid Nvidia and China Ties Investigation</h2>
+<a name="story-29331"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstaticimg.publishstory.co%2Fthumb%2F135710820.cms%3Fimgsize%3D2228094%26width%3D1280%26height%3D720%26resizemode%3D4&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The New York Times has published a profile of Kang Wei, a Chinese financier and husband of Alice Huang, detailing his past financial activities and U.S. official assessments alleging deeper ties to China's Ministry of State Security than previously understood.</p><p>The report follows intense scrutiny surrounding his wife's connections to Nvidia and its leadership, while separate investigations have linked Kang's business network to multi-billion-dollar, Beijing-backed data center projects and his role in cross-border technology investments.</p>
+<p>Dec 4 · <a href="https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Republicans Push Back Against Trump Over Nvidia and China Policies</h2>
 <p>Congressional Republicans are increasingly clashing with President Trump over his defense of Nvidia CEO Jensen Huang and the administration's handling of semiconductor exports to China. Lawmakers across multiple committees have launched investigations, authorized subpoenas, and criticized the White House for allegedly compromising national security and allowing advanced U.S. chips to reach Chinese entities.</p><p>The deepening rift highlights a rare fracture in Trump's political backing, with close allies privately warning that support could erode further if investigations reveal the administration knowingly undermined national security to benefit Nvidia. Amid revelations regarding export-control drafts and uninvestigated chip smuggling allegations, lawmakers continue scrutinizing the intersection of commercial interests and geopolitical risk.</p>
 <p>Dec 4 · <a href="https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang">axios.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29222"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FScreenshot-2026-12-03-at-9.35.11---AM-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Texas-based graphic designer has been sentenced to 15 years in prison followed by a lifetime of supervised release for providing material support to ISIS and lying to the FBI. Anas Said pleaded guilty in July to concealing his role in creating and disseminating propaganda posters and videos for the terrorist organization.</p><p>Court filings following his 2024 arrest detailed extensive collaboration with a senior ISIS manager who critiqued his layout choices and image transparency. Prosecutors also presented evidence at his sentencing hearing that Said had considered using a weapon to carry out a mass casualty attack.</p>
 <p>Dec 3 · <a href="https://www.404media.co/graphic-designer-for-isis-sentenced-to-15-years-in-prison/">404media.co</a> | <a href="https://www.justice.gov/opa/pr/isis-supporter-sentenced-15-years-prison-concealing-his-role-creating-and-disseminating-0">justice.gov</a></p>
-<br clear="all" />
-
-<h2>Airwars and AI Now Institute Launch Anatomy of an AI Kill Chain Interactive</h2>
-<a name="story-29269"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeveloper-blogs.nvidia.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fimage2-2-png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Airwars and the AI Now Institute have released a digital interactive project titled "Anatomy of an AI Kill Chain," which examines the integration of artificial intelligence into modern military operations. The project traces a fictional scenario between two warring nations to demonstrate how automated decision support systems, geofencing, natural language translation, and social scoring algorithms are applied across military targeting phases.</p><p>The initiative highlights critical operational hazards, including algorithmic over-classification of civilians, translation errors caused by large language models, and compressed decision-making timelines that promote automation bias. By dissecting these technological vulnerabilities, the project aims to expose the risks of relying on flawed automated data in high-stakes combat environments.</p>
-<p>Dec 3 · <a href="https://ai-killchain.airwars.org">ai-killchain.airwars.org</a> | <a href="https://news.ycombinator.com/item?id=50742477">hacker news</a></p>
 <br clear="all" />
 
 ---
