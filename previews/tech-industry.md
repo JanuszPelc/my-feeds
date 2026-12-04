@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Walmart Names Rohit Bhagat as Flipkart Group CEO</h2>
+<a name="story-29278"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbsmedia.business-standard.com%2F_media%2Fbs%2Fimg%2Farticle%2F2022-09%2F15%2Ffull%2F1663253421-8179.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Walmart has appointed former BlackRock Asia Pacific chairman Rohit Bhagat as the executive chair and chief executive of Flipkart Group, effective February 2027. Bhagat succeeds Kalyan Krishnamurthy, who departed after more than a decade following reports of disagreements with Walmart regarding IPO timelines and operational profitability targets.</p><p>Flipkart continues to face intense competition in India's e-commerce sector from Amazon and rapidly growing quick-commerce startups. The leadership change aligns with Walmart's push for improved financial performance and strategic realignment as the Indian digital commerce group prepares for its eventual public listing.</p>
+<p>Dec 4 · <a href="https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html">cnbc.com</a> | <a href="https://stories.flipkart.com/announcement/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group">stories.flipkart.com</a></p>
+<br clear="all" />
+
 <h2>Meta CTO Andrew Bosworth and Designer Alan Dye Discuss Apple Relationship and AI Transition</h2>
 <a name="story-29253"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.toiimg.com%2Fthumb%2Fmsid-125012323%2Cwidth-1280%2Cheight-720%2Cimgsize-1451794%2Cresizemode-6%2Coverlay-toi_sw%2Cpt-32%2Cy_pad-600%2Fphoto.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta Platforms Inc. Chief Technology Officer Andrew Bosworth and designer Alan Dye discussed the company's evolving relationship with Apple Inc. and its ongoing artificial intelligence transition in a recent interview. Bosworth characterized the historically tense corporate dynamic between the two tech giants as steadily improving day by day.</p><p>Alan Dye, who previously oversaw design at Apple before moving to Meta to lead a creative studio within Reality Labs, provides a unique perspective on cross-industry collaboration. The discussion highlights how both companies are navigating shifting competitive priorities in spatial computing and advanced software development.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29166"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F69f102839244129ecb2f8f33%3Fformat%3Djpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has reversed its plan to cut off SpaceX-owned Grok Build, formerly known as Cursor, from its AI models after reaching a new agreement that maintains access and expands Astra model availability. The deal introduces stricter safeguards regarding model usage and outputs, completely overriding an earlier August decision to phase out the integration.</p><p>The policy shift follows a turbulent period between OpenAI and SpaceX CEO Elon Musk marked by high-profile legal battles. By maintaining model access in a popular developer product, OpenAI retains a major presence as it pursues revenue growth ahead of an anticipated public offering, while SpaceX preserves model flexibility following its acquisition of the platform.</p>
 <p>Dec 3 · <a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/">techcrunch.com</a> | <a href="https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/">openai.com</a></p>
-<br clear="all" />
-
-<h2>Google Plans $17 Billion Data Center Campus in Georgia</h2>
-<a name="story-29148"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.google%2Fstatic%2Fblogv2%2Fimages%2Fgoogle-1440x754.jpg%3Fversion%3Dpr20261117-1738&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google plans to invest $17 billion to build a new data center campus in Columbia County, Georgia. The multi-building project is set to create approximately 450 long-term operational roles alongside thousands of construction positions.</p><p>The announcement follows a similar $17 billion infrastructure project unveiled in Wyoming the previous month, as the company scales its capacity to meet rising demand for digital and artificial intelligence workloads.</p>
-<p>Dec 2 · <a href="https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/">reuters.com</a> | <a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/">blog.google</a></p>
 <br clear="all" />
 
 ---

@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;NSA Asks OpenAI and Anthropic to Pause Cryptography Research</h2>
+<a name="story-29272"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.noelshack.com%2Ffichiers%2F2026%2F49%2F3%2F1796243260-1000017457.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The National Security Agency recently asked artificial intelligence developers OpenAI and Anthropic to pause their cryptography research and restrict further work to a small team coordinating closely with the agency. The request followed recent discoveries and studies by AI firms regarding theoretical vulnerabilities in cryptographic algorithms.</p><p>The confidential warnings and subsequent federal interventions triggered widespread concern across technology and financial sectors, contributing to a sharp decline in Bitcoin and other cryptocurrencies. In response, federal agencies and cybersecurity experts have renewed calls for a rapid transition to quantum-resistant encryption standards.</p>
+<p>Dec 4 · <a href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?unlocked_article_code=1.VFE.f28J.N8JwGPx1-bwU&smid=url-share">nytimes.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yc4x72/openai_and_anthropic_disclosures_triggered_us/">r/technology</a></p>
+<br clear="all" />
+
 <h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;WireGuard Project Explores Post-Quantum Protocol Updates and Version 2</h2>
 <a name="story-29176"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcloudrps.com%2Fimages%2Fblog%2Fwireguard-cloud-native-vpn-explained%2Fnoise-protocol-handshake.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The WireGuard project is investigating protocol updates and planning a version 2 in response to recent mathematical and AI-driven advancements impacting cryptographic security. Project lead Jason Donenfeld outlined the developments in a mailing list post, noting that while the current protocol relies on elliptic curve cryptography, future iterations will need to adapt to new post-quantum primitives.</p><p>In the interim, Donenfeld recommends utilizing WireGuard's 256-bit pre-shared key option or running post-quantum key exchanges within an established tunnel to maintain security against emerging threats. Although transitioning away from the ergonomic advantages of elliptic curve cryptography presents challenges, the project intends to leverage WireGuard's versioned crypto design to roll out new primitives as they evolve.</p>
@@ -97,12 +103,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-29053"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.realpython.com%2Fmedia%2FAdvent-of-Code_Watermarked.2d5957556c51.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Advent of Code 2026 has launched its annual series of programming puzzles designed for participants of all skill levels. The event offers daily challenges throughout December that can be solved using any programming language.</p><p>The platform relies on corporate partnerships to sustain operations, listing sponsors such as Boot.dev and JPMorgan Chase. Participants can access the daily puzzle calendar directly through the event's official website.</p>
 <p>Dec 2 · <a href="https://adventofcode.com/2026">adventofcode.com</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="images/tech-consumer.png" width="28" align="texttop" /> &nbsp;Advent of Code 2026 Programming Puzzle Event Scheduled</h2>
-<a name="story-28920"><img src="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Advent of Code 2026 is an upcoming annual programming event consisting of a series of small algorithmic puzzles designed for a variety of skill levels. Participants can tackle daily challenges starting on December 1st.</p><p>The event is supported by corporate sponsors, including global proprietary trading firm Alber Blanc, and provides a platform for developers worldwide to test and improve their coding skills through practical problem-solving.</p>
-<p>Dec 2 · <a href="https://adventofcode.com/2026/">adventofcode.com</a> | <a href="https://lobste.rs/s/ckfcg1/advent_code_2026">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></p>
 <br clear="all" />
 
 ---
