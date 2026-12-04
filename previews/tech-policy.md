@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>MELURNA Research Reveals Banks Sharing Data Before Form Submission</h2>
+<a name="story-29381"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.melurna.com%2Fcms%2Fwp-content%2Fuploads%2F2026%2F12%2Fhashed-ssn-1024x667.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MELURNA researchers identified eight U.S. banks and credit unions that transmit hashed sensitive information to third-party platforms like X and Reddit while users are still filling out online account applications. The transmitted data includes Social Security numbers, email addresses, and various government IDs, occurring even if the user never clicks the "Submit" button.</p><p>Although the data is hashed, the study highlights that this method does not provide anonymity because platforms that already possess a user's raw data can match the hashes to existing accounts. The Federal Trade Commission (FTC) has corroborated this, noting that hashed identifiers remain deanonymizable and can be used to track users for advertising purposes.</p>
+<p>Dec 4 · <a href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/">melurna.com</a> | <a href="https://news.ycombinator.com/item?id=50759957">hacker news</a></p>
+<br clear="all" />
+
 <h2>New York Times Profiles Financier Kang Wei Amid Nvidia and China Ties Investigation</h2>
 <a name="story-29331"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstaticimg.publishstory.co%2Fthumb%2F135710820.cms%3Fimgsize%3D2228094%26width%3D1280%26height%3D720%26resizemode%3D4&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York Times has published a profile of Kang Wei, a Chinese financier and husband of Alice Huang, detailing his past financial activities and U.S. official assessments alleging deeper ties to China's Ministry of State Security than previously understood.</p><p>The report follows intense scrutiny surrounding his wife's connections to Nvidia and its leadership, while separate investigations have linked Kang's business network to multi-billion-dollar, Beijing-backed data center projects and his role in cross-border technology investments.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29206"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYEBtqayTQe4%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Independent secondhand booksellers worldwide are receiving large, unusual bulk orders for obscure and overstocked book inventories, with booksellers and industry observers suspecting the purchases are intended for artificial intelligence training data. These mass acquisitions involve thousands of titles shipped to single buyers, fueling widespread speculation across the used book market.</p><p>The surge in bulk purchases has been linked to initiatives like Anthropic's Project Panama, which involves acquiring and scanning physical print books to train large language models. While some booksellers view the high-volume sales as a welcome financial boost, others have raised concerns over the large-scale acquisition and potential destruction of physical literature for automated processing.</p>
 <p>Dec 3 · <a href="https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html?unlocked_article_code=1.VFE.Oz_S.6EZVjVRWY4Hc&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Texas Graphic Designer Anas Said Sentenced to 15 Years for ISIS Support</h2>
-<a name="story-29222"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FScreenshot-2026-12-03-at-9.35.11---AM-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A Texas-based graphic designer has been sentenced to 15 years in prison followed by a lifetime of supervised release for providing material support to ISIS and lying to the FBI. Anas Said pleaded guilty in July to concealing his role in creating and disseminating propaganda posters and videos for the terrorist organization.</p><p>Court filings following his 2024 arrest detailed extensive collaboration with a senior ISIS manager who critiqued his layout choices and image transparency. Prosecutors also presented evidence at his sentencing hearing that Said had considered using a weapon to carry out a mass casualty attack.</p>
-<p>Dec 3 · <a href="https://www.404media.co/graphic-designer-for-isis-sentenced-to-15-years-in-prison/">404media.co</a> | <a href="https://www.justice.gov/opa/pr/isis-supporter-sentenced-15-years-prison-concealing-his-role-creating-and-disseminating-0">justice.gov</a></p>
 <br clear="all" />
 
 ---
