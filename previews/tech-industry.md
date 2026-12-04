@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Panthalassa Raises $250 Million for Wave-Powered Floating AI Data Centers</h2>
+<a name="story-29308"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd27aquackk44od.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F05%2F08193222%2FPanthalassa-1024x640.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Oregon-based startup Panthalassa is developing a network of floating power plants and AI data centers powered by ocean waves. The company recently secured $250 million in funding at a reported $1.95 billion valuation to build these offshore nodes, which are designed to provide high-compute infrastructure for artificial intelligence by leveraging wave energy.</p><p>The startup’s offshore approach serves as an alternative to proposed space-based data centers, aiming to solve the massive electricity and cooling demands of generative AI. By tapping into the Pacific Ocean's waves, Panthalassa seeks to bypass terrestrial land-use constraints and grid limitations while creating a scalable source of power for the AI industry.</p>
+<p>Dec 4 · <a href="https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw">wsj.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Ends November With $50 Billion in Annualized Revenue</h2>
 <p>OpenAI concluded November with $50 billion in annualized revenue, matching the figure from two months prior and falling approximately 20% short of the company's internal projections for the quarter. The numbers reflect a period where revenue growth remained flat relative to previous expectations.</p><p>The figures highlight shifting financial milestones for leading artificial intelligence firms as they scale operations and pursue projected targets. The reported metrics offer insight into OpenAI's current financial trajectory amid broader industry developments.</p>
 <p>Dec 4 · <a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yccbm1/openai_trails_internal_targets_in_yearend_push_to/">r/technology</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29211"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1558494949-ef010cbdcc31%3Fw%3D1200%26q%3D80%26h%3D630%26fit%3Dcrop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI hardware startup Majestic Labs has secured more than $600 million in customer orders for its Prometheus memory-first AI servers. The company will not book revenue until the machines ship and perform as promised, with lead customers scheduled to receive units in the second half of 2027.</p><p>Founded by former engineers from Google and Meta, Majestic Labs is positioning the Prometheus system as a challenger to Nvidia's GPU dominance in AI workloads. The server pairs Arm cores with up to 128TB of memory to address data bottlenecks in agentic AI processing without relying on traditional graphics processing units.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-rival-majestic-wins-600-million-in-orders-for-ai-server">bloomberg.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-3-majestic-labs-lands-over-600-million-in-customer-orders-as-prometheus-outperforms-leading-servers-for-agentic-ai-workloads">financialcontent.com</a></p>
-<br clear="all" />
-
-<h2>Arm CEO Rene Haas Negotiates New Pay Package Worth Hundreds of Millions</h2>
-<a name="story-29202"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2155382583%2Fphoto%2Fkey-speakers-at-computex-taipei.jpg%3Fs%3D594x594%26w%3Dgi%26k%3D20%26c%3DA16HTxdfxOf-mJ7-u4Q3B1uN4TGsjQ0ihPcEBMXQRTk%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Arm Chief Executive Rene Haas secured a new compensation package worth hundreds of millions of dollars based on the company's current share price. According to sources, Haas negotiated the deal over a weekend after leveraging interest from Nvidia.</p><p>The agreement places Haas among the highest-paid corporate leaders in the United States. The compensation follows previous discussions regarding executive pay structures and valuation milestones at the chip design firm.</p>
-<p>Dec 3 · <a href="https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e">ft.com</a></p>
 <br clear="all" />
 
 ---

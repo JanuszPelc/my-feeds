@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-04T03:26:00+00:00</updated>
+  <updated>2026-12-04T05:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Panthalassa Raises $250 Million for Wave-Powered Floating AI Data Centers</title>
+    <link href="https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw" rel="alternate" />
+    <id>https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw::v241</id>
+    <published>2026-12-04T05:03:00+00:00</published>
+    <updated>2026-12-04T05:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fd27aquackk44od.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F05%2F08193222%2FPanthalassa-1024x640.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw">wsj.com</a></small></p><hr/><p>Oregon-based startup Panthalassa is developing a network of floating power plants and AI data centers powered by ocean waves. The company recently secured $250 million in funding at a reported $1.95 billion valuation to build these offshore nodes, which are designed to provide high-compute infrastructure for artificial intelligence by leveraging wave energy.</p><p>The startup’s offshore approach serves as an alternative to proposed space-based data centers, aiming to solve the massive electricity and cooling demands of generative AI. By tapping into the Pacific Ocean's waves, Panthalassa seeks to bypass terrestrial land-use constraints and grid limitations while creating a scalable source of power for the AI industry.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fd27aquackk44od.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F05%2F08193222%2FPanthalassa-1024x640.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 15:09 UTC | #29308</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Ends November With $50 Billion in Annualized Revenue</title>
     <link href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv" rel="alternate" />
