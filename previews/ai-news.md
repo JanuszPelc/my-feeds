@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Sam McCandlish Reports Most 2026 Claude Models Trained Under 1e26 FLOPs</h2>
+<a name="story-29363"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fdata-insights%2Fopen-models-threshold%2Fopen-models-threshold.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic researcher Sam McCandlish stated that the majority of Claude models released in 2026, including those advancing frontier capabilities, were trained using less than 1e26 FLOPs of compute. He argued that higher compute thresholds can fail to capture powerful models.</p><p>The disclosure relates to ongoing policy debates regarding AI safety regulations and compute thresholds, aligning with Anthropic's advocacy for applying regulatory frameworks to models trained above 1e25 FLOPs under specific developer revenue and research conditions.</p>
+<p>Dec 4 · <a href="https://x.com/sam_mccandlish/status/2128885908955160845">x.com</a></p>
+<br clear="all" />
+
 <h2>Alibaba Releases Qwen4-35B-A3B Open-Weight Multimodal MoE Model</h2>
 <a name="story-29352"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fimg%2F1796377027-PqImL8ZObdegY6hVjRFJca5B.jpg%3Fwidth%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alibaba has released Qwen4-35B-A3B, the first open-weight model in the Qwen4 series, licensed under Apache 2.0. The native multimodal mixture-of-experts model features 35 billion total parameters with approximately 3 billion activated per step and supports a native context window of 1 million tokens.</p><p>Designed for local execution and high-efficiency performance, the model outperforms the dense Qwen3.8-27B while matching Qwen3.8-Flash-Next at roughly a third of its size. Its open-weight availability on platforms like Hugging Face allows developers and researchers to download, quantize, and run the model locally on standard hardware setups.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29195"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffeeds.abplive.com%2Fonecms%2Fimages%2Fuploaded-images%2F2026%2F07%2F13%2F71b14691bc8824f3bcd306d5f86aa88d1783930902089402_original.jpg%3Fimpolicy%3Dabp_cdn%26imwidth%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GPTZero's analysis of more than 10 million LinkedIn posts reveals that approximately 40% of content shared between May and October 2026 was entirely AI-generated. The study indicates that the concentration of AI-authored content on LinkedIn is higher than on other major social media platforms, including Facebook and X.</p><p>These findings emerge despite LinkedIn's active crackdown on "AI slop," a strategy the platform claims has reduced the visibility of low-quality AI content by 40% since April. The analysis highlights the continued prevalence of automated content in professional networking environments despite efforts to prioritize authentic engagement.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Google Unveils Pillowfort AI Game Creation Tool</h2>
-<a name="story-29262"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt848e41c773c340db%2F6b11b9bfe29fa81af8c31933%2Fmaxresdefault.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has introduced Pillowfort, an experimental generative AI game development tool built by Google Labs on the Gemini 4 model. Designed as a web-based canvas, the platform allows users to build, iterate on, and export playable 2D and 3D games using natural language prompts, sketches, and direct on-screen annotations.</p><p>Studios such as Monument Valley developer Ustwo Games and plai are among the first to test the platform by building original titles to help document its capabilities. While Google states that user-uploaded data will not be used to train its models, the rollout arrives amid ongoing industry debate concerning the adoption of generative AI tools and shifting development strategies across game studios.</p>
-<p>Dec 3 · <a href="https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort">gamedeveloper.com</a> | <a href="https://labs.google.com/pillowfort/about">labs.google.com</a></p>
 <br clear="all" />
 
 ---
