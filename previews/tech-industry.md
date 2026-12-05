@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>YouTube Discusses Opening Ad Sales to Outside Tech Platforms</h2>
+<a name="story-29348"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfZko9Iut6AM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>YouTube is reportedly in preliminary talks to allow outside ad technology platforms like Yahoo and The Trade Desk to sell its ad inventory, with a potential launch as early as the first quarter. For more than a decade, the platform has exclusively required advertisers to purchase and manage ad space using Google's proprietary tools.</p><p>The discussions come amid slowing ad revenue growth as advertisers increasingly spread their budgets across competing digital video and social media services. Opening its inventory to third-party platforms could help the platform capture broader demand and accelerate monetization.</p>
+<p>Dec 4 · <a href="https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Chinese AI Startups StepFun and Infinigence Halt Hong Kong IPO Plans Amid Shanghai Investigation</h2>
 <a name="story-29343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStepFun-Event-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese artificial intelligence startups StepFun and Infinigence have halted their plans for Hong Kong initial public offerings following the anti-graft investigation into Shanghai Communist Party chief Chen Jining. The suspension coincides with a broader regulatory review of technology investments linked to Chen's tenure in the financial hub.</p><p>Neither company has been accused of wrongdoing, and representatives for both firms declined to comment on the matter. The sudden freezes illustrate how shifting political conditions and heightened oversight can abruptly disrupt major financial maneuvers across China's technology sector.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29279"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQE_7dWikE9mQg%2Ffeedshare-shrink_800%2FB4EZ1y50mgJUAc-%2F0%2F1775749253856%3Fe%3D2147483647%26v%3Dbeta%26t%3DEd0b1yKscw2G2yIIt3S4KioGoPSepSWUFV61GKFPViQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>CoreWeave Inc. has lowered the borrowing cost on its $4.3 billion, six-year investment-grade loan after receiving more than $10 billion in orders from investors. The financing facility is backed by AI graphics processing units deployed for Meta.</p><p>The strong market demand allows the cloud infrastructure provider to secure cheaper capital as it expands its hardware fleet to meet growing artificial intelligence workloads. The deal reflects continued investor appetite for asset-backed debt structures tied to high-demand computing hardware.</p>
 <p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Walmart Names Rohit Bhagat as Flipkart Group CEO</h2>
-<a name="story-29278"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbsmedia.business-standard.com%2F_media%2Fbs%2Fimg%2Farticle%2F2022-09%2F15%2Ffull%2F1663253421-8179.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Walmart has appointed former BlackRock Asia Pacific chairman Rohit Bhagat as the executive chair and chief executive of Flipkart Group, effective February 2027. Bhagat succeeds Kalyan Krishnamurthy, who departed after more than a decade following reports of disagreements with Walmart regarding IPO timelines and operational profitability targets.</p><p>Flipkart continues to face intense competition in India's e-commerce sector from Amazon and rapidly growing quick-commerce startups. The leadership change aligns with Walmart's push for improved financial performance and strategic realignment as the Indian digital commerce group prepares for its eventual public listing.</p>
-<p>Dec 4 · <a href="https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html">cnbc.com</a> | <a href="https://stories.flipkart.com/announcement/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group">stories.flipkart.com</a></p>
 <br clear="all" />
 
 ---

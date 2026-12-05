@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-04T20:16:00+00:00</updated>
+  <updated>2026-12-04T21:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Odin Programming Language Updates ABI and Calling Convention</title>
+    <link href="https://youtu.be/OC0j7A2hn3A" rel="alternate" />
+    <id>https://youtu.be/OC0j7A2hn3A::v241</id>
+    <published>2026-12-04T21:06:00+00:00</published>
+    <updated>2026-12-04T21:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2FeaSf7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://youtu.be/OC0j7A2hn3A">youtu.be</a> | <a href="https://lobste.rs/s/wqttkg/odin_just_broke_its_abi_on_purpose">lobsters</a></small></p><hr/><p>gingerBill details a major update to the Odin programming language's application binary interface and calling convention, altering how parameters and context are handled at the machine level. The changes rectify long-standing design compromises regarding pass-by-pointer behavior, ensuring large structs passed by value maintain strict value semantics without sacrificing performance.</p><p>Optimized builds achieve roughly a 12% performance increase across benchmarks alongside smaller executable sizes. The redesign also aligns with Odin's broader philosophy on immutability, eliminating the need for explicit type qualifiers like const while clarifying parameter mutability and aliasing rules.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2FeaSf7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 02:28 UTC | #29395</small>]]></content>
+  </entry>
   <entry>
     <title>Google Chrome to Stop Trusting ECDSA P-256 Certification Authority Keys</title>
     <link href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" rel="alternate" />

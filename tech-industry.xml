@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-04T19:01:00+00:00</updated>
+  <updated>2026-12-04T21:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>YouTube Discusses Opening Ad Sales to Outside Tech Platforms</title>
+    <link href="https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo" rel="alternate" />
+    <id>https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo::v241</id>
+    <published>2026-12-04T21:05:00+00:00</published>
+    <updated>2026-12-04T21:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfZko9Iut6AM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo">theinformation.com</a></small></p><hr/><p>YouTube is reportedly in preliminary talks to allow outside ad technology platforms like Yahoo and The Trade Desk to sell its ad inventory, with a potential launch as early as the first quarter. For more than a decade, the platform has exclusively required advertisers to purchase and manage ad space using Google's proprietary tools.</p><p>The discussions come amid slowing ad revenue growth as advertisers increasingly spread their budgets across competing digital video and social media services. Opening its inventory to third-party platforms could help the platform capture broader demand and accelerate monetization.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfZko9Iut6AM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 02:27 UTC | #29348</small>]]></content>
+  </entry>
   <entry>
     <title>Chinese AI Startups StepFun and Infinigence Halt Hong Kong IPO Plans Amid Shanghai Investigation</title>
     <link href="https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/" rel="alternate" />
@@ -660,14 +669,5 @@
     <updated>2026-11-30T03:11:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fyourtechdiet.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMicrochip-Data-Center-AI-696x418.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit">bloomberg.com</a></small></p><hr/><p>Microchip Technology has announced plans to separate its data center-focused business unit into a new standalone entity named PMC Solutions Inc. Standalone operations for the new unit are scheduled to begin on April 1, with an initial public offering planned within 12 to 18 months.</p><p>Microchip Technology intends to retain at least 80% ownership of PMC Solutions following the spin-off. The move is designed to better position the data center operations as an independent publicly traded company while maintaining a controlling stake.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fyourtechdiet.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMicrochip-Data-Center-AI-696x418.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 13:13 UTC | #28848</small>]]></content>
-  </entry>
-  <entry>
-    <title>UK Business Investment Boosted by AI Software Spending and Data Center Construction</title>
-    <link href="https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?accessToken=zwAAAaImT7gFkc8cbDHZjQ9Bu9OH1w2GvQS64w.MEQCIAsuTEZaMpvNgxaVmn-2qvNZsHdSi283qhUKULmtmeMiAiAcrKXBsSWQWmGABn3lFINJKDlzGBG_l5msXQ1PuU4rmA&amp;sharetype=gift&amp;token=0c59b2c4-1278-4d0d-acdf-590f9f3a2848" rel="alternate" />
-    <id>https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?accessToken=zwAAAaImT7gFkc8cbDHZjQ9Bu9OH1w2GvQS64w.MEQCIAsuTEZaMpvNgxaVmn-2qvNZsHdSi283qhUKULmtmeMiAiAcrKXBsSWQWmGABn3lFINJKDlzGBG_l5msXQ1PuU4rmA&amp;sharetype=gift&amp;token=0c59b2c4-1278-4d0d-acdf-590f9f3a2848::v241</id>
-    <published>2026-11-30T02:26:00+00:00</published>
-    <updated>2026-11-30T02:26:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt6b0f74e5591baa03%2Fblte51b75943fa94013%2F63197d64cdee0b4923f509bc%2F7492.png%3Fwidth%3D700%26auto%3Dwebp%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?accessToken=zwAAAaImT7gFkc8cbDHZjQ9Bu9OH1w2GvQS64w.MEQCIAsuTEZaMpvNgxaVmn-2qvNZsHdSi283qhUKULmtmeMiAiAcrKXBsSWQWmGABn3lFINJKDlzGBG_l5msXQ1PuU4rmA&sharetype=gift&token=0c59b2c4-1278-4d0d-acdf-590f9f3a2848">ft.com</a> | <a href="https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/articles/redefininginvestmentindigitalinfrastructureintheuk/2026">ons.gov.uk</a></small></p><hr/><p>AI-driven corporate software spending and data center construction are driving a recovery in UK business investment, helping reverse years of post-Brexit stagnation. This broader surge in corporate capital expenditure has surpassed economic forecasts and renewed optimism regarding a potential long-term productivity revival.</p><p>The recent upswing is reflected in official Office for National Statistics data incorporating redefined digital infrastructure measurements. However, economists and institutions like the Bank of England continue to debate the extent to which these technology-focused investments are immediately translating into broader, measurable productivity gains across the wider economy.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt6b0f74e5591baa03%2Fblte51b75943fa94013%2F63197d64cdee0b4923f509bc%2F7492.png%3Fwidth%3D700%26auto%3Dwebp%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 12:28 UTC | #28846</small>]]></content>
   </entry>
 </feed>
