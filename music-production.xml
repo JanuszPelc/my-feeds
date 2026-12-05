@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-05T01:33:00+00:00</updated>
+  <updated>2026-12-05T11:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Analog Obsession Releases DBridge Free Diode-Bridge Compressor Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/::v241</id>
+    <published>2026-12-05T11:24:00+00:00</published>
+    <updated>2026-12-05T11:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F54d696e5e4b05ca7b54cff5c%2Fedd61156-c857-4fe5-bfa2-6d01b74842ed%2FRare%2BHerp.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/">bedroomproducersblog.com</a> | <a href="https://www.patreon.com/analogobsession/posts/dbridge-177135976">patreon.com</a></small></p><hr/><p>Analog Obsession has released DBridge, a free diode-bridge compressor plugin available for macOS and Windows. The plugin features ratios ranging from 1.5:1 to 6:1, four attack times from 0.1 to 30 ms, and four fixed recovery release settings alongside two automatic modes.</p><p>Designed with straightforward controls, DBridge also includes an internal sidechain filter operating between 10 and 200 Hz, makeup gain, and a mix knob for parallel compression. The plugin's interface is resizable from 50% to 200%, and it supports VST3, AAX, and AU formats on Intel and Apple Silicon systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F54d696e5e4b05ca7b54cff5c%2Fedd61156-c857-4fe5-bfa2-6d01b74842ed%2FRare%2BHerp.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 16:51 UTC | #29411</small>]]></content>
+  </entry>
   <entry>
     <title>YouTube Excludes Fully AI-Generated Tracks from Subscription Payouts</title>
     <link href="https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2" rel="alternate" />
@@ -363,41 +372,5 @@
     <updated>2026-11-30T16:54:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbanners.pluginboutique.com%2F61el7fg2iq8lspmimmwonazf3hzf&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/">bedroomproducersblog.com</a> | <a href="https://marketing.pluginboutique.com/p/6D39-RYT/novbeatchallenge">marketing.pluginboutique.com</a></small></p><hr/><p>Excite Audio's Bloom Palette Object Lite, a sample-based virtual instrument built around everyday household objects, percussion, and acoustic sounds, is available at no cost through a promotional campaign tied to Plugin Boutique's latest beat challenge. Musicians and producers can acquire the plugin by registering with an artist name and email address on the promotion page.</p><p>The giveaway coincides with a music production competition where entrants are tasked with creating an original track using the plugin alongside a self-recorded sound. Submissions are judged by a joint panel representing Plugin Boutique and Excite Audio, competing for a prize pool exceeding $3,500 based on creative sound choices, musical originality, and arrangement progression.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbanners.pluginboutique.com%2F61el7fg2iq8lspmimmwonazf3hzf&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 21:55 UTC | #28918</small>]]></content>
-  </entry>
-  <entry>
-    <title>Telepathic Instruments Releases Orchid V Plugin</title>
-    <link href="https://musictech.com/news/gear/telepathic-instruments-orchid-v/" rel="alternate" />
-    <id>https://musictech.com/news/gear/telepathic-instruments-orchid-v/::v241</id>
-    <published>2026-11-30T16:23:00+00:00</published>
-    <updated>2026-11-30T16:23:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmagneticmag.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_4819-1536x1152.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/gear/telepathic-instruments-orchid-v/">musictech.com</a> | <a href="https://telepathicinstruments.com/">telepathicinstruments.com</a></small></p><hr/><p>Telepathic Instruments has released Orchid V, a software plugin version of its hardware chord generator. Available for $149, the VST3 and AU plugin runs on macOS and Windows, enabling users to generate complex chords and basslines using the company's OrChords technology without external hardware.</p><p>The plugin includes over 70 presets designed by Tame Impala’s Kevin Parker using the redesigned Pistil 2.0 soft synth, which is bundled free with the software. Orchid V features multiple performance modes, key-locking capabilities, and voicing controls, expanding access to the songwriting tool previously restricted to the physical device.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmagneticmag.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_4819-1536x1152.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 21:30 UTC | #28905</small>]]></content>
-  </entry>
-  <entry>
-    <title>The Crow Hill Company Releases GUM Virtual Instrument Plugin</title>
-    <link href="https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/" rel="alternate" />
-    <id>https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/::v241</id>
-    <published>2026-11-30T15:49:00+00:00</published>
-    <updated>2026-11-30T15:49:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FCrow-Hill-Company-Launches-Marshal-Brass-Virtual-Instrument-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/">bedroomproducersblog.com</a> | <a href="https://thecrowhillcompany.com/tools/gum-free/">thecrowhillcompany.com</a></small></p><hr/><p>The Crow Hill Company has released GUM, a virtual instrument plugin that reimagines the 1991 General MIDI standard's 128-instrument list. Designed as a tribute to MIDI, the plugin provides production-ready sounds organized into banks of eight, launching with an initial bank of acoustic and electric pianos, harpsichords, and clavinet.</p><p>GUM is available in free and Pro editions supporting AU, VST, VST3, and AAX formats on macOS and Windows. While both tiers include the same instrument set, the free version features fewer dynamic layers and omits advanced articulations like round robins, whereas the Pro version utilizes tiered introductory pricing that increases as new instrument banks are added.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FCrow-Hill-Company-Launches-Marshal-Brass-Virtual-Instrument-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 20:52 UTC | #28903</small>]]></content>
-  </entry>
-  <entry>
-    <title>Sweetwater Offers Discount on Alesis Strata Prime Expanded Electronic Drum Set for Cyber Monday</title>
-    <link href="https://musictech.com/news/gear/cyber-monday-electronic-drumkit-deal/" rel="alternate" />
-    <id>https://musictech.com/news/gear/cyber-monday-electronic-drumkit-deal/::v241</id>
-    <published>2026-11-30T15:43:00+00:00</published>
-    <updated>2026-11-30T15:43:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FAlesis-cm-deal-mt%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/gear/cyber-monday-electronic-drumkit-deal/">musictech.com</a> | <a href="https://www.sweetwater.com/store/detail/StrataPExKit--alesis-strata-prime-expanded-electronic-drum-set">sweetwater.com</a></small></p><hr/><p>Sweetwater has reduced the price of the Alesis Strata Prime Expanded Electronic Drum Set by $999 for Cyber Monday, lowering it from $4,498 to $3,499. The retailer also discounted the standard six-piece Alesis Strata Prime Electronic Drum Set by $500, bringing it down to $2,999.</p><p>The Strata Prime Expanded kit is a Sweetwater exclusive featuring seven drum pads, six cymbals, shallow shells, a full-sized bass drum, and a 4-post steel rack system. It incorporates dual-zone mesh heads and three-zone 360-degree cymbals, alongside a Prime module touchscreen display with 440 pre-loaded sounds and 75 preset kits.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F11%2FAlesis-cm-deal-mt%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 20:51 UTC | #28893</small>]]></content>
-  </entry>
-  <entry>
-    <title>Fracture Sounds Releases Blueprint: String Chords for Kontakt Player</title>
-    <link href="https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/" rel="alternate" />
-    <id>https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/::v241</id>
-    <published>2026-11-30T15:37:00+00:00</published>
-    <updated>2026-11-30T15:37:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffracturesounds.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ffracture-sounds-blueprint-gentle-strings-gui.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/">bedroomproducersblog.com</a> | <a href="https://fracturesounds.com/product/blueprint-string-chords/">fracturesounds.com</a></small></p><hr/><p>Developer Fracture Sounds has released Blueprint: String Chords, a free chamber string ensemble designed for use with Kontakt Player 8 and later. As the 29th instrument in the company's Blueprint series, the library allows users to trigger major and minor chord performances from single notes using a split keyboard layout.</p><p>The instrument features three play modes—Sustain, Staccato, and Performance—alongside controls for dynamics, stereo width, color, and multiple reverb types including convolution. It also includes adjustable close, mid, and far microphone position mixing options to provide realistic chamber ensemble recordings for compositions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffracturesounds.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ffracture-sounds-blueprint-gentle-strings-gui.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 20:38 UTC | #28904</small>]]></content>
   </entry>
 </feed>

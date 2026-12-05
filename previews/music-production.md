@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Analog Obsession Releases DBridge Free Diode-Bridge Compressor Plugin</h2>
+<a name="story-29411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F54d696e5e4b05ca7b54cff5c%2Fedd61156-c857-4fe5-bfa2-6d01b74842ed%2FRare%2BHerp.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Analog Obsession has released DBridge, a free diode-bridge compressor plugin available for macOS and Windows. The plugin features ratios ranging from 1.5:1 to 6:1, four attack times from 0.1 to 30 ms, and four fixed recovery release settings alongside two automatic modes.</p><p>Designed with straightforward controls, DBridge also includes an internal sidechain filter operating between 10 and 200 Hz, makeup gain, and a mix knob for parallel compression. The plugin's interface is resizable from 50% to 200%, and it supports VST3, AAX, and AU formats on Intel and Apple Silicon systems.</p>
+<p>Dec 5 · <a href="https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/">bedroomproducersblog.com</a> | <a href="https://www.patreon.com/analogobsession/posts/dbridge-177135976">patreon.com</a></p>
+<br clear="all" />
+
 <h2>YouTube Excludes Fully AI-Generated Tracks from Subscription Payouts</h2>
 <a name="story-29373"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.topmediai.com%2Ftopmediai%2Fassets%2Farticle%2Fyoutube-music-ai-introduction-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>YouTube has announced policy changes that exclude fully AI-generated tracks from subscription payouts, aiming to redirect funds toward human creators. The platform stated that a surge in low-effort automated music has been drawing royalties away from artists.</p><p>Alongside the payout adjustments, the platform is rolling out new measures including a vocal likeness detection tool and algorithms designed to recommend higher-quality human-made music. These updates reflect broader industry efforts to manage the impact of generative artificial intelligence on streaming platforms.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29227"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhyperbits.com%2Fimages%2Fblog%2Ffree-kontakt-libraries%2Fhyperbits-free-kontakt-libraries-rev.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Five Circles is a free Kontakt instrument developed by Ibbo as a tribute to composer Vangelis, utilizing sound sources from a Nord Lead synthesizer to emulate classic analog textures. The library is designed to capture vintage synthesizer characteristics and requires the full version of Native Instruments Kontakt to operate.</p><p>The instrument includes a built-in Lexicon 224 convolution reverb and provides an unprotected Kontakt script, allowing users to modify and customize the underlying code. The project is available as a free direct download from the developer's digital distribution page.</p>
 <p>Dec 3 · <a href="https://bedroomproducersblog.com/2026/12/03/five-circles-vangelis-kontakt/">bedroomproducersblog.com</a> | <a href="https://robinibbo6.wixsite.com/digital-meltdown/free-synth">robinibbo6.wixsite.com</a></p>
-<br clear="all" />
-
-<h2>u-he Announces Tyrell Pro Synthesizer</h2>
-<a name="story-29229"><img src="https://wsrv.nl/?url=https%3A%2F%2Fu-he.com%2Fproducts%2Ftyrelln6%2Fassets%2Fimages%2Fuhe-tyrelln6-splash-photo-studio-setup-1100x350.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer u-he has announced Tyrell Pro, a paid virtual analog synthesizer that serves as an expanded successor to the company's long-running free Tyrell N6 plugin. Company founder Urs Heckmann confirmed plans to launch a public beta version by mid-December 2026, targeting a one-to-two-month testing phase ahead of a commercial release.</p><p>Tyrell Pro is built as a complete rewrite of the original software rather than a direct port, though it maintains compatibility with roughly 99 percent of existing Tyrell N6 presets. The instrument is designed to preserve a minimal learning curve for users familiar with its predecessor, while u-he has also confirmed that the original Tyrell N6 will remain available as freeware and receive future updates.</p>
-<p>Dec 3 · <a href="https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/">bedroomproducersblog.com</a> | <a href="https://www.kvraudio.com/forum/viewtopic.php?p=9333413">kvraudio.com</a></p>
 <br clear="all" />
 
 ---

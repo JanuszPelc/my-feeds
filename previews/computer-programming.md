@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Modestas Valauskas Optimizes ASCII Validation in Dart Using SIMD</h2>
+<a name="story-29413"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmodulovalue.com%2Fassets%2Fposts%2Fvectorizing-ascii-decoding%2Ft0_scalar.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Modestas Valauskas outlines a ten-step optimization process for ASCII validation in Dart, transforming a basic scalar loop into a highly performant vectorized implementation. The walkthrough demonstrates how techniques such as branch removal, SWAR load widening, and SIMD vector operations can drastically improve execution speed.</p><p>Progressively applying optimizations—including 128-bit Int32x4 vectors, constant hoisting, and loop unrolling—raises throughput from roughly 2.5 GB/s to 114 GB/s on an M3 MacBook Air. The post highlights language-level considerations and SIMD enhancements implemented in Dart 3.14.</p>
+<p>Dec 5 · <a href="https://modulovalue.com/blog/vectorizing-ascii-decoding/">modulovalue.com</a> | <a href="https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd">lobsters</a></p>
+<br clear="all" />
+
 <h2>Zig Programming Language Details 2026 Build System and Language Updates</h2>
 <a name="story-29402"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic2.zhimg.com%2Fv2-f7e8dfe9a4f232a43b0c1a2394d9f553_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Zig programming language devlog outlines recent changes to its main branch, including new package conflict management strategies, partial operator precedence rules, and metadata support for naked packages.</p><p>Additional updates span package hash consistency validation, a new package tree printing CLI option, a more resilient help menu, and pointer stability features for array lists.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29232"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftaislife.work%2Fimages%2Fblogs%2Ftool-recommend-arc%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mahyad Ghassemibouyaghchi, former CEO of SigmaOS, has launched Dew, a new web browser positioned as an alternative to the Arc browser. Built using both WebKit and Chromium engines, Dew includes productivity features such as a sidebar, workspaces, pinned sites, split-tab views, and a command bar with site-specific search capabilities.</p><p>The browser integrates AI agents designed for workflow automation, research, and organizing tabs and downloads. Dew is currently available for Macs with Apple Silicon, with Windows and Linux versions planned, and offers a free tier with 500 monthly AI credits alongside a $20-per-month Pro plan.</p>
 <p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/">techcrunch.com</a> | <a href="https://dewbrowser.com/">dewbrowser.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Evaluates LLM Methods for Finding Software Logic Bugs</h2>
-<a name="story-29189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F987941788%2Foriginal%2F0341b17dab%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic researchers have evaluated several methods for using large language models to identify software logic bugs that lack traditional bug oracles, testing the approaches against a benchmark of 21 historical bugs.</p><p>The evaluation demonstrated that simpler agentic code reviews significantly outperformed complex tooling like LLM-guided fuzzing and symbolic execution, rediscovering a large share of historical bugs without human hints. Building on these findings, the researchers applied agentic code review to uncover previously unknown logic bugs in Caliptra, macOS, eBPF, and the Rust compiler.</p>
-<p>Dec 3 · <a href="https://www.anthropic.com/research/finding-logic-bugs">anthropic.com</a></p>
 <br clear="all" />
 
 ---
