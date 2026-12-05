@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Samsung Nears $15 Billion Acquisition of Modexus Solutions</h2>
+<a name="story-29380"><img src="https://wsrv.nl/?url=https%3A%2F%2F4mpp09.whitelabelcdn.com%2FModexusLLC%2FUserFiles%2FImages%2Fef350f3445684f1ebbb559485a41cc17.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Samsung Electronics Co. is in advanced negotiations to acquire cooling-systems manufacturer Modexus Solutions Inc. for approximately $15 billion in a cash transaction. The Racine, Wisconsin-based company, which recently rebranded from Modine Manufacturing Co., is the target of what would be the largest overseas takeover by a South Korean firm.</p><p>The deal is reportedly in its final stages and could be officially announced as early as next week. Modexus Solutions Inc. completed its name change from Modine Manufacturing Co. last month, and the acquisition marks a significant expansion for Samsung into the cooling systems market.</p>
+<p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Discloses Management Failings and Delayed 10-Q in SEC Filing</h2>
 <a name="story-29390"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2F0Zx2ZRNlixywGatBBQKofg--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD05MDA-%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_articles_888%2F0ab6ee5a1795aa2261051e2908152457&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has delayed its quarterly 10-Q financial report with the U.S. Securities and Exchange Commission, using a late-filing notification to disclose ongoing internal investigations into CEO Jensen Huang and former sales head Ajay Puri. The company cited severe internal control weaknesses, attributing them to senior management's failure to maintain an effective control environment and properly handle policy disclosures and internal hotline reports.</p><p>The ongoing probes involve examining potential export control violations, compliance with chip shipment regulations in Taiwan, and relationships tied to individuals linked to companies previously accused of smuggling chips to China. While Nvidia stated these control weaknesses have not yet impacted previously published financial statements, it warned investors not to rely on prior evaluations of its reporting controls or auditor opinions until the issues are resolved.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29296"><img src="https://wsrv.nl/?url=https%3A%2F%2Fprimefinancelab.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fcopertina-10330-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic PBC is set to join the Nasdaq 100 Index ahead of the market open on December 21 as part of Nasdaq's annual index reconstitution. The inclusion is expected to trigger substantial passive buying of the company's shares.</p><p>The addition is made possible by new rules introduced by Nasdaq in May that allow for expedited entry of newly listed companies into benchmark indexes. These provisions streamline the index inclusion process for prominent recent public offerings.</p>
 <p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review">bloomberg.com</a> | <a href="https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual">ir.nasdaq.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Issues One-Time Stock Grants to Employees Following Share Decline</h2>
-<a name="story-29287"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia Corp. is issuing one-time stock grants that vest in two years to select employees following a significant decline in the company's share price. The special restricted stock units are designed to help retain staff after a market rout reduced share values.</p><p>In addition to the fast-vesting grants, Nvidia accelerated its scheduled timeline for separate equity awards, distributing them in December rather than March 2027. The steps follow a sharp drop from the company's previous market peaks as management acts to secure workforce retention.</p>
-<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
