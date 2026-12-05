@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-04T22:17:00+00:00</updated>
+  <updated>2026-12-05T01:31:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>F2Pool Cofounder Backs Post-Quantum Bitcoin Upgrade As Developers Target January Proposals</title>
+    <link href="https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176" rel="alternate" />
+    <id>https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176::v241</id>
+    <published>2026-12-05T01:31:00+00:00</published>
+    <updated>2026-12-05T01:31:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.staticimg.com%2Fcms%2Fmedia%2FzU06saXdnRBEQA4s8SF0MUnXUABycWawoSmbfEZtf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176">theblock.co</a> | <a href="https://x.com/murchandamus/status/2128599459823259731">x.com</a></small></p><hr/><p>F2Pool cofounder Chun Wang expressed support for a post-quantum network upgrade, following a joint commitment by nine Bitcoin developers to draft quantum-resistant signature proposals by January 2027. The proposed Bitcoin Improvement Proposals aim to introduce quantum-resistant schemes, Script integration, and new output types to reduce the network's reliance on elliptic-curve cryptography.</p><p>While Wang noted that F2Pool would be willing to signal for a thoroughly reviewed and secure proposal, he emphasized that the quantum threat is not yet imminent and requires extensive cryptographic vetting. The renewed push for post-quantum readiness also follows recent U.S. cybersecurity warnings urging accelerated transitions to quantum-safe architectures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.staticimg.com%2Fcms%2Fmedia%2FzU06saXdnRBEQA4s8SF0MUnXUABycWawoSmbfEZtf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 06:54 UTC | #29369</small>]]></content>
+  </entry>
   <entry>
     <title>Authorized Computing Proposal for Proof of Authorship</title>
     <link href="https://evancz.dev/towards-proof-of-authorship" rel="alternate" />
