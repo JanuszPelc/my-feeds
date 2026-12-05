@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-04T21:05:00+00:00</updated>
+  <updated>2026-12-04T22:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>TSMC Invests Additional $100 Billion in Arizona Chip Manufacturing Campus</title>
+    <link href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/::v241</id>
+    <published>2026-12-04T22:08:00+00:00</published>
+    <updated>2026-12-04T22:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTSMC-Wei-Getty.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/">techcrunch.com</a></small></p><hr/><p>Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment in its Arizona chip-manufacturing campus during a groundbreaking ceremony for its fifth facility. The new funding raises the company's total planned investment in the Phoenix site to $265 billion as it scales domestic production of advanced semiconductors.</p><p>Executives from major tech customers, including Apple, AMD, Broadcom, and Qualcomm, attended the event alongside company leadership to highlight the expansion of the U.S. manufacturing ecosystem. The site builds on TSMC's initial $12 billion commitment made in 2020 to establish advanced chip fabrication capabilities within the United States.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTSMC-Wei-Getty.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 03:17 UTC | #29374</small>]]></content>
+  </entry>
   <entry>
     <title>YouTube Discusses Opening Ad Sales to Outside Tech Platforms</title>
     <link href="https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo" rel="alternate" />
@@ -660,14 +669,5 @@
     <updated>2026-11-30T03:41:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Ftechsauce-prod%2Fugc%2Fuploads%2F2026%2F4%2F1200_630_1776737388_mercor_630.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows">theinformation.com</a></small></p><hr/><p>AI startup Mercor is planning an expansion into Asia as demand continues to rise for specialized training data used by artificial intelligence laboratories. The company has experienced rapid growth driven by the booming market for high-quality datasets required to train advanced machine learning models.</p><p>The planned regional expansion reflects broader industry trends where AI data providers are scaling their operations internationally to meet heavy consumption from major tech firms and research labs globally. As competition in the AI sector intensifies, companies like Mercor are positioning themselves closer to emerging talent pools and regional client bases.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Ftechsauce-prod%2Fugc%2Fuploads%2F2026%2F4%2F1200_630_1776737388_mercor_630.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 13:46 UTC | #28849</small>]]></content>
-  </entry>
-  <entry>
-    <title>Microchip Technology to Spin Off Data Center Unit as PMC Solutions</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit" rel="alternate" />
-    <id>https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit::v241</id>
-    <published>2026-11-30T03:11:00+00:00</published>
-    <updated>2026-11-30T03:11:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fyourtechdiet.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMicrochip-Data-Center-AI-696x418.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit">bloomberg.com</a></small></p><hr/><p>Microchip Technology has announced plans to separate its data center-focused business unit into a new standalone entity named PMC Solutions Inc. Standalone operations for the new unit are scheduled to begin on April 1, with an initial public offering planned within 12 to 18 months.</p><p>Microchip Technology intends to retain at least 80% ownership of PMC Solutions following the spin-off. The move is designed to better position the data center operations as an independent publicly traded company while maintaining a controlling stake.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fyourtechdiet.com%2Fwp-content%2Fuploads%2F2025%2F04%2FMicrochip-Data-Center-AI-696x418.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 13:13 UTC | #28848</small>]]></content>
   </entry>
 </feed>

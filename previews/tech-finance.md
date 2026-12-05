@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Nvidia Likely to Delay Quarterly SEC Filing Amid CEO Testimony</h2>
+<a name="story-29354"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia is expected to delay its quarterly earnings filing with the Securities and Exchange Commission, missing its December 4 deadline as advisers work to finalize the report. The delay follows heightened investor concern over potential risk disclosures and an ongoing SEC inquiry into the chipmaker's accounting practices, coinciding with CEO Jensen Huang's testimony on Capitol Hill.</p><p>While CFO Colette Kress previously told analysts the company needed extra time to address emerging risk factors, the lack of a finalized report has fueled market anxiety regarding possible restatements or purchase commitments. Shares of Nvidia dropped following reports of the delay, subsequently impacting shares across the broader semiconductor sector and the Nasdaq index.</p>
+<p>Dec 4 · <a href="https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony">semafor.com</a></p>
+<br clear="all" />
+
 <h2>Elon Musk Donated Record $486 Million to Super PACs in 2026 Midterms</h2>
 <a name="story-29313"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc4.legalinsurrection.com%2Fwp-content%2Fuploads%2F2025%2F01%2FElon-Musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elon Musk donated a record $486 million to super PACs and political committees supporting Republican candidates during the 2026 midterm elections. According to Federal Election Commission filings, this spending makes him the cycle's largest individual contributor, surpassing his 2024 campaign donations by nearly $200 million.</p><p>The total includes an additional $41 million spent in the final days before the election, directed toward groups such as America PAC and the Senate Leadership Fund. Final fundraising figures may continue to increase as committees submit their late-cycle financial reports.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29157"><img src="https://wsrv.nl/?url=https%3A%2F%2Finvestingnews.com%2Fmedia-library%2Fimage.jpg%3Fid%3D68819575%26width%3D480&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Snowflake reported third-quarter fiscal 2027 total revenue of $1.74 billion, surpassing analyst estimates of $1.65 billion and marking a 43% increase year-over-year. The company also raised its full-year product revenue guidance and expanded its partnership with Microsoft Azure to enhance its generative AI and machine learning capabilities.</p><p>Alongside the financial results, Snowflake announced leadership updates, including the appointment of a new chief financial officer. Following the after-hours earnings report, the company's shares jumped more than 7%.</p>
 <p>Dec 3 · <a href="https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/">reuters.com</a> | <a href="https://stockhouse.com/news/press-releases/2026/12/02/snowflake-reports-financial-results-for-the-third-quarter-of-fiscal-2027">stockhouse.com</a></p>
-<br clear="all" />
-
-<h2>Salesforce Reports Third-Quarter Revenue Growth Amid Soft Fourth-Quarter Outlook</h2>
-<a name="story-29151"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mirrorreview.com%2Fwp-content%2Fuploads%2F2025%2F12%2FSalesforce-Q3-Earnings-2025-Agentforce-Data-360-Become-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Salesforce reported a 13% year-over-year increase in third-quarter revenue to $11.6 billion, outperforming analyst estimates of $11.5 billion. However, the company issued a fourth-quarter revenue forecast ranging from $12.14 billion to $12.29 billion, falling short of the consensus expectation of $12.3 billion.</p><p>The softer-than-expected guidance triggered a drop of more than 10% in Salesforce shares during after-hours trading. The conservative outlook intensified investor concerns regarding the pace of software demand and sales growth amidst broader market anxieties.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise">bloomberg.com</a> | <a href="https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/">salesforce.com</a></p>
 <br clear="all" />
 
 ---

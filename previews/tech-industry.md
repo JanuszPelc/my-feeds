@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>TSMC Invests Additional $100 Billion in Arizona Chip Manufacturing Campus</h2>
+<a name="story-29374"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTSMC-Wei-Getty.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment in its Arizona chip-manufacturing campus during a groundbreaking ceremony for its fifth facility. The new funding raises the company's total planned investment in the Phoenix site to $265 billion as it scales domestic production of advanced semiconductors.</p><p>Executives from major tech customers, including Apple, AMD, Broadcom, and Qualcomm, attended the event alongside company leadership to highlight the expansion of the U.S. manufacturing ecosystem. The site builds on TSMC's initial $12 billion commitment made in 2020 to establish advanced chip fabrication capabilities within the United States.</p>
+<p>Dec 4 · <a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>YouTube Discusses Opening Ad Sales to Outside Tech Platforms</h2>
 <a name="story-29348"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfZko9Iut6AM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>YouTube is reportedly in preliminary talks to allow outside ad technology platforms like Yahoo and The Trade Desk to sell its ad inventory, with a potential launch as early as the first quarter. For more than a decade, the platform has exclusively required advertisers to purchase and manage ad space using Google's proprietary tools.</p><p>The discussions come amid slowing ad revenue growth as advertisers increasingly spread their budgets across competing digital video and social media services. Opening its inventory to third-party platforms could help the platform capture broader demand and accelerate monetization.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29280"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.cgames.de%2Fimages%2Fgamestar%2F290%2Ftwitch-ceo-dan-clancy-teaserbild_6223210.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon.com Inc.'s Twitch has appointed Stephen Gillett as its new chief executive officer, effective January 4. Gillett is a technology industry veteran who previously worked at Verily and Google, where he oversaw health-tech and cybersecurity initiatives.</p><p>In his new role, Gillett succeeds outgoing leadership at the live-streaming platform. His background includes executive experience across prominent technology companies, bringing a focus on operational and technical strategy to Twitch's ongoing development.</p>
 <p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>CoreWeave Cuts Borrowing Cost on $4.3 Billion AI Chip Loan</h2>
-<a name="story-29279"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQE_7dWikE9mQg%2Ffeedshare-shrink_800%2FB4EZ1y50mgJUAc-%2F0%2F1775749253856%3Fe%3D2147483647%26v%3Dbeta%26t%3DEd0b1yKscw2G2yIIt3S4KioGoPSepSWUFV61GKFPViQ&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>CoreWeave Inc. has lowered the borrowing cost on its $4.3 billion, six-year investment-grade loan after receiving more than $10 billion in orders from investors. The financing facility is backed by AI graphics processing units deployed for Meta.</p><p>The strong market demand allows the cloud infrastructure provider to secure cheaper capital as it expands its hardware fleet to meet growing artificial intelligence workloads. The deal reflects continued investor appetite for asset-backed debt structures tied to high-demand computing hardware.</p>
-<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
