@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Tells Staff to Target Revenue Before IPO</h2>
+<a name="story-29364"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fgradient-updates%2F2025%2Fopenai-is-projecting-unprecedented-revenue-growth%2Frevenue-1-margins.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI has instructed employees to prioritize near-term revenue generation over user growth as the company prepares for an anticipated public offering next year. In an internal memo, President Greg Brockman outlined that the organization's primary metric will shift toward time-discounted revenue.</p><p>The directive marks a strategic pivot away from user-acquisition metrics as the core operational focus for the ChatGPT maker. The financial adjustment aims to strengthen the company's financial standing ahead of its upcoming market debut.</p>
+<p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjQxMjE1MiwiZXhwIjoxNzk3MDE2OTUyLCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFODA3NUYyRkZGMjA0NUI2QTlEQzA5M0EyQTdEQTE4NiJ9.koR15TdIOISc4hHkIkmHhjaFKX0GrnKdaW6HOq-aE28">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>TikTok Removes Migrant Boat Content Following Senegal Police Complaint</h2>
 <a name="story-29358"><img src="https://wsrv.nl/?url=https%3A%2F%2Fspectator.africa%2Fwp-content%2Fuploads%2F2024%2F09%2FBoat.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TikTok has begun removing migration-related content that violates its guidelines after police in Senegal reported that the platform was being used to promote deadly boat crossings to Europe. Senegalese authorities raised concerns over accounts, particularly those based in Spain, that shared videos and livestreams encouraging irregular sea journeys.</p><p>In response to the complaint, TikTok stated that it is taking down rule-breaking material, though it noted that it will not remove all migration-related posts because some serve an educational purpose. According to reports, individuals posting such content often use coded language and are motivated by financial incentives to evade moderation efforts.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29283"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FGND4SH5NT5KCBK4WTHSZYLF65U.jpg%3Fauth%3D9031506f6831b96cced0a4880b41c4a10ac387916462b72f9a8da27500cfcf6b%26width%3D1200%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alphabet Inc.’s Waymo is in discussions regarding a potential employee share sale that would value the autonomous vehicle company at approximately $140 billion. Blackstone Inc. and Sequoia Capital are reportedly in talks to co-lead the tender offer.</p><p>The company is considering raising about $500 million through the transaction, though negotiations remain in early stages and terms are subject to change. The reported valuation follows a previous $16 billion funding round earlier in the year that valued the firm at $126 billion.</p>
 <p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Foundation CEO Sankaet Pathak Fires Co-Founder Mike LeBlanc Amid Loan Dispute and Lawsuit</h2>
-<a name="story-29282"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.therobotreport.com%2Fwp-content%2Fuploads%2F2025%2F12%2FMikeLeBlancHeadshot.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Foundation Future Industries CEO Sankaet Pathak fired co-founder Mike LeBlanc following a dispute over a $4.6 million company loan Pathak used to purchase a California home. LeBlanc subsequently filed a wrongful termination lawsuit in Los Angeles Superior Court, accusing Pathak of making false representations to investors regarding the loan and firing him after he pressed for repayment to ease the startup's cash crunch.</p><p>The leadership shake-up coincides with ongoing financial instability at Foundation, including missed payroll cycles and a loss of employee health coverage. The humanoid robot startup, which has faced scrutiny over Pathak's background with the failed fintech company Synapse and its connections to the Trump family, is currently seeking emergency financing and a major investment from a South Korean conglomerate.</p>
-<p>Dec 4 · <a href="https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html">cnbc.com</a></p>
 <br clear="all" />
 
 ---
