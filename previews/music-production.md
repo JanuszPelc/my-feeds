@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>YouTube Excludes Fully AI-Generated Tracks from Subscription Payouts</h2>
+<a name="story-29373"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.topmediai.com%2Ftopmediai%2Fassets%2Farticle%2Fyoutube-music-ai-introduction-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>YouTube has announced policy changes that exclude fully AI-generated tracks from subscription payouts, aiming to redirect funds toward human creators. The platform stated that a surge in low-effort automated music has been drawing royalties away from artists.</p><p>Alongside the payout adjustments, the platform is rolling out new measures including a vocal likeness detection tool and algorithms designed to recommend higher-quality human-made music. These updates reflect broader industry efforts to manage the impact of generative artificial intelligence on streaming platforms.</p>
+<p>Dec 5 · <a href="https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2">ft.com</a> | <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">blog.youtube</a> | <a href="https://www.reddit.com/r/technology/comments/1yd0b4s/youtube_plans_to_demonetize_ai_music_across/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Headliner Releases R2 and R4 Mark II Rotary Mixers</h2>
 <a name="story-29349"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fheadliner-r2-mk2-thomann%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Headliner has announced Mark II versions of its R2 and R4 analog rotary DJ mixers, introducing upgraded click-free filters, switchable phono and line inputs, and darker wooden side panels. The updated filter circuits are designed to allow smoother blending between tracks without activation clicks or pops.</p><p>Both models retain core features from the originals, including ALPS potentiometers and three-band isolator EQs, while expanding connectivity by allowing turntables, digital media players, or drum machines to share channels via a toggle switch. The R2 Mark2 is available now through retailers, with the four-channel R4 Mark2 scheduled to arrive in January 2027.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29229"><img src="https://wsrv.nl/?url=https%3A%2F%2Fu-he.com%2Fproducts%2Ftyrelln6%2Fassets%2Fimages%2Fuhe-tyrelln6-splash-photo-studio-setup-1100x350.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer u-he has announced Tyrell Pro, a paid virtual analog synthesizer that serves as an expanded successor to the company's long-running free Tyrell N6 plugin. Company founder Urs Heckmann confirmed plans to launch a public beta version by mid-December 2026, targeting a one-to-two-month testing phase ahead of a commercial release.</p><p>Tyrell Pro is built as a complete rewrite of the original software rather than a direct port, though it maintains compatibility with roughly 99 percent of existing Tyrell N6 presets. The instrument is designed to preserve a minimal learning curve for users familiar with its predecessor, while u-he has also confirmed that the original Tyrell N6 will remain available as freeware and receive future updates.</p>
 <p>Dec 3 · <a href="https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/">bedroomproducersblog.com</a> | <a href="https://www.kvraudio.com/forum/viewtopic.php?p=9333413">kvraudio.com</a></p>
-<br clear="all" />
-
-<h2>Algoriddim Releases djay Pro 6 with TrackSense Track Analysis</h2>
-<a name="story-29216"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F2-hero-with-background-kopie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Algoriddim has released djay Pro 6 for macOS and Windows, introducing TrackSense, an on-device music intelligence system that analyses song structure in real time. The software identifies phrases, verses, choruses, drops, and tempo or key changes across local files and streaming libraries, allowing DJs to navigate, loop, and transition based on the actual composition of the track.</p><p>The update includes song structure waveforms, Magic Cue Points, phrase-aligned transitions, pre-triggering, live editing tools, and a rebuilt Automix 2.0. Additionally, djay Pro 6 features a new four-deck mode, refreshed interface design, and deep integration with Apple's M5-chip hardware. The software is available now as a free download with an optional Pro subscription.</p>
-<p>Dec 3 · <a href="https://www.kvraudio.com/news/algoriddim-releases-djay-pro-6-with-tracksense-track-analysis-70356?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70356">kvraudio.com</a> | <a href="https://www.algoriddim.com/djay-pro-mac">algoriddim.com</a></p>
 <br clear="all" />
 
 ---
