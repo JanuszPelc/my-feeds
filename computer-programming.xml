@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-05T00:19:00+00:00</updated>
+  <updated>2026-12-05T07:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -101,9 +101,9 @@
     <link href="https://kitsonkelly.com/posts/demise-of-deno" rel="alternate" />
     <id>https://kitsonkelly.com/posts/demise-of-deno::v241</id>
     <published>2026-12-03T20:36:00+00:00</published>
-    <updated>2026-12-03T20:36:00+00:00</updated>
+    <updated>2026-12-05T07:07:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fkitsonkelly.com%2Fposts%2Fdemise-of-deno%2Fhero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://kitsonkelly.com/posts/demise-of-deno">kitsonkelly.com</a> | <a href="https://lobste.rs/s/ikt7eo/demise_deno">lobsters</a></small></p><hr/><p>Former Deno core contributor Kitson P. Kelly reflects on the wind-down of the runtime project following the announcement that its creators are joining Cloudflare. He examines the internal and external pressures that strained the platform, including the compromises required to achieve Node.js compatibility and the shifting dynamics of the developer tooling ecosystem.</p><p>Tracing Deno's evolution from its early days under Ryan Dahl to its focus on edge computing and developer experience, Kelly argues that the platform ultimately struggled to remain viable in an era dominated by agentic coding tools. He concludes that transitioning to Cloudflare is a pragmatic step that gives the core team sustainable organizational support to continue solving difficult technical problems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fkitsonkelly.com%2Fposts%2Fdemise-of-deno%2Fhero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 02:16 UTC | #29295</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://kitsonkelly.com/posts/demise-of-deno">kitsonkelly.com</a> | <a href="https://lobste.rs/s/ikt7eo/demise_deno">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50748207">hacker news</a></small></p><hr/><p>Former Deno core contributor Kitson P. Kelly reflects on the wind-down of the runtime project following the announcement that its creators are joining Cloudflare. He examines the internal and external pressures that strained the platform, including the compromises required to achieve Node.js compatibility and the shifting dynamics of the developer tooling ecosystem.</p><p>Tracing Deno's evolution from its early days under Ryan Dahl to its focus on edge computing and developer experience, Kelly argues that the platform ultimately struggled to remain viable in an era dominated by agentic coding tools. He concludes that transitioning to Cloudflare is a pragmatic step that gives the core team sustainable organizational support to continue solving difficult technical problems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fkitsonkelly.com%2Fposts%2Fdemise-of-deno%2Fhero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 02:16 UTC | #29295</small>]]></content>
   </entry>
   <entry>
     <title>Mitos Text Editor Emerges as Successor to Helix</title>

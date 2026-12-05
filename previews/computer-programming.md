@@ -71,7 +71,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Kitson P. Kelly Reflects on Deno&#x27;s Demise and Team&#x27;s Move to Cloudflare</h2>
 <a name="story-29295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkitsonkelly.com%2Fposts%2Fdemise-of-deno%2Fhero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Former Deno core contributor Kitson P. Kelly reflects on the wind-down of the runtime project following the announcement that its creators are joining Cloudflare. He examines the internal and external pressures that strained the platform, including the compromises required to achieve Node.js compatibility and the shifting dynamics of the developer tooling ecosystem.</p><p>Tracing Deno's evolution from its early days under Ryan Dahl to its focus on edge computing and developer experience, Kelly argues that the platform ultimately struggled to remain viable in an era dominated by agentic coding tools. He concludes that transitioning to Cloudflare is a pragmatic step that gives the core team sustainable organizational support to continue solving difficult technical problems.</p>
-<p>Dec 3 · <a href="https://kitsonkelly.com/posts/demise-of-deno">kitsonkelly.com</a> | <a href="https://lobste.rs/s/ikt7eo/demise_deno">lobsters</a></p>
+<p>Dec 3 · <a href="https://kitsonkelly.com/posts/demise-of-deno">kitsonkelly.com</a> | <a href="https://lobste.rs/s/ikt7eo/demise_deno">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50748207">hacker news</a></p>
 <br clear="all" />
 
 <h2>Mitos Text Editor Emerges as Successor to Helix</h2>
