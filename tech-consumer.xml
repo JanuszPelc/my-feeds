@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-04T18:10:00+00:00</updated>
+  <updated>2026-12-05T02:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Google Releases Android 18 Beta 1 for Pixel</title>
+    <link href="https://9to5google.com/2026/12/04/android-18-beta-1-pixel/" rel="alternate" />
+    <id>https://9to5google.com/2026/12/04/android-18-beta-1-pixel/::v241</id>
+    <published>2026-12-05T02:07:00+00:00</published>
+    <updated>2026-12-05T02:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2026%2F08%2FPixel-11-family-1.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://9to5google.com/2026/12/04/android-18-beta-1-pixel/">9to5google.com</a> | <a href="https://developer.android.com/blog/posts/the-first-beta-of-android-18">developer.android.com</a></small></p><hr/><p>Google is rolling out Android 18 Beta 1 for Pixel devices, initiating an early preview cycle ahead of previous years. The new software is set to follow a biweekly update cadence with a platform stability milestone targeted for February, leading up to a series of quarterly public releases.</p><p>The release introduces several foundational platform enhancements, including per-process soft memory limits for background services, time-based garbage collection defaults in the Android Runtime, lock-free message queues, and extended customization controls for the embedded Photo Picker. These updates aim to refine memory management, concurrency, and app compatibility across supported devices.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2026%2F08%2FPixel-11-family-1.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 14:05 UTC | #29394</small>]]></content>
+  </entry>
   <entry>
     <title>Godot Foundation Receives Console-Porting Technology Donation From W4 Games</title>
     <link href="https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4" rel="alternate" />
@@ -309,14 +318,5 @@
     <updated>2026-11-30T17:06:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi4.ytimg.com%2Fvi%2FkZa2nZykmVY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.youtube.com/watch?v=kZa2nZykmVY">youtube.com</a> | <a href="https://schedule.gdconf.com/session/the-art-of-the-pitch-how-to-actually-land-a-job/915096">schedule.gdconf.com</a></small></p><hr/><p>At the Game Developers Conference, composer Austin Wintory, Ubisoft music supervisor Simon Landry, and other industry figures examined the mechanics of pitching and demoing music for video games. The panel outlined how studios establish initial audio briefs, define technical parameters, and curate shortlists of potential composers.</p><p>Speakers detailed their workflows after receiving a brief, which include constructing specialized sonic palettes, sourcing period-accurate instruments, and producing mood suites that mimic a vertical slice of the game. They emphasized that the demo process functions as an extended trial for evaluating a composer's communication skills and collaborative partnership over long development cycles.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi4.ytimg.com%2Fvi%2FkZa2nZykmVY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 22:09 UTC | #28911</small>]]></content>
-  </entry>
-  <entry>
-    <title>Advent of Code 2026 Programming Puzzle Event Scheduled</title>
-    <link href="https://adventofcode.com/2026/" rel="alternate" />
-    <id>https://adventofcode.com/2026/::v241</id>
-    <published>2026-11-30T11:59:00+00:00</published>
-    <updated>2026-12-01T14:33:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://adventofcode.com/2026/">adventofcode.com</a> | <a href="https://lobste.rs/s/ckfcg1/advent_code_2026">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></small></p><hr/><p>Advent of Code 2026 is an upcoming annual programming event consisting of a series of small algorithmic puzzles designed for a variety of skill levels. Participants can tackle daily challenges starting on December 1st.</p><p>The event is supported by corporate sponsors, including global proprietary trading firm Alber Blanc, and provides a platform for developers worldwide to test and improve their coding skills through practical problem-solving.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 17:55 UTC | #28920</small>]]></content>
   </entry>
 </feed>

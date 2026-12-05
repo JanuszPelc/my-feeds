@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call</h2>
+<a name="story-29385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkresy.pl%2Fwp-content%2Fuploads%2F2026%2F09%2F55506324915_b451dd7a27_k-728x485.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Trump Media &amp; Technology Group transferred $25 million to crypto lender Blockchain.com to cover a margin call as the price of bitcoin fell below $50,000. The margin call stems from a bitcoin-backed loan package obtained by the company.</p><p>The financing is part of a broader debt restructuring effort by Trump Media, which previously utilized bitcoin collateral to clear substantial debt as digital asset markets experienced a downturn.</p>
+<p>Dec 5 · <a href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>F5 Agrees to Acquire Cybersecurity Company Zenity</h2>
 <a name="story-29356"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fglobes%2Fimage%2Fupload%2Ft_800X392%2Fv1744201667%2FDigital%2F16204%2Fphotos%2FZenity_-_800x392_odjjqx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software firm F5 has agreed to acquire Israeli cybersecurity company Zenity to expand its capabilities in securing enterprise AI agents. Under the transaction, F5 will incorporate Zenity’s platform, which provides continuous contextual security and intent controls for autonomous AI applications.</p><p>Founded in 2021 by Ben Kliger and Michael Bargury, Zenity experienced rapid growth driven by enterprise adoption of generative AI, securing backing from investors including Vertex Ventures and Intel Capital. The acquisition is slated to close during F5's second fiscal quarter of 2027.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Aikido Security Raises $370M Series C at $4B Valuation</h2>
 <p>Ghent-based cybersecurity startup Aikido Security has raised $370 million in a Series C funding round led by PSG. The investment quadruples the company's valuation to $4 billion, making it Europe's most valuable private cybersecurity company.</p><p>The rapid valuation growth reflects strong adoption of the company's AI-powered security defenses among small and medium-sized enterprises. The new capital follows a previous Series B funding round that valued the startup at $1 billion.</p>
 <p>Dec 3 · <a href="https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8">ft.com</a> | <a href="https://psgequity.com/news/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense">psgequity.com</a></p>
-<br clear="all" />
-
-<h2>Narrative Raises $30 Million for Bank Compliance AI Agents</h2>
-<p>AI startup Narrative has emerged from stealth with $30 million in total funding to build automated AI agents for bank compliance reviews. Co-founded by Gokul Dhingra and Jeff Silver, the company targets risk management and regulatory monitoring for financial institutions and fintech partners.</p><p>Financial institutions face mounting compliance burdens as they expand product offerings and integrate third-party partners, driving demand for automated oversight and explainable decision-making tools for examiners.</p>
-<p>Dec 3 · <a href="https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai">axios.com</a> | <a href="https://narrative.co/blog/series-a">narrative.co</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-04T22:09:00+00:00</updated>
+  <updated>2026-12-05T01:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call</title>
+    <link href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/" rel="alternate" />
+    <id>https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/::v241</id>
+    <published>2026-12-05T01:44:00+00:00</published>
+    <updated>2026-12-05T01:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fkresy.pl%2Fwp-content%2Fuploads%2F2026%2F09%2F55506324915_b451dd7a27_k-728x485.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/">reuters.com</a></small></p><hr/><p>Trump Media &amp; Technology Group transferred $25 million to crypto lender Blockchain.com to cover a margin call as the price of bitcoin fell below $50,000. The margin call stems from a bitcoin-backed loan package obtained by the company.</p><p>The financing is part of a broader debt restructuring effort by Trump Media, which previously utilized bitcoin collateral to clear substantial debt as digital asset markets experienced a downturn.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fkresy.pl%2Fwp-content%2Fuploads%2F2026%2F09%2F55506324915_b451dd7a27_k-728x485.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 14:00 UTC | #29385</small>]]></content>
+  </entry>
   <entry>
     <title>F5 Agrees to Acquire Cybersecurity Company Zenity</title>
     <link href="https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344" rel="alternate" />
