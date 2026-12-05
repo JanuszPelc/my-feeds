@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-04T21:20:00+00:00</updated>
+  <updated>2026-12-05T01:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Cloudflare Accelerates Post-Quantum Transition Timeline to 2027</title>
+    <link href="https://blog.cloudflare.com/project-quantum-leap/" rel="alternate" />
+    <id>https://blog.cloudflare.com/project-quantum-leap/::v241</id>
+    <published>2026-12-05T01:49:00+00:00</published>
+    <updated>2026-12-05T01:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.cloudways.com%2Fblog%2Fwp-content%2Fuploads%2Fcloudflare-waf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.cloudflare.com/project-quantum-leap/">blog.cloudflare.com</a> | <a href="https://news.ycombinator.com/item?id=50744609">hacker news</a></small></p><hr/><p>Cloudflare is accelerating its post-quantum transition timeline, moving its target for a fully post-quantum network from 2029 to 2027. The company attributes the acceleration to AI-accelerated cryptographic research and a recent joint statement from the NSA, CISA, and ONCD urging organizations to expeditiously upgrade digital infrastructure against emerging cryptographic risks.</p><p>The revised rollout features milestones extending through 2027, starting with internal component readiness in late 2026, followed by the issuance of post-quantum Merkle Tree Certificates and token support in early 2027, and concluding with full product and infrastructure updates by the end of 2027. Cloudflare notes that approximately 73 percent of human connections to its network already utilize post-quantum encryption, and its upcoming post-quantum certificate authority will be provided to customers at no additional cost.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cloudways.com%2Fblog%2Fwp-content%2Fuploads%2Fcloudflare-waf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 22:46 UTC | #29205 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Bayer's 'Feed a Bee' Campaign Used to Counter Pesticide Regulations, Documents Show</title>
     <link href="https://www.grilled.media/feed-a-bee/" rel="alternate" />
