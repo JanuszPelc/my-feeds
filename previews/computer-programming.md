@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Google Play Integrity API Locks Out Alternative Operating Systems</h2>
+<a name="story-29426"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQF0DF5O-8r3CQ%2Farticle-cover_image-shrink_600_2000%2FB56Zf9xSidG0AU-%2F0%2F1752309247896%3Fe%3D2147483647%26v%3Dbeta%26t%3Dhne8R5S7AubeFThbKzvFU6m4FJB4qqXQQLIBKGnz33A&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google's Play Integrity API requires device certification that restricts applications to approved operating systems running Android 13 and later. This enforcement has caused major software, including Volkswagen's official vehicle app and various European Union digital identity tools, to block access for users running custom ROMs like GrapheneOS and LineageOS.</p><p>Google positions the API as a security and anti-fraud measure designed to ensure apps run on genuine, certified environments. In contrast, alternative operating system developers argue that the restrictions prioritize Google's commercial control and enforcement of Google Mobile Services over actual system security.</p>
+<p>Dec 5 · <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">consumerrights.wiki</a> | <a href="https://news.ycombinator.com/item?id=50770970">hacker news</a></p>
+<br clear="all" />
+
 <h2>Farid Zakaria Explores Software Design for the Nix Package Manager</h2>
 <a name="story-29424"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffzakaria.com%2Fassets%2Fimages%2Ffor_nix_change_my_mind_meme.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Farid Zakaria argues that software packaging in Nixpkgs predominantly adapts programs with Nix using FHS compatibility wrappers rather than designing them specifically for an immutable store. Because conventional software expects a mutable filesystem, runtimes continually search through paths and re-validate source files at startup, generating massive I/O overhead and redundant file lookups.</p><p>Examining tools like Ansible and Jekyll, the essay demonstrates how runtime dependency resolution triggers thousands of unnecessary filesystem misses. By leveraging Nix's immutable precomputed dependency graphs, developers can eliminate these runtime checks entirely, resulting in cleaner code, reduced overhead, and faster startup performance.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkitsonkelly.com%2Fposts%2Fdemise-of-deno%2Fhero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Former Deno core contributor Kitson P. Kelly reflects on the wind-down of the runtime project following the announcement that its creators are joining Cloudflare. He examines the internal and external pressures that strained the platform, including the compromises required to achieve Node.js compatibility and the shifting dynamics of the developer tooling ecosystem.</p><p>Tracing Deno's evolution from its early days under Ryan Dahl to its focus on edge computing and developer experience, Kelly argues that the platform ultimately struggled to remain viable in an era dominated by agentic coding tools. He concludes that transitioning to Cloudflare is a pragmatic step that gives the core team sustainable organizational support to continue solving difficult technical problems.</p>
 <p>Dec 3 · <a href="https://kitsonkelly.com/posts/demise-of-deno">kitsonkelly.com</a> | <a href="https://lobste.rs/s/ikt7eo/demise_deno">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50748207">hacker news</a></p>
-<br clear="all" />
-
-<h2>Mitos Text Editor Emerges as Successor to Helix</h2>
-<a name="story-29289"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic1.xdaimages.com%2Fwordpress%2Fwp-content%2Fuploads%2Fwm%2F2025%2F04%2Fdownload-helix.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Thibault Martin evaluates Mitos, a hard fork of the Helix text editor created by project contributor matoous. Helix has faced extended periods without a release and lacked a clear governance model, leaving the project vulnerable to maintainer burnout and stagnation.</p><p>While Mitos currently trades some stability for rapid feature development, it enables faster experimentation and bolder architectural changes. The project has begun addressing long-term governance structures and is now accessible via Homebrew for broader testing.</p>
-<p>Dec 3 · <a href="https://ergaster.org/thoughts/mitos-helix-successor/">ergaster.org</a> | <a href="https://lobste.rs/s/e17sb3/i_realized_mitos_looks_like_appealing">lobsters</a></p>
 <br clear="all" />
 
 ---
