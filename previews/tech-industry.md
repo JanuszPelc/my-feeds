@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Chinese AI Startups StepFun and Infinigence Halt Hong Kong IPO Plans Amid Shanghai Investigation</h2>
+<a name="story-29343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStepFun-Event-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese artificial intelligence startups StepFun and Infinigence have halted their plans for Hong Kong initial public offerings following the anti-graft investigation into Shanghai Communist Party chief Chen Jining. The suspension coincides with a broader regulatory review of technology investments linked to Chen's tenure in the financial hub.</p><p>Neither company has been accused of wrongdoing, and representatives for both firms declined to comment on the matter. The sudden freezes illustrate how shifting political conditions and heightened oversight can abruptly disrupt major financial maneuvers across China's technology sector.</p>
+<p>Dec 4 · <a href="https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>SK Hynix Subsidiary Solidigm Drops Upstate New York NAND Factory Plan</h2>
 <a name="story-29332"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarcynanocenter.com%2Fwp-content%2Fuploads%2F2021%2F06%2Fcree-background-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Solidigm, a US subsidiary of South Korean chipmaker SK Hynix, has abandoned its plan to construct a NAND flash memory manufacturing plant in upstate New York. New York Governor Kathy Hochul’s office confirmed the withdrawal of the project, which sources estimated could have been valued at up to $45 billion.</p><p>The decision to scrap the facility follows stalled US export licenses and shifting corporate strategies tied to SK Hynix's operations. The proposed semiconductor plant was previously a major economic development focus for the region near Utica.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29278"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbsmedia.business-standard.com%2F_media%2Fbs%2Fimg%2Farticle%2F2022-09%2F15%2Ffull%2F1663253421-8179.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Walmart has appointed former BlackRock Asia Pacific chairman Rohit Bhagat as the executive chair and chief executive of Flipkart Group, effective February 2027. Bhagat succeeds Kalyan Krishnamurthy, who departed after more than a decade following reports of disagreements with Walmart regarding IPO timelines and operational profitability targets.</p><p>Flipkart continues to face intense competition in India's e-commerce sector from Amazon and rapidly growing quick-commerce startups. The leadership change aligns with Walmart's push for improved financial performance and strategic realignment as the Indian digital commerce group prepares for its eventual public listing.</p>
 <p>Dec 4 · <a href="https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html">cnbc.com</a> | <a href="https://stories.flipkart.com/announcement/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group">stories.flipkart.com</a></p>
-<br clear="all" />
-
-<h2>Meta CTO Andrew Bosworth and Designer Alan Dye Discuss Apple Relationship and AI Transition</h2>
-<a name="story-29253"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.toiimg.com%2Fthumb%2Fmsid-125012323%2Cwidth-1280%2Cheight-720%2Cimgsize-1451794%2Cresizemode-6%2Coverlay-toi_sw%2Cpt-32%2Cy_pad-600%2Fphoto.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta Platforms Inc. Chief Technology Officer Andrew Bosworth and designer Alan Dye discussed the company's evolving relationship with Apple Inc. and its ongoing artificial intelligence transition in a recent interview. Bosworth characterized the historically tense corporate dynamic between the two tech giants as steadily improving day by day.</p><p>Alan Dye, who previously oversaw design at Apple before moving to Meta to lead a creative studio within Reality Labs, provides a unique perspective on cross-industry collaboration. The discussion highlights how both companies are navigating shifting competitive priorities in spatial computing and advanced software development.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/meta-apple-relationship-thawing-interview-with-meta-cto-bosworth-and-alan-dye?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjMxNTI5MiwiZXhwIjoxNzk2OTIwMDkyLCJhcnRpY2xlSWQiOiJUUEc5WklLR0lGUUwwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.LTpws9EK47L-yrlNUOa-yzSpmfwkqciE-jrSGDDHEVo">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
