@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-04T19:03:00+00:00</updated>
+  <updated>2026-12-04T22:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Authorized Computing Proposal for Proof of Authorship</title>
+    <link href="https://evancz.dev/towards-proof-of-authorship" rel="alternate" />
+    <id>https://evancz.dev/towards-proof-of-authorship::v241</id>
+    <published>2026-12-04T22:17:00+00:00</published>
+    <updated>2026-12-04T22:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FCC77XT%2Fcomputer-keyboard-access-to-the-computer-only-through-a-fingerprint-CC77XT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://evancz.dev/towards-proof-of-authorship">evancz.dev</a> | <a href="https://lobste.rs/s/emsxni/towards_proof_authorship">lobsters</a></small></p><hr/><p>Evan Czaplicki proposes a framework called "Authorized Computing" to establish proof of authorship and enforce data permissions. The methodology begins with hardware signatures on raw inputs, such as camera captures and keystrokes, to verify that data originates from physical human actions. This foundation enables "Authorized Data," where specific attribution (who created the content) and permissions (how it can be used) are tracked and preserved as information is transformed by software.</p><p>The proposal details a three-phase implementation involving Authorized Compilers that maintain these properties during data processing and Authorized Operating Systems and Networking that isolate authorized programs. By creating a technical foundation for verifying human-produced content, the framework aims to mitigate "AI slop" and provide a baseline for societies to establish their own legal and social policies regarding copyright, licensing, and deepfakes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FCC77XT%2Fcomputer-keyboard-access-to-the-computer-only-through-a-fingerprint-CC77XT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 04:40 UTC | #29399</small>]]></content>
+  </entry>
   <entry>
     <title>Lume Static Site Generator Ports to Node for Lume 4</title>
     <link href="https://lume.land/blog/posts/lume-4/" rel="alternate" />
