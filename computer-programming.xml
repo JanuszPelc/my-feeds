@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-05T11:33:00+00:00</updated>
+  <updated>2026-12-05T16:48:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Farid Zakaria Explores Software Design for the Nix Package Manager</title>
+    <link href="https://fzakaria.com/2026/12/04/software-purpose-built-for-nix" rel="alternate" />
+    <id>https://fzakaria.com/2026/12/04/software-purpose-built-for-nix::v241</id>
+    <published>2026-12-05T16:48:00+00:00</published>
+    <updated>2026-12-05T16:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffzakaria.com%2Fassets%2Fimages%2Ffor_nix_change_my_mind_meme.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fzakaria.com/2026/12/04/software-purpose-built-for-nix">fzakaria.com</a> | <a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix">lobsters</a></small></p><hr/><p>Farid Zakaria argues that software packaging in Nixpkgs predominantly adapts programs with Nix using FHS compatibility wrappers rather than designing them specifically for an immutable store. Because conventional software expects a mutable filesystem, runtimes continually search through paths and re-validate source files at startup, generating massive I/O overhead and redundant file lookups.</p><p>Examining tools like Ansible and Jekyll, the essay demonstrates how runtime dependency resolution triggers thousands of unnecessary filesystem misses. By leveraging Nix's immutable precomputed dependency graphs, developers can eliminate these runtime checks entirely, resulting in cleaner code, reduced overhead, and faster startup performance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffzakaria.com%2Fassets%2Fimages%2Ffor_nix_change_my_mind_meme.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 22:03 UTC | #29424</small>]]></content>
+  </entry>
   <entry>
     <title>Giacomo Cavalieri on Snapshot Testing and Birdie for Gleam</title>
     <link href="https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Farid Zakaria Explores Software Design for the Nix Package Manager</h2>
+<a name="story-29424"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffzakaria.com%2Fassets%2Fimages%2Ffor_nix_change_my_mind_meme.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Farid Zakaria argues that software packaging in Nixpkgs predominantly adapts programs with Nix using FHS compatibility wrappers rather than designing them specifically for an immutable store. Because conventional software expects a mutable filesystem, runtimes continually search through paths and re-validate source files at startup, generating massive I/O overhead and redundant file lookups.</p><p>Examining tools like Ansible and Jekyll, the essay demonstrates how runtime dependency resolution triggers thousands of unnecessary filesystem misses. By leveraging Nix's immutable precomputed dependency graphs, developers can eliminate these runtime checks entirely, resulting in cleaner code, reduced overhead, and faster startup performance.</p>
+<p>Dec 5 · <a href="https://fzakaria.com/2026/12/04/software-purpose-built-for-nix">fzakaria.com</a> | <a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix">lobsters</a></p>
+<br clear="all" />
+
 <h2>Giacomo Cavalieri on Snapshot Testing and Birdie for Gleam</h2>
 <a name="story-29422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2FfJoB1ZlmeVlOxIaJMEW__HuuYlwGCEBl27GAx_a5NMU.jpg%3Fauto%3Dwebp%26s%3D9dfb576817a42f83ea5a1e131737c8f23bce46f3&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Giacomo Cavalieri discusses the benefits of snapshot testing for improving developer experience and code maintainability, using the Birdie testing library for the Gleam programming language as a primary example. Snapshot testing eliminates the need to manually write and update expected strings in assertions by automatically recording outputs and presenting them via a human review workflow.</p><p>Cavalieri outlines best practices for effective snapshot testing, including keeping individual snapshots small, using descriptive titles, and avoiding over-application on trivial values like basic math assertions. In major codebases like the Gleam compiler, snapshot testing accounts for thousands of tests, enabling developers to visually inspect complex outputs—such as language server types or plotted mathematical functions—with significantly reduced friction.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29289"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic1.xdaimages.com%2Fwordpress%2Fwp-content%2Fuploads%2Fwm%2F2025%2F04%2Fdownload-helix.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Thibault Martin evaluates Mitos, a hard fork of the Helix text editor created by project contributor matoous. Helix has faced extended periods without a release and lacked a clear governance model, leaving the project vulnerable to maintainer burnout and stagnation.</p><p>While Mitos currently trades some stability for rapid feature development, it enables faster experimentation and bolder architectural changes. The project has begun addressing long-term governance structures and is now accessible via Homebrew for broader testing.</p>
 <p>Dec 3 · <a href="https://ergaster.org/thoughts/mitos-helix-successor/">ergaster.org</a> | <a href="https://lobste.rs/s/e17sb3/i_realized_mitos_looks_like_appealing">lobsters</a></p>
-<br clear="all" />
-
-<h2>Will Crichton Compares Verus and Lean for Proof-Oriented Programming</h2>
-<a name="story-29288"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiengineering.com%2Fwp-content%2Fuploads%2FSiemens_Rethinking-Verification-for-Modern-Era-fig1.webp%3Ffit%3D1183%2C573%26ssl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Will Crichton explores proof-oriented programming by implementing and verifying a bitset data structure in both Verus and Lean. The case study contrasts how each language handles specifications, data structure invariants, bit-level reasoning, and code style tradeoffs for low-level systems verification.</p><p>The comparison highlights key architectural differences, such as Verus relying on extrinsic verification and SMT solvers for idiomatic Rust code, while Lean utilizes intrinsic verification with dependent types and natural number arithmetic. Both frameworks successfully leverage automated solvers like bitvector decision procedures to verify correctness, though each introduces distinct syntactic and type-system complexities.</p>
-<p>Dec 3 · <a href="https://willcrichton.net/notes/verus-lean-bitset/">willcrichton.net</a> | <a href="https://lobste.rs/s/du4lhu/proof_oriented_programming_verus_vs_lean">lobsters</a></p>
 <br clear="all" />
 
 ---
