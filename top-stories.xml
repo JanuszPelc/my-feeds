@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-05T01:49:00+00:00</updated>
+  <updated>2026-12-05T02:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Trump Administration AI Task Force Sets Safety Control Deadlines for Frontier Labs</title>
+    <link href="https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs" rel="alternate" />
+    <id>https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs::v241</id>
+    <published>2026-12-05T02:15:00+00:00</published>
+    <updated>2026-12-05T02:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.bannerbear.com%2Fdirect%2Fy0aJ23zRDdqMxX4OGl%2Frequests%2F000%2F148%2F196%2F209%2FP0ev7XDZrzqm7e9OzMjR9og8N%2F787a50106a8541eb8c3fd2fc6cfa82164ebe58aa.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs">semafor.com</a></small></p><hr/><p>The Trump administration’s AI task force and representatives from major frontier labs have agreed on firm deadlines for implementing components of their nonbinding safety accord. Signatories including OpenAI, Anthropic, Google, Meta, Nvidia, and SpaceX must establish internal safety teams and engage external auditors by December 31, followed by independent compliance committees and internal control standards by January 31.</p><p>Led by Director of National Intelligence Jay Clayton, the task force is coordinating with the Frontier Model Forum to streamline communication and monitor compliance. While the commitments add formal targets to the previously voluntary framework, the agreement still lacks clear enforcement repercussions and leaves key terms, such as the full definition of monitored critical areas, undefined.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.bannerbear.com%2Fdirect%2Fy0aJ23zRDdqMxX4OGl%2Frequests%2F000%2F148%2F196%2F209%2FP0ev7XDZrzqm7e9OzMjR9og8N%2F787a50106a8541eb8c3fd2fc6cfa82164ebe58aa.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 11:25 UTC | #29293 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Cloudflare Accelerates Post-Quantum Transition Timeline to 2027</title>
     <link href="https://blog.cloudflare.com/project-quantum-leap/" rel="alternate" />

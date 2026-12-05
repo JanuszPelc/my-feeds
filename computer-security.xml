@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-04T19:00:00+00:00</updated>
+  <updated>2026-12-04T19:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Lume Static Site Generator Ports to Node for Lume 4</title>
+    <link href="https://lume.land/blog/posts/lume-4/" rel="alternate" />
+    <id>https://lume.land/blog/posts/lume-4/::v241</id>
+    <published>2026-12-04T19:03:00+00:00</published>
+    <updated>2026-12-04T19:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.gyazo.com%2F4c5a7a414ef8480c066ecd12557aefaf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lume.land/blog/posts/lume-4/">lume.land</a> | <a href="https://lobste.rs/s/nbq8tf/future_lume">lobsters</a></small></p><hr/><p>The static site generator Lume is porting from Deno to Node and releasing as Lume 4 following Cloudflare's acquisition and planned sunsetting of Deno. The new version transitions the project to a monorepo hosted on npm under the @lumeland organization, using Node 24 LTS as its minimum required version.</p><p>While the move eliminates Deno-specific features like HTTP imports and on-demand module downloading, it provides a stable foundation on Node and simplifies plugin architecture. Most existing plugins, along with the Lume CMS, have been successfully migrated to npm, and a migration guide and automated tool are available for users transitioning their existing projects.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gyazo.com%2F4c5a7a414ef8480c066ecd12557aefaf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 02:13 UTC | #29393</small>]]></content>
+  </entry>
   <entry>
     <title>NSA Crypto Advisory Prompts Examination of Elliptic Curve Cryptography Security</title>
     <link href="https://an.dywa.ng/ecc.html" rel="alternate" />

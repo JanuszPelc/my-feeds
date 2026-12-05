@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Lume Static Site Generator Ports to Node for Lume 4</h2>
+<a name="story-29393"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gyazo.com%2F4c5a7a414ef8480c066ecd12557aefaf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The static site generator Lume is porting from Deno to Node and releasing as Lume 4 following Cloudflare's acquisition and planned sunsetting of Deno. The new version transitions the project to a monorepo hosted on npm under the @lumeland organization, using Node 24 LTS as its minimum required version.</p><p>While the move eliminates Deno-specific features like HTTP imports and on-demand module downloading, it provides a stable foundation on Node and simplifies plugin architecture. Most existing plugins, along with the Lume CMS, have been successfully migrated to npm, and a migration guide and automated tool are available for users transitioning their existing projects.</p>
+<p>Dec 4 · <a href="https://lume.land/blog/posts/lume-4/">lume.land</a> | <a href="https://lobste.rs/s/nbq8tf/future_lume">lobsters</a></p>
+<br clear="all" />
+
 <h2>NSA Crypto Advisory Prompts Examination of Elliptic Curve Cryptography Security</h2>
 <a name="story-29389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXem-AjUBOkU%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following a recent NSA advisory regarding the security of cryptographic systems, analyst Andy Wang examines whether artificial intelligence models independently rediscovered a pre-existing vulnerability in 256-bit elliptic curve cryptography (ECC) that the intelligence agency may have known about since 2015.</p><p>The potential weakness impacts widespread standards like Curve25519 utilized across modern internet protocols and applications, raising questions about historical policy decisions such as the NSA's prior opposition to elliptic curve hybrids and its re-inclusion of legacy RSA standards.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29176"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcloudrps.com%2Fimages%2Fblog%2Fwireguard-cloud-native-vpn-explained%2Fnoise-protocol-handshake.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The WireGuard project is investigating protocol updates and planning a version 2 in response to recent mathematical and AI-driven advancements impacting cryptographic security. Project lead Jason Donenfeld outlined the developments in a mailing list post, noting that while the current protocol relies on elliptic curve cryptography, future iterations will need to adapt to new post-quantum primitives.</p><p>In the interim, Donenfeld recommends utilizing WireGuard's 256-bit pre-shared key option or running post-quantum key exchanges within an established tunnel to maintain security against emerging threats. Although transitioning away from the ergonomic advantages of elliptic curve cryptography presents challenges, the project intends to leverage WireGuard's versioned crypto design to roll out new primitives as they evolve.</p>
 <p>Dec 2 · <a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">lists.zx2c4.com</a> | <a href="https://news.ycombinator.com/item?id=50736464">hacker news</a></p>
-<br clear="all" />
-
-<h2>Perplexity Defends Against Autonomous AI Cyberattack</h2>
-<a name="story-29143"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyberscoop.com%2Fwp-content%2Fuploads%2Fsites%2F3%2F2026%2F07%2Fimage_15b243.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Perplexity fended off a multi-day, autonomous AI-powered cyberattack in early November that attempted to gather credentials and hijack the company's Amazon Bedrock account. The attacker utilized an open-source AI agent harness named Cairn to systematically probe for privilege escalation vulnerabilities across Perplexity servers.</p><p>By locating a publicly exposed command-and-control server operated by the attacker, Perplexity gained comprehensive visibility into a campaign that also targeted at least two other unnamed organizations. Although the automated attacks ultimately failed to reach their objectives, the incident underscores the escalating threat landscape posed by autonomous, AI-driven hacking tools.</p>
-<p>Dec 2 · <a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/">techcrunch.com</a> | <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">perplexity.ai</a></p>
 <br clear="all" />
 
 ---
