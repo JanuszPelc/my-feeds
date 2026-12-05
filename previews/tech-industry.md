@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Ibiden Plans Four New Factory Buildings for AI Chip Substrates in Japan</h2>
+<a name="story-29406"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F275468498%2Frectangle_large_type_2_58353f273ae12588a3d9b08b42a8083e.png%3Fwidth%3D1280&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Japanese chip substrate manufacturer and Nvidia supplier Ibiden announced plans to construct four new factory buildings in Gifu prefecture to increase production of integrated circuit package substrates. The expansion aims to meet surging demand for high-performance components used in artificial intelligence processors.</p><p>The company approved an initial investment of approximately 171.5 billion yen for the first new building, designated Cell8 at its Ono plant, with commercial operations scheduled to begin in fiscal 2030. The broader multi-building initiative reflects the hardware supply chain's ongoing race to scale up packaging materials capacity for advanced AI chips.</p>
+<p>Dec 5 · <a href="https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity">asia.nikkei.com</a></p>
+<br clear="all" />
+
 <h2>Samsung Nears $15 Billion Acquisition of Modexus Solutions</h2>
 <a name="story-29380"><img src="https://wsrv.nl/?url=https%3A%2F%2F4mpp09.whitelabelcdn.com%2FModexusLLC%2FUserFiles%2FImages%2Fef350f3445684f1ebbb559485a41cc17.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Samsung Electronics Co. is in advanced negotiations to acquire cooling-systems manufacturer Modexus Solutions Inc. for approximately $15 billion in a cash transaction. The Racine, Wisconsin-based company, which recently rebranded from Modine Manufacturing Co., is the target of what would be the largest overseas takeover by a South Korean firm.</p><p>The deal is reportedly in its final stages and could be officially announced as early as next week. Modexus Solutions Inc. completed its name change from Modine Manufacturing Co. last month, and the acquisition marks a significant expansion for Samsung into the cooling systems market.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>OpenAI Ends November With $50 Billion in Annualized Revenue</h2>
 <p>OpenAI concluded November with $50 billion in annualized revenue, matching the figure from two months prior and falling approximately 20% short of the company's internal projections for the quarter. The numbers reflect a period where revenue growth remained flat relative to previous expectations.</p><p>The figures highlight shifting financial milestones for leading artificial intelligence firms as they scale operations and pursue projected targets. The reported metrics offer insight into OpenAI's current financial trajectory amid broader industry developments.</p>
 <p>Dec 4 · <a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yccbm1/openai_trails_internal_targets_in_yearend_push_to/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Anthropic to Join Nasdaq 100 Index at Annual Review</h2>
-<a name="story-29296"><img src="https://wsrv.nl/?url=https%3A%2F%2Fprimefinancelab.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fcopertina-10330-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic PBC is set to join the Nasdaq 100 Index ahead of the market open on December 21 as part of Nasdaq's annual index reconstitution. The inclusion is expected to trigger substantial passive buying of the company's shares.</p><p>The addition is made possible by new rules introduced by Nasdaq in May that allow for expedited entry of newly listed companies into benchmark indexes. These provisions streamline the index inclusion process for prominent recent public offerings.</p>
-<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review">bloomberg.com</a> | <a href="https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual">ir.nasdaq.com</a></p>
 <br clear="all" />
 
 ---

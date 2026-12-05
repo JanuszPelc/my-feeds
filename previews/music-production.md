@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>We Are Rewind and Gorillaz Launch Limited-Edition GB-001-GZ Cassette Boombox</h2>
+<a name="story-29346"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fgorillaz-we-are-rewind2000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>We Are Rewind has partnered with Gorillaz to release the GB-001-GZ, a limited-edition cassette boombox inspired by the camouflage design of the vehicle from the band's 2001 self-titled debut album. Priced at £419, the unit ships with a copy of the debut album on cassette and a CB-style microphone designed to deliver a lo-fi vocal effect.</p><p>Powered by four Class D amplifiers delivering 104 watts RMS, the device features Bluetooth 5.4 connectivity, stereo recording capabilities, a 3.5mm line input for turntables, and a user-replaceable rechargeable battery that provides up to 15 hours of tape playback. The boombox also includes individual bass and treble controls, working VU meters, and a custom sticker pack.</p>
+<p>Dec 5 · <a href="https://musictech.com/news/gear/we-are-rewind-gorillaz-geep-cassette-boombox/">musictech.com</a> | <a href="https://www.wearerewind.com/en-gb/products/blaster-gorillaz">wearerewind.com</a></p>
+<br clear="all" />
+
 <h2>Analog Obsession Releases DBridge Free Diode-Bridge Compressor Plugin</h2>
 <a name="story-29411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F54d696e5e4b05ca7b54cff5c%2Fedd61156-c857-4fe5-bfa2-6d01b74842ed%2FRare%2BHerp.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Analog Obsession has released DBridge, a free diode-bridge compressor plugin available for macOS and Windows. The plugin features ratios ranging from 1.5:1 to 6:1, four attack times from 0.1 to 30 ms, and four fixed recovery release settings alongside two automatic modes.</p><p>Designed with straightforward controls, DBridge also includes an internal sidechain filter operating between 10 and 200 Hz, makeup gain, and a mix knob for parallel compression. The plugin's interface is resizable from 50% to 200%, and it supports VST3, AAX, and AU formats on Intel and Apple Silicon systems.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29233"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffunk-beats-ueberschall-1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ueberschall has released Funk Beats, a 7 GB multitrack drum loop library designed for its Elastik player. Aimed at authentic funk productions, the collection features over 3,000 individual loops across 15 tempo-based folders ranging from 96 to 134 BPM.</p><p>The library provides both ready-to-use mixes and complete multitrack recordings—including individual mic tracks for kick, snare, hi-hat, toms, overheads, and room—allowing producers to rebuild drum sounds from scratch. Priced at €59, the loops are structured into 4-bar phrases with distinct intros, breaks, and outros to facilitate arrangement.</p>
 <p>Dec 3 · <a href="https://www.kvraudio.com/news/ueberschall-releases-funk-beats-drum-multitrack-loop-library-for-elastik-70358?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70358">kvraudio.com</a> | <a href="https://www.ueberschall.com/goto/797/Funk_Beats/">ueberschall.com</a></p>
-<br clear="all" />
-
-<h2>Five Circles Free Vangelis-Inspired Kontakt Instrument Released</h2>
-<a name="story-29227"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhyperbits.com%2Fimages%2Fblog%2Ffree-kontakt-libraries%2Fhyperbits-free-kontakt-libraries-rev.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Five Circles is a free Kontakt instrument developed by Ibbo as a tribute to composer Vangelis, utilizing sound sources from a Nord Lead synthesizer to emulate classic analog textures. The library is designed to capture vintage synthesizer characteristics and requires the full version of Native Instruments Kontakt to operate.</p><p>The instrument includes a built-in Lexicon 224 convolution reverb and provides an unprotected Kontakt script, allowing users to modify and customize the underlying code. The project is available as a free direct download from the developer's digital distribution page.</p>
-<p>Dec 3 · <a href="https://bedroomproducersblog.com/2026/12/03/five-circles-vangelis-kontakt/">bedroomproducersblog.com</a> | <a href="https://robinibbo6.wixsite.com/digital-meltdown/free-synth">robinibbo6.wixsite.com</a></p>
 <br clear="all" />
 
 ---

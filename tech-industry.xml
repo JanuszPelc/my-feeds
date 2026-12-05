@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-05T08:16:00+00:00</updated>
+  <updated>2026-12-05T11:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Ibiden Plans Four New Factory Buildings for AI Chip Substrates in Japan</title>
+    <link href="https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity" rel="alternate" />
+    <id>https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity::v241</id>
+    <published>2026-12-05T11:26:00+00:00</published>
+    <updated>2026-12-05T11:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F275468498%2Frectangle_large_type_2_58353f273ae12588a3d9b08b42a8083e.png%3Fwidth%3D1280&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity">asia.nikkei.com</a></small></p><hr/><p>Japanese chip substrate manufacturer and Nvidia supplier Ibiden announced plans to construct four new factory buildings in Gifu prefecture to increase production of integrated circuit package substrates. The expansion aims to meet surging demand for high-performance components used in artificial intelligence processors.</p><p>The company approved an initial investment of approximately 171.5 billion yen for the first new building, designated Cell8 at its Ono plant, with commercial operations scheduled to begin in fiscal 2030. The broader multi-building initiative reflects the hardware supply chain's ongoing race to scale up packaging materials capacity for advanced AI chips.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F275468498%2Frectangle_large_type_2_58353f273ae12588a3d9b08b42a8083e.png%3Fwidth%3D1280&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 17:06 UTC | #29406</small>]]></content>
+  </entry>
   <entry>
     <title>Samsung Nears $15 Billion Acquisition of Modexus Solutions</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions" rel="alternate" />
