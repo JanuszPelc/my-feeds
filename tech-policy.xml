@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-05T01:32:00+00:00</updated>
+  <updated>2026-12-05T01:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia CEO Jensen Huang to Testify at Closed-Door House Intelligence Hearing</title>
+    <link href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html::v241</id>
+    <published>2026-12-05T01:38:00+00:00</published>
+    <updated>2026-12-05T01:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.kangnamtimes.com%2Fkangnamtimes%2F2024%2F05%2F30194939%2Fimage-408.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html">cnbc.com</a></small></p><hr/><p>Nvidia CEO Jensen Huang has agreed to testify at a classified hearing before the House Permanent Select Committee on Intelligence on December 10, according to the panel's chairman. The upcoming session follows Huang's previous congressional appearances before the Senate Banking Committee and leaders of the House Foreign Affairs and China Select committees.</p><p>Intelligence Chairman Rick Crawford stated that the hearing is intended to address serious national security concerns and foreign threats to U.S. technological innovation. The congressional inquiries follow scrutiny surrounding advanced AI chip exports to China and questions regarding potential foreign espionage risks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.kangnamtimes.com%2Fkangnamtimes%2F2024%2F05%2F30194939%2Fimage-408.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 08:30 UTC | #29376</small>]]></content>
+  </entry>
   <entry>
     <title>India Amends Tax Rules to Clarify Treaty Benefit Requirements for Foreign Investors</title>
     <link href="https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Nvidia CEO Jensen Huang to Testify at Closed-Door House Intelligence Hearing</h2>
+<a name="story-29376"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.kangnamtimes.com%2Fkangnamtimes%2F2024%2F05%2F30194939%2Fimage-408.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia CEO Jensen Huang has agreed to testify at a classified hearing before the House Permanent Select Committee on Intelligence on December 10, according to the panel's chairman. The upcoming session follows Huang's previous congressional appearances before the Senate Banking Committee and leaders of the House Foreign Affairs and China Select committees.</p><p>Intelligence Chairman Rick Crawford stated that the hearing is intended to address serious national security concerns and foreign threats to U.S. technological innovation. The congressional inquiries follow scrutiny surrounding advanced AI chip exports to China and questions regarding potential foreign espionage risks.</p>
+<p>Dec 5 · <a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>India Amends Tax Rules to Clarify Treaty Benefit Requirements for Foreign Investors</h2>
 <a name="story-29371"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffacelesscompliance.com%2Fwp-content%2Fuploads%2F2026%2F03%2FChatGPT-Image-Mar-12-2026-11_13_09-AM-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>India has amended its income tax rules to establish clearer documentation requirements for overseas investors claiming tax treaty benefits. The Central Board of Direct Taxes substituted Rule 75 to specify what information foreign firms must provide, establishing distinct compliance frameworks for investments made before April 1, 2017, and those made later.</p><p>The regulatory update follows a landmark Indian Supreme Court ruling earlier in the year that stripped Tiger Global of tax treaty exemptions on its Flipkart stake sale, creating uncertainty for foreign private equity and venture capital firms. While the new rules limit tax officials' discretion to demand arbitrary evidence and protect certain historical structures, they also introduce broader reporting obligations concerning ownership, board residency, and commercial rationale.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Nvidia CEO Jensen Huang Faces Senate Scrutiny Over China Chip Sales and Credibility</h2>
 <p>During a hearing before the Senate Banking, Housing and Urban Affairs Committee, Nvidia CEO Jensen Huang faced intense questioning regarding chip smuggling to China, his relationship with an alleged Chinese spy, and his credibility. Lawmakers accused the executive of compromising national security for financial gain and evading accountability regarding compliance failures.</p><p>The session followed a multi-day congressional grilling over export controls, regional revenue reporting, and past lobbying against tighter restrictions. Senators scrutinized Nvidia's ties to Megaspeed, a firm linked to Blackwell chips found in China, and authorized a subpoena for Commerce Secretary Howard Lutnick as part of ongoing oversight.</p>
 <p>Dec 4 · <a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/">techcrunch.com</a> | <a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17">banking.senate.gov</a></p>
-<br clear="all" />
-
-<h2>Senator Warren Accuses Nvidia CEO Jensen Huang of Lying to Congress</h2>
-<a name="story-29290"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxJDd2VRAtCI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Senator Elizabeth Warren accused Nvidia CEO Jensen Huang of committing a felony by misleading Congress during a December 3, 2026, hearing regarding chip smuggling into China. Warren signaled her intent to refer Huang to the Department of Justice for prosecution following an exchange in which Huang denied knowledge of diverted chips despite allegations of violations.</p><p>The hearing addressed whether advanced AI chips reached China in violation of U.S. export restrictions, specifically regarding efforts by the company Megaspeed. While Huang insisted his statements were honest, Warren challenged his consistency regarding previous export license applications. Other committee members raised concerns about Huang's credibility and suggested that Nvidia’s board members be called to testify.</p>
-<p>Dec 4 · <a href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/">techcrunch.com</a> | <a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls">banking.senate.gov</a></p>
 <br clear="all" />
 
 ---
