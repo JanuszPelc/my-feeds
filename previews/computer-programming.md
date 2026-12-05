@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Giacomo Cavalieri on Snapshot Testing and Birdie for Gleam</h2>
+<a name="story-29422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2FfJoB1ZlmeVlOxIaJMEW__HuuYlwGCEBl27GAx_a5NMU.jpg%3Fauto%3Dwebp%26s%3D9dfb576817a42f83ea5a1e131737c8f23bce46f3&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developer Giacomo Cavalieri discusses the benefits of snapshot testing for improving developer experience and code maintainability, using the Birdie testing library for the Gleam programming language as a primary example. Snapshot testing eliminates the need to manually write and update expected strings in assertions by automatically recording outputs and presenting them via a human review workflow.</p><p>Cavalieri outlines best practices for effective snapshot testing, including keeping individual snapshots small, using descriptive titles, and avoiding over-application on trivial values like basic math assertions. In major codebases like the Gleam compiler, snapshot testing accounts for thousands of tests, enabling developers to visually inspect complex outputs—such as language server types or plotted mathematical functions—with significantly reduced friction.</p>
+<p>Dec 5 · <a href="https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW">youtu.be</a> | <a href="https://giacomocavalieri.me/writing/testing-can-be-fun-actually">giacomocavalieri.me</a> | <a href="https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing">lobsters</a></p>
+<br clear="all" />
+
 <h2>Modestas Valauskas Optimizes ASCII Validation in Dart Using SIMD</h2>
 <a name="story-29413"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmodulovalue.com%2Fassets%2Fposts%2Fvectorizing-ascii-decoding%2Ft0_scalar.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Modestas Valauskas outlines a ten-step optimization process for ASCII validation in Dart, transforming a basic scalar loop into a highly performant vectorized implementation. The walkthrough demonstrates how techniques such as branch removal, SWAR load widening, and SIMD vector operations can drastically improve execution speed.</p><p>Progressively applying optimizations—including 128-bit Int32x4 vectors, constant hoisting, and loop unrolling—raises throughput from roughly 2.5 GB/s to 114 GB/s on an M3 MacBook Air. The post highlights language-level considerations and SIMD enhancements implemented in Dart 3.14.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29288"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiengineering.com%2Fwp-content%2Fuploads%2FSiemens_Rethinking-Verification-for-Modern-Era-fig1.webp%3Ffit%3D1183%2C573%26ssl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Will Crichton explores proof-oriented programming by implementing and verifying a bitset data structure in both Verus and Lean. The case study contrasts how each language handles specifications, data structure invariants, bit-level reasoning, and code style tradeoffs for low-level systems verification.</p><p>The comparison highlights key architectural differences, such as Verus relying on extrinsic verification and SMT solvers for idiomatic Rust code, while Lean utilizes intrinsic verification with dependent types and natural number arithmetic. Both frameworks successfully leverage automated solvers like bitvector decision procedures to verify correctness, though each introduces distinct syntactic and type-system complexities.</p>
 <p>Dec 3 · <a href="https://willcrichton.net/notes/verus-lean-bitset/">willcrichton.net</a> | <a href="https://lobste.rs/s/du4lhu/proof_oriented_programming_verus_vs_lean">lobsters</a></p>
-<br clear="all" />
-
-<h2>Dew Web Browser Launches as Arc Alternative With AI Agents</h2>
-<a name="story-29232"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftaislife.work%2Fimages%2Fblogs%2Ftool-recommend-arc%2Fcover.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Mahyad Ghassemibouyaghchi, former CEO of SigmaOS, has launched Dew, a new web browser positioned as an alternative to the Arc browser. Built using both WebKit and Chromium engines, Dew includes productivity features such as a sidebar, workspaces, pinned sites, split-tab views, and a command bar with site-specific search capabilities.</p><p>The browser integrates AI agents designed for workflow automation, research, and organizing tabs and downloads. Dew is currently available for Macs with Apple Silicon, with Windows and Linux versions planned, and offers a free tier with 500 monthly AI credits alongside a $20-per-month Pro plan.</p>
-<p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/">techcrunch.com</a> | <a href="https://dewbrowser.com/">dewbrowser.com</a></p>
 <br clear="all" />
 
 ---
