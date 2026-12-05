@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-05T11:28:00+00:00</updated>
+  <updated>2026-12-05T11:30:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Amazon Announces Trainium3SR Inference Chip and Ergo Open-Weights Model</title>
+    <link href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna" rel="alternate" />
+    <id>https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna::v241</id>
+    <published>2026-12-05T11:30:00+00:00</published>
+    <updated>2026-12-05T11:30:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmashdigi.com%2Fwp-content%2Fuploads%2FIMG_1730_format.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna">newsletter.semianalysis.com</a> | <a href="https://aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip">aboutamazon.com</a></small></p><hr/><p>Amazon announced key hardware and model developments at its Re:Invent 2026 conference, highlighted by the Trainium3SR SRAM-based low-latency decode chip and the 1.1-trillion-parameter open-weights model, Amazon Ergo. Operating under the Annapurna silicon group, which now operates as a separate organization under CEO Andy Jassy, Amazon is preparing to sell its custom silicon externally on a merchant basis.</p><p>The Trainium3SR chip pairs with Trainium3 to accelerate AI inference, utilizing 4GB of SRAM per package to deliver speeds up to 2,200 tokens per second for Ergo. Meanwhile, the Ergo mixture-of-experts model employs a conservative architecture optimized for training stability and performance, incorporating ReLU² activation and variance-preserving residual gating.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmashdigi.com%2Fwp-content%2Fuploads%2FIMG_1730_format.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 17:43 UTC | #29408</small>]]></content>
+  </entry>
   <entry>
     <title>A16z Charts of the Week Report Highlights Surge in X User Engagement and Data Center Growth</title>
     <link href="https://www.a16z.news/p/charts-of-the-week-situation-monitoring" rel="alternate" />
