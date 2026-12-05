@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Zig Programming Language Details 2026 Build System and Language Updates</h2>
+<a name="story-29402"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic2.zhimg.com%2Fv2-f7e8dfe9a4f232a43b0c1a2394d9f553_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Zig programming language devlog outlines recent changes to its main branch, including new package conflict management strategies, partial operator precedence rules, and metadata support for naked packages.</p><p>Additional updates span package hash consistency validation, a new package tree printing CLI option, a more resilient help menu, and pointer stability features for array lists.</p>
+<p>Dec 5 · <a href="https://ziglang.org/devlog/2026/#2026-12-04">ziglang.org</a> | <a href="https://lobste.rs/s/m0ralg/package_conflict_management_build">lobsters</a></p>
+<br clear="all" />
+
 <h2>Epic Games Releases Easy Anti-Cheat Linux v2 Beta to Bring Fortnite to Linux</h2>
 <a name="story-29401"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FN4qXSTGogtc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Epic Games has released a beta version of Easy Anti-Cheat (EAC) Linux v2, making the Windows version of Fortnite playable on Linux distributions through the Proton compatibility layer. The release follows collaboration with maintainers from distributions such as Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.</p><p>Unlike traditional anti-cheat systems, EAC Linux v2 does not install a kernel-level driver, instead relying on built-in mainline Linux kernel security features and eBPF logic. The beta currently excludes Steam Deck and Steam Machine devices due to Secure Boot limitations, and tournament modes remain unsupported during the testing phase before the software is opened to other developers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F987941788%2Foriginal%2F0341b17dab%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic researchers have evaluated several methods for using large language models to identify software logic bugs that lack traditional bug oracles, testing the approaches against a benchmark of 21 historical bugs.</p><p>The evaluation demonstrated that simpler agentic code reviews significantly outperformed complex tooling like LLM-guided fuzzing and symbolic execution, rediscovering a large share of historical bugs without human hints. Building on these findings, the researchers applied agentic code review to uncover previously unknown logic bugs in Caliptra, macOS, eBPF, and the Rust compiler.</p>
 <p>Dec 3 · <a href="https://www.anthropic.com/research/finding-logic-bugs">anthropic.com</a></p>
-<br clear="all" />
-
-<h2>NixOS 26.11 “Zokor” Released</h2>
-<a name="story-29261"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnixos.org%2F_astro%2Fnixos-logo-26.11-zokor-lores.DYizLfOF_ZVV3a9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>NixOS 26.11, codenamed “Zokor,” has been officially released by maintainers Scrumplex and yayayayaka. Built with contributions from thousands of developers, this version introduces thousands of new packages and configuration modules while updating core components like GNOME to version 51 and GCC to version 16.</p><p>This release will receive bug fixes and security updates for seven months until June 30, 2027, replacing the now-deprecated 26.05 “Yarara” release. The update process incorporates substantial package additions, updates, and cleanups to maintain stability and security across the Nixpkgs ecosystem.</p>
-<p>Dec 3 · <a href="https://nixos.org/blog/announcements/2026/nixos-2611/">nixos.org</a> | <a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50751083">hacker news</a></p>
 <br clear="all" />
 
 ---

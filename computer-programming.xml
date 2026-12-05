@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-04T22:23:00+00:00</updated>
+  <updated>2026-12-05T00:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Zig Programming Language Details 2026 Build System and Language Updates</title>
+    <link href="https://ziglang.org/devlog/2026/#2026-12-04" rel="alternate" />
+    <id>https://ziglang.org/devlog/2026/#2026-12-04::v241</id>
+    <published>2026-12-05T00:19:00+00:00</published>
+    <updated>2026-12-05T00:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpic2.zhimg.com%2Fv2-f7e8dfe9a4f232a43b0c1a2394d9f553_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ziglang.org/devlog/2026/#2026-12-04">ziglang.org</a> | <a href="https://lobste.rs/s/m0ralg/package_conflict_management_build">lobsters</a></small></p><hr/><p>The Zig programming language devlog outlines recent changes to its main branch, including new package conflict management strategies, partial operator precedence rules, and metadata support for naked packages.</p><p>Additional updates span package hash consistency validation, a new package tree printing CLI option, a more resilient help menu, and pointer stability features for array lists.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic2.zhimg.com%2Fv2-f7e8dfe9a4f232a43b0c1a2394d9f553_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 05:53 UTC | #29402</small>]]></content>
+  </entry>
   <entry>
     <title>Epic Games Releases Easy Anti-Cheat Linux v2 Beta to Bring Fortnite to Linux</title>
     <link href="https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta" rel="alternate" />
