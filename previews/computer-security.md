@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Polyproto Outlines Stance on Ed25519 Replacement and Quantum-Secure Cryptography</h2>
+<a name="story-29410"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiwiki.com%2Fwp-content%2Fuploads%2F2022%2F07%2FPQSubSys-post-quantum-cryptography-IP-2048x1401.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The polyproto organization has announced it will make no immediate changes to replace the Ed25519 signature scheme in response to recent security concerns and advisories surrounding elliptic-curve cryptography. The project will continue to monitor developments and plans to prioritize replacing Ed25519 if current security claims are proven valid.</p><p>Because polyproto is currently in a pre-production phase with no active deployments, the project faces no immediate risk from potential cryptographic vulnerabilities. The organization remains committed to adopting quantum-secure cryptography over time as part of its deliberate long-term development roadmap.</p>
+<p>Dec 5 · <a href="https://polyproto.org/blog/2026/12/04/pqc-situation">polyproto.org</a> | <a href="https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on">lobsters</a></p>
+<br clear="all" />
+
 <h2>F2Pool Cofounder Backs Post-Quantum Bitcoin Upgrade As Developers Target January Proposals</h2>
 <a name="story-29369"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.staticimg.com%2Fcms%2Fmedia%2FzU06saXdnRBEQA4s8SF0MUnXUABycWawoSmbfEZtf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>F2Pool cofounder Chun Wang expressed support for a post-quantum network upgrade, following a joint commitment by nine Bitcoin developers to draft quantum-resistant signature proposals by January 2027. The proposed Bitcoin Improvement Proposals aim to introduce quantum-resistant schemes, Script integration, and new output types to reduce the network's reliance on elliptic-curve cryptography.</p><p>While Wang noted that F2Pool would be willing to signal for a thoroughly reviewed and secure proposal, he emphasized that the quantum threat is not yet imminent and requires extensive cryptographic vetting. The renewed push for post-quantum readiness also follows recent U.S. cybersecurity warnings urging accelerated transitions to quantum-safe architectures.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29192"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.eeworldonline.com%2Fwp-content%2Fuploads%2F2025%2F02%2FWhat-is-the-mathematical-foundation-of-post-quantum-cryptography-Figure-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent discoveries by Anthropic's AI models regarding cryptographic weaknesses, alongside warnings from the National Security Agency, have heightened concerns across the cryptocurrency sector. Figures within the industry worry that advanced artificial intelligence could eventually undermine the fundamental encryption methods securing digital currencies like Bitcoin and Ethereum.</p><p>Ethereum co-founder Vitalik Buterin has urged developers to transition toward hash-based cryptography and adopt larger key sizes to mitigate potential vulnerabilities. While current findings—such as attacks identified on the HAWK post-quantum signature candidate—have limited scope, experts emphasize the need for long-term cryptographic resilience as computational capabilities advance.</p>
 <p>Dec 3 · <a href="https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?st=JRGYjx&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://anthropic.com/research/discovering-cryptographic-weaknesses">anthropic.com</a></p>
-<br clear="all" />
-
-<h2>Omer Goldzweig Publishes Collision for 38-Step SHA-256</h2>
-<a name="story-29277"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsimg.baai.ac.cn%2Fpapers%2Fconverted_page_f0ddfc3284b67b085ebb0ccb326de46a-01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researcher Omer Goldzweig has published a paper detailing the first known collision for 38-step SHA-256 starting from the standard initial value. The result was achieved using a two-block differential attack that reuses message-difference patterns from earlier semi-free-start collision work.</p><p>The attack relies on precomputed tables taking 7.4 GB of storage and requires an expected work factor of approximately 2^54.8 compression-function calls. Following 52,300 vCPU-hours of preliminary state-word generation, a targeted search lasting 53 GPU-hours successfully located the collision.</p>
-<p>Dec 3 · <a href="https://eprint.iacr.org/2026/2913">eprint.iacr.org</a> | <a href="https://lobste.rs/s/ltlc5f/collision_for_38_step_sha_256">lobsters</a></p>
 <br clear="all" />
 
 ---
