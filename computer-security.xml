@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-04T13:02:00+00:00</updated>
+  <updated>2026-12-04T19:00:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>NSA Crypto Advisory Prompts Examination of Elliptic Curve Cryptography Security</title>
+    <link href="https://an.dywa.ng/ecc.html" rel="alternate" />
+    <id>https://an.dywa.ng/ecc.html::v241</id>
+    <published>2026-12-04T19:00:00+00:00</published>
+    <updated>2026-12-04T19:00:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXem-AjUBOkU%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://an.dywa.ng/ecc.html">an.dywa.ng</a> | <a href="https://news.ycombinator.com/item?id=50762585">hacker news</a></small></p><hr/><p>Following a recent NSA advisory regarding the security of cryptographic systems, analyst Andy Wang examines whether artificial intelligence models independently rediscovered a pre-existing vulnerability in 256-bit elliptic curve cryptography (ECC) that the intelligence agency may have known about since 2015.</p><p>The potential weakness impacts widespread standards like Curve25519 utilized across modern internet protocols and applications, raising questions about historical policy decisions such as the NSA's prior opposition to elliptic curve hybrids and its re-inclusion of legacy RSA standards.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXem-AjUBOkU%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 01:15 UTC | #29389</small>]]></content>
+  </entry>
   <entry>
     <title>Compute Costs Pose Primary Obstacle to Autonomous AI Replication</title>
     <link href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/" rel="alternate" />
