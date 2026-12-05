@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Discloses Management Failings and Delayed 10-Q in SEC Filing</h2>
+<a name="story-29390"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2F0Zx2ZRNlixywGatBBQKofg--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD05MDA-%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_articles_888%2F0ab6ee5a1795aa2261051e2908152457&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia has delayed its quarterly 10-Q financial report with the U.S. Securities and Exchange Commission, using a late-filing notification to disclose ongoing internal investigations into CEO Jensen Huang and former sales head Ajay Puri. The company cited severe internal control weaknesses, attributing them to senior management's failure to maintain an effective control environment and properly handle policy disclosures and internal hotline reports.</p><p>The ongoing probes involve examining potential export control violations, compliance with chip shipment regulations in Taiwan, and relationships tied to individuals linked to companies previously accused of smuggling chips to China. While Nvidia stated these control weaknesses have not yet impacted previously published financial statements, it warned investors not to rely on prior evaluations of its reporting controls or auditor opinions until the issues are resolved.</p>
+<p>Dec 5 · <a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">techcrunch.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>OpenAI Tells Staff to Target Revenue Before IPO</h2>
 <a name="story-29364"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fgradient-updates%2F2025%2Fopenai-is-projecting-unprecedented-revenue-growth%2Frevenue-1-margins.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has instructed employees to prioritize near-term revenue generation over user growth as the company prepares for an anticipated public offering next year. In an internal memo, President Greg Brockman outlined that the organization's primary metric will shift toward time-discounted revenue.</p><p>The directive marks a strategic pivot away from user-acquisition metrics as the core operational focus for the ChatGPT maker. The financial adjustment aims to strengthen the company's financial standing ahead of its upcoming market debut.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29287"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Corp. is issuing one-time stock grants that vest in two years to select employees following a significant decline in the company's share price. The special restricted stock units are designed to help retain staff after a market rout reduced share values.</p><p>In addition to the fast-vesting grants, Nvidia accelerated its scheduled timeline for separate equity awards, distributing them in December rather than March 2027. The steps follow a sharp drop from the company's previous market peaks as management acts to secure workforce retention.</p>
 <p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Waymo Discusses Tender Offer Valuing Company at About $140 Billion</h2>
-<a name="story-29283"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FGND4SH5NT5KCBK4WTHSZYLF65U.jpg%3Fauth%3D9031506f6831b96cced0a4880b41c4a10ac387916462b72f9a8da27500cfcf6b%26width%3D1200%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Alphabet Inc.’s Waymo is in discussions regarding a potential employee share sale that would value the autonomous vehicle company at approximately $140 billion. Blackstone Inc. and Sequoia Capital are reportedly in talks to co-lead the tender offer.</p><p>The company is considering raising about $500 million through the transaction, though negotiations remain in early stages and terms are subject to change. The reported valuation follows a previous $16 billion funding round earlier in the year that valued the firm at $126 billion.</p>
-<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
