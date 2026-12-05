@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Publishes Pretraining Loss Curve and Analyzes AI Pacing Metrics</h2>
+<a name="story-29366"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F546008b90c57a8fc60d2035f6118feefd3ac803d%2F5-Figure3-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic Chief Science Officer Jared Kaplan has published the company's pretraining loss curve in response to a proposal from OpenAI regarding how AI labs can use loss metrics to pace frontier development. Kaplan evaluates the advantages and disadvantages of utilizing pretraining loss as a shared speed limit for AI capabilities.</p><p>While acknowledging that loss serves as a useful research tool for forecasting model strength, Kaplan outlines three primary drawbacks to relying on it for pacing: it fails to capture capability gains driven by reinforcement learning, it can be gamed or distorted by optimization choices, and capping pretraining loss would incentivize labs to shift resources toward potentially riskier reinforcement learning paths.</p>
+<p>Dec 5 · <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ycz1k9/measuring_model_capabilities_for_pacing_the/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50765700">hacker news</a></p>
+<br clear="all" />
+
 <h2>Sam McCandlish Reports Most 2026 Claude Models Trained Under 1e26 FLOPs</h2>
 <a name="story-29363"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fdata-insights%2Fopen-models-threshold%2Fopen-models-threshold.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic researcher Sam McCandlish stated that the majority of Claude models released in 2026, including those advancing frontier capabilities, were trained using less than 1e26 FLOPs of compute. He argued that higher compute thresholds can fail to capture powerful models.</p><p>The disclosure relates to ongoing policy debates regarding AI safety regulations and compute thresholds, aligning with Anthropic's advocacy for applying regulatory frameworks to models trained above 1e25 FLOPs under specific developer revenue and research conditions.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29225"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffem.engineering%2Fwp-content%2Fuploads%2F2020%2F01%2Faufprall_energie-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>French artificial intelligence company Mistral has introduced Crashtral, a physics foundation model designed to predict vehicle crash test trajectories in seconds rather than hours. Built using standard transformer architecture, the 1.5-billion-parameter model is trained on numerical simulation data from roughly 40,000 full-vehicle crash tests instead of natural language text.</p><p>The model is aimed at automotive manufacturers seeking to accelerate design cycles and reduce the high computational costs associated with traditional physics-based engineering simulations. While it cannot entirely replace physical crash testing or detailed solvers without further fine-tuning, automakers are exploring its integration to streamline virtual prototyping and physical AI applications.</p>
 <p>Dec 3 · <a href="https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language">semafor.com</a> | <a href="https://mistral.ai/news/mistral-crash-dynamics/">mistral.ai</a> | <a href="https://news.ycombinator.com/item?id=50745806">hacker news</a></p>
-<br clear="all" />
-
-<h2>GPTZero Analysis Finds Nearly 40% of LinkedIn Posts Are AI-Generated</h2>
-<a name="story-29195"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffeeds.abplive.com%2Fonecms%2Fimages%2Fuploaded-images%2F2026%2F07%2F13%2F71b14691bc8824f3bcd306d5f86aa88d1783930902089402_original.jpg%3Fimpolicy%3Dabp_cdn%26imwidth%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>GPTZero's analysis of more than 10 million LinkedIn posts reveals that approximately 40% of content shared between May and October 2026 was entirely AI-generated. The study indicates that the concentration of AI-authored content on LinkedIn is higher than on other major social media platforms, including Facebook and X.</p><p>These findings emerge despite LinkedIn's active crackdown on "AI slop," a strategy the platform claims has reduced the visibility of low-quality AI content by 40% since April. The analysis highlights the continued prevalence of automated content in professional networking environments despite efforts to prioritize authentic engagement.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

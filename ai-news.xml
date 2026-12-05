@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-04T22:21:00+00:00</updated>
+  <updated>2026-12-05T00:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Anthropic Publishes Pretraining Loss Curve and Analyzes AI Pacing Metrics</title>
+    <link href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" rel="alternate" />
+    <id>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier::v241</id>
+    <published>2026-12-05T00:20:00+00:00</published>
+    <updated>2026-12-05T00:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F546008b90c57a8fc60d2035f6118feefd3ac803d%2F5-Figure3-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ycz1k9/measuring_model_capabilities_for_pacing_the/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50765700">hacker news</a></small></p><hr/><p>Anthropic Chief Science Officer Jared Kaplan has published the company's pretraining loss curve in response to a proposal from OpenAI regarding how AI labs can use loss metrics to pace frontier development. Kaplan evaluates the advantages and disadvantages of utilizing pretraining loss as a shared speed limit for AI capabilities.</p><p>While acknowledging that loss serves as a useful research tool for forecasting model strength, Kaplan outlines three primary drawbacks to relying on it for pacing: it fails to capture capability gains driven by reinforcement learning, it can be gamed or distorted by optimization choices, and capping pretraining loss would incentivize labs to shift resources toward potentially riskier reinforcement learning paths.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F546008b90c57a8fc60d2035f6118feefd3ac803d%2F5-Figure3-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 06:26 UTC | #29366</small>]]></content>
+  </entry>
   <entry>
     <title>Sam McCandlish Reports Most 2026 Claude Models Trained Under 1e26 FLOPs</title>
     <link href="https://x.com/sam_mccandlish/status/2128885908955160845" rel="alternate" />
