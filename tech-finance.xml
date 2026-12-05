@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-04T21:09:00+00:00</updated>
+  <updated>2026-12-04T22:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>F5 Agrees to Acquire Cybersecurity Company Zenity</title>
+    <link href="https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344" rel="alternate" />
+    <id>https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344::v241</id>
+    <published>2026-12-04T22:09:00+00:00</published>
+    <updated>2026-12-04T22:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fglobes%2Fimage%2Fupload%2Ft_800X392%2Fv1744201667%2FDigital%2F16204%2Fphotos%2FZenity_-_800x392_odjjqx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344">en.globes.co.il</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm">sec.gov</a></small></p><hr/><p>Software firm F5 has agreed to acquire Israeli cybersecurity company Zenity to expand its capabilities in securing enterprise AI agents. Under the transaction, F5 will incorporate Zenity’s platform, which provides continuous contextual security and intent controls for autonomous AI applications.</p><p>Founded in 2021 by Ben Kliger and Michael Bargury, Zenity experienced rapid growth driven by enterprise adoption of generative AI, securing backing from investors including Vertex Ventures and Intel Capital. The acquisition is slated to close during F5's second fiscal quarter of 2027.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fglobes%2Fimage%2Fupload%2Ft_800X392%2Fv1744201667%2FDigital%2F16204%2Fphotos%2FZenity_-_800x392_odjjqx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 04:00 UTC | #29356</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia Likely to Delay Quarterly SEC Filing Amid CEO Testimony</title>
     <link href="https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony" rel="alternate" />

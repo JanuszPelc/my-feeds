@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>F5 Agrees to Acquire Cybersecurity Company Zenity</h2>
+<a name="story-29356"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fglobes%2Fimage%2Fupload%2Ft_800X392%2Fv1744201667%2FDigital%2F16204%2Fphotos%2FZenity_-_800x392_odjjqx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software firm F5 has agreed to acquire Israeli cybersecurity company Zenity to expand its capabilities in securing enterprise AI agents. Under the transaction, F5 will incorporate Zenity’s platform, which provides continuous contextual security and intent controls for autonomous AI applications.</p><p>Founded in 2021 by Ben Kliger and Michael Bargury, Zenity experienced rapid growth driven by enterprise adoption of generative AI, securing backing from investors including Vertex Ventures and Intel Capital. The acquisition is slated to close during F5's second fiscal quarter of 2027.</p>
+<p>Dec 4 · <a href="https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344">en.globes.co.il</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>Nvidia Likely to Delay Quarterly SEC Filing Amid CEO Testimony</h2>
 <a name="story-29354"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia is expected to delay its quarterly earnings filing with the Securities and Exchange Commission, missing its December 4 deadline as advisers work to finalize the report. The delay follows heightened investor concern over potential risk disclosures and an ongoing SEC inquiry into the chipmaker's accounting practices, coinciding with CEO Jensen Huang's testimony on Capitol Hill.</p><p>While CFO Colette Kress previously told analysts the company needed extra time to address emerging risk factors, the lack of a finalized report has fueled market anxiety regarding possible restatements or purchase commitments. Shares of Nvidia dropped following reports of the delay, subsequently impacting shares across the broader semiconductor sector and the Nasdaq index.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Narrative Raises $30 Million for Bank Compliance AI Agents</h2>
 <p>AI startup Narrative has emerged from stealth with $30 million in total funding to build automated AI agents for bank compliance reviews. Co-founded by Gokul Dhingra and Jeff Silver, the company targets risk management and regulatory monitoring for financial institutions and fintech partners.</p><p>Financial institutions face mounting compliance burdens as they expand product offerings and integrate third-party partners, driving demand for automated oversight and explainable decision-making tools for examiners.</p>
 <p>Dec 3 · <a href="https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai">axios.com</a> | <a href="https://narrative.co/blog/series-a">narrative.co</a></p>
-<br clear="all" />
-
-<h2>Snowflake Reports Third-Quarter Revenue of $1.74 Billion and Expands Azure Partnership</h2>
-<a name="story-29157"><img src="https://wsrv.nl/?url=https%3A%2F%2Finvestingnews.com%2Fmedia-library%2Fimage.jpg%3Fid%3D68819575%26width%3D480&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Snowflake reported third-quarter fiscal 2027 total revenue of $1.74 billion, surpassing analyst estimates of $1.65 billion and marking a 43% increase year-over-year. The company also raised its full-year product revenue guidance and expanded its partnership with Microsoft Azure to enhance its generative AI and machine learning capabilities.</p><p>Alongside the financial results, Snowflake announced leadership updates, including the appointment of a new chief financial officer. Following the after-hours earnings report, the company's shares jumped more than 7%.</p>
-<p>Dec 3 · <a href="https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/">reuters.com</a> | <a href="https://stockhouse.com/news/press-releases/2026/12/02/snowflake-reports-financial-results-for-the-third-quarter-of-fiscal-2027">stockhouse.com</a></p>
 <br clear="all" />
 
 ---
