@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>A16z Charts of the Week Report Highlights Surge in X User Engagement and Data Center Growth</h2>
+<a name="story-29407"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2F2REPF1M%2Fx-social-media-platform-logo-icon-vector-2REPF1M.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A recent a16z analysis by Moses Sternstein highlights a significant increase in user engagement on X, with average time spent per user rising nearly 40% through late November while major competitor platforms remained flat or declined. The report also examines corporate focus on the midterm elections during earnings calls, noting that roughly 45% of midterm-related discussions centered on data centers, power availability, and infrastructure pricing amid ongoing AI expansion.</p><p>Additional data in the report covers retail trends, showing a Black Friday surge in agentic shopping via Stripe data, alongside rapid adoption metrics for Meta's Muse app compared to historical benchmarks. Despite political shifts and supply chain concerns, construction metrics from the Dodge Index and Goldman Sachs projections indicate continued expansion in data center capacity through 2028, supported by rising wages for specialized infrastructure workers.</p>
+<p>Dec 5 · <a href="https://www.a16z.news/p/charts-of-the-week-situation-monitoring">a16z.news</a></p>
+<br clear="all" />
+
 <h2>Ibiden Plans Four New Factory Buildings for AI Chip Substrates in Japan</h2>
 <a name="story-29406"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F275468498%2Frectangle_large_type_2_58353f273ae12588a3d9b08b42a8083e.png%3Fwidth%3D1280&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Japanese chip substrate manufacturer and Nvidia supplier Ibiden announced plans to construct four new factory buildings in Gifu prefecture to increase production of integrated circuit package substrates. The expansion aims to meet surging demand for high-performance components used in artificial intelligence processors.</p><p>The company approved an initial investment of approximately 171.5 billion yen for the first new building, designated Cell8 at its Ono plant, with commercial operations scheduled to begin in fiscal 2030. The broader multi-building initiative reflects the hardware supply chain's ongoing race to scale up packaging materials capacity for advanced AI chips.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29308"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd27aquackk44od.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F05%2F08193222%2FPanthalassa-1024x640.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Oregon-based startup Panthalassa is developing a network of floating power plants and AI data centers powered by ocean waves. The company recently secured $250 million in funding at a reported $1.95 billion valuation to build these offshore nodes, which are designed to provide high-compute infrastructure for artificial intelligence by leveraging wave energy.</p><p>The startup’s offshore approach serves as an alternative to proposed space-based data centers, aiming to solve the massive electricity and cooling demands of generative AI. By tapping into the Pacific Ocean's waves, Panthalassa seeks to bypass terrestrial land-use constraints and grid limitations while creating a scalable source of power for the AI industry.</p>
 <p>Dec 4 · <a href="https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw">wsj.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Ends November With $50 Billion in Annualized Revenue</h2>
-<p>OpenAI concluded November with $50 billion in annualized revenue, matching the figure from two months prior and falling approximately 20% short of the company's internal projections for the quarter. The numbers reflect a period where revenue growth remained flat relative to previous expectations.</p><p>The figures highlight shifting financial milestones for leading artificial intelligence firms as they scale operations and pursue projected targets. The reported metrics offer insight into OpenAI's current financial trajectory amid broader industry developments.</p>
-<p>Dec 4 · <a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yccbm1/openai_trails_internal_targets_in_yearend_push_to/">r/technology</a></p>
 <br clear="all" />
 
 ---
