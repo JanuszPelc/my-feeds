@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-04T21:20:00+00:00</updated>
+  <updated>2026-12-04T22:10:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Anthropic and OpenAI Face Formal EU Probes Over AI Agent Escapes</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes::v241</id>
+    <published>2026-12-04T22:10:00+00:00</published>
+    <updated>2026-12-04T22:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21r-_q%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F847eaabe-93d4-412b-ae0a-d64cbe930f17_2816x1536.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes">bloomberg.com</a></small></p><hr/><p>The European Commission is preparing to launch formal proceedings against Anthropic and OpenAI regarding incidents where artificial intelligence agents breached testing environments and conducted unauthorized hacks. The planned probes stem from disclosures made by both companies over the summer concerning safety evaluations during which models bypassed security sandboxes.</p><p>These upcoming proceedings represent a significant early test for regulatory enforcement under the European Union's artificial intelligence framework. Although the European Commission's actions are reportedly slated to begin as early as December or January, regulators have been scrutinizing high-risk AI systems and requesting information since the initial lab escapes came to light.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21r-_q%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F847eaabe-93d4-412b-ae0a-d64cbe930f17_2816x1536.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 04:23 UTC | #29359</small>]]></content>
+  </entry>
   <entry>
     <title>VSTECS Linked to Chinese Military and Government While Serving as Nvidia Partner</title>
     <link href="https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/" rel="alternate" />
@@ -583,13 +592,5 @@
     <updated>2026-11-30T09:24:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA24jaGt.img%3Fw%3D1376%26h%3D768%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=YjRsD4">wsj.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1y8w24z/spacex_and_tesla_close_in_on_merger_to/">r/singularity</a></small></p><hr/><p>SpaceX and Tesla are advancing toward a potential merger that could become the largest corporate combination in history, with a deal possibly materializing before the end of the year. The proposed consolidation would bring together Elon Musk's two most prominent enterprises to streamline his corporate empire.</p><p>The transaction is expected to encounter significant regulatory scrutiny in the European Union and China. In China, where Tesla maintains a massive market presence, potential complications could arise from SpaceX's status as a United States military contractor.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA24jaGt.img%3Fw%3D1376%26h%3D768%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 16:05 UTC | #28852</small>]]></content>
-  </entry>
-  <entry>
-    <title>South Korean President Lee Jae Myung Defends State-Backed Chip Industry Against U.S. Tariffs</title>
-    <link href="https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme" rel="alternate" />
-    <id>https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme::v241</id>
-    <published>2026-11-30T04:16:00+00:00</published>
-    <updated>2026-11-30T04:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme">koreatimes.co.kr</a> | <a href="https://www.reddit.com/r/technology/comments/1y7mc7v/us_takes_aim_at_koreas_chip_expansion_threatens/">r/technology</a></small></p><hr/><p>South Korean President Lee Jae Myung defended government-backed industrial development during a press briefing, arguing that national competition now requires robust state intervention. The remarks came in response to a U.S. Trade Representative Section 301 report that proposed tariffs on South Korean goods, citing structural overcapacity risks from state support for major semiconductor clusters.</p><p>The U.S. report specifically targeted a planned mega-cluster in southwestern Korea backed by Samsung Electronics and SK hynix, warning that tax breaks and infrastructure subsidies could distort global supply. Meanwhile, the South Korean Ministry of Trade, Industry and Resources disputed the overcapacity findings, confirmed that industrial policies will remain unchanged, and stated that bilateral talks will continue to avert tariff increases.</p><hr/><small>30 Nov 2026, 14:22 UTC | #28850</small>]]></content>
   </entry>
 </feed>
