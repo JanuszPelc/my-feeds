@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Alibaba Releases Qwen4-35B-A3B Open-Weight Multimodal MoE Model</h2>
+<a name="story-29352"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fimg%2F1796377027-PqImL8ZObdegY6hVjRFJca5B.jpg%3Fwidth%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Alibaba has released Qwen4-35B-A3B, the first open-weight model in the Qwen4 series, licensed under Apache 2.0. The native multimodal mixture-of-experts model features 35 billion total parameters with approximately 3 billion activated per step and supports a native context window of 1 million tokens.</p><p>Designed for local execution and high-efficiency performance, the model outperforms the dense Qwen3.8-27B while matching Qwen3.8-Flash-Next at roughly a third of its size. Its open-weight availability on platforms like Hugging Face allows developers and researchers to download, quantize, and run the model locally on standard hardware setups.</p>
+<p>Dec 4 · <a href="https://x.com/alibaba_qwen/status/2128672205282435077">x.com</a> | <a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b">alibabacloud.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Restricting Independent Evaluator Apollo Research, Executive Says</h2>
 <a name="story-29370"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.medianama.com%2Fwp-content%2Fuploads%2F2025%2F08%2FAI-models-safety-evaluation-scaled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An executive at Apollo Research stated that OpenAI is limiting the scope of its safety evaluation pilot, restricting independent testers to examining only a fraction of a single model’s training. Outside experts and non-profit safety groups argue that these constraints prevent a credible assessment of whether OpenAI’s frontier models are properly aligned and safe for users.</p><p>OpenAI launched the embedded evaluation program with four outside organizations to demonstrate self-regulation and transparency regarding risks like model subversion. However, participating evaluators have noted that the access terms fall short of full employee-like access and permit OpenAI to redact information from final reports, potentially undermining public and legislative confidence in the safety pilots.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29262"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt848e41c773c340db%2F6b11b9bfe29fa81af8c31933%2Fmaxresdefault.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has introduced Pillowfort, an experimental generative AI game development tool built by Google Labs on the Gemini 4 model. Designed as a web-based canvas, the platform allows users to build, iterate on, and export playable 2D and 3D games using natural language prompts, sketches, and direct on-screen annotations.</p><p>Studios such as Monument Valley developer Ustwo Games and plai are among the first to test the platform by building original titles to help document its capabilities. While Google states that user-uploaded data will not be used to train its models, the rollout arrives amid ongoing industry debate concerning the adoption of generative AI tools and shifting development strategies across game studios.</p>
 <p>Dec 3 · <a href="https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort">gamedeveloper.com</a> | <a href="https://labs.google.com/pillowfort/about">labs.google.com</a></p>
-<br clear="all" />
-
-<h2>Automattic Acquires AI Design Tool Miles for WordPress</h2>
-<a name="story-29215"><img src="https://wsrv.nl/?url=https%3A%2F%2Fautomattic.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fa4a-og-image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Automattic has acquired Miles, an AI design agent for WordPress created by former employee and BuddyPress founder Andy Peatling. The tool uses text prompts, documents, or existing websites to generate design briefs, layouts, and block themes that users can export and edit.</p><p>The acquisition follows Automattic's recent push into AI-focused infrastructure tools as the company navigates a period of internal reorganization, executive departures, and layoffs. Peatling will continue developing Miles while contributing to other Automattic products.</p>
-<p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/">techcrunch.com</a> | <a href="https://ma.tt/2026/12/miles/">ma.tt</a></p>
 <br clear="all" />
 
 ---
