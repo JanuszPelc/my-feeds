@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Nvidia Faces Investor Lawsuits Following CEO Jensen Huang&#x27;s Senate Testimony</h2>
+<a name="story-29420"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.businesskorea.co.kr%2Fnews%2Fphoto%2F202612%2F282909_290938_249.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Shareholder lawyers have indicated that Nvidia Corp. faces heightened legal risks following CEO Jensen Huang's testimony before the Senate Banking Committee. During the hearing, Huang acknowledged that Nvidia-powered systems had been smuggled into China and faced intense questioning regarding disclosures tied to his alleged ties with a suspected Chinese spy.</p><p>Legal professionals representing investors view Huang's statements and struggles during the congressional appearance as damaging to the company's defense in ongoing shareholder lawsuits. The litigation centers on whether Nvidia and its executives misled the public and investors regarding export controls, compliance, and related corporate governance matters.</p>
+<p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>MI6 Chief Blaise Metreweli Urges AI Crisis Hotlines With China</h2>
 <a name="story-29414"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.turkiyetoday.com%2Fimages%2F2025%2F12%2F22%2Fmi6-chief-blaise-metrewelis-harsh-rhetoric-feeds-putins-narrative-3211716_202512221154_20251222115446_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MI6 Chief Blaise Metreweli has called for the creation of crisis hotlines between Western countries and China to address the security risks posed by rapid advancements in artificial intelligence. Speaking in Doha, Qatar, Metreweli warned that technological perils are real and urged governments and businesses to prepare for major geopolitical shifts.</p><p>The proposal highlights growing concerns among Western intelligence agencies regarding how emerging technologies could exacerbate international tensions and introduce destabilizing factors into state-to-state relations.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29315"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2FiDQ_BgREuAIgDqFGBygC6w--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTM2MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2FBenzinga%2F562b6e5bfd8a1b8f93f6b7646aa2dc08&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft co-founder Bill Gates published an open letter urging the incoming U.S. Congress to prioritize artificial intelligence regulation during its first 100 days. His recommendations include requiring safety evaluations for advanced models, adjusting tax laws to discourage automating human jobs, and establishing federal protections for children using AI companions.</p><p>The letter outlines a seven-point agenda addressing worker protection, child safety, and frontier model oversight, aligning with growing calls from industry figures and lawmakers for stricter federal oversight. While pushing for rigorous safeguards against risks such as widespread job displacement and cyberattacks, Gates continues to support AI's potential applications in education and health care.</p>
 <p>Dec 4 · <a href="https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation">axios.com</a> | <a href="https://www.gatesnotes.com/an-open-letter-to-congress">gatesnotes.com</a></p>
-<br clear="all" />
-
-<h2>US Congress Nears Stricter China AI Chip Export Curbs in Defense Package</h2>
-<p>US lawmakers are advancing legislation to impose stricter export controls on artificial intelligence chips and semiconductor manufacturing equipment destined for China. Senator Tim Scott has backed the inclusion of three related export control bills into the upcoming defense authorization package.</p><p>The legislative push coincides with heightened congressional scrutiny of advanced hardware shipments and ongoing federal oversight into potential workarounds or unauthorized diversions of processors produced by companies like Nvidia to Chinese markets.</p>
-<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
