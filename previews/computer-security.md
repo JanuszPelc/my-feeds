@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>OpenAI and Anthropic Issue Joint Statement on New Cryptography Vulnerabilities</h2>
+<a name="story-29421"><img src="https://wsrv.nl/?url=https%3A%2F%2Fitdaily.be%2Fwp-content%2Fuploads%2FAnthropic-OpenAI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI and Anthropic have issued a joint statement revealing that researchers at both companies independently discovered vulnerabilities in certain foundational internet cryptography while testing unreleased models. The companies stated that these mathematical flaws have always existed and do not pose an immediate threat to the public, though they have restricted access to their findings and are not publishing their methods.</p><p>The disclosures follow recent warnings from federal security agencies regarding advancements in artificial intelligence and cybersecurity, which previously sparked market volatility and stoked concerns about potential AI-driven cyberattacks. In response, major tech firms are accelerating their transition to post-quantum cryptography standards that rely on alternative mathematical principles unaffected by these specific weaknesses.</p>
+<p>Dec 5 · <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">techcrunch.com</a> | <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">openai.com</a></p>
+<br clear="all" />
+
 <h2>Second-Hand Telstra 5G Router Discovered With Pre-Configured Tailscale Backdoor and Passwordless Root Shell</h2>
 <p>A researcher who purchased a second-hand Telstra 5G Modem 2 router online discovered that the device was pre-configured to join an external Tailscale network. The router was set up as an exit node and advertised the author's home local area network as a subnet route, with a node name matching the author's surname created before the sale was even finalized.</p><p>Further analysis of the reseller firmware uncovered severe vulnerabilities, including a passwordless root telnet service bound to all network interfaces, a modified kernel enforcing device licensing locks, and hidden remote execution script hooks. Because patching individual services was deemed insufficient, the author completely replaced the stock firmware with a custom port of official OpenWrt and Linux 6.12.</p>
 <p>Dec 5 · <a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/">blog.euhe.eu</a> | <a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50772179">hacker news</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29284"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FcWMvXVeg.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer akrm al-hakimi details a subtle byte-order bug in nmrs, a Rust library for communicating with NetworkManager that serves as the networking backend for Pop!_OS's COSMIC settings. When importing WireGuard configurations, the library incorrectly stored IPv4 DNS addresses in host byte order rather than network byte order, causing addresses like 10.2.0.1 to be read by NetworkManager as 1.0.2.10.</p><p>The bug remained undetected for seven months because test suites relied on palindromic IP addresses like 1.1.1.1 and 8.8.8.8, which appear identical in both byte orders. The issue was resolved by updating the library to construct integers directly from address octets using from_ne_bytes, alongside revised test cases utilizing non-symmetric IP addresses.</p>
 <p>Dec 3 · <a href="https://cachebag.sh/journal/palindrome/">cachebag.sh</a> | <a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome">lobsters</a></p>
-<br clear="all" />
-
-<h2>Amazon Purchases 120 Additional New Glenn Rocket Launches From Blue Origin</h2>
-<a name="story-29197"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd1o72l87sylvqg.cloudfront.net%2Fblue-origin%2FNew-Glenn-1_01162024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon has signed a contract with Blue Origin to purchase an additional 120 New Glenn rocket launches to deploy more than 5,000 next-generation Amazon Leo low-Earth orbit satellites starting in 2029. The agreement significantly expands Amazon's existing launch manifest for its satellite internet constellation.</p><p>The deal also includes provisions for a dedicated launchpad to support the high cadence of missions. Blue Origin is rebuilding its Cape Canaveral pad and constructing a second pad to handle the expanded flight commitments.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin">bloomberg.com</a> | <a href="https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal">aboutamazon.com</a></p>
 <br clear="all" />
 
 ---
