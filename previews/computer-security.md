@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Polyproto Outlines Stance on Ed25519 Replacement and Quantum-Secure Cryptography</h2>
 <a name="story-29410"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiwiki.com%2Fwp-content%2Fuploads%2F2022%2F07%2FPQSubSys-post-quantum-cryptography-IP-2048x1401.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The polyproto organization has announced it will make no immediate changes to replace the Ed25519 signature scheme in response to recent security concerns and advisories surrounding elliptic-curve cryptography. The project will continue to monitor developments and plans to prioritize replacing Ed25519 if current security claims are proven valid.</p><p>Because polyproto is currently in a pre-production phase with no active deployments, the project faces no immediate risk from potential cryptographic vulnerabilities. The organization remains committed to adopting quantum-secure cryptography over time as part of its deliberate long-term development roadmap.</p>
-<p>Dec 5 · <a href="https://polyproto.org/blog/2026/12/04/pqc-situation">polyproto.org</a> | <a href="https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on">lobsters</a></p>
+<p>Dec 5 · <a href="https://polyproto.org/blog/2026/12/04/pqc-situation">polyproto.org</a> | <a href="https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50781274">hacker news</a></p>
 <br clear="all" />
 
 <h2>F2Pool Cofounder Backs Post-Quantum Bitcoin Upgrade As Developers Target January Proposals</h2>
