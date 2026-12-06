@@ -3,9 +3,17 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-05T01:41:00+00:00</updated>
+  <updated>2026-12-05T19:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Second-Hand Telstra 5G Router Discovered With Pre-Configured Tailscale Backdoor and Passwordless Root Shell</title>
+    <link href="https://blog.euhe.eu/posts/second-hand-router-backdoor/" rel="alternate" />
+    <id>https://blog.euhe.eu/posts/second-hand-router-backdoor/::v241</id>
+    <published>2026-12-05T19:01:00+00:00</published>
+    <updated>2026-12-05T19:01:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/">blog.euhe.eu</a> | <a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50772179">hacker news</a></small></p><hr/><p>A researcher who purchased a second-hand Telstra 5G Modem 2 router online discovered that the device was pre-configured to join an external Tailscale network. The router was set up as an exit node and advertised the author's home local area network as a subnet route, with a node name matching the author's surname created before the sale was even finalized.</p><p>Further analysis of the reseller firmware uncovered severe vulnerabilities, including a passwordless root telnet service bound to all network interfaces, a modified kernel enforcing device licensing locks, and hidden remote execution script hooks. Because patching individual services was deemed insufficient, the author completely replaced the stock firmware with a custom port of official OpenWrt and Linux 6.12.</p><hr/><small>6 Dec 2026, 00:34 UTC | #29431</small>]]></content>
+  </entry>
   <entry>
     <title>Polyproto Outlines Stance on Ed25519 Replacement and Quantum-Secure Cryptography</title>
     <link href="https://polyproto.org/blog/2026/12/04/pqc-situation" rel="alternate" />
