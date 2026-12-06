@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>MI6 Chief Blaise Metreweli Urges AI Crisis Hotlines With China</h2>
+<a name="story-29414"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.turkiyetoday.com%2Fimages%2F2025%2F12%2F22%2Fmi6-chief-blaise-metrewelis-harsh-rhetoric-feeds-putins-narrative-3211716_202512221154_20251222115446_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MI6 Chief Blaise Metreweli has called for the creation of crisis hotlines between Western countries and China to address the security risks posed by rapid advancements in artificial intelligence. Speaking in Doha, Qatar, Metreweli warned that technological perils are real and urged governments and businesses to prepare for major geopolitical shifts.</p><p>The proposal highlights growing concerns among Western intelligence agencies regarding how emerging technologies could exacerbate international tensions and introduce destabilizing factors into state-to-state relations.</p>
+<p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>US and China Widen AI Lead and Divide Global Economic Order</h2>
 <p>The United States and China widened their lead in artificial intelligence, reshaping the global economic order and leaving much of the international community divided into competing camps. This technological divergence is altering geopolitical alignments as nations navigate the growing influence of the two dominant superpowers.</p><p>The shift highlights the deepening concentration of advanced technological capabilities and economic power. As these superpowers accelerate their development, other nations face mounting pressure to align with either technological sphere, exacerbating global fragmentation.</p>
 <p>Dec 5 · <a href="https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html?unlocked_article_code=1.VlE.CoXB.UEmyowqsKF1V&smid=url-share">nytimes.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>US Congress Nears Stricter China AI Chip Export Curbs in Defense Package</h2>
 <p>US lawmakers are advancing legislation to impose stricter export controls on artificial intelligence chips and semiconductor manufacturing equipment destined for China. Senator Tim Scott has backed the inclusion of three related export control bills into the upcoming defense authorization package.</p><p>The legislative push coincides with heightened congressional scrutiny of advanced hardware shipments and ongoing federal oversight into potential workarounds or unauthorized diversions of processors produced by companies like Nvidia to Chinese markets.</p>
 <p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia CEO Jensen Huang Held Restricted U.S. Security Clearance Until Early 2026</h2>
-<a name="story-29307"><img src="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FJensen_Huang_20231109.jpg%2F1280px-Jensen_Huang_20231109.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia CEO Jensen Huang maintained a restricted Q-level security clearance granted by the Department of Energy in 2019, giving him access to U.S. nuclear secrets through supercomputer collaborations with the Los Alamos National Laboratory. The clearance remained active until it was recently revoked following his appointment in March to President Donald Trump’s Council of Advisors on Science and Technology.</p><p>During recent congressional testimony, Huang stated he was unsure of his clearance status and relied on legal counsel regarding disclosure requirements. The revelation follows heightened scrutiny over Huang's personal life, including an extramarital relationship with a Chinese businesswoman previously examined by U.S. intelligence for potential ties to China's Ministry of State Security.</p>
-<p>Dec 4 · <a href="https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019">cnn.com</a></p>
 <br clear="all" />
 
 ---
