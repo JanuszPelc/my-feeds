@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Puck Releases Aseprite Model Maker 3D Plugin</h2>
+<a name="story-29451"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1nLzMzMzE4NTAwLnBuZw%3D%3D%2Foriginal%2Fb7NKVy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Puck has released Aseprite Model Maker 3D, a plugin that integrates a polygonal, Blender-style 3D editor directly into the Aseprite pixel art software. The tool allows users to create 3D models with vertex editing, extrude, loop-cut, and scale tools, texture them using default or custom Aseprite brushes, and manage automatic pixel-perfect UV unwrapping.</p><p>The plugin supports object and edit modes, custom theme options, and model saving and loading, with exports available in .obj format. Available for Windows, macOS, and Linux, the tool requires a minimum purchase price of $5.99 USD, though the developer notes that performance may occasionally be unstable on older hardware during close-up rendering in maximized windows.</p>
+<p>Dec 6 · <a href="https://puszke.itch.io/asepritemodelmaker">puszke.itch.io</a> | <a href="https://lobste.rs/s/lzzjns/aseprite_model_maker_3d">lobsters</a></p>
+<br clear="all" />
+
 <h2>We Are Rewind and Gorillaz Launch Limited-Edition GB-001-GZ Cassette Boombox</h2>
 <a name="story-29346"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fgorillaz-we-are-rewind2000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>We Are Rewind has partnered with Gorillaz to release the GB-001-GZ, a limited-edition cassette boombox inspired by the camouflage design of the vehicle from the band's 2001 self-titled debut album. Priced at £419, the unit ships with a copy of the debut album on cassette and a CB-style microphone designed to deliver a lo-fi vocal effect.</p><p>Powered by four Class D amplifiers delivering 104 watts RMS, the device features Bluetooth 5.4 connectivity, stereo recording capabilities, a 3.5mm line input for turntables, and a user-replaceable rechargeable battery that provides up to 15 hours of tape playback. The boombox also includes individual bass and treble controls, working VU meters, and a custom sticker pack.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29239"><img src="https://wsrv.nl/?url=https%3A%2F%2Faudiovat.com%2Fwp-content%2Fuploads%2F2021%2F11%2FFree-Saturation-Plugins-768x512.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>fedDSP has released BOROZ, a permanently free audio plugin designed for saturation, compression, and tone shaping. The plugin features a three-stage architecture comprising SLAM compression, ATTITUDE saturation, and SCULPT tone shaping, accompanied by a parallel mix control.</p><p>BOROZ is available in VST3, AU, and AAX plugin formats for digital audio workstations. The software provides producers with a character tool aimed at adding warmth, dynamics processing, and tonal control to individual tracks and mix buses.</p>
 <p>Dec 3 · <a href="https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/">bedroomproducersblog.com</a> | <a href="https://feddsp.com/products/boroz/">feddsp.com</a></p>
-<br clear="all" />
-
-<h2>Ueberschall Releases Funk Beats Multitrack Drum Loop Library</h2>
-<a name="story-29233"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffunk-beats-ueberschall-1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ueberschall has released Funk Beats, a 7 GB multitrack drum loop library designed for its Elastik player. Aimed at authentic funk productions, the collection features over 3,000 individual loops across 15 tempo-based folders ranging from 96 to 134 BPM.</p><p>The library provides both ready-to-use mixes and complete multitrack recordings—including individual mic tracks for kick, snare, hi-hat, toms, overheads, and room—allowing producers to rebuild drum sounds from scratch. Priced at €59, the loops are structured into 4-bar phrases with distinct intros, breaks, and outros to facilitate arrangement.</p>
-<p>Dec 3 · <a href="https://www.kvraudio.com/news/ueberschall-releases-funk-beats-drum-multitrack-loop-library-for-elastik-70358?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70358">kvraudio.com</a> | <a href="https://www.ueberschall.com/goto/797/Funk_Beats/">ueberschall.com</a></p>
 <br clear="all" />
 
 ---
