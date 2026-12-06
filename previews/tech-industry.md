@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SoftBank Divests Data Center Firm SkyVault AI Amid Megaspeed Ties Concerns</h2>
+<a name="story-29423"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.startupsmeet.com%2Fwp-content%2Fuploads%2F2023%2F12%2FSoftBank-Initiates-Strategic-Divestment-as-PB-Fintech-Shows-Strong-Q2-Performance-01-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SoftBank Group acquired the U.S. corporate entity of data center company SkyVault AI earlier this year, but subsequently divested the business following growing concerns regarding its connections to Megaspeed.</p><p>The swift divestment highlights increasing scrutiny over technology infrastructure investments and corporate partnerships involving entities with sensitive ties. SkyVault AI operates in the artificial intelligence data center infrastructure sector and maintains offices in the United States and Japan.</p>
+<p>Dec 5 · <a href="https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Doomers AI Charges Six Figures to Orchestrate Viral Product Launches on X</h2>
 <p>Tech companies including TypeSafe AI and Tavus have paid marketing agencies like Doomers AI between $100,000 and $200,000 to orchestrate viral product announcements on X. Rather than achieving organic buzz, these campaigns coordinate dozens of technical creator accounts to post simultaneously within a narrow one-hour launch window.</p><p>By leveraging pre-vetted creator networks with established technical audiences, agencies exploit X's algorithmic emphasis on rapid early engagement. Creators charge hundreds to thousands of dollars per post based on view metrics, allowing well-funded startups to bypass ad blockers and manufacture widespread visibility that simulates organic traction.</p>
 <p>Dec 5 · <a href="https://tornikeo.com/your-attention-costs-100k/">tornikeo.com</a> | <a href="https://news.ycombinator.com/item?id=50772169">hacker news</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29318"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fstraitstimes%2Fb2e57468cc1b8afb1e88c11c76313ad2578154772fd8600636dee61cb280972d&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Japanese memory chipmaker Kioxia Holdings Corp. announced plans to buy back up to ¥2.2 trillion ($13.7 billion) of its shares to offset potential dilution from a planned American depositary shares listing in the United States.</p><p>The company intends to repurchase up to 400 million shares between December 21 and March 31, according to a regulatory filing. Alongside the buyback facility, Kioxia submitted a draft registration statement for the US offering, though the final size of the listing remains to be determined.</p>
 <p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/japan-s-kioxia-to-buy-back-up-to-2-2-trillion-of-shares">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>TeraWulf Seeks Debt Financing Led by Morgan Stanley for Kentucky Data Center Leased to Anthropic</h2>
-<a name="story-29312"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2Ffe762a_a3e3fb528adb4ab485d27bfa5c6b9a4d~mv2.jpg%2Fv1%2Ffill%2Fw_980%2Ch_552%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2Ffe762a_a3e3fb528adb4ab485d27bfa5c6b9a4d~mv2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TeraWulf is seeking approximately $5 billion in debt financing led by Morgan Stanley, alongside a $1 billion equity commitment, to fund the construction of a 401-megawatt data center in Kentucky. The facility is tied to a 20-year lease agreement with artificial intelligence company Anthropic.</p><p>The project supports Anthropic's expanding infrastructure requirements and follows TeraWulf's long-term strategy to develop power-intensive data center campuses. The financing package covers the substantial capital expenditure required to bring the Hawesville, Kentucky facility online to meet growing AI computing demands.</p>
-<p>Dec 4 · <a href="https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56">ft.com</a></p>
 <br clear="all" />
 
 ---
