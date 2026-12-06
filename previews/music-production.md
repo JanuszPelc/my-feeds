@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Adrestia Audio Releases Lyssa Saturator Tube Saturation Plugin</h2>
+<a name="story-29478"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flyssa-saturator.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Adrestia Audio has released Lyssa Saturator, a new tube saturation plugin designed to compute complete tube circuits sample by sample. Named after the Greek spirit of frenzy, the plugin responds dynamically to level changes and parameter controls similarly to physical hardware circuits.</p><p>The plugin features three operating modes—Triode, Pentode, and Lyssa—alongside three tube sets and standard controls for bias, drive, mix, and output. It also includes utility functions such as auto gain, a mastering mode for channel matching, an eco mode for lower CPU usage, and a VU meter. Priced at $50 USD with a 14-day free trial, Lyssa Saturator is available in AU and VST3 formats for macOS, with a VST3 beta version for Windows.</p>
+<p>Dec 6 · <a href="https://www.kvraudio.com/news/adrestia-audio-releases-lyssa-saturator---tube-saturation-plugin-70390?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70390">kvraudio.com</a> | <a href="https://www.adrestia-audio.com/plugins/lyssa-saturator">adrestia-audio.com</a></p>
+<br clear="all" />
+
 <h2>Tom Wolfe Launches Synth Vault Advent Calendar 2026 With Free Presets</h2>
 <a name="story-29458"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe90iT8ThNmY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tom Wolfe has launched his Synth Vault Advent calendar for 2026, offering a free synth preset every day through December 24, followed by three complete soundbanks on Christmas Day. The daily downloads cover Spectrasonics Omnisphere, Arturia Pigments, and u-he Diva, and remain available for download through the end of the month.</p><p>On December 25, members gain access to three 100-preset soundbanks for Omnisphere, Pigments, and Diva, bringing the total advent giveaway to 324 presets. Access requires a free membership to Tom Wolfe’s Synth Vault, which also provides ongoing access to a library of more than 1,250 free synthesizer patches.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29322"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkvr-rca-2026-16-9-text.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>KVR has released the winners of the 2026 Readers' Choice Awards, featuring results across 29 categories of audio and MIDI hardware and software. The community-voted awards recognize products used by the KVR user base, with Arturia securing its second consecutive title as Favorite Developer while u-he's Zebra 3 was named Most Innovative and Bitwig Studio won Favorite DAW.</p><p>Other notable winners include Steinberg's Dorico for notation, Acon Digital's Acoustica for audio editing, and Tokyo Dawn Labs' TDR Limiter 6 GE for mastering. The awards recognize a blend of new technologies and established industry standards, with several multi-year champions being moved to the Hall of Fame to make room for new winners.</p>
 <p>Dec 4 · <a href="https://www.kvraudio.com/news/-70341?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70341">kvraudio.com</a></p>
-<br clear="all" />
-
-<h2>Fanan Team Releases Free Zodiak Groove Box VSTi and Updates Sonify DAW</h2>
-<a name="story-29340"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fa1.1796330343.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Fanan team released Zodiak, a free live groove box VSTi inspired by the ReBirth RB-338, and updated the Sonify DAW to version 1.0.5. Zodiak allows users to perform complex arrangements live by hosting eight VSTi channels, each featuring independent patterns, polymetric playback, and a node-based effects graph.</p><p>The Sonify v1.0.5 update includes a new 3D GUI designer for the plugin creator studio, a redesigned Dyn EQ, and integrated AI for mix checks and automation. The team also extended their Black Friday 60% discount on all paid packs through January 31, 2027.</p>
-<p>Dec 4 · <a href="https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70365">kvraudio.com</a> | <a href="https://fanan-team-com.base44.app/">fanan-team-com.base44.app</a></p>
 <br clear="all" />
 
 ---
