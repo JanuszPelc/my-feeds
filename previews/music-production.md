@@ -8,6 +8,17 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Tom Wolfe Launches Synth Vault Advent Calendar 2026 With Free Presets</h2>
+<a name="story-29458"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe90iT8ThNmY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Tom Wolfe has launched his Synth Vault Advent calendar for 2026, offering a free synth preset every day through December 24, followed by three complete soundbanks on Christmas Day. The daily downloads cover Spectrasonics Omnisphere, Arturia Pigments, and u-he Diva, and remain available for download through the end of the month.</p><p>On December 25, members gain access to three 100-preset soundbanks for Omnisphere, Pigments, and Diva, bringing the total advent giveaway to 324 presets. Access requires a free membership to Tom Wolfe’s Synth Vault, which also provides ongoing access to a library of more than 1,250 free synthesizer patches.</p>
+<p>Dec 6 · <a href="https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/">bedroomproducersblog.com</a> | <a href="https://synthvault.net/">synthvault.net</a></p>
+<br clear="all" />
+
+<h2>EVA Instruments Offers Discounted Audio Effect Plugins</h2>
+<p>EVA Instruments is offering three of its audio effect plugins—Nearizer FX, Upsizer FX, and Virtual Stage FX—at a discounted price of $9 each. The promotion reduces the cost of these mixing and spatial processing tools from their standard prices.</p><p>The plugins are designed for macOS and Windows, supporting multiple audio plugin formats including AU, VST3, and AAX. Each tool targets a specific aspect of production, ranging from vocal and instrument proximity shaping to stereo enhancement and room placement.</p>
+<p>Dec 6 · <a href="https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/">bedroomproducersblog.com</a> | <a href="https://evainstruments.com/">evainstruments.com</a></p>
+<br clear="all" />
+
 <h2>Puck Releases Aseprite Model Maker 3D Plugin</h2>
 <a name="story-29451"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1nLzMzMzE4NTAwLnBuZw%3D%3D%2Foriginal%2Fb7NKVy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Puck has released Aseprite Model Maker 3D, a plugin that integrates a polygonal, Blender-style 3D editor directly into the Aseprite pixel art software. The tool allows users to create 3D models with vertex editing, extrude, loop-cut, and scale tools, texture them using default or custom Aseprite brushes, and manage automatic pixel-perfect UV unwrapping.</p><p>The plugin supports object and edit modes, custom theme options, and model saving and loading, with exports available in .obj format. Available for Windows, macOS, and Linux, the tool requires a minimum purchase price of $5.99 USD, though the developer notes that performance may occasionally be unstable on older hardware during close-up rendering in maximized windows.</p>
@@ -83,18 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29340"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fa1.1796330343.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fanan team released Zodiak, a free live groove box VSTi inspired by the ReBirth RB-338, and updated the Sonify DAW to version 1.0.5. Zodiak allows users to perform complex arrangements live by hosting eight VSTi channels, each featuring independent patterns, polymetric playback, and a node-based effects graph.</p><p>The Sonify v1.0.5 update includes a new 3D GUI designer for the plugin creator studio, a redesigned Dyn EQ, and integrated AI for mix checks and automation. The team also extended their Black Friday 60% discount on all paid packs through January 31, 2027.</p>
 <p>Dec 4 · <a href="https://www.kvraudio.com/news/fanan-team-updates-sonify-daw-to-v1-0-5-and-releases-zodiak---free-live-groove-box-vsti-70365?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70365">kvraudio.com</a> | <a href="https://fanan-team-com.base44.app/">fanan-team-com.base44.app</a></p>
-<br clear="all" />
-
-<h2>Veles Audio Adds macOS Support to Free Feedback Emulator Plugin</h2>
-<a name="story-29238"><img src="https://wsrv.nl/?url=https%3A%2F%2Fveles.audio%2FFE.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Veles Audio has released an update for its free Feedback Emulator guitar plugin, adding native support for macOS across both Apple Silicon and Intel architectures in AU and VST3 formats. Previously restricted to Windows systems, the plugin simulates controlled guitar amplifier feedback for producers and musicians.</p><p>Version 1.0.3 also updates the built-in output limiter so that it engages only when signals exceed 0 dBFS. The plugin remains free for both personal and commercial use, though downloading the software requires creating a free user account on the Veles Audio website.</p>
-<p>Dec 3 · <a href="https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/">bedroomproducersblog.com</a> | <a href="https://veles.audio/plugins/feedback-emulator">veles.audio</a></p>
-<br clear="all" />
-
-<h2>fedDSP Releases BOROZ Free Saturation and Character Plugin</h2>
-<a name="story-29239"><img src="https://wsrv.nl/?url=https%3A%2F%2Faudiovat.com%2Fwp-content%2Fuploads%2F2021%2F11%2FFree-Saturation-Plugins-768x512.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>fedDSP has released BOROZ, a permanently free audio plugin designed for saturation, compression, and tone shaping. The plugin features a three-stage architecture comprising SLAM compression, ATTITUDE saturation, and SCULPT tone shaping, accompanied by a parallel mix control.</p><p>BOROZ is available in VST3, AU, and AAX plugin formats for digital audio workstations. The software provides producers with a character tool aimed at adding warmth, dynamics processing, and tonal control to individual tracks and mix buses.</p>
-<p>Dec 3 · <a href="https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/">bedroomproducersblog.com</a> | <a href="https://feddsp.com/products/boroz/">feddsp.com</a></p>
 <br clear="all" />
 
 ---
