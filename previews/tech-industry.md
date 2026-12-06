@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Meta Removes More Than 1.5m Accounts in First Year of Australia Under-16 Social Media Ban</h2>
+<a name="story-29443"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2Ffeatured-big%2F2024%2F08%2FMetaZuckerberg.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta has removed more than 1.5 million Facebook and Instagram accounts belonging to children under 16 during the first year of Australia's social media ban, according to the company. The figure comprises roughly one million Instagram accounts and nearly 477,000 Facebook accounts identified through enhanced artificial intelligence detection systems.</p><p>While communications minister Anika Wells welcomed the data, she warned that tech companies must fully comply with the law or face severe penalties, noting that ongoing eSafety investigations into potential non-compliance remain active. Meanwhile, the broader legislation continues to face legal challenges in the high court, even as Australia implements additional digital duty of care laws.</p>
+<p>Dec 6 · <a href="https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says">theguardian.com</a></p>
+<br clear="all" />
+
 <h2>TSMC and SK Hynix Highlight Reliance on Nvidia Amid Jensen Huang Scandal</h2>
 <a name="story-29440"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fmsid-135851707%2Cwidth-650%2Cheight-488%2Cimgsize-61434%2Cresizemode-75%2Fa-photo-shows-nvidia-ceo-jensen-huang-with-a-woman-confirmed-by-a-reuters-source-to-be-alice-huang-in-taipei-taiwan-released-on-june-7-2024-.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Semiconductor manufacturers TSMC and SK Hynix rely on Nvidia for approximately 20 percent of their respective revenues, leaving them vulnerable to fallout from the recent scandal surrounding Nvidia chief executive Jensen Huang. Industry reports suggest that potential adjustments to Nvidia's chip orders could disrupt upstream suppliers and prompt strategic supply chain shifts.</p><p>The situation has intensified pressure on both companies to diversify their customer bases, as competitors such as AMD and custom ASIC developers potentially eye freed-up foundry capacity at TSMC. Analysts note that the exposure underscores broader systemic vulnerabilities tied to high market concentration within the artificial intelligence hardware ecosystem.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29332"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarcynanocenter.com%2Fwp-content%2Fuploads%2F2021%2F06%2Fcree-background-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Solidigm, a US subsidiary of South Korean chipmaker SK Hynix, has abandoned its plan to construct a NAND flash memory manufacturing plant in upstate New York. New York Governor Kathy Hochul’s office confirmed the withdrawal of the project, which sources estimated could have been valued at up to $45 billion.</p><p>The decision to scrap the facility follows stalled US export licenses and shifting corporate strategies tied to SK Hynix's operations. The proposed semiconductor plant was previously a major economic development focus for the region near Utica.</p>
 <p>Dec 4 · <a href="https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/">reuters.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1ycprit/tech_sk_hynix_drops_45_billion_nand_factory_plan/">r/hardware</a></p>
-<br clear="all" />
-
-<h2>STMicroelectronics Agrees to Acquire Photonics Specialist PICadvanced</h2>
-<a name="story-29326"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jeppix.eu%2Fwp-content%2Fuploads%2F2024%2F01%2FPICadvanced.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>STMicroelectronics has agreed to acquire PICadvanced, a Portugal-based photonics specialist, for an undisclosed sum to expand its silicon-photonics design and development capabilities. The transaction is expected to close by the end of the year, subject to customary closing conditions.</p><p>The acquisition will incorporate PICadvanced's expertise in photonic and electronic integrated circuit design, as well as electro-optical validation, to help STMicroelectronics scale its chip production and meet rising data center demand.</p>
-<p>Dec 4 · <a href="https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f">wsj.com</a> | <a href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html">newsroom.st.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>OpenBridge Industrial User Interface Design System</h2>
+<a name="story-29457"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6849ac014efe446e56d1407f%2Fd9b01dc8-a698-427a-8828-dab14a5844b4%2Fopenbridge-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenBridge is an open-source design system and guideline built for creating safe, efficient, and scalable user interfaces in maritime and industrial workplaces. Originating from research projects backed by the Norwegian Research Council and the EU, the platform provides standardized components designed to improve operator efficiency and minimize human error.</p><p>The framework encompasses a core design library, code repositories, specialized icon sets, and documentation for real-world design challenges. By establishing consistent human-machine interface standards, OpenBridge aims to reduce training and development costs, ensure regulatory compliance, and support future technologies such as remote operations and augmented reality.</p>
+<p>Dec 6 · <a href="https://www.openbridge.no">openbridge.no</a> | <a href="https://news.ycombinator.com/item?id=50778049">hacker news</a></p>
+<br clear="all" />
+
 <h2>Rodrigodd Publishes Guide on Writing Embedded Rust from Scratch for ARM Microcontrollers</h2>
 <p>This guide details how to build a bare-metal Rust application for an ARM-based microcontroller without relying on third-party libraries. Using a Microchip PIC32CM Curiosity Nano evaluation kit with an ARM Cortex-M0+ core, the tutorial explains how to target the thumbv6m-none-eabi architecture, disable the standard library using no_std, and configure custom linker scripts.</p><p>The author walks through setting up cargo configurations, inspecting ELF headers and program segments with binary utilities like readelf and objdump, and mapping memory sections for runtime data. All associated source code and project files are available in a companion open-source repository.</p>
 <p>Dec 6 · <a href="https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html">rodrigodd.github.io</a> | <a href="https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch">lobsters</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29413"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmodulovalue.com%2Fassets%2Fposts%2Fvectorizing-ascii-decoding%2Ft0_scalar.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Modestas Valauskas outlines a ten-step optimization process for ASCII validation in Dart, transforming a basic scalar loop into a highly performant vectorized implementation. The walkthrough demonstrates how techniques such as branch removal, SWAR load widening, and SIMD vector operations can drastically improve execution speed.</p><p>Progressively applying optimizations—including 128-bit Int32x4 vectors, constant hoisting, and loop unrolling—raises throughput from roughly 2.5 GB/s to 114 GB/s on an M3 MacBook Air. The post highlights language-level considerations and SIMD enhancements implemented in Dart 3.14.</p>
 <p>Dec 5 · <a href="https://modulovalue.com/blog/vectorizing-ascii-decoding/">modulovalue.com</a> | <a href="https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd">lobsters</a></p>
-<br clear="all" />
-
-<h2>Zig Programming Language Details 2026 Build System and Language Updates</h2>
-<a name="story-29402"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic2.zhimg.com%2Fv2-f7e8dfe9a4f232a43b0c1a2394d9f553_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Zig programming language devlog outlines recent changes to its main branch, including new package conflict management strategies, partial operator precedence rules, and metadata support for naked packages.</p><p>Additional updates span package hash consistency validation, a new package tree printing CLI option, a more resilient help menu, and pointer stability features for array lists.</p>
-<p>Dec 5 · <a href="https://ziglang.org/devlog/2026/#2026-12-04">ziglang.org</a> | <a href="https://lobste.rs/s/m0ralg/package_conflict_management_build">lobsters</a></p>
 <br clear="all" />
 
 ---
