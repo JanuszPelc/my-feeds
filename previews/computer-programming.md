@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Forester 6 Achieves 10x Build Performance Speedup</h2>
+<p>Forester 6 significantly improves build performance, reducing a full build of a reference scientific and mathematical hypertext forest from 15.6 seconds to 1.4 seconds. Developer Kento Okura outlines the architectural updates and optimizations implemented in the release to maximize processing efficiency.</p><p>The performance gains stem from a combination of OCaml 5 multicore utilization and single-threaded enhancements. Key updates include parallelizing the rendering routine using Eio.Domain_manager, caching foreign JSON blobs with OCaml's Marshal library, chunking workloads by tree size using longest-processing-time scheduling, and caching rendered HTML in Saturn hashtables.</p>
+<p>Dec 6 · <a href="https://www.forester-notes.org/K9UX/">forester-notes.org</a> | <a href="https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x">lobsters</a></p>
+<br clear="all" />
+
 <h2>OpenBridge Industrial User Interface Design System</h2>
 <a name="story-29457"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6849ac014efe446e56d1407f%2Fd9b01dc8-a698-427a-8828-dab14a5844b4%2Fopenbridge-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenBridge is an open-source design system and guideline built for creating safe, efficient, and scalable user interfaces in maritime and industrial workplaces. Originating from research projects backed by the Norwegian Research Council and the EU, the platform provides standardized components designed to improve operator efficiency and minimize human error.</p><p>The framework encompasses a core design library, code repositories, specialized icon sets, and documentation for real-world design challenges. By establishing consistent human-machine interface standards, OpenBridge aims to reduce training and development costs, ensure regulatory compliance, and support future technologies such as remote operations and augmented reality.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2FfJoB1ZlmeVlOxIaJMEW__HuuYlwGCEBl27GAx_a5NMU.jpg%3Fauto%3Dwebp%26s%3D9dfb576817a42f83ea5a1e131737c8f23bce46f3&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Giacomo Cavalieri discusses the benefits of snapshot testing for improving developer experience and code maintainability, using the Birdie testing library for the Gleam programming language as a primary example. Snapshot testing eliminates the need to manually write and update expected strings in assertions by automatically recording outputs and presenting them via a human review workflow.</p><p>Cavalieri outlines best practices for effective snapshot testing, including keeping individual snapshots small, using descriptive titles, and avoiding over-application on trivial values like basic math assertions. In major codebases like the Gleam compiler, snapshot testing accounts for thousands of tests, enabling developers to visually inspect complex outputs—such as language server types or plotted mathematical functions—with significantly reduced friction.</p>
 <p>Dec 5 · <a href="https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW">youtu.be</a> | <a href="https://giacomocavalieri.me/writing/testing-can-be-fun-actually">giacomocavalieri.me</a> | <a href="https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing">lobsters</a></p>
-<br clear="all" />
-
-<h2>Modestas Valauskas Optimizes ASCII Validation in Dart Using SIMD</h2>
-<a name="story-29413"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmodulovalue.com%2Fassets%2Fposts%2Fvectorizing-ascii-decoding%2Ft0_scalar.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Modestas Valauskas outlines a ten-step optimization process for ASCII validation in Dart, transforming a basic scalar loop into a highly performant vectorized implementation. The walkthrough demonstrates how techniques such as branch removal, SWAR load widening, and SIMD vector operations can drastically improve execution speed.</p><p>Progressively applying optimizations—including 128-bit Int32x4 vectors, constant hoisting, and loop unrolling—raises throughput from roughly 2.5 GB/s to 114 GB/s on an M3 MacBook Air. The post highlights language-level considerations and SIMD enhancements implemented in Dart 3.14.</p>
-<p>Dec 5 · <a href="https://modulovalue.com/blog/vectorizing-ascii-decoding/">modulovalue.com</a> | <a href="https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd">lobsters</a></p>
 <br clear="all" />
 
 ---

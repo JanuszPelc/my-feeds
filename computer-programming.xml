@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-06T08:38:00+00:00</updated>
+  <updated>2026-12-06T12:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Forester 6 Achieves 10x Build Performance Speedup</title>
+    <link href="https://www.forester-notes.org/K9UX/" rel="alternate" />
+    <id>https://www.forester-notes.org/K9UX/::v241</id>
+    <published>2026-12-06T12:20:00+00:00</published>
+    <updated>2026-12-06T12:20:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.forester-notes.org/K9UX/">forester-notes.org</a> | <a href="https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x">lobsters</a></small></p><hr/><p>Forester 6 significantly improves build performance, reducing a full build of a reference scientific and mathematical hypertext forest from 15.6 seconds to 1.4 seconds. Developer Kento Okura outlines the architectural updates and optimizations implemented in the release to maximize processing efficiency.</p><p>The performance gains stem from a combination of OCaml 5 multicore utilization and single-threaded enhancements. Key updates include parallelizing the rendering routine using Eio.Domain_manager, caching foreign JSON blobs with OCaml's Marshal library, chunking workloads by tree size using longest-processing-time scheduling, and caching rendered HTML in Saturn hashtables.</p><hr/><small>6 Dec 2026, 17:46 UTC | #29462</small>]]></content>
+  </entry>
   <entry>
     <title>OpenBridge Industrial User Interface Design System</title>
     <link href="https://www.openbridge.no" rel="alternate" />
