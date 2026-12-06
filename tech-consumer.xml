@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-05T02:07:00+00:00</updated>
+  <updated>2026-12-06T08:34:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Drake Fortnite Concert Draws 19 Million Players</title>
+    <link href="https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/" rel="alternate" />
+    <id>https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/::v241</id>
+    <published>2026-12-06T08:34:00+00:00</published>
+    <updated>2026-12-06T08:34:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn2.unrealengine.com%2Fen-fn33-00-c1s1-discover-playlist-tiles-og-1920x1080-1920x1080-6e75fb505e0f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/">variety.com</a> | <a href="https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5">fortnite.com</a> | <a href="https://www.reddit.com/r/Games/comments/1ydwu4e/drakes_fortnite_concert_draws_19_million_players/">r/Games</a></small></p><hr/><p>Drake's virtual concert during "Fortnite"’s Out of Time event drew more than 19 million players, setting a record for the game's largest live event and global digital concerts. The interactive performance utilized Epic's MetaHuman technology and featured custom vocals and movements recorded live by the artist.</p><p>The event concluded with a preview of "Fortnite Infinite," a new era for the video game introducing continuous match progression for winning players and a first-person perspective mode for Zero Build. Alongside the update, players gain access to themed outfits modeled after the rapper's signature looks in the in-game shop.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn2.unrealengine.com%2Fen-fn33-00-c1s1-discover-playlist-tiles-og-1920x1080-1920x1080-6e75fb505e0f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>6 Dec 2026, 16:00 UTC | #29439</small>]]></content>
+  </entry>
   <entry>
     <title>Google Releases Android 18 Beta 1 for Pixel</title>
     <link href="https://9to5google.com/2026/12/04/android-18-beta-1-pixel/" rel="alternate" />
