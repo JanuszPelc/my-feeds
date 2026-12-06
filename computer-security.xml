@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-06T03:42:00+00:00</updated>
+  <updated>2026-12-06T09:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -11,9 +11,9 @@
     <link href="https://00f.net/2026/12/04/minisign2/" rel="alternate" />
     <id>https://00f.net/2026/12/04/minisign2/::v241</id>
     <published>2026-12-05T21:50:00+00:00</published>
-    <updated>2026-12-05T21:50:00+00:00</updated>
+    <updated>2026-12-06T09:55:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdi-mgt.com.au%2Fimages%2Fslhdsa-signature.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://00f.net/2026/12/04/minisign2/">00f.net</a> | <a href="https://lobste.rs/s/iczq80/minisign_2_is_here">lobsters</a></small></p><hr/><p>Frank Denis has released Minisign 2, introducing post-quantum signature support via the SLH-DSA scheme. The update is prompted by growing concerns over potential quantum computing threats to elliptic-curve cryptography like Ed25519, alongside recent industry demand for accelerated post-quantum deployments.</p><p>While alternative schemes like FAEST offered smaller keys and signatures, they lack final NIST standardization, making SLH-DSA a more stable choice for long-term compatibility. Minisign 2 maintains an incremental design matching previous versions, with initial support already available in implementations including Minizign and go-minisign.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdi-mgt.com.au%2Fimages%2Fslhdsa-signature.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>6 Dec 2026, 05:51 UTC | #29437</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://00f.net/2026/12/04/minisign2/">00f.net</a> | <a href="https://lobste.rs/s/iczq80/minisign_2_is_here">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50781605">hacker news</a></small></p><hr/><p>Frank Denis has released Minisign 2, introducing post-quantum signature support via the SLH-DSA scheme. The update is prompted by growing concerns over potential quantum computing threats to elliptic-curve cryptography like Ed25519, alongside recent industry demand for accelerated post-quantum deployments.</p><p>While alternative schemes like FAEST offered smaller keys and signatures, they lack final NIST standardization, making SLH-DSA a more stable choice for long-term compatibility. Minisign 2 maintains an incremental design matching previous versions, with initial support already available in implementations including Minizign and go-minisign.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdi-mgt.com.au%2Fimages%2Fslhdsa-signature.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>6 Dec 2026, 05:51 UTC | #29437</small>]]></content>
   </entry>
   <entry>
     <title>OpenAI and Anthropic Issue Joint Statement on New Cryptography Vulnerabilities</title>
