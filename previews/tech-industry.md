@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Intel Xe3 and Apple M2 Bfloat16 Performance Compared by Antonin</h2>
+<p>A personal benchmark analysis by Antonin compares the deep learning performance of an Intel Core Ultra 7 processor featuring an integrated Intel Xe3 GPU against a MacBook Air powered by an Apple M2 chip. Running a PyTorch test script measuring matrix multiplication, multi-layer perceptron forward passes, attention, and training steps, the evaluation reveals a massive performance gap in bfloat16 operations.</p><p>The Intel Xe3 GPU achieves 17.30 TFLOPS on bfloat16 matrix multiplication compared to 1.25 TFLOPS on the Apple M2, a nearly fourteenfold difference driven by the presence of native bfloat16 matrix hardware on the Intel platform. Conversely, the M2 relies on software conversion to float32 for bfloat16 tasks due to its lack of a native bfloat16 matrix path, though it performs competitively in float32 and float16 operations.</p>
+<p>Dec 6 · <a href="https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/">carette.xyz</a> | <a href="https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap">lobsters</a></p>
+<br clear="all" />
+
 <h2>Meta Removes More Than 1.5m Accounts in First Year of Australia Under-16 Social Media Ban</h2>
 <a name="story-29443"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2Ffeatured-big%2F2024%2F08%2FMetaZuckerberg.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has removed more than 1.5 million Facebook and Instagram accounts belonging to children under 16 during the first year of Australia's social media ban, according to the company. The figure comprises roughly one million Instagram accounts and nearly 477,000 Facebook accounts identified through enhanced artificial intelligence detection systems.</p><p>While communications minister Anika Wells welcomed the data, she warned that tech companies must fully comply with the law or face severe penalties, noting that ongoing eSafety investigations into potential non-compliance remain active. Meanwhile, the broader legislation continues to face legal challenges in the high court, even as Australia implements additional digital duty of care laws.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStepFun-Event-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese artificial intelligence startups StepFun and Infinigence have halted their plans for Hong Kong initial public offerings following the anti-graft investigation into Shanghai Communist Party chief Chen Jining. The suspension coincides with a broader regulatory review of technology investments linked to Chen's tenure in the financial hub.</p><p>Neither company has been accused of wrongdoing, and representatives for both firms declined to comment on the matter. The sudden freezes illustrate how shifting political conditions and heightened oversight can abruptly disrupt major financial maneuvers across China's technology sector.</p>
 <p>Dec 4 · <a href="https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>SK Hynix Subsidiary Solidigm Drops Upstate New York NAND Factory Plan</h2>
-<a name="story-29332"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarcynanocenter.com%2Fwp-content%2Fuploads%2F2021%2F06%2Fcree-background-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Solidigm, a US subsidiary of South Korean chipmaker SK Hynix, has abandoned its plan to construct a NAND flash memory manufacturing plant in upstate New York. New York Governor Kathy Hochul’s office confirmed the withdrawal of the project, which sources estimated could have been valued at up to $45 billion.</p><p>The decision to scrap the facility follows stalled US export licenses and shifting corporate strategies tied to SK Hynix's operations. The proposed semiconductor plant was previously a major economic development focus for the region near Utica.</p>
-<p>Dec 4 · <a href="https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/">reuters.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1ycprit/tech_sk_hynix_drops_45_billion_nand_factory_plan/">r/hardware</a></p>
 <br clear="all" />
 
 ---

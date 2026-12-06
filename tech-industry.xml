@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-06T08:37:00+00:00</updated>
+  <updated>2026-12-06T12:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Intel Xe3 and Apple M2 Bfloat16 Performance Compared by Antonin</title>
+    <link href="https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/" rel="alternate" />
+    <id>https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/::v241</id>
+    <published>2026-12-06T12:22:00+00:00</published>
+    <updated>2026-12-06T12:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/">carette.xyz</a> | <a href="https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap">lobsters</a></small></p><hr/><p>A personal benchmark analysis by Antonin compares the deep learning performance of an Intel Core Ultra 7 processor featuring an integrated Intel Xe3 GPU against a MacBook Air powered by an Apple M2 chip. Running a PyTorch test script measuring matrix multiplication, multi-layer perceptron forward passes, attention, and training steps, the evaluation reveals a massive performance gap in bfloat16 operations.</p><p>The Intel Xe3 GPU achieves 17.30 TFLOPS on bfloat16 matrix multiplication compared to 1.25 TFLOPS on the Apple M2, a nearly fourteenfold difference driven by the presence of native bfloat16 matrix hardware on the Intel platform. Conversely, the M2 relies on software conversion to float32 for bfloat16 tasks due to its lack of a native bfloat16 matrix path, though it performs competitively in float32 and float16 operations.</p><hr/><small>6 Dec 2026, 19:14 UTC | #29465</small>]]></content>
+  </entry>
   <entry>
     <title>Meta Removes More Than 1.5m Accounts in First Year of Australia Under-16 Social Media Ban</title>
     <link href="https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says" rel="alternate" />
