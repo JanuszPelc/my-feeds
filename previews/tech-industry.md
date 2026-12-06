@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Doomers AI Charges Six Figures to Orchestrate Viral Product Launches on X</h2>
+<p>Tech companies including TypeSafe AI and Tavus have paid marketing agencies like Doomers AI between $100,000 and $200,000 to orchestrate viral product announcements on X. Rather than achieving organic buzz, these campaigns coordinate dozens of technical creator accounts to post simultaneously within a narrow one-hour launch window.</p><p>By leveraging pre-vetted creator networks with established technical audiences, agencies exploit X's algorithmic emphasis on rapid early engagement. Creators charge hundreds to thousands of dollars per post based on view metrics, allowing well-funded startups to bypass ad blockers and manufacture widespread visibility that simulates organic traction.</p>
+<p>Dec 5 · <a href="https://tornikeo.com/your-attention-costs-100k/">tornikeo.com</a> | <a href="https://news.ycombinator.com/item?id=50772169">hacker news</a></p>
+<br clear="all" />
+
 <h2>Amazon Announces Trainium3SR Inference Chip and Ergo Open-Weights Model</h2>
 <a name="story-29408"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmashdigi.com%2Fwp-content%2Fuploads%2FIMG_1730_format.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon announced key hardware and model developments at its Re:Invent 2026 conference, highlighted by the Trainium3SR SRAM-based low-latency decode chip and the 1.1-trillion-parameter open-weights model, Amazon Ergo. Operating under the Annapurna silicon group, which now operates as a separate organization under CEO Andy Jassy, Amazon is preparing to sell its custom silicon externally on a merchant basis.</p><p>The Trainium3SR chip pairs with Trainium3 to accelerate AI inference, utilizing 4GB of SRAM per package to deliver speeds up to 2,200 tokens per second for Ergo. Meanwhile, the Ergo mixture-of-experts model employs a conservative architecture optimized for training stability and performance, incorporating ReLU² activation and variance-preserving residual gating.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29312"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2Ffe762a_a3e3fb528adb4ab485d27bfa5c6b9a4d~mv2.jpg%2Fv1%2Ffill%2Fw_980%2Ch_552%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2Ffe762a_a3e3fb528adb4ab485d27bfa5c6b9a4d~mv2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TeraWulf is seeking approximately $5 billion in debt financing led by Morgan Stanley, alongside a $1 billion equity commitment, to fund the construction of a 401-megawatt data center in Kentucky. The facility is tied to a 20-year lease agreement with artificial intelligence company Anthropic.</p><p>The project supports Anthropic's expanding infrastructure requirements and follows TeraWulf's long-term strategy to develop power-intensive data center campuses. The financing package covers the substantial capital expenditure required to bring the Hawesville, Kentucky facility online to meet growing AI computing demands.</p>
 <p>Dec 4 · <a href="https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56">ft.com</a></p>
-<br clear="all" />
-
-<h2>AirTrunk Plans $19 Billion Investment for Japan Data Center Expansion</h2>
-<a name="story-29311"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdcpulse.com%2Fuploads%2Fnews%2Fairtrunk_tokyo_data_center_expansion_financing.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Blackstone-backed AirTrunk plans to invest approximately ¥3 trillion, or roughly $19 billion, to build out new data centers in Japan. The initiative targets about 900 megawatts of additional computational capacity distributed across Tokyo, Osaka, and regional areas.</p><p>The large-scale infrastructure push is designed to meet accelerating demand for digital services and artificial intelligence workloads across the Asia-Pacific region. This buildout substantially scales the company's existing footprint in the Japanese market, where it has previously established major hyperscale campuses.</p>
-<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
