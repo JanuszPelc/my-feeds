@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Cornell Researchers Introduce Trickles Stateless Network Stack</title>
+    <link href="https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html" rel="alternate" />
+    <id>https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html::v241</id>
+    <published>2026-12-06T08:33:00+00:00</published>
+    <updated>2026-12-06T08:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage5.slideserve.com%2F9334315%2Fthroughput-point-to-point-topology-server-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html">usenix.org</a> | <a href="https://lobste.rs/s/17y91s/trickles_stateless_network_stack_for">lobsters</a></small></p><hr/><p>Cornell University researchers have introduced Trickles, a TCP-like transport protocol and socket replacement interface designed to keep all per-connection state on a single endpoint. By pushing encapsulated state—or network continuations—to the client, the approach allows servers to operate without maintaining per-connection state, thereby improving resource efficiency and scalability.</p><p>Implemented and tested in Linux, Trickles delivers performance comparable to standard TCP/IP while enhancing resilience against denial-of-service attacks and enabling features like transparent failover and geographic replication using anycast primitives. The protocol uses cryptographic message authentication codes and packet nonces to secure continuations against tampering and replay attacks while maintaining backward compatibility with sockets-based client applications.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage5.slideserve.com%2F9334315%2Fthroughput-point-to-point-topology-server-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>6 Dec 2026, 15:48 UTC | #29454</small>]]></content>
+  </entry>
+  <entry>
     <title>Minisign 2 Released with Post-Quantum SLH-DSA Support</title>
     <link href="https://00f.net/2026/12/04/minisign2/" rel="alternate" />
     <id>https://00f.net/2026/12/04/minisign2/::v241</id>

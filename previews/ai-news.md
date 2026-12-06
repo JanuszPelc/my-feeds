@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Arjun Kumar Examines the Bitter Lesson for Agent Memory</h2>
+<p>Arjun Kumar explores how complex agent memory systems often underperform simpler, more general approaches, drawing parallels to Richard Sutton's "The Bitter Lesson." By allowing an agent to run SQL queries and full-text search directly over an immutable event log without prior encoding or consolidation, performance matches or exceeds specialized memory architectures across major benchmarks.</p><p>The research evaluates raw-log retrieval setups across diverse benchmarks like DolphinBench, LongMemEval, and BEAM using OpenAI frontier models. The findings suggest that deferring information compression until query time prevents the loss of task-relevant data, allowing memory capabilities to scale naturally alongside model intelligence.</p>
+<p>Dec 6 · <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">hatchery.build</a> | <a href="https://news.ycombinator.com/item?id=50779419">hacker news</a></p>
+<br clear="all" />
+
 <h2>Mistral AI Rebrands Le Chat as Vibe Unified AI Work and Coding Agent</h2>
 <a name="story-29436"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2xo500swnpgl1.cloudfront.net%2Fuploads%2Fmistralai%2Fsome-file-6f10f7ca-4dcb-48e5-a9cd-032d8be0b3fa-1776258198800.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mistral AI has rebranded its Le Chat assistant as Vibe, combining its workplace conversational AI and coding agent capabilities into a single unified product. The platform offers multi-source research, data analysis, document generation, and end-to-end software development features including automated code generation, testing, and migration.</p><p>Available in free, pro, team, and enterprise tiers, Vibe integrates with over 100 workplace tools and supports voice input through Voxtral. Enterprise deployments offer private cloud or on-premises options with full data residency and custom model fine-tuning via Mistral Forge.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Emergent Launches AI Agent for Automated Google Ads Campaigns</h2>
 <p>Vibe-coding startup Emergent has launched an AI agent designed to create, run, and optimize Google Ads campaigns directly for its users. The feature follows a similar integration rolled out by rival platform Replit, marking a broader strategic push among AI coding startups to expand beyond software generation into customer acquisition and business management.</p><p>While the tools aim to create new revenue streams through ad management fees and increased AI token consumption, industry experts warn they could exacerbate digital advertising fraud and flood the web with low-quality, AI-generated sites. Emergent plans to eventually open its advertising tools to businesses outside its platform while absorbing high operating costs and burning cash amid intense market competition.</p>
 <p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Sebastian Raschka Analyzes Open-Weight Model Lag Behind Proprietary Frontier</h2>
-<a name="story-29299"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsebastianraschka.com%2Fimages%2Fblog%2F2026%2Fhow-far-behind-are-open-weight-models%2Fopen-weight-model-lag.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sebastian Raschka analyzes the performance lag between open-weight language models and the proprietary frontier from May 2024 to December 2026 using the Artificial Analysis Progress Index. The analysis tracks the time gap between a public open-weight release and the date when a proprietary model first matched or exceeded its benchmark score.</p><p>Flagship open-weight models typically launch two to six months behind state-of-the-art proprietary systems, with recent leaders like Kimi K3.1 Pro trailing by roughly three months and Amazon Ergo trailing by approximately six months. These findings demonstrate that top-tier open-weight releases continue to maintain a consistent multi-month delay relative to closed frontier models.</p>
-<p>Dec 3 · <a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">sebastianraschka.com</a> | <a href="https://news.ycombinator.com/item?id=50748168">hacker news</a></p>
 <br clear="all" />
 
 ---
