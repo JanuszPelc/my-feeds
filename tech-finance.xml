@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-05T01:44:00+00:00</updated>
+  <updated>2026-12-05T22:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Wall Street Analysts Expect Big Tech Corporate Bond Borrowing to Decline in 2027</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly::v241</id>
+    <published>2026-12-05T22:56:00+00:00</published>
+    <updated>2026-12-05T22:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.seekingalpha.com%2Fuploads%2F2026%2F2%2F10%2F55096224-177076060660223_origin.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly">bloomberg.com</a></small></p><hr/><p>Wall Street analysts project that major technology companies will reduce their borrowing in the US corporate bond market in 2027 following a heavy issuance wave driven by artificial intelligence investments. Forecasts from financial institutions such as Citigroup and Barclays suggest that debt supply from hyperscalers and across currencies will shrink by over 10% next year.</p><p>The anticipated slowdown provides welcome relief to high-grade credit investors who faced a flood of large, and at times underperforming, debt deals to fund data centers and infrastructure. While some institutions maintain a contrasting outlook driven by ongoing AI capital expenditure, a moderation in tech borrowing could help stabilize bond spreads and improve overall investor performance in the corporate debt market.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.seekingalpha.com%2Fuploads%2F2026%2F2%2F10%2F55096224-177076060660223_origin.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>6 Dec 2026, 08:59 UTC | #29425</small>]]></content>
+  </entry>
   <entry>
     <title>Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call</title>
     <link href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/" rel="alternate" />

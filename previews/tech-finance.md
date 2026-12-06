@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Wall Street Analysts Expect Big Tech Corporate Bond Borrowing to Decline in 2027</h2>
+<a name="story-29425"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.seekingalpha.com%2Fuploads%2F2026%2F2%2F10%2F55096224-177076060660223_origin.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Wall Street analysts project that major technology companies will reduce their borrowing in the US corporate bond market in 2027 following a heavy issuance wave driven by artificial intelligence investments. Forecasts from financial institutions such as Citigroup and Barclays suggest that debt supply from hyperscalers and across currencies will shrink by over 10% next year.</p><p>The anticipated slowdown provides welcome relief to high-grade credit investors who faced a flood of large, and at times underperforming, debt deals to fund data centers and infrastructure. While some institutions maintain a contrasting outlook driven by ongoing AI capital expenditure, a moderation in tech borrowing could help stabilize bond spreads and improve overall investor performance in the corporate debt market.</p>
+<p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call</h2>
 <a name="story-29385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkresy.pl%2Fwp-content%2Fuploads%2F2026%2F09%2F55506324915_b451dd7a27_k-728x485.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Trump Media &amp; Technology Group transferred $25 million to crypto lender Blockchain.com to cover a margin call as the price of bitcoin fell below $50,000. The margin call stems from a bitcoin-backed loan package obtained by the company.</p><p>The financing is part of a broader debt restructuring effort by Trump Media, which previously utilized bitcoin collateral to clear substantial debt as digital asset markets experienced a downturn.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29190"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffixmycert.com%2Fgraphics%2Fpost-quantum-cryptography-hero.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cryptocurrency markets experienced a sharp downturn, with bitcoin and ether falling significantly, following a joint statement from major technology firms supporting U.S. government guidance on post-quantum cryptography. Companies including Amazon, Apple, Google, Microsoft, and OpenAI urged organizations to accelerate their migration to NIST-approved post-quantum cryptographic algorithms.</p><p>The coordinated push follows growing security concerns regarding future quantum computing advancements and potential vulnerabilities in legacy encryption methods. Market observers noted that the slump in digital asset prices coincided with heightened anxieties over cryptographic security risks facing decentralized infrastructure.</p>
 <p>Dec 3 · <a href="https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/">reuters.com</a> | <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50740554">hacker news</a></p>
-<br clear="all" />
-
-<h2>Aikido Security Raises $370M Series C at $4B Valuation</h2>
-<p>Ghent-based cybersecurity startup Aikido Security has raised $370 million in a Series C funding round led by PSG. The investment quadruples the company's valuation to $4 billion, making it Europe's most valuable private cybersecurity company.</p><p>The rapid valuation growth reflects strong adoption of the company's AI-powered security defenses among small and medium-sized enterprises. The new capital follows a previous Series B funding round that valued the startup at $1 billion.</p>
-<p>Dec 3 · <a href="https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8">ft.com</a> | <a href="https://psgequity.com/news/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense">psgequity.com</a></p>
 <br clear="all" />
 
 ---
