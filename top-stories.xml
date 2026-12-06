@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-06T00:35:00+00:00</updated>
+  <updated>2026-12-06T03:42:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>OpenAI and Anthropic Issue Joint Statement on New Cryptography Vulnerabilities</title>
+    <link href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/::v241</id>
+    <published>2026-12-06T03:42:00+00:00</published>
+    <updated>2026-12-06T03:42:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fitdaily.be%2Fwp-content%2Fuploads%2FAnthropic-OpenAI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">techcrunch.com</a> | <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ydn2s3/joint_statement_from_anthropic_and_openai_on/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50775641">hacker news</a></small></p><hr/><p>OpenAI and Anthropic have issued a joint statement revealing that researchers at both companies independently discovered vulnerabilities in certain foundational internet cryptography while testing unreleased models. The companies stated that these mathematical flaws have always existed and do not pose an immediate threat to the public, though they have restricted access to their findings and are not publishing their methods.</p><p>The disclosures follow recent warnings from federal security agencies regarding advancements in artificial intelligence and cybersecurity, which previously sparked market volatility and stoked concerns about potential AI-driven cyberattacks. In response, major tech firms are accelerating their transition to post-quantum cryptography standards that rely on alternative mathematical principles unaffected by these specific weaknesses.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fitdaily.be%2Fwp-content%2Fuploads%2FAnthropic-OpenAI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>6 Dec 2026, 01:37 UTC | #29421 | t,hr</small>]]></content>
+  </entry>
   <entry>
     <title>MELURNA Research Reveals Banks Sharing Data Before Form Submission</title>
     <link href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/" rel="alternate" />
