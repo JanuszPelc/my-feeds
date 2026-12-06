@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Minisign 2 Released with Post-Quantum SLH-DSA Support</h2>
+<a name="story-29437"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdi-mgt.com.au%2Fimages%2Fslhdsa-signature.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Frank Denis has released Minisign 2, introducing post-quantum signature support via the SLH-DSA scheme. The update is prompted by growing concerns over potential quantum computing threats to elliptic-curve cryptography like Ed25519, alongside recent industry demand for accelerated post-quantum deployments.</p><p>While alternative schemes like FAEST offered smaller keys and signatures, they lack final NIST standardization, making SLH-DSA a more stable choice for long-term compatibility. Minisign 2 maintains an incremental design matching previous versions, with initial support already available in implementations including Minizign and go-minisign.</p>
+<p>Dec 5 · <a href="https://00f.net/2026/12/04/minisign2/">00f.net</a> | <a href="https://lobste.rs/s/iczq80/minisign_2_is_here">lobsters</a></p>
+<br clear="all" />
+
 <h2>OpenAI and Anthropic Issue Joint Statement on New Cryptography Vulnerabilities</h2>
 <a name="story-29421"><img src="https://wsrv.nl/?url=https%3A%2F%2Fitdaily.be%2Fwp-content%2Fuploads%2FAnthropic-OpenAI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI and Anthropic have issued a joint statement revealing that researchers at both companies independently discovered vulnerabilities in certain foundational internet cryptography while testing unreleased models. The companies stated that these mathematical flaws have always existed and do not pose an immediate threat to the public, though they have restricted access to their findings and are not publishing their methods.</p><p>The disclosures follow recent warnings from federal security agencies regarding advancements in artificial intelligence and cybersecurity, which previously sparked market volatility and stoked concerns about potential AI-driven cyberattacks. In response, major tech firms are accelerating their transition to post-quantum cryptography standards that rely on alternative mathematical principles unaffected by these specific weaknesses.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29205"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cloudways.com%2Fblog%2Fwp-content%2Fuploads%2Fcloudflare-waf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cloudflare is accelerating its post-quantum transition timeline, moving its target for a fully post-quantum network from 2029 to 2027. The company attributes the acceleration to AI-accelerated cryptographic research and a recent joint statement from the NSA, CISA, and ONCD urging organizations to expeditiously upgrade digital infrastructure against emerging cryptographic risks.</p><p>The revised rollout features milestones extending through 2027, starting with internal component readiness in late 2026, followed by the issuance of post-quantum Merkle Tree Certificates and token support in early 2027, and concluding with full product and infrastructure updates by the end of 2027. Cloudflare notes that approximately 73 percent of human connections to its network already utilize post-quantum encryption, and its upcoming post-quantum certificate authority will be provided to customers at no additional cost.</p>
 <p>Dec 3 · <a href="https://blog.cloudflare.com/project-quantum-leap/">blog.cloudflare.com</a> | <a href="https://news.ycombinator.com/item?id=50744609">hacker news</a></p>
-<br clear="all" />
-
-<h2>nmrs Rust Library Fixes WireGuard IPv4 DNS Byte Order Bug</h2>
-<a name="story-29284"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FcWMvXVeg.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer akrm al-hakimi details a subtle byte-order bug in nmrs, a Rust library for communicating with NetworkManager that serves as the networking backend for Pop!_OS's COSMIC settings. When importing WireGuard configurations, the library incorrectly stored IPv4 DNS addresses in host byte order rather than network byte order, causing addresses like 10.2.0.1 to be read by NetworkManager as 1.0.2.10.</p><p>The bug remained undetected for seven months because test suites relied on palindromic IP addresses like 1.1.1.1 and 8.8.8.8, which appear identical in both byte orders. The issue was resolved by updating the library to construct integers directly from address octets using from_ne_bytes, alongside revised test cases utilizing non-symmetric IP addresses.</p>
-<p>Dec 3 · <a href="https://cachebag.sh/journal/palindrome/">cachebag.sh</a> | <a href="https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome">lobsters</a></p>
 <br clear="all" />
 
 ---
