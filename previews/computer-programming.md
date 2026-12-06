@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>StepBroBD Releases NixOS Module Option Generator for BIRD Routing Daemon</h2>
+<p>Developer StepBroBD has introduced a tool that automatically generates accurate NixOS module options for the BIRD routing daemon. By parsing BIRD's lexer and grammar rules, the project converts configuration production rules into structured NixOS type declarations.</p><p>This approach eliminates the need to manually write and maintain cumbersome text configuration files for internet-scale routing. The project provides an online options search interface and example configurations on GitHub to support declarative network router management on NixOS.</p>
+<p>Dec 6 · <a href="https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302">discourse.nixos.org</a> | <a href="https://lobste.rs/s/qlrrtq/turning_bird_configuration_language">lobsters</a></p>
+<br clear="all" />
+
 <h2>Forester 6 Achieves 10x Build Performance Speedup</h2>
 <p>Forester 6 significantly improves build performance, reducing a full build of a reference scientific and mathematical hypertext forest from 15.6 seconds to 1.4 seconds. Developer Kento Okura outlines the architectural updates and optimizations implemented in the release to maximize processing efficiency.</p><p>The performance gains stem from a combination of OCaml 5 multicore utilization and single-threaded enhancements. Key updates include parallelizing the rendering routine using Eio.Domain_manager, caching foreign JSON blobs with OCaml's Marshal library, chunking workloads by tree size using longest-processing-time scheduling, and caching rendered HTML in Saturn hashtables.</p>
 <p>Dec 6 · <a href="https://www.forester-notes.org/K9UX/">forester-notes.org</a> | <a href="https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x">lobsters</a></p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29424"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffzakaria.com%2Fassets%2Fimages%2Ffor_nix_change_my_mind_meme.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Farid Zakaria argues that software packaging in Nixpkgs predominantly adapts programs with Nix using FHS compatibility wrappers rather than designing them specifically for an immutable store. Because conventional software expects a mutable filesystem, runtimes continually search through paths and re-validate source files at startup, generating massive I/O overhead and redundant file lookups.</p><p>Examining tools like Ansible and Jekyll, the essay demonstrates how runtime dependency resolution triggers thousands of unnecessary filesystem misses. By leveraging Nix's immutable precomputed dependency graphs, developers can eliminate these runtime checks entirely, resulting in cleaner code, reduced overhead, and faster startup performance.</p>
 <p>Dec 5 · <a href="https://fzakaria.com/2026/12/04/software-purpose-built-for-nix">fzakaria.com</a> | <a href="https://lobste.rs/s/9brqxl/software_purpose_built_for_nix">lobsters</a></p>
-<br clear="all" />
-
-<h2>Giacomo Cavalieri on Snapshot Testing and Birdie for Gleam</h2>
-<a name="story-29422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2FfJoB1ZlmeVlOxIaJMEW__HuuYlwGCEBl27GAx_a5NMU.jpg%3Fauto%3Dwebp%26s%3D9dfb576817a42f83ea5a1e131737c8f23bce46f3&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer Giacomo Cavalieri discusses the benefits of snapshot testing for improving developer experience and code maintainability, using the Birdie testing library for the Gleam programming language as a primary example. Snapshot testing eliminates the need to manually write and update expected strings in assertions by automatically recording outputs and presenting them via a human review workflow.</p><p>Cavalieri outlines best practices for effective snapshot testing, including keeping individual snapshots small, using descriptive titles, and avoiding over-application on trivial values like basic math assertions. In major codebases like the Gleam compiler, snapshot testing accounts for thousands of tests, enabling developers to visually inspect complex outputs—such as language server types or plotted mathematical functions—with significantly reduced friction.</p>
-<p>Dec 5 · <a href="https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW">youtu.be</a> | <a href="https://giacomocavalieri.me/writing/testing-can-be-fun-actually">giacomocavalieri.me</a> | <a href="https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing">lobsters</a></p>
 <br clear="all" />
 
 ---
