@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-06T11:11:00+00:00</updated>
+  <updated>2026-12-06T14:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Activision Quality Assurance Testers Ratify First Union Contract</title>
+    <link href="https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract" rel="alternate" />
+    <id>https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract::v241</id>
+    <published>2026-12-06T14:20:00+00:00</published>
+    <updated>2026-12-06T14:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcwad1.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_media_large%2Fpublic%2F2022-12%2F2022_-_awu_1.jpg.webp%3Fitok%3DIvAXfY4A&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract">gamedeveloper.com</a> | <a href="https://cwa-union.org/news/releases/activision-quality-assurance-testers-ratify-first-video-game-contract-cwa">cwa-union.org</a></small></p><hr/><p>The Activision Quality Assurance–Communications Workers of America (AQAU-CWA) has ratified its first collective bargaining agreement with Activision, concluding two years of negotiations. The three-year contract covers 260 QA testers and successfully averts a planned strike following previous authorization votes.</p><p>The newly agreed-upon terms include guaranteed wage increases, formal grievance procedures, limits on mandatory crunch time, guardrails against unilateral AI implementation, and recall rights in the event of layoffs. Union representatives and labor leaders hailed the agreement as a significant milestone for video game industry labor organizing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcwad1.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_media_large%2Fpublic%2F2022-12%2F2022_-_awu_1.jpg.webp%3Fitok%3DIvAXfY4A&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 00:38 UTC | #29267 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Dot Discovers New Constant Weight Code Unprompted</title>
     <link href="https://echo.ls/dots-cwc/" rel="alternate" />
