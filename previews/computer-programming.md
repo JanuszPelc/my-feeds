@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Darling Adds Support for Steam, VLC, and Apple WebKit</h2>
+<a name="story-29442"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.darlinghq.org%2Fassets%2Fimages%2Fsteam-0f255d6e33bf4eafc365fd9e6c0708ca.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Darling macOS-on-Linux compatibility project has added support for Steam, VLC, Cuphead, Age of Empires II, Apple's WebKit engine, and Carbon-era applications. The latest update also introduces native Darling applications including a Finder and System Preferences utility, significantly expanding the project's capability to run complex software stacks like the Chromium Embedded Framework (CEF) and Xcode.</p><p>While these additions mark major milestones, the developers note performance hurdles stemming from Mach API emulation overhead and graphics stack differences between OpenGL and Vulkan. Looking ahead, the project plans to introduce cross-architecture emulation using FEX, Raspberry Pi compatibility optimizations, and support for PowerPC applications and Mac OS 9-era CFM binaries.</p>
+<p>Dec 5 · <a href="https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9">blog.darlinghq.org</a> | <a href="https://lobste.rs/s/wqbkt0/steam_webkit_road_mac_os_9">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50764816">hacker news</a></p>
+<br clear="all" />
+
 <h2>Raphael Lubosch Examines Why Software Engineering Falls Short of True Engineering</h2>
 <p>In a talk at the Better Software Conference 2026, programmer Raphael Lubosch argues that software developers are not true engineers, contrasting the field's informality with traditional engineering disciplines. He defines engineering as the practice of making informed trade-offs under uncertainty and within strict constraints, grounded in the total cost of ownership and physical reality.</p><p>Drawing parallels to forensic engineering investigations of major disasters like the Pike River Mine explosion, Lubosch highlights how established engineering fields rely on known material constraints, historical standards, and transparent documentation. He notes that while human factors and bad incentives affect all industries, software development frequently suffers from a lack of grounded best practices and an avoidance of real-world constraints.</p>
 <p>Dec 5 · <a href="https://www.youtube.com/watch?v=vwCx2FraWYg">youtube.com</a> | <a href="https://lobste.rs/s/q13ncs/why_we_fail_build_software">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29395"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2FeaSf7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>gingerBill details a major update to the Odin programming language's application binary interface and calling convention, altering how parameters and context are handled at the machine level. The changes rectify long-standing design compromises regarding pass-by-pointer behavior, ensuring large structs passed by value maintain strict value semantics without sacrificing performance.</p><p>Optimized builds achieve roughly a 12% performance increase across benchmarks alongside smaller executable sizes. The redesign also aligns with Odin's broader philosophy on immutability, eliminating the need for explicit type qualifiers like const while clarifying parameter mutability and aliasing rules.</p>
 <p>Dec 4 · <a href="https://youtu.be/OC0j7A2hn3A">youtu.be</a> | <a href="https://lobste.rs/s/wqttkg/odin_just_broke_its_abi_on_purpose">lobsters</a></p>
-<br clear="all" />
-
-<h2>Google Chrome to Stop Trusting ECDSA P-256 Certification Authority Keys</h2>
-<a name="story-29338"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2024%2F07%2F02%2Fgoogle-chrome-will-no-longer-trust-entrust%2Fregister.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google Chrome announced it will stop trusting Certification Authority keys using ECDSA P-256 starting March 15, 2027. Websites utilizing certificates chained to a P-256 CA must acquire a replacement certificate from a non-P-256 CA to avoid triggering full-page security interstitials for users.</p><p>The change accelerates the browser's migration toward post-quantum cryptography in response to emerging security threats. Website operators are advised to transition their server keys away from ECDSA P-256 and adopt hybrid ML-KEM key agreements, while Chrome prepares to support Merkle Tree Certificates for post-quantum authentication.</p>
-<p>Dec 4 · <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50756729">hacker news</a></p>
 <br clear="all" />
 
 ---
