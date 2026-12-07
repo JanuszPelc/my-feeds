@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-07T03:37:00+00:00</updated>
+  <updated>2026-12-07T03:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Bhatt and Kollár Share Anonymous 4.5-Million-Line Lean Proof of Resolution of Singularities</title>
+    <link href="https://www.math.ias.edu/~bhatt/resolutions/index.html" rel="alternate" />
+    <id>https://www.math.ias.edu/~bhatt/resolutions/index.html::v241</id>
+    <published>2026-12-07T03:44:00+00:00</published>
+    <updated>2026-12-07T03:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.math.ias.edu/~bhatt/resolutions/index.html">math.ias.edu</a> | <a href="https://news.ycombinator.com/item?id=50790089">hacker news</a></small></p><hr/><p>Bhargav Bhatt and János Kollár posted a page announcing that an anonymous sender — with permission to share — gave them Lean code for a proof of resolution of singularities and semistable reduction in positive and mixed characteristic. The code runs to roughly 4.5 million lines and compiled on the authors' machine over several days; it is distributed as eight tar.gz archives on the IAS page. Also included are PDF expositions of some of the results, generated entirely by an LLM reading the Lean code while it compiled, covering topics from local uniformization to quasi-excellent schemes and F-finiteness. The authors state that they do not guarantee the PDFs are correct or accurately reflect the code, and that they claim no mathematical contribution to the results.</p><hr/><small>7 Dec 2026, 13:39 UTC | #29539</small>]]></content>
+  </entry>
   <entry>
     <title>Dave Cheney Explains How TinyGo's //go:inline Pragma Interacts with -opt Levels</title>
     <link href="https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline" rel="alternate" />

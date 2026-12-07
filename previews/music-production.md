@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Producer Oscar Scheller Discusses Collaborating with PinkPantheress, Lily Allen, and Kelela</h2>
+<a name="story-29510"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Foscar-scheller-interview-musictech-cover-story-credit-danica-robinson%402560x1707.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Producer and songwriter Oscar Scheller discusses his transition from Los Angeles to New York, his studio workflow, and his extensive collaborations with prominent pop artists including PinkPantheress, Lily Allen, and Kelela. Reflecting on his career trajectory since moving into production following his 2018 album Http404, Scheller highlights how focusing on artist individuality and emotional depth has shaped his role in modern pop music.</p><p>Scheller details his preference for streamlined gear, utilizing classic instruments like his father's modified Minimoog Model D and the Roland V-Synth alongside Ableton Live for sampling. He also shares plans to expand his work into A&amp;R and label management, aiming to support emerging artists who prioritize authentic artistry over mainstream metrics and major label systems.</p>
+<p>Dec 7 · <a href="https://musictech.com/features/interviews/oscar-scheller/">musictech.com</a></p>
+<br clear="all" />
+
 <h2>Hora Music Releases Geco VCV Rack Plugin Editor</h2>
 <a name="story-29509"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fimage-11.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hora Music has released Geco V1.0, a node-based standalone application for Windows and macOS designed for creating VCV Rack 2 plugins. The software features a drag-and-drop visual panel editor combined with a node graph for wiring controls, math, logic, and digital signal processing blocks.</p><p>Geco enables users to export ready-to-compile C++ code alongside matching SVG panel graphics, supporting features such as batch module export, wavetable assignment, and Vult engine integration. It is available in a free version limited to an 8HP module width, while the full version is priced at €22.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29323"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplacid.asia%2FACOUSTIC-MEASUREMENT-ANALYSIS-AND-DOCUMENTATION.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Acustica Audio has launched VISTA, a free standalone application for measuring and comparing the performance of audio plugins and hardware processors. The tool includes "Easy" and "Expert" modes, with the latter supporting two independent signal chains containing up to six processors each. It provides detailed data on frequency response, harmonics, aliasing, and compressor attack/release behavior, alongside a dedicated reverb analysis suite featuring impulse-response captures, energy-decay plots, and automated sweeps.</p><p>Compatible with Windows x64 and Apple Silicon Macs, VISTA supports VST3 plugins and hardware via audio interface connections. The software allows users to export results as PNG graphs or numerical JSON and CSV files. It serves as a free alternative to tools like OD Examer and Plugindoctor, providing a direct download path without requiring a user account or license key.</p>
 <p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/">bedroomproducersblog.com</a> | <a href="https://www.acustica-audio.com/shop/products/VISTA">acustica-audio.com</a></p>
-<br clear="all" />
-
-<h2>The Usual Suspects Releases Jade Free Roland JD-990 Emulation Plugin</h2>
-<a name="story-29324"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsynthanatomy.com%2Fwp-content%2Fuploads%2F2026%2F08%2FThe-Usual-Suspects-JADE-synth.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Usual Suspects has released Jade, a free plugin emulation of the Roland JD-990 synthesizer for macOS, Windows, and Linux. The software offers an accurate replica of the 1993 rackmount synth, which was widely used in 1990s electronic and pop music.</p><p>To function, Jade requires users to supply their own legally acquired original firmware and wave ROMs from the hardware unit. The emulation is designed to provide a modern, performance-friendly workflow featuring a graphical patch editor, serving as an alternative to taking vintage hardware on tour.</p>
-<p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/the-usual-suspects-jade-2/">bedroomproducersblog.com</a> | <a href="https://theusualsuspects.io/downloads/jade">theusualsuspects.io</a></p>
 <br clear="all" />
 
 ---
