@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-06T21:07:00+00:00</updated>
+  <updated>2026-12-06T22:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>D. Richard Hipp on SQLite, AI-Generated Bug Reports, and the Future of Software Maintenance</title>
+    <link href="https://hackernoon.com/the-last-human-release-of-sqlite" rel="alternate" />
+    <id>https://hackernoon.com/the-last-human-release-of-sqlite::v241</id>
+    <published>2026-12-06T22:46:00+00:00</published>
+    <updated>2026-12-06T22:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.robots.ox.ac.uk%2F~adutta%2Fsr%2Fexercise%2Fsqlite%2F2.2.1%2Fimg%2Fsqlite-2.2.1-release-critique-email.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://hackernoon.com/the-last-human-release-of-sqlite">hackernoon.com</a> | <a href="https://lobste.rs/s/cljmxt/last_human_release_sqlite">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50787024">hacker news</a></small></p><hr/><p>D. Richard Hipp, creator of SQLite, reports an unprecedented surge in machine-generated bug reports and automated analysis targeting the database engine, marking version 3.54.1 as the last entirely human-written release. He compares the shift brought by large language models to the introduction of the steam drill, fundamentally changing the nature of software maintenance for a codebase designed to last for decades.</p><p>Originally conceived in 2000 for naval damage-control software, SQLite has grown into the world's most deployed database engine, running on billions of devices and within critical aerospace systems such as the Airbus A350. To maintain strict reliability standards across a lifespan pledged through 2050, the project relies on rigorous test suites rather than open contributions, creating a durable foundation that now faces continuous automated probing by AI agents and fuzzers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.robots.ox.ac.uk%2F~adutta%2Fsr%2Fexercise%2Fsqlite%2F2.2.1%2Fimg%2Fsqlite-2.2.1-release-critique-email.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 05:09 UTC | #29494</small>]]></content>
+  </entry>
   <entry>
     <title>Rye Language Explores High-Intent Error Handling Primitives</title>
     <link href="https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/" rel="alternate" />
