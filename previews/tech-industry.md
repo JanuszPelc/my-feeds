@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon, eBay, Target, Walmart, and Macy&#x27;s Restrict AI Toys Ahead of Holidays</h2>
+<a name="story-29527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-chatbot-toys-aitoys.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Major retailers including Amazon, eBay, Target, Walmart, and Macy's have restricted or removed several artificial intelligence-powered toys from their online marketplaces ahead of the holiday shopping season. The actions follow safety concerns and advocacy reports highlighting problematic chatbot responses from children's AI toys.</p><p>Despite these digital platform restrictions, the chatty plush toys and AI companions continue to circulate as third-party sellers bypass bans by rebranding their products under new names. Consumer safety advocates have urged stricter enforcement and mandatory pre-market safety testing for all AI-enabled children's products.</p>
+<p>Dec 7 · <a href="https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Financial Times Examines Clinical Accountability and Deskilling Risks in Healthcare AI Adoption</h2>
 <a name="story-29511"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeeannamerznagel.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fethical-AI-supervision-scaled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The increasing adoption of artificial intelligence by doctors and nurses for diagnosing and treating illnesses has sparked significant concerns regarding clinical accountability. As medical professionals lean more heavily on automated tools, questions emerge about how responsibility is shared between practitioners and technology developers when errors occur.</p><p>Beyond accountability, experts warn of the potential deskilling of clinical staff who risk losing core diagnostic capabilities over time. While AI offers potential efficiencies in healthcare settings, its current limitations underscore the need for cautious implementation and sustained human oversight in patient care.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Intel Xe3 and Apple M2 Bfloat16 Performance Compared by Antonin</h2>
 <p>A personal benchmark analysis by Antonin compares the deep learning performance of an Intel Core Ultra 7 processor featuring an integrated Intel Xe3 GPU against a MacBook Air powered by an Apple M2 chip. Running a PyTorch test script measuring matrix multiplication, multi-layer perceptron forward passes, attention, and training steps, the evaluation reveals a massive performance gap in bfloat16 operations.</p><p>The Intel Xe3 GPU achieves 17.30 TFLOPS on bfloat16 matrix multiplication compared to 1.25 TFLOPS on the Apple M2, a nearly fourteenfold difference driven by the presence of native bfloat16 matrix hardware on the Intel platform. Conversely, the M2 relies on software conversion to float32 for bfloat16 tasks due to its lack of a native bfloat16 matrix path, though it performs competitively in float32 and float16 operations.</p>
 <p>Dec 6 · <a href="https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/">carette.xyz</a> | <a href="https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap">lobsters</a></p>
-<br clear="all" />
-
-<h2>Meta Removes More Than 1.5m Accounts in First Year of Australia Under-16 Social Media Ban</h2>
-<a name="story-29443"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2Ffeatured-big%2F2024%2F08%2FMetaZuckerberg.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta has removed more than 1.5 million Facebook and Instagram accounts belonging to children under 16 during the first year of Australia's social media ban, according to the company. The figure comprises roughly one million Instagram accounts and nearly 477,000 Facebook accounts identified through enhanced artificial intelligence detection systems.</p><p>While communications minister Anika Wells welcomed the data, she warned that tech companies must fully comply with the law or face severe penalties, noting that ongoing eSafety investigations into potential non-compliance remain active. Meanwhile, the broader legislation continues to face legal challenges in the high court, even as Australia implements additional digital duty of care laws.</p>
-<p>Dec 6 · <a href="https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says">theguardian.com</a></p>
 <br clear="all" />
 
 ---

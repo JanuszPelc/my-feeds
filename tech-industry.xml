@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-07T14:12:00+00:00</updated>
+  <updated>2026-12-07T16:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Amazon, eBay, Target, Walmart, and Macy's Restrict AI Toys Ahead of Holidays</title>
+    <link href="https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html::v241</id>
+    <published>2026-12-07T16:19:00+00:00</published>
+    <updated>2026-12-07T16:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-chatbot-toys-aitoys.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html">nytimes.com</a></small></p><hr/><p>Major retailers including Amazon, eBay, Target, Walmart, and Macy's have restricted or removed several artificial intelligence-powered toys from their online marketplaces ahead of the holiday shopping season. The actions follow safety concerns and advocacy reports highlighting problematic chatbot responses from children's AI toys.</p><p>Despite these digital platform restrictions, the chatty plush toys and AI companions continue to circulate as third-party sellers bypass bans by rebranding their products under new names. Consumer safety advocates have urged stricter enforcement and mandatory pre-market safety testing for all AI-enabled children's products.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-chatbot-toys-aitoys.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 21:44 UTC | #29527</small>]]></content>
+  </entry>
   <entry>
     <title>Financial Times Examines Clinical Accountability and Deskilling Risks in Healthcare AI Adoption</title>
     <link href="https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a" rel="alternate" />

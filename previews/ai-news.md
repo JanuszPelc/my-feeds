@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Network Rail Deploys Converted Train for High-Speed Track Defect Detection</h2>
+<a name="story-29528"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.onestopndt.com%2Fp%2Fuploads%2Fndt-articles%2Foriginal%2FNondestructivetestingmethodsforraildefectsdetection20260513155715.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Network Rail operates a converted high-speed inspection train to monitor its rail network, generating approximately 7 terabytes of data during daily 450-mile runs. The specialized monitoring vehicle captures high-volume track imagery and sensor readings to identify structural anomalies and prevent derailments.</p><p>While automated data collection and analysis systems significantly enhance maintenance efficiency, the integration of artificial intelligence introduces risks such as hallucinations and false-positive alerts. These inaccuracies require careful validation by engineering teams to ensure critical infrastructure defects are correctly addressed without causing unnecessary operational disruptions.</p>
+<p>Dec 7 · <a href="https://www.ft.com/content/ebdc6568-daed-4529-a297-d5a9938970ab">ft.com</a> | <a href="https://www.networkrail.co.uk/running-the-railway/looking-after-the-railway/our-fleet-machines-and-vehicles/new-measurement-train-nmt/">networkrail.co.uk</a></p>
+<br clear="all" />
+
 <h2>Mining Industry Adopts Artificial Intelligence to Accelerate Critical Metal Discoveries</h2>
 <a name="story-29522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.zyrosite.com%2Fcdn-cgi%2Fimage%2Fformat%3Dauto%2Cw%3D1440%2Ch%3D756%2Cfit%3Dcrop%2Cf%3Djpeg%2FdJo6gMgBa5czPqPr%2Fe2358937-e7c8-46de-bffb-6ab6de164f87-Yg24vEjoX7hnXnNo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The global mining industry is increasingly deploying artificial intelligence to accelerate the discovery of critical minerals such as lithium, copper, and rare earth elements. By analyzing complex geological data, the technology allows companies to locate promising deposits more efficiently than traditional exploration methods.</p><p>In addition to new discoveries, artificial intelligence is being utilized to improve metal recovery rates at existing mining operations. These applications aim to optimize extraction processes and help supply chains keep pace with rising demand for materials vital to the energy transition.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29366"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F546008b90c57a8fc60d2035f6118feefd3ac803d%2F5-Figure3-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic Chief Science Officer Jared Kaplan has published the company's pretraining loss curve in response to a proposal from OpenAI regarding how AI labs can use loss metrics to pace frontier development. Kaplan evaluates the advantages and disadvantages of utilizing pretraining loss as a shared speed limit for AI capabilities.</p><p>While acknowledging that loss serves as a useful research tool for forecasting model strength, Kaplan outlines three primary drawbacks to relying on it for pacing: it fails to capture capability gains driven by reinforcement learning, it can be gamed or distorted by optimization choices, and capping pretraining loss would incentivize labs to shift resources toward potentially riskier reinforcement learning paths.</p>
 <p>Dec 5 · <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ycz1k9/measuring_model_capabilities_for_pacing_the/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50765700">hacker news</a></p>
-<br clear="all" />
-
-<h2>Sam McCandlish Reports Most 2026 Claude Models Trained Under 1e26 FLOPs</h2>
-<a name="story-29363"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fdata-insights%2Fopen-models-threshold%2Fopen-models-threshold.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic researcher Sam McCandlish stated that the majority of Claude models released in 2026, including those advancing frontier capabilities, were trained using less than 1e26 FLOPs of compute. He argued that higher compute thresholds can fail to capture powerful models.</p><p>The disclosure relates to ongoing policy debates regarding AI safety regulations and compute thresholds, aligning with Anthropic's advocacy for applying regulatory frameworks to models trained above 1e25 FLOPs under specific developer revenue and research conditions.</p>
-<p>Dec 4 · <a href="https://x.com/sam_mccandlish/status/2128885908955160845">x.com</a></p>
 <br clear="all" />
 
 ---
