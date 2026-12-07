@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-05T22:56:00+00:00</updated>
+  <updated>2026-12-07T08:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Augment Raises $100 Million Series B Led by Generation Investment Management</title>
+    <link href="https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution" rel="alternate" />
+    <id>https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution::v241</id>
+    <published>2026-12-07T08:35:00+00:00</published>
+    <updated>2026-12-07T08:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution">freightwaves.com</a> | <a href="https://www.goaugment.com/blog/augment-100m-series-b">goaugment.com</a></small></p><hr/><p>San Francisco startup Augment, which builds AI agents for freight brokerage, trucking and wholesale distribution, closed a $100 million Series B led by Generation Investment Management, announced Dec. 1. Existing investors Redpoint Ventures, 8VC, Shopify Ventures, Autotech Ventures and Socium Ventures participated, bringing total funding to $210 million; valuation was not disclosed. CEO Harish Abbott said the money will go to faster customer implementation, more self-serve workflows, and connecting Augment's broker, carrier and distribution platforms. Abbott co-founded e-commerce fulfillment company Deliverr, acquired by Shopify for $2.1 billion in 2022.</p><p>Augment's Augie agent works across phone calls, email, carrier portals and enterprise systems to handle quoting, load booking, tracking, customer service and accounts payable. The company says revenue has grown 20-fold since the start of 2026 and that it is on pace to return more than 1.5 million hours of work to employees this year, though it disclosed no dollar figures or production customer counts. Cited results include an 80% quoting-time reduction at Ewing Outdoor Supply, two to three times more loads per rep at Armstrong Transport Group, and 55% fewer tracking actions at Nolan Transportation Group. Augment's logistics customers — among them Arrive Logistics, Echo Global Logistics, Werner, Penske Logistics and Schneider — represent $100 billion in freight under management, while distribution customers including ABC Supply, Watsco and ADI Global Distribution account for $160 billion in combined revenue. The round follows an $85 million Series A led by Redpoint in September 2025, and Abbott said the company next wants Augie to help customers pursue growth rather than only productivity.</p><hr/><small>7 Dec 2026, 14:43 UTC | #29493</small>]]></content>
+  </entry>
   <entry>
     <title>Wall Street Analysts Expect Big Tech Corporate Bond Borrowing to Decline in 2027</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly" rel="alternate" />
