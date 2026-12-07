@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-07T04:44:00+00:00</updated>
+  <updated>2026-12-07T13:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Greg Ip: Nvidia's AI Dominance Means the U.S. Should Reduce Reliance, Not Protect It</title>
+    <link href="https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&amp;reflink=desktopwebshare_permalink::v241</id>
+    <published>2026-12-07T13:27:00+00:00</published>
+    <updated>2026-12-07T13:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F6b5ce6_fe4ece4dd6f948ea89ac096805d9c819~mv2.webp%2Fv1%2Ffill%2Fw_980%2Ch_654%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F6b5ce6_fe4ece4dd6f948ea89ac096805d9c819~mv2.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>Wall Street Journal columnist Greg Ip argues that Nvidia's overwhelming dominance in artificial intelligence chips leaves the U.S. economy and tech sector vulnerable. He contends that treating the company as a national champion or shielding it from its mistakes makes the industry fragile rather than secure.</p><p>The analysis suggests that Washington should instead foster competition and apply regulatory oversight to reduce systemic reliance on a single supplier. As artificial intelligence infrastructure becomes increasingly central to economic and national security, policymakers face a critical choice between market resilience and propping up dominant corporate players.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F6b5ce6_fe4ece4dd6f948ea89ac096805d9c819~mv2.webp%2Fv1%2Ffill%2Fw_980%2Ch_654%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F6b5ce6_fe4ece4dd6f948ea89ac096805d9c819~mv2.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 19:01 UTC | #29515</small>]]></content>
+  </entry>
   <entry>
     <title>Department of Justice Investigating Alice Huang for Potential Foreign Agent Violations</title>
     <link href="https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/" rel="alternate" />
