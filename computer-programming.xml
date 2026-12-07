@@ -412,13 +412,4 @@
     <updated>2026-12-03T02:14:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://dotat.at/@/2026-12-02-approx-count.html">dotat.at</a> | <a href="https://lobste.rs/s/azufox/counting_large_numbers_events_small">lobsters</a></small></p><hr/><p>Tony Finch examines Miklós Csűrös's 2009 approximate counting algorithm, implementing a binary log-linear floating-point counter as a faster, more concise alternative to Robert Morris's 1978 logarithmic counter.</p><p>The implementation packs exponent and mantissa fields into a custom integer type and uses hardware bit-scan operations on random bit sequences to determine increment probabilities, avoiding the lookup tables required by older methods.</p><hr/><small>3 Dec 2026, 07:40 UTC | #29182</small>]]></content>
   </entry>
-  <entry>
-    <title>Carl Svensson Publishes The Cabinet of Keyboard Curiosities Vintage Keyboard Collection</title>
-    <link href="https://www.datagubbe.se/keycurcab/" rel="alternate" />
-    <id>https://www.datagubbe.se/keycurcab/::v241</id>
-    <published>2026-12-02T18:36:00+00:00</published>
-    <updated>2026-12-02T18:36:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.datagubbe.se%2Fkeycurcab%2Fed%2Fmog-full%2Fed-LSI-ADM3A-full-keyboard.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.datagubbe.se/keycurcab/">datagubbe.se</a> | <a href="https://lobste.rs/s/m91a8e/cabinet_keyboard_curiosities">lobsters</a></small></p><hr/><p>Carl Svensson's "The Cabinet of Keyboard Curiosities" is a curated web exhibition exploring historical, unusual, and influential computer keyboards spanning from the 1970s to the 1990s. The collection examines how most modern keyboards trace their standard layout back to IBM's 1985 Model M, while highlighting various unorthodox alternatives that preceded or diverged from that design.</p><p>Featured hardware ranges from early terminals like the Lear Siegler ADM-3A and the Lisp-machine Space-cadet—which influenced text editors like vi and Emacs—to cost-cutting home computer designs like the Sinclair ZX80 and Commodore PET 2001. The showcase also details regional oddities, specialized workstations from NeXT and Sun Microsystems, and unique localization choices such as the Swedish school computer COMPIS and its infamous "Obliterate" key.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datagubbe.se%2Fkeycurcab%2Fed%2Fmog-full%2Fed-LSI-ADM3A-full-keyboard.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 23:50 UTC | #29158</small>]]></content>
-  </entry>
 </feed>

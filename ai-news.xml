@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-07T08:38:00+00:00</updated>
+  <updated>2026-12-07T13:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>European Carmakers Turn to AI Agents to Accelerate Vehicle Development</title>
+    <link href="https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5" rel="alternate" />
+    <id>https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5::v241</id>
+    <published>2026-12-07T13:24:00+00:00</published>
+    <updated>2026-12-07T13:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.torquenews.com%2Fsites%2Fdefault%2Ffiles%2Finline-images%2Fimage_159.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5">ft.com</a> | <a href="https://www.volkswagen-group.com/en/how-volkswagen-is-accelerating-innovation-in-vehicle-development-20469">volkswagen-group.com</a></small></p><hr/><p>European automotive groups such as Volkswagen and Renault are increasingly adopting artificial intelligence agents and other digital tools to enhance productivity and shorten vehicle development cycles. These legacy manufacturers are attempting to match the speed and efficiency of their Chinese rivals, which have set new benchmarks for rapid product deployment in the global market.</p><p>Automakers are deploying hundreds of AI applications to streamline everything from parts tracing and quality control to engineering design environments. Volkswagen has targeted a reduction in its new car development cycle to 36 months or less, while other firms leverage automated systems to curb production costs and compress timeframes amid intensifying market competition.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.torquenews.com%2Fsites%2Fdefault%2Ffiles%2Finline-images%2Fimage_159.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 18:47 UTC | #29517</small>]]></content>
+  </entry>
   <entry>
     <title>Claude Code Default Feedback Drafting Draws Criticism Over Token Usage</title>
     <link href="https://twitter.com/game00dev/status/2129709935953076495" rel="alternate" />

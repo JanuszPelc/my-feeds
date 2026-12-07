@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-07T13:03:00+00:00</updated>
+  <updated>2026-12-07T13:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Bloomberg Intelligence Cuts Neocloud Data Center Spending Forecast 40% Through 2030</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes::v241</id>
+    <published>2026-12-07T13:26:00+00:00</published>
+    <updated>2026-12-07T13:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes">bloomberg.com</a></small></p><hr/><p>Bloomberg Intelligence now projects capital expenditures by AI-focused "neoclouds" — including CoreWeave, Nebius, Nscale and Iren — of $754.8 billion from 2027 to 2030, down from a prior forecast of $1.27 trillion. The roughly 40% reduction reflects difficulties in financing, permitting and constructing data centers that supply AI computing to companies such as Microsoft, Meta Platforms and Anthropic. The estimate also includes spending by data center developers specializing in the high-performance computing that powers AI systems.</p><hr/><small>7 Dec 2026, 18:48 UTC | #29516</small>]]></content>
+  </entry>
   <entry>
     <title>Latin America Sees Rapid Data Center Expansion Driven by Renewable Energy</title>
     <link href="https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308?st=WX56Tein" rel="alternate" />

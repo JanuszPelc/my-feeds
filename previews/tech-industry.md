@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Bloomberg Intelligence Cuts Neocloud Data Center Spending Forecast 40% Through 2030</h2>
+<p>Bloomberg Intelligence now projects capital expenditures by AI-focused "neoclouds" — including CoreWeave, Nebius, Nscale and Iren — of $754.8 billion from 2027 to 2030, down from a prior forecast of $1.27 trillion. The roughly 40% reduction reflects difficulties in financing, permitting and constructing data centers that supply AI computing to companies such as Microsoft, Meta Platforms and Anthropic. The estimate also includes spending by data center developers specializing in the high-performance computing that powers AI systems.</p>
+<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Latin America Sees Rapid Data Center Expansion Driven by Renewable Energy</h2>
 <a name="story-29518"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdnimg.bnamericas.com%2FwbbLkgmmWgdfTvyATCLvtQanLYXVAteLojpeUGyFkgiMdMgxESBQNfakeTYyGcep.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Latin America is experiencing a significant surge in data center development, with more than 80 facilities planned or under construction in Brazil alone. Unlike regions facing fierce community and environmental pushback against power-hungry artificial intelligence infrastructure, local governments in Latin America are actively courting these investments for the jobs and economic growth they provide.</p><p>The region's rapid expansion is heavily supported by its energy grid, where approximately 90% of Brazil's electricity is derived from renewable sources. This clean energy advantage has attracted massive projects, including a planned $40 billion infrastructure complex by ByteDance, positioning the region as an increasingly vital hub for global technology companies seeking sustainable expansion.</p>
@@ -89,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29423"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.startupsmeet.com%2Fwp-content%2Fuploads%2F2023%2F12%2FSoftBank-Initiates-Strategic-Divestment-as-PB-Fintech-Shows-Strong-Q2-Performance-01-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SoftBank Group acquired the U.S. corporate entity of data center company SkyVault AI earlier this year, but subsequently divested the business following growing concerns regarding its connections to Megaspeed.</p><p>The swift divestment highlights increasing scrutiny over technology infrastructure investments and corporate partnerships involving entities with sensitive ties. SkyVault AI operates in the artificial intelligence data center infrastructure sector and maintains offices in the United States and Japan.</p>
 <p>Dec 5 · <a href="https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Doomers AI Charges Six Figures to Orchestrate Viral Product Launches on X</h2>
-<p>Tech companies including TypeSafe AI and Tavus have paid marketing agencies like Doomers AI between $100,000 and $200,000 to orchestrate viral product announcements on X. Rather than achieving organic buzz, these campaigns coordinate dozens of technical creator accounts to post simultaneously within a narrow one-hour launch window.</p><p>By leveraging pre-vetted creator networks with established technical audiences, agencies exploit X's algorithmic emphasis on rapid early engagement. Creators charge hundreds to thousands of dollars per post based on view metrics, allowing well-funded startups to bypass ad blockers and manufacture widespread visibility that simulates organic traction.</p>
-<p>Dec 5 · <a href="https://tornikeo.com/your-attention-costs-100k/">tornikeo.com</a> | <a href="https://news.ycombinator.com/item?id=50772169">hacker news</a></p>
 <br clear="all" />
 
 ---

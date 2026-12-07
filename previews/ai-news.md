@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>European Carmakers Turn to AI Agents to Accelerate Vehicle Development</h2>
+<a name="story-29517"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.torquenews.com%2Fsites%2Fdefault%2Ffiles%2Finline-images%2Fimage_159.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>European automotive groups such as Volkswagen and Renault are increasingly adopting artificial intelligence agents and other digital tools to enhance productivity and shorten vehicle development cycles. These legacy manufacturers are attempting to match the speed and efficiency of their Chinese rivals, which have set new benchmarks for rapid product deployment in the global market.</p><p>Automakers are deploying hundreds of AI applications to streamline everything from parts tracing and quality control to engineering design environments. Volkswagen has targeted a reduction in its new car development cycle to 36 months or less, while other firms leverage automated systems to curb production costs and compress timeframes amid intensifying market competition.</p>
+<p>Dec 7 · <a href="https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5">ft.com</a> | <a href="https://www.volkswagen-group.com/en/how-volkswagen-is-accelerating-innovation-in-vehicle-development-20469">volkswagen-group.com</a></p>
+<br clear="all" />
+
 <h2>Claude Code Default Feedback Drafting Draws Criticism Over Token Usage</h2>
 <a name="story-29554"><img src="https://wsrv.nl/?url=https%3A%2F%2Fm.academy%2Fog-images%2Flessons%2Fmanage-token-context-usage-claude-code%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer criticism has emerged regarding Claude Code automatically generating feedback drafts for Anthropic by default, a process that consumes user tokens without direct prompting. The behavior has drawn attention from users analyzing token expenditures and background resource usage within the development tool.</p><p>The feature's default activation has sparked broader discussions about automated processes and resource consumption in AI coding assistants. Although documentation indicates that drafts remain local until explicitly submitted, the unprompted background activity has raised questions regarding transparency and user configuration control.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29370"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.medianama.com%2Fwp-content%2Fuploads%2F2025%2F08%2FAI-models-safety-evaluation-scaled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An executive at Apollo Research stated that OpenAI is limiting the scope of its safety evaluation pilot, restricting independent testers to examining only a fraction of a single model’s training. Outside experts and non-profit safety groups argue that these constraints prevent a credible assessment of whether OpenAI’s frontier models are properly aligned and safe for users.</p><p>OpenAI launched the embedded evaluation program with four outside organizations to demonstrate self-regulation and transparency regarding risks like model subversion. However, participating evaluators have noted that the access terms fall short of full employee-like access and permit OpenAI to redact information from final reports, potentially undermining public and legislative confidence in the safety pilots.</p>
 <p>Dec 4 · <a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/">techcrunch.com</a> | <a href="https://x.com/AlexMeinke/status/2128595130068152706">x.com</a></p>
-<br clear="all" />
-
-<h2>Sabi Details Brain-LLM Model for Decoding Concepts from EEG Data</h2>
-<a name="story-29357"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F%3FimageId%3D5314739%26width%3D800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI startup Sabi has developed an EEG-based model called Brain-LLM that can identify 40 categories of perceptual concepts from non-invasive scalp electrode recordings. The system uses a foundation model trained on 60,000 hours of EEG data, processing compressed 10-second data streams to infer what a user is observing or reading.</p><p>Brain-LLM correctly decodes concept categories in approximately 36 percent of single 10-second trials, a figure that increases to 76 percent when aggregating 12 trials. Sabi plans to incorporate the technology into consumer headwear embedded with EEG sensors, allowing users to guide AI agents using thought-based intent.</p>
-<p>Dec 4 · <a href="https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721">theregister.com</a> | <a href="https://mind.sabi.com/about">mind.sabi.com</a></p>
 <br clear="all" />
 
 ---
