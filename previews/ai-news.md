@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Mining Industry Adopts Artificial Intelligence to Accelerate Critical Metal Discoveries</h2>
+<a name="story-29522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.zyrosite.com%2Fcdn-cgi%2Fimage%2Fformat%3Dauto%2Cw%3D1440%2Ch%3D756%2Cfit%3Dcrop%2Cf%3Djpeg%2FdJo6gMgBa5czPqPr%2Fe2358937-e7c8-46de-bffb-6ab6de164f87-Yg24vEjoX7hnXnNo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The global mining industry is increasingly deploying artificial intelligence to accelerate the discovery of critical minerals such as lithium, copper, and rare earth elements. By analyzing complex geological data, the technology allows companies to locate promising deposits more efficiently than traditional exploration methods.</p><p>In addition to new discoveries, artificial intelligence is being utilized to improve metal recovery rates at existing mining operations. These applications aim to optimize extraction processes and help supply chains keep pace with rising demand for materials vital to the energy transition.</p>
+<p>Dec 7 · <a href="https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a">ft.com</a></p>
+<br clear="all" />
+
 <h2>Cohere Releases Transcribe 2 and Nano Speech Recognition Models</h2>
 <a name="story-29550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fttslab.dev%2Fmodels%2Fcohere-transcribe%2Fopengraph-image-ahtocf%3Fd34fce8c586c1392&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Canadian AI company Cohere has released Transcribe 2, an updated version of its open-weight speech recognition model, alongside a smaller 450-million-parameter Nano variant designed to run on consumer devices. The updated 2-billion-parameter model features improved word error rates, word-level timestamps, and automatic language detection, while supporting both verbatim and clean transcriptions.</p><p>Cohere reports that Transcribe 2 ranks highly on HuggingFace’s OpenASR leaderboard and outperforms several proprietary alternatives. The model is also optimized to handle background noise, far-field speech, and echo, providing developers with open-source infrastructure for building dictation apps, voice notes, and meeting assistants.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29363"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fdata-insights%2Fopen-models-threshold%2Fopen-models-threshold.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic researcher Sam McCandlish stated that the majority of Claude models released in 2026, including those advancing frontier capabilities, were trained using less than 1e26 FLOPs of compute. He argued that higher compute thresholds can fail to capture powerful models.</p><p>The disclosure relates to ongoing policy debates regarding AI safety regulations and compute thresholds, aligning with Anthropic's advocacy for applying regulatory frameworks to models trained above 1e25 FLOPs under specific developer revenue and research conditions.</p>
 <p>Dec 4 · <a href="https://x.com/sam_mccandlish/status/2128885908955160845">x.com</a></p>
-<br clear="all" />
-
-<h2>Alibaba Releases Qwen4-35B-A3B Open-Weight Multimodal MoE Model</h2>
-<a name="story-29352"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fimg%2F1796377027-PqImL8ZObdegY6hVjRFJca5B.jpg%3Fwidth%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Alibaba has released Qwen4-35B-A3B, the first open-weight model in the Qwen4 series, licensed under Apache 2.0. The native multimodal mixture-of-experts model features 35 billion total parameters with approximately 3 billion activated per step and supports a native context window of 1 million tokens.</p><p>Designed for local execution and high-efficiency performance, the model outperforms the dense Qwen3.8-27B while matching Qwen3.8-Flash-Next at roughly a third of its size. Its open-weight availability on platforms like Hugging Face allows developers and researchers to download, quantize, and run the model locally on standard hardware setups.</p>
-<p>Dec 4 · <a href="https://x.com/alibaba_qwen/status/2128672205282435077">x.com</a> | <a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b">alibabacloud.com</a></p>
 <br clear="all" />
 
 ---
