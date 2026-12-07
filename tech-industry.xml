@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-07T03:41:00+00:00</updated>
+  <updated>2026-12-07T03:42:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Sunrise Robotics Raises $40 Million in Series A Funding</title>
+    <link href="https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/" rel="alternate" />
+    <id>https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/::v241</id>
+    <published>2026-12-07T03:42:00+00:00</published>
+    <updated>2026-12-07T03:42:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Froboticsandautomationnews.com%2Fwp-content%2Fuploads%2F2025%2F06%2FSunrise-Robotic-Cell_Back-768x931.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/">tech.eu</a></small></p><hr/><p>Slovenian industrial robotics startup Sunrise Robotics has secured $40 million in a Series A funding round led by Atomico. The company builds AI-powered robotic work cells designed to automate factory tasks such as part positioning and machine loading by combining robot arms, sensors, and proprietary software.</p><p>The financing will support scaling deployments at existing customer factories, expanding beyond electronics manufacturing, and growing the company's European engineering and commercial teams. The funding arrives as European manufacturers face looming labor shortages, with significant portions of the workforce approaching retirement age amid low Gen Z interest in industrial careers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Froboticsandautomationnews.com%2Fwp-content%2Fuploads%2F2025%2F06%2FSunrise-Robotic-Cell_Back-768x931.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 13:27 UTC | #29488</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI CFO's $3B Ad Run Rate Annualized a Single Day of Cyber Monday Sales</title>
     <link href="https://twitter.com/ns123abc/status/2128911006709457268" rel="alternate" />
