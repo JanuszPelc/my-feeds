@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Australia Faces Supercomputer Funding Shortfall for Gadi and Setonix Replacement</h2>
+<p>Australia's two national supercomputer facilities, Gadi and Setonix, are approaching the end of their operational lifespans by 2028 while facing unprecedented demand from researchers, largely driven by advancements in artificial intelligence.</p><p>Despite requests for A$2.1 billion over ten years from scientific institutions to fund urgent replacements, current funding allocations fall short, threatening national research capabilities and scientific sovereignty as international competitors invest heavily in public computing capacity.</p>
+<p>Dec 7 · <a href="https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Decrypting the Cryptogram Installed at a Zürich Law Firm</h2>
 <a name="story-29492"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.dogatekin.com%2F_app%2Fimmutable%2Fassets%2Fhoschgasse.DBIrZM4p.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A blog post details the process of decrypting a six-panel cryptogram displayed in the office windows of Swiss law firm Walder Wyss in Zürich. Using simulated annealing with quadgram scoring, the author successfully cracked the substitution cipher to reveal a Latin text composed of a colophon and passages from Ovid's Metamorphoses.</p><p>The decoded colophon identifies the installation's creators using Latinized names that reference the law firm's founders, Ernst Walder and Hans B. Wyss, alongside artist and geometry engineer Urs Beat Roth. The remaining panels contain descriptions of the four ages of the world from Ovid's first book, with vertical bars marking verse endings and structural transitions.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29264"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-de09aa07-23f9-4e04-914d-2d84a8f40703-1-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A review published in Science by planetary scientists Bethany Ehlmann and Robin Wordsworth concludes that Mars contains thousands of sites that could hold evidence of ancient life, along with localized niches that may still harbor subterranean habitats today.</p><p>The researchers highlight that Mars's habitability fluctuates significantly over time due to massive shifts in its axial tilt, which periodically increases atmospheric pressure and warms polar regions. They argue that a thorough search for indigenous life must precede any potential future attempts to terraform the planet.</p>
 <p>Dec 3 · <a href="https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/">404media.co</a> | <a href="https://www.science.org/doi/10.1126/science.adp0865?ref=404media.co">science.org</a></p>
-<br clear="all" />
-
-<h2>Four Satoshi-Era Bitcoin Wallets Transfer 200 BTC After Nearly 17 Years</h2>
-<a name="story-29200"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cryptoninjas.net%2Fwp-content%2Fuploads%2Funnamed-22-13.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Four Bitcoin wallets that had been dormant since around 2010 transferred 50 BTC each, totaling 200 BTC valued at approximately $11 million, to modern P2WSH SegWit addresses. The transactions mark the activation of funds that had remained untouched for nearly 17 years since the network's early years.</p><p>On-chain tracking data captured the series of movements from the early mining-era addresses. Such movements of dormant Satoshi-era funds periodically attract market attention due to the age of the coins and the historical context surrounding early Bitcoin distribution.</p>
-<p>Dec 3 · <a href="https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years">coindesk.com</a> | <a href="https://news.ycombinator.com/item?id=50744304">hacker news</a></p>
 <br clear="all" />
 
 ---

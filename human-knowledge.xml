@@ -3,9 +3,17 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-06T22:44:00+00:00</updated>
+  <updated>2026-12-07T03:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Australia Faces Supercomputer Funding Shortfall for Gadi and Setonix Replacement</title>
+    <link href="https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988" rel="alternate" />
+    <id>https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988::v241</id>
+    <published>2026-12-07T03:33:00+00:00</published>
+    <updated>2026-12-07T03:33:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988">theconversation.com</a></small></p><hr/><p>Australia's two national supercomputer facilities, Gadi and Setonix, are approaching the end of their operational lifespans by 2028 while facing unprecedented demand from researchers, largely driven by advancements in artificial intelligence.</p><p>Despite requests for A$2.1 billion over ten years from scientific institutions to fund urgent replacements, current funding allocations fall short, threatening national research capabilities and scientific sovereignty as international competitors invest heavily in public computing capacity.</p><hr/><small>7 Dec 2026, 09:40 UTC | #29489</small>]]></content>
+  </entry>
   <entry>
     <title>Decrypting the Cryptogram Installed at a Zürich Law Firm</title>
     <link href="https://www.dogatekin.com/blog/zurich-cryptogram/" rel="alternate" />
@@ -219,14 +227,5 @@
     <published>2026-12-02T11:02:00+00:00</published>
     <updated>2026-12-02T11:02:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/hundreds-of-black-holes-are-revealing-secrets-of-the-universe-294531">theconversation.com</a> | <a href="https://gwosc.org/GWTC-5.0/">gwosc.org</a></small></p><hr/><p>The LIGO-Virgo-KAGRA collaboration has released the GWTC-5.0 catalogue, expanding the total count of gravitational-wave candidates to 390 events with the addition of 161 new detections from recent observing runs. This growing dataset allows researchers to transition from studying individual black hole mergers to analyzing broad populations of these cosmic objects.</p><p>The expanded catalogue reveals distinct patterns in black hole mass and spin distributions, including concentrations around ten and 35 solar masses, alongside evidence of hierarchical mergers formed from previous collisions. These findings provide data to test astrophysical theories like pair instability mass gaps and conduct more precise tests of Einstein’s theory of general relativity.</p><hr/><small>2 Dec 2026, 16:05 UTC | #29090</small>]]></content>
-  </entry>
-  <entry>
-    <title>European Space Agency Releases Fourth Gaia Data Release for Milky Way Mapping</title>
-    <link href="https://theconversation.com/astronomers-unveil-the-most-precise-3d-map-of-the-milky-way-ever-compiled-297980" rel="alternate" />
-    <id>https://theconversation.com/astronomers-unveil-the-most-precise-3d-map-of-the-milky-way-ever-compiled-297980::v241</id>
-    <published>2026-12-02T09:02:00+00:00</published>
-    <updated>2026-12-02T09:02:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.extremetech.com%2Fimagery%2Fcontent-types%2F01LcmPFo3vhhRjFlKAx8uN7%2Fhero-image.fit_lim.v1678673167.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/astronomers-unveil-the-most-precise-3d-map-of-the-milky-way-ever-compiled-297980">theconversation.com</a> | <a href="https://www.cosmos.esa.int/web/gaia/data-release-4">cosmos.esa.int</a></small></p><hr/><p>The European Space Agency's Gaia mission has released its fourth dataset, offering precise positions, distances, velocities, and chemical compositions for nearly three billion stars in the Milky Way. Compiled from 11 years of continuous observation by the Gaia satellite before operations concluded in early 2025, the release provides the most comprehensive stellar census of the galaxy to date.</p><p>The dataset enables researchers to track stellar movements through spiral arms and gas clouds, identify binary star systems orbiting invisible companions such as black holes, and map the gravitational influence and lumpy distribution of dark matter. These measurements furnish astronomers with the detailed historical data needed to study the formation and evolution of the Milky Way.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.extremetech.com%2Fimagery%2Fcontent-types%2F01LcmPFo3vhhRjFlKAx8uN7%2Fhero-image.fit_lim.v1678673167.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 14:06 UTC | #29087</small>]]></content>
   </entry>
 </feed>

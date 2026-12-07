@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-06T22:38:00+00:00</updated>
+  <updated>2026-12-06T23:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Hora Music Releases Geco VCV Rack Plugin Editor</title>
+    <link href="https://www.kvraudio.com/news/hora-music-releases-geco-70393?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70393" rel="alternate" />
+    <id>https://www.kvraudio.com/news/hora-music-releases-geco-70393?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70393::v241</id>
+    <published>2026-12-06T23:29:00+00:00</published>
+    <updated>2026-12-06T23:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fimage-11.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/hora-music-releases-geco-70393?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70393">kvraudio.com</a> | <a href="https://www.hora-music.com/geco-software.php">hora-music.com</a></small></p><hr/><p>Hora Music has released Geco V1.0, a node-based standalone application for Windows and macOS designed for creating VCV Rack 2 plugins. The software features a drag-and-drop visual panel editor combined with a node graph for wiring controls, math, logic, and digital signal processing blocks.</p><p>Geco enables users to export ready-to-compile C++ code alongside matching SVG panel graphics, supporting features such as batch module export, wavetable assignment, and Vult engine integration. It is available in a free version limited to an 8HP module width, while the full version is priced at €22.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fimage-11.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 09:38 UTC | #29509</small>]]></content>
+  </entry>
   <entry>
     <title>VG Trumpet Releases VG French Horn Virtual Instrument</title>
     <link href="https://www.kvraudio.com/news/vg-trumpet-releases-vg-french-horn-virtual-instrument-70398?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70398" rel="alternate" />

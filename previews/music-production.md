@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Hora Music Releases Geco VCV Rack Plugin Editor</h2>
+<a name="story-29509"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fimage-11.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hora Music has released Geco V1.0, a node-based standalone application for Windows and macOS designed for creating VCV Rack 2 plugins. The software features a drag-and-drop visual panel editor combined with a node graph for wiring controls, math, logic, and digital signal processing blocks.</p><p>Geco enables users to export ready-to-compile C++ code alongside matching SVG panel graphics, supporting features such as batch module export, wavetable assignment, and Vult engine integration. It is available in a free version limited to an 8HP module width, while the full version is priced at €22.</p>
+<p>Dec 6 · <a href="https://www.kvraudio.com/news/hora-music-releases-geco-70393?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70393">kvraudio.com</a> | <a href="https://www.hora-music.com/geco-software.php">hora-music.com</a></p>
+<br clear="all" />
+
 <h2>VG Trumpet Releases VG French Horn Virtual Instrument</h2>
 <a name="story-29477"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffrhornmain-01-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>VG Trumpet has released VG French Horn, a sampled virtual instrument designed for wind controllers, breath controllers, and MIDI keyboards. The instrument operates independently without requiring a third-party sample player like Kontakt, running as both a standalone application and in VST, VST3, and AU plugin formats for Windows and macOS.</p><p>The software incorporates three distinct layers—a bright jazz horn, a warm symphonic horn, and a stereo four-horn section—that can be crossfaded in real time using any MIDI continuous controller. Additional features include keyswitch articulations, a built-in harmonizer, a backing track player, live CC monitoring, and VG EVI Keys for three-valve fingering support on standard keyboards.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29324"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsynthanatomy.com%2Fwp-content%2Fuploads%2F2026%2F08%2FThe-Usual-Suspects-JADE-synth.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Usual Suspects has released Jade, a free plugin emulation of the Roland JD-990 synthesizer for macOS, Windows, and Linux. The software offers an accurate replica of the 1993 rackmount synth, which was widely used in 1990s electronic and pop music.</p><p>To function, Jade requires users to supply their own legally acquired original firmware and wave ROMs from the hardware unit. The emulation is designed to provide a modern, performance-friendly workflow featuring a graphical patch editor, serving as an alternative to taking vintage hardware on tour.</p>
 <p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/the-usual-suspects-jade-2/">bedroomproducersblog.com</a> | <a href="https://theusualsuspects.io/downloads/jade">theusualsuspects.io</a></p>
-<br clear="all" />
-
-<h2>Form &amp; Frequency Releases MY DRUM CORE Lite Free Drum Plugin</h2>
-<a name="story-29325"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzG88R2s6r5A%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Form &amp; Frequency has released MY DRUM CORE Lite, a free virtual instrument player for macOS and Windows that includes the 94 CORE acoustic drum kit. Designed primarily for punk rock styles, the sampled kit features a kick, snare, toms, hi-hat, ride, and crashes playable via MIDI.</p><p>The free tier includes the player and the 94 CORE library, while advanced features like separate DAW outputs, processing controls like Flux, and support for additional corepacks require upgrading to the paid full player. Users can obtain the free version by signing up for the developer's mailing list and creating an account on the Form &amp; Frequency website.</p>
-<p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/my-drum-core-lite/">bedroomproducersblog.com</a> | <a href="https://www.formandfrequency.com/#software">formandfrequency.com</a></p>
 <br clear="all" />
 
 ---

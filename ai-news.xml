@@ -3,9 +3,17 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-06T19:12:00+00:00</updated>
+  <updated>2026-12-06T23:28:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Microsoft CEO Satya Nadella Publishes Essay on the Cost-to-Outcome AI Frontier</title>
+    <link href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/" rel="alternate" />
+    <id>https://snscratchpad.com/posts/two-frontiers-of-intelligence/::v241</id>
+    <published>2026-12-06T23:28:00+00:00</published>
+    <updated>2026-12-06T23:28:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/">snscratchpad.com</a></small></p><hr/><p>Microsoft CEO Satya Nadella has published an essay emphasizing the need to focus on the "cost-to-outcome frontier" of artificial intelligence alongside the traditional frontier of building more capable models. He argues that economic value depends on matching the appropriate level of intelligence, context, and tools to specific tasks rather than defaulting to open-ended, general intelligence for every workflow.</p><p>The essay outlines a practical framework for organizations to optimize AI economics, including defining business-outcome evals, utilizing specialized decision engines alongside frontier models, and building competitive advantages in the systems around models rather than the models themselves. Nadella notes that as intelligence becomes cheaper and more abundant, companies can reinvent legacy workflows and apply automation to problems that were previously cost-prohibitive.</p><hr/><small>7 Dec 2026, 09:37 UTC | #29473</small>]]></content>
+  </entry>
   <entry>
     <title>Fourth Annual BabyLM Challenge Highlights Limitations of AI Language Learning</title>
     <link href="https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507" rel="alternate" />
