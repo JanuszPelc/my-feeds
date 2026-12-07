@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>The New York Times Company to Acquire Letterboxd for $330 Million</h2>
+<a name="story-29538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CbL5%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a11fada-a762-49f3-ba40-bfc90a935dd0_1309x798.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The New York Times Company has entered into an agreement to acquire the social film-recommendation platform Letterboxd for $330 million in cash. The transaction expands the publisher's digital portfolio beyond its core news operations into a community boasting 35 million monthly members.</p><p>The deal is expected to close in the first quarter of 2027, subject to customary closing conditions. Letterboxd is slated to remain a free platform for film fans to log movies, write reviews, and share watchlists.</p>
+<p>Dec 7 · <a href="https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN&smid=url-share">nytimes.com</a> | <a href="https://www.businesswire.com/news/home/20261207043687/en/The-New-York-Times-Company-to-Acquire-Letterboxd">businesswire.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yf2qcs/new_york_times_co_to_buy_letterboxd_for_330/">r/technology</a></p>
+<br clear="all" />
+
 <h2>GTA 6 Launch Triggers North American PS5 and Xbox Shortages</h2>
 <a name="story-29524"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgta6optimization.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fgta-6-ps5-bundle-deals-retail-box-696x392.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The release of Grand Theft Auto VI has triggered widespread shortages of PlayStation 5 and Xbox consoles at major North American retailers. After more than a decade of waiting, consumers rushed to purchase hardware, causing retail inventories to vanish rapidly.</p><p>The supply crunch has driven up prices on the secondary market, with PlayStation 5 Pro units reselling for as high as $1,600. Industry observers note that demand has heavily outstripped available manufacturer supply during the year-end shopping period.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29267"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcwad1.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_media_large%2Fpublic%2F2022-12%2F2022_-_awu_1.jpg.webp%3Fitok%3DIvAXfY4A&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Activision Quality Assurance–Communications Workers of America (AQAU-CWA) has ratified its first collective bargaining agreement with Activision, concluding two years of negotiations. The three-year contract covers 260 QA testers and successfully averts a planned strike following previous authorization votes.</p><p>The newly agreed-upon terms include guaranteed wage increases, formal grievance procedures, limits on mandatory crunch time, guardrails against unilateral AI implementation, and recall rights in the event of layoffs. Union representatives and labor leaders hailed the agreement as a significant milestone for video game industry labor organizing.</p>
 <p>Dec 3 · <a href="https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract">gamedeveloper.com</a> | <a href="https://cwa-union.org/news/releases/activision-quality-assurance-testers-ratify-first-video-game-contract-cwa">cwa-union.org</a></p>
-<br clear="all" />
-
-<h2>Plaud One AI Earbuds Reviewed</h2>
-<a name="story-29220"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engadget.com%2Fimg%2Fgallery%2Fplaud-one-review-ai-earbuds-almost-done-right%2Fintro-1796073368.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Plaud One AI earbuds combine an open-fit earphone design with an eSIM-enabled charging case capable of recording phone calls, online meetings, and in-person discussions. The accompanying platform transcribes audio and delivers comprehensive AI summaries, action items, and searchable transcripts via Plaud's application.</p><p>While active noise cancellation and battery life during recording are somewhat limited, the earbuds offer solid daily audio quality and a comprehensive note-taking feature set. Priced at $229, the device targets professionals whose work revolves around calls and meetings rather than audiophiles seeking top-tier music performance.</p>
-<p>Dec 3 · <a href="https://www.engadget.com/2331559/plaud-one-review/">engadget.com</a></p>
 <br clear="all" />
 
 ---
