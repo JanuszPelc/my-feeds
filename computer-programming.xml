@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-06T16:41:00+00:00</updated>
+  <updated>2026-12-06T19:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Intel Documents Hyper-Threading Erratum Affecting Multiple Core Processor Generations</title>
+    <link href="https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html" rel="alternate" />
+    <id>https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html::v241</id>
+    <published>2026-12-06T19:14:00+00:00</published>
+    <updated>2026-12-06T19:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftech4gamers.com%2Fwp-content%2Fuploads%2F2022%2F10%2FIntroduction-to-Intel-13th-Gen-Raptor-Lake.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html">notebookcheck.net</a> | <a href="https://lobste.rs/s/kghacv/intel_hyper_threading_bug_multiple_core">lobsters</a></small></p><hr/><p>Intel has documented a Hyper-Threading erratum affecting multiple generations of its Core processors, including Alder Lake, Raptor Lake, Meteor Lake, and select Core Ultra 200U chips. The flaw allows one logical thread to delay instruction execution on another logical thread sharing the same physical core due to long-latency instructions and specific microarchitectural conditions.</p><p>Cataloged in Intel's November 2026 specification update under identifiers such as ADL095, RPL081, and MTL085, the issue is currently listed with a "No Fix" status, though potential mitigations may be introduced via motherboard firmware. Because Intel has not detailed how frequently the problem occurs or the scale of its performance delays, the real-world impact for typical users remains unclear.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftech4gamers.com%2Fwp-content%2Fuploads%2F2022%2F10%2FIntroduction-to-Intel-13th-Gen-Raptor-Lake.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 00:31 UTC | #29482</small>]]></content>
+  </entry>
   <entry>
     <title>Kshitij Lauria Explains Counter-Based Random Number Generation for GPUs</title>
     <link href="https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/" rel="alternate" />
