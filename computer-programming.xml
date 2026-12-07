@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-06T19:14:00+00:00</updated>
+  <updated>2026-12-06T21:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Rye Language Explores High-Intent Error Handling Primitives</title>
+    <link href="https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/" rel="alternate" />
+    <id>https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/::v241</id>
+    <published>2026-12-06T21:07:00+00:00</published>
+    <updated>2026-12-06T21:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1000%2Cheight%3D420%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F09ee25tx2bt7apkhzg8g.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/">ryelang.org</a> | <a href="https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling">lobsters</a></small></p><hr/><p>Janko, creator of the Rye programming language, proposes a foundational vocabulary for error handling that mirrors how functional programming uses map, filter, and reduce to signal coding intent. Drawing parallels between low-level control flows and high-level abstractions, the post argues that error management currently lacks explicit intent and often requires reading internal code blocks to understand failure paths.</p><p>To address this, the article introduces three high-intent primitives implemented in Rye: ^check for wrapping and propagating errors up the call stack, ^ensure for evaluating boolean conditions and generating failures, and fix for recovering from failures to continue execution. These returning functions and control constructs aim to make error translation and recovery explicit across composable functional pipelines.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1000%2Cheight%3D420%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F09ee25tx2bt7apkhzg8g.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 02:27 UTC | #29486</small>]]></content>
+  </entry>
   <entry>
     <title>Intel Documents Hyper-Threading Erratum Affecting Multiple Core Processor Generations</title>
     <link href="https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html" rel="alternate" />
