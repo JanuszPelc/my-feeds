@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>RMIT University&#x27;s Sans AI Font Fails Accessibility Standards for Screen Readers</h2>
+<a name="story-29592"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.fastcompany.com%2Fimage%2Fupload%2Ff_webp%2Cq_auto%2Cc_fit%2Cw_1024%2Fwp-cms-2%2F2026%2F07%2Fi-1-91574976-ghost-font.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>RMIT University's newly released anti-AI font, Sans AI, obscures text by replacing characters with random codes that render visually normal to sighted humans but appear completely blank to screen readers. Testing shows that assistive technologies like macOS VoiceOver report documents using the font as empty, violating Web Content Accessibility Guidelines regarding non-text content and images of text.</p><p>While the tool attempts to protect written works from automated web scraping, it inadvertently shuts out blind and low-vision readers who rely on programmatic text extraction. Ironically, the only fallback for affected users is using AI vision tools to paraphrase the page, shifting the accessibility burden onto disabled readers while failing to provide actual text.</p>
+<p>Dec 7 · <a href="https://xogium.me/sans-ai-reads-fine-to-ai">xogium.me</a> | <a href="https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all">lobsters</a></p>
+<br clear="all" />
+
 <h2>Why Management Rejects Code Rewrites in Software Development</h2>
 <a name="story-29582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnetworkinterview.com%2Fwp-content%2Fuploads%2F2021%2F10%2FCode-refactoring-vs-rewriting-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developers frequently express frustration when management rejects proposals for codebase rewrites intended to improve quality and reduce outages. This friction stems from a fundamental disconnect between engineering desires for pristine code and business-level decision-making.</p><p>Management's refusal typically stems from one of two scenarios: either leadership is constrained by short-term metrics or poor vision, or they have rationally calculated that occasional, cheap outages are more cost-effective than a risky and expensive rewrite. Developers prioritizing code quality over business economics should anticipate resistance when requesting costly overhauls.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29457"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6849ac014efe446e56d1407f%2Fd9b01dc8-a698-427a-8828-dab14a5844b4%2Fopenbridge-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenBridge is an open-source design system and guideline built for creating safe, efficient, and scalable user interfaces in maritime and industrial workplaces. Originating from research projects backed by the Norwegian Research Council and the EU, the platform provides standardized components designed to improve operator efficiency and minimize human error.</p><p>The framework encompasses a core design library, code repositories, specialized icon sets, and documentation for real-world design challenges. By establishing consistent human-machine interface standards, OpenBridge aims to reduce training and development costs, ensure regulatory compliance, and support future technologies such as remote operations and augmented reality.</p>
 <p>Dec 6 · <a href="https://www.openbridge.no">openbridge.no</a> | <a href="https://news.ycombinator.com/item?id=50778049">hacker news</a></p>
-<br clear="all" />
-
-<h2>Rodrigodd Publishes Guide on Writing Embedded Rust from Scratch for ARM Microcontrollers</h2>
-<p>This guide details how to build a bare-metal Rust application for an ARM-based microcontroller without relying on third-party libraries. Using a Microchip PIC32CM Curiosity Nano evaluation kit with an ARM Cortex-M0+ core, the tutorial explains how to target the thumbv6m-none-eabi architecture, disable the standard library using no_std, and configure custom linker scripts.</p><p>The author walks through setting up cargo configurations, inspecting ELF headers and program segments with binary utilities like readelf and objdump, and mapping memory sections for runtime data. All associated source code and project files are available in a companion open-source repository.</p>
-<p>Dec 6 · <a href="https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html">rodrigodd.github.io</a> | <a href="https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch">lobsters</a></p>
 <br clear="all" />
 
 ---
