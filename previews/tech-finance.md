@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Blue Origin Raises $10 Billion in First Outside Funding Round at $140 Billion Valuation</h2>
+<p>Blue Origin has raised more than $10 billion in its first-ever external funding round, achieving a valuation of over $140 billion. The round included investments from Amazon, Coatue, Accel, OpenAI, and Nvidia, alongside a reported $2 billion personal investment from founder Jeff Bezos.</p><p>Contributed funds support the rocket company's ongoing push to scale operations and challenge SpaceX's dominant position in the commercial launch market. The participation of prominent technology firms underscores the growing alignment between major artificial intelligence players and heavy aerospace infrastructure.</p>
+<p>Dec 7 · <a href="https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3">ft.com</a> | <a href="https://cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>Global Banks Face $25B Cybersecurity Overhaul Amid Frustration Over AI Vulnerabilities</h2>
 <a name="story-29519"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwitfame.com%2Fwp-content%2Fuploads%2F2025%2F03%2FDALL%C2%B7E-2025-03-06-15.17.45-A-futuristic-digital-illustration-depicting-AI-powered-cybersecurity-in-the-banking-sector.-The-image-features-a-high-tech-bank-vault-secured-by-a-glo.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Global financial institutions are expressing growing frustration over the costs associated with protecting their systems from AI-driven cyber threats, particularly when paying frontier artificial intelligence laboratories to patch vulnerabilities created by new technology. According to estimates by Boston Consulting Group, the banking sector faces a multibillion-dollar cybersecurity overhaul sooner than previously anticipated.</p><p>BCG estimates that global banks could face a $25 billion bill to accelerate their cybersecurity upgrades to address these AI-exposed risks, a significantly higher cost than a more orderly transition would require. Industry leaders have criticized the dynamic of relying on major technology providers to secure systems against threats amplified by advanced artificial intelligence models.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29265"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-08864079%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Artificial intelligence coding startup Cognition AI Inc. has raised more than $3 billion in a new funding round that values the company at $78 billion. The latest investment significantly increases the firm's valuation from $48 billion in September and $26 billion in May, alongside growth in its annualized revenue run rate to over $1.4 billion.</p><p>The rapid surge in valuation reflects surging demand for automated software development tools and AI coding agents. Investors in the financing round include Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures, and Avenir.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round">bloomberg.com</a> | <a href="https://cognition.com/blog/cognition-at-78b">cognition.com</a></p>
-<br clear="all" />
-
-<h2>Baseten Raises $3 Billion Across Two Tranches at Up to $30 Billion Valuation</h2>
-<a name="story-29237"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbeststartup.us%2Fwp-content%2Fuploads%2F2026%2F06%2F2f7875f3-49b4-4e07-bac1-40f250c5b646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Artificial intelligence startup Baseten has raised $3 billion across two tranches, securing valuations of $26 billion and $30 billion. The new capital more than doubles the company's previous $13 billion valuation from June and brings its total funding past $5 billion.</p><p>Backed by Nvidia, Baseten provides infrastructure for enterprises to run AI inference workloads. The rapid valuation growth highlights sustained investor demand for specialized platforms that facilitate scalable model deployment.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
