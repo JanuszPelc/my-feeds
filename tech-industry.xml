@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-07T08:49:00+00:00</updated>
+  <updated>2026-12-07T11:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Greg Brockman Becomes OpenAI's De facto Number Two Ahead of IPO</title>
+    <link href="https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8" rel="alternate" />
+    <id>https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8::v241</id>
+    <published>2026-12-07T11:43:00+00:00</published>
+    <updated>2026-12-07T11:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2024%2F11%2Fgreg-brockman-speaks-onstage-openai-72622916.jpg%3Fresize%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8">ft.com</a></small></p><hr/><p>OpenAI co-founder and president Greg Brockman has emerged as the company's de facto number two and the most plausible successor to chief executive Sam Altman, according to the profile. Once a marginal figure with few direct reports, he now oversees more than half of the roughly $852bn company, with an operational remit spanning compute infrastructure, engineering, product, design, revenue and marketing — divisions previously scattered across the organisation.</p><p>Brockman's expanded role is framed as preparation for a public listing: the pragmatic engineer is tasked with instilling corporate discipline and sharper execution as OpenAI shifts into full management mode. The consolidation follows a series of senior executive departures during the pre-IPO run-up and represents a sharp turnaround after his unplanned sabbatical in late 2024.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnypost.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2024%2F11%2Fgreg-brockman-speaks-onstage-openai-72622916.jpg%3Fresize%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 17:04 UTC | #29504</small>]]></content>
+  </entry>
   <entry>
     <title>Mint Security Emerges From Stealth With $35 Million to Secure Enterprise AI Agents</title>
     <link href="https://www.calcalistech.com/ctechnews/article/rydwox2jml" rel="alternate" />
