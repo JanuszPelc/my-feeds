@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Why Management Rejects Code Rewrites in Software Development</h2>
+<a name="story-29582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnetworkinterview.com%2Fwp-content%2Fuploads%2F2021%2F10%2FCode-refactoring-vs-rewriting-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developers frequently express frustration when management rejects proposals for codebase rewrites intended to improve quality and reduce outages. This friction stems from a fundamental disconnect between engineering desires for pristine code and business-level decision-making.</p><p>Management's refusal typically stems from one of two scenarios: either leadership is constrained by short-term metrics or poor vision, or they have rationally calculated that occasional, cheap outages are more cost-effective than a risky and expensive rewrite. Developers prioritizing code quality over business economics should anticipate resistance when requesting costly overhauls.</p>
+<p>Dec 7 · <a href="https://blog.happyfellow.dev/economics-be-damned/">blog.happyfellow.dev</a> | <a href="https://lobste.rs/s/umppdv/economics_be_damned">lobsters</a></p>
+<br clear="all" />
+
 <h2>Asset Managers Hire Specialists to Optimize Websites for AI Recommendation Tools</h2>
 <a name="story-29514"><img src="https://wsrv.nl/?url=https%3A%2F%2Findianblog.org%2Fwp-content%2Fuploads%2F2026%2F06%2FGenerative-Engine-Optimization.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Asset managers, including major fund groups like BlackRock and Vanguard, are hiring specialists to revamp their websites so that artificial intelligence tools and chatbots are more likely to recommend their investment products. As consumers increasingly turn to emerging AI technologies for financial advice and retirement planning, fund groups are striving to ensure their web traffic and products remain visible to these systems.</p><p>This shift reflects a growing focus on generative engine optimization, moving beyond traditional search engine optimization as AI-driven search platforms change how users discover financial information. Industry experts note that optimizing fund websites for AI search involves structuring data cleanly and ensuring performance metrics and product details are easily parsed by language models, though few asset managers have fully adapted so far.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Rodrigodd Publishes Guide on Writing Embedded Rust from Scratch for ARM Microcontrollers</h2>
 <p>This guide details how to build a bare-metal Rust application for an ARM-based microcontroller without relying on third-party libraries. Using a Microchip PIC32CM Curiosity Nano evaluation kit with an ARM Cortex-M0+ core, the tutorial explains how to target the thumbv6m-none-eabi architecture, disable the standard library using no_std, and configure custom linker scripts.</p><p>The author walks through setting up cargo configurations, inspecting ELF headers and program segments with binary utilities like readelf and objdump, and mapping memory sections for runtime data. All associated source code and project files are available in a companion open-source repository.</p>
 <p>Dec 6 · <a href="https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html">rodrigodd.github.io</a> | <a href="https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch">lobsters</a></p>
-<br clear="all" />
-
-<h2>The RSS Universe Directory of RSS Readers and Tools</h2>
-<a name="story-29448"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2FA7FKf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The RSS Universe is a curated, independently maintained directory cataloging web-hosted, self-hosted, desktop, and mobile RSS readers, feed generators, and monitoring tools. It provides descriptions, feature overviews, pricing structures, and direct links for over 150 applications designed for feed management.</p><p>The directory spans traditional chronological readers, AI-enhanced news aggregators, terminal utilities, and multi-protocol clients that support APIs such as Google Reader, Fever, and FreshRSS. It serves as a central reference for users evaluating feed management solutions across platforms ranging from native mobile apps to self-hosted server deployments.</p>
-<p>Dec 6 · <a href="https://toolbox.rss.here.now/">toolbox.rss.here.now</a> | <a href="https://news.ycombinator.com/item?id=50778105">hacker news</a></p>
 <br clear="all" />
 
 ---

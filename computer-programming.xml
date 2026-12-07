@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-07T13:59:00+00:00</updated>
+  <updated>2026-12-07T14:53:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Why Management Rejects Code Rewrites in Software Development</title>
+    <link href="https://blog.happyfellow.dev/economics-be-damned/" rel="alternate" />
+    <id>https://blog.happyfellow.dev/economics-be-damned/::v241</id>
+    <published>2026-12-07T14:53:00+00:00</published>
+    <updated>2026-12-07T14:53:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnetworkinterview.com%2Fwp-content%2Fuploads%2F2021%2F10%2FCode-refactoring-vs-rewriting-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.happyfellow.dev/economics-be-damned/">blog.happyfellow.dev</a> | <a href="https://lobste.rs/s/umppdv/economics_be_damned">lobsters</a></small></p><hr/><p>Software developers frequently express frustration when management rejects proposals for codebase rewrites intended to improve quality and reduce outages. This friction stems from a fundamental disconnect between engineering desires for pristine code and business-level decision-making.</p><p>Management's refusal typically stems from one of two scenarios: either leadership is constrained by short-term metrics or poor vision, or they have rationally calculated that occasional, cheap outages are more cost-effective than a risky and expensive rewrite. Developers prioritizing code quality over business economics should anticipate resistance when requesting costly overhauls.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnetworkinterview.com%2Fwp-content%2Fuploads%2F2021%2F10%2FCode-refactoring-vs-rewriting-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 20:22 UTC | #29582</small>]]></content>
+  </entry>
   <entry>
     <title>Asset Managers Hire Specialists to Optimize Websites for AI Recommendation Tools</title>
     <link href="https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1" rel="alternate" />
