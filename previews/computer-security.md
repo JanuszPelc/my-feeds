@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Simon Koeck Details Remote Code Execution Vulnerability in Google Formbox</h2>
+<p>Security researcher Simon Koeck has detailed a server-side template injection vulnerability in Google's Formbox service that enabled remote code execution. By exploiting how Formbox handled user input on error pages and through a custom template tag library, the researcher was able to inspect internal application state, extract service account credentials, and interact with Google Cloud Datastore.</p><p>Google awarded a $75,000 bug bounty for the report and subsequently secured the application by treating form answers as plain text to prevent template evaluation. The writeup highlights how template injection flaws can chain with insecure design practices, such as executing stored form definitions via Python's eval function, to escalate minor validation issues into broad system access.</p>
+<p>Dec 7 · <a href="https://simonkoeck.com/writeups/google-formbox-django-template-rce">simonkoeck.com</a> | <a href="https://lobste.rs/s/nfuztb/how_i_found_rce_on_www_google_com">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50794603">hacker news</a></p>
+<br clear="all" />
+
 <h2>LG Energy Solution Restarts Production at 10 of 15 Plants After Cyberattack</h2>
 <a name="story-29505"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.news9live.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flg-cyberattack-768x705.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>South Korean battery maker LG Energy Solution said Monday it had resumed production at 10 of its 15 facilities worldwide after a cyberattack that forced it to shut down operations across its global network. The recovery comes after the company detected an external attack on its corporate computer systems in the early hours of December 6 and pre-emptively blocked its network, halting all domestic and overseas plants, including the Ochang 1 and 2 sites. Separately, LG group IT unit LG CNS reported suspected cyber intrusions at other LG affiliates.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Badkeys Tool Nearly Detected eMudhra Private Key Vulnerability</h2>
 <p>Cryptographic researcher Hanno Böck details how his auditing tool, badkeys, narrowly missed discovering the critical security vulnerability affecting certificate authority eMudhra. The incident involved intermediate certificates generated with insecurely small ECDSA private keys, including one with a private key value of just four.</p><p>Although a user suggested adding checks for small private keys months prior and preliminary testing scripts had created matching keys, the algorithmic detection feature was not fully integrated before another researcher used Google's paranoid_crypto tool to uncover the compromised eMudhra certificates and report them.</p>
 <p>Dec 4 · <a href="https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html">blog.hboeck.de</a> | <a href="https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50758376">hacker news</a></p>
-<br clear="all" />
-
-<h2>DoorDash Reports AI-Assisted Data Breach Impacting International Customers</h2>
-<a name="story-29301"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Fba3ade72c28fb90379f00d4b4bd74e4364d14794ec1b50327a7c2275a7c3e643%2Flightyear_networkapi%2Fresizefill_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobal_news_articles_566%2Fe603a67bb3dabbf55a981d3c4d3cdfe2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>DoorDash discovered that unauthorized actors used artificial intelligence tools to access the physical addresses and contact information of users in the United States, Canada, Australia, and New Zealand. The company identified the breach in November, subsequently shut down unauthorized access, patched affected systems, and notified law enforcement.</p><p>The breach compromised customer names, phone numbers, email addresses, and delivery locations, though payment card data, passwords, and government IDs remained secure. The incident highlights the escalating cybersecurity risks posed by AI-powered attacks on large-scale consumer platforms.</p>
-<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia">bloomberg.com</a> | <a href="https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident">help.doordash.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>GTA 6 Launch Triggers North American PS5 and Xbox Shortages</h2>
+<a name="story-29524"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgta6optimization.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fgta-6-ps5-bundle-deals-retail-box-696x392.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The release of Grand Theft Auto VI has triggered widespread shortages of PlayStation 5 and Xbox consoles at major North American retailers. After more than a decade of waiting, consumers rushed to purchase hardware, causing retail inventories to vanish rapidly.</p><p>The supply crunch has driven up prices on the secondary market, with PlayStation 5 Pro units reselling for as high as $1,600. Industry observers note that demand has heavily outstripped available manufacturer supply during the year-end shopping period.</p>
+<p>Dec 7 · <a href="https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html?unlocked_article_code=1.V1E.HfG1.ZsKWR00_Y3UO&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Jeremy Reimer Details the Creation of the Arcade Dreams Documentary</h2>
 <a name="story-29552"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pinballnews.com%2Fsite%2Fwp-content%2Fuploads%2Fnews%2Farcade-dreams%2F04-arcade-dreams.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Writer Jeremy Reimer chronicles the production of Arcade Dreams, a documentary directed by Zach Weddington that traces more than a century of arcade history from early mechanical amusements to modern video games. The film examines the enduring cultural and economic cycles of the arcade industry through interviews with key figures like pinball manufacturer Gary Stern and game designer Eugene Jarvis.</p><p>Originally conceived by archivist Jason Scott in 2006, the documentary overcame funding hurdles, a Kickstarter campaign, pandemic disruptions, and extensive legal clearances for archival footage before its release in late 2026. Eschewing a traditional narrator, the film relies on first-person accounts from operators, historians, and designers to map the boom, bust, and ongoing resurgence of public gaming spaces.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29220"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engadget.com%2Fimg%2Fgallery%2Fplaud-one-review-ai-earbuds-almost-done-right%2Fintro-1796073368.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Plaud One AI earbuds combine an open-fit earphone design with an eSIM-enabled charging case capable of recording phone calls, online meetings, and in-person discussions. The accompanying platform transcribes audio and delivers comprehensive AI summaries, action items, and searchable transcripts via Plaud's application.</p><p>While active noise cancellation and battery life during recording are somewhat limited, the earbuds offer solid daily audio quality and a comprehensive note-taking feature set. Priced at $229, the device targets professionals whose work revolves around calls and meetings rather than audiophiles seeking top-tier music performance.</p>
 <p>Dec 3 · <a href="https://www.engadget.com/2331559/plaud-one-review/">engadget.com</a></p>
-<br clear="all" />
-
-<h2>Snap Specs AR Glasses Review Highlights Hardware and Battery Flaws</h2>
-<p>Snap Inc.’s $2,195 Specs augmented reality glasses feature a distinctive self-contained design that operates without an external puck or tether, but reviews indicate the hardware is held back by notable performance issues. Critics note that the device suffers from lackluster battery life and display limitations that impede its functionality for everyday use.</p><p>Positioned as a major consumer hardware bet on augmented reality, the standalone glasses include hand and voice controls alongside a 51-degree field of view. Despite these ambitions, the early critical reception highlights that the underlying technology requires substantial refinement before achieving widespread consumer viability.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjMwNjUzNSwiZXhwIjoxNzk2OTExMzM1LCJhcnRpY2xlSWQiOiJUUEgyV0hWVFRDWlMwMCIsImJjb25uZWN0SWQiOiJDOTYyQ0UxOUMyOTc0NDBGQkMyNEQxQkQ2RDQ4MjczNSJ9.M8xfewBF7W_nstrLyFBZ1C-PcnAtsAcsp2wiz5_Tgmw">bloomberg.com</a> | <a href="https://newsroom.snap.com/introducing-specs-augmented-reality-glasses?lang=en-US">newsroom.snap.com</a></p>
 <br clear="all" />
 
 ---

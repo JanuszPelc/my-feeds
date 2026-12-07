@@ -3,9 +3,17 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-07T11:45:00+00:00</updated>
+  <updated>2026-12-07T15:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Simon Koeck Details Remote Code Execution Vulnerability in Google Formbox</title>
+    <link href="https://simonkoeck.com/writeups/google-formbox-django-template-rce" rel="alternate" />
+    <id>https://simonkoeck.com/writeups/google-formbox-django-template-rce::v241</id>
+    <published>2026-12-07T15:55:00+00:00</published>
+    <updated>2026-12-07T15:55:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://simonkoeck.com/writeups/google-formbox-django-template-rce">simonkoeck.com</a> | <a href="https://lobste.rs/s/nfuztb/how_i_found_rce_on_www_google_com">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50794603">hacker news</a></small></p><hr/><p>Security researcher Simon Koeck has detailed a server-side template injection vulnerability in Google's Formbox service that enabled remote code execution. By exploiting how Formbox handled user input on error pages and through a custom template tag library, the researcher was able to inspect internal application state, extract service account credentials, and interact with Google Cloud Datastore.</p><p>Google awarded a $75,000 bug bounty for the report and subsequently secured the application by treating form answers as plain text to prevent template evaluation. The writeup highlights how template injection flaws can chain with insecure design practices, such as executing stored form definitions via Python's eval function, to escalate minor validation issues into broad system access.</p><hr/><small>7 Dec 2026, 21:16 UTC | #29585</small>]]></content>
+  </entry>
   <entry>
     <title>LG Energy Solution Restarts Production at 10 of 15 Plants After Cyberattack</title>
     <link href="https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/" rel="alternate" />
