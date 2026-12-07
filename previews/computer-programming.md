@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Dave Cheney Explains How TinyGo&#x27;s //go:inline Pragma Interacts with -opt Levels</h2>
+<a name="story-29525"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2Fb1979825f05e4be6a4921276b126e49d%2Fslide_4.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A post on Dave Cheney's blog examines how TinyGo's //go:inline pragma and its five optimisation levels (-opt=z, s, 0, 1, 2) affect LLVM's inlining decisions. It clarifies that //go:inline, added in 2020 as a byproduct of replacing the //go:volatile pragma for memory-mapped hardware registers, is only a hint rather than the antonym of the //go:noinline directive, because a mandatory "must inline" form is not possible given language alias semantics, stack unwinding, and the limits of inlining algorithms. A table for TinyGo 0.45 with LLVM 22 shows the hint's measured effect: ignored at -opt=z (where the emitted minsize attribute overrides inlinehint), raising the inlining threshold from 50 to 325 at -opt=s, the inliner not running at all at -opt=0, and only affecting callees costing 225–325 at -opt=1/2.</p>
+<p>Dec 7 · <a href="https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline">dave.cheney.net</a> | <a href="https://lobste.rs/s/8cy20r/avent_tinygo_go_inline">lobsters</a></p>
+<br clear="all" />
+
 <h2>Andrew Helwer Releases Tutorial on Building Minimal TLA⁺ Model Checker</h2>
 <p>Andrew Helwer has published a hands-on tutorial for building a minimal TLA⁺ model checker from scratch. Developed over more than a year with support from the TLA⁺ Foundation, the guide walks readers through lexing, parsing, interpretation, and finite-state model checking for the formal specification language.</p><p>The tutorial is structured in the "create your own X" style using program diffs and explanatory text, serving as a TLA⁺-focused adaptation of Robert Nystrom’s book Crafting Interpreters. Hosted on the TLA⁺ documentation wiki with source code available on GitHub, the project aims to help users write advanced specifications, understand performance, and prototype new language features.</p>
 <p>Dec 6 · <a href="https://ahelwer.ca/post/2026-12-06-tla-tutorial/">ahelwer.ca</a> | <a href="https://lobste.rs/s/l0hqnc/create_your_own_tla_tools">lobsters</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Raphael Lubosch Examines Why Software Engineering Falls Short of True Engineering</h2>
 <p>In a talk at the Better Software Conference 2026, programmer Raphael Lubosch argues that software developers are not true engineers, contrasting the field's informality with traditional engineering disciplines. He defines engineering as the practice of making informed trade-offs under uncertainty and within strict constraints, grounded in the total cost of ownership and physical reality.</p><p>Drawing parallels to forensic engineering investigations of major disasters like the Pike River Mine explosion, Lubosch highlights how established engineering fields rely on known material constraints, historical standards, and transparent documentation. He notes that while human factors and bad incentives affect all industries, software development frequently suffers from a lack of grounded best practices and an avoidance of real-world constraints.</p>
 <p>Dec 5 · <a href="https://www.youtube.com/watch?v=vwCx2FraWYg">youtube.com</a> | <a href="https://lobste.rs/s/q13ncs/why_we_fail_build_software">lobsters</a></p>
-<br clear="all" />
-
-<h2>Colmena 0.6.0 Released</h2>
-<a name="story-29438"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2FjcbXkWp03MRFGPnT59_WVMvTAl8qQZ47NviTZ_VV1Uc.jpg%3Fauto%3Dwebp%26s%3Dc6c491016ab8ae12a3c5a4a39dfc77e2a0c05e79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Colmena 0.6.0 has been released with a focus on bug fixes, code cleanup, and the removal of legacy paths. The update drops support for x86_64-darwin to align with nixpkgs 26.11 and eliminates legacy flake evaluation, requiring flake-based configurations to explicitly expose colmenaHive in their outputs.</p><p>New additions include direct exposure of colmena.lib.makeHive through pkgs.colmena.makeHive, braille patterns for the progress spinner by default, and expanded support for colmena repl and colmena eval on flake hives. Future development plans aim to introduce nix-darwin integration, automatic rollbacks, and staged deployments.</p>
-<p>Dec 5 · <a href="https://discourse.nixos.org/t/colmena-0-6-0-released/81681">discourse.nixos.org</a> | <a href="https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0">lobsters</a></p>
 <br clear="all" />
 
 ---

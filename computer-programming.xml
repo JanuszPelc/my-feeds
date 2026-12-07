@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-06T23:26:00+00:00</updated>
+  <updated>2026-12-07T03:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Dave Cheney Explains How TinyGo's //go:inline Pragma Interacts with -opt Levels</title>
+    <link href="https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline" rel="alternate" />
+    <id>https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline::v241</id>
+    <published>2026-12-07T03:37:00+00:00</published>
+    <updated>2026-12-07T03:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2Fb1979825f05e4be6a4921276b126e49d%2Fslide_4.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline">dave.cheney.net</a> | <a href="https://lobste.rs/s/8cy20r/avent_tinygo_go_inline">lobsters</a></small></p><hr/><p>A post on Dave Cheney's blog examines how TinyGo's //go:inline pragma and its five optimisation levels (-opt=z, s, 0, 1, 2) affect LLVM's inlining decisions. It clarifies that //go:inline, added in 2020 as a byproduct of replacing the //go:volatile pragma for memory-mapped hardware registers, is only a hint rather than the antonym of the //go:noinline directive, because a mandatory "must inline" form is not possible given language alias semantics, stack unwinding, and the limits of inlining algorithms. A table for TinyGo 0.45 with LLVM 22 shows the hint's measured effect: ignored at -opt=z (where the emitted minsize attribute overrides inlinehint), raising the inlining threshold from 50 to 325 at -opt=s, the inliner not running at all at -opt=0, and only affecting callees costing 225–325 at -opt=1/2.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2Fb1979825f05e4be6a4921276b126e49d%2Fslide_4.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 11:27 UTC | #29525</small>]]></content>
+  </entry>
   <entry>
     <title>Andrew Helwer Releases Tutorial on Building Minimal TLA⁺ Model Checker</title>
     <link href="https://ahelwer.ca/post/2026-12-06-tla-tutorial/" rel="alternate" />
