@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>OpenAI Claims Proof Disproving Smooth 4D Poincaré Conjecture</h2>
+<a name="story-29487"><img src="https://wsrv.nl/?url=https%3A%2F%2Fofficechai.com%2Fwp-content%2Fuploads%2F2026%2F12%2FMixCollage-05-Dec-2026-01-32-PM-5994.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI announced that its artificial intelligence model has proven the generalized smooth Poincaré conjecture to be false by demonstrating the existence of infinite distinct exotic four-dimensional spheres. The research, posted across six preprints, constructs an infinite family of four-dimensional spaces that possess spherical shapes but cannot be smoothly mapped onto one another without kinks, verified using Khovanov homology calculations.</p><p>The smooth 4D Poincaré conjecture stood as a century-old open problem in topology concerning whether four-dimensional spaces looking like spheres are smoothly equivalent to standard ones. While mathematicians are still independently verifying the details of the preprints, the achievement follows other recent AI-driven mathematical breakthroughs involving the Riemann Hypothesis and Navier-Stokes equations.</p>
+<p>Dec 7 · <a href="https://www.nature.com/articles/d41586-026-03994-0">nature.com</a> | <a href="https://www.alphaxiv.org/pdf/2612.exotic-four-spheres-khovanov-homology">alphaxiv.org</a></p>
+<br clear="all" />
+
 <h2>Australia Faces Supercomputer Funding Shortfall for Gadi and Setonix Replacement</h2>
 <p>Australia's two national supercomputer facilities, Gadi and Setonix, are approaching the end of their operational lifespans by 2028 while facing unprecedented demand from researchers, largely driven by advancements in artificial intelligence.</p><p>Despite requests for A$2.1 billion over ten years from scientific institutions to fund urgent replacements, current funding allocations fall short, threatening national research capabilities and scientific sovereignty as international competitors invest heavily in public computing capacity.</p>
 <p>Dec 7 · <a href="https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988">theconversation.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29266"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F775247%2Foriginal%2Ffile-20261201-76-3qpees.jpg%3Fixlib%3Drb-4.1.1%26rect%3D0%252C110%252C2121%252C1193%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Popular sensory toys known as squishies are causing severe burn injuries in children due to a viral social media trend encouraging users to microwave them. Because these sealed items feature malleable outer shells and viscous internal fillings like maltose or polyvinyl alcohol, heating them increases internal pressure and causes them to rupture, splashing hot, slow-flowing fluid onto the skin.</p><p>Pediatric burns centres have reported treating numerous children for hand and facial injuries resulting from exploding toys, mirroring similar surges documented internationally. Healthcare professionals recommend supervising children around these items, keeping them away from heat sources such as microwaves, hot cars, and direct sunlight, and immediately discarding any products that show signs of leaking or damage.</p>
 <p>Dec 3 · <a href="https://theconversation.com/squishies-are-causing-burns-in-children-whats-in-these-toys-and-what-can-make-them-dangerous-298005">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Bethany Ehlmann and Robin Wordsworth Publish Science Review on Martian Habitats</h2>
-<a name="story-29264"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-de09aa07-23f9-4e04-914d-2d84a8f40703-1-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A review published in Science by planetary scientists Bethany Ehlmann and Robin Wordsworth concludes that Mars contains thousands of sites that could hold evidence of ancient life, along with localized niches that may still harbor subterranean habitats today.</p><p>The researchers highlight that Mars's habitability fluctuates significantly over time due to massive shifts in its axial tilt, which periodically increases atmospheric pressure and warms polar regions. They argue that a thorough search for indigenous life must precede any potential future attempts to terraform the planet.</p>
-<p>Dec 3 · <a href="https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/">404media.co</a> | <a href="https://www.science.org/doi/10.1126/science.adp0865?ref=404media.co">science.org</a></p>
 <br clear="all" />
 
 ---
