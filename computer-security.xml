@@ -3,9 +3,17 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-07T04:42:00+00:00</updated>
+  <updated>2026-12-07T08:48:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>WHI Holdings Shelves ¥105 Billion Tokyo IPO After Data Leak</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-07/japan-s-biggest-ipo-of-year-shelved-because-of-data-leak" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-07/japan-s-biggest-ipo-of-year-shelved-because-of-data-leak::v241</id>
+    <published>2026-12-07T08:48:00+00:00</published>
+    <updated>2026-12-07T08:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-07/japan-s-biggest-ipo-of-year-shelved-because-of-data-leak">bloomberg.com</a> | <a href="https://www.jpx.co.jp/english/news/1021/20261207-12.html">jpx.co.jp</a></small></p><hr/><p>WHI Holdings Co., the Japanese human resources software provider backed by Bain Capital and Singapore's GIC, canceled the ¥105 billion ($652 million) offering that was set to be Japan's largest IPO of 2026, according to a Monday regulatory filing. The company said it is prioritizing measures to address the information leak, and the Tokyo Stock Exchange subsequently withdrew its initial listing approval for the Prime Market at the company's request.</p><p>The breach followed unauthorized access to a subsidiary's cloud storage, with WHI reporting the download of 2,222 files tied to 10 customers, some containing personal information; the company said its investigation was still under way. A board resolution approved canceling the share sale and postponing listing procedures, with the timing for resuming the process to be assessed later.</p><hr/><small>7 Dec 2026, 16:24 UTC | #29500</small>]]></content>
+  </entry>
   <entry>
     <title>OpenSSH Adds Support for Composite ML-DSA-87 and ECDSA P-384 Signatures</title>
     <link href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" rel="alternate" />
