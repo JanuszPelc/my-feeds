@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>VG Trumpet Releases VG French Horn Virtual Instrument</h2>
+<a name="story-29477"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffrhornmain-01-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>VG Trumpet has released VG French Horn, a sampled virtual instrument designed for wind controllers, breath controllers, and MIDI keyboards. The instrument operates independently without requiring a third-party sample player like Kontakt, running as both a standalone application and in VST, VST3, and AU plugin formats for Windows and macOS.</p><p>The software incorporates three distinct layers—a bright jazz horn, a warm symphonic horn, and a stereo four-horn section—that can be crossfaded in real time using any MIDI continuous controller. Additional features include keyswitch articulations, a built-in harmonizer, a backing track player, live CC monitoring, and VG EVI Keys for three-valve fingering support on standard keyboards.</p>
+<p>Dec 6 · <a href="https://www.kvraudio.com/news/vg-trumpet-releases-vg-french-horn-virtual-instrument-70398?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70398">kvraudio.com</a> | <a href="https://vgtrumpet.com/vg-french-horn-virtual-instrument/?from=kvr">vgtrumpet.com</a></p>
+<br clear="all" />
+
 <h2>Adrestia Audio Releases Lyssa Saturator Tube Saturation Plugin</h2>
 <a name="story-29478"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flyssa-saturator.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Adrestia Audio has released Lyssa Saturator, a new tube saturation plugin designed to compute complete tube circuits sample by sample. Named after the Greek spirit of frenzy, the plugin responds dynamically to level changes and parameter controls similarly to physical hardware circuits.</p><p>The plugin features three operating modes—Triode, Pentode, and Lyssa—alongside three tube sets and standard controls for bias, drive, mix, and output. It also includes utility functions such as auto gain, a mastering mode for channel matching, an eco mode for lower CPU usage, and a VU meter. Priced at $50 USD with a 14-day free trial, Lyssa Saturator is available in AU and VST3 formats for macOS, with a VST3 beta version for Windows.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29325"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzG88R2s6r5A%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Form &amp; Frequency has released MY DRUM CORE Lite, a free virtual instrument player for macOS and Windows that includes the 94 CORE acoustic drum kit. Designed primarily for punk rock styles, the sampled kit features a kick, snare, toms, hi-hat, ride, and crashes playable via MIDI.</p><p>The free tier includes the player and the 94 CORE library, while advanced features like separate DAW outputs, processing controls like Flux, and support for additional corepacks require upgrading to the paid full player. Users can obtain the free version by signing up for the developer's mailing list and creating an account on the Form &amp; Frequency website.</p>
 <p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/my-drum-core-lite/">bedroomproducersblog.com</a> | <a href="https://www.formandfrequency.com/#software">formandfrequency.com</a></p>
-<br clear="all" />
-
-<h2>KVR Readers&#x27; Choice Awards 2026 Winners Announced</h2>
-<a name="story-29322"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkvr-rca-2026-16-9-text.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>KVR has released the winners of the 2026 Readers' Choice Awards, featuring results across 29 categories of audio and MIDI hardware and software. The community-voted awards recognize products used by the KVR user base, with Arturia securing its second consecutive title as Favorite Developer while u-he's Zebra 3 was named Most Innovative and Bitwig Studio won Favorite DAW.</p><p>Other notable winners include Steinberg's Dorico for notation, Acon Digital's Acoustica for audio editing, and Tokyo Dawn Labs' TDR Limiter 6 GE for mastering. The awards recognize a blend of new technologies and established industry standards, with several multi-year champions being moved to the Hall of Fame to make room for new winners.</p>
-<p>Dec 4 · <a href="https://www.kvraudio.com/news/-70341?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70341">kvraudio.com</a></p>
 <br clear="all" />
 
 ---

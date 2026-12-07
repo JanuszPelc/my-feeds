@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-06T16:43:00+00:00</updated>
+  <updated>2026-12-06T22:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>VG Trumpet Releases VG French Horn Virtual Instrument</title>
+    <link href="https://www.kvraudio.com/news/vg-trumpet-releases-vg-french-horn-virtual-instrument-70398?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70398" rel="alternate" />
+    <id>https://www.kvraudio.com/news/vg-trumpet-releases-vg-french-horn-virtual-instrument-70398?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70398::v241</id>
+    <published>2026-12-06T22:38:00+00:00</published>
+    <updated>2026-12-06T22:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffrhornmain-01-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/vg-trumpet-releases-vg-french-horn-virtual-instrument-70398?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70398">kvraudio.com</a> | <a href="https://vgtrumpet.com/vg-french-horn-virtual-instrument/?from=kvr">vgtrumpet.com</a></small></p><hr/><p>VG Trumpet has released VG French Horn, a sampled virtual instrument designed for wind controllers, breath controllers, and MIDI keyboards. The instrument operates independently without requiring a third-party sample player like Kontakt, running as both a standalone application and in VST, VST3, and AU plugin formats for Windows and macOS.</p><p>The software incorporates three distinct layers—a bright jazz horn, a warm symphonic horn, and a stereo four-horn section—that can be crossfaded in real time using any MIDI continuous controller. Additional features include keyswitch articulations, a built-in harmonizer, a backing track player, live CC monitoring, and VG EVI Keys for three-valve fingering support on standard keyboards.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffrhornmain-01-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 03:45 UTC | #29477</small>]]></content>
+  </entry>
   <entry>
     <title>Adrestia Audio Releases Lyssa Saturator Tube Saturation Plugin</title>
     <link href="https://www.kvraudio.com/news/adrestia-audio-releases-lyssa-saturator---tube-saturation-plugin-70390?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70390" rel="alternate" />
