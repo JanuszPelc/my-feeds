@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Decrypting the Cryptogram Installed at a Zürich Law Firm</h2>
+<a name="story-29492"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.dogatekin.com%2F_app%2Fimmutable%2Fassets%2Fhoschgasse.DBIrZM4p.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A blog post details the process of decrypting a six-panel cryptogram displayed in the office windows of Swiss law firm Walder Wyss in Zürich. Using simulated annealing with quadgram scoring, the author successfully cracked the substitution cipher to reveal a Latin text composed of a colophon and passages from Ovid's Metamorphoses.</p><p>The decoded colophon identifies the installation's creators using Latinized names that reference the law firm's founders, Ernst Walder and Hans B. Wyss, alongside artist and geometry engineer Urs Beat Roth. The remaining panels contain descriptions of the four ages of the world from Ovid's first book, with vertical bars marking verse endings and structural transitions.</p>
+<p>Dec 6 · <a href="https://www.dogatekin.com/blog/zurich-cryptogram/">dogatekin.com</a> | <a href="https://news.ycombinator.com/item?id=50785014">hacker news</a></p>
+<br clear="all" />
+
 <h2>Pangram CEO Max Spero Discusses AI Detector Limitations</h2>
 <a name="story-29456"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pangram.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fcheckforai-public.s3.amazonaws.com%2Fweb%2Fblog%2F6%2Foverall.png%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Pangram CEO Max Spero acknowledged that the startup's AI writing detection tool is not infallible, noting that while it reliably scores fully human-written text, it struggles with mixed text that combines human and AI editing. Spero's comments followed criticism from programmer Eric S. Raymond, who labeled the tool unreliable after it flagged portions of his blog post as AI-generated.</p><p>The exchange underscores intensifying scrutiny surrounding AI detectors as platforms like Substack integrate them and publishers increasingly rely on them for literary submissions. Recent high-profile false positives, alongside criticisms that detectors penalize traditional non-Western writing styles, have fueled broader debates over the accuracy and gatekeeping risks of automated writing verification.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29200"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cryptoninjas.net%2Fwp-content%2Fuploads%2Funnamed-22-13.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Four Bitcoin wallets that had been dormant since around 2010 transferred 50 BTC each, totaling 200 BTC valued at approximately $11 million, to modern P2WSH SegWit addresses. The transactions mark the activation of funds that had remained untouched for nearly 17 years since the network's early years.</p><p>On-chain tracking data captured the series of movements from the early mining-era addresses. Such movements of dormant Satoshi-era funds periodically attract market attention due to the age of the coins and the historical context surrounding early Bitcoin distribution.</p>
 <p>Dec 3 · <a href="https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years">coindesk.com</a> | <a href="https://news.ycombinator.com/item?id=50744304">hacker news</a></p>
-<br clear="all" />
-
-<h2>Karin Verspoor Discusses AI&#x27;s Impact on Scientific and Mathematical Discovery</h2>
-<a name="story-29245"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D10AQHtu_yAoe8Fow%2Fimage-shrink_800%2FB4DZwfo2jtHEAg-%2F0%2F1770057329218%3Fe%3D2147483647%26v%3Dbeta%26t%3DArpwKKIPpOBIpN5B9b1w6hRqHlBRPpzfY9KzHSBQ8cg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI models are generating autonomous scientific breakthroughs, including the identification of novel enzyme systems and mathematical proofs. These tools assist researchers in synthesizing academic literature and navigating complex discovery paths, creating a new pressure for scientists to adopt AI to maintain competitiveness in publishing.</p><p>The rapid pace of AI-driven discovery has sparked concerns regarding data privacy, specifically whether private research shared with commercial AI tools is used for model training. Experts emphasize the need for enterprise-level privacy agreements to protect intellectual property while maintaining the human-centric "interrogation" of science that defines the research process.</p>
-<p>Dec 3 · <a href="https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030">theconversation.com</a></p>
 <br clear="all" />
 
 ---
