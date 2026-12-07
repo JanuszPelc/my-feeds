@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Andrew Helwer Releases Tutorial on Building Minimal TLA⁺ Model Checker</h2>
+<p>Andrew Helwer has published a hands-on tutorial for building a minimal TLA⁺ model checker from scratch. Developed over more than a year with support from the TLA⁺ Foundation, the guide walks readers through lexing, parsing, interpretation, and finite-state model checking for the formal specification language.</p><p>The tutorial is structured in the "create your own X" style using program diffs and explanatory text, serving as a TLA⁺-focused adaptation of Robert Nystrom’s book Crafting Interpreters. Hosted on the TLA⁺ documentation wiki with source code available on GitHub, the project aims to help users write advanced specifications, understand performance, and prototype new language features.</p>
+<p>Dec 6 · <a href="https://ahelwer.ca/post/2026-12-06-tla-tutorial/">ahelwer.ca</a> | <a href="https://lobste.rs/s/l0hqnc/create_your_own_tla_tools">lobsters</a></p>
+<br clear="all" />
+
 <h2>D. Richard Hipp on SQLite, AI-Generated Bug Reports, and the Future of Software Maintenance</h2>
 <a name="story-29494"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.robots.ox.ac.uk%2F~adutta%2Fsr%2Fexercise%2Fsqlite%2F2.2.1%2Fimg%2Fsqlite-2.2.1-release-critique-email.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>D. Richard Hipp, creator of SQLite, reports an unprecedented surge in machine-generated bug reports and automated analysis targeting the database engine, marking version 3.54.1 as the last entirely human-written release. He compares the shift brought by large language models to the introduction of the steam drill, fundamentally changing the nature of software maintenance for a codebase designed to last for decades.</p><p>Originally conceived in 2000 for naval damage-control software, SQLite has grown into the world's most deployed database engine, running on billions of devices and within critical aerospace systems such as the Airbus A350. To maintain strict reliability standards across a lifespan pledged through 2050, the project relies on rigorous test suites rather than open contributions, creating a durable foundation that now faces continuous automated probing by AI agents and fuzzers.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29438"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2FjcbXkWp03MRFGPnT59_WVMvTAl8qQZ47NviTZ_VV1Uc.jpg%3Fauto%3Dwebp%26s%3Dc6c491016ab8ae12a3c5a4a39dfc77e2a0c05e79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Colmena 0.6.0 has been released with a focus on bug fixes, code cleanup, and the removal of legacy paths. The update drops support for x86_64-darwin to align with nixpkgs 26.11 and eliminates legacy flake evaluation, requiring flake-based configurations to explicitly expose colmenaHive in their outputs.</p><p>New additions include direct exposure of colmena.lib.makeHive through pkgs.colmena.makeHive, braille patterns for the progress spinner by default, and expanded support for colmena repl and colmena eval on flake hives. Future development plans aim to introduce nix-darwin integration, automatic rollbacks, and staged deployments.</p>
 <p>Dec 5 · <a href="https://discourse.nixos.org/t/colmena-0-6-0-released/81681">discourse.nixos.org</a> | <a href="https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0">lobsters</a></p>
-<br clear="all" />
-
-<h2>Raymond Chen on HTML DOM addEventListener Duplicate Discarding Behavior</h2>
-<a name="story-29434"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.digitalocean.com%2Farticles%2F67407%2Fclick_event_listener.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The HTML DOM addEventListener method automatically discards duplicate event listeners that share the same type, callback, and capture mode, in accordance with the WHATWG DOM standard. When a matching listener already exists on the target, any subsequent registration attempt is ignored.</p><p>Developers who need to trigger the same underlying logic multiple times can bypass this behavior by creating distinct function objects that invoke the target function. Workarounds include wrapping the callback in separate helper functions, arrow functions, or using the bind() method to generate unique function references.</p>
-<p>Dec 5 · <a href="https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/">devblogs.microsoft.com</a> | <a href="https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates">lobsters</a></p>
 <br clear="all" />
 
 ---
