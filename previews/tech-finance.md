@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Jane Street Invests Additional $3 Billion in CoreWeave</h2>
+<a name="story-29540"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-21-150116.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Jane Street Group has invested an additional $3 billion in AI cloud-services provider CoreWeave Inc. through an equity financing arrangement combining common stock and warrants.</p><p>According to CoreWeave, the transaction will fund its operational backlog through the end of next year. The fresh capital follows an earlier $1 billion equity deal struck between the two companies in April.</p>
+<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Higgsfield Nears $15 Billion Valuation in Funding Extension</h2>
 <a name="story-29535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsg-imgs.dealroom.co%2Ffdf9cea0f12aa58dd4ae38febd9c8329.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Artificial intelligence video startup Higgsfield Inc. is preparing to close a new funding round that values the company at approximately $15 billion. The transaction nearly triples the startup's valuation in four months following high demand for AI-generated video tools.</p><p>The financing is structured as an extension of Higgsfield's $400 million Series B round announced in August, bringing its total Series B raise to more than $1.5 billion. The privately held company has declined to comment on the ongoing fundraising efforts.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29356"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fglobes%2Fimage%2Fupload%2Ft_800X392%2Fv1744201667%2FDigital%2F16204%2Fphotos%2FZenity_-_800x392_odjjqx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software firm F5 has agreed to acquire Israeli cybersecurity company Zenity to expand its capabilities in securing enterprise AI agents. Under the transaction, F5 will incorporate Zenity’s platform, which provides continuous contextual security and intent controls for autonomous AI applications.</p><p>Founded in 2021 by Ben Kliger and Michael Bargury, Zenity experienced rapid growth driven by enterprise adoption of generative AI, securing backing from investors including Vertex Ventures and Intel Capital. The acquisition is slated to close during F5's second fiscal quarter of 2027.</p>
 <p>Dec 4 · <a href="https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344">en.globes.co.il</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm">sec.gov</a></p>
-<br clear="all" />
-
-<h2>Nvidia Likely to Delay Quarterly SEC Filing Amid CEO Testimony</h2>
-<a name="story-29354"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia is expected to delay its quarterly earnings filing with the Securities and Exchange Commission, missing its December 4 deadline as advisers work to finalize the report. The delay follows heightened investor concern over potential risk disclosures and an ongoing SEC inquiry into the chipmaker's accounting practices, coinciding with CEO Jensen Huang's testimony on Capitol Hill.</p><p>While CFO Colette Kress previously told analysts the company needed extra time to address emerging risk factors, the lack of a finalized report has fueled market anxiety regarding possible restatements or purchase commitments. Shares of Nvidia dropped following reports of the delay, subsequently impacting shares across the broader semiconductor sector and the Nasdaq index.</p>
-<p>Dec 4 · <a href="https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony">semafor.com</a></p>
 <br clear="all" />
 
 ---

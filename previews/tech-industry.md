@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Alphabet&#x27;s Wing and DoorDash Expand Drone Delivery Partnership to Additional U.S. Cities for 2027</h2>
+<a name="story-29543"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FD0M4U0OsLjcFN7grdKXlGuUiNa4.jpg%3Fwidth%3D5317%26height%3D3545&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Alphabet's drone delivery unit Wing is expanding its partnership with DoorDash to launch operations in seven new U.S. metropolitan areas, including Houston, Detroit, Kansas City, and Philadelphia, in 2027. The expansion follows significant growth in weekly drone deliveries between the companies over recent months as they compete in the rapid delivery market for food and grocery items.</p><p>The planned rollout highlights the accelerating commercialization of drone delivery services across major urban and suburban markets. While specific launch dates and participating merchants for the newly designated 2027 metros have not yet been finalized, the initiative builds on prior collaborative deployments in regions such as Atlanta and Charlotte.</p>
+<p>Dec 7 · <a href="https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=wgTeNe&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://about.doordash.com/en-us/news/doordash-and-wing-expand-in-2027">about.doordash.com</a></p>
+<br clear="all" />
+
 <h2>WPP Media Raises 2026 Global Ad Growth Forecast to 11%</h2>
 <a name="story-29532"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages-r2.thebrag.com%2Fmw%2Fuploads%2F2025%2F06%2F4_WPP-Media-TYNY-2025-Market-Forecast.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>WPP Media has raised its global advertising revenue growth forecast for 2026 to 11%, up from an earlier projection of 8.9% made in June. The upward revision is driven heavily by expansion in social media and generative AI search advertising.</p><p>Generative search advertising is projected to emerge as the fastest-growing category, with ad spending expected to expand from $9.8 billion in 2026 to $22.9 billion in 2027. The updated outlook indicates accelerated adoption of artificial intelligence tools across digital marketing campaigns.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29483"><img src="https://wsrv.nl/?url=https%3A%2F%2Fserverflow.ru%2Fupload%2Fiblock%2Fe6b%2Fxt6k18yj44a2mhqpwnlhxkgvsp2k88nf%2Fmoore-thread-mtt-s5000.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese chipmaker Moore Threads Technology Co. has completed the delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, marking its largest batch delivery for such a project.</p><p>According to a regulatory filing, the cluster is built using the company's MTTS5000 GPUs and has been fully installed and powered on following feedback from an unnamed customer.</p>
 <p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Vibe-Coding Startup Anything Shuts Down AI App Builder</h2>
-<a name="story-29471"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Flaunchdarkly%2FZ-w23ndAxsiBwMhW_mobile-img--GuardedReleaseUI.png%3Fauto%3Dformat%2Ccompress%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Vibe-coding startup Anything is shutting down its AI-powered app builder and winding down its operations just over a year after raising funding at a $100 million valuation. The company has notified users that its app editor will be disabled, hosting services will end, and unmigrated projects will be permanently deleted.</p><p>Founded by Dhruv Amin and Marcus Lowe, Anything launched its platform last year and quickly scaled, later expanding into AI agent deployment with a product called Skydive. The closure follows a turbulent period that included being removed from Apple's App Store twice and comes amid a broader wave of contraction and pivots among AI app-building startups.</p>
-<p>Dec 6 · <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">techcrunch.com</a> | <a href="https://www.anything.com/docs/closure">anything.com</a> | <a href="https://news.ycombinator.com/item?id=50791485">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-07T17:21:00+00:00</updated>
+  <updated>2026-12-07T17:28:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Jane Street Invests Additional $3 Billion in CoreWeave</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave::v241</id>
+    <published>2026-12-07T17:28:00+00:00</published>
+    <updated>2026-12-07T17:28:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-21-150116.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave">bloomberg.com</a></small></p><hr/><p>Jane Street Group has invested an additional $3 billion in AI cloud-services provider CoreWeave Inc. through an equity financing arrangement combining common stock and warrants.</p><p>According to CoreWeave, the transaction will fund its operational backlog through the end of next year. The fresh capital follows an earlier $1 billion equity deal struck between the two companies in April.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-21-150116.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 23:48 UTC | #29540</small>]]></content>
+  </entry>
   <entry>
     <title>Higgsfield Nears $15 Billion Valuation in Funding Extension</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation" rel="alternate" />
