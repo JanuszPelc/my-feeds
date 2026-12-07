@@ -324,22 +324,4 @@
     <updated>2026-12-02T05:03:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">techcrunch.com</a> | <a href="https://www.aboutamazon.com/amazon-ergo">aboutamazon.com</a> | <a href="https://news.ycombinator.com/item?id=50718402">hacker news</a></small></p><hr/><p>Amazon has announced Ergo, its first internally developed open-weight AI model designed for long-horizon agentic tasks such as coding. The 1.1 trillion-parameter model can be hosted on enterprise infrastructure or accessed via Amazon Bedrock, where it is optimized to run on the company's homegrown Trainium3 chips.</p><p>The release aims to address enterprise security concerns regarding data privacy and context exhaust, allowing companies to protect sensitive prompts from proprietary model providers. By tightly coupling the model architecture with its custom hardware, AWS seeks to deliver high-speed token generation while reducing operational costs for customers.</p><hr/><small>1 Dec 2026, 22:51 UTC | #29018 | h,tr</small>]]></content>
   </entry>
-  <entry>
-    <title>Advent of Code 2026 Programming Event Underway</title>
-    <link href="https://adventofcode.com/2026" rel="alternate" />
-    <id>https://adventofcode.com/2026::v241</id>
-    <published>2026-12-02T02:58:00+00:00</published>
-    <updated>2026-12-02T02:58:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffiles.realpython.com%2Fmedia%2FAdvent-of-Code_Watermarked.2d5957556c51.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://adventofcode.com/2026">adventofcode.com</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></small></p><hr/><p>Advent of Code 2026 has launched its annual series of programming puzzles designed for participants of all skill levels. The event offers daily challenges throughout December that can be solved using any programming language.</p><p>The platform relies on corporate partnerships to sustain operations, listing sponsors such as Boot.dev and JPMorgan Chase. Participants can access the daily puzzle calendar directly through the event's official website.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.realpython.com%2Fmedia%2FAdvent-of-Code_Watermarked.2d5957556c51.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Dec 2026, 22:40 UTC | #29053 | h,tr</small>]]></content>
-  </entry>
-  <entry>
-    <title>Advent of Code 2026 Programming Puzzle Event Scheduled</title>
-    <link href="https://adventofcode.com/2026/" rel="alternate" />
-    <id>https://adventofcode.com/2026/::v241</id>
-    <published>2026-12-02T02:58:00+00:00</published>
-    <updated>2026-12-02T02:58:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://adventofcode.com/2026/">adventofcode.com</a> | <a href="https://lobste.rs/s/ckfcg1/advent_code_2026">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50714945">hacker news</a></small></p><hr/><p>Advent of Code 2026 is an upcoming annual programming event consisting of a series of small algorithmic puzzles designed for a variety of skill levels. Participants can tackle daily challenges starting on December 1st.</p><p>The event is supported by corporate sponsors, including global proprietary trading firm Alber Blanc, and provides a platform for developers worldwide to test and improve their coding skills through practical problem-solving.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Frepository-images.githubusercontent.com%2F112706767%2F160be980-3b1a-11eb-9dbe-439a40adfa99&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Nov 2026, 17:55 UTC | #28920 | h,tr</small>]]></content>
-  </entry>
 </feed>
