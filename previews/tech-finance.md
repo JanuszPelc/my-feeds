@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>QIZ Security Raises $19 Million Series A to Expand Cryptographic Posture Management</h2>
+<a name="story-29537"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyber.pondgroup.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fsecurity-posture-management.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>QIZ Security has raised $19 million in a Series A funding round led by Team8, bringing its total funding to $36 million. The cybersecurity startup provides a cryptographic posture management platform that helps enterprises audit their encryption systems, assess vulnerabilities, and plan migrations to post-quantum standards.</p><p>The funding comes amid rising anxiety over potential cyber threats from AI and vulnerabilities in legacy encryption infrastructure. Co-founded by Itan Barmes, QIZ intends to use the new capital to expand its operations and scale its team as demand grows following recent warnings and transition guidelines issued by government agencies and tech companies.</p>
+<p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/">techcrunch.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-7-qiz-security-raises-series-a-led-by-team8-bringing-total-funding-to-36m-to-deliver-crypto-agility-for-the-ai-and-quantum-era">financialcontent.com</a></p>
+<br clear="all" />
+
 <h2>SmartNews Raises $70 Million in Tokyo IPO With Valuation Cut</h2>
 <a name="story-29508"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jpx.co.jp%2Fenglish%2Fequities%2Flisting-on-tse%2Fnew%2Fbasic%2Ftvdivq0000001xv1-img%2Fen_new_basic_index_01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>News aggregation app developer SmartNews Inc. and its backers raised ¥11.3 billion ($70.3 million) in an initial public offering in Tokyo. The company's founder and investors sold shares at ¥1,400 each, resulting in a market capitalization of ¥43.4 billion.</p><p>This offering represents an 80% valuation cut compared to the company's previous major funding round in 2021. The listing highlights changing valuations and market dynamics for tech startups seeking public exits on the Tokyo Stock Exchange.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29223"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpinpointsearchgroup.com%2Fwp-content%2Fuploads%2F2021%2F04%2FQ1-2021_Cyber-Security-Funding-Chart-1024x668.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Method Security has raised $140 million in a Series B funding round led by Thrive Capital and Elad Gil, bringing the cybersecurity startup's valuation to $1.4 billion. Founded by former Palantir employees, the company deploys artificial intelligence and forward-deployed engineers to secure critical institutions and infrastructure.</p><p>The latest financing follows previous funding rounds and underscores growing investor interest in AI-driven tools designed to protect essential services. Method Security focuses on building autonomous systems tailored for government agencies and enterprise-level cyber resilience.</p>
 <p>Dec 3 · <a href="https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?st=nJJqfF&reflink=desktopwebshare_permalink">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Hiverge Raises $40 Million for AI Algorithm Discovery Engine</h2>
-<a name="story-29219"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datocms-assets.com%2F182050%2F1770303349-68d180f011e5fec3e17b1448_hiverge-20d.webp%3Fauto%3Dformat%2Ccompress%26crop%3Dfocalpoint%26fit%3Dcrop%26w%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI startup Hiverge has raised $40 million in a funding round led by Plural, with participation from Nvidia. Founded by former Google DeepMind researchers in the UK, the company develops an automated discovery engine designed to help businesses create and optimize complex algorithms.</p><p>The platform uses a sandboxed "society of agents" to parallelize the search, testing, and evolution of algorithms for specific corporate use cases. This latest capital injection builds upon earlier seed funding to accelerate the commercial deployment of its automated algorithm-design technology.</p>
-<p>Dec 3 · <a href="https://www.forbes.com/sites/timkeary/2026/12/03/ex-deepmind-researchers-raise-40-million-for-an-ai-discovery-engine/">forbes.com</a></p>
 <br clear="all" />
 
 ---

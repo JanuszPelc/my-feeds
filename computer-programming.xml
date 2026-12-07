@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-07T03:44:00+00:00</updated>
+  <updated>2026-12-07T12:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Solving Advent of Code Day 1 with Millions of Haskell Threads and Asynchronous Exceptions</title>
+    <link href="https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html" rel="alternate" />
+    <id>https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html::v241</id>
+    <published>2026-12-07T12:11:00+00:00</published>
+    <updated>2026-12-07T12:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1200%2F1%2AyYUdEBF8qRQVtjCSQCiW4Q.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html">alt-romes.github.io</a> | <a href="https://lobste.rs/s/rrb90x/using_4016017_threads_asynchronous">lobsters</a></small></p><hr/><p>A developer created a deliberately convoluted Haskell solution for the first day of Advent of Code by spawning a dedicated thread for every line of input. The program relies on threads throwing asynchronous exceptions to one another and uses a sleep-sort-style timing mechanism to identify the most frequent values without traditional sorting or data structures.</p><p>Executing this approach requires managing over four million total threads across workers and throw operations, presenting notable concurrency challenges. The implementation navigates these hurdles using thread-id leadership elections, uninterruptible masking, and careful deadlock avoidance strategies when utilizing `throwTo`.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1200%2F1%2AyYUdEBF8qRQVtjCSQCiW4Q.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 18:11 UTC | #29573</small>]]></content>
+  </entry>
   <entry>
     <title>Bhatt and Kollár Share Anonymous 4.5-Million-Line Lean Proof of Resolution of Singularities</title>
     <link href="https://www.math.ias.edu/~bhatt/resolutions/index.html" rel="alternate" />
