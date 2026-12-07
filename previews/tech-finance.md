@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Higgsfield Nears $15 Billion Valuation in Funding Extension</h2>
+<a name="story-29535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsg-imgs.dealroom.co%2Ffdf9cea0f12aa58dd4ae38febd9c8329.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Artificial intelligence video startup Higgsfield Inc. is preparing to close a new funding round that values the company at approximately $15 billion. The transaction nearly triples the startup's valuation in four months following high demand for AI-generated video tools.</p><p>The financing is structured as an extension of Higgsfield's $400 million Series B round announced in August, bringing its total Series B raise to more than $1.5 billion. The privately held company has declined to comment on the ongoing fundraising efforts.</p>
+<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>AI Data Startup Datology Raises $100 Million at a $1 Billion Valuation</h2>
 <a name="story-29529"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datologyai.com%2F_next%2Fimage%3Furl%3D%2Fapi%2Fmedia%2Ffile%2Ftable2.webp%3F2025-10-03T12%3A34%3A14.845Z%26w%3D3840%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>DatologyAI, a startup that curates data for training AI models, has raised $100 million in a Series B round at a $1 billion valuation. The company's approach centers on curating and generating training data inside customers' own private clouds, a design it positions as reducing the compute needed to build models and keeping enterprise data within customer-controlled environments.</p><p>The round was co-led by Bain Capital Ventures and New Enterprise Associates, per search summaries of related coverage, with Battery Ventures also participating according to one outlet. Secondary write-ups report the company's annual recurring revenue has passed $30 million after roughly tenfold growth in 2026, and that it follows a $46 million Series A announced earlier on the company's blog. Coverage of the round varies in how it frames Datology's claim of large efficiency gains, with at least one outlet fact-checking the company's stated 100x figure.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29354"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-sw.spidersweb.pl%2F2026%2F11%2Fnvidia-spadek-dostaw-kart-rtx-50.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia is expected to delay its quarterly earnings filing with the Securities and Exchange Commission, missing its December 4 deadline as advisers work to finalize the report. The delay follows heightened investor concern over potential risk disclosures and an ongoing SEC inquiry into the chipmaker's accounting practices, coinciding with CEO Jensen Huang's testimony on Capitol Hill.</p><p>While CFO Colette Kress previously told analysts the company needed extra time to address emerging risk factors, the lack of a finalized report has fueled market anxiety regarding possible restatements or purchase commitments. Shares of Nvidia dropped following reports of the delay, subsequently impacting shares across the broader semiconductor sector and the Nasdaq index.</p>
 <p>Dec 4 · <a href="https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony">semafor.com</a></p>
-<br clear="all" />
-
-<h2>Elon Musk Donated Record $486 Million to Super PACs in 2026 Midterms</h2>
-<a name="story-29313"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc4.legalinsurrection.com%2Fwp-content%2Fuploads%2F2025%2F01%2FElon-Musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Elon Musk donated a record $486 million to super PACs and political committees supporting Republican candidates during the 2026 midterm elections. According to Federal Election Commission filings, this spending makes him the cycle's largest individual contributor, surpassing his 2024 campaign donations by nearly $200 million.</p><p>The total includes an additional $41 million spent in the final days before the election, directed toward groups such as America PAC and the Senate Leadership Fund. Final fundraising figures may continue to increase as committees submit their late-cycle financial reports.</p>
-<p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/musk-gave-record-486-million-to-super-pacs-in-midterm-elections">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
