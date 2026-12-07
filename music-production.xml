@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-07T11:42:00+00:00</updated>
+  <updated>2026-12-07T12:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>discoDSP Updates OB-Xd, Retromulator, TED-8, and Other Software Plugins</title>
+    <link href="https://www.kvraudio.com/news/discodsp-updates-ob-xd-to-4-3-retromulator-to-2-5-ted-8-to-1-6-and-more-70401?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70401" rel="alternate" />
+    <id>https://www.kvraudio.com/news/discodsp-updates-ob-xd-to-4-3-retromulator-to-2-5-ted-8-to-1-6-and-more-70401?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70401::v241</id>
+    <published>2026-12-07T12:04:00+00:00</published>
+    <updated>2026-12-07T12:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fobxd4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/discodsp-updates-ob-xd-to-4-3-retromulator-to-2-5-ted-8-to-1-6-and-more-70401?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70401">kvraudio.com</a> | <a href="https://www.discodsp.com/">discodsp.com</a></small></p><hr/><p>discoDSP has released version 4.3 of its OB-Xd analog-modeled synthesizer, introducing three hardware-measured filters—SSI2144, MS20, and Wasp—alongside an OB-Xd 3 theme mode, lower CPU utilization on Apple Silicon, and screen reader accessibility features. The update also includes expanded SysEx import capabilities and enhanced oversampling for the free version.</p><p>In addition to OB-Xd, the developer updated Retromulator to version 2.5 with a Modubox core and host automatable macros, and TED-8 to version 1.6 with a redesigned 3D interface and smoother reverb tails. Minor updates were also issued for the WavePrompt text-to-music app, the Roboto singing voice synthesizer, and the Blub modular tracker.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fobxd4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 17:22 UTC | #29533</small>]]></content>
+  </entry>
   <entry>
     <title>KV331 Audio Offers SynthMaster 2 Free for Windows, macOS, and iPad</title>
     <link href="https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/" rel="alternate" />
@@ -282,23 +291,5 @@
     <updated>2026-12-03T03:22:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwerckmeister-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/samba-godschynski-updates-werckmeister-midi-compiler-to-v1-4-7-70342?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70342">kvraudio.com</a> | <a href="https://github.com/werckme/werckmeister/releases/tag/v1.4.7">github.com</a></small></p><hr/><p>Samba Godschynski has released version 1.4.7 of Werckmeister, an open-source MIDI compiler. The update introduces new features that allow Lua scripts to generate and modify events within accompaniment tracks.</p><p>Additionally, the release includes adjustable modification arguments enabling users to change parameters of a loaded mod while a piece is running, alongside various minor fixes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwerckmeister-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 09:15 UTC | #29187</small>]]></content>
-  </entry>
-  <entry>
-    <title>Spotify Wrapped 2026 Names The Joe Rogan Experience Top Podcast</title>
-    <link href="https://variety.com/2026/digital/news/spotify-wrapped-2026-podcasts-joe-rogan-1236962222/" rel="alternate" />
-    <id>https://variety.com/2026/digital/news/spotify-wrapped-2026-podcasts-joe-rogan-1236962222/::v241</id>
-    <published>2026-12-02T17:18:00+00:00</published>
-    <updated>2026-12-02T17:18:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.presse-citron.net%2Fapp%2Fuploads%2F2025%2F07%2FSpotify-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://variety.com/2026/digital/news/spotify-wrapped-2026-podcasts-joe-rogan-1236962222/">variety.com</a></small></p><hr/><p>Spotify has released its 2026 Wrapped podcast and audiobook rankings, with "The Joe Rogan Experience" securing the No. 1 spot globally and in the U.S. for the seventh consecutive year. Rogan’s leading position coincides with his ongoing contract with the streaming platform, which handles ad sales and distribution for the program.</p><p>Alongside the overall rankings, Spotify reported that video episodes accounted for a majority of TV and film podcast consumption hours in the U.S. for the first time in 2026, growing nearly 80% year over year. Other prominent shows on the U.S. chart included "This Past Weekend w/ Theo Von," "Crime Junkie," and "The Shawn Ryan Show."</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.presse-citron.net%2Fapp%2Fuploads%2F2025%2F07%2FSpotify-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 23:27 UTC | #29106</small>]]></content>
-  </entry>
-  <entry>
-    <title>Spotify Launches Wrapped 2026 With Audio Twins and Time Machine</title>
-    <link href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/::v241</id>
-    <published>2026-12-02T17:15:00+00:00</published>
-    <updated>2026-12-02T17:15:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudio-twin.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/">techcrunch.com</a> | <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience">newsroom.spotify.com</a></small></p><hr/><p>Spotify has released its annual Wrapped 2026 experience, introducing new features designed to connect listeners and visualize their long-term streaming habits. Additions include "Audio Twins" that anonymously match users with someone sharing similar musical tastes, customizable artist trading cards, and a "Time Machine" feature that traces how listening habits have evolved over years of usage.</p><p>Additional updates include "Sound Status" habit categorizations, mood-based "Listening Place" associations, and an audiobook-specific summary titled "Your Year as a Book." The release also expands collaborative tools like Wrapped Party, which now operates asynchronously over a 24-hour window, while bringing back classic metrics such as Listening Age.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudio-twin.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Dec 2026, 23:13 UTC | #29104</small>]]></content>
   </entry>
 </feed>

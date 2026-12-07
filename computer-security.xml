@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-07T08:48:00+00:00</updated>
+  <updated>2026-12-07T11:45:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>LG Energy Solution Restarts Production at 10 of 15 Plants After Cyberattack</title>
+    <link href="https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/" rel="alternate" />
+    <id>https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/::v241</id>
+    <published>2026-12-07T11:45:00+00:00</published>
+    <updated>2026-12-07T11:45:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.news9live.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flg-cyberattack-768x705.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yer33x/lg_energy_halts_global_production_after/">r/technology</a></small></p><hr/><p>South Korean battery maker LG Energy Solution said Monday it had resumed production at 10 of its 15 facilities worldwide after a cyberattack that forced it to shut down operations across its global network. The recovery comes after the company detected an external attack on its corporate computer systems in the early hours of December 6 and pre-emptively blocked its network, halting all domestic and overseas plants, including the Ochang 1 and 2 sites. Separately, LG group IT unit LG CNS reported suspected cyber intrusions at other LG affiliates.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.news9live.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flg-cyberattack-768x705.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 17:21 UTC | #29505</small>]]></content>
+  </entry>
   <entry>
     <title>WHI Holdings Shelves ¥105 Billion Tokyo IPO After Data Leak</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-07/japan-s-biggest-ipo-of-year-shelved-because-of-data-leak" rel="alternate" />
