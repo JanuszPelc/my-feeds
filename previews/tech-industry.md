@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Tesla and SpaceX Terminate Merger Discussions Over Valuation Disagreements</h2>
+<a name="story-29548"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E12AQHVeGvYrpLwjA%2Farticle-cover_image-shrink_720_1280%2FB4EZwPcCyjKoAI-%2F0%2F1769785536254%3Fe%3D2147483647%26v%3Dbeta%26t%3D2WJS5vA0Wm_kujL1lM5qV7TeE6OCz-XnuSn5mviG3H0&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Tesla and SpaceX have officially ended discussions regarding a potential merger after special committees from both companies failed to reach an agreement on valuation and terms. Tesla announced the decision in a regulatory filing, which also confirmed the immediate dissolution of the special committee that was established in October to oversee the combination.</p><p>The proposed mega-merger would have united SpaceX's aerospace, AI, and telecommunications operations with Tesla's automotive, energy, and robotics businesses. Although CEO Elon Musk had advocated for combining the entities to streamline joint initiatives such as chip manufacturing and orbital data centers, the deal faced significant hurdles, including potential requirements to divest Tesla's China operations due to U.S. defense contracts. Following the announcement, Tesla shares dropped about 9% in pre-market trading, while SpaceX shares saw slight gains.</p>
+<p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/">techcrunch.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>Bloomberg Intelligence Cuts Neocloud Data Center Spending Forecast 40% Through 2030</h2>
 <p>Bloomberg Intelligence now projects capital expenditures by AI-focused "neoclouds" — including CoreWeave, Nebius, Nscale and Iren — of $754.8 billion from 2027 to 2030, down from a prior forecast of $1.27 trillion. The roughly 40% reduction reflects difficulties in financing, permitting and constructing data centers that supply AI computing to companies such as Microsoft, Meta Platforms and Anthropic. The estimate also includes spending by data center developers specializing in the high-performance computing that powers AI systems.</p>
 <p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes">bloomberg.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29440"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fmsid-135851707%2Cwidth-650%2Cheight-488%2Cimgsize-61434%2Cresizemode-75%2Fa-photo-shows-nvidia-ceo-jensen-huang-with-a-woman-confirmed-by-a-reuters-source-to-be-alice-huang-in-taipei-taiwan-released-on-june-7-2024-.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Semiconductor manufacturers TSMC and SK Hynix rely on Nvidia for approximately 20 percent of their respective revenues, leaving them vulnerable to fallout from the recent scandal surrounding Nvidia chief executive Jensen Huang. Industry reports suggest that potential adjustments to Nvidia's chip orders could disrupt upstream suppliers and prompt strategic supply chain shifts.</p><p>The situation has intensified pressure on both companies to diversify their customer bases, as competitors such as AMD and custom ASIC developers potentially eye freed-up foundry capacity at TSMC. Analysts note that the exposure underscores broader systemic vulnerabilities tied to high market concentration within the artificial intelligence hardware ecosystem.</p>
 <p>Dec 6 · <a href="https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63">ft.com</a></p>
-<br clear="all" />
-
-<h2>SoftBank Divests Data Center Firm SkyVault AI Amid Megaspeed Ties Concerns</h2>
-<a name="story-29423"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.startupsmeet.com%2Fwp-content%2Fuploads%2F2023%2F12%2FSoftBank-Initiates-Strategic-Divestment-as-PB-Fintech-Shows-Strong-Q2-Performance-01-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SoftBank Group acquired the U.S. corporate entity of data center company SkyVault AI earlier this year, but subsequently divested the business following growing concerns regarding its connections to Megaspeed.</p><p>The swift divestment highlights increasing scrutiny over technology infrastructure investments and corporate partnerships involving entities with sensitive ties. SkyVault AI operates in the artificial intelligence data center infrastructure sector and maintains offices in the United States and Japan.</p>
-<p>Dec 5 · <a href="https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm">theinformation.com</a></p>
 <br clear="all" />
 
 ---

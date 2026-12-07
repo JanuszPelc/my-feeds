@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Asset Managers Hire Specialists to Optimize Websites for AI Recommendation Tools</h2>
+<a name="story-29514"><img src="https://wsrv.nl/?url=https%3A%2F%2Findianblog.org%2Fwp-content%2Fuploads%2F2026%2F06%2FGenerative-Engine-Optimization.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Asset managers, including major fund groups like BlackRock and Vanguard, are hiring specialists to revamp their websites so that artificial intelligence tools and chatbots are more likely to recommend their investment products. As consumers increasingly turn to emerging AI technologies for financial advice and retirement planning, fund groups are striving to ensure their web traffic and products remain visible to these systems.</p><p>This shift reflects a growing focus on generative engine optimization, moving beyond traditional search engine optimization as AI-driven search platforms change how users discover financial information. Industry experts note that optimizing fund websites for AI search involves structuring data cleanly and ensuring performance metrics and product details are easily parsed by language models, though few asset managers have fully adapted so far.</p>
+<p>Dec 7 · <a href="https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1">ft.com</a></p>
+<br clear="all" />
+
 <h2>Solving Advent of Code Day 1 with Millions of Haskell Threads and Asynchronous Exceptions</h2>
 <a name="story-29573"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1200%2F1%2AyYUdEBF8qRQVtjCSQCiW4Q.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A developer created a deliberately convoluted Haskell solution for the first day of Advent of Code by spawning a dedicated thread for every line of input. The program relies on threads throwing asynchronous exceptions to one another and uses a sleep-sort-style timing mechanism to identify the most frequent values without traditional sorting or data structures.</p><p>Executing this approach requires managing over four million total threads across workers and throw operations, presenting notable concurrency challenges. The implementation navigates these hurdles using thread-id leadership elections, uninterruptible masking, and careful deadlock avoidance strategies when utilizing `throwTo`.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29448"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2FA7FKf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The RSS Universe is a curated, independently maintained directory cataloging web-hosted, self-hosted, desktop, and mobile RSS readers, feed generators, and monitoring tools. It provides descriptions, feature overviews, pricing structures, and direct links for over 150 applications designed for feed management.</p><p>The directory spans traditional chronological readers, AI-enhanced news aggregators, terminal utilities, and multi-protocol clients that support APIs such as Google Reader, Fever, and FreshRSS. It serves as a central reference for users evaluating feed management solutions across platforms ranging from native mobile apps to self-hosted server deployments.</p>
 <p>Dec 6 · <a href="https://toolbox.rss.here.now/">toolbox.rss.here.now</a> | <a href="https://news.ycombinator.com/item?id=50778105">hacker news</a></p>
-<br clear="all" />
-
-<h2>Robert Balicki Introduces Pico Signals Library</h2>
-<a name="story-29447"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1hZ2UvMTcwNjE5My8xMDA1MTgwMy5wbmc%3D%2Foriginal%2FccGLkF.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Robert Balicki has introduced Pico, a high-performance signals library built to power the next version of the Isograph framework. Developed largely through an agent-driven hill-climbing process using coding models, Pico is designed to minimize unnecessary application work by optimizing bookkeeping overhead and dependency tracking.</p><p>Across 57 standard workloads comparing 15 different signals libraries, Pico achieved the fastest median time on 35 workloads. The development retrospective discusses performance optimization principles—such as avoiding memory allocations and excessive data structure rebuilding—alongside alternative approaches that were tested and discarded, including WebAssembly implementations and scheduling by height.</p>
-<p>Dec 6 · <a href="https://isograph.dev/blog/2026/12/03/building-the-worlds-fastest-signals-library/">isograph.dev</a> | <a href="https://lobste.rs/s/bi555h/pico_world_s_fastest_javascript_signals">lobsters</a></p>
 <br clear="all" />
 
 ---

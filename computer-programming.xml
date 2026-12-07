@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-07T12:11:00+00:00</updated>
+  <updated>2026-12-07T13:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Asset Managers Hire Specialists to Optimize Websites for AI Recommendation Tools</title>
+    <link href="https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1" rel="alternate" />
+    <id>https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1::v241</id>
+    <published>2026-12-07T13:59:00+00:00</published>
+    <updated>2026-12-07T13:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Findianblog.org%2Fwp-content%2Fuploads%2F2026%2F06%2FGenerative-Engine-Optimization.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1">ft.com</a></small></p><hr/><p>Asset managers, including major fund groups like BlackRock and Vanguard, are hiring specialists to revamp their websites so that artificial intelligence tools and chatbots are more likely to recommend their investment products. As consumers increasingly turn to emerging AI technologies for financial advice and retirement planning, fund groups are striving to ensure their web traffic and products remain visible to these systems.</p><p>This shift reflects a growing focus on generative engine optimization, moving beyond traditional search engine optimization as AI-driven search platforms change how users discover financial information. Industry experts note that optimizing fund websites for AI search involves structuring data cleanly and ensuring performance metrics and product details are easily parsed by language models, though few asset managers have fully adapted so far.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Findianblog.org%2Fwp-content%2Fuploads%2F2026%2F06%2FGenerative-Engine-Optimization.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 19:17 UTC | #29514</small>]]></content>
+  </entry>
   <entry>
     <title>Solving Advent of Code Day 1 with Millions of Haskell Threads and Asynchronous Exceptions</title>
     <link href="https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html" rel="alternate" />

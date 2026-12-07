@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Cohere Releases Transcribe 2 and Nano Speech Recognition Models</h2>
+<a name="story-29550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fttslab.dev%2Fmodels%2Fcohere-transcribe%2Fopengraph-image-ahtocf%3Fd34fce8c586c1392&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Canadian AI company Cohere has released Transcribe 2, an updated version of its open-weight speech recognition model, alongside a smaller 450-million-parameter Nano variant designed to run on consumer devices. The updated 2-billion-parameter model features improved word error rates, word-level timestamps, and automatic language detection, while supporting both verbatim and clean transcriptions.</p><p>Cohere reports that Transcribe 2 ranks highly on HuggingFace’s OpenASR leaderboard and outperforms several proprietary alternatives. The model is also optimized to handle background noise, far-field speech, and echo, providing developers with open-source infrastructure for building dictation apps, voice notes, and meeting assistants.</p>
+<p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">techcrunch.com</a> | <a href="https://cohere.com/blog/transcribe-2">cohere.com</a></p>
+<br clear="all" />
+
 <h2>European Carmakers Turn to AI Agents to Accelerate Vehicle Development</h2>
 <a name="story-29517"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.torquenews.com%2Fsites%2Fdefault%2Ffiles%2Finline-images%2Fimage_159.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>European automotive groups such as Volkswagen and Renault are increasingly adopting artificial intelligence agents and other digital tools to enhance productivity and shorten vehicle development cycles. These legacy manufacturers are attempting to match the speed and efficiency of their Chinese rivals, which have set new benchmarks for rapid product deployment in the global market.</p><p>Automakers are deploying hundreds of AI applications to streamline everything from parts tracing and quality control to engineering design environments. Volkswagen has targeted a reduction in its new car development cycle to 36 months or less, while other firms leverage automated systems to curb production costs and compress timeframes amid intensifying market competition.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29352"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fimg%2F1796377027-PqImL8ZObdegY6hVjRFJca5B.jpg%3Fwidth%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alibaba has released Qwen4-35B-A3B, the first open-weight model in the Qwen4 series, licensed under Apache 2.0. The native multimodal mixture-of-experts model features 35 billion total parameters with approximately 3 billion activated per step and supports a native context window of 1 million tokens.</p><p>Designed for local execution and high-efficiency performance, the model outperforms the dense Qwen3.8-27B while matching Qwen3.8-Flash-Next at roughly a third of its size. Its open-weight availability on platforms like Hugging Face allows developers and researchers to download, quantize, and run the model locally on standard hardware setups.</p>
 <p>Dec 4 · <a href="https://x.com/alibaba_qwen/status/2128672205282435077">x.com</a> | <a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b">alibabacloud.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Restricting Independent Evaluator Apollo Research, Executive Says</h2>
-<a name="story-29370"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.medianama.com%2Fwp-content%2Fuploads%2F2025%2F08%2FAI-models-safety-evaluation-scaled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An executive at Apollo Research stated that OpenAI is limiting the scope of its safety evaluation pilot, restricting independent testers to examining only a fraction of a single model’s training. Outside experts and non-profit safety groups argue that these constraints prevent a credible assessment of whether OpenAI’s frontier models are properly aligned and safe for users.</p><p>OpenAI launched the embedded evaluation program with four outside organizations to demonstrate self-regulation and transparency regarding risks like model subversion. However, participating evaluators have noted that the access terms fall short of full employee-like access and permit OpenAI to redact information from final reports, potentially undermining public and legislative confidence in the safety pilots.</p>
-<p>Dec 4 · <a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/">techcrunch.com</a> | <a href="https://x.com/AlexMeinke/status/2128595130068152706">x.com</a></p>
 <br clear="all" />
 
 ---
