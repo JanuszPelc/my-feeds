@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Sarwa Raises $40 Million in Series C Funding Led by Portage</h2>
+<a name="story-29499"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thedroidsonroids.com%2Fwp-content%2Fuploads%2F2023%2F03%2FSarwa-thumbnail-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Middle Eastern trading platform Sarwa has secured $40 million in a Series C funding round led by Portage, the fintech-focused investment platform of Sagard Holdings. The financing also drew participation from China's Tencent Holdings and Canadian venture capital firm Inovia Capital.</p><p>The capital raise follows Sarwa's expansion in the regional retail investing market, having previously surpassed $1 billion in client assets. Portage spearheaded the new funding following an official statement reviewed by Bloomberg News.</p>
+<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/uae-abu-dhabi-based-sarwa-s-new-funding-round-draws-portage-and-tencent">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Michael Saylor Says Bitcoin Secure Against Quantum Threats and Hints at Strategy Purchase</h2>
 <p>Strategy Executive Chairman Michael Saylor stated that Bitcoin's current cryptography remains secure against quantum threats and that no immediate protocol changes are necessary, while hinting that his firm made another weekly bitcoin purchase. Saylor clarified his stance following prior comments that drew criticism over property rights, emphasizing that post-quantum security upgrades should remain voluntary unless a practical threat arises.</p><p>Bitcoin contributors have prioritized developing post-quantum signatures with draft proposals targeted for January 2027, initiating a multi-year transition process for the network. Meanwhile, Strategy's stock has faced pressure amid broader market volatility, with the company's unrealized paper losses on its extensive bitcoin holdings reaching approximately $23 billion.</p>
 <p>Dec 7 · <a href="https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824">theblock.co</a> | <a href="https://x.com/saylor/status/2129651315781316977">x.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29221"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5610AQFPeMBvfvIV6A%2Fimage-shrink_1280%2Fimage-shrink_1280%2F0%2F1687104025343%3Fe%3D2147483647%26v%3Dbeta%26t%3D9ys3pqJHDEuqZtjFGrdMOQaRDQzz6i16N68xADSdPiY&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Antidote Health, an AI-powered health insurer offering virtual primary care services, has secured $200 million in a Series B funding round led by Flint Capital. The financing values the company at $1.2 billion.</p><p>The capital injection supports the expansion of the company's virtual health insurance and care delivery model, which integrates artificial intelligence into primary care operations.</p>
 <p>Dec 3 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/03/antidote-200-million-series-b-flint-capital">axios.com</a></p>
-<br clear="all" />
-
-<h2>Roger Healthcare Secures $30 Million Series A Funding for AI Nursing App</h2>
-<a name="story-29207"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.simbo.ai%2Fblog%2Fwp-content%2Fuploads%2F2024%2F08%2F98211-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Roger Healthcare has raised $30 million in a Series A funding round led by M13, with participation from SignalFire, Digital Health Venture Partners, Underdog Labs, and Berkeley SkyDeck. The company develops AI-powered software designed to reduce clinical documentation burdens for home health nurses.</p><p>Founded by individuals with personal experience with nursing administration challenges, the startup's app uses AI to record home visits, filter out background noise, and draft clinical notes while flagging missing details. Roger reports that its technology reduces documentation time from two hours to fifteen minutes, while client agencies have experienced increased revenue capacity and reduced staff turnover.</p>
-<p>Dec 3 · <a href="https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/">fortune.com</a></p>
 <br clear="all" />
 
 ---

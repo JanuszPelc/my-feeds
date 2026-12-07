@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-07T08:39:00+00:00</updated>
+  <updated>2026-12-07T08:47:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Sarwa Raises $40 Million in Series C Funding Led by Portage</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-07/uae-abu-dhabi-based-sarwa-s-new-funding-round-draws-portage-and-tencent" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-07/uae-abu-dhabi-based-sarwa-s-new-funding-round-draws-portage-and-tencent::v241</id>
+    <published>2026-12-07T08:47:00+00:00</published>
+    <updated>2026-12-07T08:47:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.thedroidsonroids.com%2Fwp-content%2Fuploads%2F2023%2F03%2FSarwa-thumbnail-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-07/uae-abu-dhabi-based-sarwa-s-new-funding-round-draws-portage-and-tencent">bloomberg.com</a></small></p><hr/><p>Middle Eastern trading platform Sarwa has secured $40 million in a Series C funding round led by Portage, the fintech-focused investment platform of Sagard Holdings. The financing also drew participation from China's Tencent Holdings and Canadian venture capital firm Inovia Capital.</p><p>The capital raise follows Sarwa's expansion in the regional retail investing market, having previously surpassed $1 billion in client assets. Portage spearheaded the new funding following an official statement reviewed by Bloomberg News.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thedroidsonroids.com%2Fwp-content%2Fuploads%2F2023%2F03%2FSarwa-thumbnail-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 16:11 UTC | #29499</small>]]></content>
+  </entry>
   <entry>
     <title>Michael Saylor Says Bitcoin Secure Against Quantum Threats and Hints at Strategy Purchase</title>
     <link href="https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824" rel="alternate" />
