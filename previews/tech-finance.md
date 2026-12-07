@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Michael Saylor Says Bitcoin Secure Against Quantum Threats and Hints at Strategy Purchase</h2>
+<p>Strategy Executive Chairman Michael Saylor stated that Bitcoin's current cryptography remains secure against quantum threats and that no immediate protocol changes are necessary, while hinting that his firm made another weekly bitcoin purchase. Saylor clarified his stance following prior comments that drew criticism over property rights, emphasizing that post-quantum security upgrades should remain voluntary unless a practical threat arises.</p><p>Bitcoin contributors have prioritized developing post-quantum signatures with draft proposals targeted for January 2027, initiating a multi-year transition process for the network. Meanwhile, Strategy's stock has faced pressure amid broader market volatility, with the company's unrealized paper losses on its extensive bitcoin holdings reaching approximately $23 billion.</p>
+<p>Dec 7 · <a href="https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824">theblock.co</a> | <a href="https://x.com/saylor/status/2129651315781316977">x.com</a></p>
+<br clear="all" />
+
 <h2>Outset Raises $80 Million in Series C Funding Led by Scale Venture Partners</h2>
 <p>Customer research startup Outset has raised $80 million in a Series C funding round led by Scale Venture Partners, bringing its valuation to $800 million. The financing includes participation from enterprise customers Figma, Dropbox, and HubSpot.</p><p>Outset employs conversational artificial intelligence to conduct qualitative customer interviews, leveraging a lack of human presence to minimize social desirability bias on sensitive topics. The company plans to direct the new capital toward expanding its simulation capabilities, which create digital twins of participants to test product concepts before launch.</p>
 <p>Dec 7 · <a href="https://fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research/">fortune.com</a></p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29207"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.simbo.ai%2Fblog%2Fwp-content%2Fuploads%2F2024%2F08%2F98211-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Roger Healthcare has raised $30 million in a Series A funding round led by M13, with participation from SignalFire, Digital Health Venture Partners, Underdog Labs, and Berkeley SkyDeck. The company develops AI-powered software designed to reduce clinical documentation burdens for home health nurses.</p><p>Founded by individuals with personal experience with nursing administration challenges, the startup's app uses AI to record home visits, filter out background noise, and draft clinical notes while flagging missing details. Roger reports that its technology reduces documentation time from two hours to fifteen minutes, while client agencies have experienced increased revenue capacity and reduced staff turnover.</p>
 <p>Dec 3 · <a href="https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/">fortune.com</a></p>
-<br clear="all" />
-
-<h2>Andreessen Horowitz Leads $50 Million Series A Funding for AI Detection Startup Pangram</h2>
-<a name="story-29203"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.uc.assets.prezly.com%2F396f5d77-a877-4ac7-9521-64733b991677%2F-%2Fpreview%2F-%2Fformat%2Fauto%2FPangram%2B-%2BMixed.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Pangram Labs Inc., a startup that develops artificial intelligence content detection technology, has raised $50 million in a Series A funding round led by Andreessen Horowitz. The company did not disclose its current valuation, though an earlier $9 million seed round in July valued the startup at $50 million.</p><p>The funding will accelerate research and development for Pangram's detection tools, which are designed to identify machine-written text, images, and video. Additional participants in the Series A round include FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram">bloomberg.com</a> | <a href="https://www.pangram.com/blog/series-a">pangram.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-07T08:37:00+00:00</updated>
+  <updated>2026-12-07T08:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Michael Saylor Says Bitcoin Secure Against Quantum Threats and Hints at Strategy Purchase</title>
+    <link href="https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824" rel="alternate" />
+    <id>https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824::v241</id>
+    <published>2026-12-07T08:39:00+00:00</published>
+    <updated>2026-12-07T08:39:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824">theblock.co</a> | <a href="https://x.com/saylor/status/2129651315781316977">x.com</a></small></p><hr/><p>Strategy Executive Chairman Michael Saylor stated that Bitcoin's current cryptography remains secure against quantum threats and that no immediate protocol changes are necessary, while hinting that his firm made another weekly bitcoin purchase. Saylor clarified his stance following prior comments that drew criticism over property rights, emphasizing that post-quantum security upgrades should remain voluntary unless a practical threat arises.</p><p>Bitcoin contributors have prioritized developing post-quantum signatures with draft proposals targeted for January 2027, initiating a multi-year transition process for the network. Meanwhile, Strategy's stock has faced pressure amid broader market volatility, with the company's unrealized paper losses on its extensive bitcoin holdings reaching approximately $23 billion.</p><hr/><small>7 Dec 2026, 15:11 UTC | #29496</small>]]></content>
+  </entry>
   <entry>
     <title>Outset Raises $80 Million in Series C Funding Led by Scale Venture Partners</title>
     <link href="https://fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research/" rel="alternate" />
