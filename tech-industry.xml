@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-07T03:38:00+00:00</updated>
+  <updated>2026-12-07T03:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>OpenAI CFO's $3B Ad Run Rate Annualized a Single Day of Cyber Monday Sales</title>
+    <link href="https://twitter.com/ns123abc/status/2128911006709457268" rel="alternate" />
+    <id>https://twitter.com/ns123abc/status/2128911006709457268::v241</id>
+    <published>2026-12-07T03:41:00+00:00</published>
+    <updated>2026-12-07T03:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FY66VW7NIBJP3ZMZEGAX445K32A.jpg%3Fauth%3De9406f56a7160c27b46a874d4aa8fe873d6fc21c4f1fbd3b75572e815c75aa98%26width%3D640%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://twitter.com/ns123abc/status/2128911006709457268">x.com</a> | <a href="https://news.ycombinator.com/item?id=50784182">hacker news</a></small></p><hr/><p>A post circulating on X highlights that OpenAI CFO Sarah Friar's much-quoted "$3 billion ad run rate" — the figure OpenAI supplied in press coverage including the WSJ — was calculated by annualizing ad revenue from one day: Cyber Monday. Friar disclosed this herself while speaking at Axios' AI+ Summit in San Francisco, telling the audience not to treat a single peak shopping day as a steady pace and that it would take time for the number to hold as a stable run rate.</p><p>The disclosure landed only weeks after OpenAI announced a $2 billion annualized ad run rate, and roughly four months after the $1 billion mark, with the ads business having launched in February. Friar also said total annualized revenue has stalled around $50 billion. Commentators note the annualization choice matters given OpenAI's push toward revenue figures ahead of a potential IPO, and that OpenAI represented a large share of Microsoft's commercial backlog at the end of 2025.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FY66VW7NIBJP3ZMZEGAX445K32A.jpg%3Fauth%3De9406f56a7160c27b46a874d4aa8fe873d6fc21c4f1fbd3b75572e815c75aa98%26width%3D640%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 13:02 UTC | #29536</small>]]></content>
+  </entry>
   <entry>
     <title>Micron Exits Mobile NAND Market to Focus on Data Center SSDs</title>
     <link href="https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6" rel="alternate" />
