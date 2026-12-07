@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-07T08:35:00+00:00</updated>
+  <updated>2026-12-07T08:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Outset Raises $80 Million in Series C Funding Led by Scale Venture Partners</title>
+    <link href="https://fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research/" rel="alternate" />
+    <id>https://fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research/::v241</id>
+    <published>2026-12-07T08:37:00+00:00</published>
+    <updated>2026-12-07T08:37:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research/">fortune.com</a></small></p><hr/><p>Customer research startup Outset has raised $80 million in a Series C funding round led by Scale Venture Partners, bringing its valuation to $800 million. The financing includes participation from enterprise customers Figma, Dropbox, and HubSpot.</p><p>Outset employs conversational artificial intelligence to conduct qualitative customer interviews, leveraging a lack of human presence to minimize social desirability bias on sensitive topics. The company plans to direct the new capital toward expanding its simulation capabilities, which create digital twins of participants to test product concepts before launch.</p><hr/><small>7 Dec 2026, 14:56 UTC | #29495</small>]]></content>
+  </entry>
   <entry>
     <title>Augment Raises $100 Million Series B Led by Generation Investment Management</title>
     <link href="https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution" rel="alternate" />

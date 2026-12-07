@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Claude Code Default Feedback Drafting Draws Criticism Over Token Usage</h2>
+<a name="story-29554"><img src="https://wsrv.nl/?url=https%3A%2F%2Fm.academy%2Fog-images%2Flessons%2Fmanage-token-context-usage-claude-code%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer criticism has emerged regarding Claude Code automatically generating feedback drafts for Anthropic by default, a process that consumes user tokens without direct prompting. The behavior has drawn attention from users analyzing token expenditures and background resource usage within the development tool.</p><p>The feature's default activation has sparked broader discussions about automated processes and resource consumption in AI coding assistants. Although documentation indicates that drafts remain local until explicitly submitted, the unprompted background activity has raised questions regarding transparency and user configuration control.</p>
+<p>Dec 7 · <a href="https://twitter.com/game00dev/status/2129709935953076495">x.com</a> | <a href="https://news.ycombinator.com/item?id=50788769">hacker news</a></p>
+<br clear="all" />
+
 <h2>OpenAI to Open First Korean ChatGPT Pop-Up Store for Dots Agent in Seoul</h2>
 <a name="story-29490"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tekedia.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fopenai-sam.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI will open its first pop-up store in South Korea, "Dots Life Headquarters," at Scene in Seoul's Seongsu-dong from December 17 to 20, running daily from 11 a.m. to 8 p.m., the company announced on December 7. The venue showcases how its AI agent Dots can handle everyday tasks — building exercise plans, organizing hobby preparations, shopping and travel — framed around the Korean concept of "godsaeng," a diligent and fulfilling daily life. Partnerships with Olive Young, Musinsa, NOL, Gmarket, Kurly, Yogiyo, Kyobo Book Centre and Hanatour let visitors ask Dots to find fashion, beauty, grocery, delivery, household and travel items; products can be added to carts through partner platforms, with final orders and payment completed on each platform itself.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29357"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F%3FimageId%3D5314739%26width%3D800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI startup Sabi has developed an EEG-based model called Brain-LLM that can identify 40 categories of perceptual concepts from non-invasive scalp electrode recordings. The system uses a foundation model trained on 60,000 hours of EEG data, processing compressed 10-second data streams to infer what a user is observing or reading.</p><p>Brain-LLM correctly decodes concept categories in approximately 36 percent of single 10-second trials, a figure that increases to 76 percent when aggregating 12 trials. Sabi plans to incorporate the technology into consumer headwear embedded with EEG sensors, allowing users to guide AI agents using thought-based intent.</p>
 <p>Dec 4 · <a href="https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721">theregister.com</a> | <a href="https://mind.sabi.com/about">mind.sabi.com</a></p>
-<br clear="all" />
-
-<h2>China’s Open-Weight AI Models Risk Destabilizing Western Economies</h2>
-<a name="story-29319"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F773091%2Foriginal%2Ffile-20261119-74-orh9zl.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese artificial intelligence labs increasingly favor free, open-weight models that allow organizations to run systems locally at a fraction of the cost of proprietary subscription services. This approach poses a direct economic challenge to Western frontier labs like Anthropic and OpenAI, which depend on closed-weight models and high pricing to recoup massive investments in computing power and infrastructure.</p><p>The widespread adoption of low-cost Chinese alternatives—such as financial firms cutting operational coding costs by switching to self-hosted models—puts downward pressure on Western tech revenues and threatens to deflate high market valuations. This dynamic mirrors historical economic strategies where low-cost exports undercut regional production, potentially destabilizing Western markets if the broader technology bubble bursts.</p>
-<p>Dec 4 · <a href="https://theconversation.com/chinas-ai-industry-may-be-helping-to-destabilise-western-economies-296801">theconversation.com</a></p>
 <br clear="all" />
 
 ---

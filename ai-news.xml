@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-07T08:34:00+00:00</updated>
+  <updated>2026-12-07T08:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Claude Code Default Feedback Drafting Draws Criticism Over Token Usage</title>
+    <link href="https://twitter.com/game00dev/status/2129709935953076495" rel="alternate" />
+    <id>https://twitter.com/game00dev/status/2129709935953076495::v241</id>
+    <published>2026-12-07T08:38:00+00:00</published>
+    <updated>2026-12-07T08:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fm.academy%2Fog-images%2Flessons%2Fmanage-token-context-usage-claude-code%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://twitter.com/game00dev/status/2129709935953076495">x.com</a> | <a href="https://news.ycombinator.com/item?id=50788769">hacker news</a></small></p><hr/><p>Developer criticism has emerged regarding Claude Code automatically generating feedback drafts for Anthropic by default, a process that consumes user tokens without direct prompting. The behavior has drawn attention from users analyzing token expenditures and background resource usage within the development tool.</p><p>The feature's default activation has sparked broader discussions about automated processes and resource consumption in AI coding assistants. Although documentation indicates that drafts remain local until explicitly submitted, the unprompted background activity has raised questions regarding transparency and user configuration control.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fm.academy%2Fog-images%2Flessons%2Fmanage-token-context-usage-claude-code%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 15:00 UTC | #29554</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI to Open First Korean ChatGPT Pop-Up Store for Dots Agent in Seoul</title>
     <link href="https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/" rel="alternate" />
