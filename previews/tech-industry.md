@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Micron Exits Mobile NAND Market to Focus on Data Center SSDs</h2>
+<a name="story-29485"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FWTvZgSjoaa4tWDcMHV5ZQD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Micron Technology has largely exited the mobile NAND storage market, shifting its 3D NAND output toward higher-margin data center solid-state drives. CEO Sanjay Mehrotra confirmed the strategic pivot during the 30th Annual UBS Global Technology and AI Conference, noting that the company has steadily moved away from consumer and mobile flash applications.</p><p>The shift reflects Micron's capital priorities toward high-growth enterprise segments where it has continued to gain market share. While winding down mobile flash production, the company is maintaining its offerings in LPDDR5X and LPDDR6 memory segments.</p>
+<p>Dec 7 · <a href="https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6">tomshardware.com</a></p>
+<br clear="all" />
+
 <h2>Moore Threads Delivers 20,000 GPUs for AI Cluster</h2>
 <a name="story-29483"><img src="https://wsrv.nl/?url=https%3A%2F%2Fserverflow.ru%2Fupload%2Fiblock%2Fe6b%2Fxt6k18yj44a2mhqpwnlhxkgvsp2k88nf%2Fmoore-thread-mtt-s5000.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese chipmaker Moore Threads Technology Co. has completed the delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, marking its largest batch delivery for such a project.</p><p>According to a regulatory filing, the cluster is built using the company's MTTS5000 GPUs and has been fully installed and powered on following feedback from an unnamed customer.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29358"><img src="https://wsrv.nl/?url=https%3A%2F%2Fspectator.africa%2Fwp-content%2Fuploads%2F2024%2F09%2FBoat.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TikTok has begun removing migration-related content that violates its guidelines after police in Senegal reported that the platform was being used to promote deadly boat crossings to Europe. Senegalese authorities raised concerns over accounts, particularly those based in Spain, that shared videos and livestreams encouraging irregular sea journeys.</p><p>In response to the complaint, TikTok stated that it is taking down rule-breaking material, though it noted that it will not remove all migration-related posts because some serve an educational purpose. According to reports, individuals posting such content often use coded language and are motivated by financial incentives to evade moderation efforts.</p>
 <p>Dec 4 · <a href="https://www.reuters.com/business/media-telecom/tiktok-removes-some-migrant-boat-content-response-senegal-complaint-2026-12-04/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>TSMC Invests Additional $100 Billion in Arizona Chip Manufacturing Campus</h2>
-<a name="story-29374"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTSMC-Wei-Getty.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment in its Arizona chip-manufacturing campus during a groundbreaking ceremony for its fifth facility. The new funding raises the company's total planned investment in the Phoenix site to $265 billion as it scales domestic production of advanced semiconductors.</p><p>Executives from major tech customers, including Apple, AMD, Broadcom, and Qualcomm, attended the event alongside company leadership to highlight the expansion of the U.S. manufacturing ecosystem. The site builds on TSMC's initial $12 billion commitment made in 2020 to establish advanced chip fabrication capabilities within the United States.</p>
-<p>Dec 4 · <a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
