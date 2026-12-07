@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-06T21:43:00+00:00</updated>
+  <updated>2026-12-07T03:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Moore Threads Delivers 20,000 GPUs for AI Cluster</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster::v241</id>
+    <published>2026-12-07T03:35:00+00:00</published>
+    <updated>2026-12-07T03:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fserverflow.ru%2Fupload%2Fiblock%2Fe6b%2Fxt6k18yj44a2mhqpwnlhxkgvsp2k88nf%2Fmoore-thread-mtt-s5000.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster">bloomberg.com</a></small></p><hr/><p>Chinese chipmaker Moore Threads Technology Co. has completed the delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, marking its largest batch delivery for such a project.</p><p>According to a regulatory filing, the cluster is built using the company's MTTS5000 GPUs and has been fully installed and powered on following feedback from an unnamed customer.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fserverflow.ru%2Fupload%2Fiblock%2Fe6b%2Fxt6k18yj44a2mhqpwnlhxkgvsp2k88nf%2Fmoore-thread-mtt-s5000.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 11:02 UTC | #29483</small>]]></content>
+  </entry>
   <entry>
     <title>Vibe-Coding Startup Anything Shuts Down AI App Builder</title>
     <link href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Moore Threads Delivers 20,000 GPUs for AI Cluster</h2>
+<a name="story-29483"><img src="https://wsrv.nl/?url=https%3A%2F%2Fserverflow.ru%2Fupload%2Fiblock%2Fe6b%2Fxt6k18yj44a2mhqpwnlhxkgvsp2k88nf%2Fmoore-thread-mtt-s5000.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese chipmaker Moore Threads Technology Co. has completed the delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, marking its largest batch delivery for such a project.</p><p>According to a regulatory filing, the cluster is built using the company's MTTS5000 GPUs and has been fully installed and powered on following feedback from an unnamed customer.</p>
+<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Vibe-Coding Startup Anything Shuts Down AI App Builder</h2>
 <a name="story-29471"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Flaunchdarkly%2FZ-w23ndAxsiBwMhW_mobile-img--GuardedReleaseUI.png%3Fauto%3Dformat%2Ccompress%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Vibe-coding startup Anything is shutting down its AI-powered app builder and winding down its operations just over a year after raising funding at a $100 million valuation. The company has notified users that its app editor will be disabled, hosting services will end, and unmigrated projects will be permanently deleted.</p><p>Founded by Dhruv Amin and Marcus Lowe, Anything launched its platform last year and quickly scaled, later expanding into AI agent deployment with a product called Skydive. The closure follows a turbulent period that included being removed from Apple's App Store twice and comes amid a broader wave of contraction and pivots among AI app-building startups.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29374"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTSMC-Wei-Getty.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment in its Arizona chip-manufacturing campus during a groundbreaking ceremony for its fifth facility. The new funding raises the company's total planned investment in the Phoenix site to $265 billion as it scales domestic production of advanced semiconductors.</p><p>Executives from major tech customers, including Apple, AMD, Broadcom, and Qualcomm, attended the event alongside company leadership to highlight the expansion of the U.S. manufacturing ecosystem. The site builds on TSMC's initial $12 billion commitment made in 2020 to establish advanced chip fabrication capabilities within the United States.</p>
 <p>Dec 4 · <a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>YouTube Discusses Opening Ad Sales to Outside Tech Platforms</h2>
-<a name="story-29348"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfZko9Iut6AM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>YouTube is reportedly in preliminary talks to allow outside ad technology platforms like Yahoo and The Trade Desk to sell its ad inventory, with a potential launch as early as the first quarter. For more than a decade, the platform has exclusively required advertisers to purchase and manage ad space using Google's proprietary tools.</p><p>The discussions come amid slowing ad revenue growth as advertisers increasingly spread their budgets across competing digital video and social media services. Opening its inventory to third-party platforms could help the platform capture broader demand and accelerate monetization.</p>
-<p>Dec 4 · <a href="https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo">theinformation.com</a></p>
 <br clear="all" />
 
 ---
