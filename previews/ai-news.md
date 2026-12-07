@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Fourth Annual BabyLM Challenge Highlights Limitations of AI Language Learning</h2>
+<a name="story-29467"><img src="https://wsrv.nl/?url=https%3A%2F%2Faclanthology.org%2Fthumb%2F2023.conll-babylm.29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The article examines findings from the fourth annual BabyLM Challenge, an event evaluating artificial intelligence models trained on a restricted corpus of roughly 100 million words, comparable to what a 10-year-old child encounters. The results demonstrate that current AI models remain significantly less efficient than human children at acquiring language rules and meaning.</p><p>While previous competition years saw temporary performance spikes when models made excessive passes over the training data, capping those learning loops caused scores to drop. The ongoing challenge highlights a fundamental gap between brute-force computational scaling in machine learning and the cognitive efficiency of human language acquisition.</p>
+<p>Dec 6 · <a href="https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507">theconversation.com</a></p>
+<br clear="all" />
+
+<h2>Microsoft Releases MAI Transcribe 2.5 Speech Recognition Model</h2>
+<a name="story-29481"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.ai%2Fwp-content%2Fuploads%2F2026%2F12%2FFrame_2147265679.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microsoft AI has released MAI Transcribe 2.5, an upgraded speech recognition model that outperforms its predecessor across speed, accuracy, and speaker diarization. The model supports 65 languages, incorporates 10,000-term keyword biasing, and transcribes an hour of audio in under six seconds while priced at $0.10 per hour.</p><p>The system reduces the word error rate by 23% compared to MAI Transcribe 2 and cuts the word diarization error rate by 66% in complex meetings. Available through platforms like Microsoft Foundry and OpenRouter, the model ranks first on the FLEURS benchmark across 64 languages and demonstrates strong performance in noisy, real-world audio conditions.</p>
+<p>Dec 6 · <a href="https://microsoft.ai/news/mai-transcribe-2-5/">microsoft.ai</a> | <a href="https://news.ycombinator.com/item?id=50780836">hacker news</a></p>
+<br clear="all" />
+
 <h2>Arjun Kumar Examines the Bitter Lesson for Agent Memory</h2>
 <p>Arjun Kumar explores how complex agent memory systems often underperform simpler, more general approaches, drawing parallels to Richard Sutton's "The Bitter Lesson." By allowing an agent to run SQL queries and full-text search directly over an immutable event log without prior encoding or consolidation, performance matches or exceeds specialized memory architectures across major benchmarks.</p><p>The research evaluates raw-log retrieval setups across diverse benchmarks like DolphinBench, LongMemEval, and BEAM using OpenAI frontier models. The findings suggest that deferring information compression until query time prevents the loss of task-relevant data, allowing memory capabilities to scale naturally alongside model intelligence.</p>
 <p>Dec 6 · <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">hatchery.build</a> | <a href="https://news.ycombinator.com/item?id=50779419">hacker news</a></p>
@@ -81,17 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Unsloth Releases Qwen4 35B-A3B Model Support</h2>
 <p>Unsloth has released support for the Qwen4 35B-A3B model, a 35B mixture-of-experts model featuring 3 billion active parameters, vision capabilities, and a one-million-token context window. The update introduces Dynamic v3.1 GGUFs for local execution, alongside multi-token prediction enabled for faster decoding.</p><p>Additional updates include support for LoRA training directly on downloaded GGUFs, the integration of the ExLlamaV3 and Strata inference engines, and text-based image and video search in knowledge bases using EmbeddingGemma 2. The system also optimizes memory usage by maintaining Engram data in RAM when space permits and moving it to SSD storage under resource constraints.</p>
 <p>Dec 4 · <a href="https://unsloth.ai/docs/new/changelog#qwen4">unsloth.ai</a> | <a href="https://news.ycombinator.com/item?id=50755448">hacker news</a></p>
-<br clear="all" />
-
-<h2>Google Releases MedGemma 2 Open Health AI Model</h2>
-<a name="story-29263"><img src="https://wsrv.nl/?url=https%3A%2F%2Fofficechai.com%2Fwp-content%2Fuploads%2F2025%2F07%2Fimage-15.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has released MedGemma 2, an open model designed for health AI developers to build clinical tools that assist practitioners in real-world workflows. Built on Gemma 4, the model features native capabilities for querying electronic health records using FHIR standards, evaluating clinical scores from medical guidelines, and citing institutional literature while operating with clinician oversight.</p><p>The model is available in two configurations, including a 26 billion parameter mixture-of-experts model optimized for server and local hosting, and an E4B version designed for offline on-device deployment on mobile devices and laptops. Developers can access MedGemma 2 through various ecosystems including Hugging Face, Ollama, and Google Cloud's Gemini platform, expanding upon its predecessor used globally in diverse clinical settings.</p>
-<p>Dec 3 · <a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ybzmnu/google_releases_medgemma_2_their_most_advanced/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>Emergent Launches AI Agent for Automated Google Ads Campaigns</h2>
-<p>Vibe-coding startup Emergent has launched an AI agent designed to create, run, and optimize Google Ads campaigns directly for its users. The feature follows a similar integration rolled out by rival platform Replit, marking a broader strategic push among AI coding startups to expand beyond software generation into customer acquisition and business management.</p><p>While the tools aim to create new revenue streams through ad management fees and increased AI token consumption, industry experts warn they could exacerbate digital advertising fraud and flood the web with low-quality, AI-generated sites. Emergent plans to eventually open its advertising tools to businesses outside its platform while absorbing high operating costs and burning cash amid intense market competition.</p>
-<p>Dec 3 · <a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
