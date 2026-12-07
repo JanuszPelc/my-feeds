@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Vibe-Coding Startup Anything Shuts Down AI App Builder</h2>
+<a name="story-29471"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Flaunchdarkly%2FZ-w23ndAxsiBwMhW_mobile-img--GuardedReleaseUI.png%3Fauto%3Dformat%2Ccompress%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Vibe-coding startup Anything is shutting down its AI-powered app builder and winding down its operations just over a year after raising funding at a $100 million valuation. The company has notified users that its app editor will be disabled, hosting services will end, and unmigrated projects will be permanently deleted.</p><p>Founded by Dhruv Amin and Marcus Lowe, Anything launched its platform last year and quickly scaled, later expanding into AI agent deployment with a product called Skydive. The closure follows a turbulent period that included being removed from Apple's App Store twice and comes amid a broader wave of contraction and pivots among AI app-building startups.</p>
+<p>Dec 6 · <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">techcrunch.com</a> | <a href="https://www.anything.com/docs/closure">anything.com</a></p>
+<br clear="all" />
+
 <h2>Intel Xe3 and Apple M2 Bfloat16 Performance Compared by Antonin</h2>
 <p>A personal benchmark analysis by Antonin compares the deep learning performance of an Intel Core Ultra 7 processor featuring an integrated Intel Xe3 GPU against a MacBook Air powered by an Apple M2 chip. Running a PyTorch test script measuring matrix multiplication, multi-layer perceptron forward passes, attention, and training steps, the evaluation reveals a massive performance gap in bfloat16 operations.</p><p>The Intel Xe3 GPU achieves 17.30 TFLOPS on bfloat16 matrix multiplication compared to 1.25 TFLOPS on the Apple M2, a nearly fourteenfold difference driven by the presence of native bfloat16 matrix hardware on the Intel platform. Conversely, the M2 relies on software conversion to float32 for bfloat16 tasks due to its lack of a native bfloat16 matrix path, though it performs competitively in float32 and float16 operations.</p>
 <p>Dec 6 · <a href="https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/">carette.xyz</a> | <a href="https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29348"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfZko9Iut6AM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>YouTube is reportedly in preliminary talks to allow outside ad technology platforms like Yahoo and The Trade Desk to sell its ad inventory, with a potential launch as early as the first quarter. For more than a decade, the platform has exclusively required advertisers to purchase and manage ad space using Google's proprietary tools.</p><p>The discussions come amid slowing ad revenue growth as advertisers increasingly spread their budgets across competing digital video and social media services. Opening its inventory to third-party platforms could help the platform capture broader demand and accelerate monetization.</p>
 <p>Dec 4 · <a href="https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Chinese AI Startups StepFun and Infinigence Halt Hong Kong IPO Plans Amid Shanghai Investigation</h2>
-<a name="story-29343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStepFun-Event-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese artificial intelligence startups StepFun and Infinigence have halted their plans for Hong Kong initial public offerings following the anti-graft investigation into Shanghai Communist Party chief Chen Jining. The suspension coincides with a broader regulatory review of technology investments linked to Chen's tenure in the financial hub.</p><p>Neither company has been accused of wrongdoing, and representatives for both firms declined to comment on the matter. The sudden freezes illustrate how shifting political conditions and heightened oversight can abruptly disrupt major financial maneuvers across China's technology sector.</p>
-<p>Dec 4 · <a href="https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/">reuters.com</a></p>
 <br clear="all" />
 
 ---
