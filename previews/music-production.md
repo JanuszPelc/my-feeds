@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Best Service Updates Forest Kingdom 3 and NADA</h2>
+<a name="story-29560"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fforest-kingdom-3-4-0.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Best Service has released free version 3.4.0 for Forest Kingdom 3 and version 1.3.0 for NADA within its Engine Audio portfolio. Both updates deliver new soundscapes and feature enhancements for existing customers.</p><p>The Forest Kingdom 3 update introduces a redesigned interface, 20 new soundscapes from the Totem Library, and an additional Totem Flute, bringing the library total to 230 soundscapes, over 430 patches, and 300 MIDI grooves. Meanwhile, the NADA update adds new microtuning options, the Singing Steel instrument, and 30 additional soundscapes.</p>
+<p>Dec 7 · <a href="https://www.kvraudio.com/news/best-service-updates-forest-kingdom-3-to-v3-4-0-and-nada-to-v1-3-0-70408?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70408">kvraudio.com</a></p>
+<br clear="all" />
+
+<h2>Fisound Releases Charm Dual Filter Plugin</h2>
+<a name="story-29567"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcharm_kvr_800x450.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audio developer Fisound has released Charm, a free stereo filter plugin for macOS, Windows, and Linux. The dual filter is built using measurements taken from a 1977 Yamaha CS-60 synthesizer, providing musical sound shaping across various audio sources.</p><p>Available in AU, VST3, CLAP, and AAX formats, the plugin is designed for subtle character and musicality rather than extreme filtering effects or strict hardware emulation.</p>
+<p>Dec 7 · <a href="https://www.kvraudio.com/news/fisound-releases-charm---free-dual-filter-plugin-70409?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70409">kvraudio.com</a> | <a href="https://fisound.com/pages/charm">fisound.com</a></p>
+<br clear="all" />
+
 <h2>Kavinsky Personal Music Gear and Vinyl Collection to Be Sold at Auction</h2>
 <a name="story-29551"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkavinsky%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A personal collection of music records, gear, and studio equipment belonging to the late French electronic artist Kavinsky is scheduled to be auctioned by TAJAN in Paris in February 2027. Assembled with the assistance of his family, the collection features his complete music studio workspace alongside film memorabilia, toys, and arcade machines.</p><p>Public exhibitions of the items will open on January 27, 2027, preceding the auction events from February 4 to 12. A portion of the proceeds from the sales will be donated to the French Society for the Protection of Animals (SPA), fulfilling his family's wish for the items to be acquired by passionate collectors.</p>
@@ -83,17 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29373"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.topmediai.com%2Ftopmediai%2Fassets%2Farticle%2Fyoutube-music-ai-introduction-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>YouTube has announced policy changes that exclude fully AI-generated tracks from subscription payouts, aiming to redirect funds toward human creators. The platform stated that a surge in low-effort automated music has been drawing royalties away from artists.</p><p>Alongside the payout adjustments, the platform is rolling out new measures including a vocal likeness detection tool and algorithms designed to recommend higher-quality human-made music. These updates reflect broader industry efforts to manage the impact of generative artificial intelligence on streaming platforms.</p>
 <p>Dec 5 · <a href="https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2">ft.com</a> | <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">blog.youtube</a> | <a href="https://www.reddit.com/r/technology/comments/1yd0b4s/youtube_plans_to_demonetize_ai_music_across/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Headliner Releases R2 and R4 Mark II Rotary Mixers</h2>
-<a name="story-29349"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fheadliner-r2-mk2-thomann%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Headliner has announced Mark II versions of its R2 and R4 analog rotary DJ mixers, introducing upgraded click-free filters, switchable phono and line inputs, and darker wooden side panels. The updated filter circuits are designed to allow smoother blending between tracks without activation clicks or pops.</p><p>Both models retain core features from the originals, including ALPS potentiometers and three-band isolator EQs, while expanding connectivity by allowing turntables, digital media players, or drum machines to share channels via a toggle switch. The R2 Mark2 is available now through retailers, with the four-channel R4 Mark2 scheduled to arrive in January 2027.</p>
-<p>Dec 4 · <a href="https://musictech.com/news/gear/headliners-budget-friendly-r2-and-r4-rotary-mixers-just-got-a-glow-up/">musictech.com</a></p>
-<br clear="all" />
-
-<h2>Riemann Dub Techno 5 Sample Pack Available for Free</h2>
-<p>Riemann Kollektion is offering its 458 MB sample pack, Riemann Dub Techno 5, as a free download for a limited time. Normally valued at €29.95, the collection includes 293 24-bit WAV files and 36 MIDI files designed for electronic music production.</p><p>The contents feature bass, synth, vocal, and drum loops alongside individual one-shots and MIDI parts for bass and synth tracks. The audio files are provided royalty-free for commercial music releases under a license that prohibits redistribution or resale as part of another sample pack.</p>
-<p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/">bedroomproducersblog.com</a> | <a href="https://riemannkollektion.com/products/riemann-dub-techno-5-loops-oneshots-midi">riemannkollektion.com</a></p>
 <br clear="all" />
 
 ---
