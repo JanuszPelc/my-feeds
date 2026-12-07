@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>AI Data Startup Datology Raises $100 Million at a $1 Billion Valuation</h2>
+<a name="story-29529"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datologyai.com%2F_next%2Fimage%3Furl%3D%2Fapi%2Fmedia%2Ffile%2Ftable2.webp%3F2025-10-03T12%3A34%3A14.845Z%26w%3D3840%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>DatologyAI, a startup that curates data for training AI models, has raised $100 million in a Series B round at a $1 billion valuation. The company's approach centers on curating and generating training data inside customers' own private clouds, a design it positions as reducing the compute needed to build models and keeping enterprise data within customer-controlled environments.</p><p>The round was co-led by Bain Capital Ventures and New Enterprise Associates, per search summaries of related coverage, with Battery Ventures also participating according to one outlet. Secondary write-ups report the company's annual recurring revenue has passed $30 million after roughly tenfold growth in 2026, and that it follows a $46 million Series A announced earlier on the company's blog. Coverage of the round varies in how it frames Datology's claim of large efficiency gains, with at least one outlet fact-checking the company's stated 100x figure.</p>
+<p>Dec 7 · <a href="https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Koç Holding Agrees to Acquire 75% Stake in Güntner Group for $1.8 Billion</h2>
 <a name="story-29526"><img src="https://wsrv.nl/?url=https%3A%2F%2Fguntner.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fcms.guntner.com%2Fvolumes%2Fimages%2Fexpert_article_lab_header.jpg%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Turkish conglomerate Koç Holding AS has agreed to acquire a 75% controlling interest in German cooling systems manufacturer Güntner Group GmbH from A-HEAT Allied Heat Exchange Technology AG for €1.69 billion ($1.83 billion). Seller A-HEAT will retain the remaining 25% stake in the company upon completion of the deal.</p><p>The acquisition positions Koç to capitalize on surging global demand for industrial and data center cooling infrastructure driven by artificial intelligence. The transaction is part of the conglomerate's broader expansion strategy in advanced manufacturing and climate technology sectors.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29313"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc4.legalinsurrection.com%2Fwp-content%2Fuploads%2F2025%2F01%2FElon-Musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elon Musk donated a record $486 million to super PACs and political committees supporting Republican candidates during the 2026 midterm elections. According to Federal Election Commission filings, this spending makes him the cycle's largest individual contributor, surpassing his 2024 campaign donations by nearly $200 million.</p><p>The total includes an additional $41 million spent in the final days before the election, directed toward groups such as America PAC and the Senate Leadership Fund. Final fundraising figures may continue to increase as committees submit their late-cycle financial reports.</p>
 <p>Dec 4 · <a href="https://www.bloomberg.com/news/articles/2026-12-04/musk-gave-record-486-million-to-super-pacs-in-midterm-elections">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Coinbase CEO Brian Armstrong Calls Code Red Over Post-Quantum Cryptography</h2>
-<a name="story-29305"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b11d26a8af5445f55e0e93b%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Coinbase CEO Brian Armstrong issued a code red memo urging employees to make the transition to post-quantum cryptography a top priority. The internal directive followed an advisory from the National Security Agency urging operators of national security systems to accelerate their migration to quantum-resistant security measures.</p><p>Armstrong noted that there is no immediate threat to cryptocurrency and stated that Coinbase has been preparing for these system upgrades for years. The move coincides with broad backing from major technology companies, including Amazon, Apple, Google, and Microsoft, supporting the U.S. government's push toward post-quantum digital defenses.</p>
-<p>Dec 4 · <a href="https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12">businessinsider.com</a></p>
 <br clear="all" />
 
 ---
