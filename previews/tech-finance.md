@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Global Banks Face $25B Cybersecurity Overhaul Amid Frustration Over AI Vulnerabilities</h2>
+<a name="story-29519"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwitfame.com%2Fwp-content%2Fuploads%2F2025%2F03%2FDALL%C2%B7E-2025-03-06-15.17.45-A-futuristic-digital-illustration-depicting-AI-powered-cybersecurity-in-the-banking-sector.-The-image-features-a-high-tech-bank-vault-secured-by-a-glo.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Global financial institutions are expressing growing frustration over the costs associated with protecting their systems from AI-driven cyber threats, particularly when paying frontier artificial intelligence laboratories to patch vulnerabilities created by new technology. According to estimates by Boston Consulting Group, the banking sector faces a multibillion-dollar cybersecurity overhaul sooner than previously anticipated.</p><p>BCG estimates that global banks could face a $25 billion bill to accelerate their cybersecurity upgrades to address these AI-exposed risks, a significantly higher cost than a more orderly transition would require. Industry leaders have criticized the dynamic of relying on major technology providers to secure systems against threats amplified by advanced artificial intelligence models.</p>
+<p>Dec 7 · <a href="https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1">ft.com</a></p>
+<br clear="all" />
+
 <h2>QIZ Security Raises $19 Million Series A to Expand Cryptographic Posture Management</h2>
 <a name="story-29537"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyber.pondgroup.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fsecurity-posture-management.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>QIZ Security has raised $19 million in a Series A funding round led by Team8, bringing its total funding to $36 million. The cybersecurity startup provides a cryptographic posture management platform that helps enterprises audit their encryption systems, assess vulnerabilities, and plan migrations to post-quantum standards.</p><p>The funding comes amid rising anxiety over potential cyber threats from AI and vulnerabilities in legacy encryption infrastructure. Co-founded by Itan Barmes, QIZ intends to use the new capital to expand its operations and scale its team as demand grows following recent warnings and transition guidelines issued by government agencies and tech companies.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29237"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbeststartup.us%2Fwp-content%2Fuploads%2F2026%2F06%2F2f7875f3-49b4-4e07-bac1-40f250c5b646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Artificial intelligence startup Baseten has raised $3 billion across two tranches, securing valuations of $26 billion and $30 billion. The new capital more than doubles the company's previous $13 billion valuation from June and brings its total funding past $5 billion.</p><p>Backed by Nvidia, Baseten provides infrastructure for enterprises to run AI inference workloads. The rapid valuation growth highlights sustained investor demand for specialized platforms that facilitate scalable model deployment.</p>
 <p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Method Security Raises $140 Million Series B Funding</h2>
-<a name="story-29223"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpinpointsearchgroup.com%2Fwp-content%2Fuploads%2F2021%2F04%2FQ1-2021_Cyber-Security-Funding-Chart-1024x668.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Method Security has raised $140 million in a Series B funding round led by Thrive Capital and Elad Gil, bringing the cybersecurity startup's valuation to $1.4 billion. Founded by former Palantir employees, the company deploys artificial intelligence and forward-deployed engineers to secure critical institutions and infrastructure.</p><p>The latest financing follows previous funding rounds and underscores growing investor interest in AI-driven tools designed to protect essential services. Method Security focuses on building autonomous systems tailored for government agencies and enterprise-level cyber resilience.</p>
-<p>Dec 3 · <a href="https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?st=nJJqfF&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---

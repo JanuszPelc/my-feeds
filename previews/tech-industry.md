@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Latin America Sees Rapid Data Center Expansion Driven by Renewable Energy</h2>
+<a name="story-29518"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdnimg.bnamericas.com%2FwbbLkgmmWgdfTvyATCLvtQanLYXVAteLojpeUGyFkgiMdMgxESBQNfakeTYyGcep.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Latin America is experiencing a significant surge in data center development, with more than 80 facilities planned or under construction in Brazil alone. Unlike regions facing fierce community and environmental pushback against power-hungry artificial intelligence infrastructure, local governments in Latin America are actively courting these investments for the jobs and economic growth they provide.</p><p>The region's rapid expansion is heavily supported by its energy grid, where approximately 90% of Brazil's electricity is derived from renewable sources. This clean energy advantage has attracted massive projects, including a planned $40 billion infrastructure complex by ByteDance, positioning the region as an increasingly vital hub for global technology companies seeking sustainable expansion.</p>
+<p>Dec 7 · <a href="https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308?st=WX56Tein">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Dario Amodei Disputes Criticism of Anthropic&#x27;s Actions on Frontier AI Legislation</h2>
 <a name="story-29507"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmetr.org%2Fassets%2Fimages%2Fcommon_elements_report.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic CEO Dario Amodei responded publicly to criticism from Charlie Bullock, who argued that Anthropic should be judged on its actions rather than on what its leadership says about frontier AI safety legislation. Amodei thanked critics for pushing for strong guardrails on AI but stated he strongly disagrees with the claims, asserting they are "not correct" about what Anthropic will do, and committing that the company will support the five elements he had outlined. The post itself is truncated in the available text, with only its opening and the quoted criticism visible.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Doomers AI Charges Six Figures to Orchestrate Viral Product Launches on X</h2>
 <p>Tech companies including TypeSafe AI and Tavus have paid marketing agencies like Doomers AI between $100,000 and $200,000 to orchestrate viral product announcements on X. Rather than achieving organic buzz, these campaigns coordinate dozens of technical creator accounts to post simultaneously within a narrow one-hour launch window.</p><p>By leveraging pre-vetted creator networks with established technical audiences, agencies exploit X's algorithmic emphasis on rapid early engagement. Creators charge hundreds to thousands of dollars per post based on view metrics, allowing well-funded startups to bypass ad blockers and manufacture widespread visibility that simulates organic traction.</p>
 <p>Dec 5 · <a href="https://tornikeo.com/your-attention-costs-100k/">tornikeo.com</a> | <a href="https://news.ycombinator.com/item?id=50772169">hacker news</a></p>
-<br clear="all" />
-
-<h2>Amazon Announces Trainium3SR Inference Chip and Ergo Open-Weights Model</h2>
-<a name="story-29408"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmashdigi.com%2Fwp-content%2Fuploads%2FIMG_1730_format.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon announced key hardware and model developments at its Re:Invent 2026 conference, highlighted by the Trainium3SR SRAM-based low-latency decode chip and the 1.1-trillion-parameter open-weights model, Amazon Ergo. Operating under the Annapurna silicon group, which now operates as a separate organization under CEO Andy Jassy, Amazon is preparing to sell its custom silicon externally on a merchant basis.</p><p>The Trainium3SR chip pairs with Trainium3 to accelerate AI inference, utilizing 4GB of SRAM per package to deliver speeds up to 2,200 tokens per second for Ergo. Meanwhile, the Ergo mixture-of-experts model employs a conservative architecture optimized for training stability and performance, incorporating ReLU² activation and variance-preserving residual gating.</p>
-<p>Dec 5 · <a href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna">newsletter.semianalysis.com</a> | <a href="https://aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip">aboutamazon.com</a></p>
 <br clear="all" />
 
 ---
