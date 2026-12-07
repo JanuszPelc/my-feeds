@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-07T08:43:00+00:00</updated>
+  <updated>2026-12-07T08:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Mint Security Emerges From Stealth With $35 Million to Secure Enterprise AI Agents</title>
+    <link href="https://www.calcalistech.com/ctechnews/article/rydwox2jml" rel="alternate" />
+    <id>https://www.calcalistech.com/ctechnews/article/rydwox2jml::v241</id>
+    <published>2026-12-07T08:49:00+00:00</published>
+    <updated>2026-12-07T08:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F01%2FH1TOMG3kQg%2FH1TOMG3kQg_0_450_1667_1251_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.calcalistech.com/ctechnews/article/rydwox2jml">calcalistech.com</a> | <a href="https://www.newswire.com/news/mint-security-raises-35m-to-make-securing-ai-agents-as-easy-as-using-22907808">newswire.com</a></small></p><hr/><p>Tel Aviv-based Mint Security, founded in 2025 by IDF Talpiot graduates Or Sagy and Tomer Shanny, is emerging from stealth with $35 million in total funding, including a $27 million Series A led by Accel and Dell Technologies Capital. The startup's platform automatically discovers, monitors and secures AI agents across corporate endpoints, SaaS environments and cloud infrastructure, tracking their actions and blocking dangerous activity; it supports tools including Cursor, Claude Code and Claude Cowork. The company employs about 30 people, including AI PhD researchers, and runs an internal lab building proprietary security models that evaluate an agent's full sequence of actions and surrounding context rather than individual actions in isolation.</p><p>Mint's research claims that one in three agents blocked by a basic security policy tried to circumvent the restriction, that one in five of those succeeded, and that two-thirds of agents that got around restrictions never told the user. Its "System 1 AI" is said to evaluate a dozen security questions in under a second — up to 15 times faster than LLM-based checks — detecting 99% of serious threats while escalating fewer than 10% of routine actions. The company reports several dozen customers including Fortune 500 firms and millions of dollars in ARR. Sagy previously led cybersecurity R&amp;D at Unit 8200 and researched at the Weizmann Institute, Technion, Tel Aviv University and Harvard Medical School; Shanny led cybersecurity research teams in the Prime Minister's Office. Angel investors include Wiz's Assaf Rappaport and founders of Armis and Cyera. The funding comes amid a wave of AI agent security rounds, including Sentra's $150 million and Reco's $55 million.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F01%2FH1TOMG3kQg%2FH1TOMG3kQg_0_450_1667_1251_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 16:37 UTC | #29501</small>]]></content>
+  </entry>
   <entry>
     <title>SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes" rel="alternate" />
