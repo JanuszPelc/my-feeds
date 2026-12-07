@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Koç Holding Agrees to Acquire 75% Stake in Güntner Group for $1.8 Billion</h2>
+<a name="story-29526"><img src="https://wsrv.nl/?url=https%3A%2F%2Fguntner.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fcms.guntner.com%2Fvolumes%2Fimages%2Fexpert_article_lab_header.jpg%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Turkish conglomerate Koç Holding AS has agreed to acquire a 75% controlling interest in German cooling systems manufacturer Güntner Group GmbH from A-HEAT Allied Heat Exchange Technology AG for €1.69 billion ($1.83 billion). Seller A-HEAT will retain the remaining 25% stake in the company upon completion of the deal.</p><p>The acquisition positions Koç to capitalize on surging global demand for industrial and data center cooling infrastructure driven by artificial intelligence. The transaction is part of the conglomerate's broader expansion strategy in advanced manufacturing and climate technology sectors.</p>
+<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet">bloomberg.com</a> | <a href="https://www.koc.com.tr/media-center/latest-news/2026/agreement-to-acquire-a-majority-stake-in-guntner-group">koc.com.tr</a></p>
+<br clear="all" />
+
 <h2>Blue Origin Raises $10 Billion in First Outside Funding Round at $140 Billion Valuation</h2>
 <p>Blue Origin has raised more than $10 billion in its first-ever external funding round, achieving a valuation of over $140 billion. The round included investments from Amazon, Coatue, Accel, OpenAI, and Nvidia, alongside a reported $2 billion personal investment from founder Jeff Bezos.</p><p>Contributed funds support the rocket company's ongoing push to scale operations and challenge SpaceX's dominant position in the commercial launch market. The participation of prominent technology firms underscores the growing alignment between major artificial intelligence players and heavy aerospace infrastructure.</p>
 <p>Dec 7 · <a href="https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3">ft.com</a> | <a href="https://cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html">cnbc.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29305"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b11d26a8af5445f55e0e93b%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Coinbase CEO Brian Armstrong issued a code red memo urging employees to make the transition to post-quantum cryptography a top priority. The internal directive followed an advisory from the National Security Agency urging operators of national security systems to accelerate their migration to quantum-resistant security measures.</p><p>Armstrong noted that there is no immediate threat to cryptocurrency and stated that Coinbase has been preparing for these system upgrades for years. The move coincides with broad backing from major technology companies, including Amazon, Apple, Google, and Microsoft, supporting the U.S. government's push toward post-quantum digital defenses.</p>
 <p>Dec 4 · <a href="https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12">businessinsider.com</a></p>
-<br clear="all" />
-
-<h2>AI Coding Startup Cognition Valued at $78 Billion in New Funding Round</h2>
-<a name="story-29265"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-08864079%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Artificial intelligence coding startup Cognition AI Inc. has raised more than $3 billion in a new funding round that values the company at $78 billion. The latest investment significantly increases the firm's valuation from $48 billion in September and $26 billion in May, alongside growth in its annualized revenue run rate to over $1.4 billion.</p><p>The rapid surge in valuation reflects surging demand for automated software development tools and AI coding agents. Investors in the financing round include Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures, and Avenir.</p>
-<p>Dec 3 · <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round">bloomberg.com</a> | <a href="https://cognition.com/blog/cognition-at-78b">cognition.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-07T15:26:00+00:00</updated>
+  <updated>2026-12-07T15:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Koç Holding Agrees to Acquire 75% Stake in Güntner Group for $1.8 Billion</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet::v241</id>
+    <published>2026-12-07T15:56:00+00:00</published>
+    <updated>2026-12-07T15:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fguntner.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fcms.guntner.com%2Fvolumes%2Fimages%2Fexpert_article_lab_header.jpg%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet">bloomberg.com</a> | <a href="https://www.koc.com.tr/media-center/latest-news/2026/agreement-to-acquire-a-majority-stake-in-guntner-group">koc.com.tr</a></small></p><hr/><p>Turkish conglomerate Koç Holding AS has agreed to acquire a 75% controlling interest in German cooling systems manufacturer Güntner Group GmbH from A-HEAT Allied Heat Exchange Technology AG for €1.69 billion ($1.83 billion). Seller A-HEAT will retain the remaining 25% stake in the company upon completion of the deal.</p><p>The acquisition positions Koç to capitalize on surging global demand for industrial and data center cooling infrastructure driven by artificial intelligence. The transaction is part of the conglomerate's broader expansion strategy in advanced manufacturing and climate technology sectors.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fguntner.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fcms.guntner.com%2Fvolumes%2Fimages%2Fexpert_article_lab_header.jpg%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 21:29 UTC | #29526</small>]]></content>
+  </entry>
   <entry>
     <title>Blue Origin Raises $10 Billion in First Outside Funding Round at $140 Billion Valuation</title>
     <link href="https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3" rel="alternate" />

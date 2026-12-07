@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-07T14:51:00+00:00</updated>
+  <updated>2026-12-07T16:18:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Simon Thorne Explores Limitations of AI Scientific Expertise and Misinformation</title>
+    <link href="https://theconversation.com/ai-can-sound-like-an-expert-scientist-but-does-it-actually-know-what-its-talking-about-297312" rel="alternate" />
+    <id>https://theconversation.com/ai-can-sound-like-an-expert-scientist-but-does-it-actually-know-what-its-talking-about-297312::v241</id>
+    <published>2026-12-07T16:18:00+00:00</published>
+    <updated>2026-12-07T16:18:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FNsGrXNeoLq_lFBuAxiEyxNVneQLMpT73uVxA335gh55H1VhGIR58xzeNAZ7dRmrwl9kHiYFHEnfJlqsCyRcT-bhOttvSc1tCh4k_aKglHjfyJaS0UnoP-zVfxuMqTrupEIhdPdAbm_5rzJwpso69HOg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/ai-can-sound-like-an-expert-scientist-but-does-it-actually-know-what-its-talking-about-297312">theconversation.com</a></small></p><hr/><p>Recent studies on large language models highlight the gap between artificial intelligence sounding like an expert scientist and actually possessing genuine scientific understanding and practical judgment. Research by the Knowledge Observation Group demonstrates that while language models can reproduce fluent scientific language by identifying text patterns, they lack tacit knowledge and real-world sensibilities, such as recognizing when technically plausible explanations contradict physical reality.</p><p>Experiments show that custom models can be easily steered to present fringe concepts as authoritative fact, creating risks when AI tools are increasingly used to review literature and evaluate academic research. Without human expertise and independent scrutiny to verify claims, reliance on AI-generated evaluations could create feedback loops that lend unearned credibility to unreliable scientific assertions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FNsGrXNeoLq_lFBuAxiEyxNVneQLMpT73uVxA335gh55H1VhGIR58xzeNAZ7dRmrwl9kHiYFHEnfJlqsCyRcT-bhOttvSc1tCh4k_aKglHjfyJaS0UnoP-zVfxuMqTrupEIhdPdAbm_5rzJwpso69HOg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 21:31 UTC | #29568</small>]]></content>
+  </entry>
   <entry>
     <title>Irkutsk Lab Death Highlights Global Biosecurity and Transparency Gaps</title>
     <link href="https://theconversation.com/how-a-perfect-storm-of-fake-news-and-secrecy-could-help-fuel-the-next-pandemic-297309" rel="alternate" />
