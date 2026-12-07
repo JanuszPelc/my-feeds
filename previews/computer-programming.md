@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Anna Liberty Advocates for Comprehensive Software Documentation</h2>
+<a name="story-29594"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F116528270%2Foriginal%2Fe704aef814%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developer Anna Liberty argues that modern tech stacks suffer from fragmented, incomplete, and inaccessible documentation, preventing users and developers from fully understanding the systems they use. Contrasting the scattered help resources found across typical Linux distributions with the cohesive, man-page-centric approach of OpenBSD and the interactive design of Emacs, she emphasizes that documentation should be integrated directly into every subsystem and made uniformly accessible.</p><p>To address this issue, the essay proposes adopting practices like literate programming, treating documentation with the same priority as code, and leveraging standardized distribution channels such as man pages for command-line interfaces and the web for graphical applications. While acknowledging the significant upfront investment required, the author contends that centralized, cohesive documentation ultimately drives better bug reports, higher-quality contributions, and easier onboarding.</p>
+<p>Dec 7 · <a href="https://gracefulliberty.com/articles/document-everything/">gracefulliberty.com</a> | <a href="https://lobste.rs/s/y9vqdq/document_everything">lobsters</a></p>
+<br clear="all" />
+
 <h2>RMIT University&#x27;s Sans AI Font Fails Accessibility Standards for Screen Readers</h2>
 <a name="story-29592"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.fastcompany.com%2Fimage%2Fupload%2Ff_webp%2Cq_auto%2Cc_fit%2Cw_1024%2Fwp-cms-2%2F2026%2F07%2Fi-1-91574976-ghost-font.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>RMIT University's newly released anti-AI font, Sans AI, obscures text by replacing characters with random codes that render visually normal to sighted humans but appear completely blank to screen readers. Testing shows that assistive technologies like macOS VoiceOver report documents using the font as empty, violating Web Content Accessibility Guidelines regarding non-text content and images of text.</p><p>While the tool attempts to protect written works from automated web scraping, it inadvertently shuts out blind and low-vision readers who rely on programmatic text extraction. Ironically, the only fallback for affected users is using AI vision tools to paraphrase the page, shifting the accessibility burden onto disabled readers while failing to provide actual text.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Forester 6 Achieves 10x Build Performance Speedup</h2>
 <p>Forester 6 significantly improves build performance, reducing a full build of a reference scientific and mathematical hypertext forest from 15.6 seconds to 1.4 seconds. Developer Kento Okura outlines the architectural updates and optimizations implemented in the release to maximize processing efficiency.</p><p>The performance gains stem from a combination of OCaml 5 multicore utilization and single-threaded enhancements. Key updates include parallelizing the rendering routine using Eio.Domain_manager, caching foreign JSON blobs with OCaml's Marshal library, chunking workloads by tree size using longest-processing-time scheduling, and caching rendered HTML in Saturn hashtables.</p>
 <p>Dec 6 · <a href="https://www.forester-notes.org/K9UX/">forester-notes.org</a> | <a href="https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x">lobsters</a></p>
-<br clear="all" />
-
-<h2>OpenBridge Industrial User Interface Design System</h2>
-<a name="story-29457"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6849ac014efe446e56d1407f%2Fd9b01dc8-a698-427a-8828-dab14a5844b4%2Fopenbridge-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenBridge is an open-source design system and guideline built for creating safe, efficient, and scalable user interfaces in maritime and industrial workplaces. Originating from research projects backed by the Norwegian Research Council and the EU, the platform provides standardized components designed to improve operator efficiency and minimize human error.</p><p>The framework encompasses a core design library, code repositories, specialized icon sets, and documentation for real-world design challenges. By establishing consistent human-machine interface standards, OpenBridge aims to reduce training and development costs, ensure regulatory compliance, and support future technologies such as remote operations and augmented reality.</p>
-<p>Dec 6 · <a href="https://www.openbridge.no">openbridge.no</a> | <a href="https://news.ycombinator.com/item?id=50778049">hacker news</a></p>
 <br clear="all" />
 
 ---

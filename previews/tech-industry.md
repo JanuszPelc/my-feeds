@@ -94,7 +94,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Vibe-Coding Startup Anything Shuts Down AI App Builder</h2>
 <a name="story-29471"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Flaunchdarkly%2FZ-w23ndAxsiBwMhW_mobile-img--GuardedReleaseUI.png%3Fauto%3Dformat%2Ccompress%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Vibe-coding startup Anything is shutting down its AI-powered app builder and winding down its operations just over a year after raising funding at a $100 million valuation. The company has notified users that its app editor will be disabled, hosting services will end, and unmigrated projects will be permanently deleted.</p><p>Founded by Dhruv Amin and Marcus Lowe, Anything launched its platform last year and quickly scaled, later expanding into AI agent deployment with a product called Skydive. The closure follows a turbulent period that included being removed from Apple's App Store twice and comes amid a broader wave of contraction and pivots among AI app-building startups.</p>
-<p>Dec 6 · <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">techcrunch.com</a> | <a href="https://www.anything.com/docs/closure">anything.com</a></p>
+<p>Dec 6 · <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">techcrunch.com</a> | <a href="https://www.anything.com/docs/closure">anything.com</a> | <a href="https://news.ycombinator.com/item?id=50791485">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>CD Projekt Red Plans to Grow Developer Workforce Past 1,300 by 2027</h2>
+<a name="story-29541"><img src="https://wsrv.nl/?url=https%3A%2F%2Felchapuzasinformatico.com%2Fwp-content%2Fuploads%2F2024%2F04%2FRoadmap-CD-PROJEKT-RED-The-Witcher-Cyberpunk-y-nueva-IP-Sirius-Remake-Orion-y-Hadar.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>CD Projekt Red plans to increase its developer workforce by more than 20% to reach over 1,300 employees by the end of 2027, up from its current count of around 1,050. Chief Financial Officer Piotr Nielubowicz outlined the hiring strategy to support the studio's ongoing production pipeline.</p><p>The expanded workforce will bolster development on major concurrent projects, including the next mainline entry in The Witcher franchise, codenamed Polaris, which is currently targeting a 2028 release window.</p>
+<p>Dec 7 · <a href="https://www.reuters.com/technology/cd-projekt-red-plans-boost-developer-workforce-over-1300-by-end-2027-2026-12-07/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>The New York Times Company to Acquire Letterboxd for $330 Million</h2>
 <a name="story-29538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CbL5%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a11fada-a762-49f3-ba40-bfc90a935dd0_1309x798.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York Times Company has entered into an agreement to acquire the social film-recommendation platform Letterboxd for $330 million in cash. The transaction expands the publisher's digital portfolio beyond its core news operations into a community boasting 35 million monthly members.</p><p>The deal is expected to close in the first quarter of 2027, subject to customary closing conditions. Letterboxd is slated to remain a free platform for film fans to log movies, write reviews, and share watchlists.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29275"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt61f4923ddda4e3c4%2F6911d07165d9f3475e4cfe89%2FHalo_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Activision has acquired Methodical Games, a studio founded by industry veterans from Epic Games, Respawn Entertainment, and Infinity Ward, to lead development on the next mainline Halo title. Terms of the acquisition were not disclosed, though Activision president Robert Kostich described the studio as a natural fit for the franchise.</p><p>The studio purchase arrives amid a broader restructuring by Xbox that included extensive layoffs and the downsizing of Halo Studios following the release of Halo: Campaign Evolved. Methodical Games previously secured venture backing in 2023 to develop an open-world survival extraction game, though it remains unclear whether that project will continue or if the team's focus has shifted entirely to the Halo series.</p>
 <p>Dec 3 · <a href="https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title">gamedeveloper.com</a> | <a href="https://blog.activision.com/content/atvi/activision/atvi-touchui/web/en/blog/activision/2026/methodical-games-joins-activision-to-lead-development-of-the-next-halo">blog.activision.com</a></p>
-<br clear="all" />
-
-<h2>Activision Quality Assurance Testers Ratify First Union Contract</h2>
-<a name="story-29267"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcwad1.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_media_large%2Fpublic%2F2022-12%2F2022_-_awu_1.jpg.webp%3Fitok%3DIvAXfY4A&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Activision Quality Assurance–Communications Workers of America (AQAU-CWA) has ratified its first collective bargaining agreement with Activision, concluding two years of negotiations. The three-year contract covers 260 QA testers and successfully averts a planned strike following previous authorization votes.</p><p>The newly agreed-upon terms include guaranteed wage increases, formal grievance procedures, limits on mandatory crunch time, guardrails against unilateral AI implementation, and recall rights in the event of layoffs. Union representatives and labor leaders hailed the agreement as a significant milestone for video game industry labor organizing.</p>
-<p>Dec 3 · <a href="https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract">gamedeveloper.com</a> | <a href="https://cwa-union.org/news/releases/activision-quality-assurance-testers-ratify-first-video-game-contract-cwa">cwa-union.org</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-07T17:23:00+00:00</updated>
+  <updated>2026-12-07T17:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Anna Liberty Advocates for Comprehensive Software Documentation</title>
+    <link href="https://gracefulliberty.com/articles/document-everything/" rel="alternate" />
+    <id>https://gracefulliberty.com/articles/document-everything/::v241</id>
+    <published>2026-12-07T17:27:00+00:00</published>
+    <updated>2026-12-07T17:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F116528270%2Foriginal%2Fe704aef814%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://gracefulliberty.com/articles/document-everything/">gracefulliberty.com</a> | <a href="https://lobste.rs/s/y9vqdq/document_everything">lobsters</a></small></p><hr/><p>Software developer Anna Liberty argues that modern tech stacks suffer from fragmented, incomplete, and inaccessible documentation, preventing users and developers from fully understanding the systems they use. Contrasting the scattered help resources found across typical Linux distributions with the cohesive, man-page-centric approach of OpenBSD and the interactive design of Emacs, she emphasizes that documentation should be integrated directly into every subsystem and made uniformly accessible.</p><p>To address this issue, the essay proposes adopting practices like literate programming, treating documentation with the same priority as code, and leveraging standardized distribution channels such as man pages for command-line interfaces and the web for graphical applications. While acknowledging the significant upfront investment required, the author contends that centralized, cohesive documentation ultimately drives better bug reports, higher-quality contributions, and easier onboarding.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F116528270%2Foriginal%2Fe704aef814%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 23:35 UTC | #29594</small>]]></content>
+  </entry>
   <entry>
     <title>RMIT University's Sans AI Font Fails Accessibility Standards for Screen Readers</title>
     <link href="https://xogium.me/sans-ai-reads-fine-to-ai" rel="alternate" />

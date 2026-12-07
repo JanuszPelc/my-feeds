@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Cohere Releases Transcribe 2 and Nano Speech Recognition Models</h2>
 <a name="story-29550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fttslab.dev%2Fmodels%2Fcohere-transcribe%2Fopengraph-image-ahtocf%3Fd34fce8c586c1392&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Canadian AI company Cohere has released Transcribe 2, an updated version of its open-weight speech recognition model, alongside a smaller 450-million-parameter Nano variant designed to run on consumer devices. The updated 2-billion-parameter model features improved word error rates, word-level timestamps, and automatic language detection, while supporting both verbatim and clean transcriptions.</p><p>Cohere reports that Transcribe 2 ranks highly on HuggingFace’s OpenASR leaderboard and outperforms several proprietary alternatives. The model is also optimized to handle background noise, far-field speech, and echo, providing developers with open-source infrastructure for building dictation apps, voice notes, and meeting assistants.</p>
-<p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">techcrunch.com</a> | <a href="https://cohere.com/blog/transcribe-2">cohere.com</a></p>
+<p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">techcrunch.com</a> | <a href="https://cohere.com/blog/transcribe-2">cohere.com</a> | <a href="https://news.ycombinator.com/item?id=50799662">hacker news</a></p>
 <br clear="all" />
 
 <h2>European Carmakers Turn to AI Agents to Accelerate Vehicle Development</h2>
