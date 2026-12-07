@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Kavinsky Personal Music Gear and Vinyl Collection to Be Sold at Auction</h2>
+<a name="story-29551"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkavinsky%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A personal collection of music records, gear, and studio equipment belonging to the late French electronic artist Kavinsky is scheduled to be auctioned by TAJAN in Paris in February 2027. Assembled with the assistance of his family, the collection features his complete music studio workspace alongside film memorabilia, toys, and arcade machines.</p><p>Public exhibitions of the items will open on January 27, 2027, preceding the auction events from February 4 to 12. A portion of the proceeds from the sales will be donated to the French Society for the Protection of Animals (SPA), fulfilling his family's wish for the items to be acquired by passionate collectors.</p>
+<p>Dec 7 · <a href="https://musictech.com/news/music/kavinsky-personal-collection-music-gear-auction-2027/">musictech.com</a> | <a href="https://www.tajan.com/en/auction-tribute-to-kavinsky-vincent-belorgeys-collection/">tajan.com</a></p>
+<br clear="all" />
+
 <h2>discoDSP Updates OB-Xd, Retromulator, TED-8, and Other Software Plugins</h2>
 <a name="story-29533"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fobxd4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>discoDSP has released version 4.3 of its OB-Xd analog-modeled synthesizer, introducing three hardware-measured filters—SSI2144, MS20, and Wasp—alongside an OB-Xd 3 theme mode, lower CPU utilization on Apple Silicon, and screen reader accessibility features. The update also includes expanded SysEx import capabilities and enhanced oversampling for the free version.</p><p>In addition to OB-Xd, the developer updated Retromulator to version 2.5 with a Modubox core and host automatable macros, and TED-8 to version 1.6 with a redesigned 3D interface and smoother reverb tails. Minor updates were also issued for the WavePrompt text-to-music app, the Roboto singing voice synthesizer, and the Blub modular tracker.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>Riemann Dub Techno 5 Sample Pack Available for Free</h2>
 <p>Riemann Kollektion is offering its 458 MB sample pack, Riemann Dub Techno 5, as a free download for a limited time. Normally valued at €29.95, the collection includes 293 24-bit WAV files and 36 MIDI files designed for electronic music production.</p><p>The contents feature bass, synth, vocal, and drum loops alongside individual one-shots and MIDI parts for bass and synth tracks. The audio files are provided royalty-free for commercial music releases under a license that prohibits redistribution or resale as part of another sample pack.</p>
 <p>Dec 4 · <a href="https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/">bedroomproducersblog.com</a> | <a href="https://riemannkollektion.com/products/riemann-dub-techno-5-loops-oneshots-midi">riemannkollektion.com</a></p>
-<br clear="all" />
-
-<h2>Kenneth Blume Discusses Producing Geese Album Getting Killed and Studio Gear Damage</h2>
-<a name="story-29347"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkenny-beats-newhero-even-tetreault%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Producer Kenneth Blume, formerly known as Kenny Beats, recently reflected on recording the critically acclaimed 2025 album Getting Killed by Brooklyn rock band Geese. Blume described the recording process as performance-based and anti-production, focusing on capturing the band authentically without heavy studio manipulation.</p><p>The sessions marked the first full-length project recorded at Blume's Putnam Hill studio in Los Angeles. The intense recording style resulted in significant equipment wear and damage, including three guitars broken while tracking the solo for the song Bow Down.</p>
-<p>Dec 4 · <a href="https://musictech.com/news/music/kenny-beats-on-producing-geese-getting-killed/">musictech.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-07T12:04:00+00:00</updated>
+  <updated>2026-12-07T14:30:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Kavinsky Personal Music Gear and Vinyl Collection to Be Sold at Auction</title>
+    <link href="https://musictech.com/news/music/kavinsky-personal-collection-music-gear-auction-2027/" rel="alternate" />
+    <id>https://musictech.com/news/music/kavinsky-personal-collection-music-gear-auction-2027/::v241</id>
+    <published>2026-12-07T14:30:00+00:00</published>
+    <updated>2026-12-07T14:30:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkavinsky%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/music/kavinsky-personal-collection-music-gear-auction-2027/">musictech.com</a> | <a href="https://www.tajan.com/en/auction-tribute-to-kavinsky-vincent-belorgeys-collection/">tajan.com</a></small></p><hr/><p>A personal collection of music records, gear, and studio equipment belonging to the late French electronic artist Kavinsky is scheduled to be auctioned by TAJAN in Paris in February 2027. Assembled with the assistance of his family, the collection features his complete music studio workspace alongside film memorabilia, toys, and arcade machines.</p><p>Public exhibitions of the items will open on January 27, 2027, preceding the auction events from February 4 to 12. A portion of the proceeds from the sales will be donated to the French Society for the Protection of Animals (SPA), fulfilling his family's wish for the items to be acquired by passionate collectors.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkavinsky%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 19:41 UTC | #29551</small>]]></content>
+  </entry>
   <entry>
     <title>discoDSP Updates OB-Xd, Retromulator, TED-8, and Other Software Plugins</title>
     <link href="https://www.kvraudio.com/news/discodsp-updates-ob-xd-to-4-3-retromulator-to-2-5-ted-8-to-1-6-and-more-70401?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70401" rel="alternate" />
