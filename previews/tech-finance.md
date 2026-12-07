@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>SmartNews Raises $70 Million in Tokyo IPO With Valuation Cut</h2>
+<a name="story-29508"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jpx.co.jp%2Fenglish%2Fequities%2Flisting-on-tse%2Fnew%2Fbasic%2Ftvdivq0000001xv1-img%2Fen_new_basic_index_01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>News aggregation app developer SmartNews Inc. and its backers raised ¥11.3 billion ($70.3 million) in an initial public offering in Tokyo. The company's founder and investors sold shares at ¥1,400 each, resulting in a market capitalization of ¥43.4 billion.</p><p>This offering represents an 80% valuation cut compared to the company's previous major funding round in 2021. The listing highlights changing valuations and market dynamics for tech startups seeking public exits on the Tokyo Stock Exchange.</p>
+<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Sarwa Raises $40 Million in Series C Funding Led by Portage</h2>
 <a name="story-29499"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thedroidsonroids.com%2Fwp-content%2Fuploads%2F2023%2F03%2FSarwa-thumbnail-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Middle Eastern trading platform Sarwa has secured $40 million in a Series C funding round led by Portage, the fintech-focused investment platform of Sagard Holdings. The financing also drew participation from China's Tencent Holdings and Canadian venture capital firm Inovia Capital.</p><p>The capital raise follows Sarwa's expansion in the regional retail investing market, having previously surpassed $1 billion in client assets. Portage spearheaded the new funding following an official statement reviewed by Bloomberg News.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29219"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datocms-assets.com%2F182050%2F1770303349-68d180f011e5fec3e17b1448_hiverge-20d.webp%3Fauto%3Dformat%2Ccompress%26crop%3Dfocalpoint%26fit%3Dcrop%26w%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI startup Hiverge has raised $40 million in a funding round led by Plural, with participation from Nvidia. Founded by former Google DeepMind researchers in the UK, the company develops an automated discovery engine designed to help businesses create and optimize complex algorithms.</p><p>The platform uses a sandboxed "society of agents" to parallelize the search, testing, and evolution of algorithms for specific corporate use cases. This latest capital injection builds upon earlier seed funding to accelerate the commercial deployment of its automated algorithm-design technology.</p>
 <p>Dec 3 · <a href="https://www.forbes.com/sites/timkeary/2026/12/03/ex-deepmind-researchers-raise-40-million-for-an-ai-discovery-engine/">forbes.com</a></p>
-<br clear="all" />
-
-<h2>Antidote Health Raises $200 Million in Series B Funding Led by Flint Capital</h2>
-<a name="story-29221"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5610AQFPeMBvfvIV6A%2Fimage-shrink_1280%2Fimage-shrink_1280%2F0%2F1687104025343%3Fe%3D2147483647%26v%3Dbeta%26t%3D9ys3pqJHDEuqZtjFGrdMOQaRDQzz6i16N68xADSdPiY&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Antidote Health, an AI-powered health insurer offering virtual primary care services, has secured $200 million in a Series B funding round led by Flint Capital. The financing values the company at $1.2 billion.</p><p>The capital injection supports the expansion of the company's virtual health insurance and care delivery model, which integrates artificial intelligence into primary care operations.</p>
-<p>Dec 3 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/03/antidote-200-million-series-b-flint-capital">axios.com</a></p>
 <br clear="all" />
 
 ---
