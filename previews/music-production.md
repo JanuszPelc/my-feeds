@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Majetone Releases Celebrity Beef Bass Preamp and Cabinet Plugin</h2>
+<a name="story-29571"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkvrbox3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Majetone has released Celebrity Beef, a tube bass preamp and cabinet simulation plugin developed in collaboration with pedal builder Celebrity Pedals. The software models the discontinued 'Smells Like B15 Spirit' tube preamp pedal and integrates a neural network-modelled cabinet with options for dynamic or tube microphones.</p><p>The cabinet simulation can operate in parallel or series with the preamp section, and the plugin includes more than 30 built-in presets. Available in VST3, AU, and AAX formats for Windows and macOS, Celebrity Beef is priced at $19.50 as part of an introductory promotion running until December 31, 2026.</p>
+<p>Dec 7 · <a href="https://www.kvraudio.com/news/majetone-releases-celebrity-beef---bass-preamp-and-cabinet-plug-in-vst3-au-and-aax-70394?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70394">kvraudio.com</a> | <a href="https://www.majetone.com/celebrity-beef">majetone.com</a></p>
+<br clear="all" />
+
 <h2>Best Service Updates Forest Kingdom 3 and NADA</h2>
 <a name="story-29560"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fforest-kingdom-3-4-0.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Best Service has released free version 3.4.0 for Forest Kingdom 3 and version 1.3.0 for NADA within its Engine Audio portfolio. Both updates deliver new soundscapes and feature enhancements for existing customers.</p><p>The Forest Kingdom 3 update introduces a redesigned interface, 20 new soundscapes from the Totem Library, and an additional Totem Flute, bringing the library total to 230 soundscapes, over 430 patches, and 300 MIDI grooves. Meanwhile, the NADA update adds new microtuning options, the Singing Steel instrument, and 30 additional soundscapes.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F54d696e5e4b05ca7b54cff5c%2Fedd61156-c857-4fe5-bfa2-6d01b74842ed%2FRare%2BHerp.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Analog Obsession has released DBridge, a free diode-bridge compressor plugin available for macOS and Windows. The plugin features ratios ranging from 1.5:1 to 6:1, four attack times from 0.1 to 30 ms, and four fixed recovery release settings alongside two automatic modes.</p><p>Designed with straightforward controls, DBridge also includes an internal sidechain filter operating between 10 and 200 Hz, makeup gain, and a mix knob for parallel compression. The plugin's interface is resizable from 50% to 200%, and it supports VST3, AAX, and AU formats on Intel and Apple Silicon systems.</p>
 <p>Dec 5 · <a href="https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/">bedroomproducersblog.com</a> | <a href="https://www.patreon.com/analogobsession/posts/dbridge-177135976">patreon.com</a></p>
-<br clear="all" />
-
-<h2>YouTube Excludes Fully AI-Generated Tracks from Subscription Payouts</h2>
-<a name="story-29373"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.topmediai.com%2Ftopmediai%2Fassets%2Farticle%2Fyoutube-music-ai-introduction-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>YouTube has announced policy changes that exclude fully AI-generated tracks from subscription payouts, aiming to redirect funds toward human creators. The platform stated that a surge in low-effort automated music has been drawing royalties away from artists.</p><p>Alongside the payout adjustments, the platform is rolling out new measures including a vocal likeness detection tool and algorithms designed to recommend higher-quality human-made music. These updates reflect broader industry efforts to manage the impact of generative artificial intelligence on streaming platforms.</p>
-<p>Dec 5 · <a href="https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2">ft.com</a> | <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">blog.youtube</a> | <a href="https://www.reddit.com/r/technology/comments/1yd0b4s/youtube_plans_to_demonetize_ai_music_across/">r/technology</a></p>
 <br clear="all" />
 
 ---

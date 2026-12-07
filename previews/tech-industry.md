@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>WPP Media Raises 2026 Global Ad Growth Forecast to 11%</h2>
+<a name="story-29532"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages-r2.thebrag.com%2Fmw%2Fuploads%2F2025%2F06%2F4_WPP-Media-TYNY-2025-Market-Forecast.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>WPP Media has raised its global advertising revenue growth forecast for 2026 to 11%, up from an earlier projection of 8.9% made in June. The upward revision is driven heavily by expansion in social media and generative AI search advertising.</p><p>Generative search advertising is projected to emerge as the fastest-growing category, with ad spending expected to expand from $9.8 billion in 2026 to $22.9 billion in 2027. The updated outlook indicates accelerated adoption of artificial intelligence tools across digital marketing campaigns.</p>
+<p>Dec 7 · <a href="https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?st=HLT5qp&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026">wppmedia.com</a></p>
+<br clear="all" />
+
 <h2>Amazon, eBay, Target, Walmart, and Macy&#x27;s Restrict AI Toys Ahead of Holidays</h2>
 <a name="story-29527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-chatbot-toys-aitoys.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Major retailers including Amazon, eBay, Target, Walmart, and Macy's have restricted or removed several artificial intelligence-powered toys from their online marketplaces ahead of the holiday shopping season. The actions follow safety concerns and advocacy reports highlighting problematic chatbot responses from children's AI toys.</p><p>Despite these digital platform restrictions, the chatty plush toys and AI companions continue to circulate as third-party sellers bypass bans by rebranding their products under new names. Consumer safety advocates have urged stricter enforcement and mandatory pre-market safety testing for all AI-enabled children's products.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29471"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Flaunchdarkly%2FZ-w23ndAxsiBwMhW_mobile-img--GuardedReleaseUI.png%3Fauto%3Dformat%2Ccompress%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Vibe-coding startup Anything is shutting down its AI-powered app builder and winding down its operations just over a year after raising funding at a $100 million valuation. The company has notified users that its app editor will be disabled, hosting services will end, and unmigrated projects will be permanently deleted.</p><p>Founded by Dhruv Amin and Marcus Lowe, Anything launched its platform last year and quickly scaled, later expanding into AI agent deployment with a product called Skydive. The closure follows a turbulent period that included being removed from Apple's App Store twice and comes amid a broader wave of contraction and pivots among AI app-building startups.</p>
 <p>Dec 6 · <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">techcrunch.com</a> | <a href="https://www.anything.com/docs/closure">anything.com</a></p>
-<br clear="all" />
-
-<h2>Intel Xe3 and Apple M2 Bfloat16 Performance Compared by Antonin</h2>
-<p>A personal benchmark analysis by Antonin compares the deep learning performance of an Intel Core Ultra 7 processor featuring an integrated Intel Xe3 GPU against a MacBook Air powered by an Apple M2 chip. Running a PyTorch test script measuring matrix multiplication, multi-layer perceptron forward passes, attention, and training steps, the evaluation reveals a massive performance gap in bfloat16 operations.</p><p>The Intel Xe3 GPU achieves 17.30 TFLOPS on bfloat16 matrix multiplication compared to 1.25 TFLOPS on the Apple M2, a nearly fourteenfold difference driven by the presence of native bfloat16 matrix hardware on the Intel platform. Conversely, the M2 relies on software conversion to float32 for bfloat16 tasks due to its lack of a native bfloat16 matrix path, though it performs competitively in float32 and float16 operations.</p>
-<p>Dec 6 · <a href="https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/">carette.xyz</a> | <a href="https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap">lobsters</a></p>
 <br clear="all" />
 
 ---
