@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-06T23:28:00+00:00</updated>
+  <updated>2026-12-07T08:34:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>OpenAI to Open First Korean ChatGPT Pop-Up Store for Dots Agent in Seoul</title>
+    <link href="https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/" rel="alternate" />
+    <id>https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/::v241</id>
+    <published>2026-12-07T08:34:00+00:00</published>
+    <updated>2026-12-07T08:34:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.tekedia.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fopenai-sam.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/">biz.chosun.com</a></small></p><hr/><p>OpenAI will open its first pop-up store in South Korea, "Dots Life Headquarters," at Scene in Seoul's Seongsu-dong from December 17 to 20, running daily from 11 a.m. to 8 p.m., the company announced on December 7. The venue showcases how its AI agent Dots can handle everyday tasks — building exercise plans, organizing hobby preparations, shopping and travel — framed around the Korean concept of "godsaeng," a diligent and fulfilling daily life. Partnerships with Olive Young, Musinsa, NOL, Gmarket, Kurly, Yogiyo, Kyobo Book Centre and Hanatour let visitors ask Dots to find fashion, beauty, grocery, delivery, household and travel items; products can be added to carts through partner platforms, with final orders and payment completed on each platform itself.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tekedia.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fopenai-sam.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 14:30 UTC | #29490</small>]]></content>
+  </entry>
   <entry>
     <title>Microsoft CEO Satya Nadella Publishes Essay on the Cost-to-Outcome AI Frontier</title>
     <link href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/" rel="alternate" />
