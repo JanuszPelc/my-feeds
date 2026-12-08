@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-07T20:02:00+00:00</updated>
+  <updated>2026-12-07T20:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Polish AI Startup Viktor Raises $100 Million Series B at $2 Billion Valuation</title>
+    <link href="https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/" rel="alternate" />
+    <id>https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/::v241</id>
+    <published>2026-12-07T20:04:00+00:00</published>
+    <updated>2026-12-07T20:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FohKt066uFhg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/">forbes.com</a></small></p><hr/><p>Poland-based AI startup Viktor has raised a $100 million Series B funding round led by DST, bringing its valuation to $2 billion. The company builds an AI agent designed to operate as a virtual coworker within business communication platforms.</p><p>The new funding round follows a period of rapid growth for the ten-month-old company, which previously raised a $75 million Series A in May that valued it at $450 million.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FohKt066uFhg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 01:33 UTC | #29563</small>]]></content>
+  </entry>
   <entry>
     <title>Kora Security Launches With $20 Million in Seed Funding</title>
     <link href="https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/" rel="alternate" />

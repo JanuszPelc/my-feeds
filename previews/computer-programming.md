@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Michael Lynch Details Publishing Tech Stack and Tooling for Refactoring English</h2>
+<a name="story-29601"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.hashnode.com%2Fres%2Fhashnode%2Fimage%2Fupload%2Fv1635359555320%2FlKQgJUb3l.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software engineer and author Michael Lynch outlines the toolchain and custom software he developed to write and publish his first book, Refactoring English. Despite initially intending to rely entirely on off-the-shelf solutions, he built a custom Markdown-to-Asciidoctor compiler, a Nix-based build system, and a visual diff tool to manage layout, formatting, and pagination.</p><p>The piece details various technical hurdles encountered during the process, including Asciidoctor's syntax limitations, TrueType font kerning issues solved with AI and Nix patches, and the utility of structured reader surveys created with Tally. Lynch also shares insights on his broader production infrastructure, which incorporated Hugo for web publishing, Stripe for digital payments, and Lulu Direct for print copies.</p>
+<p>Dec 7 · <a href="https://refactoringenglish.com/blog/tech-stack-first-book/">refactoringenglish.com</a> | <a href="https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book">lobsters</a></p>
+<br clear="all" />
+
 <h2>Anna Liberty Advocates for Comprehensive Software Documentation</h2>
 <a name="story-29594"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F116528270%2Foriginal%2Fe704aef814%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Anna Liberty argues that modern tech stacks suffer from fragmented, incomplete, and inaccessible documentation, preventing users and developers from fully understanding the systems they use. Contrasting the scattered help resources found across typical Linux distributions with the cohesive, man-page-centric approach of OpenBSD and the interactive design of Emacs, she emphasizes that documentation should be integrated directly into every subsystem and made uniformly accessible.</p><p>To address this issue, the essay proposes adopting practices like literate programming, treating documentation with the same priority as code, and leveraging standardized distribution channels such as man pages for command-line interfaces and the web for graphical applications. While acknowledging the significant upfront investment required, the author contends that centralized, cohesive documentation ultimately drives better bug reports, higher-quality contributions, and easier onboarding.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>StepBroBD Releases NixOS Module Option Generator for BIRD Routing Daemon</h2>
 <p>Developer StepBroBD has introduced a tool that automatically generates accurate NixOS module options for the BIRD routing daemon. By parsing BIRD's lexer and grammar rules, the project converts configuration production rules into structured NixOS type declarations.</p><p>This approach eliminates the need to manually write and maintain cumbersome text configuration files for internet-scale routing. The project provides an online options search interface and example configurations on GitHub to support declarative network router management on NixOS.</p>
 <p>Dec 6 · <a href="https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302">discourse.nixos.org</a> | <a href="https://lobste.rs/s/qlrrtq/turning_bird_configuration_language">lobsters</a></p>
-<br clear="all" />
-
-<h2>Forester 6 Achieves 10x Build Performance Speedup</h2>
-<p>Forester 6 significantly improves build performance, reducing a full build of a reference scientific and mathematical hypertext forest from 15.6 seconds to 1.4 seconds. Developer Kento Okura outlines the architectural updates and optimizations implemented in the release to maximize processing efficiency.</p><p>The performance gains stem from a combination of OCaml 5 multicore utilization and single-threaded enhancements. Key updates include parallelizing the rendering routine using Eio.Domain_manager, caching foreign JSON blobs with OCaml's Marshal library, chunking workloads by tree size using longest-processing-time scheduling, and caching rendered HTML in Saturn hashtables.</p>
-<p>Dec 6 · <a href="https://www.forester-notes.org/K9UX/">forester-notes.org</a> | <a href="https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x">lobsters</a></p>
 <br clear="all" />
 
 ---
