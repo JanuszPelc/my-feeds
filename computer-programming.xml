@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-07T21:27:00+00:00</updated>
+  <updated>2026-12-07T23:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>GitHub Needs Collective Moderation Primitives</title>
+    <link href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives" rel="alternate" />
+    <id>https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives::v241</id>
+    <published>2026-12-07T23:49:00+00:00</published>
+    <updated>2026-12-07T23:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog.yossarian.net%2Fassets%2Fslop-spammers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives">blog.yossarian.net</a> | <a href="https://lobste.rs/s/xjqjem/github_needs_collective_moderation">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50797440">hacker news</a></small></p><hr/><p>GitHub currently struggles with a significant surge of low-effort, AI-generated spam pull requests that force maintainers into repetitive manual closing and blocking. Because moderation scopes are isolated to individual accounts and organizations, maintainers waste valuable time playing endless whack-a-mole across multiple separate repositories.</p><p>The author argues that GitHub should introduce collective moderation primitives, such as subscribable and shared blocklists managed collaboratively. While blocklists carry inherent risks of excluding newcomers or ossifying communities, implementing federated moderation tools would help protect the broader open-source ecosystem from overwhelming scaling spam.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.yossarian.net%2Fassets%2Fslop-spammers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 10:27 UTC | #29621</small>]]></content>
+  </entry>
   <entry>
     <title>CertiRocq Verified Compiler Achieves First End-to-End Proof</title>
     <link href="https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/" rel="alternate" />
@@ -430,14 +439,5 @@
     <updated>2026-12-03T22:59:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnixos.org%2F_astro%2Fnixos-logo-26.11-zokor-lores.DYizLfOF_ZVV3a9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://nixos.org/blog/announcements/2026/nixos-2611/">nixos.org</a> | <a href="https://lobste.rs/s/pqbxd3/nixos_26_11_released">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50751083">hacker news</a></small></p><hr/><p>NixOS 26.11, codenamed “Zokor,” has been officially released by maintainers Scrumplex and yayayayaka. Built with contributions from thousands of developers, this version introduces thousands of new packages and configuration modules while updating core components like GNOME to version 51 and GCC to version 16.</p><p>This release will receive bug fixes and security updates for seven months until June 30, 2027, replacing the now-deprecated 26.05 “Yarara” release. The update process incorporates substantial package additions, updates, and cleanups to maintain stability and security across the Nixpkgs ecosystem.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnixos.org%2F_astro%2Fnixos-logo-26.11-zokor-lores.DYizLfOF_ZVV3a9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 18:54 UTC | #29261</small>]]></content>
-  </entry>
-  <entry>
-    <title>NixOS Specialisations Explained Through VPN Configuration</title>
-    <link href="https://nobe4.fr/posts/nixos-specialisations/" rel="alternate" />
-    <id>https://nobe4.fr/posts/nixos-specialisations/::v241</id>
-    <published>2026-12-03T09:12:00+00:00</published>
-    <updated>2026-12-03T09:12:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthumbor.forbes.com%2Fthumbor%2Ffit-in%2Fx%2Fhttps%3A%2F%2Fwww.forbes.com%2Fadvisor%2Fwp-content%2Fuploads%2F2023%2F09%2FMullvad2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://nobe4.fr/posts/nixos-specialisations/">nobe4.fr</a> | <a href="https://lobste.rs/s/7d5wao/nixos_specialisations">lobsters</a></small></p><hr/><p>NixOS specialisations allow a single machine to run multiple system configurations that inherit from a parent setup and can be switched at runtime without full rebuilds or reboots. Using configuration inheritance, users can override specific files, restart dependent systemd services, and manage distinct service states across different variants.</p><p>The author demonstrates this feature by configuring alternative Mullvad VPN lockdown modes on a single machine, avoiding the need for dual-booting or separate user accounts. By declaring custom options and utilizing persistent state directories, administrators can maintain separate system behaviors while keeping the underlying configuration unified.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbor.forbes.com%2Fthumbor%2Ffit-in%2Fx%2Fhttps%3A%2F%2Fwww.forbes.com%2Fadvisor%2Fwp-content%2Fuploads%2F2023%2F09%2FMullvad2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 14:21 UTC | #29213</small>]]></content>
   </entry>
 </feed>
