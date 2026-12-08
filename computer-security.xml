@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-07T16:23:00+00:00</updated>
+  <updated>2026-12-07T19:13:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Jakob Maier Deploys Off-Grid LoRa Link for Remote Alpine Hut</title>
+    <link href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/" rel="alternate" />
+    <id>https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/::v241</id>
+    <published>2026-12-07T19:13:00+00:00</published>
+    <updated>2026-12-07T19:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.jakobmaier.at%2Fblob%2Fmedia%2Fesp32-lora%2Fpath_profile_868MHz.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/">jakobmaier.at</a> | <a href="https://news.ycombinator.com/item?id=50793627">hacker news</a></small></p><hr/><p>Engineer Jakob Maier established a long-range LoRa wireless communication link connecting an off-grid, solar-powered Alpine hut in Austria to his parents' house located approximately three kilometers away. After verifying a direct line of sight using a digital elevation model, he deployed nodes to transmit data without standard internet access.</p><p>The hardware setup utilizes ESP32-C3 Super Mini microcontrollers paired with EBYTE E32 868 MHz modules. Initial ping tests performed inside near windows confirmed a reliable connection despite adverse weather conditions, laying the groundwork for integrating environmental sensors and forwarding telemetry to an MQTT dashboard.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jakobmaier.at%2Fblob%2Fmedia%2Fesp32-lora%2Fpath_profile_868MHz.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 00:39 UTC | #29598</small>]]></content>
+  </entry>
   <entry>
     <title>TeamViewer Issues Security Advisory for Critical Vulnerability Chain</title>
     <link href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" rel="alternate" />
