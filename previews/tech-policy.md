@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Meta Ends Nondisclosure Agreement Requirements for Data Center Projects</h2>
+<a name="story-29608"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcowboystatedaily.imgix.net%2FMeta-IMG_7787-7.9.26.jpg%3Fixlib%3Djs-3.8.0%26q%3D75%26auto%3Dformat%2Ccompress%26fit%3Dclip%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta announced it will stop requiring government officials to sign nondisclosure agreements for data center projects, following similar policy shifts by Amazon and Microsoft. The company also confirmed it has moved to terminate existing active agreements with state and local governments.</p><p>The policy change comes amid mounting public scrutiny and congressional pressure over secrecy surrounding massive artificial intelligence computing sites. Critics and local officials have increasingly pushed back against the secretive deals, arguing they undermine transparency and community engagement regarding local infrastructure impacts.</p>
+<p>Dec 8 · <a href="https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html?unlocked_article_code=1.WVE.mxTz.sX5-suCV3H8v&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>House Lawmakers Release Transcript of Nvidia General Counsel Tim Teter Interview</h2>
 <a name="story-29587"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-08324494%3Fsize%3D1.5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The House Foreign Affairs and China committees released a 183-page transcript of their closed-door interview with Nvidia general counsel Tim Teter. The release follows intense congressional scrutiny regarding Nvidia's compliance with U.S. export controls and its handling of advanced chip sales to China.</p><p>Lawmakers contrasted Teter's forthcoming testimony with Nvidia CEO Jensen Huang's frequent memory lapses during his recent hearings. The congressional investigation focuses on allegations that advanced artificial intelligence chips were improperly diverted to China through Singapore-based data center firm Megaspeed.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29446"><img src="https://wsrv.nl/?url=https%3A%2F%2Faviationweek.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fcrop_freeform%2Fpublic%2F2022-12%2Fuf49-reagan_national_defense_forum_promo.jpg%3Fitok%3DPqGfQbsq&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>CIA Director John Ratcliffe stated that intelligence agencies have identified national security concerns regarding Alice Huang and ensured that relevant policymakers are aware of them. Speaking at the Reagan National Defense Forum, Ratcliffe addressed ongoing scrutiny surrounding Nvidia and potential Chinese intelligence ties.</p><p>The remarks follow public reports regarding Chinese intelligence recruitment efforts targeting individuals close to Nvidia's leadership, alongside broader policy debates over artificial intelligence export controls. Ratcliffe declined to discuss classified specifics during the panel but confirmed that he had briefed congressional leaders on the matter.</p>
 <p>Dec 6 · <a href="https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html?unlocked_article_code=1.V1E.OOw7.eHVhcE2628Mc&smid=url-share">nytimes.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ye2qjm/cia_chief_broadly_confirms_alice_huangs_ties_to/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Nvidia Faces Investor Lawsuits Following CEO Jensen Huang&#x27;s Senate Testimony</h2>
-<a name="story-29420"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.businesskorea.co.kr%2Fnews%2Fphoto%2F202612%2F282909_290938_249.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Shareholder lawyers have indicated that Nvidia Corp. faces heightened legal risks following CEO Jensen Huang's testimony before the Senate Banking Committee. During the hearing, Huang acknowledged that Nvidia-powered systems had been smuggled into China and faced intense questioning regarding disclosures tied to his alleged ties with a suspected Chinese spy.</p><p>Legal professionals representing investors view Huang's statements and struggles during the congressional appearance as damaging to the company's defense in ongoing shareholder lawsuits. The litigation centers on whether Nvidia and its executives misled the public and investors regarding export controls, compliance, and related corporate governance matters.</p>
-<p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
