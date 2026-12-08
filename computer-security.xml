@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>CVE-2026-143532: Linux Kernel SO_REUSEPORT Flaw Lets Unprivileged Users Hijack TCP Ports</title>
+    <link href="https://www.openwall.com/lists/oss-security/2026/12/07/3" rel="alternate" />
+    <id>https://www.openwall.com/lists/oss-security/2026/12/07/3::v241</id>
+    <published>2026-12-07T23:41:00+00:00</published>
+    <updated>2026-12-07T23:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcve.now%2Fog%2FCVE-2026-143532%3Fv%3D5fae25632762&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">openwall.com</a> | <a href="https://news.ycombinator.com/item?id=50800677">hacker news</a></small></p><hr/><p>Juan Agustin Niccolini disclosed CVE-2026-143532, a Linux kernel TCP vulnerability present in all configurations from v4.11 (2017) through v7.4-rc3, that lets an unprivileged local user hijack a TCP port another process is listening on and receive all of its traffic. The flaw stems from a 2017 performance optimization that caches one socket on a port and lets subsequent SO_REUSEPORT sockets resembling it skip the conflict check — a shortcut that ignores SO_BINDTODEVICE and IPV6_V6ONLY. An attacker binds a harmless IPv6-only seed socket, then binds dual-stack sockets per interface and CPU with SO_BINDTODEVICE and SO_INCOMING_CPU set, which the kernel admits unchecked and which out-match the victim for incoming connections. A deterministic Python proof of concept is included, requiring no privileges and leaving the victim service running. The kernel CNA rates it CVSS 7.8 (AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H); only ports listening on 0.0.0.0 are reachable.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcve.now%2Fog%2FCVE-2026-143532%3Fv%3D5fae25632762&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 06:52 UTC | #29616</small>]]></content>
+  </entry>
+  <entry>
     <title>Hex Details Security Incident Caused by Security Researcher's AI Agent</title>
     <link href="https://hex.pm/blog/security-incident-follow-up" rel="alternate" />
     <id>https://hex.pm/blog/security-incident-follow-up::v241</id>
