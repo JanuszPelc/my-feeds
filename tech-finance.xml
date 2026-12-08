@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-07T19:18:00+00:00</updated>
+  <updated>2026-12-07T20:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Kora Security Launches With $20 Million in Seed Funding</title>
+    <link href="https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/" rel="alternate" />
+    <id>https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/::v241</id>
+    <published>2026-12-07T20:02:00+00:00</published>
+    <updated>2026-12-07T20:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpurepng.com%2Fpublic%2Fuploads%2Flarge%2Fv-bucks-dsv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/">forbes.com</a> | <a href="https://fortune.com/press-releases/kora-security-launches-20-million-seed-funding-applied-ai-partner-2026-12-07/">fortune.com</a></small></p><hr/><p>Kora Security has emerged from stealth with $20 million in seed funding led by Team8 and Striker. The Tel Aviv-based startup operates as an applied artificial intelligence partner for enterprise security teams, embedding forward-deployed engineers to build, customize, and run security AI agents using pre-built integrations.</p><p>The funding round includes participation from notable industry executives such as Palo Alto Networks CEO Nikesh Arora and Wiz CEO Assaf Rappaport. Kora plans to allocate the capital toward expanding its managed agent platform and advancing its research initiatives through Kora AI Labs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpurepng.com%2Fpublic%2Fuploads%2Flarge%2Fv-bucks-dsv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 01:21 UTC | #29559</small>]]></content>
+  </entry>
   <entry>
     <title>Verizon Agrees to Acquire Fidium for $6.5 Billion</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-07/verizon-agrees-to-buy-fidium-for-about-6-5-billion" rel="alternate" />
