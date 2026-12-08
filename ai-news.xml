@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Nvidia, Microsoft, OpenAI and Notion Form Consortium for AI Agent Interoperability</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful::v241</id>
+    <published>2026-12-07T21:28:00+00:00</published>
+    <updated>2026-12-07T21:28:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdt-cdn.net%2Fwp-content%2Fuploads%2F2025%2F05%2FInfographic_Agent-to-agent_2_web-res-version.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful">bloomberg.com</a></small></p><hr/><p>Nvidia, Microsoft, OpenAI and productivity startup Notion are forming a consortium aimed at letting users exchange data and context between different AI agents. The four companies published a letter on December 7 committing to expand support for both new and existing standards that let data, context and instructions move across agents, and inviting other AI software makers to join. Companies that do not join can still improve compatibility by working with an application programming interface.</p><p>The effort targets one of the biggest friction points in enterprise agent adoption: context, instructions and agent configuration are typically locked inside a single vendor's product, forcing users to re-teach or rebuild an agent when switching tools. Coverage of the announcement describes it as a working group and pledge rather than a published specification, with no named new standard or release date yet, and notes it is distinct from the earlier August agreement among OpenAI and four other companies on a shared standard for agent plugins.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdt-cdn.net%2Fwp-content%2Fuploads%2F2025%2F05%2FInfographic_Agent-to-agent_2_web-res-version.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 03:08 UTC | #29570</small>]]></content>
+  </entry>
+  <entry>
     <title>Meta Launches Muse Personal AI Agent in the EU</title>
     <link href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" rel="alternate" />
     <id>https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/::v241</id>
