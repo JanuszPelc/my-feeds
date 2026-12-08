@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-08T13:18:00+00:00</updated>
+  <updated>2026-12-08T16:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Bitwig Studio 6.2 Enters Public Beta with Event Modulators and Stem Separation</title>
+    <link href="https://musictech.com/news/music/bitwig-studio-6-2-enters-beta/" rel="alternate" />
+    <id>https://musictech.com/news/music/bitwig-studio-6-2-enters-beta/::v241</id>
+    <published>2026-12-08T16:04:00+00:00</published>
+    <updated>2026-12-08T16:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fbitwig-62%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/music/bitwig-studio-6-2-enters-beta/">musictech.com</a> | <a href="https://www.bitwig.com/whats-new/#stem-workflows">bitwig.com</a></small></p><hr/><p>Bitwig has launched the public beta for Bitwig Studio 6.2, introducing Event Modulators that allow single notes and audio events to control parameters per voice. The update also adds built-in, offline stem separation powered by zplane, dividing audio into up to six stems without subscriptions.</p><p>Additional updates include native ARA 2 support with bundled Melodyne Essential for eligible users, saveable Track Presets, and Wayland support for Linux. The public beta is currently available to users with active upgrade plans, with a commercial release scheduled for early next year.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fbitwig-62%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 21:16 UTC | #29655</small>]]></content>
+  </entry>
+  <entry>
+    <title>Rast Sound Updates Tamer Dynamic Resonance Suppressor to v1.2</title>
+    <link href="https://www.kvraudio.com/news/rast-sound-updates-tamer-dynamic-resonance-suppressor-to-v1-2-70424?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70424" rel="alternate" />
+    <id>https://www.kvraudio.com/news/rast-sound-updates-tamer-dynamic-resonance-suppressor-to-v1-2-70424?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70424::v241</id>
+    <published>2026-12-08T15:53:00+00:00</published>
+    <updated>2026-12-08T15:53:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftamer-1-2-ad.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/rast-sound-updates-tamer-dynamic-resonance-suppressor-to-v1-2-70424?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70424">kvraudio.com</a> | <a href="https://rastsound.com/downloads/tamer/">rastsound.com</a></small></p><hr/><p>Rast Sound has released version 1.2 of Tamer, its dynamic resonance suppression audio plug-in. The update introduces three new controls—Solo Peaks, Extra Cut, and Tighten—designed to give producers finer precision when shaping frequency cuts and handling troublesome resonances across various audio tracks and buses.</p><p>In addition to the processing additions, version 1.2 incorporates an interface zoom feature allowing users to switch between standard 100 percent and larger 140 percent view options. The plug-in is priced at 99 euros, with the update provided free of charge to existing license holders.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftamer-1-2-ad.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 21:15 UTC | #29685</small>]]></content>
+  </entry>
   <entry>
     <title>MeldaProduction Releases Version 18 Featuring MReverbDesigner and MResonanceKiller</title>
     <link href="https://www.kvraudio.com/news/meldaproduction-releases-version-18-mreverbdesigner-mresonancekiller-clap-and-windows-on-arm-70407?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70407" rel="alternate" />

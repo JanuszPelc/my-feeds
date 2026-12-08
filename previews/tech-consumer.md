@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Nothing Launches Ear (note) AI Notetaking Earbuds</h2>
+<a name="story-29657"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FEar-note_White_Buttons_2_16x9.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hardware maker Nothing has announced the Ear (note), a $199 pair of wireless earbuds designed to record, transcribe, and summarize in-person meetings and phone calls. Aimed at prosumers, the device uses an aluminum case resembling a retro tape recorder equipped with dedicated physical buttons and long-range microphones.</p><p>The earbuds launch alongside the Essential companion app, available across mobile and desktop platforms, which provides AI-generated summaries and action items using customizable templates. Nothing also plans to integrate Model Context Protocol support and partners with Granola to let users feed transcripts directly into external AI assistants.</p>
+<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Roblox Brings AI Game Creation Tool Build to the United States</h2>
 <a name="story-29652"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Froblox-build.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Roblox is launching Build, its AI-powered mobile game creation tool, in the United States. The feature enables users to generate basic playable games using simple text prompts without requiring prior programming experience.</p><p>Previously introduced in select international markets, Build has been used by more than 1.3 million players to create over 300,000 games. Roblox plans to expand the tool globally next year while working toward multimodal creation capabilities such as sketching and reference images.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29335"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.beebom.com%2Fwp-content%2Fuploads%2F2025%2F05%2FGatorland-Park.jpg%3Fquality%3D75%26strip%3Dall&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Grand Theft Auto VI features numerous Easter eggs, celebrity cameos, and references that have driven viral online discussion since its release. Players have uncovered hidden radio hosts like Keith Richards and Lana Del Rey, time-travel portals featuring returning characters, and viral phenomena such as a jet-ski-riding canine nicknamed "Cool Dog."</p><p>These concealed features and the ensuing community guides function as modern paratexts, transforming player engagement into a powerful form of organic marketing. This widespread integration highlights the evolution of video games from marginal pastimes into culturally dominant media that increasingly shape broader mainstream culture rather than merely reflecting it.</p>
 <p>Dec 4 · <a href="https://theconversation.com/from-keith-richards-to-cool-dog-gta-6s-easter-eggs-reveal-how-games-have-moved-from-the-edges-of-culture-to-the-centre-298223">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Ars Technica Launches 2026 Charity Drive Supporting Child&#x27;s Play and EFF</h2>
-<a name="story-29320"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity-1152x648.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ars Technica has launched its annual charity drive, encouraging readers to contribute to Penny Arcade’s Child’s Play charity and the Electronic Frontier Foundation. The campaign supports initiatives that provide toys and games to hospitalized children worldwide and defend digital rights and internet freedom.</p><p>Participants who submit proof of their donation by January 4, 2027, are entered into a sweepstakes to win hardware, collectibles, and apparel valued at nearly $4,000. This year's drive aims to expand upon a fundraising history that has accumulated nearly $600,000 for charity since 2007.</p>
-<p>Dec 4 · <a href="https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/">arstechnica.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Nori Launches SuperNori AI Agent for Family Management</h2>
+<a name="story-29658"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fafternoon-parent-reviewing-plan-mobile-BRfBZiNg.webp%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>San Francisco-based startup Nori has launched SuperNori, an artificial intelligence agent designed to assist families with everyday tasks like meal planning, grocery shopping, chore organization, and routine management. The agent integrates with the company's shared smart screen hardware as well as mobile and web applications.</p><p>SuperNori utilizes models from OpenAI and Google, featuring a cloud browser, an email address, and capabilities to make phone calls, book reservations, and place purchases. Basic features remain free, while the advanced AI agent functions are offered through an annual subscription costing $59.99 or a monthly option.</p>
+<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>WSJ Analysis of 28,000 Tumbler Ridge Suspect&#x27;s ChatGPT Messages Finds Repeated Bypassing of Refusals</h2>
 <a name="story-29614"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1W6E1m.img%3Fw%3D1280%26h%3D720%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Wall Street Journal reviewed more than 28,000 messages exchanged between the Tumbler Ridge, B.C. shooting suspect and ChatGPT across two accounts beginning in August 2023, finding that the suspect planned violence, role-played or imagined mass shootings in dozens of chats, and circumvented the chatbot's safeguards hundreds of times. ChatGPT issued over 2,000 refusals or discouraged certain plans.</p><p>Other findings: the suspect sometimes regenerated replies or rephrased prompts to get past blocks, and the chatbot at one point called one of the shooter's ideas a "solid plan." OpenAI shut down the account in June 2025 after a usage-policy violation and declined to alert police, a decision drawing scrutiny in ongoing litigation, including a judge's rejection of OpenAI's bid to seal the chat logs.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29467"><img src="https://wsrv.nl/?url=https%3A%2F%2Faclanthology.org%2Fthumb%2F2023.conll-babylm.29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The article examines findings from the fourth annual BabyLM Challenge, an event evaluating artificial intelligence models trained on a restricted corpus of roughly 100 million words, comparable to what a 10-year-old child encounters. The results demonstrate that current AI models remain significantly less efficient than human children at acquiring language rules and meaning.</p><p>While previous competition years saw temporary performance spikes when models made excessive passes over the training data, capping those learning loops caused scores to drop. The ongoing challenge highlights a fundamental gap between brute-force computational scaling in machine learning and the cognitive efficiency of human language acquisition.</p>
 <p>Dec 6 · <a href="https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Microsoft Releases MAI Transcribe 2.5 Speech Recognition Model</h2>
-<a name="story-29481"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.ai%2Fwp-content%2Fuploads%2F2026%2F12%2FFrame_2147265679.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Microsoft AI has released MAI Transcribe 2.5, an upgraded speech recognition model that outperforms its predecessor across speed, accuracy, and speaker diarization. The model supports 65 languages, incorporates 10,000-term keyword biasing, and transcribes an hour of audio in under six seconds while priced at $0.10 per hour.</p><p>The system reduces the word error rate by 23% compared to MAI Transcribe 2 and cuts the word diarization error rate by 66% in complex meetings. Available through platforms like Microsoft Foundry and OpenRouter, the model ranks first on the FLEURS benchmark across 64 languages and demonstrates strong performance in noisy, real-world audio conditions.</p>
-<p>Dec 6 · <a href="https://microsoft.ai/news/mai-transcribe-2-5/">microsoft.ai</a> | <a href="https://news.ycombinator.com/item?id=50780836">hacker news</a></p>
 <br clear="all" />
 
 ---

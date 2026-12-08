@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-08T15:42:00+00:00</updated>
+  <updated>2026-12-08T16:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Nothing Launches Ear (note) AI Notetaking Earbuds</title>
+    <link href="https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/::v241</id>
+    <published>2026-12-08T16:05:00+00:00</published>
+    <updated>2026-12-08T16:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FEar-note_White_Buttons_2_16x9.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/">techcrunch.com</a></small></p><hr/><p>Hardware maker Nothing has announced the Ear (note), a $199 pair of wireless earbuds designed to record, transcribe, and summarize in-person meetings and phone calls. Aimed at prosumers, the device uses an aluminum case resembling a retro tape recorder equipped with dedicated physical buttons and long-range microphones.</p><p>The earbuds launch alongside the Essential companion app, available across mobile and desktop platforms, which provides AI-generated summaries and action items using customizable templates. Nothing also plans to integrate Model Context Protocol support and partners with Granola to let users feed transcripts directly into external AI assistants.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FEar-note_White_Buttons_2_16x9.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 21:16 UTC | #29657</small>]]></content>
+  </entry>
   <entry>
     <title>Roblox Brings AI Game Creation Tool Build to the United States</title>
     <link href="https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/" rel="alternate" />
@@ -175,14 +184,5 @@
     <updated>2026-12-03T19:32:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcwad1.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_media_large%2Fpublic%2F2022-12%2F2022_-_awu_1.jpg.webp%3Fitok%3DIvAXfY4A&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract">gamedeveloper.com</a> | <a href="https://cwa-union.org/news/releases/activision-quality-assurance-testers-ratify-first-video-game-contract-cwa">cwa-union.org</a></small></p><hr/><p>The Activision Quality Assurance–Communications Workers of America (AQAU-CWA) has ratified its first collective bargaining agreement with Activision, concluding two years of negotiations. The three-year contract covers 260 QA testers and successfully averts a planned strike following previous authorization votes.</p><p>The newly agreed-upon terms include guaranteed wage increases, formal grievance procedures, limits on mandatory crunch time, guardrails against unilateral AI implementation, and recall rights in the event of layoffs. Union representatives and labor leaders hailed the agreement as a significant milestone for video game industry labor organizing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcwad1.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_media_large%2Fpublic%2F2022-12%2F2022_-_awu_1.jpg.webp%3Fitok%3DIvAXfY4A&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 00:38 UTC | #29267</small>]]></content>
-  </entry>
-  <entry>
-    <title>Plaud One AI Earbuds Reviewed</title>
-    <link href="https://www.engadget.com/2331559/plaud-one-review/" rel="alternate" />
-    <id>https://www.engadget.com/2331559/plaud-one-review/::v241</id>
-    <published>2026-12-03T19:18:00+00:00</published>
-    <updated>2026-12-03T19:18:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.engadget.com%2Fimg%2Fgallery%2Fplaud-one-review-ai-earbuds-almost-done-right%2Fintro-1796073368.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.engadget.com/2331559/plaud-one-review/">engadget.com</a></small></p><hr/><p>The Plaud One AI earbuds combine an open-fit earphone design with an eSIM-enabled charging case capable of recording phone calls, online meetings, and in-person discussions. The accompanying platform transcribes audio and delivers comprehensive AI summaries, action items, and searchable transcripts via Plaud's application.</p><p>While active noise cancellation and battery life during recording are somewhat limited, the earbuds offer solid daily audio quality and a comprehensive note-taking feature set. Priced at $229, the device targets professionals whose work revolves around calls and meetings rather than audiophiles seeking top-tier music performance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engadget.com%2Fimg%2Fgallery%2Fplaud-one-review-ai-earbuds-almost-done-right%2Fintro-1796073368.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 00:34 UTC | #29220</small>]]></content>
   </entry>
 </feed>

@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Bitwig Studio 6.2 Enters Public Beta with Event Modulators and Stem Separation</h2>
+<a name="story-29655"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fbitwig-62%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bitwig has launched the public beta for Bitwig Studio 6.2, introducing Event Modulators that allow single notes and audio events to control parameters per voice. The update also adds built-in, offline stem separation powered by zplane, dividing audio into up to six stems without subscriptions.</p><p>Additional updates include native ARA 2 support with bundled Melodyne Essential for eligible users, saveable Track Presets, and Wayland support for Linux. The public beta is currently available to users with active upgrade plans, with a commercial release scheduled for early next year.</p>
+<p>Dec 8 · <a href="https://musictech.com/news/music/bitwig-studio-6-2-enters-beta/">musictech.com</a> | <a href="https://www.bitwig.com/whats-new/#stem-workflows">bitwig.com</a></p>
+<br clear="all" />
+
+<h2>Rast Sound Updates Tamer Dynamic Resonance Suppressor to v1.2</h2>
+<a name="story-29685"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftamer-1-2-ad.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Rast Sound has released version 1.2 of Tamer, its dynamic resonance suppression audio plug-in. The update introduces three new controls—Solo Peaks, Extra Cut, and Tighten—designed to give producers finer precision when shaping frequency cuts and handling troublesome resonances across various audio tracks and buses.</p><p>In addition to the processing additions, version 1.2 incorporates an interface zoom feature allowing users to switch between standard 100 percent and larger 140 percent view options. The plug-in is priced at 99 euros, with the update provided free of charge to existing license holders.</p>
+<p>Dec 8 · <a href="https://www.kvraudio.com/news/rast-sound-updates-tamer-dynamic-resonance-suppressor-to-v1-2-70424?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70424">kvraudio.com</a> | <a href="https://rastsound.com/downloads/tamer/">rastsound.com</a></p>
+<br clear="all" />
+
 <h2>MeldaProduction Releases Version 18 Featuring MReverbDesigner and MResonanceKiller</h2>
 <a name="story-29686"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.meldaproduction.com%2Fwebtemp%2Fimagecache%2Fscreenshots%2FMReverb13.v1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MeldaProduction has released version 18 of its audio plugin suite, introducing two new effects plugins called MReverbDesigner and MResonanceKiller. The free update also adds a new default interface style named Onyx, native support for the CLAP plugin format, and native builds for Windows on ARM architectures.</p><p>The update includes various enhancements to MSoundFactory, transparent pitch-shifting algorithms, and improved drum-replacement tracking. Version 18 is available at no cost to existing plugin and bundle owners, alongside introductory pricing on the two new plugins through January 10, 2027.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29509"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fimage-11.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hora Music has released Geco V1.0, a node-based standalone application for Windows and macOS designed for creating VCV Rack 2 plugins. The software features a drag-and-drop visual panel editor combined with a node graph for wiring controls, math, logic, and digital signal processing blocks.</p><p>Geco enables users to export ready-to-compile C++ code alongside matching SVG panel graphics, supporting features such as batch module export, wavetable assignment, and Vult engine integration. It is available in a free version limited to an 8HP module width, while the full version is priced at €22.</p>
 <p>Dec 6 · <a href="https://www.kvraudio.com/news/hora-music-releases-geco-70393?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70393">kvraudio.com</a> | <a href="https://www.hora-music.com/geco-software.php">hora-music.com</a></p>
-<br clear="all" />
-
-<h2>VG Trumpet Releases VG French Horn Virtual Instrument</h2>
-<a name="story-29477"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffrhornmain-01-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>VG Trumpet has released VG French Horn, a sampled virtual instrument designed for wind controllers, breath controllers, and MIDI keyboards. The instrument operates independently without requiring a third-party sample player like Kontakt, running as both a standalone application and in VST, VST3, and AU plugin formats for Windows and macOS.</p><p>The software incorporates three distinct layers—a bright jazz horn, a warm symphonic horn, and a stereo four-horn section—that can be crossfaded in real time using any MIDI continuous controller. Additional features include keyswitch articulations, a built-in harmonizer, a backing track player, live CC monitoring, and VG EVI Keys for three-valve fingering support on standard keyboards.</p>
-<p>Dec 6 · <a href="https://www.kvraudio.com/news/vg-trumpet-releases-vg-french-horn-virtual-instrument-70398?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70398">kvraudio.com</a> | <a href="https://vgtrumpet.com/vg-french-horn-virtual-instrument/?from=kvr">vgtrumpet.com</a></p>
-<br clear="all" />
-
-<h2>Adrestia Audio Releases Lyssa Saturator Tube Saturation Plugin</h2>
-<a name="story-29478"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flyssa-saturator.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Adrestia Audio has released Lyssa Saturator, a new tube saturation plugin designed to compute complete tube circuits sample by sample. Named after the Greek spirit of frenzy, the plugin responds dynamically to level changes and parameter controls similarly to physical hardware circuits.</p><p>The plugin features three operating modes—Triode, Pentode, and Lyssa—alongside three tube sets and standard controls for bias, drive, mix, and output. It also includes utility functions such as auto gain, a mastering mode for channel matching, an eco mode for lower CPU usage, and a VU meter. Priced at $50 USD with a 14-day free trial, Lyssa Saturator is available in AU and VST3 formats for macOS, with a VST3 beta version for Windows.</p>
-<p>Dec 6 · <a href="https://www.kvraudio.com/news/adrestia-audio-releases-lyssa-saturator---tube-saturation-plugin-70390?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70390">kvraudio.com</a> | <a href="https://www.adrestia-audio.com/plugins/lyssa-saturator">adrestia-audio.com</a></p>
 <br clear="all" />
 
 ---
