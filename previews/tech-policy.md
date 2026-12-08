@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>House Lawmakers Release Transcript of Nvidia General Counsel Tim Teter Interview</h2>
+<a name="story-29587"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-08324494%3Fsize%3D1.5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The House Foreign Affairs and China committees released a 183-page transcript of their closed-door interview with Nvidia general counsel Tim Teter. The release follows intense congressional scrutiny regarding Nvidia's compliance with U.S. export controls and its handling of advanced chip sales to China.</p><p>Lawmakers contrasted Teter's forthcoming testimony with Nvidia CEO Jensen Huang's frequent memory lapses during his recent hearings. The congressional investigation focuses on allegations that advanced artificial intelligence chips were improperly diverted to China through Singapore-based data center firm Megaspeed.</p>
+<p>Dec 7 · <a href="https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/">cbsnews.com</a> | <a href="https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview">foreignaffairs.house.gov</a></p>
+<br clear="all" />
+
 <h2>Vance Says Jensen Huang Hearing Shows Need to Strengthen Export Controls</h2>
 <a name="story-29581"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2026%2F04%2F1200%2F675%2Fjd-vance.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Vice President JD Vance stated Monday that recent congressional hearings involving Nvidia CEO Jensen Huang demonstrated that Congress must work harder to strengthen export controls. Vance's remarks followed his defense of Huang amid intense bipartisan scrutiny regarding the diversion of advanced artificial intelligence chips to China.</p><p>During a press conference, Vance clarified that he merely told Huang he was not under Department of Justice investigation rather than providing national security assurances to Nvidia's board. The federal government's handling of trade blacklists and export controls continues to draw congressional attention as investigations widen around Nvidia and Singapore-based customer Megaspeed.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29420"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.businesskorea.co.kr%2Fnews%2Fphoto%2F202612%2F282909_290938_249.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Shareholder lawyers have indicated that Nvidia Corp. faces heightened legal risks following CEO Jensen Huang's testimony before the Senate Banking Committee. During the hearing, Huang acknowledged that Nvidia-powered systems had been smuggled into China and faced intense questioning regarding disclosures tied to his alleged ties with a suspected Chinese spy.</p><p>Legal professionals representing investors view Huang's statements and struggles during the congressional appearance as damaging to the company's defense in ongoing shareholder lawsuits. The litigation centers on whether Nvidia and its executives misled the public and investors regarding export controls, compliance, and related corporate governance matters.</p>
 <p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>MI6 Chief Blaise Metreweli Urges AI Crisis Hotlines With China</h2>
-<a name="story-29414"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.turkiyetoday.com%2Fimages%2F2025%2F12%2F22%2Fmi6-chief-blaise-metrewelis-harsh-rhetoric-feeds-putins-narrative-3211716_202512221154_20251222115446_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>MI6 Chief Blaise Metreweli has called for the creation of crisis hotlines between Western countries and China to address the security risks posed by rapid advancements in artificial intelligence. Speaking in Doha, Qatar, Metreweli warned that technological perils are real and urged governments and businesses to prepare for major geopolitical shifts.</p><p>The proposal highlights growing concerns among Western intelligence agencies regarding how emerging technologies could exacerbate international tensions and introduce destabilizing factors into state-to-state relations.</p>
-<p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
