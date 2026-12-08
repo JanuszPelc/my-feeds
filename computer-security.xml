@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-08T11:39:00+00:00</updated>
+  <updated>2026-12-08T16:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Bitcoin Developers Detail Post-Quantum Upgrade Proposal</title>
+    <link href="https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186" rel="alternate" />
+    <id>https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186::v241</id>
+    <published>2026-12-08T16:08:00+00:00</published>
+    <updated>2026-12-08T16:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fapca23dfez1g39clv9kx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186">theblock.co</a> | <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338">delvingbitcoin.org</a></small></p><hr/><p>Bitcoin developers have outlined a new cryptography upgrade design to protect the network against quantum computing and artificial intelligence threats. The proposal introduces a Merkle tree structure utilizing the SHRINCS hash-based signature scheme and the P-521 elliptic curve, while completely omitting the vulnerable secp256k1 curve.</p><p>Major institutional financial entities, including BlackRock, Coinbase, and Fidelity Digital Assets via the Bitcoin Security Consortium, have pledged support for these security efforts. The initiative follows recent cryptanalysis breakthroughs and government urgings to accelerate post-quantum security adoption across critical digital systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fapca23dfez1g39clv9kx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 21:32 UTC | #29632</small>]]></content>
+  </entry>
   <entry>
     <title>Unpatched Zero-Day RCE Vulnerability Discovered in Zoom Custom Video Codec</title>
     <link href="https://mrbruh.com/zoom/" rel="alternate" />

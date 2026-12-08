@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Bonfire Studios Shuts Down Eleven Days After Arkheron Launch</h2>
+<a name="story-29660"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.gamekult.com%2Foptim%2Fimages%2Fnews%2F30%2F3050865849%2Fbonfire-studios-ex-blizzard-presente-arkheron-un-action-rpg-facon-battle-royale-55f8de4d__1920_1080__0-174-3840-1409.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bonfire Studios has announced its closure and the discontinuation of its debut game, Arkheron, just eleven days after its release into Steam Early Access, Xbox Game Pass, and PlayStation 5. The developer cited insufficient revenue and marketing challenges as the primary drivers behind the sudden studio shutdown.</p><p>Founded in 2018 by former Blizzard chief creative officer Rob Pardo, the studio spent nearly a decade developing the team-based PvP title. Bonfire will issue refunds, keep servers running until December 31, 2026, and release a final content update before completely winding down operations.</p>
+<p>Dec 8 · <a href="https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch">gamedeveloper.com</a> | <a href="https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/">arkheron.com</a></p>
+<br clear="all" />
+
 <h2>Nothing Launches Ear (note) AI Notetaking Earbuds</h2>
 <a name="story-29657"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FEar-note_White_Buttons_2_16x9.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hardware maker Nothing has announced the Ear (note), a $199 pair of wireless earbuds designed to record, transcribe, and summarize in-person meetings and phone calls. Aimed at prosumers, the device uses an aluminum case resembling a retro tape recorder equipped with dedicated physical buttons and long-range microphones.</p><p>The earbuds launch alongside the Essential companion app, available across mobile and desktop platforms, which provides AI-generated summaries and action items using customizable templates. Nothing also plans to integrate Model Context Protocol support and partners with Granola to let users feed transcripts directly into external AI assistants.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29321"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIH-4UYWsAAB3y6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The United States government has expressed concern over proposals in the United Kingdom to extend the BBC licence fee to users of streaming services like Netflix. According to a US State Department statement reported by Reuters, the measure would unfairly discriminate against American companies and negatively impact consumers.</p><p>The policy proposal has been discussed in connection with changes to BBC funding models, drawing scrutiny from international trade interests. While proponents of reviewing the licence fee argue it addresses changing media consumption habits, critics and industry observers warn that imposing levies on digital platforms could spark broader trade friction.</p>
 <p>Dec 4 · <a href="https://www.thetimes.com/uk/politics/article/andy-burnham-putin-weakened-bbc-licence-fee-38s7c9t3n">thetimes.com</a> | <a href="https://www.usnews.com/news/world/articles/2026-12-04/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users">usnews.com</a></p>
-<br clear="all" />
-
-<h2>Grand Theft Auto VI Easter Eggs Illustrate Shifting Cultural Landscape</h2>
-<a name="story-29335"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.beebom.com%2Fwp-content%2Fuploads%2F2025%2F05%2FGatorland-Park.jpg%3Fquality%3D75%26strip%3Dall&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Grand Theft Auto VI features numerous Easter eggs, celebrity cameos, and references that have driven viral online discussion since its release. Players have uncovered hidden radio hosts like Keith Richards and Lana Del Rey, time-travel portals featuring returning characters, and viral phenomena such as a jet-ski-riding canine nicknamed "Cool Dog."</p><p>These concealed features and the ensuing community guides function as modern paratexts, transforming player engagement into a powerful form of organic marketing. This widespread integration highlights the evolution of video games from marginal pastimes into culturally dominant media that increasingly shape broader mainstream culture rather than merely reflecting it.</p>
-<p>Dec 4 · <a href="https://theconversation.com/from-keith-richards-to-cool-dog-gta-6s-easter-eggs-reveal-how-games-have-moved-from-the-edges-of-culture-to-the-centre-298223">theconversation.com</a></p>
 <br clear="all" />
 
 ---
