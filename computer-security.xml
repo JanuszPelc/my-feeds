@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-08T04:08:00+00:00</updated>
+  <updated>2026-12-08T10:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>State Department Shuts Down SHIFTS Payment Tool Following Cyberattack</title>
+    <link href="https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305" rel="alternate" />
+    <id>https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305::v241</id>
+    <published>2026-12-08T10:04:00+00:00</published>
+    <updated>2026-12-08T10:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.bannerbear.com%2Fdirect%2F4mGpW3zwpg0ZK0AxQw%2Frequests%2F000%2F088%2F792%2F189%2F9e2VGL0qn6Vp8byGYEAv5mxr1%2F27a6107f159bd103ad6ab5e5359b37da2f391746.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305">nbcnews.com</a> | <a href="https://news.ycombinator.com/item?id=50801855">hacker news</a></small></p><hr/><p>The U.S. State Department shut down its global payment system, known as SHIFTS, following a cyber intrusion that occurred roughly two weeks ago. The security breach has raised concerns about wide-ranging impacts on other federal agencies that depend on the platform for worldwide financial transactions.</p><p>Department officials stated they have patched the vulnerability and established a temporary workaround to keep payments moving. The incident highlights ongoing cybersecurity vulnerabilities across critical federal infrastructure, prompting increased scrutiny from national security experts regarding agency-wide dependencies on shared financial tools.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.bannerbear.com%2Fdirect%2F4mGpW3zwpg0ZK0AxQw%2Frequests%2F000%2F088%2F792%2F189%2F9e2VGL0qn6Vp8byGYEAv5mxr1%2F27a6107f159bd103ad6ab5e5359b37da2f391746.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 15:48 UTC | #29613</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic and OpenAI Research on NIST Elliptic Curve Seeds Draws Government Scrutiny</title>
     <link href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ" rel="alternate" />
@@ -243,14 +252,5 @@
     <updated>2026-12-03T16:44:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fd1o72l87sylvqg.cloudfront.net%2Fblue-origin%2FNew-Glenn-1_01162024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin">bloomberg.com</a> | <a href="https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal">aboutamazon.com</a></small></p><hr/><p>Amazon has signed a contract with Blue Origin to purchase an additional 120 New Glenn rocket launches to deploy more than 5,000 next-generation Amazon Leo low-Earth orbit satellites starting in 2029. The agreement significantly expands Amazon's existing launch manifest for its satellite internet constellation.</p><p>The deal also includes provisions for a dedicated launchpad to support the high cadence of missions. Blue Origin is rebuilding its Cape Canaveral pad and constructing a second pad to handle the expanded flight commitments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fd1o72l87sylvqg.cloudfront.net%2Fblue-origin%2FNew-Glenn-1_01162024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 22:05 UTC | #29197</small>]]></content>
-  </entry>
-  <entry>
-    <title>Anthropic Cryptographic Discoveries and NSA Warnings Prompt Security Concerns in Crypto Industry</title>
-    <link href="https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?st=JRGYjx&amp;reflink=desktopwebshare_permalink" rel="alternate" />
-    <id>https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?st=JRGYjx&amp;reflink=desktopwebshare_permalink::v241</id>
-    <published>2026-12-03T15:49:00+00:00</published>
-    <updated>2026-12-03T15:49:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.eeworldonline.com%2Fwp-content%2Fuploads%2F2025%2F02%2FWhat-is-the-mathematical-foundation-of-post-quantum-cryptography-Figure-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?st=JRGYjx&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://anthropic.com/research/discovering-cryptographic-weaknesses">anthropic.com</a></small></p><hr/><p>Recent discoveries by Anthropic's AI models regarding cryptographic weaknesses, alongside warnings from the National Security Agency, have heightened concerns across the cryptocurrency sector. Figures within the industry worry that advanced artificial intelligence could eventually undermine the fundamental encryption methods securing digital currencies like Bitcoin and Ethereum.</p><p>Ethereum co-founder Vitalik Buterin has urged developers to transition toward hash-based cryptography and adopt larger key sizes to mitigate potential vulnerabilities. While current findings—such as attacks identified on the HAWK post-quantum signature candidate—have limited scope, experts emphasize the need for long-term cryptographic resilience as computational capabilities advance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.eeworldonline.com%2Fwp-content%2Fuploads%2F2025%2F02%2FWhat-is-the-mathematical-foundation-of-post-quantum-cryptography-Figure-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 21:02 UTC | #29192</small>]]></content>
   </entry>
 </feed>
