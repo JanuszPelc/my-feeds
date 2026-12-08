@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Quiver Launches AI-Powered Newsreader App for Content Organization</h2>
+<a name="story-29677"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fduo-03-video.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developed by former Netflix software engineer Freddie Carthy, Quiver is a new native newsreader application built for Apple devices that consolidates traditional RSS feeds, YouTube and Vimeo videos, podcasts, and social media networks like Mastodon and Bluesky into a single, customizable user timeline.</p><p>The app features a small, on-device artificial intelligence model trained to categorize articles by content instead of keywords. This enables users to establish custom topic filters, mute specific topics or authors, and configure targeted notifications while keeping all processing locally on the device.</p>
+<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/">techcrunch.com</a> | <a href="https://getquiver.io/">getquiver.io</a></p>
+<br clear="all" />
+
+<h2>Canva Launches Cora AI Assistant</h2>
+<a name="story-29674"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNew-Prompt-Box.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Canva has introduced Cora, a new AI assistant designed to operate across the platform and build posters, websites, presentations, and charts from loose text prompts. The company states that the assistant runs on its proprietary models, significantly reducing AI operating costs compared to using frontier third-party models.</p><p>The release follows a difficult period for the design software company, which recently cut 22% of its staff and lowered growth forecasts amid intensifying competition from major AI chatbots and design tools. Canva is rolling out Cora to both free and paid users with tiered model options.</p>
+<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/">techcrunch.com</a> | <a href="https://www.canva.com/newsroom/news/cora-ai-creative-partner/">canva.com</a></p>
+<br clear="all" />
+
 <h2>Google Releases Nano Banana 3 Image Generation Model With Layer Support</h2>
 <a name="story-29667"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsm.pcmag.com%2Fpcmag_uk%2Fphoto%2Fn%2Fnano-banan%2Fnano-banana-3s-layer-decomposition-capability_rs4f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google released Nano Banana 3, an advanced image generation and editing model featuring layer-based decomposition and non-destructive editing capabilities. The system improves object differentiation, allowing users to add transparent backgrounds, handle multi-turn edits, and precisely modify specific elements without altering the rest of the picture.</p><p>Available across the Gemini app, Google Workspace tools, and third-party software like Adobe and Figma, the model supports SVG exports and dynamic shadow adjustments. Google plans to release a redesigned editor to fully leverage these features, with all generated content including SynthID watermarks for tracking.</p>
@@ -84,17 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29554"><img src="https://wsrv.nl/?url=https%3A%2F%2Fm.academy%2Fog-images%2Flessons%2Fmanage-token-context-usage-claude-code%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer criticism has emerged regarding Claude Code automatically generating feedback drafts for Anthropic by default, a process that consumes user tokens without direct prompting. The behavior has drawn attention from users analyzing token expenditures and background resource usage within the development tool.</p><p>The feature's default activation has sparked broader discussions about automated processes and resource consumption in AI coding assistants. Although documentation indicates that drafts remain local until explicitly submitted, the unprompted background activity has raised questions regarding transparency and user configuration control.</p>
 <p>Dec 7 · <a href="https://twitter.com/game00dev/status/2129709935953076495">x.com</a> | <a href="https://news.ycombinator.com/item?id=50788769">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI to Open First Korean ChatGPT Pop-Up Store for Dots Agent in Seoul</h2>
-<a name="story-29490"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tekedia.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fopenai-sam.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI will open its first pop-up store in South Korea, "Dots Life Headquarters," at Scene in Seoul's Seongsu-dong from December 17 to 20, running daily from 11 a.m. to 8 p.m., the company announced on December 7. The venue showcases how its AI agent Dots can handle everyday tasks — building exercise plans, organizing hobby preparations, shopping and travel — framed around the Korean concept of "godsaeng," a diligent and fulfilling daily life. Partnerships with Olive Young, Musinsa, NOL, Gmarket, Kurly, Yogiyo, Kyobo Book Centre and Hanatour let visitors ask Dots to find fashion, beauty, grocery, delivery, household and travel items; products can be added to carts through partner platforms, with final orders and payment completed on each platform itself.</p>
-<p>Dec 7 · <a href="https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/">biz.chosun.com</a></p>
-<br clear="all" />
-
-<h2>Microsoft CEO Satya Nadella Publishes Essay on the Cost-to-Outcome AI Frontier</h2>
-<p>Microsoft CEO Satya Nadella has published an essay emphasizing the need to focus on the "cost-to-outcome frontier" of artificial intelligence alongside the traditional frontier of building more capable models. He argues that economic value depends on matching the appropriate level of intelligence, context, and tools to specific tasks rather than defaulting to open-ended, general intelligence for every workflow.</p><p>The essay outlines a practical framework for organizations to optimize AI economics, including defining business-outcome evals, utilizing specialized decision engines alongside frontier models, and building competitive advantages in the systems around models rather than the models themselves. Nadella notes that as intelligence becomes cheaper and more abundant, companies can reinvent legacy workflows and apply automation to problems that were previously cost-prohibitive.</p>
-<p>Dec 6 · <a href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/">snscratchpad.com</a></p>
 <br clear="all" />
 
 ---

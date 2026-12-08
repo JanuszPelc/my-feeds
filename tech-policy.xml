@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-08T17:02:00+00:00</updated>
+  <updated>2026-12-08T17:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Microsoft Proposes Five-Step AI Safety Framework and Legislation</title>
+    <link href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" rel="alternate" />
+    <id>https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/::v241</id>
+    <published>2026-12-08T17:04:00+00:00</published>
+    <updated>2026-12-08T17:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblogs.microsoft.com%2Fwp-content%2Fuploads%2F2026%2F12%2FOMB-AI-Safety-Framework-Inline-Image-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">blogs.microsoft.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yfxdgf/ai_safety_cant_wait_we_need_bold_action_now_to/">r/singularity</a></small></p><hr/><p>Microsoft Vice Chair and President Brad Smith published a white paper calling for immediate government action and comprehensive legislation to regulate frontier artificial intelligence. The proposal urges the United States Congress to pass bipartisan AI safety laws during the first half of 2027 to ensure public protection.</p><p>The framework outlines five core recommendations, including legal limits on dangerous AI capabilities, mandatory government evaluations for advanced models, and strict requirements for cloud providers to verify customer identities. These measures aim to address escalating cyberattacks and maintain human oversight as autonomous systems rapidly advance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogs.microsoft.com%2Fwp-content%2Fuploads%2F2026%2F12%2FOMB-AI-Safety-Framework-Inline-Image-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 23:17 UTC | #29630</small>]]></content>
+  </entry>
   <entry>
     <title>US Charges Three Men with Diverting Nvidia GPUs to Megaspeed</title>
     <link href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/" rel="alternate" />

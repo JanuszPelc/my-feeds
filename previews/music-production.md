@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Elektron Releases Free Stretchy Sample Pack</h2>
+<a name="story-29678"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbs.static-thomann.de%2Fthumb%2Fpadthumb600x600%2Fpics%2Fbdb%2F_62%2F625684%2F20486326_800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Elektron has released Stretchy, a free sound pack featuring 50 stereo loops designed to accompany the Stretcher time-stretching machine introduced in the Tonverk OS 1.5 firmware update. The collection includes 28 drum loops and 22 melodic loops supplied in high-quality 24-bit, 48 kHz WAV audio format for hardware and software users.</p><p>The sample pack is available for direct download from the manufacturer website without requiring a user account. Although primarily intended to help producers explore the Tonverk ecosystem, the loops function as standard audio files that can be loaded into any digital audio workstation or external hardware sampler.</p>
+<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/elektron-stretchy-sample-pack/">bedroomproducersblog.com</a> | <a href="https://www.elektron.se/product/stretchy">elektron.se</a></p>
+<br clear="all" />
+
+<h2>ML Sound Lab Releases Amped Omni Free Guitar Amp Plugin</h2>
+<a name="story-29679"><img src="https://wsrv.nl/?url=https%3A%2F%2Fml-sound-lab.com%2Fcdn%2Fshop%2Ffiles%2Fproduct_omni_full_1200x1200.png%3Fv%3D1796242005&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>ML Sound Lab has released Amped Omni Free, a comprehensive all-in-one guitar amplifier simulation plugin available for Windows and macOS. The software features three distinct amp models, cabinet simulation, and a versatile pedalboard, offering producers and musicians access to professional-grade tone shaping without any financial cost.</p><p>This free edition serves as an introduction to the broader Amped Omni suite, which launched simultaneously with twelve complete amp models. The developer provides the free tier featuring occasional audio interruptions as a limitation, giving users a thorough preview of the new audio engine and workflow enhancements.</p>
+<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/amped-omni-guitar-amp/">bedroomproducersblog.com</a> | <a href="https://ml-sound-lab.com/pages/amped-omni">ml-sound-lab.com</a></p>
+<br clear="all" />
+
 <h2>AudioDeluxe Offers December Free Gift Promotion With Purchases</h2>
 <p>AudioDeluxe has launched its December promotion, providing music producers and audio engineers with a choice of six free virtual instruments and audio effects plugins with qualifying store purchases. The offer applies to any order totaling ten dollars or more and remains active through December thirty-first.</p><p>The promotion features selectable software items from prominent developers, giving buyers extra value on their plugin purchases. Customers can select their complimentary software directly during the checkout process or coordinate with customer support if needed, ensuring a seamless redemption experience for end-of-year purchases.</p>
 <p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/audiodeluxe-gifts-december/">bedroomproducersblog.com</a></p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29583"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent.affino.com%2FAcuCustom%2FSitename%2FDAM%2F651%2F2024-Affino-AI-Generated-Music-Main-700.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Music creation platform Suno plans to introduce a new labeling system to distinguish tracks created with human involvement from those generated entirely by AI from a single prompt. Under the proposed guidelines, any song produced using multiple prompts or custom modes will be recognized as containing human input, while single-prompt tracks will be labeled as having minimal human contribution.</p><p>The announcement follows recent industry shifts, including YouTube's decision to demonetize fully AI-generated tracks and rising platform bans, such as Tidal's removal of millions of AI-generated songs. Alongside the labeling system, Suno is developing "Linear Notes," a read-only feature meant to share creation details with platforms and collaborators, though streaming services have not yet confirmed whether they will accept these disclosures.</p>
 <p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Majetone Releases Celebrity Beef Bass Preamp and Cabinet Plugin</h2>
-<a name="story-29571"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkvrbox3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Majetone has released Celebrity Beef, a tube bass preamp and cabinet simulation plugin developed in collaboration with pedal builder Celebrity Pedals. The software models the discontinued 'Smells Like B15 Spirit' tube preamp pedal and integrates a neural network-modelled cabinet with options for dynamic or tube microphones.</p><p>The cabinet simulation can operate in parallel or series with the preamp section, and the plugin includes more than 30 built-in presets. Available in VST3, AU, and AAX formats for Windows and macOS, Celebrity Beef is priced at $19.50 as part of an introductory promotion running until December 31, 2026.</p>
-<p>Dec 7 · <a href="https://www.kvraudio.com/news/majetone-releases-celebrity-beef---bass-preamp-and-cabinet-plug-in-vst3-au-and-aax-70394?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70394">kvraudio.com</a> | <a href="https://www.majetone.com/celebrity-beef">majetone.com</a></p>
-<br clear="all" />
-
-<h2>Best Service Updates Forest Kingdom 3 and NADA</h2>
-<a name="story-29560"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fforest-kingdom-3-4-0.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Best Service has released free version 3.4.0 for Forest Kingdom 3 and version 1.3.0 for NADA within its Engine Audio portfolio. Both updates deliver new soundscapes and feature enhancements for existing customers.</p><p>The Forest Kingdom 3 update introduces a redesigned interface, 20 new soundscapes from the Totem Library, and an additional Totem Flute, bringing the library total to 230 soundscapes, over 430 patches, and 300 MIDI grooves. Meanwhile, the NADA update adds new microtuning options, the Singing Steel instrument, and 30 additional soundscapes.</p>
-<p>Dec 7 · <a href="https://www.kvraudio.com/news/best-service-updates-forest-kingdom-3-to-v3-4-0-and-nada-to-v1-3-0-70408?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70408">kvraudio.com</a></p>
 <br clear="all" />
 
 ---

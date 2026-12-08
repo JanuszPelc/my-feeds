@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-08T02:33:00+00:00</updated>
+  <updated>2026-12-08T17:31:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>LLM-Driven Lisp Operating System Experimentation Gains Momentum</title>
+    <link href="https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291" rel="alternate" />
+    <id>https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291::v241</id>
+    <published>2026-12-08T17:31:00+00:00</published>
+    <updated>2026-12-08T17:31:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F5315344.webp%3FimageId%3D5315344%26x%3D0.00%26y%3D0.00%26cropw%3D100.00%26croph%3D100.00%26width%3D960%26height%3D720%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291">theregister.com</a></small></p><hr/><p>Large language models are lowering the barriers to entry for unconventional computing projects, inspiring a resurgence in Lisp-based operating system experimentation. Developers are increasingly leveraging tools like Anthropic's Claude to build and test bare-metal PC environments and desktop environments written in dialects such as Common Lisp and Scheme.</p><p>While veteran projects like Mezzano and ChrysaLisp established foundational architectures years before the advent of modern generative AI, newer initiatives like Modus-Lisp and Clara OS actively incorporate assistant documentation and automated workflows. This cross-pollination highlights a growing interest in escaping traditional C and Unix compilation paradigms for live, interactive environments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F5315344.webp%3FimageId%3D5315344%26x%3D0.00%26y%3D0.00%26cropw%3D100.00%26croph%3D100.00%26width%3D960%26height%3D720%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 23:28 UTC | #29670</small>]]></content>
+  </entry>
   <entry>
     <title>Levent Alpöge Claims Proofs of ABC and Vojta Conjectures Using Claude</title>
     <link href="https://x.com/__alpoge__/status/2130080183470411888" rel="alternate" />
