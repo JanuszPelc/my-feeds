@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>White Circle Raises $60M at a $500M Valuation to Build an Independent AI Safety Testing Layer</h2>
+<a name="story-29627"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdnimg.co%2F99d6b935-0cbf-4a49-8d7e-4e2d5d5291ba%2Fc097d1bc-d6e7-4002-bf4d-8c9008b306ce%2Fai-control-layer-architecture.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Paris-based White Circle, co-founded by former Anthropic safety researcher Denis Shilov and Elena Lumagulova, has raised $60 million in Series A funding led by DST Global at a $500 million valuation, with participation from SV Angel and Hummingbird. Its platform uses AI models to red-team and supervise other models in real time.</p><p>Shilov began the work after manual jailbreak testing at Anthropic felt narrow and labor-intensive; angel investors include Hugging Face cofounder Thomas Wolf, DeepMind's Paige Bailey, Mistral's Guillaume Lample and OpenAI cofounder Durk Kingma. The tool is used as a supervision layer by Lovable and targets companies deploying open-source models. Shilov calls existing independent-evaluation frameworks "safety theater," citing NDAs and limited tester access.</p>
+<p>Dec 8 · <a href="https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/">wired.com</a> | <a href="https://www.linkedin.com/posts/whitecircle_excited-to-announce-that-white-circle-has-activity-7536132755458326528-6QDL">linkedin.com</a></p>
+<br clear="all" />
+
 <h2>SlutWalk Miami Canceled Following Police Intervention</h2>
 <a name="story-29648"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2F20261205---101032AM.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Organizers canceled the seventh annual SlutWalk Miami event before it officially began after a park ranger summoned police to Robert King High Park. The ranger falsely alleged dress code violations and permit issues, even though the small group remained under the permit limit and organizers faced hostile police questioning.</p><p>Founded by Decrim305 to advocate for sex workers' rights, the annual march relocated this year to improve public transit accessibility. Following the confrontation and officers' comments regarding attendee attire, organizers officially called off the gathering to protect participants, denouncing the police response as an unjustified waste of public resources.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-chatbot-toys-aitoys.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Major retailers including Amazon, eBay, Target, Walmart, and Macy's have restricted or removed several artificial intelligence-powered toys from their online marketplaces ahead of the holiday shopping season. The actions follow safety concerns and advocacy reports highlighting problematic chatbot responses from children's AI toys.</p><p>Despite these digital platform restrictions, the chatty plush toys and AI companions continue to circulate as third-party sellers bypass bans by rebranding their products under new names. Consumer safety advocates have urged stricter enforcement and mandatory pre-market safety testing for all AI-enabled children's products.</p>
 <p>Dec 7 · <a href="https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Financial Times Examines Clinical Accountability and Deskilling Risks in Healthcare AI Adoption</h2>
-<a name="story-29511"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeeannamerznagel.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fethical-AI-supervision-scaled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The increasing adoption of artificial intelligence by doctors and nurses for diagnosing and treating illnesses has sparked significant concerns regarding clinical accountability. As medical professionals lean more heavily on automated tools, questions emerge about how responsibility is shared between practitioners and technology developers when errors occur.</p><p>Beyond accountability, experts warn of the potential deskilling of clinical staff who risk losing core diagnostic capabilities over time. While AI offers potential efficiencies in healthcare settings, its current limitations underscore the need for cautious implementation and sustained human oversight in patient care.</p>
-<p>Dec 7 · <a href="https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a">ft.com</a></p>
 <br clear="all" />
 
 ---

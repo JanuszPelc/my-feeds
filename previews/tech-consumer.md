@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Roblox Brings AI Game Creation Tool Build to the United States</h2>
+<a name="story-29652"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Froblox-build.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Roblox is launching Build, its AI-powered mobile game creation tool, in the United States. The feature enables users to generate basic playable games using simple text prompts without requiring prior programming experience.</p><p>Previously introduced in select international markets, Build has been used by more than 1.3 million players to create over 300,000 games. Roblox plans to expand the tool globally next year while working toward multimodal creation capabilities such as sketching and reference images.</p>
+<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/">techcrunch.com</a> | <a href="https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond">about.roblox.com</a></p>
+<br clear="all" />
+
 <h2>Liliya Chuzhova Details How Unreal Engine Shaped Her Narrative Design Portfolio Piece</h2>
 <a name="story-29647"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1hZ2UvMTM1NzEyOC83OTAwNTI1LnBuZw%3D%3D%2F794x1000%2FP2Tnso.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Narrative designer Liliya Chuzhova details her experience learning Unreal Engine to build a 3D horror prototype as a portfolio piece. Transitioning from traditional text-based tools like Twine, she utilized Unreal's Blueprints system, blockouts, lighting, and environmental storytelling to create a functional vertical slice that expanded her technical and spatial design skills.</p><p>The project highlights how modern narrative designers benefit from game engine familiarity to handle localization, pacing, and player guidance directly. Chuzhova notes that hands-on implementation fundamentally altered how she writes scenes and collaborates with other developers, providing a tangible way to measure professional growth and improve overall game narrative quality.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29320"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity-1152x648.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ars Technica has launched its annual charity drive, encouraging readers to contribute to Penny Arcade’s Child’s Play charity and the Electronic Frontier Foundation. The campaign supports initiatives that provide toys and games to hospitalized children worldwide and defend digital rights and internet freedom.</p><p>Participants who submit proof of their donation by January 4, 2027, are entered into a sweepstakes to win hardware, collectibles, and apparel valued at nearly $4,000. This year's drive aims to expand upon a fundraising history that has accumulated nearly $600,000 for charity since 2007.</p>
 <p>Dec 4 · <a href="https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/">arstechnica.com</a></p>
-<br clear="all" />
-
-<h2>Academy of Motion Picture Arts and Sciences Discloses $415 Million YouTube Oscars Rights Deal</h2>
-<p>Financial disclosures from the Academy of Motion Picture Arts and Sciences reveal that YouTube is paying $415 million for exclusive global rights to the Oscars from 2029 through 2033, averaging roughly $83 million annually. This represents a decrease from Disney's previous payment of approximately $149 million in 2028.</p><p>Under the five-year agreement, YouTube is permitted to sell commercials during the broadcast but cannot sell sponsorships, allowing the film academy to manage its own sponsorships directly. The transition forms part of the academy's broader strategy to reach larger and younger audiences via digital platforms.</p>
-<p>Dec 4 · <a href="https://www.wsj.com/articles/why-the-oscars-are-taking-a-60-million-pay-cut-to-go-to-youtube-57a956ec?st=YRQtx8&reflink=article_copyURL_share">wsj.com</a> | <a href="https://press.oscars.org/news/academy-partners-youtube-exclusive-global-rights-oscarsr-and-other-academy-content-starting">press.oscars.org</a></p>
 <br clear="all" />
 
 ---
