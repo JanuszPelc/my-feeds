@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>James Hype Mixes 1,004 Tracks in Two Hours Across 16 CDJs</h2>
+<a name="story-29634"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fjames-hype-hero-new%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>English DJ and producer James Hype broke a world record by mixing 1,004 tracks in under two hours, roughly one track every seven seconds. The set was streamed on his YouTube channel on 4 December in partnership with Red Bull, using 16 Pioneer CDJ-3000X players and four mixers arranged in a 360-degree circular configuration.</p><p>The rig had been unveiled in September and won deadmau5's approval, though Hype initially admitted he still needed to learn it. He says a typical two-hour set uses only 50-60 tracks, and framed Project 1000 as a "love letter" to dance music rather than a purely technical stunt — a framing some DJs and fans disputed, arguing the format favours speed over letting tracks breathe.</p>
+<p>Dec 8 · <a href="https://musictech.com/news/music/watch-james-hype-makes-history-by-mixing-1004-tracks-in-2-hours-using-16-cdjs/">musictech.com</a> | <a href="https://www.youtube.com/watch?v=Y7_ILmNNdE4">youtube.com</a></p>
+<br clear="all" />
+
 <h2>zplane Updates Peel Stems to 2.1 with Individual Stem Outputs</h2>
 <a name="story-29622"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpeel-stems-version-2-1-kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>zplane's real-time stem separation plug-in Peel Stems has been updated to version 2.1, adding independent audio outputs for each separated stem. Drums, Bass, Vocals and Other can now be routed to separate DAW channels, with per-stem output switches offering pre- or post-volume routing so each channel either applies or bypasses the plug-in's level controls. zplane says audio quality and latency are unaffected.</p><p>The feature requires host support for multiple effect outputs, available in Ableton Live, FL Studio, Pro Tools, REAPER, Reason and Bitwig Studio; setup guides for major DAWs are in the user manual. Intended uses include rebalancing and panning stems, per-stem processing, analysis and referencing, and recording stems for resampling without running multiple instances of the plug-in.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29458"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe90iT8ThNmY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tom Wolfe has launched his Synth Vault Advent calendar for 2026, offering a free synth preset every day through December 24, followed by three complete soundbanks on Christmas Day. The daily downloads cover Spectrasonics Omnisphere, Arturia Pigments, and u-he Diva, and remain available for download through the end of the month.</p><p>On December 25, members gain access to three 100-preset soundbanks for Omnisphere, Pigments, and Diva, bringing the total advent giveaway to 324 presets. Access requires a free membership to Tom Wolfe’s Synth Vault, which also provides ongoing access to a library of more than 1,250 free synthesizer patches.</p>
 <p>Dec 6 · <a href="https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/">bedroomproducersblog.com</a> | <a href="https://synthvault.net/">synthvault.net</a></p>
-<br clear="all" />
-
-<h2>EVA Instruments Offers Discounted Audio Effect Plugins</h2>
-<p>EVA Instruments is offering three of its audio effect plugins—Nearizer FX, Upsizer FX, and Virtual Stage FX—at a discounted price of $9 each. The promotion reduces the cost of these mixing and spatial processing tools from their standard prices.</p><p>The plugins are designed for macOS and Windows, supporting multiple audio plugin formats including AU, VST3, and AAX. Each tool targets a specific aspect of production, ranging from vocal and instrument proximity shaping to stereo enhancement and room placement.</p>
-<p>Dec 6 · <a href="https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/">bedroomproducersblog.com</a> | <a href="https://evainstruments.com/">evainstruments.com</a></p>
 <br clear="all" />
 
 ---
