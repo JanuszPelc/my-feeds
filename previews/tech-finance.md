@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Verizon Agrees to Acquire Fidium for $6.5 Billion</h2>
+<a name="story-29557"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.5gamericas.org%2Fwp-content%2Fuploads%2F2023%2F03%2F2-5-GHz-Band-Plan.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Verizon Communications Inc. has agreed to acquire broadband operator Fidium Holdings for approximately $6.5 billion to expand its home internet footprint and offer bundled services. In a separate agreement, the company is purchasing mid-band wireless spectrum licenses across 98 markets from Array Digital Infrastructure for $1.5 billion.</p><p>The combined transactions aim to meet rising consumer demand for converged connectivity by integrating fiber-optic broadband and additional wireless capacity. The deals are expected to close in early 2028 pending regulatory approvals.</p>
+<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/verizon-agrees-to-buy-fidium-for-about-6-5-billion">bloomberg.com</a> | <a href="https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum">verizon.com</a></p>
+<br clear="all" />
+
 <h2>Nasdaq and NYSE Arca Launch 23/5 Trading</h2>
 <a name="story-29555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHY2fyk-XQAAj1LZ%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nasdaq and NYSE Arca are launching 23/5 trading, introducing an overnight session from 9 p.m. to 4 a.m. ET with a one-hour maintenance pause. The transition marks a major shift for traditional U.S. stock exchanges toward nearly continuous market access.</p><p>Driven by growing demand for on-demand financial services and competition from 24/7 crypto markets, the expanded schedule allows investors to respond immediately to breaking news and earnings outside normal hours. Analysts note, however, that overnight liquidity may initially remain thin, potentially resulting in wider bid-ask spreads and higher volatility on lower volumes.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29425"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.seekingalpha.com%2Fuploads%2F2026%2F2%2F10%2F55096224-177076060660223_origin.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Wall Street analysts project that major technology companies will reduce their borrowing in the US corporate bond market in 2027 following a heavy issuance wave driven by artificial intelligence investments. Forecasts from financial institutions such as Citigroup and Barclays suggest that debt supply from hyperscalers and across currencies will shrink by over 10% next year.</p><p>The anticipated slowdown provides welcome relief to high-grade credit investors who faced a flood of large, and at times underperforming, debt deals to fund data centers and infrastructure. While some institutions maintain a contrasting outlook driven by ongoing AI capital expenditure, a moderation in tech borrowing could help stabilize bond spreads and improve overall investor performance in the corporate debt market.</p>
 <p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call</h2>
-<a name="story-29385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkresy.pl%2Fwp-content%2Fuploads%2F2026%2F09%2F55506324915_b451dd7a27_k-728x485.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Trump Media &amp; Technology Group transferred $25 million to crypto lender Blockchain.com to cover a margin call as the price of bitcoin fell below $50,000. The margin call stems from a bitcoin-backed loan package obtained by the company.</p><p>The financing is part of a broader debt restructuring effort by Trump Media, which previously utilized bitcoin collateral to clear substantial debt as digital asset markets experienced a downturn.</p>
-<p>Dec 5 · <a href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/">reuters.com</a></p>
 <br clear="all" />
 
 ---

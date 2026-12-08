@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Suno Plans New Labels to Differentiate Human-Involved AI Music</h2>
+<a name="story-29583"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent.affino.com%2FAcuCustom%2FSitename%2FDAM%2F651%2F2024-Affino-AI-Generated-Music-Main-700.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Music creation platform Suno plans to introduce a new labeling system to distinguish tracks created with human involvement from those generated entirely by AI from a single prompt. Under the proposed guidelines, any song produced using multiple prompts or custom modes will be recognized as containing human input, while single-prompt tracks will be labeled as having minimal human contribution.</p><p>The announcement follows recent industry shifts, including YouTube's decision to demonetize fully AI-generated tracks and rising platform bans, such as Tidal's removal of millions of AI-generated songs. Alongside the labeling system, Suno is developing "Linear Notes," a read-only feature meant to share creation details with platforms and collaborators, though streaming services have not yet confirmed whether they will accept these disclosures.</p>
+<p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Majetone Releases Celebrity Beef Bass Preamp and Cabinet Plugin</h2>
 <a name="story-29571"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkvrbox3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Majetone has released Celebrity Beef, a tube bass preamp and cabinet simulation plugin developed in collaboration with pedal builder Celebrity Pedals. The software models the discontinued 'Smells Like B15 Spirit' tube preamp pedal and integrates a neural network-modelled cabinet with options for dynamic or tube microphones.</p><p>The cabinet simulation can operate in parallel or series with the preamp section, and the plugin includes more than 30 built-in presets. Available in VST3, AU, and AAX formats for Windows and macOS, Celebrity Beef is priced at $19.50 as part of an introductory promotion running until December 31, 2026.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29346"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fgorillaz-we-are-rewind2000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>We Are Rewind has partnered with Gorillaz to release the GB-001-GZ, a limited-edition cassette boombox inspired by the camouflage design of the vehicle from the band's 2001 self-titled debut album. Priced at £419, the unit ships with a copy of the debut album on cassette and a CB-style microphone designed to deliver a lo-fi vocal effect.</p><p>Powered by four Class D amplifiers delivering 104 watts RMS, the device features Bluetooth 5.4 connectivity, stereo recording capabilities, a 3.5mm line input for turntables, and a user-replaceable rechargeable battery that provides up to 15 hours of tape playback. The boombox also includes individual bass and treble controls, working VU meters, and a custom sticker pack.</p>
 <p>Dec 5 · <a href="https://musictech.com/news/gear/we-are-rewind-gorillaz-geep-cassette-boombox/">musictech.com</a> | <a href="https://www.wearerewind.com/en-gb/products/blaster-gorillaz">wearerewind.com</a></p>
-<br clear="all" />
-
-<h2>Analog Obsession Releases DBridge Free Diode-Bridge Compressor Plugin</h2>
-<a name="story-29411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F54d696e5e4b05ca7b54cff5c%2Fedd61156-c857-4fe5-bfa2-6d01b74842ed%2FRare%2BHerp.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Analog Obsession has released DBridge, a free diode-bridge compressor plugin available for macOS and Windows. The plugin features ratios ranging from 1.5:1 to 6:1, four attack times from 0.1 to 30 ms, and four fixed recovery release settings alongside two automatic modes.</p><p>Designed with straightforward controls, DBridge also includes an internal sidechain filter operating between 10 and 200 Hz, makeup gain, and a mix knob for parallel compression. The plugin's interface is resizable from 50% to 200%, and it supports VST3, AAX, and AU formats on Intel and Apple Silicon systems.</p>
-<p>Dec 5 · <a href="https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/">bedroomproducersblog.com</a> | <a href="https://www.patreon.com/analogobsession/posts/dbridge-177135976">patreon.com</a></p>
 <br clear="all" />
 
 ---

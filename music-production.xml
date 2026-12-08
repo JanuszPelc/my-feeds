@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-07T17:20:00+00:00</updated>
+  <updated>2026-12-07T20:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Suno Plans New Labels to Differentiate Human-Involved AI Music</title>
+    <link href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/::v241</id>
+    <published>2026-12-07T20:01:00+00:00</published>
+    <updated>2026-12-07T20:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcontent.affino.com%2FAcuCustom%2FSitename%2FDAM%2F651%2F2024-Affino-AI-Generated-Music-Main-700.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/">techcrunch.com</a></small></p><hr/><p>Music creation platform Suno plans to introduce a new labeling system to distinguish tracks created with human involvement from those generated entirely by AI from a single prompt. Under the proposed guidelines, any song produced using multiple prompts or custom modes will be recognized as containing human input, while single-prompt tracks will be labeled as having minimal human contribution.</p><p>The announcement follows recent industry shifts, including YouTube's decision to demonetize fully AI-generated tracks and rising platform bans, such as Tidal's removal of millions of AI-generated songs. Alongside the labeling system, Suno is developing "Linear Notes," a read-only feature meant to share creation details with platforms and collaborators, though streaming services have not yet confirmed whether they will accept these disclosures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent.affino.com%2FAcuCustom%2FSitename%2FDAM%2F651%2F2024-Affino-AI-Generated-Music-Main-700.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 01:09 UTC | #29583</small>]]></content>
+  </entry>
   <entry>
     <title>Majetone Releases Celebrity Beef Bass Preamp and Cabinet Plugin</title>
     <link href="https://www.kvraudio.com/news/majetone-releases-celebrity-beef---bass-preamp-and-cabinet-plug-in-vst3-au-and-aax-70394?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70394" rel="alternate" />
