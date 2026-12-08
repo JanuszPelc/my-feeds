@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Binance Migrates $15 Billion in Bitcoin Amid Growing Quantum Computing Concerns</h2>
+<a name="story-29607"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpublic.bnbstatic.com%2Fimage%2Fcms%2Fcontent%2Fbody%2F202306%2Fb447c1faecf261136380e8b19e0e7e4f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Binance migrated approximately $15 billion in bitcoin to fresh SegWit addresses to reduce quantum exposure, alongside significant transfers from early miners and long-dormant accounts. These movements coincided with a broader market sell-off and rising investor anxiety over future quantum computing threats to cryptographic security.</p><p>The exchange also pledged at least $10 million toward post-quantum research, while prominent Bitcoin developers prioritized creating quantum-resistant transaction proposals by January 2027. Meanwhile, analysts and industry figures debated the urgency of the risk, noting that millions of self-custodied coins remain vulnerable to coordination problems.</p>
+<p>Dec 8 · <a href="https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>UK Defence Startup Arondite Raises $30 Million in Series A Funding</h2>
 <a name="story-29572"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69a8acb6d2892f749b4b4520%2F6b15e6893229ecf3d4fa3a8f_Cobalt%2BSeries%2BA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK defence software startup Arondite has raised $30 million in a Series A funding round led by HV Capital. Founded in 2023 by former British Army and Palantir veteran Will Blyth and BAE engineer Rob Underhill, the London-based company develops Cobalt, an interoperability platform that allows military operators to coordinate and manage diverse drones, ground robots, and sensors from a single interface.</p><p>The funding round includes participation from Schroders Capital, Paladin Capital Group, and existing backers Index Ventures, Concept Ventures, and Creator Fund. Arondite will use the capital to accelerate technology development and expand its contract pipeline, following previous multi-million-pound deployments with the British Army and Royal Navy and a recent expansion into Norway.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29499"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thedroidsonroids.com%2Fwp-content%2Fuploads%2F2023%2F03%2FSarwa-thumbnail-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Middle Eastern trading platform Sarwa has secured $40 million in a Series C funding round led by Portage, the fintech-focused investment platform of Sagard Holdings. The financing also drew participation from China's Tencent Holdings and Canadian venture capital firm Inovia Capital.</p><p>The capital raise follows Sarwa's expansion in the regional retail investing market, having previously surpassed $1 billion in client assets. Portage spearheaded the new funding following an official statement reviewed by Bloomberg News.</p>
 <p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/uae-abu-dhabi-based-sarwa-s-new-funding-round-draws-portage-and-tencent">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Michael Saylor Says Bitcoin Secure Against Quantum Threats and Hints at Strategy Purchase</h2>
-<p>Strategy Executive Chairman Michael Saylor stated that Bitcoin's current cryptography remains secure against quantum threats and that no immediate protocol changes are necessary, while hinting that his firm made another weekly bitcoin purchase. Saylor clarified his stance following prior comments that drew criticism over property rights, emphasizing that post-quantum security upgrades should remain voluntary unless a practical threat arises.</p><p>Bitcoin contributors have prioritized developing post-quantum signatures with draft proposals targeted for January 2027, initiating a multi-year transition process for the network. Meanwhile, Strategy's stock has faced pressure amid broader market volatility, with the company's unrealized paper losses on its extensive bitcoin holdings reaching approximately $23 billion.</p>
-<p>Dec 7 · <a href="https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824">theblock.co</a> | <a href="https://x.com/saylor/status/2129651315781316977">x.com</a></p>
 <br clear="all" />
 
 ---

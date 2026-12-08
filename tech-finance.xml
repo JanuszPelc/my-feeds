@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-07T21:29:00+00:00</updated>
+  <updated>2026-12-08T03:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Binance Migrates $15 Billion in Bitcoin Amid Growing Quantum Computing Concerns</title>
+    <link href="https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html::v241</id>
+    <published>2026-12-08T03:51:00+00:00</published>
+    <updated>2026-12-08T03:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpublic.bnbstatic.com%2Fimage%2Fcms%2Fcontent%2Fbody%2F202306%2Fb447c1faecf261136380e8b19e0e7e4f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html">cnbc.com</a></small></p><hr/><p>Binance migrated approximately $15 billion in bitcoin to fresh SegWit addresses to reduce quantum exposure, alongside significant transfers from early miners and long-dormant accounts. These movements coincided with a broader market sell-off and rising investor anxiety over future quantum computing threats to cryptographic security.</p><p>The exchange also pledged at least $10 million toward post-quantum research, while prominent Bitcoin developers prioritized creating quantum-resistant transaction proposals by January 2027. Meanwhile, analysts and industry figures debated the urgency of the risk, noting that millions of self-custodied coins remain vulnerable to coordination problems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpublic.bnbstatic.com%2Fimage%2Fcms%2Fcontent%2Fbody%2F202306%2Fb447c1faecf261136380e8b19e0e7e4f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 13:54 UTC | #29607</small>]]></content>
+  </entry>
   <entry>
     <title>UK Defence Startup Arondite Raises $30 Million in Series A Funding</title>
     <link href="https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/" rel="alternate" />
