@@ -8,6 +8,29 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>AudioDeluxe Offers December Free Gift Promotion With Purchases</h2>
+<p>AudioDeluxe has launched its December promotion, providing music producers and audio engineers with a choice of six free virtual instruments and audio effects plugins with qualifying store purchases. The offer applies to any order totaling ten dollars or more and remains active through December thirty-first.</p><p>The promotion features selectable software items from prominent developers, giving buyers extra value on their plugin purchases. Customers can select their complimentary software directly during the checkout process or coordinate with customer support if needed, ensuring a seamless redemption experience for end-of-year purchases.</p>
+<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/audiodeluxe-gifts-december/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
+<h2>Eftilo Releases Macigno Dyna Tool Dynamics Processor</h2>
+<a name="story-29684"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcomposite_macigno_1-0-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Eftilo has released Macigno - Dyna Tool, a versatile dynamics processor combining compression, expansion, gating, upward compression, and limiting in a single package. Built around a dual-topology design, the plugin integrates feedforward and zero-delay feedback compression alongside nonlinear sidechain processing and adaptive peak limiting for surgical or character-driven control.</p><p>Designed for vocals, instruments, buses, and mastering, the processor handles both subtle dynamics management and creative sound design like saturation and upward detail enhancement. It is priced at €80, with an introductory offer of €60 available through January 5, 2027, and ships with a collection of factory presets.</p>
+<p>Dec 8 · <a href="https://www.kvraudio.com/news/eftilo-releases-macigno---dyna-tool---dynamics-processor-69916?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=69916">kvraudio.com</a> | <a href="https://eftilo.com/plugins/macigno">eftilo.com</a></p>
+<br clear="all" />
+
+<h2>BEAT Advent Calendar 2026 Offers Over €7,000 in Music Gear Prizes</h2>
+<a name="story-29681"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fchristmas-is-getting-closer-and-so-is-the-final-of-the-beat-v0-sma6qwx9d27c1.png%3Fauto%3Dwebp%26s%3Da7eb075c908e8f62bdebfe519a31d81e88aa989f&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>BEAT Magazine has launched its annual advent calendar campaign for 2026, offering twenty-four daily giveaways and exclusive promotions tailored for music producers. The holiday event features music gear and software prizes valued at over €7,000, giving participants daily opportunities to win professional audio tools.</p><p>Entries for the daily prize draws remain open until December 31, 2026, with winners scheduled to be drawn during the second week of January 2027. Music producers can open virtual doors daily on the hosting platform to access limited-time discounts alongside the main competition entries.</p>
+<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/beat-advent-calendar-2026/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
+<h2>Akai Professional Releases MPC 3 Beats Free DAW Update</h2>
+<a name="story-29682"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnoisegate.com.au%2Fwp-content%2Fuploads%2F2020%2F07%2FAkai-Beats-Feature2-1280x640.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Akai Professional has released MPC 3 Beats, upgrading its free beat-making DAW to support up to 16 tracks combining audio and MIDI. The software shares an installer with the full MPC 3 platform and includes virtual instruments like TubeSynth, Electric, and Bassline alongside a 1.2 GB sample library.</p><p>The updated free tier retains features such as sample editing, drum sequencing, arrange mode, zPlane Elastique time-stretching, and AIR Creative Collection effects. It also supports third-party VST, VST3, and AU plugins, and can run inside another host DAW as a plugin instrument without requiring hardware.</p>
+<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/mpc-3-beats/">bedroomproducersblog.com</a> | <a href="https://www.akaipro.com/mpc-beats/">akaipro.com</a></p>
+<br clear="all" />
+
 <h2>Korg Announces SQ-1 mkII Step Sequencer With MIDI IN, Transpose and Custom Scales</h2>
 <a name="story-29659"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FKorg-1%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Korg has updated its compact 2×8-step analogue sequencer with MIDI IN, Transpose, Custom Scales and USB-C. The mkII can follow MIDI Clock and Start/Stop from a drum machine, groovebox or DAW while still outputting via MIDI OUT, USB MIDI and two CV/Gate channels, and doubles as a two-channel MIDI-to-CV/Gate converter, but only while stopped.</p><p>New features include key transposition with step buttons lighting up in keyboard layout, plus up to four user-defined scales switchable during playback, quantised to Minor, Major, Chromatic or Linear. Nine connections cover TRS MIDI, CV/Gate supporting V/Oct and Hz/V with configurable voltage and gate polarity, Volca-style Sync IN/OUT and bus-powered USB-C. The original layout, eight modes and eight sequencer modes carry over; it is available now.</p>
@@ -72,30 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29560"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fforest-kingdom-3-4-0.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Best Service has released free version 3.4.0 for Forest Kingdom 3 and version 1.3.0 for NADA within its Engine Audio portfolio. Both updates deliver new soundscapes and feature enhancements for existing customers.</p><p>The Forest Kingdom 3 update introduces a redesigned interface, 20 new soundscapes from the Totem Library, and an additional Totem Flute, bringing the library total to 230 soundscapes, over 430 patches, and 300 MIDI grooves. Meanwhile, the NADA update adds new microtuning options, the Singing Steel instrument, and 30 additional soundscapes.</p>
 <p>Dec 7 · <a href="https://www.kvraudio.com/news/best-service-updates-forest-kingdom-3-to-v3-4-0-and-nada-to-v1-3-0-70408?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70408">kvraudio.com</a></p>
-<br clear="all" />
-
-<h2>Fisound Releases Charm Dual Filter Plugin</h2>
-<a name="story-29567"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcharm_kvr_800x450.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Audio developer Fisound has released Charm, a free stereo filter plugin for macOS, Windows, and Linux. The dual filter is built using measurements taken from a 1977 Yamaha CS-60 synthesizer, providing musical sound shaping across various audio sources.</p><p>Available in AU, VST3, CLAP, and AAX formats, the plugin is designed for subtle character and musicality rather than extreme filtering effects or strict hardware emulation.</p>
-<p>Dec 7 · <a href="https://www.kvraudio.com/news/fisound-releases-charm---free-dual-filter-plugin-70409?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70409">kvraudio.com</a> | <a href="https://fisound.com/pages/charm">fisound.com</a></p>
-<br clear="all" />
-
-<h2>Kavinsky Personal Music Gear and Vinyl Collection to Be Sold at Auction</h2>
-<a name="story-29551"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkavinsky%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A personal collection of music records, gear, and studio equipment belonging to the late French electronic artist Kavinsky is scheduled to be auctioned by TAJAN in Paris in February 2027. Assembled with the assistance of his family, the collection features his complete music studio workspace alongside film memorabilia, toys, and arcade machines.</p><p>Public exhibitions of the items will open on January 27, 2027, preceding the auction events from February 4 to 12. A portion of the proceeds from the sales will be donated to the French Society for the Protection of Animals (SPA), fulfilling his family's wish for the items to be acquired by passionate collectors.</p>
-<p>Dec 7 · <a href="https://musictech.com/news/music/kavinsky-personal-collection-music-gear-auction-2027/">musictech.com</a> | <a href="https://www.tajan.com/en/auction-tribute-to-kavinsky-vincent-belorgeys-collection/">tajan.com</a></p>
-<br clear="all" />
-
-<h2>discoDSP Updates OB-Xd, Retromulator, TED-8, and Other Software Plugins</h2>
-<a name="story-29533"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fobxd4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>discoDSP has released version 4.3 of its OB-Xd analog-modeled synthesizer, introducing three hardware-measured filters—SSI2144, MS20, and Wasp—alongside an OB-Xd 3 theme mode, lower CPU utilization on Apple Silicon, and screen reader accessibility features. The update also includes expanded SysEx import capabilities and enhanced oversampling for the free version.</p><p>In addition to OB-Xd, the developer updated Retromulator to version 2.5 with a Modubox core and host automatable macros, and TED-8 to version 1.6 with a redesigned 3D interface and smoother reverb tails. Minor updates were also issued for the WavePrompt text-to-music app, the Roboto singing voice synthesizer, and the Blub modular tracker.</p>
-<p>Dec 7 · <a href="https://www.kvraudio.com/news/discodsp-updates-ob-xd-to-4-3-retromulator-to-2-5-ted-8-to-1-6-and-more-70401?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70401">kvraudio.com</a> | <a href="https://www.discodsp.com/">discodsp.com</a></p>
-<br clear="all" />
-
-<h2>KV331 Audio Offers SynthMaster 2 Free for Windows, macOS, and iPad</h2>
-<a name="story-29530"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJOVZpmQr21I%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>KV331 Audio is offering the full version of its SynthMaster 2 hybrid synthesizer plugin for free on Windows, macOS, and iPad until December 14, reduced from its regular price of $49. The promotion provides access to the complete synthesis engine, including virtual analog, wavetable, additive, and vector modes, along with 2,000 factory presets.</p><p>The plugin features a dual-layer architecture with independent oscillators, filters, arpeggiators, and a 64-slot modulation matrix, supporting VST, AAX, AU, and NKS formats. Users can claim the desktop version through a zero-dollar checkout on the developer's website, while the iPad version is available as a free download on the App Store.</p>
-<p>Dec 7 · <a href="https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/">bedroomproducersblog.com</a> | <a href="https://www.synthmaster.com/synthmaster.aspx">synthmaster.com</a></p>
 <br clear="all" />
 
 ---

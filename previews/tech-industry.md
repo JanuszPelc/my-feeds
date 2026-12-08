@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Automakers Brace for Potential Chip Shortage Due to AI Data Center Demand</h2>
+<a name="story-29631"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQEJmQbuxIzukw%2Farticle-cover_image-shrink_720_1280%2FB56ZtrxQSDJMAI-%2F0%2F1767039634842%3Fe%3D2147483647%26v%3Dbeta%26t%3DFyFtoBeKgDsDqRImOhVI3hrej3Kqr2yltifN_0ur1x8&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Surging demand for artificial intelligence data centers is projected to increase average new car production costs by approximately $300 by 2027. Automotive manufacturers are increasingly bracing for a fresh semiconductor shortage as tech companies outbid traditional carmakers for critical memory components and chip supplies.</p><p>Many major automotive giants still lack deep, resilient supply chains for semiconductors following the pandemic-era crisis. Meanwhile, companies like General Motors have utilized substantial financial safety funds to secure necessary chip allocations and mitigate potential production disruptions amid tightening global supplies.</p>
+<p>Dec 8 · <a href="https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?st=FeZtV7&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
 <h2>White Circle Raises $60M at a $500M Valuation to Build an Independent AI Safety Testing Layer</h2>
 <a name="story-29627"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdnimg.co%2F99d6b935-0cbf-4a49-8d7e-4e2d5d5291ba%2Fc097d1bc-d6e7-4002-bf4d-8c9008b306ce%2Fai-control-layer-architecture.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Paris-based White Circle, co-founded by former Anthropic safety researcher Denis Shilov and Elena Lumagulova, has raised $60 million in Series A funding led by DST Global at a $500 million valuation, with participation from SV Angel and Hummingbird. Its platform uses AI models to red-team and supervise other models in real time.</p><p>Shilov began the work after manual jailbreak testing at Anthropic felt narrow and labor-intensive; angel investors include Hugging Face cofounder Thomas Wolf, DeepMind's Paige Bailey, Mistral's Guillaume Lample and OpenAI cofounder Durk Kingma. The tool is used as a supervision layer by Lovable and targets companies deploying open-source models. Shilov calls existing independent-evaluation frameworks "safety theater," citing NDAs and limited tester access.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29532"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages-r2.thebrag.com%2Fmw%2Fuploads%2F2025%2F06%2F4_WPP-Media-TYNY-2025-Market-Forecast.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>WPP Media has raised its global advertising revenue growth forecast for 2026 to 11%, up from an earlier projection of 8.9% made in June. The upward revision is driven heavily by expansion in social media and generative AI search advertising.</p><p>Generative search advertising is projected to emerge as the fastest-growing category, with ad spending expected to expand from $9.8 billion in 2026 to $22.9 billion in 2027. The updated outlook indicates accelerated adoption of artificial intelligence tools across digital marketing campaigns.</p>
 <p>Dec 7 · <a href="https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?st=HLT5qp&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026">wppmedia.com</a></p>
-<br clear="all" />
-
-<h2>Amazon, eBay, Target, Walmart, and Macy&#x27;s Restrict AI Toys Ahead of Holidays</h2>
-<a name="story-29527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdigialps.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-chatbot-toys-aitoys.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Major retailers including Amazon, eBay, Target, Walmart, and Macy's have restricted or removed several artificial intelligence-powered toys from their online marketplaces ahead of the holiday shopping season. The actions follow safety concerns and advocacy reports highlighting problematic chatbot responses from children's AI toys.</p><p>Despite these digital platform restrictions, the chatty plush toys and AI companions continue to circulate as third-party sellers bypass bans by rebranding their products under new names. Consumer safety advocates have urged stricter enforcement and mandatory pre-market safety testing for all AI-enabled children's products.</p>
-<p>Dec 7 · <a href="https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html">nytimes.com</a></p>
 <br clear="all" />
 
 ---
