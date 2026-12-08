@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>zplane Updates Peel Stems to 2.1 with Individual Stem Outputs</h2>
+<a name="story-29622"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpeel-stems-version-2-1-kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>zplane's real-time stem separation plug-in Peel Stems has been updated to version 2.1, adding independent audio outputs for each separated stem. Drums, Bass, Vocals and Other can now be routed to separate DAW channels, with per-stem output switches offering pre- or post-volume routing so each channel either applies or bypasses the plug-in's level controls. zplane says audio quality and latency are unaffected.</p><p>The feature requires host support for multiple effect outputs, available in Ableton Live, FL Studio, Pro Tools, REAPER, Reason and Bitwig Studio; setup guides for major DAWs are in the user manual. Intended uses include rebalancing and panning stems, per-stem processing, analysis and referencing, and recording stems for resampling without running multiple instances of the plug-in.</p>
+<p>Dec 8 · <a href="https://www.kvraudio.com/news/zplane-updates-peel-stems-to-v2-1-with-individual-stem-outputs-70417?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70417">kvraudio.com</a> | <a href="https://products.zplane.de/blog/peel-stems-2-1-update-individual-outputs">products.zplane.de</a></p>
+<br clear="all" />
+
 <h2>Parish Audio Releases Afterburner M2 Guitar Cab Finisher</h2>
 <a name="story-29623"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fafterburnerm2_facebook_x_landscape_1200x628_clean.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Parish Audio has released the Afterburner M2 Guitar Cab Finisher, an audio plug-in designed to enhance electric guitar tones when placed after a cabinet or impulse response. The software uses frequency-selective harmonic enhancement and dynamic processing to bring out power, sustain, definition, and harmonic richness.</p><p>The processor features five tone controls—Tight, Body, Bite, Fizz, and Air—alongside Clean, Rock, and Modern processing modes. It includes stereo width and room ambience controls, wet-dry mixing, double-precision filter processing, and 2x linear-phase FIR oversampling. The plug-in is available for Windows and macOS in AU and VST3 formats.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>EVA Instruments Offers Discounted Audio Effect Plugins</h2>
 <p>EVA Instruments is offering three of its audio effect plugins—Nearizer FX, Upsizer FX, and Virtual Stage FX—at a discounted price of $9 each. The promotion reduces the cost of these mixing and spatial processing tools from their standard prices.</p><p>The plugins are designed for macOS and Windows, supporting multiple audio plugin formats including AU, VST3, and AAX. Each tool targets a specific aspect of production, ranging from vocal and instrument proximity shaping to stereo enhancement and room placement.</p>
 <p>Dec 6 · <a href="https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/">bedroomproducersblog.com</a> | <a href="https://evainstruments.com/">evainstruments.com</a></p>
-<br clear="all" />
-
-<h2>Puck Releases Aseprite Model Maker 3D Plugin</h2>
-<a name="story-29451"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1nLzMzMzE4NTAwLnBuZw%3D%3D%2Foriginal%2Fb7NKVy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Puck has released Aseprite Model Maker 3D, a plugin that integrates a polygonal, Blender-style 3D editor directly into the Aseprite pixel art software. The tool allows users to create 3D models with vertex editing, extrude, loop-cut, and scale tools, texture them using default or custom Aseprite brushes, and manage automatic pixel-perfect UV unwrapping.</p><p>The plugin supports object and edit modes, custom theme options, and model saving and loading, with exports available in .obj format. Available for Windows, macOS, and Linux, the tool requires a minimum purchase price of $5.99 USD, though the developer notes that performance may occasionally be unstable on older hardware during close-up rendering in maximized windows.</p>
-<p>Dec 6 · <a href="https://puszke.itch.io/asepritemodelmaker">puszke.itch.io</a> | <a href="https://lobste.rs/s/lzzjns/aseprite_model_maker_3d">lobsters</a></p>
 <br clear="all" />
 
 ---
