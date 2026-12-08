@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-08T10:04:00+00:00</updated>
+  <updated>2026-12-08T11:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Unpatched Zero-Day RCE Vulnerability Discovered in Zoom Custom Video Codec</title>
+    <link href="https://mrbruh.com/zoom/" rel="alternate" />
+    <id>https://mrbruh.com/zoom/::v241</id>
+    <published>2026-12-08T11:39:00+00:00</published>
+    <updated>2026-12-08T11:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Frocketit.com%2Fwp-content%2Fuploads%2F2021%2F04%2Fzoom_vulnerability.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://mrbruh.com/zoom/">mrbruh.com</a> | <a href="https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50803168">hacker news</a></small></p><hr/><p>Security researcher MrBruh documented an unpatched zero-day remote code execution vulnerability residing in Zoom's custom H.264 video codec, implemented within cross-platform libraries like zlt.dll. By crafting malicious SPS and SEI video frames, an attacker can trigger a buffer overflow and overwrite virtual function tables to execute arbitrary shellcode.</p><p>Although local proof-of-concept testing successfully executed code, remote exploitation requires Scalable Video Coding to be enabled by Zoom's servers under opaque conditions. Zoom closed the bug report as informative after claiming client-side sanitization prevents exploitation, leaving the vulnerability unpatched across Android, Linux, macOS, and Windows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Frocketit.com%2Fwp-content%2Fuploads%2F2021%2F04%2Fzoom_vulnerability.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 17:06 UTC | #29663</small>]]></content>
+  </entry>
   <entry>
     <title>State Department Shuts Down SHIFTS Payment Tool Following Cyberattack</title>
     <link href="https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305" rel="alternate" />

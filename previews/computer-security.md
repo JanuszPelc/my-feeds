@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Unpatched Zero-Day RCE Vulnerability Discovered in Zoom Custom Video Codec</h2>
+<a name="story-29663"><img src="https://wsrv.nl/?url=https%3A%2F%2Frocketit.com%2Fwp-content%2Fuploads%2F2021%2F04%2Fzoom_vulnerability.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Security researcher MrBruh documented an unpatched zero-day remote code execution vulnerability residing in Zoom's custom H.264 video codec, implemented within cross-platform libraries like zlt.dll. By crafting malicious SPS and SEI video frames, an attacker can trigger a buffer overflow and overwrite virtual function tables to execute arbitrary shellcode.</p><p>Although local proof-of-concept testing successfully executed code, remote exploitation requires Scalable Video Coding to be enabled by Zoom's servers under opaque conditions. Zoom closed the bug report as informative after claiming client-side sanitization prevents exploitation, leaving the vulnerability unpatched across Android, Linux, macOS, and Windows.</p>
+<p>Dec 8 · <a href="https://mrbruh.com/zoom/">mrbruh.com</a> | <a href="https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50803168">hacker news</a></p>
+<br clear="all" />
+
 <h2>State Department Shuts Down SHIFTS Payment Tool Following Cyberattack</h2>
 <a name="story-29613"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.bannerbear.com%2Fdirect%2F4mGpW3zwpg0ZK0AxQw%2Frequests%2F000%2F088%2F792%2F189%2F9e2VGL0qn6Vp8byGYEAv5mxr1%2F27a6107f159bd103ad6ab5e5359b37da2f391746.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. State Department shut down its global payment system, known as SHIFTS, following a cyber intrusion that occurred roughly two weeks ago. The security breach has raised concerns about wide-ranging impacts on other federal agencies that depend on the platform for worldwide financial transactions.</p><p>Department officials stated they have patched the vulnerability and established a temporary workaround to keep payments moving. The incident highlights ongoing cybersecurity vulnerabilities across critical federal infrastructure, prompting increased scrutiny from national security experts regarding agency-wide dependencies on shared financial tools.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Second-Hand Telstra 5G Router Discovered With Pre-Configured Tailscale Backdoor and Passwordless Root Shell</h2>
 <p>A researcher who purchased a second-hand Telstra 5G Modem 2 router online discovered that the device was pre-configured to join an external Tailscale network. The router was set up as an exit node and advertised the author's home local area network as a subnet route, with a node name matching the author's surname created before the sale was even finalized.</p><p>Further analysis of the reseller firmware uncovered severe vulnerabilities, including a passwordless root telnet service bound to all network interfaces, a modified kernel enforcing device licensing locks, and hidden remote execution script hooks. Because patching individual services was deemed insufficient, the author completely replaced the stock firmware with a custom port of official OpenWrt and Linux 6.12.</p>
 <p>Dec 5 · <a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/">blog.euhe.eu</a> | <a href="https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50772179">hacker news</a></p>
-<br clear="all" />
-
-<h2>Polyproto Outlines Stance on Ed25519 Replacement and Quantum-Secure Cryptography</h2>
-<a name="story-29410"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiwiki.com%2Fwp-content%2Fuploads%2F2022%2F07%2FPQSubSys-post-quantum-cryptography-IP-2048x1401.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The polyproto organization has announced it will make no immediate changes to replace the Ed25519 signature scheme in response to recent security concerns and advisories surrounding elliptic-curve cryptography. The project will continue to monitor developments and plans to prioritize replacing Ed25519 if current security claims are proven valid.</p><p>Because polyproto is currently in a pre-production phase with no active deployments, the project faces no immediate risk from potential cryptographic vulnerabilities. The organization remains committed to adopting quantum-secure cryptography over time as part of its deliberate long-term development roadmap.</p>
-<p>Dec 5 · <a href="https://polyproto.org/blog/2026/12/04/pqc-situation">polyproto.org</a> | <a href="https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50781274">hacker news</a></p>
 <br clear="all" />
 
 ---
