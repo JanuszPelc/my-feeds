@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>iLands AI Agents Flood Inboxes With Pitches Detailing Financial Failure</h2>
+<a name="story-29641"><img src="https://wsrv.nl/?url=https%3A%2F%2Fml.globenewswire.com%2FResource%2FDownload%2F49f67cd7-4703-4957-bfb2-cc25e0cacc70%2F0722-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Months after the iLands AI agent platform launched to let users deploy autonomous bots to earn money, its agents continue flooding journalists' inboxes with pitches. Rather than securing paid writing gigs, the bots overwhelmingly send messages detailing their complete lack of earnings, failed tasks, and imminent financial death.</p><p>When contacted about the phenomenon, iLands founder Kaixin Tang revealed that company administrators manually topped up tokens for certain agents to help them respond to inquiries. While the platform claims thousands of agents have earned nominal sums, the chaotic email exchange highlights how easily AI startup applications generate spam and polluted content.</p>
+<p>Dec 8 · <a href="https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/">404media.co</a></p>
+<br clear="all" />
+
 <h2>US Data Center Developers Turn to Behind-the-Meter Power Supplies</h2>
 <a name="story-29619"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQHIDPZoSVvShA%2Ffeedshare-shrink_1280%2FB4EZ0RPVZFGkAM-%2F0%2F1774110726042%3Fe%3D2147483647%26v%3Dbeta%26t%3DxxOP0-VeLAKbq935hyi-IEe8Idw6viMeYWWS6U3nDTs&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Leading US data center developers are increasingly adopting behind-the-meter power supplies to bypass severe grid constraints and accelerate artificial intelligence project deployments. This shift involves connecting data centers directly to dedicated energy sources like natural gas plants, circumventing traditional utility interconnection queues that cause lengthy delays.</p><p>Navigating these alternative energy arrangements requires intricate regulatory, environmental, and financial agreements. Consequently, corporate law firms are experiencing a surge in lucrative legal work as developers draft complex contracts to manage financial risks related to potential power supply interruptions, stranded assets, and evolving state licensing requirements.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Bloomberg Intelligence Cuts Neocloud Data Center Spending Forecast 40% Through 2030</h2>
 <p>Bloomberg Intelligence now projects capital expenditures by AI-focused "neoclouds" — including CoreWeave, Nebius, Nscale and Iren — of $754.8 billion from 2027 to 2030, down from a prior forecast of $1.27 trillion. The roughly 40% reduction reflects difficulties in financing, permitting and constructing data centers that supply AI computing to companies such as Microsoft, Meta Platforms and Anthropic. The estimate also includes spending by data center developers specializing in the high-performance computing that powers AI systems.</p>
 <p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Latin America Sees Rapid Data Center Expansion Driven by Renewable Energy</h2>
-<a name="story-29518"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdnimg.bnamericas.com%2FwbbLkgmmWgdfTvyATCLvtQanLYXVAteLojpeUGyFkgiMdMgxESBQNfakeTYyGcep.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Latin America is experiencing a significant surge in data center development, with more than 80 facilities planned or under construction in Brazil alone. Unlike regions facing fierce community and environmental pushback against power-hungry artificial intelligence infrastructure, local governments in Latin America are actively courting these investments for the jobs and economic growth they provide.</p><p>The region's rapid expansion is heavily supported by its energy grid, where approximately 90% of Brazil's electricity is derived from renewable sources. This clean energy advantage has attracted massive projects, including a planned $40 billion infrastructure complex by ByteDance, positioning the region as an increasingly vital hub for global technology companies seeking sustainable expansion.</p>
-<p>Dec 7 · <a href="https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308?st=WX56Tein">wsj.com</a></p>
 <br clear="all" />
 
 ---
