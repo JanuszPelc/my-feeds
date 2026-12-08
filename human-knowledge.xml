@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-07T23:34:00+00:00</updated>
+  <updated>2026-12-08T10:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Study Traces Transport Histories of Individual Sand Grains in Iranian Sandstones</title>
+    <link href="https://theconversation.com/where-does-sand-come-from-every-grain-has-a-detailed-travel-history-295464" rel="alternate" />
+    <id>https://theconversation.com/where-does-sand-come-from-every-grain-has-a-detailed-travel-history-295464::v241</id>
+    <published>2026-12-08T10:03:00+00:00</published>
+    <updated>2026-12-08T10:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F769546%2Foriginal%2Ffile-20261102-64-829j6.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/where-does-sand-come-from-every-grain-has-a-detailed-travel-history-295464">theconversation.com</a> | <a href="https://doi.org/10.1038/s43247-026-04220-5">doi.org</a></small></p><hr/><p>Researchers analyzing Cambrian to Jurassic sandstones in Iran have successfully reconstructed the complex, multi-million-year transport histories of individual sand grains. Published in Communications Earth &amp; Environment, the study tracks minerals like zircon, rutile, and apatite to understand how sedimentary processes shape Earth's surface evolution over deep time.</p><p>By measuring radioactive isotope age signatures and observing mineral shape changes, scientists determined that grains endure vastly different journeys, with resistant minerals surviving multiple cycles of erosion and burial. These resilient grains provide critical geological archives, unlocking chapters of Earth's history that would otherwise remain hidden by missing strata.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F769546%2Foriginal%2Ffile-20261102-64-829j6.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 15:12 UTC | #29626</small>]]></content>
+  </entry>
   <entry>
     <title>NASA Releases First Images From the Nancy Grace Roman Space Telescope</title>
     <link href="https://theconversation.com/first-images-from-nasas-roman-telescope-show-the-distant-cosmos-as-weve-never-seen-it-before-298247" rel="alternate" />
