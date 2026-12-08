@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Releases Nano Banana 3 Image Generation Model With Layer Support</h2>
+<a name="story-29667"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsm.pcmag.com%2Fpcmag_uk%2Fphoto%2Fn%2Fnano-banan%2Fnano-banana-3s-layer-decomposition-capability_rs4f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google released Nano Banana 3, an advanced image generation and editing model featuring layer-based decomposition and non-destructive editing capabilities. The system improves object differentiation, allowing users to add transparent backgrounds, handle multi-turn edits, and precisely modify specific elements without altering the rest of the picture.</p><p>Available across the Gemini app, Google Workspace tools, and third-party software like Adobe and Figma, the model supports SVG exports and dynamic shadow adjustments. Google plans to release a redesigned editor to fully leverage these features, with all generated content including SynthID watermarks for tracking.</p>
+<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/">techcrunch.com</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50810966">hacker news</a></p>
+<br clear="all" />
+
 <h2>Nori Launches SuperNori AI Agent for Family Management</h2>
 <a name="story-29658"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fafternoon-parent-reviewing-plan-mobile-BRfBZiNg.webp%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>San Francisco-based startup Nori has launched SuperNori, an artificial intelligence agent designed to assist families with everyday tasks like meal planning, grocery shopping, chore organization, and routine management. The agent integrates with the company's shared smart screen hardware as well as mobile and web applications.</p><p>SuperNori utilizes models from OpenAI and Google, featuring a cloud browser, an email address, and capabilities to make phone calls, book reservations, and place purchases. Basic features remain free, while the advanced AI agent functions are offered through an annual subscription costing $59.99 or a monthly option.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Microsoft CEO Satya Nadella Publishes Essay on the Cost-to-Outcome AI Frontier</h2>
 <p>Microsoft CEO Satya Nadella has published an essay emphasizing the need to focus on the "cost-to-outcome frontier" of artificial intelligence alongside the traditional frontier of building more capable models. He argues that economic value depends on matching the appropriate level of intelligence, context, and tools to specific tasks rather than defaulting to open-ended, general intelligence for every workflow.</p><p>The essay outlines a practical framework for organizations to optimize AI economics, including defining business-outcome evals, utilizing specialized decision engines alongside frontier models, and building competitive advantages in the systems around models rather than the models themselves. Nadella notes that as intelligence becomes cheaper and more abundant, companies can reinvent legacy workflows and apply automation to problems that were previously cost-prohibitive.</p>
 <p>Dec 6 · <a href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/">snscratchpad.com</a></p>
-<br clear="all" />
-
-<h2>Fourth Annual BabyLM Challenge Highlights Limitations of AI Language Learning</h2>
-<a name="story-29467"><img src="https://wsrv.nl/?url=https%3A%2F%2Faclanthology.org%2Fthumb%2F2023.conll-babylm.29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The article examines findings from the fourth annual BabyLM Challenge, an event evaluating artificial intelligence models trained on a restricted corpus of roughly 100 million words, comparable to what a 10-year-old child encounters. The results demonstrate that current AI models remain significantly less efficient than human children at acquiring language rules and meaning.</p><p>While previous competition years saw temporary performance spikes when models made excessive passes over the training data, capping those learning loops caused scores to drop. The ongoing challenge highlights a fundamental gap between brute-force computational scaling in machine learning and the cognitive efficiency of human language acquisition.</p>
-<p>Dec 6 · <a href="https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507">theconversation.com</a></p>
 <br clear="all" />
 
 ---

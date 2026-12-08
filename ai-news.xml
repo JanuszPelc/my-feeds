@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-08T16:06:00+00:00</updated>
+  <updated>2026-12-08T17:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Google Releases Nano Banana 3 Image Generation Model With Layer Support</title>
+    <link href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/::v241</id>
+    <published>2026-12-08T17:03:00+00:00</published>
+    <updated>2026-12-08T17:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsm.pcmag.com%2Fpcmag_uk%2Fphoto%2Fn%2Fnano-banan%2Fnano-banana-3s-layer-decomposition-capability_rs4f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/">techcrunch.com</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50810966">hacker news</a></small></p><hr/><p>Google released Nano Banana 3, an advanced image generation and editing model featuring layer-based decomposition and non-destructive editing capabilities. The system improves object differentiation, allowing users to add transparent backgrounds, handle multi-turn edits, and precisely modify specific elements without altering the rest of the picture.</p><p>Available across the Gemini app, Google Workspace tools, and third-party software like Adobe and Figma, the model supports SVG exports and dynamic shadow adjustments. Google plans to release a redesigned editor to fully leverage these features, with all generated content including SynthID watermarks for tracking.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsm.pcmag.com%2Fpcmag_uk%2Fphoto%2Fn%2Fnano-banan%2Fnano-banana-3s-layer-decomposition-capability_rs4f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 22:26 UTC | #29667</small>]]></content>
+  </entry>
   <entry>
     <title>Nori Launches SuperNori AI Agent for Family Management</title>
     <link href="https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/" rel="alternate" />
@@ -271,13 +280,5 @@
     <updated>2026-12-03T22:30:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fofficechai.com%2Fwp-content%2Fuploads%2F2025%2F07%2Fimage-15.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ybzmnu/google_releases_medgemma_2_their_most_advanced/">r/singularity</a></small></p><hr/><p>Google has released MedGemma 2, an open model designed for health AI developers to build clinical tools that assist practitioners in real-world workflows. Built on Gemma 4, the model features native capabilities for querying electronic health records using FHIR standards, evaluating clinical scores from medical guidelines, and citing institutional literature while operating with clinician oversight.</p><p>The model is available in two configurations, including a 26 billion parameter mixture-of-experts model optimized for server and local hosting, and an E4B version designed for offline on-device deployment on mobile devices and laptops. Developers can access MedGemma 2 through various ecosystems including Hugging Face, Ollama, and Google Cloud's Gemini platform, expanding upon its predecessor used globally in diverse clinical settings.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fofficechai.com%2Fwp-content%2Fuploads%2F2025%2F07%2Fimage-15.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 04:46 UTC | #29263</small>]]></content>
-  </entry>
-  <entry>
-    <title>Emergent Launches AI Agent for Automated Google Ads Campaigns</title>
-    <link href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/::v241</id>
-    <published>2026-12-03T22:23:00+00:00</published>
-    <updated>2026-12-03T22:23:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/">techcrunch.com</a></small></p><hr/><p>Vibe-coding startup Emergent has launched an AI agent designed to create, run, and optimize Google Ads campaigns directly for its users. The feature follows a similar integration rolled out by rival platform Replit, marking a broader strategic push among AI coding startups to expand beyond software generation into customer acquisition and business management.</p><p>While the tools aim to create new revenue streams through ad management fees and increased AI token consumption, industry experts warn they could exacerbate digital advertising fraud and flood the web with low-quality, AI-generated sites. Emergent plans to eventually open its advertising tools to businesses outside its platform while absorbing high operating costs and burning cash amid intense market competition.</p><hr/><small>4 Dec 2026, 03:34 UTC | #29285</small>]]></content>
   </entry>
 </feed>
