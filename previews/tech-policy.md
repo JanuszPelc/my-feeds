@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>EU Designates Microsoft and Amazon Cloud Services Under Digital Markets Act</h2>
+<a name="story-29625"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cullen-international.com%2Fdam%2Fjcr%3Adb51ccdf-fa9d-4042-8f4d-a678e10bb95c%2FCullen-International_DMA-Gatekeepers_insert.2022-09-07-07-28-37.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The European Commission has designated Microsoft’s Azure and Amazon Web Services under the Digital Markets Act, subjecting the two leading cloud providers to strict regulatory guardrails. The Brussels-based authority stated that both platforms operate as crucial gateways for businesses, maintaining durable market dominance for nearly two decades.</p><p>As designated gatekeepers, the companies must comply with specific rules designed to prevent market power abuses and ensure fair competition. This regulatory move aims to make it easier for business users to operate across different cloud environments within the European Union over the coming months.</p>
+<p>Dec 8 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules">bloomberg.com</a> | <a href="https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act">digital-strategy.ec.europa.eu</a></p>
+<br clear="all" />
+
 <h2>The New York Times Sues SpaceXSI Over Grok AI Copyright Infringement</h2>
 <a name="story-29617"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.cyberriskalliance.com%2Fwp-content%2Fuploads%2F2025%2F09%2F090425_grok.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York Times has filed a copyright infringement lawsuit against SpaceXSI, the artificial intelligence unit of SpaceX. The legal action alleges that the company unlawfully utilized millions of copyrighted news articles to develop and train the generative artificial intelligence models powering its Grok chatbot system.</p><p>This litigation marks the latest in a series of legal challenges brought by the publisher against major technology firms over unauthorized data scraping and model training. The complaint asserts that Grok frequently reproduces journalistic content verbatim and mimics the publication's distinctive writing style without proper authorization or compensation.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29470"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fbowen-yang-jensen-huang.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Saturday Night Live opened its latest episode with a sketch spoofing Nvidia CEO Jensen Huang’s recent U.S. Senate hearing. The cold open featured Bowen Yang returning as Huang alongside former cast member Kate McKinnon, who made a surprise appearance as Senator Elizabeth Warren.</p><p>The sketch targeted the high-profile congressional testimony where lawmakers questioned Huang regarding his company's operations and credibility. SNL has increasingly featured prominent tech executives and industry figures in satirical sketches throughout the season.</p>
 <p>Dec 6 · <a href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/">techcrunch.com</a> | <a href="https://www.youtube.com/watch?v=D1G7MMopa0Y&t=3s">youtube.com</a></p>
-<br clear="all" />
-
-<h2>US Attorney General Todd Blanche Says DOJ Has No Evidence Nvidia Committed Crimes</h2>
-<p>U.S. Attorney General Todd Blanche stated during Sunday news show appearances that the Department of Justice has found no evidence that Nvidia or its CEO, Jensen Huang, have violated criminal laws. Blanche described Nvidia as a good corporate citizen while noting that ongoing DOJ investigations are focused on how servers are illicitly funneled to China, a process that likely requires third parties to deceive the company.</p><p>Blanche's comments follow intense congressional scrutiny of Jensen Huang, during which lawmakers criticized his national security oversight and suggested potential prosecution over export controls. The Attorney General also remarked that he had seen no indication of espionage involvement regarding Megaspeed executive Alice Huang, following admissions of an affair with the Nvidia chief executive.</p>
-<p>Dec 6 · <a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/">techcrunch.com</a> | <a href="https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080">nbcnews.com</a></p>
 <br clear="all" />
 
 ---
