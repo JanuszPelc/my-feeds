@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Hex Details Security Incident Caused by Security Researcher&#x27;s AI Agent</h2>
+<a name="story-29602"><img src="https://wsrv.nl/?url=https%3A%2F%2Fservicesground.com%2Fblog%2Fwp-content%2Fuploads%2F2025%2F12%2Fai-agent-execution-security-flow.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hex published a follow-up on a November security incident, revealing that unauthorized commands on its web servers were executed by a security researcher's AI agent testing against the live service rather than a malicious actor. An investigation matching server and agent logs found no evidence of database queries or bulk user data access, though the agent printed system configurations and a partial set of server secrets.</p><p>In response, Hex has overhauled its security infrastructure by eliminating long-lived cloud storage keys, enforcing a read-only filesystem, and implementing a new registry signing mechanism managed through a key management service. The company also highlighted related vulnerabilities involving Erlang's binary_to_term decoding pattern, prompting fixes in packages such as Ash and Flop.</p>
+<p>Dec 7 · <a href="https://hex.pm/blog/security-incident-follow-up">hex.pm</a> | <a href="https://lobste.rs/s/kyajp0/security_incident_follow_up">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50798961">hacker news</a></p>
+<br clear="all" />
+
 <h2>Jakob Maier Deploys Off-Grid LoRa Link for Remote Alpine Hut</h2>
 <a name="story-29598"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jakobmaier.at%2Fblob%2Fmedia%2Fesp32-lora%2Fpath_profile_868MHz.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Engineer Jakob Maier established a long-range LoRa wireless communication link connecting an off-grid, solar-powered Alpine hut in Austria to his parents' house located approximately three kilometers away. After verifying a direct line of sight using a digital elevation model, he deployed nodes to transmit data without standard internet access.</p><p>The hardware setup utilizes ESP32-C3 Super Mini microcontrollers paired with EBYTE E32 868 MHz modules. Initial ping tests performed inside near windows confirmed a reliable connection despite adverse weather conditions, laying the groundwork for integrating environmental sensors and forwarding telemetry to an MQTT dashboard.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29393"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gyazo.com%2F4c5a7a414ef8480c066ecd12557aefaf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The static site generator Lume is porting from Deno to Node and releasing as Lume 4 following Cloudflare's acquisition and planned sunsetting of Deno. The new version transitions the project to a monorepo hosted on npm under the @lumeland organization, using Node 24 LTS as its minimum required version.</p><p>While the move eliminates Deno-specific features like HTTP imports and on-demand module downloading, it provides a stable foundation on Node and simplifies plugin architecture. Most existing plugins, along with the Lume CMS, have been successfully migrated to npm, and a migration guide and automated tool are available for users transitioning their existing projects.</p>
 <p>Dec 4 · <a href="https://lume.land/blog/posts/lume-4/">lume.land</a> | <a href="https://lobste.rs/s/nbq8tf/future_lume">lobsters</a></p>
-<br clear="all" />
-
-<h2>NSA Crypto Advisory Prompts Examination of Elliptic Curve Cryptography Security</h2>
-<a name="story-29389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXem-AjUBOkU%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Following a recent NSA advisory regarding the security of cryptographic systems, analyst Andy Wang examines whether artificial intelligence models independently rediscovered a pre-existing vulnerability in 256-bit elliptic curve cryptography (ECC) that the intelligence agency may have known about since 2015.</p><p>The potential weakness impacts widespread standards like Curve25519 utilized across modern internet protocols and applications, raising questions about historical policy decisions such as the NSA's prior opposition to elliptic curve hybrids and its re-inclusion of legacy RSA standards.</p>
-<p>Dec 4 · <a href="https://an.dywa.ng/ecc.html">an.dywa.ng</a> | <a href="https://news.ycombinator.com/item?id=50762585">hacker news</a></p>
 <br clear="all" />
 
 ---
