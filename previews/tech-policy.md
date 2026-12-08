@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Vance Says Jensen Huang Hearing Shows Need to Strengthen Export Controls</h2>
+<a name="story-29581"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2026%2F04%2F1200%2F675%2Fjd-vance.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Vice President JD Vance stated Monday that recent congressional hearings involving Nvidia CEO Jensen Huang demonstrated that Congress must work harder to strengthen export controls. Vance's remarks followed his defense of Huang amid intense bipartisan scrutiny regarding the diversion of advanced artificial intelligence chips to China.</p><p>During a press conference, Vance clarified that he merely told Huang he was not under Department of Justice investigation rather than providing national security assurances to Nvidia's board. The federal government's handling of trade blacklists and export controls continues to draw congressional attention as investigations widen around Nvidia and Singapore-based customer Megaspeed.</p>
+<p>Dec 7 · <a href="https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>California Lawmakers Introduce Assure Act to Embed Auditors in AI Companies</h2>
 <a name="story-29576"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21VbkV%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F255067cc-688f-45fb-9d83-fbb19d14a3d9_2304x1792.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>California lawmakers have introduced the Assure Act, a legislative proposal designed to embed state-assigned independent auditors inside major artificial intelligence companies such as OpenAI and Anthropic. The measure aims to establish rigorous safety oversight by regularly reviewing models and granting state officials emergency powers to halt training if critical safety thresholds are breached.</p><p>Unveiled amid growing public and regulatory scrutiny over frontier AI development, the bill expands California's regulatory authority over advanced technology labs. Proponents argue the framework is necessary to ensure adequate safety practices, while industry observers monitor how such sweeping state-level interventions could impact technology development and compliance.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29414"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.turkiyetoday.com%2Fimages%2F2025%2F12%2F22%2Fmi6-chief-blaise-metrewelis-harsh-rhetoric-feeds-putins-narrative-3211716_202512221154_20251222115446_2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MI6 Chief Blaise Metreweli has called for the creation of crisis hotlines between Western countries and China to address the security risks posed by rapid advancements in artificial intelligence. Speaking in Doha, Qatar, Metreweli warned that technological perils are real and urged governments and businesses to prepare for major geopolitical shifts.</p><p>The proposal highlights growing concerns among Western intelligence agencies regarding how emerging technologies could exacerbate international tensions and introduce destabilizing factors into state-to-state relations.</p>
 <p>Dec 5 · <a href="https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>US and China Widen AI Lead and Divide Global Economic Order</h2>
-<p>The United States and China widened their lead in artificial intelligence, reshaping the global economic order and leaving much of the international community divided into competing camps. This technological divergence is altering geopolitical alignments as nations navigate the growing influence of the two dominant superpowers.</p><p>The shift highlights the deepening concentration of advanced technological capabilities and economic power. As these superpowers accelerate their development, other nations face mounting pressure to align with either technological sphere, exacerbating global fragmentation.</p>
-<p>Dec 5 · <a href="https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html?unlocked_article_code=1.VlE.CoXB.UEmyowqsKF1V&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
