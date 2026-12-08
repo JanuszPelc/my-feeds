@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-07T23:49:00+00:00</updated>
+  <updated>2026-12-08T02:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Levent Alpöge Claims Proofs of ABC and Vojta Conjectures Using Claude</title>
+    <link href="https://x.com/__alpoge__/status/2130080183470411888" rel="alternate" />
+    <id>https://x.com/__alpoge__/status/2130080183470411888::v241</id>
+    <published>2026-12-08T02:33:00+00:00</published>
+    <updated>2026-12-08T02:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2F0.academia-photos.com%2Fattachment_thumbnails%2F117077397%2Fmini_magick20240801-1-j8df85.png%3F1722533165&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://x.com/__alpoge__/status/2130080183470411888">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yfi6wr/levent_alp&">r/singularity</a></small></p><hr/><p>Mathematician Levent Alpöge announced that he and an unnamed colleague heavily utilized Anthropic’s Claude to develop purported proofs and frameworks for several major number theory problems, including the abc conjecture, effective Roth, effective Mordell, and Vojta's conjecture. These findings represent a sweeping computational approach to long-standing obstacles in advanced mathematics.</p><p>The claims have generated widespread discussion within the mathematical and artificial intelligence communities. However, initial inspections of the associated Lean formalization repository revealed that the files currently rely on placeholder statements rather than complete formal verifications, meaning the results await rigorous independent scrutiny.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2F0.academia-photos.com%2Fattachment_thumbnails%2F117077397%2Fmini_magick20240801-1-j8df85.png%3F1722533165&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 12:52 UTC | #29604</small>]]></content>
+  </entry>
   <entry>
     <title>GitHub Needs Collective Moderation Primitives</title>
     <link href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives" rel="alternate" />
