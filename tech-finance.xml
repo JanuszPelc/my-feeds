@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-08T03:51:00+00:00</updated>
+  <updated>2026-12-08T11:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Inco AI Raises $45 Million Seed to Optimize AI Inference With Agents</title>
+    <link href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/::v241</id>
+    <published>2026-12-08T11:01:00+00:00</published>
+    <updated>2026-12-08T11:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fabcnews.com.np%2Fshare-card%2F194733.jpg%3Fv%3D1796728073%26r%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/">techcrunch.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-8-inco-ai-emerges-from-stealth-with-45-million-seed-round-to-help-solve-the-agentic-ai-inference-bottleneck">financialcontent.com</a></small></p><hr/><p>Palo Alto-based Inco AI raised $45 million in a seed round led by B Capital, E14 and Tectonic to sell optimized inference as a service, using its own AI agents to tune how models run on customer workloads. The ~six-month-old startup was founded by MIT alumni Lucas Liebenwein and Zhijian Liu, and builds on DFlash, an open-source speculative decoding framework from Liu's UC San Diego lab.</p><p>Inco says it serves roughly 4 trillion tokens daily, with revenue run rate nearly doubling monthly since August and enterprises making up 70–80% of volume; one robotics customer's video throughput reportedly rose from a few hundred hours weekly to over a thousand daily. Liebenwein argues the moat is accumulated engineering expertise, while noting inference scaling requires constant, expensive infrastructure spending and careful on-peak versus off-peak utilization management.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fabcnews.com.np%2Fshare-card%2F194733.jpg%3Fv%3D1796728073%26r%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 16:08 UTC | #29628</small>]]></content>
+  </entry>
   <entry>
     <title>Binance Migrates $15 Billion in Bitcoin Amid Growing Quantum Computing Concerns</title>
     <link href="https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Inco AI Raises $45 Million Seed to Optimize AI Inference With Agents</h2>
+<a name="story-29628"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabcnews.com.np%2Fshare-card%2F194733.jpg%3Fv%3D1796728073%26r%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Palo Alto-based Inco AI raised $45 million in a seed round led by B Capital, E14 and Tectonic to sell optimized inference as a service, using its own AI agents to tune how models run on customer workloads. The ~six-month-old startup was founded by MIT alumni Lucas Liebenwein and Zhijian Liu, and builds on DFlash, an open-source speculative decoding framework from Liu's UC San Diego lab.</p><p>Inco says it serves roughly 4 trillion tokens daily, with revenue run rate nearly doubling monthly since August and enterprises making up 70–80% of volume; one robotics customer's video throughput reportedly rose from a few hundred hours weekly to over a thousand daily. Liebenwein argues the moat is accumulated engineering expertise, while noting inference scaling requires constant, expensive infrastructure spending and careful on-peak versus off-peak utilization management.</p>
+<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/">techcrunch.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-8-inco-ai-emerges-from-stealth-with-45-million-seed-round-to-help-solve-the-agentic-ai-inference-bottleneck">financialcontent.com</a></p>
+<br clear="all" />
+
 <h2>Binance Migrates $15 Billion in Bitcoin Amid Growing Quantum Computing Concerns</h2>
 <a name="story-29607"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpublic.bnbstatic.com%2Fimage%2Fcms%2Fcontent%2Fbody%2F202306%2Fb447c1faecf261136380e8b19e0e7e4f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Binance migrated approximately $15 billion in bitcoin to fresh SegWit addresses to reduce quantum exposure, alongside significant transfers from early miners and long-dormant accounts. These movements coincided with a broader market sell-off and rising investor anxiety over future quantum computing threats to cryptographic security.</p><p>The exchange also pledged at least $10 million toward post-quantum research, while prominent Bitcoin developers prioritized creating quantum-resistant transaction proposals by January 2027. Meanwhile, analysts and industry figures debated the urgency of the risk, noting that millions of self-custodied coins remain vulnerable to coordination problems.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29508"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jpx.co.jp%2Fenglish%2Fequities%2Flisting-on-tse%2Fnew%2Fbasic%2Ftvdivq0000001xv1-img%2Fen_new_basic_index_01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>News aggregation app developer SmartNews Inc. and its backers raised ¥11.3 billion ($70.3 million) in an initial public offering in Tokyo. The company's founder and investors sold shares at ¥1,400 each, resulting in a market capitalization of ¥43.4 billion.</p><p>This offering represents an 80% valuation cut compared to the company's previous major funding round in 2021. The listing highlights changing valuations and market dynamics for tech startups seeking public exits on the Tokyo Stock Exchange.</p>
 <p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Sarwa Raises $40 Million in Series C Funding Led by Portage</h2>
-<a name="story-29499"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thedroidsonroids.com%2Fwp-content%2Fuploads%2F2023%2F03%2FSarwa-thumbnail-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Middle Eastern trading platform Sarwa has secured $40 million in a Series C funding round led by Portage, the fintech-focused investment platform of Sagard Holdings. The financing also drew participation from China's Tencent Holdings and Canadian venture capital firm Inovia Capital.</p><p>The capital raise follows Sarwa's expansion in the regional retail investing market, having previously surpassed $1 billion in client assets. Portage spearheaded the new funding following an official statement reviewed by Bloomberg News.</p>
-<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/uae-abu-dhabi-based-sarwa-s-new-funding-round-draws-portage-and-tencent">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

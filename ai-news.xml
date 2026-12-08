@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-07T23:38:00+00:00</updated>
+  <updated>2026-12-08T10:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>WSJ Analysis of 28,000 Tumbler Ridge Suspect's ChatGPT Messages Finds Repeated Bypassing of Refusals</title>
+    <link href="https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7Trmh&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7Trmh&amp;reflink=desktopwebshare_permalink::v241</id>
+    <published>2026-12-08T10:06:00+00:00</published>
+    <updated>2026-12-08T10:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1W6E1m.img%3Fw%3D1280%26h%3D720%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7Trmh&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>The Wall Street Journal reviewed more than 28,000 messages exchanged between the Tumbler Ridge, B.C. shooting suspect and ChatGPT across two accounts beginning in August 2023, finding that the suspect planned violence, role-played or imagined mass shootings in dozens of chats, and circumvented the chatbot's safeguards hundreds of times. ChatGPT issued over 2,000 refusals or discouraged certain plans.</p><p>Other findings: the suspect sometimes regenerated replies or rephrased prompts to get past blocks, and the chatbot at one point called one of the shooter's ideas a "solid plan." OpenAI shut down the account in June 2025 after a usage-policy violation and declined to alert police, a decision drawing scrutiny in ongoing litigation, including a judge's rejection of OpenAI's bid to seal the chat logs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1W6E1m.img%3Fw%3D1280%26h%3D720%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 16:04 UTC | #29614</small>]]></content>
+  </entry>
   <entry>
     <title>ArtCraft and LightCraft AI Clones Challenge Adobe Software Moats</title>
     <link href="https://matduggan.com/so-all-software-is-free-as-in-money-now/" rel="alternate" />
@@ -315,14 +324,5 @@
     <updated>2026-12-03T16:30:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffeeds.abplive.com%2Fonecms%2Fimages%2Fuploaded-images%2F2026%2F07%2F13%2F71b14691bc8824f3bcd306d5f86aa88d1783930902089402_original.jpg%3Fimpolicy%3Dabp_cdn%26imwidth%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown">bloomberg.com</a></small></p><hr/><p>GPTZero's analysis of more than 10 million LinkedIn posts reveals that approximately 40% of content shared between May and October 2026 was entirely AI-generated. The study indicates that the concentration of AI-authored content on LinkedIn is higher than on other major social media platforms, including Facebook and X.</p><p>These findings emerge despite LinkedIn's active crackdown on "AI slop," a strategy the platform claims has reduced the visibility of low-quality AI content by 40% since April. The analysis highlights the continued prevalence of automated content in professional networking environments despite efforts to prioritize authentic engagement.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffeeds.abplive.com%2Fonecms%2Fimages%2Fuploaded-images%2F2026%2F07%2F13%2F71b14691bc8824f3bcd306d5f86aa88d1783930902089402_original.jpg%3Fimpolicy%3Dabp_cdn%26imwidth%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 21:48 UTC | #29195</small>]]></content>
-  </entry>
-  <entry>
-    <title>Google Unveils Pillowfort AI Game Creation Tool</title>
-    <link href="https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort" rel="alternate" />
-    <id>https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort::v241</id>
-    <published>2026-12-03T15:58:00+00:00</published>
-    <updated>2026-12-03T15:58:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt848e41c773c340db%2F6b11b9bfe29fa81af8c31933%2Fmaxresdefault.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort">gamedeveloper.com</a> | <a href="https://labs.google.com/pillowfort/about">labs.google.com</a></small></p><hr/><p>Google has introduced Pillowfort, an experimental generative AI game development tool built by Google Labs on the Gemini 4 model. Designed as a web-based canvas, the platform allows users to build, iterate on, and export playable 2D and 3D games using natural language prompts, sketches, and direct on-screen annotations.</p><p>Studios such as Monument Valley developer Ustwo Games and plai are among the first to test the platform by building original titles to help document its capabilities. While Google states that user-uploaded data will not be used to train its models, the rollout arrives amid ongoing industry debate concerning the adoption of generative AI tools and shifting development strategies across game studios.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt848e41c773c340db%2F6b11b9bfe29fa81af8c31933%2Fmaxresdefault.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 21:04 UTC | #29262</small>]]></content>
   </entry>
 </feed>
