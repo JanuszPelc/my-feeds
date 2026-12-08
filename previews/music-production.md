@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>MeldaProduction Releases Version 18 Featuring MReverbDesigner and MResonanceKiller</h2>
+<a name="story-29686"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.meldaproduction.com%2Fwebtemp%2Fimagecache%2Fscreenshots%2FMReverb13.v1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MeldaProduction has released version 18 of its audio plugin suite, introducing two new effects plugins called MReverbDesigner and MResonanceKiller. The free update also adds a new default interface style named Onyx, native support for the CLAP plugin format, and native builds for Windows on ARM architectures.</p><p>The update includes various enhancements to MSoundFactory, transparent pitch-shifting algorithms, and improved drum-replacement tracking. Version 18 is available at no cost to existing plugin and bundle owners, alongside introductory pricing on the two new plugins through January 10, 2027.</p>
+<p>Dec 8 · <a href="https://www.kvraudio.com/news/meldaproduction-releases-version-18-mreverbdesigner-mresonancekiller-clap-and-windows-on-arm-70407?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70407">kvraudio.com</a> | <a href="https://www.meldaproduction.com/changes">meldaproduction.com</a></p>
+<br clear="all" />
+
 <h2>James Hype Mixes 1,004 Tracks in Two Hours Across 16 CDJs</h2>
 <a name="story-29634"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fjames-hype-hero-new%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>English DJ and producer James Hype broke a world record by mixing 1,004 tracks in under two hours, roughly one track every seven seconds. The set was streamed on his YouTube channel on 4 December in partnership with Red Bull, using 16 Pioneer CDJ-3000X players and four mixers arranged in a 360-degree circular configuration.</p><p>The rig had been unveiled in September and won deadmau5's approval, though Hype initially admitted he still needed to learn it. He says a typical two-hour set uses only 50-60 tracks, and framed Project 1000 as a "love letter" to dance music rather than a purely technical stunt — a framing some DJs and fans disputed, arguing the format favours speed over letting tracks breathe.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29478"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flyssa-saturator.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Adrestia Audio has released Lyssa Saturator, a new tube saturation plugin designed to compute complete tube circuits sample by sample. Named after the Greek spirit of frenzy, the plugin responds dynamically to level changes and parameter controls similarly to physical hardware circuits.</p><p>The plugin features three operating modes—Triode, Pentode, and Lyssa—alongside three tube sets and standard controls for bias, drive, mix, and output. It also includes utility functions such as auto gain, a mastering mode for channel matching, an eco mode for lower CPU usage, and a VU meter. Priced at $50 USD with a 14-day free trial, Lyssa Saturator is available in AU and VST3 formats for macOS, with a VST3 beta version for Windows.</p>
 <p>Dec 6 · <a href="https://www.kvraudio.com/news/adrestia-audio-releases-lyssa-saturator---tube-saturation-plugin-70390?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70390">kvraudio.com</a> | <a href="https://www.adrestia-audio.com/plugins/lyssa-saturator">adrestia-audio.com</a></p>
-<br clear="all" />
-
-<h2>Tom Wolfe Launches Synth Vault Advent Calendar 2026 With Free Presets</h2>
-<a name="story-29458"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe90iT8ThNmY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Tom Wolfe has launched his Synth Vault Advent calendar for 2026, offering a free synth preset every day through December 24, followed by three complete soundbanks on Christmas Day. The daily downloads cover Spectrasonics Omnisphere, Arturia Pigments, and u-he Diva, and remain available for download through the end of the month.</p><p>On December 25, members gain access to three 100-preset soundbanks for Omnisphere, Pigments, and Diva, bringing the total advent giveaway to 324 presets. Access requires a free membership to Tom Wolfe’s Synth Vault, which also provides ongoing access to a library of more than 1,250 free synthesizer patches.</p>
-<p>Dec 6 · <a href="https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/">bedroomproducersblog.com</a> | <a href="https://synthvault.net/">synthvault.net</a></p>
 <br clear="all" />
 
 ---

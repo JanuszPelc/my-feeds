@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-08T12:47:00+00:00</updated>
+  <updated>2026-12-08T13:18:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>MeldaProduction Releases Version 18 Featuring MReverbDesigner and MResonanceKiller</title>
+    <link href="https://www.kvraudio.com/news/meldaproduction-releases-version-18-mreverbdesigner-mresonancekiller-clap-and-windows-on-arm-70407?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70407" rel="alternate" />
+    <id>https://www.kvraudio.com/news/meldaproduction-releases-version-18-mreverbdesigner-mresonancekiller-clap-and-windows-on-arm-70407?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70407::v241</id>
+    <published>2026-12-08T13:18:00+00:00</published>
+    <updated>2026-12-08T13:18:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.meldaproduction.com%2Fwebtemp%2Fimagecache%2Fscreenshots%2FMReverb13.v1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/meldaproduction-releases-version-18-mreverbdesigner-mresonancekiller-clap-and-windows-on-arm-70407?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70407">kvraudio.com</a> | <a href="https://www.meldaproduction.com/changes">meldaproduction.com</a></small></p><hr/><p>MeldaProduction has released version 18 of its audio plugin suite, introducing two new effects plugins called MReverbDesigner and MResonanceKiller. The free update also adds a new default interface style named Onyx, native support for the CLAP plugin format, and native builds for Windows on ARM architectures.</p><p>The update includes various enhancements to MSoundFactory, transparent pitch-shifting algorithms, and improved drum-replacement tracking. Version 18 is available at no cost to existing plugin and bundle owners, alongside introductory pricing on the two new plugins through January 10, 2027.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.meldaproduction.com%2Fwebtemp%2Fimagecache%2Fscreenshots%2FMReverb13.v1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 18:35 UTC | #29686</small>]]></content>
+  </entry>
   <entry>
     <title>James Hype Mixes 1,004 Tracks in Two Hours Across 16 CDJs</title>
     <link href="https://musictech.com/news/music/watch-james-hype-makes-history-by-mixing-1004-tracks-in-2-hours-using-16-cdjs/" rel="alternate" />
