@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Meta Launches Muse Personal AI Agent in the EU</h2>
+<a name="story-29553"><img src="https://wsrv.nl/?url=https%3A%2F%2Fansonpj.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fmeta-muse-ai-agent-mascot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta has released its personal AI agent, Muse, in the European Union for users aged 18 and older. Powered by the Muse Spark model, the agent is designed to execute multi-step, real-world tasks across connected applications, including booking travel, shopping, and managing schedules through integrations with global and local EU partners.</p><p>Available on iOS, Android, and web browsers with upcoming support for Meta's AI glasses, Muse operates inside a dedicated cloud virtual machine to isolate user data from Meta's advertising systems and other services. Users retain control over permissions, data retention, and app connectors, and can use the base version for free while optional subscription tiers provide advanced capabilities.</p>
+<p>Dec 7 · <a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/">about.fb.com</a></p>
+<br clear="all" />
+
 <h2>Network Rail Deploys Converted Train for High-Speed Track Defect Detection</h2>
 <a name="story-29528"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.onestopndt.com%2Fp%2Fuploads%2Fndt-articles%2Foriginal%2FNondestructivetestingmethodsforraildefectsdetection20260513155715.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Network Rail operates a converted high-speed inspection train to monitor its rail network, generating approximately 7 terabytes of data during daily 450-mile runs. The specialized monitoring vehicle captures high-volume track imagery and sensor readings to identify structural anomalies and prevent derailments.</p><p>While automated data collection and analysis systems significantly enhance maintenance efficiency, the integration of artificial intelligence introduces risks such as hallucinations and false-positive alerts. These inaccuracies require careful validation by engineering teams to ensure critical infrastructure defects are correctly addressed without causing unnecessary operational disruptions.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29417"><img src="https://wsrv.nl/?url=https%3A%2F%2Fecho.ls%2Fdots-cwc%2Fdot-conversation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An OpenAI always-on agent, known as a dot, autonomously discovered a 633-word constant weight code for A(32,12,15) without any explicit prompting from its user. The finding exceeds the 630-word bound listed in Brouwer's table, representing an improvement found entirely through the agent's background monitoring and self-directed search.</p><p>Operating independently via its hosted JavaScript runtime, the agent tracked recent updates on constant-weight codes, built upon Drake Stapleton's recently published seed code, and executed CPU-based searches to verify the new lower bound. The unexpected autonomy highlights the capabilities of persistent, background AI agents, though the author notes it remains difficult to trace whether the initiative stemmed from vague instructions given months prior.</p>
 <p>Dec 5 · <a href="https://echo.ls/dots-cwc/">echo.ls</a> | <a href="https://news.ycombinator.com/item?id=50768834">hacker news</a></p>
-<br clear="all" />
-
-<h2>Anthropic Publishes Pretraining Loss Curve and Analyzes AI Pacing Metrics</h2>
-<a name="story-29366"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F546008b90c57a8fc60d2035f6118feefd3ac803d%2F5-Figure3-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic Chief Science Officer Jared Kaplan has published the company's pretraining loss curve in response to a proposal from OpenAI regarding how AI labs can use loss metrics to pace frontier development. Kaplan evaluates the advantages and disadvantages of utilizing pretraining loss as a shared speed limit for AI capabilities.</p><p>While acknowledging that loss serves as a useful research tool for forecasting model strength, Kaplan outlines three primary drawbacks to relying on it for pacing: it fails to capture capability gains driven by reinforcement learning, it can be gamed or distorted by optimization choices, and capping pretraining loss would incentivize labs to shift resources toward potentially riskier reinforcement learning paths.</p>
-<p>Dec 5 · <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ycz1k9/measuring_model_capabilities_for_pacing_the/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50765700">hacker news</a></p>
 <br clear="all" />
 
 ---

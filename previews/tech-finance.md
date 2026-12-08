@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Nasdaq and NYSE Arca Launch 23/5 Trading</h2>
+<a name="story-29555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHY2fyk-XQAAj1LZ%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nasdaq and NYSE Arca are launching 23/5 trading, introducing an overnight session from 9 p.m. to 4 a.m. ET with a one-hour maintenance pause. The transition marks a major shift for traditional U.S. stock exchanges toward nearly continuous market access.</p><p>Driven by growing demand for on-demand financial services and competition from 24/7 crypto markets, the expanded schedule allows investors to respond immediately to breaking news and earnings outside normal hours. Analysts note, however, that overnight liquidity may initially remain thin, potentially resulting in wider bid-ask spreads and higher volatility on lower volumes.</p>
+<p>Dec 7 · <a href="https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html">cnbc.com</a> | <a href="https://www.nasdaq.com/23-5-trading">nasdaq.com</a> | <a href="https://news.ycombinator.com/item?id=50786706">hacker news</a></p>
+<br clear="all" />
+
 <h2>Jane Street Invests Additional $3 Billion in CoreWeave</h2>
 <a name="story-29540"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-21-150116.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jane Street Group has invested an additional $3 billion in AI cloud-services provider CoreWeave Inc. through an equity financing arrangement combining common stock and warrants.</p><p>According to CoreWeave, the transaction will fund its operational backlog through the end of next year. The fresh capital follows an earlier $1 billion equity deal struck between the two companies in April.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkresy.pl%2Fwp-content%2Fuploads%2F2026%2F09%2F55506324915_b451dd7a27_k-728x485.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Trump Media &amp; Technology Group transferred $25 million to crypto lender Blockchain.com to cover a margin call as the price of bitcoin fell below $50,000. The margin call stems from a bitcoin-backed loan package obtained by the company.</p><p>The financing is part of a broader debt restructuring effort by Trump Media, which previously utilized bitcoin collateral to clear substantial debt as digital asset markets experienced a downturn.</p>
 <p>Dec 5 · <a href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>F5 Agrees to Acquire Cybersecurity Company Zenity</h2>
-<a name="story-29356"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fglobes%2Fimage%2Fupload%2Ft_800X392%2Fv1744201667%2FDigital%2F16204%2Fphotos%2FZenity_-_800x392_odjjqx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software firm F5 has agreed to acquire Israeli cybersecurity company Zenity to expand its capabilities in securing enterprise AI agents. Under the transaction, F5 will incorporate Zenity’s platform, which provides continuous contextual security and intent controls for autonomous AI applications.</p><p>Founded in 2021 by Ben Kliger and Michael Bargury, Zenity experienced rapid growth driven by enterprise adoption of generative AI, securing backing from investors including Vertex Ventures and Intel Capital. The acquisition is slated to close during F5's second fiscal quarter of 2027.</p>
-<p>Dec 4 · <a href="https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344">en.globes.co.il</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-07T17:28:00+00:00</updated>
+  <updated>2026-12-07T19:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Nasdaq and NYSE Arca Launch 23/5 Trading</title>
+    <link href="https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html::v241</id>
+    <published>2026-12-07T19:16:00+00:00</published>
+    <updated>2026-12-07T19:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHY2fyk-XQAAj1LZ%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html">cnbc.com</a> | <a href="https://www.nasdaq.com/23-5-trading">nasdaq.com</a> | <a href="https://news.ycombinator.com/item?id=50786706">hacker news</a></small></p><hr/><p>Nasdaq and NYSE Arca are launching 23/5 trading, introducing an overnight session from 9 p.m. to 4 a.m. ET with a one-hour maintenance pause. The transition marks a major shift for traditional U.S. stock exchanges toward nearly continuous market access.</p><p>Driven by growing demand for on-demand financial services and competition from 24/7 crypto markets, the expanded schedule allows investors to respond immediately to breaking news and earnings outside normal hours. Analysts note, however, that overnight liquidity may initially remain thin, potentially resulting in wider bid-ask spreads and higher volatility on lower volumes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHY2fyk-XQAAj1LZ%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 00:55 UTC | #29555</small>]]></content>
+  </entry>
   <entry>
     <title>Jane Street Invests Additional $3 Billion in CoreWeave</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave" rel="alternate" />
