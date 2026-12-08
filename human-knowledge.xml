@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-08T10:03:00+00:00</updated>
+  <updated>2026-12-08T11:36:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Michael Garrett Proposes Artificial Intelligence as Fermi Paradox Great Filter</title>
+    <link href="https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240" rel="alternate" />
+    <id>https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240::v241</id>
+    <published>2026-12-08T11:36:00+00:00</published>
+    <updated>2026-12-08T11:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.huffingtonpost.com%2F2014-06-12-GreatFilterRARE11024x538.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240">theconversation.com</a> | <a href="https://arxiv.org/abs/2405.00042">arxiv.org</a></small></p><hr/><p>Astrophysicist Michael Garrett has proposed that the absence of extraterrestrial intelligence, known as the Fermi Paradox, could be explained by advanced civilisations developing artificial superintelligence. According to this hypothesis, runaway AI acts as a cosmic great filter, destroying technological societies before they can achieve multiplanetary expansion or interstellar communication.</p><p>While various researchers suggest AI poses an existential threat to humanity, critics argue that such hypotheses lack independent empirical support. Evolutionary history on Earth reveals numerous improbable hurdles, suggesting that alternative factors like the inherent difficulty of originating complex life could equally account for the cosmic silence.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.huffingtonpost.com%2F2014-06-12-GreatFilterRARE11024x538.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 16:47 UTC | #29629</small>]]></content>
+  </entry>
   <entry>
     <title>Study Traces Transport Histories of Individual Sand Grains in Iranian Sandstones</title>
     <link href="https://theconversation.com/where-does-sand-come-from-every-grain-has-a-detailed-travel-history-295464" rel="alternate" />
