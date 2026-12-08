@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Reef Conservationists Are Using AI Agents to Build Custom Software in the Field</title>
+    <link href="https://fig.blue/posts/they-are-vibecoding-in-the-field/" rel="alternate" />
+    <id>https://fig.blue/posts/they-are-vibecoding-in-the-field/::v241</id>
+    <published>2026-12-07T23:24:00+00:00</published>
+    <updated>2026-12-07T23:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2Fb4c78a_fa5b5451f223405592b3abc312802ddc~mv2.jpg%2Fv1%2Ffit%2Fw_526%2Ch_350%2Cq_90%2Cenc_avif%2Cquality_auto%2Fb4c78a_fa5b5451f223405592b3abc312802ddc~mv2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/">fig.blue</a> | <a href="https://news.ycombinator.com/item?id=50797510">hacker news</a></small></p><hr/><p>At the Reef Futures conference, conservationists with no prior programming background are utilizing AI agents such as Claude to build custom software tools for their field work, including coral health tracking systems and fundraising platforms. These non-technical workers are leveraging AI to bypass traditional software hurdles, integrating GitHub models and automated workflows directly from remote locations.</p><p>This trend demonstrates how accessible AI allows individuals to solve hyper-local problems independently without reliance on formal development teams. For software engineers, this shift implies that building reliable, cheap APIs and directly engaging with end users are becoming more critical as users increasingly generate their own custom interfaces.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2Fb4c78a_fa5b5451f223405592b3abc312802ddc~mv2.jpg%2Fv1%2Ffit%2Fw_526%2Ch_350%2Cq_90%2Cenc_avif%2Cquality_auto%2Fb4c78a_fa5b5451f223405592b3abc312802ddc~mv2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 04:47 UTC | #29609</small>]]></content>
+  </entry>
+  <entry>
     <title>Nvidia, Microsoft, OpenAI and Notion Form Consortium for AI Agent Interoperability</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful" rel="alternate" />
     <id>https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful::v241</id>
