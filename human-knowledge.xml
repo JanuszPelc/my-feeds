@@ -3,9 +3,27 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-08T11:36:00+00:00</updated>
+  <updated>2026-12-08T13:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>AI Tools in Military Intelligence Risk Skewing Analyst Thinking</title>
+    <link href="https://theconversation.com/ai-might-be-skewing-intelligence-analysts-thinking-295942" rel="alternate" />
+    <id>https://theconversation.com/ai-might-be-skewing-intelligence-analysts-thinking-295942::v241</id>
+    <published>2026-12-08T13:16:00+00:00</published>
+    <updated>2026-12-08T13:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdailyittehad.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FAI-generated-false-intelligence.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/ai-might-be-skewing-intelligence-analysts-thinking-295942">theconversation.com</a></small></p><hr/><p>Artificial intelligence tools increasingly assist military and intelligence analysts by managing massive data flows, but they can subtly distort human reasoning and narrow analytical hypotheses. A recent incident where an AI-generated report falsely claimed a Chinese ship carried nuclear components nearly triggered a military confrontation before being halted.</p><p>To combat these risks, scholars advocate for reflective practice, an educational approach requiring analysts to continuously question their assumptions and evaluate how AI outputs shape their conclusions. Training methods that compare human judgments with AI assistance help professionals recognize potential cognitive biases and overconfidence in model outputs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdailyittehad.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FAI-generated-false-intelligence.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 18:19 UTC | #29639</small>]]></content>
+  </entry>
+  <entry>
+    <title>Georgia Tech Study Finds RNA Building Blocks Embedded in DNA May Regulate the Genome</title>
+    <link href="https://theconversation.com/dna-errors-made-of-rna-may-not-be-harmful-recognizing-them-as-essential-to-genome-health-could-lead-to-better-treatments-296235" rel="alternate" />
+    <id>https://theconversation.com/dna-errors-made-of-rna-may-not-be-harmful-recognizing-them-as-essential-to-genome-health-could-lead-to-better-treatments-296235::v241</id>
+    <published>2026-12-08T13:15:00+00:00</published>
+    <updated>2026-12-08T13:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fencyclopedia.pub%2Fmedia%2Fitem_content%2F202106%2F60c87ca2df0c2cells-10-01433-g001-550.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/dna-errors-made-of-rna-may-not-be-harmful-recognizing-them-as-essential-to-genome-health-could-lead-to-better-treatments-296235">theconversation.com</a> | <a href="https://doi.org/10.1016/j.cell.2026.07.053">doi.org</a></small></p><hr/><p>A Cell paper from Francesca Storici's lab at Georgia Tech maps the "ribome" — the roughly one million ribonucleotides embedded in each human cell's DNA. Rather than molecular typos, these RNA building blocks form distinct, non-random patterns, clustering near transcription start sites and other gene-regulating regions.</p><p>The distribution scales with gene activity and differs between DNA strands, suggesting embedded ribonucleotides act as pressure valves releasing supercoiling tension in highly transcribed regions, and as a possible epigenetic mark altering genome accessibility without changing the code. Ribonucleotide removal machinery defects are linked to Aicardi-Goutières syndrome and some cancers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fencyclopedia.pub%2Fmedia%2Fitem_content%2F202106%2F60c87ca2df0c2cells-10-01433-g001-550.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 18:16 UTC | #29640</small>]]></content>
+  </entry>
   <entry>
     <title>Michael Garrett Proposes Artificial Intelligence as Fermi Paradox Great Filter</title>
     <link href="https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240" rel="alternate" />
