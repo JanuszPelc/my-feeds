@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-07T23:35:00+00:00</updated>
+  <updated>2026-12-07T23:36:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>MiniMax Safety Head Says Restricted, Closed AI May Be Needed Over Encryption Fears</title>
+    <link href="https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head" rel="alternate" />
+    <id>https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head::v241</id>
+    <published>2026-12-07T23:36:00+00:00</published>
+    <updated>2026-12-07T23:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2F1020x680%2Fpublic%2Fd8%2Fimages%2Fcanvas%2F2026%2F12%2F07%2F4df487f0-5462-49e1-82f3-68147bda2140_06605562.jpg%3Fitok%3Db-pNK-Qs%26v%3D1796648289&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head">scmp.com</a> | <a href="https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model">minimax.io</a></small></p><hr/><p>MiniMax has begun restricting access to certain capabilities of its latest model, M4, and delayed open-sourcing over concerns that frontier AI systems could undermine encryption protecting global cyberspace, according to the company's new head of AI safety, Atum Li. The move follows MiniMax's report that M4 achieved breakthroughs in cryptanalysis, including practical attacks on NIST SHA-3 candidates (Waterfall-256, Blender-256) and post-quantum candidates such as LOCKER and ROLLO-I — several of designs previously submitted to the US National Institute of Standards and Technology. Li said access to the advanced cryptanalysis capability is being limited to qualified researchers and institutions, because the models can rapidly accelerate the discovery of cybersecurity vulnerabilities.</p><p>MiniMax's M4 launch post says open weights will follow after internal and third-party safety evaluations, possibly within a few weeks, while the public version ships with reduced cybersecurity capabilities and a separate Cyber edition is reserved for vetted institutions; MiniMax also says the reported cryptanalysis work does not affect deployed standards. The decision comes amid strong market enthusiasm: MiniMax shares, listed in Hong Kong, closed up 11.8 per cent at HK$173.80 on Monday, its first trading day in the Hang Seng China Enterprises Index, taking the two-session gain after M4's release to 31.1 per cent. M4 was notable for being optimized for non-Nvidia chips, including Huawei and Alibaba silicon.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2F1020x680%2Fpublic%2Fd8%2Fimages%2Fcanvas%2F2026%2F12%2F07%2F4df487f0-5462-49e1-82f3-68147bda2140_06605562.jpg%3Fitok%3Db-pNK-Qs%26v%3D1796648289&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 05:26 UTC | #29579</small>]]></content>
+  </entry>
   <entry>
     <title>Reef Conservationists Are Using AI Agents to Build Custom Software in the Field</title>
     <link href="https://fig.blue/posts/they-are-vibecoding-in-the-field/" rel="alternate" />
