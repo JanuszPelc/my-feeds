@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Study Finds Australia&#x27;s Social Media Ban Has Limited Effect on Teen Usage</h2>
+<a name="story-29580"><img src="https://wsrv.nl/?url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F12%2FAustralia-Ban-For-Under-16s.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A new study published in JAMA Pediatrics indicates that Australia’s social media restrictions for individuals under 16 have had a limited effect on teen usage during the first eight months of implementation. Researchers found that average daily time spent on social media remained largely unchanged, with 91% of surveyed 14- and 15-year-olds reporting no change in their overall habits.</p><p>While overall time online remained stable, the study noted shifts in platform preferences, such as decreased use of Instagram and Snapchat alongside increased use of Reddit. The findings also highlighted inconsistent enforcement by platforms, with fewer than half of teenagers asked to verify their age or having accounts restricted, underscoring the need for stronger regulatory oversight and safer digital design.</p>
+<p>Dec 7 · <a href="https://theconversation.com/one-year-into-australias-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-296931">theconversation.com</a> | <a href="https://jamanetwork.com/journals/jamapediatrics/fullarticle/2857327">jamanetwork.com</a></p>
+<br clear="all" />
+
 <h2>Alphabet&#x27;s Wing and DoorDash Expand Drone Delivery Partnership to Additional U.S. Cities for 2027</h2>
 <a name="story-29543"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FD0M4U0OsLjcFN7grdKXlGuUiNa4.jpg%3Fwidth%3D5317%26height%3D3545&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alphabet's drone delivery unit Wing is expanding its partnership with DoorDash to launch operations in seven new U.S. metropolitan areas, including Houston, Detroit, Kansas City, and Philadelphia, in 2027. The expansion follows significant growth in weekly drone deliveries between the companies over recent months as they compete in the rapid delivery market for food and grocery items.</p><p>The planned rollout highlights the accelerating commercialization of drone delivery services across major urban and suburban markets. While specific launch dates and participating merchants for the newly designated 2027 metros have not yet been finalized, the initiative builds on prior collaborative deployments in regions such as Atlanta and Charlotte.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29485"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FWTvZgSjoaa4tWDcMHV5ZQD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Micron Technology has largely exited the mobile NAND storage market, shifting its 3D NAND output toward higher-margin data center solid-state drives. CEO Sanjay Mehrotra confirmed the strategic pivot during the 30th Annual UBS Global Technology and AI Conference, noting that the company has steadily moved away from consumer and mobile flash applications.</p><p>The shift reflects Micron's capital priorities toward high-growth enterprise segments where it has continued to gain market share. While winding down mobile flash production, the company is maintaining its offerings in LPDDR5X and LPDDR6 memory segments.</p>
 <p>Dec 7 · <a href="https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6">tomshardware.com</a></p>
-<br clear="all" />
-
-<h2>Moore Threads Delivers 20,000 GPUs for AI Cluster</h2>
-<a name="story-29483"><img src="https://wsrv.nl/?url=https%3A%2F%2Fserverflow.ru%2Fupload%2Fiblock%2Fe6b%2Fxt6k18yj44a2mhqpwnlhxkgvsp2k88nf%2Fmoore-thread-mtt-s5000.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese chipmaker Moore Threads Technology Co. has completed the delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, marking its largest batch delivery for such a project.</p><p>According to a regulatory filing, the cluster is built using the company's MTTS5000 GPUs and has been fully installed and powered on following feedback from an unnamed customer.</p>
-<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
