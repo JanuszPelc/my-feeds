@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-07T20:53:00+00:00</updated>
+  <updated>2026-12-08T15:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Liliya Chuzhova Details How Unreal Engine Shaped Her Narrative Design Portfolio Piece</title>
+    <link href="https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece" rel="alternate" />
+    <id>https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece::v241</id>
+    <published>2026-12-08T15:02:00+00:00</published>
+    <updated>2026-12-08T15:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1hZ2UvMTM1NzEyOC83OTAwNTI1LnBuZw%3D%3D%2F794x1000%2FP2Tnso.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece">gamedeveloper.com</a></small></p><hr/><p>Narrative designer Liliya Chuzhova details her experience learning Unreal Engine to build a 3D horror prototype as a portfolio piece. Transitioning from traditional text-based tools like Twine, she utilized Unreal's Blueprints system, blockouts, lighting, and environmental storytelling to create a functional vertical slice that expanded her technical and spatial design skills.</p><p>The project highlights how modern narrative designers benefit from game engine familiarity to handle localization, pacing, and player guidance directly. Chuzhova notes that hands-on implementation fundamentally altered how she writes scenes and collaborates with other developers, providing a tangible way to measure professional growth and improve overall game narrative quality.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1hZ2UvMTM1NzEyOC83OTAwNTI1LnBuZw%3D%3D%2F794x1000%2FP2Tnso.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 20:14 UTC | #29647</small>]]></content>
+  </entry>
   <entry>
     <title>Gaijin Announces Closure of War Thunder Forums</title>
     <link href="https://www.404media.co/war-thunder-shutting-down/" rel="alternate" />
@@ -174,14 +183,5 @@
     <published>2026-12-03T19:05:00+00:00</published>
     <updated>2026-12-03T19:05:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjMwNjUzNSwiZXhwIjoxNzk2OTExMzM1LCJhcnRpY2xlSWQiOiJUUEgyV0hWVFRDWlMwMCIsImJjb25uZWN0SWQiOiJDOTYyQ0UxOUMyOTc0NDBGQkMyNEQxQkQ2RDQ4MjczNSJ9.M8xfewBF7W_nstrLyFBZ1C-PcnAtsAcsp2wiz5_Tgmw">bloomberg.com</a> | <a href="https://newsroom.snap.com/introducing-specs-augmented-reality-glasses?lang=en-US">newsroom.snap.com</a></small></p><hr/><p>Snap Inc.’s $2,195 Specs augmented reality glasses feature a distinctive self-contained design that operates without an external puck or tether, but reviews indicate the hardware is held back by notable performance issues. Critics note that the device suffers from lackluster battery life and display limitations that impede its functionality for everyday use.</p><p>Positioned as a major consumer hardware bet on augmented reality, the standalone glasses include hand and voice controls alongside a 51-degree field of view. Despite these ambitions, the early critical reception highlights that the underlying technology requires substantial refinement before achieving widespread consumer viability.</p><hr/><small>4 Dec 2026, 00:19 UTC | #29214</small>]]></content>
-  </entry>
-  <entry>
-    <title>Xbox Outlines New Developer Initiatives and Overhauled Review Process</title>
-    <link href="https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process" rel="alternate" />
-    <id>https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process::v241</id>
-    <published>2026-12-03T16:34:00+00:00</published>
-    <updated>2026-12-03T16:34:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblte0b4d3646275cb7b%2F66a9fdab55af506424d0caf3%2FXbox_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process">gamedeveloper.com</a> | <a href="https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/">news.xbox.com</a></small></p><hr/><p>Xbox has introduced a series of new initiatives and technical updates aimed at simplifying game development and publishing on its platform. Detailed in an official blog post, the changes include the removal of the upfront concept approval step, support for AMD FSR 4.1.2 upscaling, and the ability to use standard retail Xbox consoles as development kits.</p><p>The twelve-point initiative also features tools such as a new command-line interface for automating setup, shared PlayFab capabilities, updated achievement policies, and single-use Playtest codes for reviewers. These updates arrive as the company looks to streamline workflows for creators of all sizes ahead of upcoming hardware announcements.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblte0b4d3646275cb7b%2F66a9fdab55af506424d0caf3%2FXbox_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 21:51 UTC | #29243</small>]]></content>
   </entry>
 </feed>
