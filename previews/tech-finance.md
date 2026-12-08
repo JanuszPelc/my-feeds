@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Bites Raises $6 Million in Seed Funding Led by GV</h2>
+<a name="story-29638"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FApp-Store-Image.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bites, an AI-native food ordering platform co-founded by former Grubhub CEO Matt Maloney, has raised $6 million in a seed funding round led by Google Ventures. The startup connects consumers directly with restaurants through its app and AI assistants, bypassing traditional third-party delivery marketplaces to eliminate high commissions.</p><p>Launched to combat soaring delivery markups, Bites charges a flat fee per order while routing deliveries through restaurant-managed providers. The company plans to use the capital from GV for national expansion, aiming to scale its network from over 100,000 restaurants to hundreds of thousands more in the coming months.</p>
+<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Inco AI Raises $45 Million Seed to Optimize AI Inference With Agents</h2>
 <a name="story-29628"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabcnews.com.np%2Fshare-card%2F194733.jpg%3Fv%3D1796728073%26r%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Palo Alto-based Inco AI raised $45 million in a seed round led by B Capital, E14 and Tectonic to sell optimized inference as a service, using its own AI agents to tune how models run on customer workloads. The ~six-month-old startup was founded by MIT alumni Lucas Liebenwein and Zhijian Liu, and builds on DFlash, an open-source speculative decoding framework from Liu's UC San Diego lab.</p><p>Inco says it serves roughly 4 trillion tokens daily, with revenue run rate nearly doubling monthly since August and enterprises making up 70–80% of volume; one robotics customer's video throughput reportedly rose from a few hundred hours weekly to over a thousand daily. Liebenwein argues the moat is accumulated engineering expertise, while noting inference scaling requires constant, expensive infrastructure spending and careful on-peak versus off-peak utilization management.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29537"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyber.pondgroup.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fsecurity-posture-management.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>QIZ Security has raised $19 million in a Series A funding round led by Team8, bringing its total funding to $36 million. The cybersecurity startup provides a cryptographic posture management platform that helps enterprises audit their encryption systems, assess vulnerabilities, and plan migrations to post-quantum standards.</p><p>The funding comes amid rising anxiety over potential cyber threats from AI and vulnerabilities in legacy encryption infrastructure. Co-founded by Itan Barmes, QIZ intends to use the new capital to expand its operations and scale its team as demand grows following recent warnings and transition guidelines issued by government agencies and tech companies.</p>
 <p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/">techcrunch.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-7-qiz-security-raises-series-a-led-by-team8-bringing-total-funding-to-36m-to-deliver-crypto-agility-for-the-ai-and-quantum-era">financialcontent.com</a></p>
-<br clear="all" />
-
-<h2>SmartNews Raises $70 Million in Tokyo IPO With Valuation Cut</h2>
-<a name="story-29508"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jpx.co.jp%2Fenglish%2Fequities%2Flisting-on-tse%2Fnew%2Fbasic%2Ftvdivq0000001xv1-img%2Fen_new_basic_index_01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>News aggregation app developer SmartNews Inc. and its backers raised ¥11.3 billion ($70.3 million) in an initial public offering in Tokyo. The company's founder and investors sold shares at ¥1,400 each, resulting in a market capitalization of ¥43.4 billion.</p><p>This offering represents an 80% valuation cut compared to the company's previous major funding round in 2021. The listing highlights changing valuations and market dynamics for tech startups seeking public exits on the Tokyo Stock Exchange.</p>
-<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
