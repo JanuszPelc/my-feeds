@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>UK Defence Startup Arondite Raises $30 Million in Series A Funding</h2>
+<a name="story-29572"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69a8acb6d2892f749b4b4520%2F6b15e6893229ecf3d4fa3a8f_Cobalt%2BSeries%2BA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>UK defence software startup Arondite has raised $30 million in a Series A funding round led by HV Capital. Founded in 2023 by former British Army and Palantir veteran Will Blyth and BAE engineer Rob Underhill, the London-based company develops Cobalt, an interoperability platform that allows military operators to coordinate and manage diverse drones, ground robots, and sensors from a single interface.</p><p>The funding round includes participation from Schroders Capital, Paladin Capital Group, and existing backers Index Ventures, Concept Ventures, and Creator Fund. Arondite will use the capital to accelerate technology development and expand its contract pipeline, following previous multi-million-pound deployments with the British Army and Royal Navy and a recent expansion into Norway.</p>
+<p>Dec 7 · <a href="https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/">tech.eu</a> | <a href="https://www.arondite.com/newsrooms/arondite-announces-30m-series-a-to-accelerate-deployment-of-ai-across-uk-and-allied-forces-in-europe">arondite.com</a></p>
+<br clear="all" />
+
 <h2>Polish AI Startup Viktor Raises $100 Million Series B at $2 Billion Valuation</h2>
 <a name="story-29563"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FohKt066uFhg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Poland-based AI startup Viktor has raised a $100 million Series B funding round led by DST, bringing its valuation to $2 billion. The company builds an AI agent designed to operate as a virtual coworker within business communication platforms.</p><p>The new funding round follows a period of rapid growth for the ten-month-old company, which previously raised a $75 million Series A in May that valued it at $450 million.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Michael Saylor Says Bitcoin Secure Against Quantum Threats and Hints at Strategy Purchase</h2>
 <p>Strategy Executive Chairman Michael Saylor stated that Bitcoin's current cryptography remains secure against quantum threats and that no immediate protocol changes are necessary, while hinting that his firm made another weekly bitcoin purchase. Saylor clarified his stance following prior comments that drew criticism over property rights, emphasizing that post-quantum security upgrades should remain voluntary unless a practical threat arises.</p><p>Bitcoin contributors have prioritized developing post-quantum signatures with draft proposals targeted for January 2027, initiating a multi-year transition process for the network. Meanwhile, Strategy's stock has faced pressure amid broader market volatility, with the company's unrealized paper losses on its extensive bitcoin holdings reaching approximately $23 billion.</p>
 <p>Dec 7 · <a href="https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824">theblock.co</a> | <a href="https://x.com/saylor/status/2129651315781316977">x.com</a></p>
-<br clear="all" />
-
-<h2>Outset Raises $80 Million in Series C Funding Led by Scale Venture Partners</h2>
-<p>Customer research startup Outset has raised $80 million in a Series C funding round led by Scale Venture Partners, bringing its valuation to $800 million. The financing includes participation from enterprise customers Figma, Dropbox, and HubSpot.</p><p>Outset employs conversational artificial intelligence to conduct qualitative customer interviews, leveraging a lack of human presence to minimize social desirability bias on sensitive topics. The company plans to direct the new capital toward expanding its simulation capabilities, which create digital twins of participants to test product concepts before launch.</p>
-<p>Dec 7 · <a href="https://fortune.com/2026/12/02/aaron-cannon-outset-ai-interviews-customer-research/">fortune.com</a></p>
 <br clear="all" />
 
 ---
