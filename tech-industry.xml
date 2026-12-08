@@ -3,9 +3,27 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-08T00:56:00+00:00</updated>
+  <updated>2026-12-08T11:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>US Data Center Developers Turn to Behind-the-Meter Power Supplies</title>
+    <link href="https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9" rel="alternate" />
+    <id>https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9::v241</id>
+    <published>2026-12-08T11:41:00+00:00</published>
+    <updated>2026-12-08T11:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQHIDPZoSVvShA%2Ffeedshare-shrink_1280%2FB4EZ0RPVZFGkAM-%2F0%2F1774110726042%3Fe%3D2147483647%26v%3Dbeta%26t%3DxxOP0-VeLAKbq935hyi-IEe8Idw6viMeYWWS6U3nDTs&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9">ft.com</a></small></p><hr/><p>Leading US data center developers are increasingly adopting behind-the-meter power supplies to bypass severe grid constraints and accelerate artificial intelligence project deployments. This shift involves connecting data centers directly to dedicated energy sources like natural gas plants, circumventing traditional utility interconnection queues that cause lengthy delays.</p><p>Navigating these alternative energy arrangements requires intricate regulatory, environmental, and financial agreements. Consequently, corporate law firms are experiencing a surge in lucrative legal work as developers draft complex contracts to manage financial risks related to potential power supply interruptions, stranded assets, and evolving state licensing requirements.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQHIDPZoSVvShA%2Ffeedshare-shrink_1280%2FB4EZ0RPVZFGkAM-%2F0%2F1774110726042%3Fe%3D2147483647%26v%3Dbeta%26t%3DxxOP0-VeLAKbq935hyi-IEe8Idw6viMeYWWS6U3nDTs&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 17:22 UTC | #29619</small>]]></content>
+  </entry>
+  <entry>
+    <title>Amazon Confirms Testing of Stair-Climbing Delivery Robots in Austin</title>
+    <link href="https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/" rel="alternate" />
+    <id>https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/::v241</id>
+    <published>2026-12-08T11:40:00+00:00</published>
+    <updated>2026-12-08T11:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.geekwire.com%2Fwp-content%2Fuploads%2F2026%2F12%2Famazon-delivery-robot-1200.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/">geekwire.com</a> | <a href="https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation">aboutamazon.com</a></small></p><hr/><p>Amazon has confirmed that it is conducting small-scale field tests of stair-climbing delivery robots in Austin, Texas. These trials utilize robotic technology from Rivr, a Swiss startup acquired by Amazon earlier this year, and operate under the close supervision of safety monitors.</p><p>The wheeled, quadrupedal robots are designed to assist delivery drivers by handling final-stretch drop-offs from vans to front doorsteps. Although Amazon describes the initiative as an early-stage experiment aimed at improving safety and efficiency, the company previously discontinued its earlier Scout sidewalk robot program.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.geekwire.com%2Fwp-content%2Fuploads%2F2026%2F12%2Famazon-delivery-robot-1200.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 17:19 UTC | #29618</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia Blocked Super Micro Sales Deals Over Chip Smuggling Concerns</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips" rel="alternate" />
@@ -514,14 +532,5 @@
     <updated>2026-12-03T17:43:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1558494949-ef010cbdcc31%3Fw%3D1200%26q%3D80%26h%3D630%26fit%3Dcrop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-rival-majestic-wins-600-million-in-orders-for-ai-server">bloomberg.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-3-majestic-labs-lands-over-600-million-in-customer-orders-as-prometheus-outperforms-leading-servers-for-agentic-ai-workloads">financialcontent.com</a></small></p><hr/><p>AI hardware startup Majestic Labs has secured more than $600 million in customer orders for its Prometheus memory-first AI servers. The company will not book revenue until the machines ship and perform as promised, with lead customers scheduled to receive units in the second half of 2027.</p><p>Founded by former engineers from Google and Meta, Majestic Labs is positioning the Prometheus system as a challenger to Nvidia's GPU dominance in AI workloads. The server pairs Arm cores with up to 128TB of memory to address data bottlenecks in agentic AI processing without relying on traditional graphics processing units.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1558494949-ef010cbdcc31%3Fw%3D1200%26q%3D80%26h%3D630%26fit%3Dcrop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 23:33 UTC | #29211</small>]]></content>
-  </entry>
-  <entry>
-    <title>Arm CEO Rene Haas Negotiates New Pay Package Worth Hundreds of Millions</title>
-    <link href="https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e" rel="alternate" />
-    <id>https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e::v241</id>
-    <published>2026-12-03T17:10:00+00:00</published>
-    <updated>2026-12-03T17:10:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2155382583%2Fphoto%2Fkey-speakers-at-computex-taipei.jpg%3Fs%3D594x594%26w%3Dgi%26k%3D20%26c%3DA16HTxdfxOf-mJ7-u4Q3B1uN4TGsjQ0ihPcEBMXQRTk%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e">ft.com</a></small></p><hr/><p>Arm Chief Executive Rene Haas secured a new compensation package worth hundreds of millions of dollars based on the company's current share price. According to sources, Haas negotiated the deal over a weekend after leveraging interest from Nvidia.</p><p>The agreement places Haas among the highest-paid corporate leaders in the United States. The compensation follows previous discussions regarding executive pay structures and valuation milestones at the chip design firm.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2155382583%2Fphoto%2Fkey-speakers-at-computex-taipei.jpg%3Fs%3D594x594%26w%3Dgi%26k%3D20%26c%3DA16HTxdfxOf-mJ7-u4Q3B1uN4TGsjQ0ihPcEBMXQRTk%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>3 Dec 2026, 22:32 UTC | #29202</small>]]></content>
   </entry>
 </feed>
