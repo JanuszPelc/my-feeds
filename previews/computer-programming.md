@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Google Releases Anneal Formal Verification Framework for Rust</h2>
 <a name="story-29743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQECS4m4unMdqw%2Ffeedshare-shrink_1280%2FB4EZxK75CYGwAc-%2F0%2F1770783740339%3Fe%3D2147483647%26v%3Dbeta%26t%3DCc0JvJ0-YY0dvNO6k6jUjg5Zz0B94QYs018zebR9f-o&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anneal is a formal verification and optimization framework designed for Rust programs using the Lean 4 proof assistant. It integrates directly with standard compilation pipelines to validate programs against formal specifications, extending correctness guarantees beyond basic memory safety into unsafe Rust codebases through rigorous machine-checked proofs.</p><p>Currently available as alpha-quality software via crates.io and GitHub, the tool requires developers to provide a program, a specification, and a proof. It generates human-readable receipts and audit logs detailing verified components and trusted assumptions, functioning as a diagnostic oracle for identifying bugs during development.</p>
-<p>Dec 8 · <a href="https://anneal.rs/">anneal.rs</a> | <a href="https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust">lobsters</a></p>
+<p>Dec 8 · <a href="https://anneal.rs/">anneal.rs</a> | <a href="https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50818064">hacker news</a></p>
 <br clear="all" />
 
 <h2>Approaches for Formatting Code Blocks in HTML Compared</h2>

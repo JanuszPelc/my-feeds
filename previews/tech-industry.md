@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Meta Loses EU General Court Challenge Over Targeted Advertising Data Ban</h2>
+<a name="story-29773"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-www.clym.io%2Fweb%2Foverview_edpb_binding_and_urgent_binding_decisions_regarding_meta_163145869d.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The European Union's General Court dismissed Meta Platforms' challenge against an urgent privacy order, ruling that the European Data Protection Board acted lawfully. The decision upholds a mandate requiring Ireland's data protection watchdog to prohibit Meta from processing personal data for behavioral advertising on Facebook and Instagram.</p><p>The ruling stems from a 2023 binding decision aimed at curbing targeted advertising practices that lack proper user consent under European privacy regulations. This decision reinforces regulatory enforcement powers across member states, impacting how major technology companies handle user data for commercial personalization within the bloc.</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data">bloomberg.com</a> | <a href="https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf">curia.europa.eu</a></p>
+<br clear="all" />
+
 <h2>Nscale Drops $1.65 Billion Anyscale Acquisition Amid Cash Crunch</h2>
 <a name="story-29770"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.net%2Feng%2Fkd_image_generate%2Fa8596e13_nscale_acquires_anyscale%2F3226401.jpg%3Fver%3D2.0.15&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>British AI data center startup Nscale Plc is abandoning its $1.65 billion all-stock acquisition of Anyscale, the Ray-based software startup it agreed to buy in July, in order to relieve a cash crunch. The two companies will instead partner on a joint inference service, to be launched later this week.</p><p>The cancellation follows delays to a critical credit backstop from Nvidia Corp. and a postponed initial public offering. Scrapping the stock deal frees up Nscale equity but removes its fastest route into higher-margin software services. Nscale said existing Anyscale customer contracts are unaffected.</p><p>https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29689"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.geekwire.com%2Fwp-content%2Fuploads%2F2026%2F12%2FoverlandAI.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Defense startup Overland AI has raised $360 million in a Series B funding round, bringing its valuation to $1.5 billion. The Seattle-based company plans to use the new capital to construct a high-volume robotics factory to scale production of its autonomous military ground vehicles.</p><p>Led by Benchmark, the funding follows previous contracts with the U.S. Army and Marine Corps for vehicles like IBEX and ULTRA running on OverDrive software. The expansion aims to lower production costs and increase international output amid a broader defense tech surge.</p>
 <p>Dec 8 · <a href="https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/">geekwire.com</a> | <a href="https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems">overland.ai</a></p>
-<br clear="all" />
-
-<h2>Blackstone and Coatue Pass on Lambda Pre-IPO Investment</h2>
-<a name="story-29653"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.datacenterdynamics.com%2Fmedia%2Fimages%2FSuperintelligence_Lambda.original.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Blackstone and Coatue have decided against investing in Lambda's pre-IPO funding round. Previously, reports indicated the two firms would lead the round at a $14.5 billion pre-money valuation.</p><p>The development highlights broader fundraising challenges for neocloud providers supplying computing capacity to major artificial intelligence companies and startups amid tightening market conditions.</p>
-<p>Dec 8 · <a href="https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes">theinformation.com</a></p>
 <br clear="all" />
 
 ---
