@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Microsoft December 2026 Patch Tuesday Addresses 1,329 Vulnerabilities</h2>
+<a name="story-29718"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwatchtowr.com%2Fwp-content%2Fuploads%2Fnemesiis-microsoft-iis-cve-2026-142748-faq.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microsoft's December 2026 Patch Tuesday update addresses 1,329 vulnerabilities across multiple product lines, including two actively exploited zero-day security flaws affecting Azure API Management and Exchange Server. The release additionally resolves two publicly known vulnerabilities, notably a critical privilege escalation bug impacting Microsoft Entra Connect.</p><p>This update brings Microsoft's total disclosed vulnerabilities for 2026 to 6,861, highlighting growing security risks associated with IT vendor centralization. Furthermore, the patch cycle addresses a critical remote code execution flaw in the .NET Framework and IIS web server discovered by researchers at Searchlight Cyber.</p>
+<p>Dec 9 · <a href="https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/">cyberscoop.com</a> | <a href="https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec">msrc.microsoft.com</a></p>
+<br clear="all" />
+
 <h2>Datastar Author Delaney Gillilan Argues Single-Page Apps Fail at Scale, Contests Remix Benchmarks</h2>
 <a name="story-29756"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2020%2F08%2F04%2Fweb-framework-benchmark%2Fsnap0523.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Datastar author Delaney Gillilan published an open letter arguing that single-page applications and full-stack JavaScript are architecturally a dead end, redundant with the browser's built-in links, forms, history and HTTP cache, and prone to the kind of framework bugs seen in CVE-2025-55182 (React Server Components) and CVE-2025-29927 (Next.js). He benchmarks three versions of the StarMaster shop: Remix on Node, Datastar on Bun, and a new Datastar/Go port.</p><p>Gillilan examines four claims Michael Jackson made after rebuilding StarMaster in Remix 3 with a coding agent, finding the Datastar/Go version equal or better on most Core Web Vitals and identical median INP of 16 ms across all three apps. Datastar ships ~30 KB less JavaScript and needs far less server RAM; the Go build peaks at 69 MB with an 18.8 MB image versus 2.1 GB and 673 MB for Remix.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Simon Koeck Details Remote Code Execution Vulnerability in Google Formbox</h2>
 <p>Security researcher Simon Koeck has detailed a server-side template injection vulnerability in Google's Formbox service that enabled remote code execution. By exploiting how Formbox handled user input on error pages and through a custom template tag library, the researcher was able to inspect internal application state, extract service account credentials, and interact with Google Cloud Datastore.</p><p>Google awarded a $75,000 bug bounty for the report and subsequently secured the application by treating form answers as plain text to prevent template evaluation. The writeup highlights how template injection flaws can chain with insecure design practices, such as executing stored form definitions via Python's eval function, to escalate minor validation issues into broad system access.</p>
 <p>Dec 7 · <a href="https://simonkoeck.com/writeups/google-formbox-django-template-rce">simonkoeck.com</a> | <a href="https://lobste.rs/s/nfuztb/how_i_found_rce_on_www_google_com">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50794603">hacker news</a></p>
-<br clear="all" />
-
-<h2>LG Energy Solution Restarts Production at 10 of 15 Plants After Cyberattack</h2>
-<a name="story-29505"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.news9live.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flg-cyberattack-768x705.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>South Korean battery maker LG Energy Solution said Monday it had resumed production at 10 of its 15 facilities worldwide after a cyberattack that forced it to shut down operations across its global network. The recovery comes after the company detected an external attack on its corporate computer systems in the early hours of December 6 and pre-emptively blocked its network, halting all domestic and overseas plants, including the Ochang 1 and 2 sites. Separately, LG group IT unit LG CNS reported suspected cyber intrusions at other LG affiliates.</p>
-<p>Dec 7 · <a href="https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yer33x/lg_energy_halts_global_production_after/">r/technology</a></p>
 <br clear="all" />
 
 ---
