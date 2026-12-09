@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>OnlyFans Creators Sell Intimacy and Parasocial Relationships Alongside Adult Content</h2>
+<a name="story-29762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fviralmango.com%2Fblog%2Fwp-content%2Fuploads%2F2024%2F09%2Ftop_onlyfans-_earners-692x1024.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An in-depth examination of how top OnlyFans creators monetize parasocial relationships and personal intimacy rather than just explicit adult content, detailing the intense daily labor, targeted social media marketing, and complex management structures required to sustain exceptionally high earnings on the platform.</p><p>Focusing on creator Siri Dahl and the broader structural shift in the contemporary pornography industry, the feature highlights the increasingly blurred boundaries between private lives and digital products, alongside the controversial rise of management agencies employing third-party chatters to scale fan interactions.</p>
+<p>Dec 9 · <a href="https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yftds1/what_are_onlyfans_creators_really_selling/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50814242">hacker news</a></p>
+<br clear="all" />
+
 <h2>GameStop Exits Entire Bitcoin Position at a Loss</h2>
 <a name="story-29731"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcryptoslate.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fexec-384c222c-58d9-4950-bf40-d40e0d2f1d50-wordpress.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GameStop sold $328.7 million worth of bitcoin during the quarter ended October 31, completely exiting the cryptocurrency position it originally established for approximately $500 million in 2025. According to the company's SEC quarterly filing, the remaining holdings were used to settle covered call options.</p><p>The retail company liquidated its digital assets at roughly 20 percent below its initial purchase price, concluding a volatile crypto strategy that previously involved pledging thousands of coins as collateral on Coinbase. The exit marks a definitive end to GameStop's corporate treasury experiment with bitcoin holdings.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29541"><img src="https://wsrv.nl/?url=https%3A%2F%2Felchapuzasinformatico.com%2Fwp-content%2Fuploads%2F2024%2F04%2FRoadmap-CD-PROJEKT-RED-The-Witcher-Cyberpunk-y-nueva-IP-Sirius-Remake-Orion-y-Hadar.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>CD Projekt Red plans to increase its developer workforce by more than 20% to reach over 1,300 employees by the end of 2027, up from its current count of around 1,050. Chief Financial Officer Piotr Nielubowicz outlined the hiring strategy to support the studio's ongoing production pipeline.</p><p>The expanded workforce will bolster development on major concurrent projects, including the next mainline entry in The Witcher franchise, codenamed Polaris, which is currently targeting a 2028 release window.</p>
 <p>Dec 7 · <a href="https://www.reuters.com/technology/cd-projekt-red-plans-boost-developer-workforce-over-1300-by-end-2027-2026-12-07/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>The New York Times Company to Acquire Letterboxd for $330 Million</h2>
-<a name="story-29538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CbL5%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a11fada-a762-49f3-ba40-bfc90a935dd0_1309x798.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The New York Times Company has entered into an agreement to acquire the social film-recommendation platform Letterboxd for $330 million in cash. The transaction expands the publisher's digital portfolio beyond its core news operations into a community boasting 35 million monthly members.</p><p>The deal is expected to close in the first quarter of 2027, subject to customary closing conditions. Letterboxd is slated to remain a free platform for film fans to log movies, write reviews, and share watchlists.</p>
-<p>Dec 7 · <a href="https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN&smid=url-share">nytimes.com</a> | <a href="https://www.businesswire.com/news/home/20261207043687/en/The-New-York-Times-Company-to-Acquire-Letterboxd">businesswire.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yf2qcs/new_york_times_co_to_buy_letterboxd_for_330/">r/technology</a></p>
 <br clear="all" />
 
 ---

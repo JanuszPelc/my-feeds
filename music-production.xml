@@ -3,9 +3,45 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-09T12:41:00+00:00</updated>
+  <updated>2026-12-09T13:40:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Sound Dust Releases Naive Test Drive Free Tape Instrument for Kontakt</title>
+    <link href="https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/::v241</id>
+    <published>2026-12-09T13:40:00+00:00</published>
+    <updated>2026-12-09T13:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjM7gXjvwAew%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/">bedroomproducersblog.com</a> | <a href="https://www.sound-dust.com/naive">sound-dust.com</a></small></p><hr/><p>Sound Dust has released Naive Test Drive, a free tape-layered instrument designed for the full version of Native Instruments Kontakt. The library maps eight tape repeats recorded through a Roland Space Echo to keyboard velocity layers, giving softer notes more degradation and harder hits a cleaner sound.</p><p>The free version includes a single sound cell featuring a Yamaha TQ5 FM patch, a fake choir, and a 1970s calculator piano source. An inverse Underdub switch reverses the velocity response, providing a distinctive and creative sonic option for ambient and lo-fi music production.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjM7gXjvwAew%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 19:36 UTC | #29800</small>]]></content>
+  </entry>
+  <entry>
+    <title>ToneGrid Free Guitar Rig App Released with NAM Support and VST3 Hosting</title>
+    <link href="https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/::v241</id>
+    <published>2026-12-09T13:26:00+00:00</published>
+    <updated>2026-12-09T13:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.jester-dyne-productions.com%2Fcontent%2Fimages%2Fsize%2Fw2000%2F2023%2F04%2FNAM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/">bedroomproducersblog.com</a> | <a href="https://www.tonegrid.net/">tonegrid.net</a></small></p><hr/><p>ToneGrid is a free guitar rig application for Windows, macOS, and Linux that combines Neural Amp Modeler (NAM) captures, customizable pedals, cabinet IRs, and rack effects. The standalone version also features unique external VST3 amp plugin hosting, allowing users to integrate third-party amp sims within a custom pedalboard chain.</p><p>Developed with partial AI-assisted coding, the software includes 300 curated amp captures, 13 pedals, a parallel sound engine for independent effect routing, 180 presets, and over 900 backing tracks. The platform is distributed entirely free without subscriptions or paid add-ons, though external commercial plugins require separate licenses.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jester-dyne-productions.com%2Fcontent%2Fimages%2Fsize%2Fw2000%2F2023%2F04%2FNAM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 19:32 UTC | #29801</small>]]></content>
+  </entry>
+  <entry>
+    <title>Manifest Audio Updates Sonification Tools to Version 1.1</title>
+    <link href="https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/::v241</id>
+    <published>2026-12-09T13:03:00+00:00</published>
+    <updated>2026-12-09T13:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdm.link%2Fapp%2Fuploads%2F2025%2F02%2FData-FX-Screenshot-Jan-28-2025-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/">bedroomproducersblog.com</a> | <a href="https://manifest.audio/sonification-bundle">manifest.audio</a></small></p><hr/><p>Manifest Audio has released version 1.1 of its Sonification Tools suite, bringing new data sources, enhanced modulation options, and updated FX and Synth features. The update introduces expanded ratcheting capabilities and unified scale and tuning settings across the plugin collection, streamlining the process of translating real-world information into musical elements.</p><p>The data-to-music software suite allows producers to sonify text, images, video, and OSC streams within major digital audio workstations. Alongside the version 1.1 rollout, a limited-time promotional discount offers a price reduction on the comprehensive plugin bundle for interested electronic music and audio creators through the end of the year.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdm.link%2Fapp%2Fuploads%2F2025%2F02%2FData-FX-Screenshot-Jan-28-2025-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 19:20 UTC | #29784</small>]]></content>
+  </entry>
+  <entry>
+    <title>Synapse Audio Updates DUNE 3 to Version 3.7</title>
+    <link href="https://www.kvraudio.com/news/synapse-audio-updates-dune-3-to-v3-7---rebuilt-arpeggiator-and-step-sequencer-new-distortion-and-clap-support-70459?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70459" rel="alternate" />
+    <id>https://www.kvraudio.com/news/synapse-audio-updates-dune-3-to-v3-7---rebuilt-arpeggiator-and-step-sequencer-new-distortion-and-clap-support-70459?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70459::v241</id>
+    <published>2026-12-09T13:02:00+00:00</published>
+    <updated>2026-12-09T13:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdune37update.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/synapse-audio-updates-dune-3-to-v3-7---rebuilt-arpeggiator-and-step-sequencer-new-distortion-and-clap-support-70459?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70459">kvraudio.com</a> | <a href="https://www.synapse-audio.com/news-dune37update.html">synapse-audio.com</a></small></p><hr/><p>Synapse Audio has updated its DUNE 3 software synthesizer to version 3.7, introducing significant enhancements focused on sequenced sounds. The release features a completely rebuilt arpeggiator with four independent units, an enhanced step sequencer with per-step note length, velocity, and modulation lanes, and a Scale Lock feature.</p><p>Additionally, version 3.7 introduces the Megadrive distortion effect, designed for aggressive, high-gain tones through heavy pre-filtering. The update further extends platform compatibility by adding native support for the CLAP plug-in format alongside existing VST, AU, and AAX options, broadening integration across modern digital audio workstations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdune37update.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 19:16 UTC | #29786</small>]]></content>
+  </entry>
   <entry>
     <title>Sinevibes Releases Drift v3 Free Modulation Plugin</title>
     <link href="https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/" rel="alternate" />

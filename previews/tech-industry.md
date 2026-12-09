@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Rapidus Partners With Nvidia for Virtual Fab Chipmaking Initiative</h2>
+<a name="story-29758"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F05%2FRUMS-Rapid-and-Unified-Manufacturing-Service--1-49-screenshot.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Japanese chipmaker Rapidus announced an initiative to leverage artificial intelligence and virtual factory replicas to accelerate the development and production of advanced semiconductors. The state-backed venture is pursuing this virtual fab framework with support from U.S. technology giant Nvidia to enhance manufacturing efficiency.</p><p>Unveiled during the Semicon Japan trade show in Tokyo, the project aims to address ongoing production timelines and foster autonomous advanced-chip manufacturing. By integrating simulation tools with digital twin technology, Rapidus seeks to streamline its operations for next-generation semiconductor fabrication.</p>
+<p>Dec 9 · <a href="https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking">asia.nikkei.com</a> | <a href="https://finance.yahoo.com/technology/ai/articles/rapidus-unveils-digital-twin-integration-040000063.html">finance.yahoo.com</a></p>
+<br clear="all" />
+
 <h2>Reflection Robotics Reveals RM-1 Foundation Model for Existing Factory Robot Arms</h2>
 <a name="story-29776"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.fsn1.your-objectstorage.com%2Fua%2Fuploads%2F2026%2F12%2F09%2Fmezha-photo-6c54c0dc69cbf43e5ec0afdd.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Reflection Robotics has unveiled RM-1, a transformer-based foundation model designed to work with millions of existing factory robot arms and learn precise industrial tasks — such as sorting, screwing in fasteners, and placing circuit boards — after a single brief demonstration. The startup stayed in stealth until now, disclosing a $12 million seed round in July co-led by Cota Capital and Fusion Fund.</p><p>The company was co-founded in 2025 by Nvidia manipulation researchers Arsalan Mousavian and Clemens Eppner plus Meta computer vision researcher Christopher Xie. Mousavian calls RM-1 a distinct model category, trained on tens of thousands of hours of video rather than simulation, with sub-millimeter precision enabled by a custom camera system. Reflection is working with several large manufacturers on production lines rather than pursuing vertical integration.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29644"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs47657.pcdn.co%2Fwp-content%2Fuploads%2F2023%2F07%2FWilton-data-centre.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon has emerged as the leading contender to construct the United Kingdom's largest data center on the former Redcar steelworks site in Teesside. Following Anthropic's departure from exclusive negotiations, Amazon is competing against Google and OpenAI for the major infrastructure project.</p><p>The proposed facility aims to deliver 1.4 gigawatts of capacity by 2029 on the 220-acre location. This development follows recent regional approvals for AI growth initiatives and strategic grid planning adjustments designed to supply the massive energy requirements of the planned campus.</p>
 <p>Dec 8 · <a href="https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site">itv.com</a></p>
-<br clear="all" />
-
-<h2>Automakers Brace for Potential Chip Shortage Due to AI Data Center Demand</h2>
-<a name="story-29631"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQEJmQbuxIzukw%2Farticle-cover_image-shrink_720_1280%2FB56ZtrxQSDJMAI-%2F0%2F1767039634842%3Fe%3D2147483647%26v%3Dbeta%26t%3DFyFtoBeKgDsDqRImOhVI3hrej3Kqr2yltifN_0ur1x8&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Surging demand for artificial intelligence data centers is projected to increase average new car production costs by approximately $300 by 2027. Automotive manufacturers are increasingly bracing for a fresh semiconductor shortage as tech companies outbid traditional carmakers for critical memory components and chip supplies.</p><p>Many major automotive giants still lack deep, resilient supply chains for semiconductors following the pandemic-era crisis. Meanwhile, companies like General Motors have utilized substantial financial safety funds to secure necessary chip allocations and mitigate potential production disruptions amid tightening global supplies.</p>
-<p>Dec 8 · <a href="https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?st=FeZtV7&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---

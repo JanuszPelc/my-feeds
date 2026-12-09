@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-09T12:03:00+00:00</updated>
+  <updated>2026-12-09T12:42:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Rapidus Partners With Nvidia for Virtual Fab Chipmaking Initiative</title>
+    <link href="https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking" rel="alternate" />
+    <id>https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking::v241</id>
+    <published>2026-12-09T12:42:00+00:00</published>
+    <updated>2026-12-09T12:42:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F05%2FRUMS-Rapid-and-Unified-Manufacturing-Service--1-49-screenshot.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking">asia.nikkei.com</a> | <a href="https://finance.yahoo.com/technology/ai/articles/rapidus-unveils-digital-twin-integration-040000063.html">finance.yahoo.com</a></small></p><hr/><p>Japanese chipmaker Rapidus announced an initiative to leverage artificial intelligence and virtual factory replicas to accelerate the development and production of advanced semiconductors. The state-backed venture is pursuing this virtual fab framework with support from U.S. technology giant Nvidia to enhance manufacturing efficiency.</p><p>Unveiled during the Semicon Japan trade show in Tokyo, the project aims to address ongoing production timelines and foster autonomous advanced-chip manufacturing. By integrating simulation tools with digital twin technology, Rapidus seeks to streamline its operations for next-generation semiconductor fabrication.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F05%2FRUMS-Rapid-and-Unified-Manufacturing-Service--1-49-screenshot.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 19:02 UTC | #29758</small>]]></content>
+  </entry>
   <entry>
     <title>Reflection Robotics Reveals RM-1 Foundation Model for Existing Factory Robot Arms</title>
     <link href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/" rel="alternate" />
@@ -514,14 +523,5 @@
     <updated>2026-12-04T21:05:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfZko9Iut6AM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo">theinformation.com</a></small></p><hr/><p>YouTube is reportedly in preliminary talks to allow outside ad technology platforms like Yahoo and The Trade Desk to sell its ad inventory, with a potential launch as early as the first quarter. For more than a decade, the platform has exclusively required advertisers to purchase and manage ad space using Google's proprietary tools.</p><p>The discussions come amid slowing ad revenue growth as advertisers increasingly spread their budgets across competing digital video and social media services. Opening its inventory to third-party platforms could help the platform capture broader demand and accelerate monetization.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfZko9Iut6AM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 02:27 UTC | #29348</small>]]></content>
-  </entry>
-  <entry>
-    <title>Chinese AI Startups StepFun and Infinigence Halt Hong Kong IPO Plans Amid Shanghai Investigation</title>
-    <link href="https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/" rel="alternate" />
-    <id>https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/::v241</id>
-    <published>2026-12-04T19:01:00+00:00</published>
-    <updated>2026-12-04T19:01:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStepFun-Event-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/">reuters.com</a></small></p><hr/><p>Chinese artificial intelligence startups StepFun and Infinigence have halted their plans for Hong Kong initial public offerings following the anti-graft investigation into Shanghai Communist Party chief Chen Jining. The suspension coincides with a broader regulatory review of technology investments linked to Chen's tenure in the financial hub.</p><p>Neither company has been accused of wrongdoing, and representatives for both firms declined to comment on the matter. The sudden freezes illustrate how shifting political conditions and heightened oversight can abruptly disrupt major financial maneuvers across China's technology sector.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStepFun-Event-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 02:01 UTC | #29343</small>]]></content>
   </entry>
 </feed>

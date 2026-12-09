@@ -8,6 +8,30 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Sound Dust Releases Naive Test Drive Free Tape Instrument for Kontakt</h2>
+<a name="story-29800"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjM7gXjvwAew%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sound Dust has released Naive Test Drive, a free tape-layered instrument designed for the full version of Native Instruments Kontakt. The library maps eight tape repeats recorded through a Roland Space Echo to keyboard velocity layers, giving softer notes more degradation and harder hits a cleaner sound.</p><p>The free version includes a single sound cell featuring a Yamaha TQ5 FM patch, a fake choir, and a 1970s calculator piano source. An inverse Underdub switch reverses the velocity response, providing a distinctive and creative sonic option for ambient and lo-fi music production.</p>
+<p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/">bedroomproducersblog.com</a> | <a href="https://www.sound-dust.com/naive">sound-dust.com</a></p>
+<br clear="all" />
+
+<h2>ToneGrid Free Guitar Rig App Released with NAM Support and VST3 Hosting</h2>
+<a name="story-29801"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jester-dyne-productions.com%2Fcontent%2Fimages%2Fsize%2Fw2000%2F2023%2F04%2FNAM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>ToneGrid is a free guitar rig application for Windows, macOS, and Linux that combines Neural Amp Modeler (NAM) captures, customizable pedals, cabinet IRs, and rack effects. The standalone version also features unique external VST3 amp plugin hosting, allowing users to integrate third-party amp sims within a custom pedalboard chain.</p><p>Developed with partial AI-assisted coding, the software includes 300 curated amp captures, 13 pedals, a parallel sound engine for independent effect routing, 180 presets, and over 900 backing tracks. The platform is distributed entirely free without subscriptions or paid add-ons, though external commercial plugins require separate licenses.</p>
+<p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/">bedroomproducersblog.com</a> | <a href="https://www.tonegrid.net/">tonegrid.net</a></p>
+<br clear="all" />
+
+<h2>Manifest Audio Updates Sonification Tools to Version 1.1</h2>
+<a name="story-29784"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdm.link%2Fapp%2Fuploads%2F2025%2F02%2FData-FX-Screenshot-Jan-28-2025-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Manifest Audio has released version 1.1 of its Sonification Tools suite, bringing new data sources, enhanced modulation options, and updated FX and Synth features. The update introduces expanded ratcheting capabilities and unified scale and tuning settings across the plugin collection, streamlining the process of translating real-world information into musical elements.</p><p>The data-to-music software suite allows producers to sonify text, images, video, and OSC streams within major digital audio workstations. Alongside the version 1.1 rollout, a limited-time promotional discount offers a price reduction on the comprehensive plugin bundle for interested electronic music and audio creators through the end of the year.</p>
+<p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/">bedroomproducersblog.com</a> | <a href="https://manifest.audio/sonification-bundle">manifest.audio</a></p>
+<br clear="all" />
+
+<h2>Synapse Audio Updates DUNE 3 to Version 3.7</h2>
+<a name="story-29786"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdune37update.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Synapse Audio has updated its DUNE 3 software synthesizer to version 3.7, introducing significant enhancements focused on sequenced sounds. The release features a completely rebuilt arpeggiator with four independent units, an enhanced step sequencer with per-step note length, velocity, and modulation lanes, and a Scale Lock feature.</p><p>Additionally, version 3.7 introduces the Megadrive distortion effect, designed for aggressive, high-gain tones through heavy pre-filtering. The update further extends platform compatibility by adding native support for the CLAP plug-in format alongside existing VST, AU, and AAX options, broadening integration across modern digital audio workstations.</p>
+<p>Dec 9 · <a href="https://www.kvraudio.com/news/synapse-audio-updates-dune-3-to-v3-7---rebuilt-arpeggiator-and-step-sequencer-new-distortion-and-clap-support-70459?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70459">kvraudio.com</a> | <a href="https://www.synapse-audio.com/news-dune37update.html">synapse-audio.com</a></p>
+<br clear="all" />
+
 <h2>Sinevibes Releases Drift v3 Free Modulation Plugin</h2>
 <a name="story-29785"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2F5c1ad4e3d688e713e026929fcb5a4267-1200-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sinevibes has released Drift v3, a free chaos modulation effect plugin designed for macOS, Windows, and Linux. The software utilizes a Lorenz system to simulate wind turbulence, dynamically modulating audio parameters such as pitch, filter cutoff, flanger delay, signal level, and panning to introduce unpredictable motion into sound designs.</p><p>Building upon previous iterations, the updated version unifies multiple modulation routing capabilities into a single cohesive system. Available in AU, VST3, and AAX formats, the processor offers musicians and producers an accessible way to inject organic movement and evolving textures into their music production projects without added cost.</p>
@@ -72,29 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29710"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftracer-hq.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Wide Blue Sound has released version 1.1.2 of Tracer, its beat-synced oscilloscope plugin for digital audio workstations. The update introduces several workflow improvements and format enhancements, focusing on timing precision, grid alignment, and better compatibility with Pro Tools on Windows systems.</p><p>Key additions include a grid snap distance feature that displays how far a transient is off the grid in milliseconds when hovering in bar mode, enabling producers to use the value as a track delay. Additionally, the update adds quarter- and eighth-note grid lines and enables interface resizing within Pro Tools.</p>
 <p>Dec 8 · <a href="https://www.kvraudio.com/news/wide-blue-sound-updates-tracer-beat-synced-oscilloscope-plugin-to-v1-1-2-70442?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70442">kvraudio.com</a> | <a href="https://www.widebluesound.com/tracer/">widebluesound.com</a></p>
-<br clear="all" />
-
-<h2>Elektron Releases Free Stretchy Sample Pack</h2>
-<a name="story-29678"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbs.static-thomann.de%2Fthumb%2Fpadthumb600x600%2Fpics%2Fbdb%2F_62%2F625684%2F20486326_800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Elektron has released Stretchy, a free sound pack featuring 50 stereo loops designed to accompany the Stretcher time-stretching machine introduced in the Tonverk OS 1.5 firmware update. The collection includes 28 drum loops and 22 melodic loops supplied in high-quality 24-bit, 48 kHz WAV audio format for hardware and software users.</p><p>The sample pack is available for direct download from the manufacturer website without requiring a user account. Although primarily intended to help producers explore the Tonverk ecosystem, the loops function as standard audio files that can be loaded into any digital audio workstation or external hardware sampler.</p>
-<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/elektron-stretchy-sample-pack/">bedroomproducersblog.com</a> | <a href="https://www.elektron.se/product/stretchy">elektron.se</a></p>
-<br clear="all" />
-
-<h2>ML Sound Lab Releases Amped Omni Free Guitar Amp Plugin</h2>
-<a name="story-29679"><img src="https://wsrv.nl/?url=https%3A%2F%2Fml-sound-lab.com%2Fcdn%2Fshop%2Ffiles%2Fproduct_omni_full_1200x1200.png%3Fv%3D1796242005&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>ML Sound Lab has released Amped Omni Free, a comprehensive all-in-one guitar amplifier simulation plugin available for Windows and macOS. The software features three distinct amp models, cabinet simulation, and a versatile pedalboard, offering producers and musicians access to professional-grade tone shaping without any financial cost.</p><p>This free edition serves as an introduction to the broader Amped Omni suite, which launched simultaneously with twelve complete amp models. The developer provides the free tier featuring occasional audio interruptions as a limitation, giving users a thorough preview of the new audio engine and workflow enhancements.</p>
-<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/amped-omni-guitar-amp/">bedroomproducersblog.com</a> | <a href="https://ml-sound-lab.com/pages/amped-omni">ml-sound-lab.com</a></p>
-<br clear="all" />
-
-<h2>AudioDeluxe Offers December Free Gift Promotion With Purchases</h2>
-<p>AudioDeluxe has launched its December promotion, providing music producers and audio engineers with a choice of six free virtual instruments and audio effects plugins with qualifying store purchases. The offer applies to any order totaling ten dollars or more and remains active through December thirty-first.</p><p>The promotion features selectable software items from prominent developers, giving buyers extra value on their plugin purchases. Customers can select their complimentary software directly during the checkout process or coordinate with customer support if needed, ensuring a seamless redemption experience for end-of-year purchases.</p>
-<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/audiodeluxe-gifts-december/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>Eftilo Releases Macigno Dyna Tool Dynamics Processor</h2>
-<a name="story-29684"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcomposite_macigno_1-0-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Eftilo has released Macigno - Dyna Tool, a versatile dynamics processor combining compression, expansion, gating, upward compression, and limiting in a single package. Built around a dual-topology design, the plugin integrates feedforward and zero-delay feedback compression alongside nonlinear sidechain processing and adaptive peak limiting for surgical or character-driven control.</p><p>Designed for vocals, instruments, buses, and mastering, the processor handles both subtle dynamics management and creative sound design like saturation and upward detail enhancement. It is priced at €80, with an introductory offer of €60 available through January 5, 2027, and ships with a collection of factory presets.</p>
-<p>Dec 8 · <a href="https://www.kvraudio.com/news/eftilo-releases-macigno---dyna-tool---dynamics-processor-69916?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=69916">kvraudio.com</a> | <a href="https://eftilo.com/plugins/macigno">eftilo.com</a></p>
 <br clear="all" />
 
 ---
