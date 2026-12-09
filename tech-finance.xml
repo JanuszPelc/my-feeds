@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-08T21:48:00+00:00</updated>
+  <updated>2026-12-09T01:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>ClickHouse in Talks for $25 Billion Valuation in Goldman Sachs-Led Funding Round</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round::v241</id>
+    <published>2026-12-09T01:07:00+00:00</published>
+    <updated>2026-12-09T01:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fwidth-1200%2Cheight-900%2Cimgsize-132382%2Cresizemode-75%2Cmsid-126586056%2Ftech%2Ffunding%2Fclickhouse-lands-15-billion-valuation-in-ai-database-race.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round">bloomberg.com</a></small></p><hr/><p>Database technology firm ClickHouse Inc. is currently in negotiations for a new funding round that would value the startup at approximately $25 billion. The financing effort is reportedly set to be led by Goldman Sachs's growth equity arm, with the company discussing raising about $500 million.</p><p>Spun out from Yandex NV five years ago, ClickHouse specializes in fast, complex queries of massive datasets tailored for artificial intelligence workloads. The prospective round follows a previous January financing where the firm secured $400 million at a valuation of $15 billion amid strong investor demand.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fwidth-1200%2Cheight-900%2Cimgsize-132382%2Cresizemode-75%2Cmsid-126586056%2Ftech%2Ffunding%2Fclickhouse-lands-15-billion-valuation-in-ai-database-race.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 07:17 UTC | #29705</small>]]></content>
+  </entry>
   <entry>
     <title>Cybersecurity Startup Formal Raises $35 Million Series A Led by Andreessen Horowitz</title>
     <link href="https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/" rel="alternate" />

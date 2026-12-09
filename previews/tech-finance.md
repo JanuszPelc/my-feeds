@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>ClickHouse in Talks for $25 Billion Valuation in Goldman Sachs-Led Funding Round</h2>
+<a name="story-29705"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fwidth-1200%2Cheight-900%2Cimgsize-132382%2Cresizemode-75%2Cmsid-126586056%2Ftech%2Ffunding%2Fclickhouse-lands-15-billion-valuation-in-ai-database-race.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Database technology firm ClickHouse Inc. is currently in negotiations for a new funding round that would value the startup at approximately $25 billion. The financing effort is reportedly set to be led by Goldman Sachs's growth equity arm, with the company discussing raising about $500 million.</p><p>Spun out from Yandex NV five years ago, ClickHouse specializes in fast, complex queries of massive datasets tailored for artificial intelligence workloads. The prospective round follows a previous January financing where the firm secured $400 million at a valuation of $15 billion amid strong investor demand.</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Cybersecurity Startup Formal Raises $35 Million Series A Led by Andreessen Horowitz</h2>
 <a name="story-29673"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1000%2Cheight%3D420%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fdh708g2okvb7u711ae57.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cybersecurity startup Formal has raised a $35 million Series A funding round led by Andreessen Horowitz, with participation from Thrive Capital, Y Combinator, and Definition Capital. The new capital brings the company's total funding to approximately $40 million as it expands its operations and team.</p><p>Founded in 2023 by Mokhtar Bacha, Formal provides network-layer access control and programmable proxies to help IT teams enforce the principle of least privilege for both human users and AI agents. The platform aims to mitigate cybersecurity risks posed by autonomous agents performing high-speed actions with overly broad permissions.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsg-imgs.dealroom.co%2Ffdf9cea0f12aa58dd4ae38febd9c8329.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Artificial intelligence video startup Higgsfield Inc. is preparing to close a new funding round that values the company at approximately $15 billion. The transaction nearly triples the startup's valuation in four months following high demand for AI-generated video tools.</p><p>The financing is structured as an extension of Higgsfield's $400 million Series B round announced in August, bringing its total Series B raise to more than $1.5 billion. The privately held company has declined to comment on the ongoing fundraising efforts.</p>
 <p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>AI Data Startup Datology Raises $100 Million at a $1 Billion Valuation</h2>
-<a name="story-29529"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.datologyai.com%2F_next%2Fimage%3Furl%3D%2Fapi%2Fmedia%2Ffile%2Ftable2.webp%3F2025-10-03T12%3A34%3A14.845Z%26w%3D3840%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>DatologyAI, a startup that curates data for training AI models, has raised $100 million in a Series B round at a $1 billion valuation. The company's approach centers on curating and generating training data inside customers' own private clouds, a design it positions as reducing the compute needed to build models and keeping enterprise data within customer-controlled environments.</p><p>The round was co-led by Bain Capital Ventures and New Enterprise Associates, per search summaries of related coverage, with Battery Ventures also participating according to one outlet. Secondary write-ups report the company's annual recurring revenue has passed $30 million after roughly tenfold growth in 2026, and that it follows a $46 million Series A announced earlier on the company's blog. Coverage of the round varies in how it frames Datology's claim of large efficiency gains, with at least one outlet fact-checking the company's stated 100x figure.</p>
-<p>Dec 7 · <a href="https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/">reuters.com</a></p>
 <br clear="all" />
 
 ---

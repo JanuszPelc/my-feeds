@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-08T23:38:00+00:00</updated>
+  <updated>2026-12-09T02:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Protecting Personal Data and Staying Safe Following Woolworths and Australia Post Breaches</title>
+    <link href="https://theconversation.com/amid-woolies-and-auspost-data-breaches-how-do-i-stay-safe-and-regain-control-over-my-data-298709" rel="alternate" />
+    <id>https://theconversation.com/amid-woolies-and-auspost-data-breaches-how-do-i-stay-safe-and-regain-control-over-my-data-298709::v241</id>
+    <published>2026-12-09T02:01:00+00:00</published>
+    <updated>2026-12-09T02:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.ffx.io%2Fimages%2F%24zoom_1%2C%24multiply_1%2C%24ratio_1.777778%2C%24width_1396%2C%24x_0%2C%24y_0%2Ft_crop_custom%2Fc_scale%2Cw_1200%2Cq_88%2Cf_auto%2F21e2eadc0e7f64dc8f0daf9535a8bf82587deb4b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/amid-woolies-and-auspost-data-breaches-how-do-i-stay-safe-and-regain-control-over-my-data-298709">theconversation.com</a></small></p><hr/><p>Following recent major cyber incidents at Woolworths and Australia Post affecting millions of Australians, security expert Toby Murray outlines practical steps to protect personal information. While no payment details or sensitive identity documents were exposed, names, addresses, and birth dates leaked in the breaches heighten risks of targeted holiday scams.</p><p>To regain control and mitigate identity fraud, individuals can implement strong cybersecurity hygiene, such as enabling multi-factor authentication, utilizing unique passwords or passkeys via a password manager, placing credit blocks with major bureaus, and remaining vigilant against fraudulent communications purporting to be from these organizations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.ffx.io%2Fimages%2F%24zoom_1%2C%24multiply_1%2C%24ratio_1.777778%2C%24width_1396%2C%24x_0%2C%24y_0%2Ft_crop_custom%2Fc_scale%2Cw_1200%2Cq_88%2Cf_auto%2F21e2eadc0e7f64dc8f0daf9535a8bf82587deb4b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 07:20 UTC | #29737</small>]]></content>
+  </entry>
   <entry>
     <title>Honeycomb Details November 2026 US Ingestion Outage in Incident Report</title>
     <link href="https://www.honeycomb.io/blog/incident-report-ingestion-outage" rel="alternate" />
