@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-09T07:41:00+00:00</updated>
+  <updated>2026-12-09T08:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Jeremy Reimer Details the Creation of the Arcade Dreams Documentary</title>
+    <link href="https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/" rel="alternate" />
+    <id>https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/::v241</id>
+    <published>2026-12-09T08:14:00+00:00</published>
+    <updated>2026-12-09T08:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.pinballnews.com%2Fsite%2Fwp-content%2Fuploads%2Fnews%2Farcade-dreams%2F04-arcade-dreams.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/">arstechnica.com</a></small></p><hr/><p>Writer Jeremy Reimer chronicles the production of Arcade Dreams, a documentary directed by Zach Weddington that traces more than a century of arcade history from early mechanical amusements to modern video games. The film examines the enduring cultural and economic cycles of the arcade industry through interviews with key figures like pinball manufacturer Gary Stern and game designer Eugene Jarvis.</p><p>Originally conceived by archivist Jason Scott in 2006, the documentary overcame funding hurdles, a Kickstarter campaign, pandemic disruptions, and extensive legal clearances for archival footage before its release in late 2026. Eschewing a traditional narrator, the film relies on first-person accounts from operators, historians, and designers to map the boom, bust, and ongoing resurgence of public gaming spaces.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pinballnews.com%2Fsite%2Fwp-content%2Fuploads%2Fnews%2Farcade-dreams%2F04-arcade-dreams.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 19:56 UTC | #29552 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Google Releases Nano Banana 3 Image Generation Model With Layer Support</title>
     <link href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>SEC Proposes Rule Changes for Broker-Dealers on Cryptoasset Custody</h2>
+<a name="story-29714"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FlNq7rhN9VwQ8yPLIalbSU2pI1Y.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The U.S. Securities and Exchange Commission proposed rule changes allowing broker-dealers to more easily hold customer digital assets, including tokenized securities, stablecoins, Bitcoin, and Ether. The framework updates net capital, books and records, and customer protection requirements for regulated financial firms.</p><p>The regulatory package introduces a dedicated customer protection rule specifically for non-security cryptoassets. According to SEC Chairman Paul Atkins, the updates establish a clear pathway for financial intermediaries to custody digital assets safely while maintaining separate reserves against price volatility.</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets">bloomberg.com</a> | <a href="https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets?utm_medium=email&utm_source=govdelivery">sec.gov</a></p>
+<br clear="all" />
+
 <h2>Obin Raises $28 Million Series A to Automate Financial Workflows</h2>
 <a name="story-29712"><img src="https://wsrv.nl/?url=https%3A%2F%2Finc42.com%2Fcdn-cgi%2Fimage%2Fquality%3D75%2Fhttps%3A%2F%2Fasset.inc42.com%2F2023%2F06%2FSequoia-rebrands-to-Peak-XV-ftr-760x570.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Obin, a developer of artificial intelligence agents tailored for financial institutions, has secured $28 million in Series A funding. The fresh capital supports the company's platform, which is designed to execute complex operational workflows securely within established regulatory frameworks and audit controls.</p><p>This financing round brings Obin's total funding to $35 million following an earlier seed investment backed by Motive Partners. Traditional financial services firms increasingly evaluate agentic automation solutions as they navigate strategic decisions regarding whether to build proprietary internal technologies or purchase specialized vendor tools.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHY2fyk-XQAAj1LZ%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nasdaq and NYSE Arca are launching 23/5 trading, introducing an overnight session from 9 p.m. to 4 a.m. ET with a one-hour maintenance pause. The transition marks a major shift for traditional U.S. stock exchanges toward nearly continuous market access.</p><p>Driven by growing demand for on-demand financial services and competition from 24/7 crypto markets, the expanded schedule allows investors to respond immediately to breaking news and earnings outside normal hours. Analysts note, however, that overnight liquidity may initially remain thin, potentially resulting in wider bid-ask spreads and higher volatility on lower volumes.</p>
 <p>Dec 7 · <a href="https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html">cnbc.com</a> | <a href="https://www.nasdaq.com/23-5-trading">nasdaq.com</a> | <a href="https://news.ycombinator.com/item?id=50786706">hacker news</a></p>
-<br clear="all" />
-
-<h2>Jane Street Invests Additional $3 Billion in CoreWeave</h2>
-<a name="story-29540"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-21-150116.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Jane Street Group has invested an additional $3 billion in AI cloud-services provider CoreWeave Inc. through an equity financing arrangement combining common stock and warrants.</p><p>According to CoreWeave, the transaction will fund its operational backlog through the end of next year. The fresh capital follows an earlier $1 billion equity deal struck between the two companies in April.</p>
-<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

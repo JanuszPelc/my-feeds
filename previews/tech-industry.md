@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic CEO Dario Amodei Endorses New California AI Safety Bills</h2>
+<a name="story-29713"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdxpo2rnhh%2Fimage%2Fupload%2Fv1758038705%2Fblog-images%2Fj95mj2aalexdwwinfyo1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic CEO Dario Amodei expressed strong support for newly introduced state-level artificial intelligence safety legislation, specifically highlighting recent proposals in California. He noted that the state's legislative package includes measures such as the ASSURE Act and anticipates significant movement on federal oversight in Congress early next month.</p><p>The proposed California framework lowers regulatory compute thresholds to capture advanced models like Claude Opus 5.5. These bills introduce mandatory safety evaluations, whistleblower protections, and deployment waiting periods. Amodei’s public endorsement signals alignment between major artificial intelligence developers and stricter statutory standards for emerging frontier models.</p>
+<p>Dec 9 · <a href="https://x.com/darioamodei/status/2130409054237298715">x.com</a></p>
+<br clear="all" />
+
 <h2>ByteDance CEO Rubo Liang Takes Direct Control of AI Unit Seed</h2>
 <a name="story-29699"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-odg%21%2Cw_2400%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1fd93e01-5fd0-4f23-900e-8272f5c79194_1456x1092.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>ByteDance CEO Rubo Liang is taking direct control of the company's Seed AI division as it attempts to keep pace with industry competitors like DeepSeek and Moonshot AI. The structural shift follows directives from ByteDance founder Zhang Yiming prohibiting the use of model distillation.</p><p>The restriction on distillation requires the team to develop models through original training rather than leveraging existing models from rivals. This policy risks temporarily slowing progress as the company pursues competitive parity in artificial intelligence development.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29600"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.vneconomy.vn%2Fimages%2Fupload%2F2024%2F01%2F11%2Fjensen-huang-nvidia-897x500.jpg%3Fw%3D1200%26h%3D630%26mode%3Dcrop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia blocked several sales deals with server provider Super Micro Computer over concerns regarding the ultimate end users of its technology. According to testimony from Nvidia's top lawyer, the chipmaker takes steps to monitor which data center developers and customers acquire its processors through third-party server manufacturers.</p><p>The disclosures emerged from a newly released transcript of General Counsel Tim Teter's interview with US congressional committees investigating export control compliance. Lawmakers are scrutinizing how high-performance artificial intelligence chips are potentially diverted to restricted markets like China despite existing regulatory frameworks and manufacturer oversight.</p>
 <p>Dec 8 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips">bloomberg.com</a> | <a href="https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview">chinaselectcommittee.house.gov</a></p>
-<br clear="all" />
-
-<h2>UK Social Media Ban for Under-16s Set for 26 May</h2>
-<a name="story-29593"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fuk-eyes-under-16-social-media-ban.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The UK government has confirmed that children under the age of 16 will be barred from holding social media accounts starting 26 May. Platforms with over one million active users featuring infinite scroll or user-generated content are expected to comply, while gaming, e-commerce, and messaging services are exempt.</p><p>Overseen by regulator Ofcom, non-compliant companies face fines up to £18 million or 10% of global revenue, alongside potential site blocks. Tech firms must identify their inclusion by the end of April and implement effective age verification, though legal experts raise questions regarding enforcement and privacy protections.</p>
-<p>Dec 7 · <a href="https://www.bbc.com/news/articles/c6ly59eq830po">bbc.com</a></p>
 <br clear="all" />
 
 ---
