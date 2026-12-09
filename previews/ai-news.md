@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Moonshot AI Kimi K3.1 Pro Performs Comparably to Claude Mythos 5 on UK AISI Cyber Ranges</h2>
 <a name="story-29668"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F663bd486c5e4c81588db7a48%2F6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK Artificial Intelligence Security Institute reports that Moonshot AI’s open-weight Kimi K3.1 Pro model performs comparably to Anthropic’s Claude Mythos 5 across new, hardened cyber ranges. In evaluations, Kimi K3.1 Pro completed simulated corporate network attacks end-to-end and did not refuse any of the offensive cyber tasks assigned.</p><p>While neither model successfully compromised a highly secured network without planted paths, the findings highlight that high-level offensive cyber capabilities are rapidly entering open-weight models within months of frontier closed-weight releases. This narrowing gap underscores the growing urgency for organizations to implement robust baseline cybersecurity controls.</p>
-<p>Dec 8 · <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">aisi.gov.uk</a></p>
+<p>Dec 8 · <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">aisi.gov.uk</a> | <a href="https://news.ycombinator.com/item?id=50826435">hacker news</a></p>
 <br clear="all" />
 
 <h2>Meta AI Releases Muse Ember 1.1</h2>
