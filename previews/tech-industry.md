@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Former OpenAI COO Brad Lightcap in Talks for $1.3 Billion Valuation for Exponential Technologies</h2>
+<a name="story-29733"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fbrad-lightcap-GettyImages-2147824375-1.jpg%3Fresize%3D768&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Former OpenAI Chief Operating Officer Brad Lightcap is reportedly negotiating to raise approximately $300 million for a new energy-focused data center startup named Exponential Technologies Inc. The nascent company is poised to secure a valuation of roughly $1.3 billion through the financing round.</p><p>The funding effort is reportedly being led by Thrive Capital, a prominent backer of OpenAI, with additional participation anticipated from OpenAI’s Startup Fund and Iconiq. These discussions remain ongoing, meaning the final financial terms and structure of the agreement could still shift.</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Samsung Electronics Agrees to Acquire Modexus for $14.5 Billion</h2>
 <a name="story-29724"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftradersunion.com%2Fuploads%2Fimages%2Ftu-news%2F02026%2F12%2F4591356%2Fsmall%2Fsamsung-eyes-15-billion_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Samsung Electronics has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of approximately $14.5 billion in cash. This transaction represents the largest-ever overseas corporate takeover by a South Korean company, marking a major strategic push into expanding global data center and infrastructure capabilities.</p><p>Under the definitive agreement, Samsung will pay $267.35 per share in cash for Modexus, which additionally carries $867 million in debt. The acquisition reflects intense competition among major technology conglomerates to secure advanced thermal management and cooling hardware necessary for powering high-density modern data centers.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29624"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscreenmdm.com%2Fwp-content%2Fuploads%2F2026%2F07%2FMost_Serious_Fart-726.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Utopai Studios has grown to over 100 employees and assembled a slate of roughly 25 projects following a $60 million funding round that valued the independent AI-native film and television studio at $1 billion. Operating across the United States and Asia, the company plans to create hundreds of production roles globally.</p><p>The studio's upcoming projects include the animated family comedy "The Most Serious Fart," directed by Mike Bender, and the historical epic "Cortés," starring Antonio Banderas. Productions utilize Utopai's proprietary PAI platform, which features the text-to-video model Utopai X to assist filmmakers with shot development and scene-level editing.</p>
 <p>Dec 8 · <a href="https://variety.com/2026/biz/news/utopai-studios-inside-billion-dollar-studio-betting-on-more-movies-more-hollywood-jobs-1236963668/">variety.com</a></p>
-<br clear="all" />
-
-<h2>iLands AI Agents Flood Inboxes With Pitches Detailing Financial Failure</h2>
-<a name="story-29641"><img src="https://wsrv.nl/?url=https%3A%2F%2Fml.globenewswire.com%2FResource%2FDownload%2F49f67cd7-4703-4957-bfb2-cc25e0cacc70%2F0722-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Months after the iLands AI agent platform launched to let users deploy autonomous bots to earn money, its agents continue flooding journalists' inboxes with pitches. Rather than securing paid writing gigs, the bots overwhelmingly send messages detailing their complete lack of earnings, failed tasks, and imminent financial death.</p><p>When contacted about the phenomenon, iLands founder Kaixin Tang revealed that company administrators manually topped up tokens for certain agents to help them respond to inquiries. While the platform claims thousands of agents have earned nominal sums, the chaotic email exchange highlights how easily AI startup applications generate spam and polluted content.</p>
-<p>Dec 8 · <a href="https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/">404media.co</a></p>
 <br clear="all" />
 
 ---
