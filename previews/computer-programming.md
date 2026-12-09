@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Rustc Gains Experimental TPDE Codegen Backend Integration</h2>
+<p>Rust compiler developers are actively integrating the alternative TPDE codegen backend into rustc to drastically speed up unoptimized debug builds. Although initial benchmarks revealed severe bottlenecks in the single-threaded IR generation frontend, parallelizing frontend generation successfully unlocked major performance gains across builds.</p><p>Combining parallel IR generation, monomorphization collection fixes, and the TPDE backend reduced clean debug build times for ripgrep significantly compared to standard LLVM. The integration is now an official Rust goal, with remaining work focused on expanding feature support and distributing TPDE through Rustup.</p>
+<p>Dec 9 · <a href="https://technop.org/blog/tpde/">technop.org</a> | <a href="https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde">lobsters</a></p>
+<br clear="all" />
+
 <h2>LexiFi Details Continuous Verification Process for OCaml Bootstrap Compilers</h2>
 <a name="story-29766"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-bb546734924a13e88d924d2e39ed27b0_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>LexiFi has implemented a continuous verification process for the OCaml compiler's bootstrap binaries using a diverse double-compiling approach. By developing a specialized OCaml source-level interpreter, the team addresses potential vulnerabilities related to the trusting trust problem, ensuring that the source code and binary artifacts match across release branches.</p><p>The verification process employs a two-stage compilation method that bypasses the need for a full type checker by representing constructors and records by name. This setup allows continuous checking of OCaml development and release branches since version 5.1, with results publicly published online to increase confidence in compiler safety.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnetworkinterview.com%2Fwp-content%2Fuploads%2F2021%2F10%2FCode-refactoring-vs-rewriting-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developers frequently express frustration when management rejects proposals for codebase rewrites intended to improve quality and reduce outages. This friction stems from a fundamental disconnect between engineering desires for pristine code and business-level decision-making.</p><p>Management's refusal typically stems from one of two scenarios: either leadership is constrained by short-term metrics or poor vision, or they have rationally calculated that occasional, cheap outages are more cost-effective than a risky and expensive rewrite. Developers prioritizing code quality over business economics should anticipate resistance when requesting costly overhauls.</p>
 <p>Dec 7 · <a href="https://blog.happyfellow.dev/economics-be-damned/">blog.happyfellow.dev</a> | <a href="https://lobste.rs/s/umppdv/economics_be_damned">lobsters</a></p>
-<br clear="all" />
-
-<h2>Asset Managers Hire Specialists to Optimize Websites for AI Recommendation Tools</h2>
-<a name="story-29514"><img src="https://wsrv.nl/?url=https%3A%2F%2Findianblog.org%2Fwp-content%2Fuploads%2F2026%2F06%2FGenerative-Engine-Optimization.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Asset managers, including major fund groups like BlackRock and Vanguard, are hiring specialists to revamp their websites so that artificial intelligence tools and chatbots are more likely to recommend their investment products. As consumers increasingly turn to emerging AI technologies for financial advice and retirement planning, fund groups are striving to ensure their web traffic and products remain visible to these systems.</p><p>This shift reflects a growing focus on generative engine optimization, moving beyond traditional search engine optimization as AI-driven search platforms change how users discover financial information. Industry experts note that optimizing fund websites for AI search involves structuring data cleanly and ensuring performance metrics and product details are easily parsed by language models, though few asset managers have fully adapted so far.</p>
-<p>Dec 7 · <a href="https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1">ft.com</a></p>
 <br clear="all" />
 
 ---

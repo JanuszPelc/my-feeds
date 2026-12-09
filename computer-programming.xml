@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Rustc Gains Experimental TPDE Codegen Backend Integration</title>
+    <link href="https://technop.org/blog/tpde/" rel="alternate" />
+    <id>https://technop.org/blog/tpde/::v241</id>
+    <published>2026-12-09T02:33:00+00:00</published>
+    <updated>2026-12-09T02:33:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://technop.org/blog/tpde/">technop.org</a> | <a href="https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde">lobsters</a></small></p><hr/><p>Rust compiler developers are actively integrating the alternative TPDE codegen backend into rustc to drastically speed up unoptimized debug builds. Although initial benchmarks revealed severe bottlenecks in the single-threaded IR generation frontend, parallelizing frontend generation successfully unlocked major performance gains across builds.</p><p>Combining parallel IR generation, monomorphization collection fixes, and the TPDE backend reduced clean debug build times for ripgrep significantly compared to standard LLVM. The integration is now an official Rust goal, with remaining work focused on expanding feature support and distributing TPDE through Rustup.</p><hr/><small>9 Dec 2026, 13:31 UTC | #29775</small>]]></content>
+  </entry>
+  <entry>
     <title>LexiFi Details Continuous Verification Process for OCaml Bootstrap Compilers</title>
     <link href="https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/" rel="alternate" />
     <id>https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/::v241</id>

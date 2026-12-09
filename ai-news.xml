@@ -7,6 +7,24 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Niantic Spatial Introduces Vega Foundation Model for Physical AI</title>
+    <link href="https://www.nianticspatial.com/blog/vega" rel="alternate" />
+    <id>https://www.nianticspatial.com/blog/vega::v241</id>
+    <published>2026-12-09T02:32:00+00:00</published>
+    <updated>2026-12-09T02:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1200%2Cheight%3D627%2Cfit%3Dcover%2Cgravity%3Dauto%2Fhttps%3A%2F%2Ftintucai.vercel.app%2Fimages%2Fposts%2Fniantic-spatial-ra-mat-vega-mo-hinh-ai-ban-do-3d-the-gioi-thuc.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nianticspatial.com/blog/vega">nianticspatial.com</a> | <a href="https://news.ycombinator.com/item?id=50813095">hacker news</a></small></p><hr/><p>Niantic Spatial has introduced Vega, a foundation model for physical AI designed to help machines understand the real world. The model reconstructs sites at metric scale and localizes devices faster and at a larger scale than previous methods, enabling faster inspections and more reliable robot navigation.</p><p>Vega uses a feed-forward approach to build 3D Gaussian splat reconstructions and compact neural maps from various inputs, including video, drone surveys, and historical photos. Currently available through custom integrations, general availability for the foundation model is planned for January 2027 following ongoing early access.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1200%2Cheight%3D627%2Cfit%3Dcover%2Cgravity%3Dauto%2Fhttps%3A%2F%2Ftintucai.vercel.app%2Fimages%2Fposts%2Fniantic-spatial-ra-mat-vega-mo-hinh-ai-ban-do-3d-the-gioi-thuc.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 13:23 UTC | #29774</small>]]></content>
+  </entry>
+  <entry>
+    <title>AI Tools Are Helping Track Russia's Shadow Fleet of Sanctions-Busting Tankers</title>
+    <link href="https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet" rel="alternate" />
+    <id>https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet::v241</id>
+    <published>2026-12-09T02:31:00+00:00</published>
+    <updated>2026-12-09T02:31:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.united24media.com%2Fthumbs%2Fx%2Fb%2F95%2Fffe582c13d4516826fb07abcaddf995b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet">bbc.com</a></small></p><hr/><p>Russia's shadow fleet of more than 700 ageing tankers carries roughly 75% of its sanctioned oil, circumventing the G7 price cap. Maritime security firms and the UK-led Nordic Warden project are increasingly using AI to analyse AIS data, satellite imagery, radar and radio signals to identify dark or spoofing vessels, with the UK's June 2026 seizure of the tanker Smyrtos marking the first such boarding by British forces.</p><p>Practitioners are divided on generative AI: Windward's Ami Daniel says it collapses expertise barriers, while Ambrey's Robert Peters warns of hallucinations and inconsistent answers about ship ownership. Obstacles include cloud cover obscuring about one in 10 loading events, data latency, crews repainting decks mid-voyage, and the deeper legal limits on intercepting spotted tankers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.united24media.com%2Fthumbs%2Fx%2Fb%2F95%2Fffe582c13d4516826fb07abcaddf995b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 13:16 UTC | #29738</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenAI Details Efforts to Monitor and Stop Rogue AI Agents in Training</title>
     <link href="https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html?unlocked_article_code=1.WVE.mWBG.VYuDDPL2RVMA&amp;smid=url-share" rel="alternate" />
     <id>https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html?unlocked_article_code=1.WVE.mWBG.VYuDDPL2RVMA&amp;smid=url-share::v241</id>
