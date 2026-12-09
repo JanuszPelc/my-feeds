@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-09T01:07:00+00:00</updated>
+  <updated>2026-12-09T02:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Obin Raises $28 Million Series A to Automate Financial Workflows</title>
+    <link href="https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows" rel="alternate" />
+    <id>https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows::v241</id>
+    <published>2026-12-09T02:04:00+00:00</published>
+    <updated>2026-12-09T02:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Finc42.com%2Fcdn-cgi%2Fimage%2Fquality%3D75%2Fhttps%3A%2F%2Fasset.inc42.com%2F2023%2F06%2FSequoia-rebrands-to-Peak-XV-ftr-760x570.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows">axios.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-8-obin-raises-35-million-to-scale-agentic-transformation-across-financial-services">financialcontent.com</a></small></p><hr/><p>Obin, a developer of artificial intelligence agents tailored for financial institutions, has secured $28 million in Series A funding. The fresh capital supports the company's platform, which is designed to execute complex operational workflows securely within established regulatory frameworks and audit controls.</p><p>This financing round brings Obin's total funding to $35 million following an earlier seed investment backed by Motive Partners. Traditional financial services firms increasingly evaluate agentic automation solutions as they navigate strategic decisions regarding whether to build proprietary internal technologies or purchase specialized vendor tools.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Finc42.com%2Fcdn-cgi%2Fimage%2Fquality%3D75%2Fhttps%3A%2F%2Fasset.inc42.com%2F2023%2F06%2FSequoia-rebrands-to-Peak-XV-ftr-760x570.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 07:35 UTC | #29712</small>]]></content>
+  </entry>
   <entry>
     <title>ClickHouse in Talks for $25 Billion Valuation in Goldman Sachs-Led Funding Round</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round" rel="alternate" />

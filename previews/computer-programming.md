@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Intel 8087 Logarithm Microcode and Algorithms Analyzed</h2>
+<a name="story-29755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.righto.com%2Fimages%2F8087-log%2F8087-datapath-zoom-diagram2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ken Shirriff examines the microcode and circuitry behind the Intel 8087 floating-point coprocessor's logarithm instructions, which are among its most complex operations. By analyzing high-resolution die photographs, he explores how the chip computes transcendental functions using a hybrid algorithm combining CORDIC techniques and rational polynomial approximations.</p><p>The article traces the historical roots of the 8087's logarithm algorithm back to Henry Briggs's 1617 mathematical tables and subsequent developments by John Meggitt and Hewlett-Packard. It also evaluates and disputes a claim that physicist Richard Feynman invented the bitwise logarithm algorithm while working on the Manhattan Project.</p>
+<p>Dec 9 · <a href="https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html">righto.com</a> | <a href="https://lobste.rs/s/g2hqby/inside_intel_8087_chip_logarithm">lobsters</a></p>
+<br clear="all" />
+
 <h2>Mihalis Tsoukalos: When to Choose C, Rust, Go or Zig for Systems Programming</h2>
 <a name="story-29751"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1155%2F1%2ARM7gPjdrUJdgTGtiyR4AoA.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tsoukalos lays out his decision rules for four systems languages: C for patching existing C projects and microcontrollers with vendor-only C compilers; Rust for untrusted-input parsers and crypto libraries where compile-time memory safety matters; Go for network services and CLI tools using cobra and viper; Zig for small UNIX tools, explicit memory control, and direct C ABI interoperability.</p><p>The post ends with a prioritized question checklist and notes the languages are complementary: Zig compiles C files, Rust and Go can call C, and the zig cc command cross-compiles C without extra setup. Caveats include Zig's pre-1.0 breakage, such as @cImport() being removed in 0.17, and cgo complicating Go builds.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29573"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1200%2F1%2AyYUdEBF8qRQVtjCSQCiW4Q.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A developer created a deliberately convoluted Haskell solution for the first day of Advent of Code by spawning a dedicated thread for every line of input. The program relies on threads throwing asynchronous exceptions to one another and uses a sleep-sort-style timing mechanism to identify the most frequent values without traditional sorting or data structures.</p><p>Executing this approach requires managing over four million total threads across workers and throw operations, presenting notable concurrency challenges. The implementation navigates these hurdles using thread-id leadership elections, uninterruptible masking, and careful deadlock avoidance strategies when utilizing `throwTo`.</p>
 <p>Dec 7 · <a href="https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html">alt-romes.github.io</a> | <a href="https://lobste.rs/s/rrb90x/using_4016017_threads_asynchronous">lobsters</a></p>
-<br clear="all" />
-
-<h2>Bhatt and Kollár Share Anonymous 4.5-Million-Line Lean Proof of Resolution of Singularities</h2>
-<p>Bhargav Bhatt and János Kollár posted a page announcing that an anonymous sender — with permission to share — gave them Lean code for a proof of resolution of singularities and semistable reduction in positive and mixed characteristic. The code runs to roughly 4.5 million lines and compiled on the authors' machine over several days; it is distributed as eight tar.gz archives on the IAS page. Also included are PDF expositions of some of the results, generated entirely by an LLM reading the Lean code while it compiled, covering topics from local uniformization to quasi-excellent schemes and F-finiteness. The authors state that they do not guarantee the PDFs are correct or accurately reflect the code, and that they claim no mathematical contribution to the results.</p>
-<p>Dec 7 · <a href="https://www.math.ias.edu/~bhatt/resolutions/index.html">math.ias.edu</a> | <a href="https://news.ycombinator.com/item?id=50790089">hacker news</a></p>
 <br clear="all" />
 
 ---

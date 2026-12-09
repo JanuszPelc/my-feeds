@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Obin Raises $28 Million Series A to Automate Financial Workflows</h2>
+<a name="story-29712"><img src="https://wsrv.nl/?url=https%3A%2F%2Finc42.com%2Fcdn-cgi%2Fimage%2Fquality%3D75%2Fhttps%3A%2F%2Fasset.inc42.com%2F2023%2F06%2FSequoia-rebrands-to-Peak-XV-ftr-760x570.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Obin, a developer of artificial intelligence agents tailored for financial institutions, has secured $28 million in Series A funding. The fresh capital supports the company's platform, which is designed to execute complex operational workflows securely within established regulatory frameworks and audit controls.</p><p>This financing round brings Obin's total funding to $35 million following an earlier seed investment backed by Motive Partners. Traditional financial services firms increasingly evaluate agentic automation solutions as they navigate strategic decisions regarding whether to build proprietary internal technologies or purchase specialized vendor tools.</p>
+<p>Dec 9 · <a href="https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows">axios.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-8-obin-raises-35-million-to-scale-agentic-transformation-across-financial-services">financialcontent.com</a></p>
+<br clear="all" />
+
 <h2>ClickHouse in Talks for $25 Billion Valuation in Goldman Sachs-Led Funding Round</h2>
 <a name="story-29705"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fwidth-1200%2Cheight-900%2Cimgsize-132382%2Cresizemode-75%2Cmsid-126586056%2Ftech%2Ffunding%2Fclickhouse-lands-15-billion-valuation-in-ai-database-race.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Database technology firm ClickHouse Inc. is currently in negotiations for a new funding round that would value the startup at approximately $25 billion. The financing effort is reportedly set to be led by Goldman Sachs's growth equity arm, with the company discussing raising about $500 million.</p><p>Spun out from Yandex NV five years ago, ClickHouse specializes in fast, complex queries of massive datasets tailored for artificial intelligence workloads. The prospective round follows a previous January financing where the firm secured $400 million at a valuation of $15 billion amid strong investor demand.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29540"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-21-150116.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jane Street Group has invested an additional $3 billion in AI cloud-services provider CoreWeave Inc. through an equity financing arrangement combining common stock and warrants.</p><p>According to CoreWeave, the transaction will fund its operational backlog through the end of next year. The fresh capital follows an earlier $1 billion equity deal struck between the two companies in April.</p>
 <p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Higgsfield Nears $15 Billion Valuation in Funding Extension</h2>
-<a name="story-29535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsg-imgs.dealroom.co%2Ffdf9cea0f12aa58dd4ae38febd9c8329.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Artificial intelligence video startup Higgsfield Inc. is preparing to close a new funding round that values the company at approximately $15 billion. The transaction nearly triples the startup's valuation in four months following high demand for AI-generated video tools.</p><p>The financing is structured as an extension of Higgsfield's $400 million Series B round announced in August, bringing its total Series B raise to more than $1.5 billion. The privately held company has declined to comment on the ongoing fundraising efforts.</p>
-<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
