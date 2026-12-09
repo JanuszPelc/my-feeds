@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>AgentPhone Raises $4.5M to Provide Phone Numbers for AI Agents</title>
+    <link href="https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/::v241</id>
+    <published>2026-12-09T15:26:00+00:00</published>
+    <updated>2026-12-09T15:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsoftwareontheweb.com%2Fstorage%2Fproduct_media%2Fmedium_agentphone-homepage-screenshot.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/">techcrunch.com</a></small></p><hr/><p>Startup AgentPhone has raised $4.5 million in seed funding to provide telecommunications infrastructure designed specifically for autonomous AI agents. Co-founded by brothers Manav and Meet Modi, the Y Combinator-backed company allows developers to provision dedicated phone numbers enabling agents to communicate via voice, SMS, RCS, and WhatsApp without human intervention.</p><p>Traditional telecom providers are built for human users and one-way messaging, creating compliance and API hurdles for conversational AI workflows. AgentPhone handles these regulatory and technical complexities through a unified web API, supporting over a million daily calls and texts for thousands of customers across North America and the UK.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsoftwareontheweb.com%2Fstorage%2Fproduct_media%2Fmedium_agentphone-homepage-screenshot.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 20:30 UTC | #29802</small>]]></content>
+  </entry>
+  <entry>
     <title>Google Launches Gemini Minis for Workspace Enterprise AI Assistants</title>
     <link href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/::v241</id>
