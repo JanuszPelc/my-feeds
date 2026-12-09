@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Alec Potluri Examines the Viability of Local Open-Weight AI Models</h2>
+<a name="story-29475"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsaasmaster.net%2Fapi%2Fmedia%2Ffile%2Finkling-thinking-machines-open-weight-ai-model-2026-inkling-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Alec Potluri argues that open-weight artificial intelligence models like Qwen3.8-27B and Inkling 2 Mini have reached a threshold of capability where they adequately handle most everyday tasks on consumer-grade hardware. These compact models support multimodal inputs and large context windows while maintaining strong performance under quantization.</p><p>Running these systems locally requires affordable twenty-four-gigabyte graphics cards and custom task schedulers to manage single-GPU execution constraints sequentially. Adopting this local infrastructure serves as a practical hedge against potential increases in cloud API costs or service limitations imposed by commercial hosted model providers.</p>
+<p>Dec 8 · <a href="https://www.potluria.com/blog/local-models-are-good-enough-now">potluria.com</a> | <a href="https://news.ycombinator.com/item?id=50783316">hacker news</a></p>
+<br clear="all" />
+
 <h2>Quiver Launches AI-Powered Newsreader App for Content Organization</h2>
 <a name="story-29677"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fduo-03-video.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developed by former Netflix software engineer Freddie Carthy, Quiver is a new native newsreader application built for Apple devices that consolidates traditional RSS feeds, YouTube and Vimeo videos, podcasts, and social media networks like Mastodon and Bluesky into a single, customizable user timeline.</p><p>The app features a small, on-device artificial intelligence model trained to categorize articles by content instead of keywords. This enables users to establish custom topic filters, mute specific topics or authors, and configure targeted notifications while keeping all processing locally on the device.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29517"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.torquenews.com%2Fsites%2Fdefault%2Ffiles%2Finline-images%2Fimage_159.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>European automotive groups such as Volkswagen and Renault are increasingly adopting artificial intelligence agents and other digital tools to enhance productivity and shorten vehicle development cycles. These legacy manufacturers are attempting to match the speed and efficiency of their Chinese rivals, which have set new benchmarks for rapid product deployment in the global market.</p><p>Automakers are deploying hundreds of AI applications to streamline everything from parts tracing and quality control to engineering design environments. Volkswagen has targeted a reduction in its new car development cycle to 36 months or less, while other firms leverage automated systems to curb production costs and compress timeframes amid intensifying market competition.</p>
 <p>Dec 7 · <a href="https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5">ft.com</a> | <a href="https://www.volkswagen-group.com/en/how-volkswagen-is-accelerating-innovation-in-vehicle-development-20469">volkswagen-group.com</a></p>
-<br clear="all" />
-
-<h2>Claude Code Default Feedback Drafting Draws Criticism Over Token Usage</h2>
-<a name="story-29554"><img src="https://wsrv.nl/?url=https%3A%2F%2Fm.academy%2Fog-images%2Flessons%2Fmanage-token-context-usage-claude-code%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer criticism has emerged regarding Claude Code automatically generating feedback drafts for Anthropic by default, a process that consumes user tokens without direct prompting. The behavior has drawn attention from users analyzing token expenditures and background resource usage within the development tool.</p><p>The feature's default activation has sparked broader discussions about automated processes and resource consumption in AI coding assistants. Although documentation indicates that drafts remain local until explicitly submitted, the unprompted background activity has raised questions regarding transparency and user configuration control.</p>
-<p>Dec 7 · <a href="https://twitter.com/game00dev/status/2129709935953076495">x.com</a> | <a href="https://news.ycombinator.com/item?id=50788769">hacker news</a></p>
 <br clear="all" />
 
 ---

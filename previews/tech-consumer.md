@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Ubisoft Developers Hide Anti-AI Message in Rayman Legends Retold</h2>
+<a name="story-29691"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt41902b81da0887d4%2F6b183bb7b4fd7e1f542a7bdb%2Fraymanlegendsretold.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Players have discovered a hidden anti-AI speech embedded within Ubisoft's newly released platformer, Rayman Legends Retold. Accessible via a secret button combination on PlayStation 5 and PC, the debug string sharply criticizes publisher Ubisoft for its heavy investments in artificial intelligence and internal policies restricting remote work.</p><p>The message was uncovered online after a user shared a video utilizing the game's on-screen text narration accessibility setting to read the text aloud. The discovery highlights internal friction at Ubisoft, which recently established a dedicated division called Motherbrain to integrate artificial intelligence into its development pipelines.</p>
+<p>Dec 8 · <a href="https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>Bonfire Studios Shuts Down Eleven Days After Arkheron Launch</h2>
 <a name="story-29660"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.gamekult.com%2Foptim%2Fimages%2Fnews%2F30%2F3050865849%2Fbonfire-studios-ex-blizzard-presente-arkheron-un-action-rpg-facon-battle-royale-55f8de4d__1920_1080__0-174-3840-1409.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bonfire Studios has announced its closure and the discontinuation of its debut game, Arkheron, just eleven days after its release into Steam Early Access, Xbox Game Pass, and PlayStation 5. The developer cited insufficient revenue and marketing challenges as the primary drivers behind the sudden studio shutdown.</p><p>Founded in 2018 by former Blizzard chief creative officer Rob Pardo, the studio spent nearly a decade developing the team-based PvP title. Bonfire will issue refunds, keep servers running until December 31, 2026, and release a final content update before completely winding down operations.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29350"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.wanted.law%2FPortals%2F0%2FdtxArt%2Fblok-afbeelding%2Fbestand%2FDe-gevolgen-van-een-faillissement-voor-b_groot_e58781de-f9c4-4eaa-aec0-fea22730ce6e.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PlayerUnknown Productions, an independent studio founded by PUBG: Battlegrounds creator Brendan Greene, has filed for bankruptcy in the Netherlands and closed down entirely. This development follows a period of restructuring and staff layoffs earlier in the year.</p><p>Originally launched as a Krafton subsidiary named PUBG Special Projects in 2019, the studio later transitioned into an independent entity with partial financial backing from Krafton to pursue Greene's expansive vision. After releasing the experimental titles Preface and the free-to-play survival game Prologue: Go Wayback, the studio struggled with low revenue, leadership challenges, and a lack of new investors, leaving its planned virtual world project Artemis roughly 30 percent complete.</p>
 <p>Dec 4 · <a href="https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy">gamedeveloper.com</a></p>
-<br clear="all" />
-
-<h2>US Government Expresses Concern Over UK Proposal to Extend BBC Licence Fee to Streaming Services</h2>
-<a name="story-29321"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIH-4UYWsAAB3y6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The United States government has expressed concern over proposals in the United Kingdom to extend the BBC licence fee to users of streaming services like Netflix. According to a US State Department statement reported by Reuters, the measure would unfairly discriminate against American companies and negatively impact consumers.</p><p>The policy proposal has been discussed in connection with changes to BBC funding models, drawing scrutiny from international trade interests. While proponents of reviewing the licence fee argue it addresses changing media consumption habits, critics and industry observers warn that imposing levies on digital platforms could spark broader trade friction.</p>
-<p>Dec 4 · <a href="https://www.thetimes.com/uk/politics/article/andy-burnham-putin-weakened-bbc-licence-fee-38s7c9t3n">thetimes.com</a> | <a href="https://www.usnews.com/news/world/articles/2026-12-04/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users">usnews.com</a></p>
 <br clear="all" />
 
 ---

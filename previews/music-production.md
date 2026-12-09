@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Wide Blue Sound Updates Tracer Oscilloscope Plugin to Version 1.1.2</h2>
+<a name="story-29710"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftracer-hq.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Wide Blue Sound has released version 1.1.2 of Tracer, its beat-synced oscilloscope plugin for digital audio workstations. The update introduces several workflow improvements and format enhancements, focusing on timing precision, grid alignment, and better compatibility with Pro Tools on Windows systems.</p><p>Key additions include a grid snap distance feature that displays how far a transient is off the grid in milliseconds when hovering in bar mode, enabling producers to use the value as a track delay. Additionally, the update adds quarter- and eighth-note grid lines and enables interface resizing within Pro Tools.</p>
+<p>Dec 8 · <a href="https://www.kvraudio.com/news/wide-blue-sound-updates-tracer-beat-synced-oscilloscope-plugin-to-v1-1-2-70442?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70442">kvraudio.com</a> | <a href="https://www.widebluesound.com/tracer/">widebluesound.com</a></p>
+<br clear="all" />
+
 <h2>Elektron Releases Free Stretchy Sample Pack</h2>
 <a name="story-29678"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbs.static-thomann.de%2Fthumb%2Fpadthumb600x600%2Fpics%2Fbdb%2F_62%2F625684%2F20486326_800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elektron has released Stretchy, a free sound pack featuring 50 stereo loops designed to accompany the Stretcher time-stretching machine introduced in the Tonverk OS 1.5 firmware update. The collection includes 28 drum loops and 22 melodic loops supplied in high-quality 24-bit, 48 kHz WAV audio format for hardware and software users.</p><p>The sample pack is available for direct download from the manufacturer website without requiring a user account. Although primarily intended to help producers explore the Tonverk ecosystem, the loops function as standard audio files that can be loaded into any digital audio workstation or external hardware sampler.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29623"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fafterburnerm2_facebook_x_landscape_1200x628_clean.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Parish Audio has released the Afterburner M2 Guitar Cab Finisher, an audio plug-in designed to enhance electric guitar tones when placed after a cabinet or impulse response. The software uses frequency-selective harmonic enhancement and dynamic processing to bring out power, sustain, definition, and harmonic richness.</p><p>The processor features five tone controls—Tight, Body, Bite, Fizz, and Air—alongside Clean, Rock, and Modern processing modes. It includes stereo width and room ambience controls, wet-dry mixing, double-precision filter processing, and 2x linear-phase FIR oversampling. The plug-in is available for Windows and macOS in AU and VST3 formats.</p>
 <p>Dec 7 · <a href="https://www.kvraudio.com/news/parish-audio-releases-afterburner-m2-guitar-cab-finisher-for-windows-and-macos-au-and-vst3-70414?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70414">kvraudio.com</a> | <a href="https://parishaudio.com/products/afterburner-m2">parishaudio.com</a></p>
-<br clear="all" />
-
-<h2>Suno Plans New Labels to Differentiate Human-Involved AI Music</h2>
-<a name="story-29583"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent.affino.com%2FAcuCustom%2FSitename%2FDAM%2F651%2F2024-Affino-AI-Generated-Music-Main-700.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Music creation platform Suno plans to introduce a new labeling system to distinguish tracks created with human involvement from those generated entirely by AI from a single prompt. Under the proposed guidelines, any song produced using multiple prompts or custom modes will be recognized as containing human input, while single-prompt tracks will be labeled as having minimal human contribution.</p><p>The announcement follows recent industry shifts, including YouTube's decision to demonetize fully AI-generated tracks and rising platform bans, such as Tidal's removal of millions of AI-generated songs. Alongside the labeling system, Suno is developing "Linear Notes," a read-only feature meant to share creation details with platforms and collaborators, though streaming services have not yet confirmed whether they will accept these disclosures.</p>
-<p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
