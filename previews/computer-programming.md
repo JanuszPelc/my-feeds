@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Intel 8087 Logarithm Microcode and Algorithms Analyzed</h2>
 <a name="story-29755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.righto.com%2Fimages%2F8087-log%2F8087-datapath-zoom-diagram2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ken Shirriff examines the microcode and circuitry behind the Intel 8087 floating-point coprocessor's logarithm instructions, which are among its most complex operations. By analyzing high-resolution die photographs, he explores how the chip computes transcendental functions using a hybrid algorithm combining CORDIC techniques and rational polynomial approximations.</p><p>The article traces the historical roots of the 8087's logarithm algorithm back to Henry Briggs's 1617 mathematical tables and subsequent developments by John Meggitt and Hewlett-Packard. It also evaluates and disputes a claim that physicist Richard Feynman invented the bitwise logarithm algorithm while working on the Manhattan Project.</p>
-<p>Dec 9 · <a href="https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html">righto.com</a> | <a href="https://lobste.rs/s/g2hqby/inside_intel_8087_chip_logarithm">lobsters</a></p>
+<p>Dec 9 · <a href="https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html">righto.com</a> | <a href="https://lobste.rs/s/g2hqby/inside_intel_8087_chip_logarithm">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50819142">hacker news</a></p>
 <br clear="all" />
 
 <h2>Mihalis Tsoukalos: When to Choose C, Rust, Go or Zig for Systems Programming</h2>
