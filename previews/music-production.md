@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Audient iD2 MK3 Audio Interface Reviewed</h2>
+<a name="story-29767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudient-id2-mk3-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audient has released the iD2 MK3, a desktop USB audio interface priced at £229. Aimed at home producers, the unit features class-A analogue preamps, 32-bit conversion at up to 192 kHz, optical digital expansion, and an overhauled digital control system replacing individual per-channel hardware dials.</p><p>The interface includes onboard DSP powering a free RoomTune monitor correction system, hardware-based EQ and compression, a selectable Analogue Tone Suite, and Orbit impedance switching. Connectivity includes two mic/line inputs, a JFET instrument input, four balanced line outputs, and dual front-mounted headphone sockets.</p>
+<p>Dec 9 · <a href="https://musictech.com/reviews/studio-recording-gear/audient-id2-is-an-unbeatable-audio-interface-for-2027/">musictech.com</a></p>
+<br clear="all" />
+
 <h2>FX-Mechanics Releases Stairwell to Heaven Reverb and Plugin Updates</h2>
 <a name="story-29788"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscreen1.1795345554.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>FX-Mechanics has released Stairwell to Heaven, a free and open-source algorithmic stereo reverb plugin based on Jon Dattorro's figure-eight tank design. The plugin features five operating modes, including room, plate, hall, a flutter-onset stairwell mode, and a shimmer-tail heaven mode with pitch-shifting capabilities up to two octaves.</p><p>Alongside the new reverb, the developer updated several existing tools. FxmeNet version 0.4.0 adds automatic fallback processing and support for up to 64 audio channels. Updates to FxmeFX, Mango, and ModalDish introduce external impulse response loading, CLAP format support, and new physical-modeling instrument variants across major operating systems.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29682"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnoisegate.com.au%2Fwp-content%2Fuploads%2F2020%2F07%2FAkai-Beats-Feature2-1280x640.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Akai Professional has released MPC 3 Beats, upgrading its free beat-making DAW to support up to 16 tracks combining audio and MIDI. The software shares an installer with the full MPC 3 platform and includes virtual instruments like TubeSynth, Electric, and Bassline alongside a 1.2 GB sample library.</p><p>The updated free tier retains features such as sample editing, drum sequencing, arrange mode, zPlane Elastique time-stretching, and AIR Creative Collection effects. It also supports third-party VST, VST3, and AU plugins, and can run inside another host DAW as a plugin instrument without requiring hardware.</p>
 <p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/mpc-3-beats/">bedroomproducersblog.com</a> | <a href="https://www.akaipro.com/mpc-beats/">akaipro.com</a></p>
-<br clear="all" />
-
-<h2>Korg Announces SQ-1 mkII Step Sequencer With MIDI IN, Transpose and Custom Scales</h2>
-<a name="story-29659"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FKorg-1%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Korg has updated its compact 2×8-step analogue sequencer with MIDI IN, Transpose, Custom Scales and USB-C. The mkII can follow MIDI Clock and Start/Stop from a drum machine, groovebox or DAW while still outputting via MIDI OUT, USB MIDI and two CV/Gate channels, and doubles as a two-channel MIDI-to-CV/Gate converter, but only while stopped.</p><p>New features include key transposition with step buttons lighting up in keyboard layout, plus up to four user-defined scales switchable during playback, quantised to Minor, Major, Chromatic or Linear. Nine connections cover TRS MIDI, CV/Gate supporting V/Oct and Hz/V with configurable voltage and gate polarity, Volca-style Sync IN/OUT and bus-powered USB-C. The original layout, eight modes and eight sequencer modes carry over; it is available now.</p>
-<p>Dec 8 · <a href="https://musictech.com/news/gear/korg-sq-1-mkii/">musictech.com</a> | <a href="https://www.korg.com/products/dj/sq_1_mk2/">korg.com</a></p>
 <br clear="all" />
 
 ---
