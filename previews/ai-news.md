@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Announces First On-Premises Commercial Quantum Computer Agreement with MIT</h2>
+<a name="story-29782"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2iHiSH.img%3Fw%3D1620%26h%3D1000%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google Quantum AI has signed its first commercial on-premises quantum computing agreement with the Massachusetts Institute of Technology. Under the multi-year partnership, Google will deploy, operate, and support a state-of-the-art quantum computing system at MIT's new Quantum Systems Laboratory in Cambridge, Massachusetts, with installation beginning next year.</p><p>The dedicated facility aims to bring experimentalists, theorists, and algorithm developers together to accelerate research across quantum physics, error correction, and high-throughput algorithms. MIT researchers will utilize Google's superconducting processor and open-source tools to bridge theoretical simulations with practical executions in fields like life sciences and green energy.</p>
+<p>Dec 9 · <a href="https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/">blog.google</a></p>
+<br clear="all" />
+
 <h2>Benjamin Todd: AI Improving Rapidly on Hard-to-Verify Tasks</h2>
 <a name="story-29768"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MhYb%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F56fa3905-a65f-4c2c-99a3-28264cbcf4e9_1316x764.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Artificial intelligence is rapidly improving across hard-to-verify tasks, challenging the common argument that progress is limited to domains like mathematics and coding where correct answers are easily checked. Data across philosophy, legal reasoning, research taste, and creative writing show steady capability gains closing the gap with humans.</p><p>While some complex domains like research taste show slower advancement, general trends indicate that four more years of progress could produce superhuman performance in numerous subjective areas. These capability jumps challenge assumptions that fuzzy skills like strategic thinking and creativity will remain long-term bottlenecks for real-world deployment and development.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29475"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsaasmaster.net%2Fapi%2Fmedia%2Ffile%2Finkling-thinking-machines-open-weight-ai-model-2026-inkling-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alec Potluri argues that open-weight artificial intelligence models like Qwen3.8-27B and Inkling 2 Mini have reached a threshold of capability where they adequately handle most everyday tasks on consumer-grade hardware. These compact models support multimodal inputs and large context windows while maintaining strong performance under quantization.</p><p>Running these systems locally requires affordable twenty-four-gigabyte graphics cards and custom task schedulers to manage single-GPU execution constraints sequentially. Adopting this local infrastructure serves as a practical hedge against potential increases in cloud API costs or service limitations imposed by commercial hosted model providers.</p>
 <p>Dec 8 · <a href="https://www.potluria.com/blog/local-models-are-good-enough-now">potluria.com</a> | <a href="https://news.ycombinator.com/item?id=50783316">hacker news</a></p>
-<br clear="all" />
-
-<h2>Quiver Launches AI-Powered Newsreader App for Content Organization</h2>
-<a name="story-29677"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fduo-03-video.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developed by former Netflix software engineer Freddie Carthy, Quiver is a new native newsreader application built for Apple devices that consolidates traditional RSS feeds, YouTube and Vimeo videos, podcasts, and social media networks like Mastodon and Bluesky into a single, customizable user timeline.</p><p>The app features a small, on-device artificial intelligence model trained to categorize articles by content instead of keywords. This enables users to establish custom topic filters, mute specific topics or authors, and configure targeted notifications while keeping all processing locally on the device.</p>
-<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/">techcrunch.com</a> | <a href="https://getquiver.io/">getquiver.io</a></p>
 <br clear="all" />
 
 ---

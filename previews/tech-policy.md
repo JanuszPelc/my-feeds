@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Apple Challenges EU&#x27;s €1.84 Billion Antitrust Fine at General Court</h2>
+<a name="story-29781"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffdn.gsmarena.com%2Fimgroot%2Fnews%2F24%2F05%2Fapple-challenges-1-8b-eur-fine%2Finline%2F-1200%2Fgsmarena_001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Apple has formally appealed the European Union's €1.84 billion antitrust fine issued over App Store anti-steering rules for music streaming services. The tech giant contested the penalty at the EU's General Court, arguing that regulatory officials failed to establish credible evidence of consumer or market harm.</p><p>The penalty stems from a long-standing antitrust complaint initiated by Spotify regarding restrictions on alternative payment options. Apple characterized the unprecedented financial sanction as legally unjustified, intensifying broader regulatory battles between major global technology platforms and European competition authorities concerning digital marketplace compliance rules.</p>
+<p>Dec 9 · <a href="https://www.wsj.com/tech/apple-challenges-eus-2-billion-antitrust-fine-7fb20883?st=Yjzs9h&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
 <h2>404 Media Obtains Air Force AI Presentation Linked to Rogue Drone Claims</h2>
 <a name="story-29804"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FCleanShot-2026-12-09-at-7.27.13-AM%402x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>404 Media obtained a slide presentation and internal communications from the U.S. Air Force following a three-year Freedom of Information Act request. The documents relate to a 2023 defense conference where a former Air Force official claimed an AI drone killed its human operator in a simulation.</p><p>The official's remarks previously sparked widespread panic and media coverage before the military walked them back as a hypothetical thought experiment. Although the newly released slides contain standard artificial intelligence platitudes and omit details of the simulation, the incident highlights ongoing military secrecy surrounding AI development.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29617"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.cyberriskalliance.com%2Fwp-content%2Fuploads%2F2025%2F09%2F090425_grok.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York Times has filed a copyright infringement lawsuit against SpaceXSI, the artificial intelligence unit of SpaceX. The legal action alleges that the company unlawfully utilized millions of copyrighted news articles to develop and train the generative artificial intelligence models powering its Grok chatbot system.</p><p>This litigation marks the latest in a series of legal challenges brought by the publisher against major technology firms over unauthorized data scraping and model training. The complaint asserts that Grok frequently reproduces journalistic content verbatim and mimics the publication's distinctive writing style without proper authorization or compensation.</p>
 <p>Dec 8 · <a href="https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html?unlocked_article_code=1.WVE.18y3.J0d3qjQR3Ayj&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Chinese Smugglers Target European Nations for Nvidia AI Chips Following US Crackdown</h2>
-<p>Chinese smugglers have begun purchasing restricted Nvidia artificial intelligence chips in European nations including the UK, France, Germany, and Denmark. This pivot follows a tightening US crackdown on illegal trading routes previously utilized through south-east Asia, prompting Beijing's technology sector to find alternative ways to secure vital computing power.</p><p>The development underscores the persistent difficulties regulators face in enforcing export controls on advanced semiconductors. As enforcement measures close specific corridors, illicit networks rapidly pivot to new jurisdictions, exploiting global supply chain complexities to bypass restrictions and sustain the rapid expansion of China's artificial intelligence capabilities.</p>
-<p>Dec 8 · <a href="https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?accessToken=zwAAAaLruQAZk88o4wGGsw1DttO7B8A2Ebo5stPnQ2AOwjxOENOWC0IdaJ-PoNO8hCR4-otFxNOyd3riaJjPLwE.MEUCIQDxjaoTdMWBHXk8ZDtaHoOthQCmQCFMziN0eEN44fLPpAIgMImvCYfLZuMDYgWhoQ6PELynIA1APvCZgQ8Bsw5-E9E&segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902">ft.com</a></p>
 <br clear="all" />
 
 ---

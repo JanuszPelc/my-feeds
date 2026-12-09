@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-09T16:02:00+00:00</updated>
+  <updated>2026-12-09T17:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>New Self-Cleaning Materials Could Make Solar Panels More Efficient</title>
+    <link href="https://theconversation.com/new-self-cleaning-materials-could-make-solar-panels-more-efficient-297907" rel="alternate" />
+    <id>https://theconversation.com/new-self-cleaning-materials-could-make-solar-panels-more-efficient-297907::v241</id>
+    <published>2026-12-09T17:03:00+00:00</published>
+    <updated>2026-12-09T17:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fscx1.b-cdn.net%2Fcsz%2Fnews%2F800%2F2019%2F21-2-researchersd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/new-self-cleaning-materials-could-make-solar-panels-more-efficient-297907">theconversation.com</a></small></p><hr/><p>Dust accumulation on solar panels causes billions of dollars in economic losses annually worldwide. Researchers recently combined physical experiments with computational simulations to examine how water droplets capture and remove surface particles, demonstrating that successful particle removal depends on a direct competition between capillary and friction forces.</p><p>The findings indicate that maximizing water repellency alone does not ensure optimal cleaning performance. Instead, materials featuring low particle-surface friction, such as specific silicone polymers, deliver superior cleaning efficiency and durability, which could significantly enhance solar energy generation and simplify maintenance for hard-to-reach architectural windows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fscx1.b-cdn.net%2Fcsz%2Fnews%2F800%2F2019%2F21-2-researchersd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 22:35 UTC | #29816</small>]]></content>
+  </entry>
   <entry>
     <title>Ledi-Geraru Research Project Documents 2.6-Million-Year-Old Elephant Butchery Site in Ethiopia</title>
     <link href="https://theconversation.com/ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-archaeological-site-provides-unprecedented-snapshot-of-hominin-behavior-297489" rel="alternate" />

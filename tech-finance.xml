@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-09T09:55:00+00:00</updated>
+  <updated>2026-12-09T17:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Fig Founder Brendan Falk's Startup Hercules Raises $41 Million in Series A Funding</title>
+    <link href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/::v241</id>
+    <published>2026-12-09T17:02:00+00:00</published>
+    <updated>2026-12-09T17:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHercules-demo-hospital.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/">techcrunch.com</a></small></p><hr/><p>Hercules, an AI app builder startup founded by Fig creator Brendan Falk, has raised $41 million in a Series A funding round led by General Catalyst. The round brings the company's total funding to $46 million, following an earlier undisclosed seed investment from Andreessen Horowitz.</p><p>Unlike consumer-focused vibe-coding platforms, Hercules targets traditional industries like construction, logistics, and manufacturing to build custom enterprise software. The San Francisco-based company provides its own underlying infrastructure and aims to compete directly with legacy enterprise platforms like Salesforce, SAP, and ServiceNow by optimizing business workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHercules-demo-hospital.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 22:34 UTC | #29813</small>]]></content>
+  </entry>
   <entry>
     <title>PaleBlueDot AI's Lenders Push Neocloud Startup to Drop Xiaohongshu</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu" rel="alternate" />
@@ -307,14 +316,5 @@
     <updated>2026-12-05T01:44:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fkresy.pl%2Fwp-content%2Fuploads%2F2026%2F09%2F55506324915_b451dd7a27_k-728x485.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/">reuters.com</a></small></p><hr/><p>Trump Media &amp; Technology Group transferred $25 million to crypto lender Blockchain.com to cover a margin call as the price of bitcoin fell below $50,000. The margin call stems from a bitcoin-backed loan package obtained by the company.</p><p>The financing is part of a broader debt restructuring effort by Trump Media, which previously utilized bitcoin collateral to clear substantial debt as digital asset markets experienced a downturn.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fkresy.pl%2Fwp-content%2Fuploads%2F2026%2F09%2F55506324915_b451dd7a27_k-728x485.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 14:00 UTC | #29385</small>]]></content>
-  </entry>
-  <entry>
-    <title>F5 Agrees to Acquire Cybersecurity Company Zenity</title>
-    <link href="https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344" rel="alternate" />
-    <id>https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344::v241</id>
-    <published>2026-12-04T22:09:00+00:00</published>
-    <updated>2026-12-04T22:09:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fglobes%2Fimage%2Fupload%2Ft_800X392%2Fv1744201667%2FDigital%2F16204%2Fphotos%2FZenity_-_800x392_odjjqx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344">en.globes.co.il</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm">sec.gov</a></small></p><hr/><p>Software firm F5 has agreed to acquire Israeli cybersecurity company Zenity to expand its capabilities in securing enterprise AI agents. Under the transaction, F5 will incorporate Zenity’s platform, which provides continuous contextual security and intent controls for autonomous AI applications.</p><p>Founded in 2021 by Ben Kliger and Michael Bargury, Zenity experienced rapid growth driven by enterprise adoption of generative AI, securing backing from investors including Vertex Ventures and Intel Capital. The acquisition is slated to close during F5's second fiscal quarter of 2027.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fglobes%2Fimage%2Fupload%2Ft_800X392%2Fv1744201667%2FDigital%2F16204%2Fphotos%2FZenity_-_800x392_odjjqx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 04:00 UTC | #29356</small>]]></content>
   </entry>
 </feed>

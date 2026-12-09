@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Fig Founder Brendan Falk&#x27;s Startup Hercules Raises $41 Million in Series A Funding</h2>
+<a name="story-29813"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHercules-demo-hospital.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hercules, an AI app builder startup founded by Fig creator Brendan Falk, has raised $41 million in a Series A funding round led by General Catalyst. The round brings the company's total funding to $46 million, following an earlier undisclosed seed investment from Andreessen Horowitz.</p><p>Unlike consumer-focused vibe-coding platforms, Hercules targets traditional industries like construction, logistics, and manufacturing to build custom enterprise software. The San Francisco-based company provides its own underlying infrastructure and aims to compete directly with legacy enterprise platforms like Salesforce, SAP, and ServiceNow by optimizing business workflows.</p>
+<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>PaleBlueDot AI&#x27;s Lenders Push Neocloud Startup to Drop Xiaohongshu</h2>
 <a name="story-29753"><img src="https://wsrv.nl/?url=https%3A%2F%2Fascendants.in%2Fwp-content%2Fuploads%2F2026%2F01%2FPHOTO-2026-01-28-21-46-33-e1769617253930.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PaleBlueDot AI lenders, including Brookfield Asset Management and Tor Investment Management, are pressing the neocloud startup to replace Chinese clients at Asian data center facilities. The pressure targets popular social media platform Xiaohongshu, serving as a key offtaker at sites in South Korea and Japan.</p><p>The push stems from growing regulatory risks and recent United States restrictions aimed at limiting remote access to advanced artificial intelligence chips. By urging the removal of Chinese customers, financial backers seek to navigate tightening compliance mandates affecting cross-border technology infrastructure financing.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29628"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabcnews.com.np%2Fshare-card%2F194733.jpg%3Fv%3D1796728073%26r%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Palo Alto-based Inco AI raised $45 million in a seed round led by B Capital, E14 and Tectonic to sell optimized inference as a service, using its own AI agents to tune how models run on customer workloads. The ~six-month-old startup was founded by MIT alumni Lucas Liebenwein and Zhijian Liu, and builds on DFlash, an open-source speculative decoding framework from Liu's UC San Diego lab.</p><p>Inco says it serves roughly 4 trillion tokens daily, with revenue run rate nearly doubling monthly since August and enterprises making up 70–80% of volume; one robotics customer's video throughput reportedly rose from a few hundred hours weekly to over a thousand daily. Liebenwein argues the moat is accumulated engineering expertise, while noting inference scaling requires constant, expensive infrastructure spending and careful on-peak versus off-peak utilization management.</p>
 <p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/">techcrunch.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-8-inco-ai-emerges-from-stealth-with-45-million-seed-round-to-help-solve-the-agentic-ai-inference-bottleneck">financialcontent.com</a></p>
-<br clear="all" />
-
-<h2>Binance Migrates $15 Billion in Bitcoin Amid Growing Quantum Computing Concerns</h2>
-<a name="story-29607"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpublic.bnbstatic.com%2Fimage%2Fcms%2Fcontent%2Fbody%2F202306%2Fb447c1faecf261136380e8b19e0e7e4f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Binance migrated approximately $15 billion in bitcoin to fresh SegWit addresses to reduce quantum exposure, alongside significant transfers from early miners and long-dormant accounts. These movements coincided with a broader market sell-off and rising investor anxiety over future quantum computing threats to cryptographic security.</p><p>The exchange also pledged at least $10 million toward post-quantum research, while prominent Bitcoin developers prioritized creating quantum-resistant transaction proposals by January 2027. Meanwhile, analysts and industry figures debated the urgency of the risk, noting that millions of self-custodied coins remain vulnerable to coordination problems.</p>
-<p>Dec 8 · <a href="https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html">cnbc.com</a></p>
 <br clear="all" />
 
 ---
