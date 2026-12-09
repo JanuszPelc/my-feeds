@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>NSA Denies Asking AI Labs to Pause Cryptography Research</h2>
+<a name="story-29675"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2FNSA-AI-Deployment--1024x571.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The US National Security Agency stated it is collaborating with artificial intelligence laboratories to defend against foreign actors actively targeting the sector. The agency explicitly denied reports that it requested OpenAI and Anthropic to pause their cryptography and code-breaking research amidst growing regulatory and security scrutiny.</p><p>The developments follow reports that major AI developers temporarily halted specific research into encryption vulnerabilities. Cybersecurity authorities have raised alarms over the potential dual-use risks of advanced machine learning models in cryptography, prompting discussions regarding government clearances and oversight for sensitive code-breaking capabilities.</p>
+<p>Dec 8 · <a href="https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df">ft.com</a></p>
+<br clear="all" />
+
 <h2>HashiCorp Issues Security Update Regarding CI Systems and Release Integrity</h2>
 <a name="story-29728"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.sied.ar%2Fwp-content%2Fuploads%2F2026%2F03%2Fhashicorp-consul-cve-2026-2808-768x384.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>HashiCorp issued a security update regarding an ongoing investigation into unauthorized activity affecting its continuous integration systems, which was first identified on December 5, 2026. Forensic assessments indicate no evidence that published community or enterprise product releases have been compromised or that signing keys were exfiltrated.</p><p>The company continues to evaluate other software components and credentials, prioritizing Terraform providers and Vault credential engines. While validations proceed, users are advised to review activity logs, pin dependencies using lock files, rely on official distribution channels, and temporarily avoid automated software upgrades.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29454"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage5.slideserve.com%2F9334315%2Fthroughput-point-to-point-topology-server-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cornell University researchers have introduced Trickles, a TCP-like transport protocol and socket replacement interface designed to keep all per-connection state on a single endpoint. By pushing encapsulated state—or network continuations—to the client, the approach allows servers to operate without maintaining per-connection state, thereby improving resource efficiency and scalability.</p><p>Implemented and tested in Linux, Trickles delivers performance comparable to standard TCP/IP while enhancing resilience against denial-of-service attacks and enabling features like transparent failover and geographic replication using anycast primitives. The protocol uses cryptographic message authentication codes and packet nonces to secure continuations against tampering and replay attacks while maintaining backward compatibility with sockets-based client applications.</p>
 <p>Dec 6 · <a href="https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html">usenix.org</a> | <a href="https://lobste.rs/s/17y91s/trickles_stateless_network_stack_for">lobsters</a></p>
-<br clear="all" />
-
-<h2>Minisign 2 Released with Post-Quantum SLH-DSA Support</h2>
-<a name="story-29437"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdi-mgt.com.au%2Fimages%2Fslhdsa-signature.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Frank Denis has released Minisign 2, introducing post-quantum signature support via the SLH-DSA scheme. The update is prompted by growing concerns over potential quantum computing threats to elliptic-curve cryptography like Ed25519, alongside recent industry demand for accelerated post-quantum deployments.</p><p>While alternative schemes like FAEST offered smaller keys and signatures, they lack final NIST standardization, making SLH-DSA a more stable choice for long-term compatibility. Minisign 2 maintains an incremental design matching previous versions, with initial support already available in implementations including Minizign and go-minisign.</p>
-<p>Dec 5 · <a href="https://00f.net/2026/12/04/minisign2/">00f.net</a> | <a href="https://lobste.rs/s/iczq80/minisign_2_is_here">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50781605">hacker news</a></p>
 <br clear="all" />
 
 ---

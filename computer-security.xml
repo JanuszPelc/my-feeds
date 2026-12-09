@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>NSA Denies Asking AI Labs to Pause Cryptography Research</title>
+    <link href="https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df" rel="alternate" />
+    <id>https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df::v241</id>
+    <published>2026-12-08T22:44:00+00:00</published>
+    <updated>2026-12-08T22:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2FNSA-AI-Deployment--1024x571.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df">ft.com</a></small></p><hr/><p>The US National Security Agency stated it is collaborating with artificial intelligence laboratories to defend against foreign actors actively targeting the sector. The agency explicitly denied reports that it requested OpenAI and Anthropic to pause their cryptography and code-breaking research amidst growing regulatory and security scrutiny.</p><p>The developments follow reports that major AI developers temporarily halted specific research into encryption vulnerabilities. Cybersecurity authorities have raised alarms over the potential dual-use risks of advanced machine learning models in cryptography, prompting discussions regarding government clearances and oversight for sensitive code-breaking capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2FNSA-AI-Deployment--1024x571.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 04:00 UTC | #29675</small>]]></content>
+  </entry>
+  <entry>
     <title>HashiCorp Issues Security Update Regarding CI Systems and Release Integrity</title>
     <link href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844" rel="alternate" />
     <id>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844::v241</id>
