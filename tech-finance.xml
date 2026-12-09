@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-09T09:50:00+00:00</updated>
+  <updated>2026-12-09T09:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>PaleBlueDot AI's Lenders Push Neocloud Startup to Drop Xiaohongshu</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu::v241</id>
+    <published>2026-12-09T09:55:00+00:00</published>
+    <updated>2026-12-09T09:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fascendants.in%2Fwp-content%2Fuploads%2F2026%2F01%2FPHOTO-2026-01-28-21-46-33-e1769617253930.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu">bloomberg.com</a></small></p><hr/><p>PaleBlueDot AI lenders, including Brookfield Asset Management and Tor Investment Management, are pressing the neocloud startup to replace Chinese clients at Asian data center facilities. The pressure targets popular social media platform Xiaohongshu, serving as a key offtaker at sites in South Korea and Japan.</p><p>The push stems from growing regulatory risks and recent United States restrictions aimed at limiting remote access to advanced artificial intelligence chips. By urging the removal of Chinese customers, financial backers seek to navigate tightening compliance mandates affecting cross-border technology infrastructure financing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fascendants.in%2Fwp-content%2Fuploads%2F2026%2F01%2FPHOTO-2026-01-28-21-46-33-e1769617253930.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 17:51 UTC | #29753</small>]]></content>
+  </entry>
   <entry>
     <title>Navi Raises Additional $100 Million in Series B Led by Elevation Capital and Prosus</title>
     <link href="https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014" rel="alternate" />

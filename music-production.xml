@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-09T09:48:00+00:00</updated>
+  <updated>2026-12-09T12:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Sinevibes Releases Drift v3 Free Modulation Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/::v241</id>
+    <published>2026-12-09T12:41:00+00:00</published>
+    <updated>2026-12-09T12:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2F5c1ad4e3d688e713e026929fcb5a4267-1200-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/">bedroomproducersblog.com</a> | <a href="https://www.sinevibes.com/drift/">sinevibes.com</a></small></p><hr/><p>Sinevibes has released Drift v3, a free chaos modulation effect plugin designed for macOS, Windows, and Linux. The software utilizes a Lorenz system to simulate wind turbulence, dynamically modulating audio parameters such as pitch, filter cutoff, flanger delay, signal level, and panning to introduce unpredictable motion into sound designs.</p><p>Building upon previous iterations, the updated version unifies multiple modulation routing capabilities into a single cohesive system. Available in AU, VST3, and AAX formats, the processor offers musicians and producers an accessible way to inject organic movement and evolving textures into their music production projects without added cost.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2F5c1ad4e3d688e713e026929fcb5a4267-1200-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 18:40 UTC | #29785</small>]]></content>
+  </entry>
+  <entry>
+    <title>Composer Toys Releases Kin Hybrid Piano Plugin</title>
+    <link href="https://www.kvraudio.com/news/composer-toys-releases-kin-hybrid-piano-for-a-hybrid-cinematic-sound-without-synth-programming-au-and-vst3-70458?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70458" rel="alternate" />
+    <id>https://www.kvraudio.com/news/composer-toys-releases-kin-hybrid-piano-for-a-hybrid-cinematic-sound-without-synth-programming-au-and-vst3-70458?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70458::v241</id>
+    <published>2026-12-09T12:27:00+00:00</published>
+    <updated>2026-12-09T12:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F1-kin-hybrid-piano---both-plugins.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/composer-toys-releases-kin-hybrid-piano-for-a-hybrid-cinematic-sound-without-synth-programming-au-and-vst3-70458?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70458">kvraudio.com</a> | <a href="https://composertoys.com/products/kin-hybrid-piano">composertoys.com</a></small></p><hr/><p>Composer Toys has released Kin Hybrid Piano, a virtual instrument designed for film, television, and game composers seeking a cinematic hybrid sound. The plugin combines a sampled 1964 Hamburg concert grand piano with a companion synthesizer built entirely from the piano's own recorded partials and harmonics.</p><p>The two instruments load on separate tracks and blend naturally without frequency clashes. Recorded using fifteen microphones with a variable felt piano control, the plugin runs on Windows and macOS in VST3 and AU formats. It is the first release in the developer's upcoming Kin series of hybrid scoring tools.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F1-kin-hybrid-piano---both-plugins.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 18:36 UTC | #29777</small>]]></content>
+  </entry>
   <entry>
     <title>Audient iD2 MK3 Audio Interface Reviewed</title>
     <link href="https://musictech.com/reviews/studio-recording-gear/audient-id2-is-an-unbeatable-audio-interface-for-2027/" rel="alternate" />

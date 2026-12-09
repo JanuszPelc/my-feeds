@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Sinevibes Releases Drift v3 Free Modulation Plugin</h2>
+<a name="story-29785"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2F5c1ad4e3d688e713e026929fcb5a4267-1200-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sinevibes has released Drift v3, a free chaos modulation effect plugin designed for macOS, Windows, and Linux. The software utilizes a Lorenz system to simulate wind turbulence, dynamically modulating audio parameters such as pitch, filter cutoff, flanger delay, signal level, and panning to introduce unpredictable motion into sound designs.</p><p>Building upon previous iterations, the updated version unifies multiple modulation routing capabilities into a single cohesive system. Available in AU, VST3, and AAX formats, the processor offers musicians and producers an accessible way to inject organic movement and evolving textures into their music production projects without added cost.</p>
+<p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/">bedroomproducersblog.com</a> | <a href="https://www.sinevibes.com/drift/">sinevibes.com</a></p>
+<br clear="all" />
+
+<h2>Composer Toys Releases Kin Hybrid Piano Plugin</h2>
+<a name="story-29777"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F1-kin-hybrid-piano---both-plugins.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Composer Toys has released Kin Hybrid Piano, a virtual instrument designed for film, television, and game composers seeking a cinematic hybrid sound. The plugin combines a sampled 1964 Hamburg concert grand piano with a companion synthesizer built entirely from the piano's own recorded partials and harmonics.</p><p>The two instruments load on separate tracks and blend naturally without frequency clashes. Recorded using fifteen microphones with a variable felt piano control, the plugin runs on Windows and macOS in VST3 and AU formats. It is the first release in the developer's upcoming Kin series of hybrid scoring tools.</p>
+<p>Dec 9 · <a href="https://www.kvraudio.com/news/composer-toys-releases-kin-hybrid-piano-for-a-hybrid-cinematic-sound-without-synth-programming-au-and-vst3-70458?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70458">kvraudio.com</a> | <a href="https://composertoys.com/products/kin-hybrid-piano">composertoys.com</a></p>
+<br clear="all" />
+
 <h2>Audient iD2 MK3 Audio Interface Reviewed</h2>
 <a name="story-29767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudient-id2-mk3-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audient has released the iD2 MK3, a desktop USB audio interface priced at £229. Aimed at home producers, the unit features class-A analogue preamps, 32-bit conversion at up to 192 kHz, optical digital expansion, and an overhauled digital control system replacing individual per-channel hardware dials.</p><p>The interface includes onboard DSP powering a free RoomTune monitor correction system, hardware-based EQ and compression, a selectable Analogue Tone Suite, and Orbit impedance switching. Connectivity includes two mic/line inputs, a JFET instrument input, four balanced line outputs, and dual front-mounted headphone sockets.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29684"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcomposite_macigno_1-0-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Eftilo has released Macigno - Dyna Tool, a versatile dynamics processor combining compression, expansion, gating, upward compression, and limiting in a single package. Built around a dual-topology design, the plugin integrates feedforward and zero-delay feedback compression alongside nonlinear sidechain processing and adaptive peak limiting for surgical or character-driven control.</p><p>Designed for vocals, instruments, buses, and mastering, the processor handles both subtle dynamics management and creative sound design like saturation and upward detail enhancement. It is priced at €80, with an introductory offer of €60 available through January 5, 2027, and ships with a collection of factory presets.</p>
 <p>Dec 8 · <a href="https://www.kvraudio.com/news/eftilo-releases-macigno---dyna-tool---dynamics-processor-69916?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=69916">kvraudio.com</a> | <a href="https://eftilo.com/plugins/macigno">eftilo.com</a></p>
-<br clear="all" />
-
-<h2>BEAT Advent Calendar 2026 Offers Over €7,000 in Music Gear Prizes</h2>
-<a name="story-29681"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fchristmas-is-getting-closer-and-so-is-the-final-of-the-beat-v0-sma6qwx9d27c1.png%3Fauto%3Dwebp%26s%3Da7eb075c908e8f62bdebfe519a31d81e88aa989f&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>BEAT Magazine has launched its annual advent calendar campaign for 2026, offering twenty-four daily giveaways and exclusive promotions tailored for music producers. The holiday event features music gear and software prizes valued at over €7,000, giving participants daily opportunities to win professional audio tools.</p><p>Entries for the daily prize draws remain open until December 31, 2026, with winners scheduled to be drawn during the second week of January 2027. Music producers can open virtual doors daily on the hosting platform to access limited-time discounts alongside the main competition entries.</p>
-<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/beat-advent-calendar-2026/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>Akai Professional Releases MPC 3 Beats Free DAW Update</h2>
-<a name="story-29682"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnoisegate.com.au%2Fwp-content%2Fuploads%2F2020%2F07%2FAkai-Beats-Feature2-1280x640.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Akai Professional has released MPC 3 Beats, upgrading its free beat-making DAW to support up to 16 tracks combining audio and MIDI. The software shares an installer with the full MPC 3 platform and includes virtual instruments like TubeSynth, Electric, and Bassline alongside a 1.2 GB sample library.</p><p>The updated free tier retains features such as sample editing, drum sequencing, arrange mode, zPlane Elastique time-stretching, and AIR Creative Collection effects. It also supports third-party VST, VST3, and AU plugins, and can run inside another host DAW as a plugin instrument without requiring hardware.</p>
-<p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/mpc-3-beats/">bedroomproducersblog.com</a> | <a href="https://www.akaipro.com/mpc-beats/">akaipro.com</a></p>
 <br clear="all" />
 
 ---

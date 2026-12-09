@@ -3,9 +3,36 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-09T02:26:00+00:00</updated>
+  <updated>2026-12-09T12:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Reflection Robotics Reveals RM-1 Foundation Model for Existing Factory Robot Arms</title>
+    <link href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/::v241</id>
+    <published>2026-12-09T12:03:00+00:00</published>
+    <updated>2026-12-09T12:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmezha.fsn1.your-objectstorage.com%2Fua%2Fuploads%2F2026%2F12%2F09%2Fmezha-photo-6c54c0dc69cbf43e5ec0afdd.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/">techcrunch.com</a></small></p><hr/><p>Reflection Robotics has unveiled RM-1, a transformer-based foundation model designed to work with millions of existing factory robot arms and learn precise industrial tasks — such as sorting, screwing in fasteners, and placing circuit boards — after a single brief demonstration. The startup stayed in stealth until now, disclosing a $12 million seed round in July co-led by Cota Capital and Fusion Fund.</p><p>The company was co-founded in 2025 by Nvidia manipulation researchers Arsalan Mousavian and Clemens Eppner plus Meta computer vision researcher Christopher Xie. Mousavian calls RM-1 a distinct model category, trained on tens of thousands of hours of video rather than simulation, with sub-millimeter precision enabled by a custom camera system. Reflection is working with several large manufacturers on production lines rather than pursuing vertical integration.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.fsn1.your-objectstorage.com%2Fua%2Fuploads%2F2026%2F12%2F09%2Fmezha-photo-6c54c0dc69cbf43e5ec0afdd.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 18:22 UTC | #29776</small>]]></content>
+  </entry>
+  <entry>
+    <title>Spotify to Cut 5% of Workforce, About 400 Employees, in Reorganization</title>
+    <link href="https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/" rel="alternate" />
+    <id>https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/::v241</id>
+    <published>2026-12-09T09:58:00+00:00</published>
+    <updated>2026-12-09T09:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.huffingtonpost.com%2Fasset%2F656deaf4220000b91518f242.jpeg%3Fcache%3DV5ZRjjAqfP%26ops%3D1200_630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/">reuters.com</a> | <a href="https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/">newsroom.spotify.com</a> | <a href="https://news.ycombinator.com/item?id=50820721">hacker news</a></small></p><hr/><p>Spotify (SPOT.N) announced Wednesday it is cutting about 5% of its workforce, or roughly 400 employees, as part of a broader restructuring that also involves closing its Netherlands office. The company said an additional 250 roles may be affected in 2027, subject to works council consultation.</p><p>In its newsroom post, Spotify framed the reorganization as a response to what it described as the biggest shift the industry has faced since piracy and the move to mobile, saying it is restructuring to pursue its opportunities with more focus. The cuts extend prior rounds, including roughly 6% in January 2023, about 200 podcast roles in June 2023, and around 17% in December 2023.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.huffingtonpost.com%2Fasset%2F656deaf4220000b91518f242.jpeg%3Fcache%3DV5ZRjjAqfP%26ops%3D1200_630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 18:10 UTC | #29759</small>]]></content>
+  </entry>
+  <entry>
+    <title>Memory Chip Prices Slip as AI Demand Questions Mount</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand::v241</id>
+    <published>2026-12-09T09:56:00+00:00</published>
+    <updated>2026-12-09T09:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthememoryguy.com%2Fwp-content%2Fuploads%2F2023%2F06%2F2023-06-15-DRAM-NAND-Spot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand">bloomberg.com</a></small></p><hr/><p>The contract price of a commodity NAND chip used in smartphones fell in November 2026 for the first time in nearly two years, while server component prices have plateaued, undermining the assumption that artificial intelligence has permanently ended the memory industry's decades-old boom-bust cycle. That assumption had underpinned trillions of dollars in Asian market gains and hardware investment.</p><p>TrendForce/DRAMeXchange data show the November average for mainstream 128Gb MLC NAND dropping about 8% month over month, with spot prices earlier in the month sliding roughly 20% in two weeks on weak consumer demand and competition from China's YMTC. DRAM contract prices were still rising, leaving the supercycle debate split between DRAM strength and NAND softness.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthememoryguy.com%2Fwp-content%2Fuploads%2F2023%2F06%2F2023-06-15-DRAM-NAND-Spot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 17:57 UTC | #29757</small>]]></content>
+  </entry>
   <entry>
     <title>Former OpenAI COO Brad Lightcap in Talks for $1.3 Billion Valuation for Exponential Technologies</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup" rel="alternate" />
@@ -496,14 +523,5 @@
     <updated>2026-12-04T19:01:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStepFun-Event-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/">reuters.com</a></small></p><hr/><p>Chinese artificial intelligence startups StepFun and Infinigence have halted their plans for Hong Kong initial public offerings following the anti-graft investigation into Shanghai Communist Party chief Chen Jining. The suspension coincides with a broader regulatory review of technology investments linked to Chen's tenure in the financial hub.</p><p>Neither company has been accused of wrongdoing, and representatives for both firms declined to comment on the matter. The sudden freezes illustrate how shifting political conditions and heightened oversight can abruptly disrupt major financial maneuvers across China's technology sector.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStepFun-Event-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 02:01 UTC | #29343</small>]]></content>
-  </entry>
-  <entry>
-    <title>SK Hynix Subsidiary Solidigm Drops Upstate New York NAND Factory Plan</title>
-    <link href="https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/" rel="alternate" />
-    <id>https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/::v241</id>
-    <published>2026-12-04T18:15:00+00:00</published>
-    <updated>2026-12-04T18:15:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmarcynanocenter.com%2Fwp-content%2Fuploads%2F2021%2F06%2Fcree-background-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/">reuters.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1ycprit/tech_sk_hynix_drops_45_billion_nand_factory_plan/">r/hardware</a></small></p><hr/><p>Solidigm, a US subsidiary of South Korean chipmaker SK Hynix, has abandoned its plan to construct a NAND flash memory manufacturing plant in upstate New York. New York Governor Kathy Hochul’s office confirmed the withdrawal of the project, which sources estimated could have been valued at up to $45 billion.</p><p>The decision to scrap the facility follows stalled US export licenses and shifting corporate strategies tied to SK Hynix's operations. The proposed semiconductor plant was previously a major economic development focus for the region near Utica.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarcynanocenter.com%2Fwp-content%2Fuploads%2F2021%2F06%2Fcree-background-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>4 Dec 2026, 23:52 UTC | #29332</small>]]></content>
   </entry>
 </feed>

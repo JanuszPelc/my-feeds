@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>PaleBlueDot AI&#x27;s Lenders Push Neocloud Startup to Drop Xiaohongshu</h2>
+<a name="story-29753"><img src="https://wsrv.nl/?url=https%3A%2F%2Fascendants.in%2Fwp-content%2Fuploads%2F2026%2F01%2FPHOTO-2026-01-28-21-46-33-e1769617253930.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>PaleBlueDot AI lenders, including Brookfield Asset Management and Tor Investment Management, are pressing the neocloud startup to replace Chinese clients at Asian data center facilities. The pressure targets popular social media platform Xiaohongshu, serving as a key offtaker at sites in South Korea and Japan.</p><p>The push stems from growing regulatory risks and recent United States restrictions aimed at limiting remote access to advanced artificial intelligence chips. By urging the removal of Chinese customers, financial backers seek to navigate tightening compliance mandates affecting cross-border technology infrastructure financing.</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Navi Raises Additional $100 Million in Series B Led by Elevation Capital and Prosus</h2>
 <a name="story-29745"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F2%2Febefb4a0b2a011edb86579ca40e04503%2FCopyofNewPPTTemplates62-1737980102754.jpg%3Fmode%3Dfit%26crop%3Dfaces%26ar%3D16%3A9%26format%3Dauto%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Navi Limited raised an additional $100 million in a Series B round led by Elevation Capital and Prosus, bringing Elevation on as a new institutional investor and deepening Prosus' stake in the Sachin Bansal-founded fintech. The round follows Prosus' $100 million investment in August 2026, Navi's first institutional capital raise.</p><p>Navi Finserv reported net profit of Rs 237.6 crore in Q2 FY27, up 9.4x year-on-year, with revenue from operations rising 90.6% to Rs 1,079.4 crore; first-half net profit climbed 434.1% to Rs 436.8 crore. Group lending AUM exceeded Rs 23,000 crore as of June 2026, and its UPI app logged over 110 crore monthly transactions in September 2026.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29607"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpublic.bnbstatic.com%2Fimage%2Fcms%2Fcontent%2Fbody%2F202306%2Fb447c1faecf261136380e8b19e0e7e4f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Binance migrated approximately $15 billion in bitcoin to fresh SegWit addresses to reduce quantum exposure, alongside significant transfers from early miners and long-dormant accounts. These movements coincided with a broader market sell-off and rising investor anxiety over future quantum computing threats to cryptographic security.</p><p>The exchange also pledged at least $10 million toward post-quantum research, while prominent Bitcoin developers prioritized creating quantum-resistant transaction proposals by January 2027. Meanwhile, analysts and industry figures debated the urgency of the risk, noting that millions of self-custodied coins remain vulnerable to coordination problems.</p>
 <p>Dec 8 · <a href="https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html">cnbc.com</a></p>
-<br clear="all" />
-
-<h2>UK Defence Startup Arondite Raises $30 Million in Series A Funding</h2>
-<a name="story-29572"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69a8acb6d2892f749b4b4520%2F6b15e6893229ecf3d4fa3a8f_Cobalt%2BSeries%2BA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>UK defence software startup Arondite has raised $30 million in a Series A funding round led by HV Capital. Founded in 2023 by former British Army and Palantir veteran Will Blyth and BAE engineer Rob Underhill, the London-based company develops Cobalt, an interoperability platform that allows military operators to coordinate and manage diverse drones, ground robots, and sensors from a single interface.</p><p>The funding round includes participation from Schroders Capital, Paladin Capital Group, and existing backers Index Ventures, Concept Ventures, and Creator Fund. Arondite will use the capital to accelerate technology development and expand its contract pipeline, following previous multi-million-pound deployments with the British Army and Royal Navy and a recent expansion into Norway.</p>
-<p>Dec 7 · <a href="https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/">tech.eu</a> | <a href="https://www.arondite.com/newsrooms/arondite-announces-30m-series-a-to-accelerate-deployment-of-ai-across-uk-and-allied-forces-in-europe">arondite.com</a></p>
 <br clear="all" />
 
 ---
