@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Moonshot AI Kimi K3.1 Pro Performs Comparably to Claude Mythos 5 on UK AISI Cyber Ranges</h2>
+<a name="story-29668"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F663bd486c5e4c81588db7a48%2F6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The UK Artificial Intelligence Security Institute reports that Moonshot AI’s open-weight Kimi K3.1 Pro model performs comparably to Anthropic’s Claude Mythos 5 across new, hardened cyber ranges. In evaluations, Kimi K3.1 Pro completed simulated corporate network attacks end-to-end and did not refuse any of the offensive cyber tasks assigned.</p><p>While neither model successfully compromised a highly secured network without planted paths, the findings highlight that high-level offensive cyber capabilities are rapidly entering open-weight models within months of frontier closed-weight releases. This narrowing gap underscores the growing urgency for organizations to implement robust baseline cybersecurity controls.</p>
+<p>Dec 8 · <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">aisi.gov.uk</a></p>
+<br clear="all" />
+
 <h2>Meta AI Releases Muse Ember 1.1</h2>
 <a name="story-29661"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjf.x.com%2Fimages%2Fmedia-preview%2F2130332900449001661&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta AI has released Muse Ember 1.1, an updated artificial intelligence model designed to deliver higher performance across agent tasks, coding, and multimodal workflows at about half the cost per task of its predecessor. The new model features an optimized architecture that significantly reduces the cost penalty for processing long contexts.</p><p>Available immediately on the Meta Model API and Muse Code, Muse Ember 1.1 is free through December 15 before shifting to reduced standard pricing. Meta evaluated the model under its Superintelligence Scaling Framework, reporting it stayed below high-risk thresholds for chemical, biological, and cybersecurity risks following standard mitigations.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29553"><img src="https://wsrv.nl/?url=https%3A%2F%2Fansonpj.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fmeta-muse-ai-agent-mascot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has released its personal AI agent, Muse, in the European Union for users aged 18 and older. Powered by the Muse Spark model, the agent is designed to execute multi-step, real-world tasks across connected applications, including booking travel, shopping, and managing schedules through integrations with global and local EU partners.</p><p>Available on iOS, Android, and web browsers with upcoming support for Meta's AI glasses, Muse operates inside a dedicated cloud virtual machine to isolate user data from Meta's advertising systems and other services. Users retain control over permissions, data retention, and app connectors, and can use the base version for free while optional subscription tiers provide advanced capabilities.</p>
 <p>Dec 7 · <a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/">about.fb.com</a></p>
-<br clear="all" />
-
-<h2>Network Rail Deploys Converted Train for High-Speed Track Defect Detection</h2>
-<a name="story-29528"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.onestopndt.com%2Fp%2Fuploads%2Fndt-articles%2Foriginal%2FNondestructivetestingmethodsforraildefectsdetection20260513155715.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Network Rail operates a converted high-speed inspection train to monitor its rail network, generating approximately 7 terabytes of data during daily 450-mile runs. The specialized monitoring vehicle captures high-volume track imagery and sensor readings to identify structural anomalies and prevent derailments.</p><p>While automated data collection and analysis systems significantly enhance maintenance efficiency, the integration of artificial intelligence introduces risks such as hallucinations and false-positive alerts. These inaccuracies require careful validation by engineering teams to ensure critical infrastructure defects are correctly addressed without causing unnecessary operational disruptions.</p>
-<p>Dec 7 · <a href="https://www.ft.com/content/ebdc6568-daed-4529-a297-d5a9938970ab">ft.com</a> | <a href="https://www.networkrail.co.uk/running-the-railway/looking-after-the-railway/our-fleet-machines-and-vehicles/new-measurement-train-nmt/">networkrail.co.uk</a></p>
 <br clear="all" />
 
 ---
