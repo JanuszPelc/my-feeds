@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Unsloth Releases Qwen4 Part 2 Update with Performance and Training Enhancements</h2>
+<a name="story-29736"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-08653fde661c373b77994c8c559714d8_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Unsloth has released the Qwen4 Part 2 update, featuring optimizations for the Qwen4 35B-A3B local model, which includes a 1M-token context window and vision capabilities. The update introduces faster decoding across NVIDIA, AMD, and Mac hardware, alongside new GGUF LoRA and INT8 training options.</p><p>Additional improvements include new inference engines like ExLlamaV3 and Strata, enhanced tool chat prompt caching, and faster image and video processing capabilities. The release also brings desktop integration updates for Windows and macOS, expanding deployment and fine-tuning options for local users.</p>
+<p>Dec 8 · <a href="https://unsloth.ai/docs/new/changelog#qwen4-part-2">unsloth.ai</a></p>
+<br clear="all" />
+
 <h2>Anthropic Prohibits Using Claude to Research Encryption Vulnerabilities</h2>
 <a name="story-29696"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tutorialspoint.com%2Fcryptography%2Fimages%2Fcryptanalysis_techniques.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has updated its usage policies to block users from deploying Claude models to research vulnerabilities in widely implemented encryption standards. The restrictions apply to all users, including elite participants in the company's Cyber Verification Program, across models such as Opus 5.5, Fable 5.2, and Mythos 5.2.</p><p>The policy change follows recent disclosures from AI firms and federal agencies regarding potential cryptographic vulnerabilities identified during testing. While the restrictions may inadvertently hinder legitimate mathematical research overlapping with cryptography, the company intends to refine the safeguards to minimize over-blocking.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.zyrosite.com%2Fcdn-cgi%2Fimage%2Fformat%3Dauto%2Cw%3D1440%2Ch%3D756%2Cfit%3Dcrop%2Cf%3Djpeg%2FdJo6gMgBa5czPqPr%2Fe2358937-e7c8-46de-bffb-6ab6de164f87-Yg24vEjoX7hnXnNo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The global mining industry is increasingly deploying artificial intelligence to accelerate the discovery of critical minerals such as lithium, copper, and rare earth elements. By analyzing complex geological data, the technology allows companies to locate promising deposits more efficiently than traditional exploration methods.</p><p>In addition to new discoveries, artificial intelligence is being utilized to improve metal recovery rates at existing mining operations. These applications aim to optimize extraction processes and help supply chains keep pace with rising demand for materials vital to the energy transition.</p>
 <p>Dec 7 · <a href="https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a">ft.com</a></p>
-<br clear="all" />
-
-<h2>Cohere Releases Transcribe 2 and Nano Speech Recognition Models</h2>
-<a name="story-29550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fttslab.dev%2Fmodels%2Fcohere-transcribe%2Fopengraph-image-ahtocf%3Fd34fce8c586c1392&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Canadian AI company Cohere has released Transcribe 2, an updated version of its open-weight speech recognition model, alongside a smaller 450-million-parameter Nano variant designed to run on consumer devices. The updated 2-billion-parameter model features improved word error rates, word-level timestamps, and automatic language detection, while supporting both verbatim and clean transcriptions.</p><p>Cohere reports that Transcribe 2 ranks highly on HuggingFace’s OpenASR leaderboard and outperforms several proprietary alternatives. The model is also optimized to handle background noise, far-field speech, and echo, providing developers with open-source infrastructure for building dictation apps, voice notes, and meeting assistants.</p>
-<p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">techcrunch.com</a> | <a href="https://cohere.com/blog/transcribe-2">cohere.com</a> | <a href="https://news.ycombinator.com/item?id=50799662">hacker news</a></p>
 <br clear="all" />
 
 ---

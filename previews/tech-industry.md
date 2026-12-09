@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Blackstone and Coatue Pass on Lambda Pre-IPO Investment</h2>
+<a name="story-29653"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.datacenterdynamics.com%2Fmedia%2Fimages%2FSuperintelligence_Lambda.original.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Blackstone and Coatue have decided against investing in Lambda's pre-IPO funding round. Previously, reports indicated the two firms would lead the round at a $14.5 billion pre-money valuation.</p><p>The development highlights broader fundraising challenges for neocloud providers supplying computing capacity to major artificial intelligence companies and startups amid tightening market conditions.</p>
+<p>Dec 8 · <a href="https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Favored to Build UK&#x27;s Largest Data Center in Teesside</h2>
 <a name="story-29644"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs47657.pcdn.co%2Fwp-content%2Fuploads%2F2023%2F07%2FWilton-data-centre.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon has emerged as the leading contender to construct the United Kingdom's largest data center on the former Redcar steelworks site in Teesside. Following Anthropic's departure from exclusive negotiations, Amazon is competing against Google and OpenAI for the major infrastructure project.</p><p>The proposed facility aims to deliver 1.4 gigawatts of capacity by 2029 on the 220-acre location. This development follows recent regional approvals for AI growth initiatives and strategic grid planning adjustments designed to supply the massive energy requirements of the planned campus.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29580"><img src="https://wsrv.nl/?url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F12%2FAustralia-Ban-For-Under-16s.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A new study published in JAMA Pediatrics indicates that Australia’s social media restrictions for individuals under 16 have had a limited effect on teen usage during the first eight months of implementation. Researchers found that average daily time spent on social media remained largely unchanged, with 91% of surveyed 14- and 15-year-olds reporting no change in their overall habits.</p><p>While overall time online remained stable, the study noted shifts in platform preferences, such as decreased use of Instagram and Snapchat alongside increased use of Reddit. The findings also highlighted inconsistent enforcement by platforms, with fewer than half of teenagers asked to verify their age or having accounts restricted, underscoring the need for stronger regulatory oversight and safer digital design.</p>
 <p>Dec 7 · <a href="https://theconversation.com/one-year-into-australias-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-296931">theconversation.com</a> | <a href="https://jamanetwork.com/journals/jamapediatrics/fullarticle/2857327">jamanetwork.com</a></p>
-<br clear="all" />
-
-<h2>Alphabet&#x27;s Wing and DoorDash Expand Drone Delivery Partnership to Additional U.S. Cities for 2027</h2>
-<a name="story-29543"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FD0M4U0OsLjcFN7grdKXlGuUiNa4.jpg%3Fwidth%3D5317%26height%3D3545&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Alphabet's drone delivery unit Wing is expanding its partnership with DoorDash to launch operations in seven new U.S. metropolitan areas, including Houston, Detroit, Kansas City, and Philadelphia, in 2027. The expansion follows significant growth in weekly drone deliveries between the companies over recent months as they compete in the rapid delivery market for food and grocery items.</p><p>The planned rollout highlights the accelerating commercialization of drone delivery services across major urban and suburban markets. While specific launch dates and participating merchants for the newly designated 2027 metros have not yet been finalized, the initiative builds on prior collaborative deployments in regions such as Atlanta and Charlotte.</p>
-<p>Dec 7 · <a href="https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=wgTeNe&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://about.doordash.com/en-us/news/doordash-and-wing-expand-in-2027">about.doordash.com</a></p>
 <br clear="all" />
 
 ---

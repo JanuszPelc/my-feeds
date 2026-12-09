@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-08T19:22:00+00:00</updated>
+  <updated>2026-12-08T20:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Blackstone and Coatue Pass on Lambda Pre-IPO Investment</title>
+    <link href="https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes" rel="alternate" />
+    <id>https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes::v241</id>
+    <published>2026-12-08T20:35:00+00:00</published>
+    <updated>2026-12-08T20:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.datacenterdynamics.com%2Fmedia%2Fimages%2FSuperintelligence_Lambda.original.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes">theinformation.com</a></small></p><hr/><p>Blackstone and Coatue have decided against investing in Lambda's pre-IPO funding round. Previously, reports indicated the two firms would lead the round at a $14.5 billion pre-money valuation.</p><p>The development highlights broader fundraising challenges for neocloud providers supplying computing capacity to major artificial intelligence companies and startups amid tightening market conditions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.datacenterdynamics.com%2Fmedia%2Fimages%2FSuperintelligence_Lambda.original.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 02:01 UTC | #29653</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon Favored to Build UK's Largest Data Center in Teesside</title>
     <link href="https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site" rel="alternate" />
