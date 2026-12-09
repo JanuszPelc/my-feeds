@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>The Very Loud Indeed Co. Releases Outland IV: Dark Scoring Drones for Kontakt</h2>
+<a name="story-29716"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Foutland4_productshot_kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Very Loud Indeed Co. has released Outland IV: Dark Scoring Drones, a sound library designed for the full version of Native Instruments Kontakt 6.8 and later. The collection comprises one hundred cinematic drones tailored primarily for dark drama, thrillers, tension scoring, and action projects.</p><p>The sounds respond dynamically to MIDI velocity and modulation, allowing users to reshape the audio into percussive pulses, pads, or leads using integrated envelope, filter, and effects controls. The library includes 24-bit WAV files for use in external samplers and features an introductory price of twenty-nine dollars.</p>
+<p>Dec 8 · <a href="https://www.kvraudio.com/news/the-very-loud-indeed-co-releases-outland-iv-dark-scoring-drones-for-kontakt-70444?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70444">kvraudio.com</a> | <a href="https://www.veryloudindeed.com/products/outland-iv-dark-scoring-drones">veryloudindeed.com</a></p>
+<br clear="all" />
+
 <h2>Goodhertz Launches Mega Pre Beta Lofi Preamp</h2>
 <a name="story-29706"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fgoodhertz-mega-pre-3-15-full-en-dark_shadow.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Goodhertz has released the first beta for Mega Pre, a lofi preamp plugin derived from the front end of its Megaverb plugin. Developed following a suggestion by producer Ariel Rechtshaid, the plugin utilizes Megaverb's transistors, emphasis filtering, and 1980s digital converters while omitting the reverb effect.</p><p>Available through a $29 presale, the beta grants customers immediate access to current and upcoming test builds alongside the final release. The plugin supports VST, VST3, and AAX formats on macOS and Windows, as well as AU on macOS, with user feedback intended to shape the final version.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29655"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fbitwig-62%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bitwig has launched the public beta for Bitwig Studio 6.2, introducing Event Modulators that allow single notes and audio events to control parameters per voice. The update also adds built-in, offline stem separation powered by zplane, dividing audio into up to six stems without subscriptions.</p><p>Additional updates include native ARA 2 support with bundled Melodyne Essential for eligible users, saveable Track Presets, and Wayland support for Linux. The public beta is currently available to users with active upgrade plans, with a commercial release scheduled for early next year.</p>
 <p>Dec 8 · <a href="https://musictech.com/news/music/bitwig-studio-6-2-enters-beta/">musictech.com</a> | <a href="https://www.bitwig.com/whats-new/#stem-workflows">bitwig.com</a></p>
-<br clear="all" />
-
-<h2>Rast Sound Updates Tamer Dynamic Resonance Suppressor to v1.2</h2>
-<a name="story-29685"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftamer-1-2-ad.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Rast Sound has released version 1.2 of Tamer, its dynamic resonance suppression audio plug-in. The update introduces three new controls—Solo Peaks, Extra Cut, and Tighten—designed to give producers finer precision when shaping frequency cuts and handling troublesome resonances across various audio tracks and buses.</p><p>In addition to the processing additions, version 1.2 incorporates an interface zoom feature allowing users to switch between standard 100 percent and larger 140 percent view options. The plug-in is priced at 99 euros, with the update provided free of charge to existing license holders.</p>
-<p>Dec 8 · <a href="https://www.kvraudio.com/news/rast-sound-updates-tamer-dynamic-resonance-suppressor-to-v1-2-70424?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70424">kvraudio.com</a> | <a href="https://rastsound.com/downloads/tamer/">rastsound.com</a></p>
 <br clear="all" />
 
 ---

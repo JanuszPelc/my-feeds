@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-08T20:33:00+00:00</updated>
+  <updated>2026-12-08T21:48:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Cybersecurity Startup Formal Raises $35 Million Series A Led by Andreessen Horowitz</title>
+    <link href="https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/::v241</id>
+    <published>2026-12-08T21:48:00+00:00</published>
+    <updated>2026-12-08T21:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1000%2Cheight%3D420%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fdh708g2okvb7u711ae57.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/">techcrunch.com</a> | <a href="https://www.formal.ai/blog/least-privilege-for-a-world-of-agents/">formal.ai</a></small></p><hr/><p>Cybersecurity startup Formal has raised a $35 million Series A funding round led by Andreessen Horowitz, with participation from Thrive Capital, Y Combinator, and Definition Capital. The new capital brings the company's total funding to approximately $40 million as it expands its operations and team.</p><p>Founded in 2023 by Mokhtar Bacha, Formal provides network-layer access control and programmable proxies to help IT teams enforce the principle of least privilege for both human users and AI agents. The platform aims to mitigate cybersecurity risks posed by autonomous agents performing high-speed actions with overly broad permissions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1000%2Cheight%3D420%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fdh708g2okvb7u711ae57.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 03:46 UTC | #29673</small>]]></content>
+  </entry>
   <entry>
     <title>Concept Raises $18 Million in Seed Funding to Launch AI Agent Operator</title>
     <link href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/" rel="alternate" />
