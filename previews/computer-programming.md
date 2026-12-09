@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>LexiFi Details Continuous Verification Process for OCaml Bootstrap Compilers</h2>
+<a name="story-29766"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-bb546734924a13e88d924d2e39ed27b0_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>LexiFi has implemented a continuous verification process for the OCaml compiler's bootstrap binaries using a diverse double-compiling approach. By developing a specialized OCaml source-level interpreter, the team addresses potential vulnerabilities related to the trusting trust problem, ensuring that the source code and binary artifacts match across release branches.</p><p>The verification process employs a two-stage compilation method that bypasses the need for a full type checker by representing constructors and records by name. This setup allows continuous checking of OCaml development and release branches since version 5.1, with results publicly published online to increase confidence in compiler safety.</p>
+<p>Dec 9 · <a href="https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/">lexifi.com</a> | <a href="https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml">lobsters</a></p>
+<br clear="all" />
+
 <h2>Intel 8087 Logarithm Microcode and Algorithms Analyzed</h2>
 <a name="story-29755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.righto.com%2Fimages%2F8087-log%2F8087-datapath-zoom-diagram2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ken Shirriff examines the microcode and circuitry behind the Intel 8087 floating-point coprocessor's logarithm instructions, which are among its most complex operations. By analyzing high-resolution die photographs, he explores how the chip computes transcendental functions using a hybrid algorithm combining CORDIC techniques and rational polynomial approximations.</p><p>The article traces the historical roots of the 8087's logarithm algorithm back to Henry Briggs's 1617 mathematical tables and subsequent developments by John Meggitt and Hewlett-Packard. It also evaluates and disputes a claim that physicist Richard Feynman invented the bitwise logarithm algorithm while working on the Manhattan Project.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29514"><img src="https://wsrv.nl/?url=https%3A%2F%2Findianblog.org%2Fwp-content%2Fuploads%2F2026%2F06%2FGenerative-Engine-Optimization.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Asset managers, including major fund groups like BlackRock and Vanguard, are hiring specialists to revamp their websites so that artificial intelligence tools and chatbots are more likely to recommend their investment products. As consumers increasingly turn to emerging AI technologies for financial advice and retirement planning, fund groups are striving to ensure their web traffic and products remain visible to these systems.</p><p>This shift reflects a growing focus on generative engine optimization, moving beyond traditional search engine optimization as AI-driven search platforms change how users discover financial information. Industry experts note that optimizing fund websites for AI search involves structuring data cleanly and ensuring performance metrics and product details are easily parsed by language models, though few asset managers have fully adapted so far.</p>
 <p>Dec 7 · <a href="https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1">ft.com</a></p>
-<br clear="all" />
-
-<h2>Solving Advent of Code Day 1 with Millions of Haskell Threads and Asynchronous Exceptions</h2>
-<a name="story-29573"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1200%2F1%2AyYUdEBF8qRQVtjCSQCiW4Q.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A developer created a deliberately convoluted Haskell solution for the first day of Advent of Code by spawning a dedicated thread for every line of input. The program relies on threads throwing asynchronous exceptions to one another and uses a sleep-sort-style timing mechanism to identify the most frequent values without traditional sorting or data structures.</p><p>Executing this approach requires managing over four million total threads across workers and throw operations, presenting notable concurrency challenges. The implementation navigates these hurdles using thread-id leadership elections, uninterruptible masking, and careful deadlock avoidance strategies when utilizing `throwTo`.</p>
-<p>Dec 7 · <a href="https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html">alt-romes.github.io</a> | <a href="https://lobste.rs/s/rrb90x/using_4016017_threads_asynchronous">lobsters</a></p>
 <br clear="all" />
 
 ---

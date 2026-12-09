@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-09T02:05:00+00:00</updated>
+  <updated>2026-12-09T02:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>LexiFi Details Continuous Verification Process for OCaml Bootstrap Compilers</title>
+    <link href="https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/" rel="alternate" />
+    <id>https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/::v241</id>
+    <published>2026-12-09T02:19:00+00:00</published>
+    <updated>2026-12-09T02:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-bb546734924a13e88d924d2e39ed27b0_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/">lexifi.com</a> | <a href="https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml">lobsters</a></small></p><hr/><p>LexiFi has implemented a continuous verification process for the OCaml compiler's bootstrap binaries using a diverse double-compiling approach. By developing a specialized OCaml source-level interpreter, the team addresses potential vulnerabilities related to the trusting trust problem, ensuring that the source code and binary artifacts match across release branches.</p><p>The verification process employs a two-stage compilation method that bypasses the need for a full type checker by representing constructors and records by name. This setup allows continuous checking of OCaml development and release branches since version 5.1, with results publicly published online to increase confidence in compiler safety.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-bb546734924a13e88d924d2e39ed27b0_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 10:03 UTC | #29766</small>]]></content>
+  </entry>
   <entry>
     <title>Intel 8087 Logarithm Microcode and Algorithms Analyzed</title>
     <link href="https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html" rel="alternate" />
