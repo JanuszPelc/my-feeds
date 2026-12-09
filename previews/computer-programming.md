@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Deriving Parallel Maximum Subarray Sum From Sequential Definitions</h2>
+<a name="story-29744"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20221218110113%2Fkadane-Algorithm_img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>This blog post presents a mechanical derivation of the maximum subarray sum monoid starting directly from the sequential definition of Kadane's algorithm. By transitioning from scanning numbers to scanning affine functions within the tropical semiring, the author demonstrates how to eliminate intermediate passes and formulate a single data-parallel reduce operation.</p><p>Written with code examples in the functional language Futhark, the approach leverages monoid composition and matrix multiplication properties to prove associativity and distributivity. While the resulting parallel formulation reduces memory overhead, the author notes that such derivations offer less intuitive understanding compared to traditional prefix and suffix sum approaches.</p>
+<p>Dec 9 · <a href="https://liljedue.dk/blog/maximum-subarray-sum/">liljedue.dk</a> | <a href="https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum">lobsters</a></p>
+<br clear="all" />
+
 <h2>Google Releases Anneal Formal Verification Framework for Rust</h2>
 <a name="story-29743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQECS4m4unMdqw%2Ffeedshare-shrink_1280%2FB4EZxK75CYGwAc-%2F0%2F1770783740339%3Fe%3D2147483647%26v%3Dbeta%26t%3DCc0JvJ0-YY0dvNO6k6jUjg5Zz0B94QYs018zebR9f-o&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anneal is a formal verification and optimization framework designed for Rust programs using the Lean 4 proof assistant. It integrates directly with standard compilation pipelines to validate programs against formal specifications, extending correctness guarantees beyond basic memory safety into unsafe Rust codebases through rigorous machine-checked proofs.</p><p>Currently available as alpha-quality software via crates.io and GitHub, the tool requires developers to provide a program, a specification, and a proof. It generates human-readable receipts and audit logs detailing verified components and trusted assumptions, functioning as a diagnostic oracle for identifying bugs during development.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29525"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2Fb1979825f05e4be6a4921276b126e49d%2Fslide_4.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A post on Dave Cheney's blog examines how TinyGo's //go:inline pragma and its five optimisation levels (-opt=z, s, 0, 1, 2) affect LLVM's inlining decisions. It clarifies that //go:inline, added in 2020 as a byproduct of replacing the //go:volatile pragma for memory-mapped hardware registers, is only a hint rather than the antonym of the //go:noinline directive, because a mandatory "must inline" form is not possible given language alias semantics, stack unwinding, and the limits of inlining algorithms. A table for TinyGo 0.45 with LLVM 22 shows the hint's measured effect: ignored at -opt=z (where the emitted minsize attribute overrides inlinehint), raising the inlining threshold from 50 to 325 at -opt=s, the inliner not running at all at -opt=0, and only affecting callees costing 225–325 at -opt=1/2.</p>
 <p>Dec 7 · <a href="https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline">dave.cheney.net</a> | <a href="https://lobste.rs/s/8cy20r/avent_tinygo_go_inline">lobsters</a></p>
-<br clear="all" />
-
-<h2>Andrew Helwer Releases Tutorial on Building Minimal TLA⁺ Model Checker</h2>
-<p>Andrew Helwer has published a hands-on tutorial for building a minimal TLA⁺ model checker from scratch. Developed over more than a year with support from the TLA⁺ Foundation, the guide walks readers through lexing, parsing, interpretation, and finite-state model checking for the formal specification language.</p><p>The tutorial is structured in the "create your own X" style using program diffs and explanatory text, serving as a TLA⁺-focused adaptation of Robert Nystrom’s book Crafting Interpreters. Hosted on the TLA⁺ documentation wiki with source code available on GitHub, the project aims to help users write advanced specifications, understand performance, and prototype new language features.</p>
-<p>Dec 6 · <a href="https://ahelwer.ca/post/2026-12-06-tla-tutorial/">ahelwer.ca</a> | <a href="https://lobste.rs/s/l0hqnc/create_your_own_tla_tools">lobsters</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-08T23:10:00+00:00</updated>
+  <updated>2026-12-09T00:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Deriving Parallel Maximum Subarray Sum From Sequential Definitions</title>
+    <link href="https://liljedue.dk/blog/maximum-subarray-sum/" rel="alternate" />
+    <id>https://liljedue.dk/blog/maximum-subarray-sum/::v241</id>
+    <published>2026-12-09T00:03:00+00:00</published>
+    <updated>2026-12-09T00:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20221218110113%2Fkadane-Algorithm_img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://liljedue.dk/blog/maximum-subarray-sum/">liljedue.dk</a> | <a href="https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum">lobsters</a></small></p><hr/><p>This blog post presents a mechanical derivation of the maximum subarray sum monoid starting directly from the sequential definition of Kadane's algorithm. By transitioning from scanning numbers to scanning affine functions within the tropical semiring, the author demonstrates how to eliminate intermediate passes and formulate a single data-parallel reduce operation.</p><p>Written with code examples in the functional language Futhark, the approach leverages monoid composition and matrix multiplication properties to prove associativity and distributivity. While the resulting parallel formulation reduces memory overhead, the author notes that such derivations offer less intuitive understanding compared to traditional prefix and suffix sum approaches.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20221218110113%2Fkadane-Algorithm_img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 05:56 UTC | #29744</small>]]></content>
+  </entry>
   <entry>
     <title>Google Releases Anneal Formal Verification Framework for Rust</title>
     <link href="https://anneal.rs/" rel="alternate" />
