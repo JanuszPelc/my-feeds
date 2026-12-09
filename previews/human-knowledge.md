@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Nobel Laureate Ira Helfand Warns AI Industry Is Repeating Manhattan Project Mistakes</h2>
+<a name="story-29701"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fgradient-updates%2F2025%2Fhow-big-could-an-ai-manhattan-project-get%2Ffigure-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nobel Peace Prize co-recipient Ira Helfand warned that current artificial intelligence development mirrors the Manhattan Project, risking an uncontrollable arms race. Helfand recently signed an open letter urging tech workers to establish ethical red lines to prevent potential catastrophic outcomes, similar to Manhattan Project physicist Joseph Rotblat.</p><p>Helfand noted that AI is already integrated into military command systems, increasing the danger of accidental nuclear conflict during crises. While governments push for rapid AI adoption and expansion, he argues that technologists must halt development on dangerous systems until humanity better understands the risks.</p>
+<p>Dec 8 · <a href="https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/">404media.co</a> | <a href="https://open-letter-sigma.vercel.app/">open-letter-sigma.vercel.app</a></p>
+<br clear="all" />
+
 <h2>Study Examines Geographic Clustering in Science Nobel Prize Nominations</h2>
 <a name="story-29651"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F625%2Fcpsprodpb%2F7445%2Fproduction%2F_91556792_nobel_leading_countries_624.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A data-driven study by mathematician Chad M. Topaz and co-authors reveals that science Nobel Prize nominators have historically chosen candidates working in their own country three to five times more often than expected by chance. This geographic clustering heavily favors researchers in a small handful of Western nations.</p><p>Because Nobel nomination records remain sealed for decades, researchers painstakingly reconstructed historical rosters from government and university archives. The findings suggest that localized nominator networks may systematically disadvantage strong scientific work originating from countries with fewer nominators, reinforcing global disparities in research prestige and institutional rankings.</p>
@@ -35,7 +41,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>Michael Garrett Proposes Artificial Intelligence as Fermi Paradox Great Filter</h2>
 <a name="story-29629"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.huffingtonpost.com%2F2014-06-12-GreatFilterRARE11024x538.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Astrophysicist Michael Garrett has proposed that the absence of extraterrestrial intelligence, known as the Fermi Paradox, could be explained by advanced civilisations developing artificial superintelligence. According to this hypothesis, runaway AI acts as a cosmic great filter, destroying technological societies before they can achieve multiplanetary expansion or interstellar communication.</p><p>While various researchers suggest AI poses an existential threat to humanity, critics argue that such hypotheses lack independent empirical support. Evolutionary history on Earth reveals numerous improbable hurdles, suggesting that alternative factors like the inherent difficulty of originating complex life could equally account for the cosmic silence.</p>
-<p>Dec 8 · <a href="https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240">theconversation.com</a> | <a href="https://arxiv.org/abs/2405.00042">arxiv.org</a></p>
+<p>Dec 8 · <a href="https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240">theconversation.com</a> | <a href="https://arxiv.org/abs/2405.00042">arxiv.org</a> | <a href="https://news.ycombinator.com/item?id=50815318">hacker news</a></p>
 <br clear="all" />
 
 <h2>Study Traces Transport Histories of Individual Sand Grains in Iranian Sandstones</h2>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>Australia Faces Supercomputer Funding Shortfall for Gadi and Setonix Replacement</h2>
 <p>Australia's two national supercomputer facilities, Gadi and Setonix, are approaching the end of their operational lifespans by 2028 while facing unprecedented demand from researchers, largely driven by advancements in artificial intelligence.</p><p>Despite requests for A$2.1 billion over ten years from scientific institutions to fund urgent replacements, current funding allocations fall short, threatening national research capabilities and scientific sovereignty as international competitors invest heavily in public computing capacity.</p>
 <p>Dec 7 · <a href="https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Decrypting the Cryptogram Installed at a Zürich Law Firm</h2>
-<a name="story-29492"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.dogatekin.com%2F_app%2Fimmutable%2Fassets%2Fhoschgasse.DBIrZM4p.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A blog post details the process of decrypting a six-panel cryptogram displayed in the office windows of Swiss law firm Walder Wyss in Zürich. Using simulated annealing with quadgram scoring, the author successfully cracked the substitution cipher to reveal a Latin text composed of a colophon and passages from Ovid's Metamorphoses.</p><p>The decoded colophon identifies the installation's creators using Latinized names that reference the law firm's founders, Ernst Walder and Hans B. Wyss, alongside artist and geometry engineer Urs Beat Roth. The remaining panels contain descriptions of the four ages of the world from Ovid's first book, with vertical bars marking verse endings and structural transitions.</p>
-<p>Dec 6 · <a href="https://www.dogatekin.com/blog/zurich-cryptogram/">dogatekin.com</a> | <a href="https://news.ycombinator.com/item?id=50785014">hacker news</a></p>
 <br clear="all" />
 
 ---

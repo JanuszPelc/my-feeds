@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-08T18:08:00+00:00</updated>
+  <updated>2026-12-08T19:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Anthropic Prohibits Using Claude to Research Encryption Vulnerabilities</title>
+    <link href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/::v241</id>
+    <published>2026-12-08T19:46:00+00:00</published>
+    <updated>2026-12-08T19:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.tutorialspoint.com%2Fcryptography%2Fimages%2Fcryptanalysis_techniques.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">techcrunch.com</a> | <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">claude.com</a> | <a href="https://news.ycombinator.com/item?id=50811208">hacker news</a></small></p><hr/><p>Anthropic has updated its usage policies to block users from deploying Claude models to research vulnerabilities in widely implemented encryption standards. The restrictions apply to all users, including elite participants in the company's Cyber Verification Program, across models such as Opus 5.5, Fable 5.2, and Mythos 5.2.</p><p>The policy change follows recent disclosures from AI firms and federal agencies regarding potential cryptographic vulnerabilities identified during testing. While the restrictions may inadvertently hinder legitimate mathematical research overlapping with cryptography, the company intends to refine the safeguards to minimize over-blocking.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tutorialspoint.com%2Fcryptography%2Fimages%2Fcryptanalysis_techniques.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 01:16 UTC | #29696</small>]]></content>
+  </entry>
   <entry>
     <title>Alec Potluri Examines the Viability of Local Open-Weight AI Models</title>
     <link href="https://www.potluria.com/blog/local-models-are-good-enough-now" rel="alternate" />
