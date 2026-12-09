@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-08T21:43:00+00:00</updated>
+  <updated>2026-12-09T01:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Apple Targets 2027 Release for Robotic HomeView Device</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MDk2OSwiZXhwIjoxNzk3MzY1NzY5LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.y1EmzNMCeqNcG60ZclH2853E_rLnOGilQdK_wIR_w5M" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MDk2OSwiZXhwIjoxNzk3MzY1NzY5LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.y1EmzNMCeqNcG60ZclH2853E_rLnOGilQdK_wIR_w5M::v241</id>
+    <published>2026-12-09T01:05:00+00:00</published>
+    <updated>2026-12-09T01:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.tweaktown.com%2Fnews%2F1%2F0%2F105204_302_apples-future-smart-home-hub-rumored-with-ipad-style-display-and-robotic-arm-for-1000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MDk2OSwiZXhwIjoxNzk3MzY1NzY5LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.y1EmzNMCeqNcG60ZclH2853E_rLnOGilQdK_wIR_w5M">bloomberg.com</a> | <a href="https://www.reddit.com/r/apple/comments/1yg7ro0/apple_pushes_to_launch_robotic_version_of/">r/apple</a></small></p><hr/><p>Apple Inc. is developing a robotic version of its HomeView smart home device featuring a larger screen mounted on a motorized arm. Engineering teams are currently aiming for a consumer release before the end of 2027, following earlier setbacks driven by complex software and hardware challenges.</p><p>The high-end hardware project highlights the company's broader push to expand its artificial intelligence capabilities into dedicated household appliances. Although development previously stalled while waiting for advanced Siri features, recent internal progress indicates the motorized smart display could finally debut next year.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.tweaktown.com%2Fnews%2F1%2F0%2F105204_302_apples-future-smart-home-hub-rumored-with-ipad-style-display-and-robotic-arm-for-1000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 06:57 UTC | #29704</small>]]></content>
+  </entry>
   <entry>
     <title>Grand Theft Auto VI Leads 2027 BAFTA Games Awards Longlist</title>
     <link href="https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations" rel="alternate" />
