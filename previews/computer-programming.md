@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Google Releases Anneal Formal Verification Framework for Rust</h2>
+<a name="story-29743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQECS4m4unMdqw%2Ffeedshare-shrink_1280%2FB4EZxK75CYGwAc-%2F0%2F1770783740339%3Fe%3D2147483647%26v%3Dbeta%26t%3DCc0JvJ0-YY0dvNO6k6jUjg5Zz0B94QYs018zebR9f-o&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anneal is a formal verification and optimization framework designed for Rust programs using the Lean 4 proof assistant. It integrates directly with standard compilation pipelines to validate programs against formal specifications, extending correctness guarantees beyond basic memory safety into unsafe Rust codebases through rigorous machine-checked proofs.</p><p>Currently available as alpha-quality software via crates.io and GitHub, the tool requires developers to provide a program, a specification, and a proof. It generates human-readable receipts and audit logs detailing verified components and trusted assumptions, functioning as a diagnostic oracle for identifying bugs during development.</p>
+<p>Dec 8 · <a href="https://anneal.rs/">anneal.rs</a> | <a href="https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust">lobsters</a></p>
+<br clear="all" />
+
 <h2>Approaches for Formatting Code Blocks in HTML Compared</h2>
 <a name="story-29741"><img src="https://wsrv.nl/?url=https%3A%2F%2Fratfactor.com%2Fcards%2Fimages%2Fhtml-code-dillo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Evaluates various HTML methods for displaying source code blocks, including inline code, standard pre tags, nested pre and code structures, and classes applied to code or pre elements. It highlights the tension between strict HTML semantics and practical styling requirements across different browsers.</p><p>The author concludes that using a pre element with a class is the most reliable compromise for web publishing. While strict specifications recommend nested tags, they create complex styling challenges and fail gracefully in text-mode browsers where unstyled inline elements collapse into unreadable single lines.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Andrew Helwer Releases Tutorial on Building Minimal TLA⁺ Model Checker</h2>
 <p>Andrew Helwer has published a hands-on tutorial for building a minimal TLA⁺ model checker from scratch. Developed over more than a year with support from the TLA⁺ Foundation, the guide walks readers through lexing, parsing, interpretation, and finite-state model checking for the formal specification language.</p><p>The tutorial is structured in the "create your own X" style using program diffs and explanatory text, serving as a TLA⁺-focused adaptation of Robert Nystrom’s book Crafting Interpreters. Hosted on the TLA⁺ documentation wiki with source code available on GitHub, the project aims to help users write advanced specifications, understand performance, and prototype new language features.</p>
 <p>Dec 6 · <a href="https://ahelwer.ca/post/2026-12-06-tla-tutorial/">ahelwer.ca</a> | <a href="https://lobste.rs/s/l0hqnc/create_your_own_tla_tools">lobsters</a></p>
-<br clear="all" />
-
-<h2>D. Richard Hipp on SQLite, AI-Generated Bug Reports, and the Future of Software Maintenance</h2>
-<a name="story-29494"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.robots.ox.ac.uk%2F~adutta%2Fsr%2Fexercise%2Fsqlite%2F2.2.1%2Fimg%2Fsqlite-2.2.1-release-critique-email.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>D. Richard Hipp, creator of SQLite, reports an unprecedented surge in machine-generated bug reports and automated analysis targeting the database engine, marking version 3.54.1 as the last entirely human-written release. He compares the shift brought by large language models to the introduction of the steam drill, fundamentally changing the nature of software maintenance for a codebase designed to last for decades.</p><p>Originally conceived in 2000 for naval damage-control software, SQLite has grown into the world's most deployed database engine, running on billions of devices and within critical aerospace systems such as the Airbus A350. To maintain strict reliability standards across a lifespan pledged through 2050, the project relies on rigorous test suites rather than open contributions, creating a durable foundation that now faces continuous automated probing by AI agents and fuzzers.</p>
-<p>Dec 6 · <a href="https://hackernoon.com/the-last-human-release-of-sqlite">hackernoon.com</a> | <a href="https://lobste.rs/s/cljmxt/last_human_release_sqlite">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50787024">hacker news</a></p>
 <br clear="all" />
 
 ---

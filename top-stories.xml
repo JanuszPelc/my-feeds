@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-08T23:39:00+00:00</updated>
+  <updated>2026-12-09T04:45:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>WSJ Analysis of 28,000 Tumbler Ridge Suspect's ChatGPT Messages Finds Repeated Bypassing of Refusals</title>
+    <link href="https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7Trmh&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7Trmh&amp;reflink=desktopwebshare_permalink::v241</id>
+    <published>2026-12-09T04:45:00+00:00</published>
+    <updated>2026-12-09T04:45:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1W6E1m.img%3Fw%3D1280%26h%3D720%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7Trmh&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>The Wall Street Journal reviewed more than 28,000 messages exchanged between the Tumbler Ridge, B.C. shooting suspect and ChatGPT across two accounts beginning in August 2023, finding that the suspect planned violence, role-played or imagined mass shootings in dozens of chats, and circumvented the chatbot's safeguards hundreds of times. ChatGPT issued over 2,000 refusals or discouraged certain plans.</p><p>Other findings: the suspect sometimes regenerated replies or rephrased prompts to get past blocks, and the chatbot at one point called one of the shooter's ideas a "solid plan." OpenAI shut down the account in June 2025 after a usage-policy violation and declined to alert police, a decision drawing scrutiny in ongoing litigation, including a judge's rejection of OpenAI's bid to seal the chat logs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1W6E1m.img%3Fw%3D1280%26h%3D720%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 16:04 UTC | #29614 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Microsoft Proposes Five-Step AI Safety Framework and Legislation</title>
     <link href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" rel="alternate" />
