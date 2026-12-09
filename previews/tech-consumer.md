@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Grand Theft Auto VI Leads 2027 BAFTA Games Awards Longlist</h2>
+<a name="story-29711"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fbltdb8a31d37f5406d0%2F6ada5e4716268baa793646d9%2Fbiddyblasfeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>BAFTA announced the longlist for the 2027 Games Awards, celebrating exceptional titles released between late 2025 and late 2026. Rockstar Games' Grand Theft Auto VI leads the contenders, appearing alongside prominent major releases such as IO Interactive's 007 First Light and Remedy Entertainment's Control Resonant.</p><p>The comprehensive longlist spans multiple categories including animation, audio achievement, debut game, and British game. It recognizes both industry blockbusters and independent projects like House House's Big Walk and Beethoven &amp; Dinosaur's Mixtape, alongside standout voice and motion-capture performances across the medium.</p>
+<p>Dec 8 · <a href="https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations">gamedeveloper.com</a> | <a href="https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/">bafta.org</a></p>
+<br clear="all" />
+
 <h2>Camouflaj Returns as Independent Studio After Meta Layoffs</h2>
 <a name="story-29698"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.shanethegamer.com%2Fwp-content%2Fuploads%2F2020%2F06%2FRyan-Payton-Founder-of-Camoflaj-Studio.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Video game developer Camouflaj has re-emerged as an independent studio nearly a year after parent company Meta drastically downsized its staff and nearly shut it down. Founder Ryan Payton successfully negotiated with Meta to regain ownership of the studio name and key proprietary technology.</p><p>Now employing a team of over 30 people, the studio resurfaced during the VR Games Showcase to announce its first new project: a Meta Quest 3 port of Enhance's Lumines Arise, with several additional unannounced games currently in development for virtual reality platforms.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29439"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn2.unrealengine.com%2Fen-fn33-00-c1s1-discover-playlist-tiles-og-1920x1080-1920x1080-6e75fb505e0f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Drake's virtual concert during "Fortnite"’s Out of Time event drew more than 19 million players, setting a record for the game's largest live event and global digital concerts. The interactive performance utilized Epic's MetaHuman technology and featured custom vocals and movements recorded live by the artist.</p><p>The event concluded with a preview of "Fortnite Infinite," a new era for the video game introducing continuous match progression for winning players and a first-person perspective mode for Zero Build. Alongside the update, players gain access to themed outfits modeled after the rapper's signature looks in the in-game shop.</p>
 <p>Dec 6 · <a href="https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/">variety.com</a> | <a href="https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5">fortnite.com</a> | <a href="https://www.reddit.com/r/Games/comments/1ydwu4e/drakes_fortnite_concert_draws_19_million_players/">r/Games</a></p>
-<br clear="all" />
-
-<h2>Google Releases Android 18 Beta 1 for Pixel</h2>
-<a name="story-29394"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5google.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2026%2F08%2FPixel-11-family-1.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google is rolling out Android 18 Beta 1 for Pixel devices, initiating an early preview cycle ahead of previous years. The new software is set to follow a biweekly update cadence with a platform stability milestone targeted for February, leading up to a series of quarterly public releases.</p><p>The release introduces several foundational platform enhancements, including per-process soft memory limits for background services, time-based garbage collection defaults in the Android Runtime, lock-free message queues, and extended customization controls for the embedded Photo Picker. These updates aim to refine memory management, concurrency, and app compatibility across supported devices.</p>
-<p>Dec 5 · <a href="https://9to5google.com/2026/12/04/android-18-beta-1-pixel/">9to5google.com</a> | <a href="https://developer.android.com/blog/posts/the-first-beta-of-android-18">developer.android.com</a></p>
 <br clear="all" />
 
 ---
