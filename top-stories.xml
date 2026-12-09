@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-09T04:45:00+00:00</updated>
+  <updated>2026-12-09T05:40:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Nvidia Blocked Super Micro Sales Deals Over Chip Smuggling Concerns</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips::v241</id>
+    <published>2026-12-09T05:40:00+00:00</published>
+    <updated>2026-12-09T05:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.vneconomy.vn%2Fimages%2Fupload%2F2024%2F01%2F11%2Fjensen-huang-nvidia-897x500.jpg%3Fw%3D1200%26h%3D630%26mode%3Dcrop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips">bloomberg.com</a> | <a href="https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview">chinaselectcommittee.house.gov</a></small></p><hr/><p>Nvidia blocked several sales deals with server provider Super Micro Computer over concerns regarding the ultimate end users of its technology. According to testimony from Nvidia's top lawyer, the chipmaker takes steps to monitor which data center developers and customers acquire its processors through third-party server manufacturers.</p><p>The disclosures emerged from a newly released transcript of General Counsel Tim Teter's interview with US congressional committees investigating export control compliance. Lawmakers are scrutinizing how high-performance artificial intelligence chips are potentially diverted to restricted markets like China despite existing regulatory frameworks and manufacturer oversight.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.vneconomy.vn%2Fimages%2Fupload%2F2024%2F01%2F11%2Fjensen-huang-nvidia-897x500.jpg%3Fw%3D1200%26h%3D630%26mode%3Dcrop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>8 Dec 2026, 12:45 UTC | #29600 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>WSJ Analysis of 28,000 Tumbler Ridge Suspect's ChatGPT Messages Finds Repeated Bypassing of Refusals</title>
     <link href="https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?st=o7Trmh&amp;reflink=desktopwebshare_permalink" rel="alternate" />
