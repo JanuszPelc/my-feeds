@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon Favored to Build UK&#x27;s Largest Data Center in Teesside</h2>
+<a name="story-29644"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs47657.pcdn.co%2Fwp-content%2Fuploads%2F2023%2F07%2FWilton-data-centre.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon has emerged as the leading contender to construct the United Kingdom's largest data center on the former Redcar steelworks site in Teesside. Following Anthropic's departure from exclusive negotiations, Amazon is competing against Google and OpenAI for the major infrastructure project.</p><p>The proposed facility aims to deliver 1.4 gigawatts of capacity by 2029 on the 220-acre location. This development follows recent regional approvals for AI growth initiatives and strategic grid planning adjustments designed to supply the massive energy requirements of the planned campus.</p>
+<p>Dec 8 · <a href="https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site">itv.com</a></p>
+<br clear="all" />
+
 <h2>Automakers Brace for Potential Chip Shortage Due to AI Data Center Demand</h2>
 <a name="story-29631"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQEJmQbuxIzukw%2Farticle-cover_image-shrink_720_1280%2FB56ZtrxQSDJMAI-%2F0%2F1767039634842%3Fe%3D2147483647%26v%3Dbeta%26t%3DFyFtoBeKgDsDqRImOhVI3hrej3Kqr2yltifN_0ur1x8&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Surging demand for artificial intelligence data centers is projected to increase average new car production costs by approximately $300 by 2027. Automotive manufacturers are increasingly bracing for a fresh semiconductor shortage as tech companies outbid traditional carmakers for critical memory components and chip supplies.</p><p>Many major automotive giants still lack deep, resilient supply chains for semiconductors following the pandemic-era crisis. Meanwhile, companies like General Motors have utilized substantial financial safety funds to secure necessary chip allocations and mitigate potential production disruptions amid tightening global supplies.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29543"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FD0M4U0OsLjcFN7grdKXlGuUiNa4.jpg%3Fwidth%3D5317%26height%3D3545&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alphabet's drone delivery unit Wing is expanding its partnership with DoorDash to launch operations in seven new U.S. metropolitan areas, including Houston, Detroit, Kansas City, and Philadelphia, in 2027. The expansion follows significant growth in weekly drone deliveries between the companies over recent months as they compete in the rapid delivery market for food and grocery items.</p><p>The planned rollout highlights the accelerating commercialization of drone delivery services across major urban and suburban markets. While specific launch dates and participating merchants for the newly designated 2027 metros have not yet been finalized, the initiative builds on prior collaborative deployments in regions such as Atlanta and Charlotte.</p>
 <p>Dec 7 · <a href="https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=wgTeNe&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://about.doordash.com/en-us/news/doordash-and-wing-expand-in-2027">about.doordash.com</a></p>
-<br clear="all" />
-
-<h2>WPP Media Raises 2026 Global Ad Growth Forecast to 11%</h2>
-<a name="story-29532"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages-r2.thebrag.com%2Fmw%2Fuploads%2F2025%2F06%2F4_WPP-Media-TYNY-2025-Market-Forecast.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>WPP Media has raised its global advertising revenue growth forecast for 2026 to 11%, up from an earlier projection of 8.9% made in June. The upward revision is driven heavily by expansion in social media and generative AI search advertising.</p><p>Generative search advertising is projected to emerge as the fastest-growing category, with ad spending expected to expand from $9.8 billion in 2026 to $22.9 billion in 2027. The updated outlook indicates accelerated adoption of artificial intelligence tools across digital marketing campaigns.</p>
-<p>Dec 7 · <a href="https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?st=HLT5qp&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026">wppmedia.com</a></p>
 <br clear="all" />
 
 ---
