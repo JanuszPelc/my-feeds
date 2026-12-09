@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>404 Media Obtains Air Force AI Presentation Linked to Rogue Drone Claims</h2>
+<a name="story-29804"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FCleanShot-2026-12-09-at-7.27.13-AM%402x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>404 Media obtained a slide presentation and internal communications from the U.S. Air Force following a three-year Freedom of Information Act request. The documents relate to a 2023 defense conference where a former Air Force official claimed an AI drone killed its human operator in a simulation.</p><p>The official's remarks previously sparked widespread panic and media coverage before the military walked them back as a hypothetical thought experiment. Although the newly released slides contain standard artificial intelligence platitudes and omit details of the simulation, the incident highlights ongoing military secrecy surrounding AI development.</p>
+<p>Dec 9 · <a href="https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Amazon Bee Eclipse AI Recording Device Reviewed</h2>
 <a name="story-29795"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F01%2FIMG_0709.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch reviewer Amanda Silberling tested the Amazon Bee Eclipse, a credit-card-sized ambient AI recording device that magnetically attaches to smartphones to continuously listen to conversations and generate transcripts, summaries, and action items. The device processes data locally, encrypts transcripts, and immediately deletes raw audio recordings.</p><p>The hands-on evaluation highlights significant privacy and social challenges, noting that obtaining explicit consent from surrounding individuals is exceptionally difficult in practice, and that ambient AI gadgets risk alienating people who view always-listening technology as deeply intrusive and socially unacceptable.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Chinese Smugglers Target European Nations for Nvidia AI Chips Following US Crackdown</h2>
 <p>Chinese smugglers have begun purchasing restricted Nvidia artificial intelligence chips in European nations including the UK, France, Germany, and Denmark. This pivot follows a tightening US crackdown on illegal trading routes previously utilized through south-east Asia, prompting Beijing's technology sector to find alternative ways to secure vital computing power.</p><p>The development underscores the persistent difficulties regulators face in enforcing export controls on advanced semiconductors. As enforcement measures close specific corridors, illicit networks rapidly pivot to new jurisdictions, exploiting global supply chain complexities to bypass restrictions and sustain the rapid expansion of China's artificial intelligence capabilities.</p>
 <p>Dec 8 · <a href="https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?accessToken=zwAAAaLruQAZk88o4wGGsw1DttO7B8A2Ebo5stPnQ2AOwjxOENOWC0IdaJ-PoNO8hCR4-otFxNOyd3riaJjPLwE.MEUCIQDxjaoTdMWBHXk8ZDtaHoOthQCmQCFMziN0eEN44fLPpAIgMImvCYfLZuMDYgWhoQ6PELynIA1APvCZgQ8Bsw5-E9E&segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902">ft.com</a></p>
-<br clear="all" />
-
-<h2>Meta Ends Nondisclosure Agreement Requirements for Data Center Projects</h2>
-<a name="story-29608"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcowboystatedaily.imgix.net%2FMeta-IMG_7787-7.9.26.jpg%3Fixlib%3Djs-3.8.0%26q%3D75%26auto%3Dformat%2Ccompress%26fit%3Dclip%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta announced it will stop requiring government officials to sign nondisclosure agreements for data center projects, following similar policy shifts by Amazon and Microsoft. The company also confirmed it has moved to terminate existing active agreements with state and local governments.</p><p>The policy change comes amid mounting public scrutiny and congressional pressure over secrecy surrounding massive artificial intelligence computing sites. Critics and local officials have increasingly pushed back against the secretive deals, arguing they undermine transparency and community engagement regarding local infrastructure impacts.</p>
-<p>Dec 8 · <a href="https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html?unlocked_article_code=1.WVE.mxTz.sX5-suCV3H8v&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nscale Drops $1.65 Billion Anyscale Acquisition Amid Cash Crunch</h2>
+<a name="story-29770"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.net%2Feng%2Fkd_image_generate%2Fa8596e13_nscale_acquires_anyscale%2F3226401.jpg%3Fver%3D2.0.15&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>British AI data center startup Nscale Plc is abandoning its $1.65 billion all-stock acquisition of Anyscale, the Ray-based software startup it agreed to buy in July, in order to relieve a cash crunch. The two companies will instead partner on a joint inference service, to be launched later this week.</p><p>The cancellation follows delays to a critical credit backstop from Nvidia Corp. and a postponed initial public offering. Scrapping the stock deal frees up Nscale equity but removes its fastest route into higher-margin software services. Nscale said existing Anyscale customer contracts are unaffected.</p><p>https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Rapidus Partners With Nvidia for Virtual Fab Chipmaking Initiative</h2>
 <a name="story-29758"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F05%2FRUMS-Rapid-and-Unified-Manufacturing-Service--1-49-screenshot.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Japanese chipmaker Rapidus announced an initiative to leverage artificial intelligence and virtual factory replicas to accelerate the development and production of advanced semiconductors. The state-backed venture is pursuing this virtual fab framework with support from U.S. technology giant Nvidia to enhance manufacturing efficiency.</p><p>Unveiled during the Semicon Japan trade show in Tokyo, the project aims to address ongoing production timelines and foster autonomous advanced-chip manufacturing. By integrating simulation tools with digital twin technology, Rapidus seeks to streamline its operations for next-generation semiconductor fabrication.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29653"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.datacenterdynamics.com%2Fmedia%2Fimages%2FSuperintelligence_Lambda.original.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Blackstone and Coatue have decided against investing in Lambda's pre-IPO funding round. Previously, reports indicated the two firms would lead the round at a $14.5 billion pre-money valuation.</p><p>The development highlights broader fundraising challenges for neocloud providers supplying computing capacity to major artificial intelligence companies and startups amid tightening market conditions.</p>
 <p>Dec 8 · <a href="https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Amazon Favored to Build UK&#x27;s Largest Data Center in Teesside</h2>
-<a name="story-29644"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs47657.pcdn.co%2Fwp-content%2Fuploads%2F2023%2F07%2FWilton-data-centre.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon has emerged as the leading contender to construct the United Kingdom's largest data center on the former Redcar steelworks site in Teesside. Following Anthropic's departure from exclusive negotiations, Amazon is competing against Google and OpenAI for the major infrastructure project.</p><p>The proposed facility aims to deliver 1.4 gigawatts of capacity by 2029 on the 220-acre location. This development follows recent regional approvals for AI growth initiatives and strategic grid planning adjustments designed to supply the massive energy requirements of the planned campus.</p>
-<p>Dec 8 · <a href="https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site">itv.com</a></p>
 <br clear="all" />
 
 ---

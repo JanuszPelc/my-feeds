@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>LucasArts Veteran and Screenwriter Hal Barwood Dies at 86</h2>
+<a name="story-29815"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ocregister.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fadbase_0011801850-01_722d0c72-7712-4f64-8695-a5bf217d45f5_e0e7f1c8-8cf5-4a84-a877-51da1f7fb47c-image000001-3-edited-1783401044290.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Screenwriter and game developer Hal Barwood has passed away at the age of 86. Best known for his extensive contributions to LucasArts, Barwood directed and designed acclaimed narrative-driven titles including Indiana Jones and the Fate of Atlantis, leaving a lasting mark on the adventure game genre.</p><p>Before transitioning to video games in his forties, Barwood collaborated with Matthew Robbins on screenplays for films like The Sugarland Express and Close Encounters of the Third Kind. Industry peers and colleagues have shared tributes celebrating his creative legacy and his enduring passion for storytelling.</p>
+<p>Dec 9 · <a href="https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>OnlyFans Creators Sell Intimacy and Parasocial Relationships Alongside Adult Content</h2>
 <a name="story-29762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fviralmango.com%2Fblog%2Fwp-content%2Fuploads%2F2024%2F09%2Ftop_onlyfans-_earners-692x1024.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An in-depth examination of how top OnlyFans creators monetize parasocial relationships and personal intimacy rather than just explicit adult content, detailing the intense daily labor, targeted social media marketing, and complex management structures required to sustain exceptionally high earnings on the platform.</p><p>Focusing on creator Siri Dahl and the broader structural shift in the contemporary pornography industry, the feature highlights the increasingly blurred boundaries between private lives and digital products, alongside the controversial rise of management agencies employing third-party chatters to scale fan interactions.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29584"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.kym-cdn.com%2Fphotos%2Fimages%2Foriginal%2F002%2F652%2F634%2Fbc8.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Gaijin is shutting down the official forums for the free-to-play vehicular combat game War Thunder, with all posts, comments, and messages set to be permanently deleted. The platform has operated for more than a decade as a central hub for the game's community to discuss gameplay and share strategies.</p><p>Over the past five years, the forum gained widespread notoriety after players repeatedly leaked classified government documents—including manuals for tanks, fighter jets, and radar systems—in attempts to argue for more realistic vehicle modeling in the game. Rather than closing due to the security breaches, the community space is transitioning to Discord, moving discussions to a platform that has also previously experienced high-profile intelligence leaks.</p>
 <p>Dec 7 · <a href="https://www.404media.co/war-thunder-shutting-down/">404media.co</a> | <a href="https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en?ref=404media.co">warthunder.com</a></p>
-<br clear="all" />
-
-<h2>CD Projekt Red Plans to Grow Developer Workforce Past 1,300 by 2027</h2>
-<a name="story-29541"><img src="https://wsrv.nl/?url=https%3A%2F%2Felchapuzasinformatico.com%2Fwp-content%2Fuploads%2F2024%2F04%2FRoadmap-CD-PROJEKT-RED-The-Witcher-Cyberpunk-y-nueva-IP-Sirius-Remake-Orion-y-Hadar.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>CD Projekt Red plans to increase its developer workforce by more than 20% to reach over 1,300 employees by the end of 2027, up from its current count of around 1,050. Chief Financial Officer Piotr Nielubowicz outlined the hiring strategy to support the studio's ongoing production pipeline.</p><p>The expanded workforce will bolster development on major concurrent projects, including the next mainline entry in The Witcher franchise, codenamed Polaris, which is currently targeting a 2028 release window.</p>
-<p>Dec 7 · <a href="https://www.reuters.com/technology/cd-projekt-red-plans-boost-developer-workforce-over-1300-by-end-2027-2026-12-07/">reuters.com</a></p>
 <br clear="all" />
 
 ---
