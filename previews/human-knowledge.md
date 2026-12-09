@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Donald Knuth Discusses Artificial Intelligence in Annual Christmas Lecture</h2>
+<a name="story-29740"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F260209443%2Frectangle_large_type_2_70df072e5190ec6577425277d85fc3b3.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Computer scientist Donald Knuth recently delivered his thirtieth annual Christmas lecture at Stanford University, focusing specifically on artificial intelligence and modern large language models. Titled "Claude and The Art of Computer Programming," the presentation detailed his recent experiments with chatbots alongside his evolving perspectives on technology.</p><p>The event highlighted Knuth's engagement with modern AI tools, including chatbot hallucinations and automated assistance for solving long-standing mathematical problems. Observers noted that the lecture reflected a pivotal moment as legendary figures in computer science navigate the rapid emergence of generative artificial intelligence across academic research.</p>
+<p>Dec 8 · <a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">lesswrong.com</a> | <a href="https://www.oblomovka.com/wp/2026/12/03/donald-knuth-near-the-end/">oblomovka.com</a> | <a href="https://news.ycombinator.com/item?id=50809071">hacker news</a></p>
+<br clear="all" />
+
 <h2>Nobel Laureate Ira Helfand Warns AI Industry Is Repeating Manhattan Project Mistakes</h2>
 <a name="story-29701"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepoch.ai%2Fassets%2Fimages%2Fgradient-updates%2F2025%2Fhow-big-could-an-ai-manhattan-project-get%2Ffigure-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nobel Peace Prize co-recipient Ira Helfand warned that current artificial intelligence development mirrors the Manhattan Project, risking an uncontrollable arms race. Helfand recently signed an open letter urging tech workers to establish ethical red lines to prevent potential catastrophic outcomes, similar to Manhattan Project physicist Joseph Rotblat.</p><p>Helfand noted that AI is already integrated into military command systems, increasing the danger of accidental nuclear conflict during crises. While governments push for rapid AI adoption and expansion, he argues that technologists must halt development on dangerous systems until humanity better understands the risks.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29487"><img src="https://wsrv.nl/?url=https%3A%2F%2Fofficechai.com%2Fwp-content%2Fuploads%2F2026%2F12%2FMixCollage-05-Dec-2026-01-32-PM-5994.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI announced that its artificial intelligence model has proven the generalized smooth Poincaré conjecture to be false by demonstrating the existence of infinite distinct exotic four-dimensional spheres. The research, posted across six preprints, constructs an infinite family of four-dimensional spaces that possess spherical shapes but cannot be smoothly mapped onto one another without kinks, verified using Khovanov homology calculations.</p><p>The smooth 4D Poincaré conjecture stood as a century-old open problem in topology concerning whether four-dimensional spaces looking like spheres are smoothly equivalent to standard ones. While mathematicians are still independently verifying the details of the preprints, the achievement follows other recent AI-driven mathematical breakthroughs involving the Riemann Hypothesis and Navier-Stokes equations.</p>
 <p>Dec 7 · <a href="https://www.nature.com/articles/d41586-026-03994-0">nature.com</a> | <a href="https://www.alphaxiv.org/pdf/2612.exotic-four-spheres-khovanov-homology">alphaxiv.org</a></p>
-<br clear="all" />
-
-<h2>Australia Faces Supercomputer Funding Shortfall for Gadi and Setonix Replacement</h2>
-<p>Australia's two national supercomputer facilities, Gadi and Setonix, are approaching the end of their operational lifespans by 2028 while facing unprecedented demand from researchers, largely driven by advancements in artificial intelligence.</p><p>Despite requests for A$2.1 billion over ten years from scientific institutions to fund urgent replacements, current funding allocations fall short, threatening national research capabilities and scientific sovereignty as international competitors invest heavily in public computing capacity.</p>
-<p>Dec 7 · <a href="https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988">theconversation.com</a></p>
 <br clear="all" />
 
 ---

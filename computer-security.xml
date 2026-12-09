@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Honeycomb Details November 2026 US Ingestion Outage in Incident Report</title>
+    <link href="https://www.honeycomb.io/blog/incident-report-ingestion-outage" rel="alternate" />
+    <id>https://www.honeycomb.io/blog/incident-report-ingestion-outage::v241</id>
+    <published>2026-12-08T22:54:00+00:00</published>
+    <updated>2026-12-08T22:54:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8vofjvai1hpv%2FG2mh9ZyO0pCdYImO6QR9y%2F9c806eb42d458c03eb7e42960bd21ecc%2FDisasterRecovery-Image2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.honeycomb.io/blog/incident-report-ingestion-outage">honeycomb.io</a> | <a href="https://lobste.rs/s/trcolx/incident_report_ingestion_outage">lobsters</a></small></p><hr/><p>Honeycomb published an incident report detailing a US region data ingestion outage that occurred on November 25, 2026. The 52-minute disruption consisted of 42 minutes of severe degradation followed by 10 minutes of complete unavailability, resulting in lost telemetry data for customers without retry mechanisms enabled.</p><p>The outage was triggered by a Kafka client configuration optimization intended to handle higher peak workloads. Although validated through testing, the change inadvertently increased short-term baseline load per instance, causing memory bloat, cascading node failures, and a metastable state that required temporarily shutting off ingestion traffic to recover.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8vofjvai1hpv%2FG2mh9ZyO0pCdYImO6QR9y%2F9c806eb42d458c03eb7e42960bd21ecc%2FDisasterRecovery-Image2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 04:22 UTC | #29742</small>]]></content>
+  </entry>
+  <entry>
     <title>NSA Denies Asking AI Labs to Pause Cryptography Research</title>
     <link href="https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df" rel="alternate" />
     <id>https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df::v241</id>
