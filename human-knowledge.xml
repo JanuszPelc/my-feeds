@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-09T01:27:00+00:00</updated>
+  <updated>2026-12-09T02:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Faith Family Technology Network Releases Statement Opposing AI Personhood Signed by Christian Leaders</title>
+    <link href="https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html?unlocked_article_code=1.WVE.Fq22.KdtqjMVVs6Uk&amp;smid=url-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html?unlocked_article_code=1.WVE.Fq22.KdtqjMVVs6Uk&amp;smid=url-share::v241</id>
+    <published>2026-12-09T02:22:00+00:00</published>
+    <updated>2026-12-09T02:22:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.guardian.ng%2Fwp-content%2Fuploads%2F2026%2F01%2FArtificial-Intelligence-AI.-PHOTO-FORBES.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html?unlocked_article_code=1.WVE.Fq22.KdtqjMVVs6Uk&smid=url-share">nytimes.com</a> | <a href="https://stopaipersonhood.org/">stopaipersonhood.org</a></small></p><hr/><p>The Faith Family Technology Network has released a public statement signed by over 150 Christian leaders, academics, and other figures opposing the legal and moral personhood of artificial intelligence systems. The coalition argues that granting personhood to AI would undermine human dignity and blur fundamental distinctions between human beings and machines.</p><p>This initiative reflects growing cross-tradition and political collaboration among religious communities seeking to establish ethical boundaries for emerging technologies. Organizers emphasize that while technological innovation offers benefits, protecting humanity requires clear legal and moral lines that prevent artificial intelligence from achieving rights or standing reserved exclusively for persons.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.guardian.ng%2Fwp-content%2Fuploads%2F2026%2F01%2FArtificial-Intelligence-AI.-PHOTO-FORBES.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 10:35 UTC | #29723</small>]]></content>
+  </entry>
   <entry>
     <title>Donald Knuth Discusses Artificial Intelligence in Annual Christmas Lecture</title>
     <link href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" rel="alternate" />

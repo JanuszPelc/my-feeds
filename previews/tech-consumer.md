@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>GameStop Exits Entire Bitcoin Position at a Loss</h2>
+<a name="story-29731"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcryptoslate.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fexec-384c222c-58d9-4950-bf40-d40e0d2f1d50-wordpress.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>GameStop sold $328.7 million worth of bitcoin during the quarter ended October 31, completely exiting the cryptocurrency position it originally established for approximately $500 million in 2025. According to the company's SEC quarterly filing, the remaining holdings were used to settle covered call options.</p><p>The retail company liquidated its digital assets at roughly 20 percent below its initial purchase price, concluding a volatile crypto strategy that previously involved pledging thousands of coins as collateral on Coinbase. The exit marks a definitive end to GameStop's corporate treasury experiment with bitcoin holdings.</p>
+<p>Dec 9 · <a href="https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price">coindesk.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm">sec.gov</a> | <a href="https://news.ycombinator.com/item?id=50816784">hacker news</a></p>
+<br clear="all" />
+
 <h2>Xbox Brings Grand Theft Auto VI to Samsung Smart TVs via Cloud Gaming</h2>
 <a name="story-29725"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mogazmasr.com%2Fuploads%2F2026%2F12%2F09%2Fgta-vi-samsung-smart-tv-streaming-25e0e56a_800w.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft is expanding Grand Theft Auto VI on Xbox Cloud Gaming to select Samsung smart TVs. Users can now stream the title directly on compatible smart TVs without owning an Xbox console, utilizing a Bluetooth controller, internet connection, and either a Game Pass subscription, purchased cloud playtime, or ad-supported sessions.</p><p>This release marks the first time the game is playable on a smart TV without console hardware, following its debut on Xbox Cloud Gaming last month. At launch, Microsoft had restricted streaming rights exclusively to Xbox Series X/S and Xbox One consoles, excluding other devices like PCs and TVs.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21CbL5%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a11fada-a762-49f3-ba40-bfc90a935dd0_1309x798.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York Times Company has entered into an agreement to acquire the social film-recommendation platform Letterboxd for $330 million in cash. The transaction expands the publisher's digital portfolio beyond its core news operations into a community boasting 35 million monthly members.</p><p>The deal is expected to close in the first quarter of 2027, subject to customary closing conditions. Letterboxd is slated to remain a free platform for film fans to log movies, write reviews, and share watchlists.</p>
 <p>Dec 7 · <a href="https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN&smid=url-share">nytimes.com</a> | <a href="https://www.businesswire.com/news/home/20261207043687/en/The-New-York-Times-Company-to-Acquire-Letterboxd">businesswire.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yf2qcs/new_york_times_co_to_buy_letterboxd_for_330/">r/technology</a></p>
-<br clear="all" />
-
-<h2>GTA 6 Launch Triggers North American PS5 and Xbox Shortages</h2>
-<a name="story-29524"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgta6optimization.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fgta-6-ps5-bundle-deals-retail-box-696x392.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The release of Grand Theft Auto VI has triggered widespread shortages of PlayStation 5 and Xbox consoles at major North American retailers. After more than a decade of waiting, consumers rushed to purchase hardware, causing retail inventories to vanish rapidly.</p><p>The supply crunch has driven up prices on the secondary market, with PlayStation 5 Pro units reselling for as high as $1,600. Industry observers note that demand has heavily outstripped available manufacturer supply during the year-end shopping period.</p>
-<p>Dec 7 · <a href="https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html?unlocked_article_code=1.V1E.HfG1.ZsKWR00_Y3UO&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
