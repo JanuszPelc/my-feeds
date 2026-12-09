@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Navi Raises Additional $100 Million in Series B Led by Elevation Capital and Prosus</h2>
+<a name="story-29745"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F2%2Febefb4a0b2a011edb86579ca40e04503%2FCopyofNewPPTTemplates62-1737980102754.jpg%3Fmode%3Dfit%26crop%3Dfaces%26ar%3D16%3A9%26format%3Dauto%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Navi Limited raised an additional $100 million in a Series B round led by Elevation Capital and Prosus, bringing Elevation on as a new institutional investor and deepening Prosus' stake in the Sachin Bansal-founded fintech. The round follows Prosus' $100 million investment in August 2026, Navi's first institutional capital raise.</p><p>Navi Finserv reported net profit of Rs 237.6 crore in Q2 FY27, up 9.4x year-on-year, with revenue from operations rising 90.6% to Rs 1,079.4 crore; first-half net profit climbed 434.1% to Rs 436.8 crore. Group lending AUM exceeded Rs 23,000 crore as of June 2026, and its UPI app logged over 110 crore monthly transactions in September 2026.</p>
+<p>Dec 9 · <a href="https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014">entrackr.com</a></p>
+<br clear="all" />
+
+<h2>Polymarket&#x27;s $1bn Fundraising Round at $20bn+ Valuation Stalled, FT Reports</h2>
+<a name="story-29746"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.financemagnates.com%2Fimages%2FSource%3A%2BDune%2BAnalytics_id_a28cd486-794a-4147-95d4-6bc5b721e2ce_original.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Polymarket's effort to raise about $1bn at a valuation above $20bn has been held up, according to people familiar with the matter cited by the Financial Times. Potential investors are weighing intensified competition from rival prediction market Kalshi, which has pulled ahead, alongside growing political backlash against the sector.</p>
+<p>Dec 9 · <a href="https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234">ft.com</a></p>
+<br clear="all" />
+
 <h2>Reflexivity Raises $52 Million Series C Led by LSEG</h2>
 <a name="story-29726"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2F73a25b7a084f5e10a0de60c0999ab2baa788206e892ca866e60e94a0099a44c4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Reflexivity, a New York-based startup providing AI research agents for trading desks and institutional investors, has raised a $52 million Series C funding round. The investment was led by the London Stock Exchange Group (LSEG), building on an existing commercial partnership between the two companies.</p><p>The fresh capital will support further product development and expansion of its artificial intelligence tools within financial workflows. Founded in 2019, the company previously secured a $30 million Series B round, reflecting growing adoption and institutional backing for generative AI agents across financial market trading floors.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29572"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69a8acb6d2892f749b4b4520%2F6b15e6893229ecf3d4fa3a8f_Cobalt%2BSeries%2BA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK defence software startup Arondite has raised $30 million in a Series A funding round led by HV Capital. Founded in 2023 by former British Army and Palantir veteran Will Blyth and BAE engineer Rob Underhill, the London-based company develops Cobalt, an interoperability platform that allows military operators to coordinate and manage diverse drones, ground robots, and sensors from a single interface.</p><p>The funding round includes participation from Schroders Capital, Paladin Capital Group, and existing backers Index Ventures, Concept Ventures, and Creator Fund. Arondite will use the capital to accelerate technology development and expand its contract pipeline, following previous multi-million-pound deployments with the British Army and Royal Navy and a recent expansion into Norway.</p>
 <p>Dec 7 · <a href="https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/">tech.eu</a> | <a href="https://www.arondite.com/newsrooms/arondite-announces-30m-series-a-to-accelerate-deployment-of-ai-across-uk-and-allied-forces-in-europe">arondite.com</a></p>
-<br clear="all" />
-
-<h2>Polish AI Startup Viktor Raises $100 Million Series B at $2 Billion Valuation</h2>
-<a name="story-29563"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FohKt066uFhg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Poland-based AI startup Viktor has raised a $100 million Series B funding round led by DST, bringing its valuation to $2 billion. The company builds an AI agent designed to operate as a virtual coworker within business communication platforms.</p><p>The new funding round follows a period of rapid growth for the ten-month-old company, which previously raised a $75 million Series A in May that valued it at $450 million.</p>
-<p>Dec 7 · <a href="https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/">forbes.com</a></p>
-<br clear="all" />
-
-<h2>Kora Security Launches With $20 Million in Seed Funding</h2>
-<a name="story-29559"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpurepng.com%2Fpublic%2Fuploads%2Flarge%2Fv-bucks-dsv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Kora Security has emerged from stealth with $20 million in seed funding led by Team8 and Striker. The Tel Aviv-based startup operates as an applied artificial intelligence partner for enterprise security teams, embedding forward-deployed engineers to build, customize, and run security AI agents using pre-built integrations.</p><p>The funding round includes participation from notable industry executives such as Palo Alto Networks CEO Nikesh Arora and Wiz CEO Assaf Rappaport. Kora plans to allocate the capital toward expanding its managed agent platform and advancing its research initiatives through Kora AI Labs.</p>
-<p>Dec 7 · <a href="https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/">forbes.com</a> | <a href="https://fortune.com/press-releases/kora-security-launches-20-million-seed-funding-applied-ai-partner-2026-12-07/">fortune.com</a></p>
 <br clear="all" />
 
 ---
