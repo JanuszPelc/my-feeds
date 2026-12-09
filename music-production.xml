@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-08T22:43:00+00:00</updated>
+  <updated>2026-12-09T01:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>FRCTL Audio Releases SWRL v2.0 Effect Plugin</title>
+    <link href="https://www.kvraudio.com/news/frctl-audio-releases-swrl-v2-0---adds-modulation-and-tempo-sync-70386?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70386" rel="alternate" />
+    <id>https://www.kvraudio.com/news/frctl-audio-releases-swrl-v2-0---adds-modulation-and-tempo-sync-70386?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70386::v241</id>
+    <published>2026-12-09T01:01:00+00:00</published>
+    <updated>2026-12-09T01:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fswrl-2-0-modulation-1200.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/frctl-audio-releases-swrl-v2-0---adds-modulation-and-tempo-sync-70386?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70386">kvraudio.com</a> | <a href="https://frctlaudio.com/products/swrl">frctlaudio.com</a></small></p><hr/><p>FRCTL Audio has released version 2.0 of SWRL, its movement effect plug-in designed to add width and motion to various audio sources. The updated software runs six effects simultaneously on individual controls, encompassing chorus, spatial rotation, tremolo, reverb, rhythmic pump, and saturation for enhanced sound design capabilities.</p><p>The major update introduces dual LFOs and an envelope follower for dynamic modulation, alongside host tempo synchronization ranging from four bars to 1/32 values. Available in VST3, AU, and CLAP formats for Windows, macOS, and Linux, the plug-in also features a redesigned interface and a free 14-day trial period.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fswrl-2-0-modulation-1200.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 06:16 UTC | #29732</small>]]></content>
+  </entry>
   <entry>
     <title>The Very Loud Indeed Co. Releases Outland IV: Dark Scoring Drones for Kontakt</title>
     <link href="https://www.kvraudio.com/news/the-very-loud-indeed-co-releases-outland-iv-dark-scoring-drones-for-kontakt-70444?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70444" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>FRCTL Audio Releases SWRL v2.0 Effect Plugin</h2>
+<a name="story-29732"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fswrl-2-0-modulation-1200.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>FRCTL Audio has released version 2.0 of SWRL, its movement effect plug-in designed to add width and motion to various audio sources. The updated software runs six effects simultaneously on individual controls, encompassing chorus, spatial rotation, tremolo, reverb, rhythmic pump, and saturation for enhanced sound design capabilities.</p><p>The major update introduces dual LFOs and an envelope follower for dynamic modulation, alongside host tempo synchronization ranging from four bars to 1/32 values. Available in VST3, AU, and CLAP formats for Windows, macOS, and Linux, the plug-in also features a redesigned interface and a free 14-day trial period.</p>
+<p>Dec 9 · <a href="https://www.kvraudio.com/news/frctl-audio-releases-swrl-v2-0---adds-modulation-and-tempo-sync-70386?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70386">kvraudio.com</a> | <a href="https://frctlaudio.com/products/swrl">frctlaudio.com</a></p>
+<br clear="all" />
+
 <h2>The Very Loud Indeed Co. Releases Outland IV: Dark Scoring Drones for Kontakt</h2>
 <a name="story-29716"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Foutland4_productshot_kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Very Loud Indeed Co. has released Outland IV: Dark Scoring Drones, a sound library designed for the full version of Native Instruments Kontakt 6.8 and later. The collection comprises one hundred cinematic drones tailored primarily for dark drama, thrillers, tension scoring, and action projects.</p><p>The sounds respond dynamically to MIDI velocity and modulation, allowing users to reshape the audio into percussive pulses, pads, or leads using integrated envelope, filter, and effects controls. The library includes 24-bit WAV files for use in external samplers and features an introductory price of twenty-nine dollars.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29683"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets-global.website-files.com%2F60356daf4004b0b6c21b41f7%2F657f3991d5cab0208a157190_Vocal-Reverb-Live-Recording-Space-Standard-Dark_musicmanta.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Antares is offering its normally $100 Vocal Reverb plugin completely free of charge for a limited time. The effect processor, which combines spatial simulation with pitch-shifting and saturation tools, is typically priced at a hundred dollars, making this promotional offer a notable opportunity for music producers looking to expand their plugin collections.</p><p>Acquiring the software requires navigating several prerequisites, including creating both an Antares user account and an iLok account for license management. Additionally, participants must opt in to receive marketing emails and recurring promotional text messages, requiring users to weigh the financial savings against the privacy trade-offs of recurring communications.</p>
 <p>Dec 8 · <a href="https://bedroomproducersblog.com/2026/12/08/antares-vocal-reverb/">bedroomproducersblog.com</a> | <a href="https://www.antarestech.com/vocal-reverb-free-signup?utm_source=linktree&utm_medium=social&utm_campaign=subscribe-offer&utm_term=vocal-reverb&utm_content=linktree">antarestech.com</a></p>
-<br clear="all" />
-
-<h2>Bitwig Studio 6.2 Enters Public Beta with Event Modulators and Stem Separation</h2>
-<a name="story-29655"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fbitwig-62%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bitwig has launched the public beta for Bitwig Studio 6.2, introducing Event Modulators that allow single notes and audio events to control parameters per voice. The update also adds built-in, offline stem separation powered by zplane, dividing audio into up to six stems without subscriptions.</p><p>Additional updates include native ARA 2 support with bundled Melodyne Essential for eligible users, saveable Track Presets, and Wayland support for Linux. The public beta is currently available to users with active upgrade plans, with a commercial release scheduled for early next year.</p>
-<p>Dec 8 · <a href="https://musictech.com/news/music/bitwig-studio-6-2-enters-beta/">musictech.com</a> | <a href="https://www.bitwig.com/whats-new/#stem-workflows">bitwig.com</a></p>
 <br clear="all" />
 
 ---

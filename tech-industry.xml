@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-08T23:57:00+00:00</updated>
+  <updated>2026-12-09T00:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>ByteDance CEO Rubo Liang Takes Direct Control of AI Unit Seed</title>
+    <link href="https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals" rel="alternate" />
+    <id>https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals::v241</id>
+    <published>2026-12-09T00:05:00+00:00</published>
+    <updated>2026-12-09T00:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-odg%21%2Cw_2400%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1fd93e01-5fd0-4f23-900e-8272f5c79194_1456x1092.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals">theinformation.com</a></small></p><hr/><p>ByteDance CEO Rubo Liang is taking direct control of the company's Seed AI division as it attempts to keep pace with industry competitors like DeepSeek and Moonshot AI. The structural shift follows directives from ByteDance founder Zhang Yiming prohibiting the use of model distillation.</p><p>The restriction on distillation requires the team to develop models through original training rather than leveraging existing models from rivals. This policy risks temporarily slowing progress as the company pursues competitive parity in artificial intelligence development.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-odg%21%2Cw_2400%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1fd93e01-5fd0-4f23-900e-8272f5c79194_1456x1092.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 06:11 UTC | #29699</small>]]></content>
+  </entry>
   <entry>
     <title>Reddit Expands Age Prediction and Teen Restrictions Globally</title>
     <link href="https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions" rel="alternate" />

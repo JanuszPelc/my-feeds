@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>ByteDance CEO Rubo Liang Takes Direct Control of AI Unit Seed</h2>
+<a name="story-29699"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-odg%21%2Cw_2400%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1fd93e01-5fd0-4f23-900e-8272f5c79194_1456x1092.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>ByteDance CEO Rubo Liang is taking direct control of the company's Seed AI division as it attempts to keep pace with industry competitors like DeepSeek and Moonshot AI. The structural shift follows directives from ByteDance founder Zhang Yiming prohibiting the use of model distillation.</p><p>The restriction on distillation requires the team to develop models through original training rather than leveraging existing models from rivals. This policy risks temporarily slowing progress as the company pursues competitive parity in artificial intelligence development.</p>
+<p>Dec 9 · <a href="https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Reddit Expands Age Prediction and Teen Restrictions Globally</h2>
 <a name="story-29690"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent.api.news%2Fv3%2Fimages%2Fbin%2F3530a47346aa44aa7cd3466440b109be&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Reddit is globally expanding its age prediction technology and platform restrictions to accounts estimated to be between 13 and 17 years old. The system uses signals like account age, email addresses, posts, comments, and subscriptions to estimate user ages and automatically apply safeguards without requiring self-reporting.</p><p>The enforced safeguards block access to mature content, disable public profiles and followers, restrict chat capabilities, and enforce mandatory quiet hours by muting push notifications overnight. Users incorrectly flagged as teens can verify their age using app stores, a government ID, or a selfie submitted to third-party provider Persona.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29593"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fuk-eyes-under-16-social-media-ban.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK government has confirmed that children under the age of 16 will be barred from holding social media accounts starting 26 May. Platforms with over one million active users featuring infinite scroll or user-generated content are expected to comply, while gaming, e-commerce, and messaging services are exempt.</p><p>Overseen by regulator Ofcom, non-compliant companies face fines up to £18 million or 10% of global revenue, alongside potential site blocks. Tech firms must identify their inclusion by the end of April and implement effective age verification, though legal experts raise questions regarding enforcement and privacy protections.</p>
 <p>Dec 7 · <a href="https://www.bbc.com/news/articles/c6ly59eq830po">bbc.com</a></p>
-<br clear="all" />
-
-<h2>New York City Tops Bay Area in Emerging Venture Capital Fund Closes</h2>
-<a name="story-29578"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.alleywatch.com%2Fwp-content%2Fuploads%2F2018%2F06%2FNYC-startup-vc-Funding-MAY-2018.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>New York has surpassed the San Francisco Bay Area in the number of emerging manager venture capital fund closes for the first time in over twenty years. This shift occurs as artificial intelligence investments concentrate capital into larger, established firms in the Bay Area, making it significantly harder for emerging managers to secure early-stage funding locally.</p><p>The trend highlights a shifting dynamic in venture capital distribution as traditional hubs grapple with capital concentration. While major Silicon Valley institutions capture the vast majority of large-scale AI funding rounds, New York's emerging managers are finding increased traction and support from limited partners looking for portfolio diversification.</p>
-<p>Dec 7 · <a href="https://pitchbook.com/news/articles/as-ai-swallows-san-francisco-emerging-vcs-find-refuge-in-the-big-apple">pitchbook.com</a></p>
 <br clear="all" />
 
 ---
