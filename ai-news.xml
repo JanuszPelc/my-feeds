@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-08T20:36:00+00:00</updated>
+  <updated>2026-12-08T21:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Meta AI Releases Muse Ember 1.1</title>
+    <link href="https://research.meta.ai/blog/muse-ember-1-1" rel="alternate" />
+    <id>https://research.meta.ai/blog/muse-ember-1-1::v241</id>
+    <published>2026-12-08T21:17:00+00:00</published>
+    <updated>2026-12-08T21:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fjf.x.com%2Fimages%2Fmedia-preview%2F2130332900449001661&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://research.meta.ai/blog/muse-ember-1-1">research.meta.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yg0x01/muse_ember_11_is_out_free_for_the_next_week_on/">r/singularity</a></small></p><hr/><p>Meta AI has released Muse Ember 1.1, an updated artificial intelligence model designed to deliver higher performance across agent tasks, coding, and multimodal workflows at about half the cost per task of its predecessor. The new model features an optimized architecture that significantly reduces the cost penalty for processing long contexts.</p><p>Available immediately on the Meta Model API and Muse Code, Muse Ember 1.1 is free through December 15 before shifting to reduced standard pricing. Meta evaluated the model under its Superintelligence Scaling Framework, reporting it stayed below high-risk thresholds for chemical, biological, and cybersecurity risks following standard mitigations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fjf.x.com%2Fimages%2Fmedia-preview%2F2130332900449001661&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 02:34 UTC | #29661</small>]]></content>
+  </entry>
   <entry>
     <title>Unsloth Releases Qwen4 Part 2 Update with Performance and Training Enhancements</title>
     <link href="https://unsloth.ai/docs/new/changelog#qwen4-part-2" rel="alternate" />

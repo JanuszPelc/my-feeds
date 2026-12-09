@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Meta AI Releases Muse Ember 1.1</h2>
+<a name="story-29661"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjf.x.com%2Fimages%2Fmedia-preview%2F2130332900449001661&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta AI has released Muse Ember 1.1, an updated artificial intelligence model designed to deliver higher performance across agent tasks, coding, and multimodal workflows at about half the cost per task of its predecessor. The new model features an optimized architecture that significantly reduces the cost penalty for processing long contexts.</p><p>Available immediately on the Meta Model API and Muse Code, Muse Ember 1.1 is free through December 15 before shifting to reduced standard pricing. Meta evaluated the model under its Superintelligence Scaling Framework, reporting it stayed below high-risk thresholds for chemical, biological, and cybersecurity risks following standard mitigations.</p>
+<p>Dec 8 · <a href="https://research.meta.ai/blog/muse-ember-1-1">research.meta.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yg0x01/muse_ember_11_is_out_free_for_the_next_week_on/">r/singularity</a></p>
+<br clear="all" />
+
 <h2>Unsloth Releases Qwen4 Part 2 Update with Performance and Training Enhancements</h2>
 <a name="story-29736"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-08653fde661c373b77994c8c559714d8_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Unsloth has released the Qwen4 Part 2 update, featuring optimizations for the Qwen4 35B-A3B local model, which includes a 1M-token context window and vision capabilities. The update introduces faster decoding across NVIDIA, AMD, and Mac hardware, alongside new GGUF LoRA and INT8 training options.</p><p>Additional improvements include new inference engines like ExLlamaV3 and Strata, enhanced tool chat prompt caching, and faster image and video processing capabilities. The release also brings desktop integration updates for Windows and macOS, expanding deployment and fine-tuning options for local users.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29528"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.onestopndt.com%2Fp%2Fuploads%2Fndt-articles%2Foriginal%2FNondestructivetestingmethodsforraildefectsdetection20260513155715.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Network Rail operates a converted high-speed inspection train to monitor its rail network, generating approximately 7 terabytes of data during daily 450-mile runs. The specialized monitoring vehicle captures high-volume track imagery and sensor readings to identify structural anomalies and prevent derailments.</p><p>While automated data collection and analysis systems significantly enhance maintenance efficiency, the integration of artificial intelligence introduces risks such as hallucinations and false-positive alerts. These inaccuracies require careful validation by engineering teams to ensure critical infrastructure defects are correctly addressed without causing unnecessary operational disruptions.</p>
 <p>Dec 7 · <a href="https://www.ft.com/content/ebdc6568-daed-4529-a297-d5a9938970ab">ft.com</a> | <a href="https://www.networkrail.co.uk/running-the-railway/looking-after-the-railway/our-fleet-machines-and-vehicles/new-measurement-train-nmt/">networkrail.co.uk</a></p>
-<br clear="all" />
-
-<h2>Mining Industry Adopts Artificial Intelligence to Accelerate Critical Metal Discoveries</h2>
-<a name="story-29522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.zyrosite.com%2Fcdn-cgi%2Fimage%2Fformat%3Dauto%2Cw%3D1440%2Ch%3D756%2Cfit%3Dcrop%2Cf%3Djpeg%2FdJo6gMgBa5czPqPr%2Fe2358937-e7c8-46de-bffb-6ab6de164f87-Yg24vEjoX7hnXnNo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The global mining industry is increasingly deploying artificial intelligence to accelerate the discovery of critical minerals such as lithium, copper, and rare earth elements. By analyzing complex geological data, the technology allows companies to locate promising deposits more efficiently than traditional exploration methods.</p><p>In addition to new discoveries, artificial intelligence is being utilized to improve metal recovery rates at existing mining operations. These applications aim to optimize extraction processes and help supply chains keep pace with rising demand for materials vital to the energy transition.</p>
-<p>Dec 7 · <a href="https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a">ft.com</a></p>
 <br clear="all" />
 
 ---
