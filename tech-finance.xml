@@ -3,9 +3,27 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-09T02:07:00+00:00</updated>
+  <updated>2026-12-09T02:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Reflexivity Raises $52 Million Series C Led by LSEG</title>
+    <link href="https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c?st=UVvmUU&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c?st=UVvmUU&amp;reflink=desktopwebshare_permalink::v241</id>
+    <published>2026-12-09T02:16:00+00:00</published>
+    <updated>2026-12-09T02:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2F73a25b7a084f5e10a0de60c0999ab2baa788206e892ca866e60e94a0099a44c4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c?st=UVvmUU&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>Reflexivity, a New York-based startup providing AI research agents for trading desks and institutional investors, has raised a $52 million Series C funding round. The investment was led by the London Stock Exchange Group (LSEG), building on an existing commercial partnership between the two companies.</p><p>The fresh capital will support further product development and expansion of its artificial intelligence tools within financial workflows. Founded in 2019, the company previously secured a $30 million Series B round, reflecting growing adoption and institutional backing for generative AI agents across financial market trading floors.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2F73a25b7a084f5e10a0de60c0999ab2baa788206e892ca866e60e94a0099a44c4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 09:41 UTC | #29726</small>]]></content>
+  </entry>
+  <entry>
+    <title>Mecka Raises $126 Million Series C at $1.4 Billion Valuation</title>
+    <link href="https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/" rel="alternate" />
+    <id>https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/::v241</id>
+    <published>2026-12-09T02:15:00+00:00</published>
+    <updated>2026-12-09T02:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.lebigdata.fr%2Fwp-content%2Fuploads%2F2026%2F06%2FMecka-AI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/">forbes.com</a></small></p><hr/><p>New York-based robotics data startup Mecka has secured a $126 million Series C funding round led by Lightspeed Venture Partners. The substantial investment elevates the company's total valuation to $1.4 billion, arriving just two months after its previous venture funding milestone.</p><p>Mecka specializes in developing specialized tactile gloves and body sensors designed to capture precise human movement and interaction data. This information is utilized to train artificial intelligence models for humanoid robots and physical automation systems, addressing the industry's rapidly growing demand for training datasets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.lebigdata.fr%2Fwp-content%2Fuploads%2F2026%2F06%2FMecka-AI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 09:37 UTC | #29727</small>]]></content>
+  </entry>
   <entry>
     <title>SEC Proposes Rule Changes for Broker-Dealers on Cryptoasset Custody</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets" rel="alternate" />

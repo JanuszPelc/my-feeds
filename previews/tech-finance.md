@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Reflexivity Raises $52 Million Series C Led by LSEG</h2>
+<a name="story-29726"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2F73a25b7a084f5e10a0de60c0999ab2baa788206e892ca866e60e94a0099a44c4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Reflexivity, a New York-based startup providing AI research agents for trading desks and institutional investors, has raised a $52 million Series C funding round. The investment was led by the London Stock Exchange Group (LSEG), building on an existing commercial partnership between the two companies.</p><p>The fresh capital will support further product development and expansion of its artificial intelligence tools within financial workflows. Founded in 2019, the company previously secured a $30 million Series B round, reflecting growing adoption and institutional backing for generative AI agents across financial market trading floors.</p>
+<p>Dec 9 · <a href="https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c?st=UVvmUU&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
+<h2>Mecka Raises $126 Million Series C at $1.4 Billion Valuation</h2>
+<a name="story-29727"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.lebigdata.fr%2Fwp-content%2Fuploads%2F2026%2F06%2FMecka-AI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>New York-based robotics data startup Mecka has secured a $126 million Series C funding round led by Lightspeed Venture Partners. The substantial investment elevates the company's total valuation to $1.4 billion, arriving just two months after its previous venture funding milestone.</p><p>Mecka specializes in developing specialized tactile gloves and body sensors designed to capture precise human movement and interaction data. This information is utilized to train artificial intelligence models for humanoid robots and physical automation systems, addressing the industry's rapidly growing demand for training datasets.</p>
+<p>Dec 9 · <a href="https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/">forbes.com</a></p>
+<br clear="all" />
+
 <h2>SEC Proposes Rule Changes for Broker-Dealers on Cryptoasset Custody</h2>
 <a name="story-29714"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FlNq7rhN9VwQ8yPLIalbSU2pI1Y.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. Securities and Exchange Commission proposed rule changes allowing broker-dealers to more easily hold customer digital assets, including tokenized securities, stablecoins, Bitcoin, and Ether. The framework updates net capital, books and records, and customer protection requirements for regulated financial firms.</p><p>The regulatory package introduces a dedicated customer protection rule specifically for non-security cryptoassets. According to SEC Chairman Paul Atkins, the updates establish a clear pathway for financial intermediaries to custody digital assets safely while maintaining separate reserves against price volatility.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29559"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpurepng.com%2Fpublic%2Fuploads%2Flarge%2Fv-bucks-dsv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Kora Security has emerged from stealth with $20 million in seed funding led by Team8 and Striker. The Tel Aviv-based startup operates as an applied artificial intelligence partner for enterprise security teams, embedding forward-deployed engineers to build, customize, and run security AI agents using pre-built integrations.</p><p>The funding round includes participation from notable industry executives such as Palo Alto Networks CEO Nikesh Arora and Wiz CEO Assaf Rappaport. Kora plans to allocate the capital toward expanding its managed agent platform and advancing its research initiatives through Kora AI Labs.</p>
 <p>Dec 7 · <a href="https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/">forbes.com</a> | <a href="https://fortune.com/press-releases/kora-security-launches-20-million-seed-funding-applied-ai-partner-2026-12-07/">fortune.com</a></p>
-<br clear="all" />
-
-<h2>Verizon Agrees to Acquire Fidium for $6.5 Billion</h2>
-<a name="story-29557"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.5gamericas.org%2Fwp-content%2Fuploads%2F2023%2F03%2F2-5-GHz-Band-Plan.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Verizon Communications Inc. has agreed to acquire broadband operator Fidium Holdings for approximately $6.5 billion to expand its home internet footprint and offer bundled services. In a separate agreement, the company is purchasing mid-band wireless spectrum licenses across 98 markets from Array Digital Infrastructure for $1.5 billion.</p><p>The combined transactions aim to meet rising consumer demand for converged connectivity by integrating fiber-optic broadband and additional wireless capacity. The deals are expected to close in early 2028 pending regulatory approvals.</p>
-<p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/verizon-agrees-to-buy-fidium-for-about-6-5-billion">bloomberg.com</a> | <a href="https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum">verizon.com</a></p>
-<br clear="all" />
-
-<h2>Nasdaq and NYSE Arca Launch 23/5 Trading</h2>
-<a name="story-29555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHY2fyk-XQAAj1LZ%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nasdaq and NYSE Arca are launching 23/5 trading, introducing an overnight session from 9 p.m. to 4 a.m. ET with a one-hour maintenance pause. The transition marks a major shift for traditional U.S. stock exchanges toward nearly continuous market access.</p><p>Driven by growing demand for on-demand financial services and competition from 24/7 crypto markets, the expanded schedule allows investors to respond immediately to breaking news and earnings outside normal hours. Analysts note, however, that overnight liquidity may initially remain thin, potentially resulting in wider bid-ask spreads and higher volatility on lower volumes.</p>
-<p>Dec 7 · <a href="https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html">cnbc.com</a> | <a href="https://www.nasdaq.com/23-5-trading">nasdaq.com</a> | <a href="https://news.ycombinator.com/item?id=50786706">hacker news</a></p>
 <br clear="all" />
 
 ---
