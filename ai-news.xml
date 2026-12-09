@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>OpenRouter Publishes State of AI 2026 Report</title>
+    <link href="https://openrouter.ai/state-of-ai/2026" rel="alternate" />
+    <id>https://openrouter.ai/state-of-ai/2026::v241</id>
+    <published>2026-12-08T23:58:00+00:00</published>
+    <updated>2026-12-08T23:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthe-decoder.com%2Fwp-content%2Fuploads%2F2026%2F08%2Ftoken_usage_openrouter_agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://openrouter.ai/state-of-ai/2026">openrouter.ai</a> | <a href="https://news.ycombinator.com/item?id=50810899">hacker news</a></small></p><hr/><p>OpenRouter has released its State of AI 2026 report, analyzing platform data across 3.13 quadrillion tokens and 209 billion requests from December 2025 through November 2026. The findings highlight a massive expansion in token usage driven largely by the explosive growth of autonomous agents.</p><p>Autonomous agents accounted for 79 percent of platform tokens by November 2026, overtaking human users early in the year. Meanwhile, open-weight models captured the majority of token volume at 78 percent, though closed-weight models continued to capture the majority of overall financial spend.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthe-decoder.com%2Fwp-content%2Fuploads%2F2026%2F08%2Ftoken_usage_openrouter_agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 05:21 UTC | #29693</small>]]></content>
+  </entry>
+  <entry>
     <title>Moonshot AI Kimi K3.1 Pro Performs Comparably to Claude Mythos 5 on UK AISI Cyber Ranges</title>
     <link href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" rel="alternate" />
     <id>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges::v241</id>

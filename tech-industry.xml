@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-08T23:12:00+00:00</updated>
+  <updated>2026-12-08T23:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Reddit Expands Age Prediction and Teen Restrictions Globally</title>
+    <link href="https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions" rel="alternate" />
+    <id>https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions::v241</id>
+    <published>2026-12-08T23:57:00+00:00</published>
+    <updated>2026-12-08T23:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcontent.api.news%2Fv3%2Fimages%2Fbin%2F3530a47346aa44aa7cd3466440b109be&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions">theverge.com</a> | <a href="https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit">redditinc.com</a></small></p><hr/><p>Reddit is globally expanding its age prediction technology and platform restrictions to accounts estimated to be between 13 and 17 years old. The system uses signals like account age, email addresses, posts, comments, and subscriptions to estimate user ages and automatically apply safeguards without requiring self-reporting.</p><p>The enforced safeguards block access to mature content, disable public profiles and followers, restrict chat capabilities, and enforce mandatory quiet hours by muting push notifications overnight. Users incorrectly flagged as teens can verify their age using app stores, a government ID, or a selfie submitted to third-party provider Persona.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent.api.news%2Fv3%2Fimages%2Fbin%2F3530a47346aa44aa7cd3466440b109be&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 05:17 UTC | #29690</small>]]></content>
+  </entry>
   <entry>
     <title>Vevo to Shut Down Video Service and Wind Down Operations in Early 2027</title>
     <link href="https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/" rel="alternate" />

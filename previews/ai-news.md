@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenRouter Publishes State of AI 2026 Report</h2>
+<a name="story-29693"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthe-decoder.com%2Fwp-content%2Fuploads%2F2026%2F08%2Ftoken_usage_openrouter_agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenRouter has released its State of AI 2026 report, analyzing platform data across 3.13 quadrillion tokens and 209 billion requests from December 2025 through November 2026. The findings highlight a massive expansion in token usage driven largely by the explosive growth of autonomous agents.</p><p>Autonomous agents accounted for 79 percent of platform tokens by November 2026, overtaking human users early in the year. Meanwhile, open-weight models captured the majority of token volume at 78 percent, though closed-weight models continued to capture the majority of overall financial spend.</p>
+<p>Dec 8 · <a href="https://openrouter.ai/state-of-ai/2026">openrouter.ai</a> | <a href="https://news.ycombinator.com/item?id=50810899">hacker news</a></p>
+<br clear="all" />
+
 <h2>Moonshot AI Kimi K3.1 Pro Performs Comparably to Claude Mythos 5 on UK AISI Cyber Ranges</h2>
 <a name="story-29668"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F663bd486c5e4c81588db7a48%2F6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK Artificial Intelligence Security Institute reports that Moonshot AI’s open-weight Kimi K3.1 Pro model performs comparably to Anthropic’s Claude Mythos 5 across new, hardened cyber ranges. In evaluations, Kimi K3.1 Pro completed simulated corporate network attacks end-to-end and did not refuse any of the offensive cyber tasks assigned.</p><p>While neither model successfully compromised a highly secured network without planted paths, the findings highlight that high-level offensive cyber capabilities are rapidly entering open-weight models within months of frontier closed-weight releases. This narrowing gap underscores the growing urgency for organizations to implement robust baseline cybersecurity controls.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29570"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdt-cdn.net%2Fwp-content%2Fuploads%2F2025%2F05%2FInfographic_Agent-to-agent_2_web-res-version.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia, Microsoft, OpenAI and productivity startup Notion are forming a consortium aimed at letting users exchange data and context between different AI agents. The four companies published a letter on December 7 committing to expand support for both new and existing standards that let data, context and instructions move across agents, and inviting other AI software makers to join. Companies that do not join can still improve compatibility by working with an application programming interface.</p><p>The effort targets one of the biggest friction points in enterprise agent adoption: context, instructions and agent configuration are typically locked inside a single vendor's product, forcing users to re-teach or rebuild an agent when switching tools. Coverage of the announcement describes it as a working group and pledge rather than a published specification, with no named new standard or release date yet, and notes it is distinct from the earlier August agreement among OpenAI and four other companies on a shared standard for agent plugins.</p>
 <p>Dec 7 · <a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Meta Launches Muse Personal AI Agent in the EU</h2>
-<a name="story-29553"><img src="https://wsrv.nl/?url=https%3A%2F%2Fansonpj.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fmeta-muse-ai-agent-mascot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta has released its personal AI agent, Muse, in the European Union for users aged 18 and older. Powered by the Muse Spark model, the agent is designed to execute multi-step, real-world tasks across connected applications, including booking travel, shopping, and managing schedules through integrations with global and local EU partners.</p><p>Available on iOS, Android, and web browsers with upcoming support for Meta's AI glasses, Muse operates inside a dedicated cloud virtual machine to isolate user data from Meta's advertising systems and other services. Users retain control over permissions, data retention, and app connectors, and can use the base version for free while optional subscription tiers provide advanced capabilities.</p>
-<p>Dec 7 · <a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/">about.fb.com</a></p>
 <br clear="all" />
 
 ---

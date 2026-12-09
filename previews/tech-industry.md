@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Reddit Expands Age Prediction and Teen Restrictions Globally</h2>
+<a name="story-29690"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent.api.news%2Fv3%2Fimages%2Fbin%2F3530a47346aa44aa7cd3466440b109be&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Reddit is globally expanding its age prediction technology and platform restrictions to accounts estimated to be between 13 and 17 years old. The system uses signals like account age, email addresses, posts, comments, and subscriptions to estimate user ages and automatically apply safeguards without requiring self-reporting.</p><p>The enforced safeguards block access to mature content, disable public profiles and followers, restrict chat capabilities, and enforce mandatory quiet hours by muting push notifications overnight. Users incorrectly flagged as teens can verify their age using app stores, a government ID, or a selfie submitted to third-party provider Persona.</p>
+<p>Dec 8 · <a href="https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions">theverge.com</a> | <a href="https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit">redditinc.com</a></p>
+<br clear="all" />
+
 <h2>Vevo to Shut Down Video Service and Wind Down Operations in Early 2027</h2>
 <a name="story-29688"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsifterfund.com%2Fwp-content%2Fuploads%2Frecorder-music-market-shares-by-revenue-umg-sony-warner-1024x583.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Music video platform Vevo announced it will wind down operations, concluding a 17-year run in the digital music video landscape. The phased closure of its sales and video operations will take place through the first quarter of 2027, with co-owners Sony Music and Universal Music Group managing the transition.</p><p>Launched in December 2009, Vevo employs approximately 400 staff and specializes in selling advertising against official music videos on YouTube while producing original programming. Following the shutdown, all artist videos will remain available on their official YouTube channels as sales operations transition to its parent record labels.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29578"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.alleywatch.com%2Fwp-content%2Fuploads%2F2018%2F06%2FNYC-startup-vc-Funding-MAY-2018.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New York has surpassed the San Francisco Bay Area in the number of emerging manager venture capital fund closes for the first time in over twenty years. This shift occurs as artificial intelligence investments concentrate capital into larger, established firms in the Bay Area, making it significantly harder for emerging managers to secure early-stage funding locally.</p><p>The trend highlights a shifting dynamic in venture capital distribution as traditional hubs grapple with capital concentration. While major Silicon Valley institutions capture the vast majority of large-scale AI funding rounds, New York's emerging managers are finding increased traction and support from limited partners looking for portfolio diversification.</p>
 <p>Dec 7 · <a href="https://pitchbook.com/news/articles/as-ai-swallows-san-francisco-emerging-vcs-find-refuge-in-the-big-apple">pitchbook.com</a></p>
-<br clear="all" />
-
-<h2>Instinct and DoorDash Partner for AI Agent-Led Deliveries</h2>
-<a name="story-29595"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjf.x.com%2Fimages%2Fmedia-preview%2F2097443132816396649&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>DoorDash and AI startup Instinct have partnered to allow users to place restaurant, grocery, and retail orders through Instinct's AI agent via text message. Announced by Instinct CEO Noah Shinn, the integration lets users connect their DoorDash accounts and text requests directly to the agent without opening the DoorDash app.</p><p>The AI agent can integrate contextual details from users' digital lives, such as extracting event dates and addresses from invitations or processing screenshots of recipes and grocery lists to populate carts. While DoorDash has increasingly pursued automation, including expanded drone delivery partnerships with Wing, consumer adoption of AI agents for commerce remains extremely low across the industry.</p>
-<p>Dec 7 · <a href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
