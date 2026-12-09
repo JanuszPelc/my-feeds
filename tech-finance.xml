@@ -3,9 +3,27 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-08T17:05:00+00:00</updated>
+  <updated>2026-12-08T20:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Concept Raises $18 Million in Seed Funding to Launch AI Agent Operator</title>
+    <link href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/::v241</id>
+    <published>2026-12-08T20:33:00+00:00</published>
+    <updated>2026-12-08T20:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.salesforce.com%2Fblog%2Fwp-content%2Fuploads%2Fsites%2F2%2F2025%2F04%2FTSK-40733_Inline-1.png%3Fw%3D1500&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/">techcrunch.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-8-concept-raises-18-million-led-by-andreessen-horowitz-to-build-company-aligned-ai-agents">financialcontent.com</a></small></p><hr/><p>Applied AI research startup Concept has emerged from stealth with $18 million in seed funding led by Andreessen Horowitz. The company launched Operator, an enterprise AI agent designed to function like a human worker by undergoing a structured onboarding process that includes a mission, job description, and specific tool access.</p><p>Unlike plug-and-play AI tools, Operator is pre-trained with a focus on communication skills and corporate alignment to address the contextual gaps that often hinder enterprise agents. The funding will be used to expand deployment, building on early-stage implementations at startups like Mecka and Backblaze.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.salesforce.com%2Fblog%2Fwp-content%2Fuploads%2Fsites%2F2%2F2025%2F04%2FTSK-40733_Inline-1.png%3Fw%3D1500&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 01:45 UTC | #29702</small>]]></content>
+  </entry>
+  <entry>
+    <title>Epana Raises $118 Million in Series A Funding for Autoimmune Disease Treatments</title>
+    <link href="https://www.wsj.com/pro/venture-capital/ai-biotech-gets-118-million-aiming-to-arrest-autoimmune-diseases-08e62da4" rel="alternate" />
+    <id>https://www.wsj.com/pro/venture-capital/ai-biotech-gets-118-million-aiming-to-arrest-autoimmune-diseases-08e62da4::v241</id>
+    <published>2026-12-08T20:10:00+00:00</published>
+    <updated>2026-12-08T20:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.ijpsjournal.com%2Fuploads%2Farticle_images%2Fckeditor_6a3b58fd19dae8.39308356.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/pro/venture-capital/ai-biotech-gets-118-million-aiming-to-arrest-autoimmune-diseases-08e62da4">wsj.com</a> | <a href="https://www.epana.bio/news/epana-launches-with-118-million">epana.bio</a></small></p><hr/><p>Epana has emerged from stealth with $118 million in Series A funding to develop precision immunology therapies for autoimmune and inflammatory conditions. The company utilizes artificial intelligence and proprietary data, including its GAIA foundation model of human immunity, to target disease-causing immune cells while leaving healthy ones intact.</p><p>The financing will support the biotech firm as it advances its drug candidates toward clinical trials. Current standard treatments often rely on broad immunosuppression, and Epana aims to provide durable remissions by selectively intervening in immune pathways without compromising overall immune function.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ijpsjournal.com%2Fuploads%2Farticle_images%2Fckeditor_6a3b58fd19dae8.39308356.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 01:42 UTC | #29650</small>]]></content>
+  </entry>
   <entry>
     <title>Atom Computing Raises $355 Million in Series D Funding Round</title>
     <link href="https://www.reuters.com/technology/quantum-computing-firm-atom-valued-6-billion-latest-funding-round-2026-12-08/" rel="alternate" />
