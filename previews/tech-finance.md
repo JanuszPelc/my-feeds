@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Exa Secures $500 Million Series D at $7 Billion Valuation</h2>
+<a name="story-29780"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexa.ai%2Fimages%2Fblog%2FRL%2Fhero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Exa, a search platform specifically designed for AI agents, has raised $500 million in a Series D funding round led by Menlo Ventures. The financing values the startup at $7 billion, reflecting rapid growth as investors bet on an increasing volume of automated queries from AI agents rather than human users.</p><p>Founded in 2021 by Harvard alumni Will Bryk and Jeffrey Wang, Exa indexes data specifically for machine reasoning rather than human consumption. The company plans to use the fresh capital to scale its infrastructure, building on thousands of existing enterprise customers including Amazon Web Services and Vercel.</p>
+<p>Dec 9 · <a href="https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/">fortune.com</a> | <a href="https://exa.ai/blog/announcing-series-d">exa.ai</a></p>
+<br clear="all" />
+
 <h2>Fig Founder Brendan Falk&#x27;s Startup Hercules Raises $41 Million in Series A Funding</h2>
 <a name="story-29813"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHercules-demo-hospital.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hercules, an AI app builder startup founded by Fig creator Brendan Falk, has raised $41 million in a Series A funding round led by General Catalyst. The round brings the company's total funding to $46 million, following an earlier undisclosed seed investment from Andreessen Horowitz.</p><p>Unlike consumer-focused vibe-coding platforms, Hercules targets traditional industries like construction, logistics, and manufacturing to build custom enterprise software. The San Francisco-based company provides its own underlying infrastructure and aims to compete directly with legacy enterprise platforms like Salesforce, SAP, and ServiceNow by optimizing business workflows.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29638"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FApp-Store-Image.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bites, an AI-native food ordering platform co-founded by former Grubhub CEO Matt Maloney, has raised $6 million in a seed funding round led by Google Ventures. The startup connects consumers directly with restaurants through its app and AI assistants, bypassing traditional third-party delivery marketplaces to eliminate high commissions.</p><p>Launched to combat soaring delivery markups, Bites charges a flat fee per order while routing deliveries through restaurant-managed providers. The company plans to use the capital from GV for national expansion, aiming to scale its network from over 100,000 restaurants to hundreds of thousands more in the coming months.</p>
 <p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Inco AI Raises $45 Million Seed to Optimize AI Inference With Agents</h2>
-<a name="story-29628"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabcnews.com.np%2Fshare-card%2F194733.jpg%3Fv%3D1796728073%26r%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Palo Alto-based Inco AI raised $45 million in a seed round led by B Capital, E14 and Tectonic to sell optimized inference as a service, using its own AI agents to tune how models run on customer workloads. The ~six-month-old startup was founded by MIT alumni Lucas Liebenwein and Zhijian Liu, and builds on DFlash, an open-source speculative decoding framework from Liu's UC San Diego lab.</p><p>Inco says it serves roughly 4 trillion tokens daily, with revenue run rate nearly doubling monthly since August and enterprises making up 70–80% of volume; one robotics customer's video throughput reportedly rose from a few hundred hours weekly to over a thousand daily. Liebenwein argues the moat is accumulated engineering expertise, while noting inference scaling requires constant, expensive infrastructure spending and careful on-peak versus off-peak utilization management.</p>
-<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/">techcrunch.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-8-inco-ai-emerges-from-stealth-with-45-million-seed-round-to-help-solve-the-agentic-ai-inference-bottleneck">financialcontent.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Sampleson Releases Stretchable Infinite Sustain Cinematic Piano Plugin</h2>
+<a name="story-29814"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstretchable-ui.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sampleson has released Stretchable, a modeled grand piano plugin for macOS and Windows available in AU and VST3 formats. Powered by the newly developed Dense Spectral Modeling Engine, the instrument allows users to continuously transform traditional piano notes into infinitely sustained cinematic soundscapes using a single real-time slider control.</p><p>The software reconstructs the residual sound of the piano—including hammer strikes and body resonance—directly from the spectrum rather than using filtered noise or recordings. It also includes a cinematic effects module with eight selectable intervals for tonal tension control, and is currently offered at an introductory price.</p>
+<p>Dec 9 · <a href="https://www.kvraudio.com/news/sampleson-releases-stretchable---infinite-sustain-cinematic-piano-au-and-vst3-70464?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70464">kvraudio.com</a> | <a href="https://sampleson.com/stretchable.html">sampleson.com</a></p>
+<br clear="all" />
+
 <h2>Sound Dust Releases Naive Test Drive Free Tape Instrument for Kontakt</h2>
 <a name="story-29800"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjM7gXjvwAew%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sound Dust has released Naive Test Drive, a free tape-layered instrument designed for the full version of Native Instruments Kontakt. The library maps eight tape repeats recorded through a Roland Space Echo to keyboard velocity layers, giving softer notes more degradation and harder hits a cleaner sound.</p><p>The free version includes a single sound cell featuring a Yamaha TQ5 FM patch, a fake choir, and a 1970s calculator piano source. An inverse Underdub switch reverses the velocity response, providing a distinctive and creative sonic option for ambient and lo-fi music production.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29709"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmutant-piano-gui-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>FrozenPlain has released Mutant Piano, a dark cinematic scoring instrument created in collaboration with composer Richard Wells. Built from a dismantled grand piano recorded at Air-Edel Studios, the library features unconventional sounds produced by striking, scraping, and hammering the instrument's strings, frame, and wooden body directly.</p><p>Designed for genres like horror and ambient music, the software includes over 300 source samples, 360 composer-crafted presets, a Trash Kit drum kit, and three independent layers per patch equipped with granular synthesis and effects. Mutant Piano runs on the free open-source Floe platform and costs £129 until January 31, 2027.</p>
 <p>Dec 8 · <a href="https://www.kvraudio.com/news/frozenplain-releases-mutant-piano---dark-cinematic-scoring-instrument-built-from-one-grand-piano-70421?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70421">kvraudio.com</a> | <a href="https://www.frozenplain.com/product/mutant-piano">frozenplain.com</a></p>
-<br clear="all" />
-
-<h2>Wide Blue Sound Updates Tracer Oscilloscope Plugin to Version 1.1.2</h2>
-<a name="story-29710"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftracer-hq.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Wide Blue Sound has released version 1.1.2 of Tracer, its beat-synced oscilloscope plugin for digital audio workstations. The update introduces several workflow improvements and format enhancements, focusing on timing precision, grid alignment, and better compatibility with Pro Tools on Windows systems.</p><p>Key additions include a grid snap distance feature that displays how far a transient is off the grid in milliseconds when hovering in bar mode, enabling producers to use the value as a track delay. Additionally, the update adds quarter- and eighth-note grid lines and enables interface resizing within Pro Tools.</p>
-<p>Dec 8 · <a href="https://www.kvraudio.com/news/wide-blue-sound-updates-tracer-beat-synced-oscilloscope-plugin-to-v1-1-2-70442?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70442">kvraudio.com</a> | <a href="https://www.widebluesound.com/tracer/">widebluesound.com</a></p>
 <br clear="all" />
 
 ---

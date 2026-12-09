@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-09T13:40:00+00:00</updated>
+  <updated>2026-12-09T17:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Sampleson Releases Stretchable Infinite Sustain Cinematic Piano Plugin</title>
+    <link href="https://www.kvraudio.com/news/sampleson-releases-stretchable---infinite-sustain-cinematic-piano-au-and-vst3-70464?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70464" rel="alternate" />
+    <id>https://www.kvraudio.com/news/sampleson-releases-stretchable---infinite-sustain-cinematic-piano-au-and-vst3-70464?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70464::v241</id>
+    <published>2026-12-09T17:35:00+00:00</published>
+    <updated>2026-12-09T17:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstretchable-ui.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/sampleson-releases-stretchable---infinite-sustain-cinematic-piano-au-and-vst3-70464?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70464">kvraudio.com</a> | <a href="https://sampleson.com/stretchable.html">sampleson.com</a></small></p><hr/><p>Sampleson has released Stretchable, a modeled grand piano plugin for macOS and Windows available in AU and VST3 formats. Powered by the newly developed Dense Spectral Modeling Engine, the instrument allows users to continuously transform traditional piano notes into infinitely sustained cinematic soundscapes using a single real-time slider control.</p><p>The software reconstructs the residual sound of the piano—including hammer strikes and body resonance—directly from the spectrum rather than using filtered noise or recordings. It also includes a cinematic effects module with eight selectable intervals for tonal tension control, and is currently offered at an introductory price.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstretchable-ui.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 22:59 UTC | #29814</small>]]></content>
+  </entry>
   <entry>
     <title>Sound Dust Releases Naive Test Drive Free Tape Instrument for Kontakt</title>
     <link href="https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/" rel="alternate" />

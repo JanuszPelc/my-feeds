@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-09T17:02:00+00:00</updated>
+  <updated>2026-12-09T17:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Exa Secures $500 Million Series D at $7 Billion Valuation</title>
+    <link href="https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/" rel="alternate" />
+    <id>https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/::v241</id>
+    <published>2026-12-09T17:04:00+00:00</published>
+    <updated>2026-12-09T17:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fexa.ai%2Fimages%2Fblog%2FRL%2Fhero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/">fortune.com</a> | <a href="https://exa.ai/blog/announcing-series-d">exa.ai</a></small></p><hr/><p>Exa, a search platform specifically designed for AI agents, has raised $500 million in a Series D funding round led by Menlo Ventures. The financing values the startup at $7 billion, reflecting rapid growth as investors bet on an increasing volume of automated queries from AI agents rather than human users.</p><p>Founded in 2021 by Harvard alumni Will Bryk and Jeffrey Wang, Exa indexes data specifically for machine reasoning rather than human consumption. The company plans to use the fresh capital to scale its infrastructure, building on thousands of existing enterprise customers including Amazon Web Services and Vercel.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fexa.ai%2Fimages%2Fblog%2FRL%2Fhero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 22:52 UTC | #29780</small>]]></content>
+  </entry>
   <entry>
     <title>Fig Founder Brendan Falk's Startup Hercules Raises $41 Million in Series A Funding</title>
     <link href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>ChatGPT Ranked Apple&#x27;s Most Downloaded Free iPhone App of 2026</h2>
+<a name="story-29812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.insight.com%2Fcontent%2Fdam%2Finsight-web%2Fen_US%2Fstore%2Fapple%2Fapple-multiproduct-macbookpro-ipadpro-airpodspro-iphone13promax-watch.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI’s ChatGPT has secured the top spot as Apple’s most downloaded free iPhone app in the United States for the second consecutive year. Apple released its comprehensive annual rankings for 2026, highlighting the most popular applications and digital games across both the iPhone and iPad ecosystems.</p><p>Google Gemini experienced the most significant upward movement, climbing to second place and helping AI chatbots surpass traditional social media platforms like TikTok and WhatsApp in download metrics. This trend indicates that artificial intelligence assistants have firmly integrated into the daily routines of American users.</p>
+<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/">techcrunch.com</a> | <a href="https://apps.apple.com/us/iphone/story/id6822888594">apps.apple.com</a></p>
+<br clear="all" />
+
 <h2>Google Announces First On-Premises Commercial Quantum Computer Agreement with MIT</h2>
 <a name="story-29782"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2iHiSH.img%3Fw%3D1620%26h%3D1000%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google Quantum AI has signed its first commercial on-premises quantum computing agreement with the Massachusetts Institute of Technology. Under the multi-year partnership, Google will deploy, operate, and support a state-of-the-art quantum computing system at MIT's new Quantum Systems Laboratory in Cambridge, Massachusetts, with installation beginning next year.</p><p>The dedicated facility aims to bring experimentalists, theorists, and algorithm developers together to accelerate research across quantum physics, error correction, and high-throughput algorithms. MIT researchers will utilize Google's superconducting processor and open-source tools to bridge theoretical simulations with practical executions in fields like life sciences and green energy.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29696"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tutorialspoint.com%2Fcryptography%2Fimages%2Fcryptanalysis_techniques.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has updated its usage policies to block users from deploying Claude models to research vulnerabilities in widely implemented encryption standards. The restrictions apply to all users, including elite participants in the company's Cyber Verification Program, across models such as Opus 5.5, Fable 5.2, and Mythos 5.2.</p><p>The policy change follows recent disclosures from AI firms and federal agencies regarding potential cryptographic vulnerabilities identified during testing. While the restrictions may inadvertently hinder legitimate mathematical research overlapping with cryptography, the company intends to refine the safeguards to minimize over-blocking.</p>
 <p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">techcrunch.com</a> | <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">claude.com</a> | <a href="https://news.ycombinator.com/item?id=50811208">hacker news</a></p>
-<br clear="all" />
-
-<h2>Alec Potluri Examines the Viability of Local Open-Weight AI Models</h2>
-<a name="story-29475"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsaasmaster.net%2Fapi%2Fmedia%2Ffile%2Finkling-thinking-machines-open-weight-ai-model-2026-inkling-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Alec Potluri argues that open-weight artificial intelligence models like Qwen3.8-27B and Inkling 2 Mini have reached a threshold of capability where they adequately handle most everyday tasks on consumer-grade hardware. These compact models support multimodal inputs and large context windows while maintaining strong performance under quantization.</p><p>Running these systems locally requires affordable twenty-four-gigabyte graphics cards and custom task schedulers to manage single-GPU execution constraints sequentially. Adopting this local infrastructure serves as a practical hedge against potential increases in cloud API costs or service limitations imposed by commercial hosted model providers.</p>
-<p>Dec 8 · <a href="https://www.potluria.com/blog/local-models-are-good-enough-now">potluria.com</a> | <a href="https://news.ycombinator.com/item?id=50783316">hacker news</a></p>
 <br clear="all" />
 
 ---
