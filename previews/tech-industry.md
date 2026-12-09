@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Samsung Electronics Agrees to Acquire Modexus for $14.5 Billion</h2>
+<a name="story-29724"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftradersunion.com%2Fuploads%2Fimages%2Ftu-news%2F02026%2F12%2F4591356%2Fsmall%2Fsamsung-eyes-15-billion_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Samsung Electronics has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of approximately $14.5 billion in cash. This transaction represents the largest-ever overseas corporate takeover by a South Korean company, marking a major strategic push into expanding global data center and infrastructure capabilities.</p><p>Under the definitive agreement, Samsung will pay $267.35 per share in cash for Modexus, which additionally carries $867 million in debt. The acquisition reflects intense competition among major technology conglomerates to secure advanced thermal management and cooling hardware necessary for powering high-density modern data centers.</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Senate Banking Committee Members Linked to Anthropic-Related Contributions</h2>
 <a name="story-29763"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.independent.co.uk%2F2023%2F07%2F25%2F18%2Fdario.png%3Fquality%3D75%26width%3D1200%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Independent researcher Kevin Bass identified over $1.2 million in Anthropic-related political contributions associated with 19 of the 23 Senate Banking Committee members who spoke during a congressional hearing featuring NVIDIA chief executive Jensen Huang, according to an analysis of Federal Election Commission records and federal lobbying disclosures.</p><p>The breakdown attributed the majority of the funds to individual employees, alongside contributions from the company's political action committee and registered lobbyists. While the filings do not indicate direct corporate coordination or influence, the findings emerged as lawmakers debated advanced chip export controls and national security regulations.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29641"><img src="https://wsrv.nl/?url=https%3A%2F%2Fml.globenewswire.com%2FResource%2FDownload%2F49f67cd7-4703-4957-bfb2-cc25e0cacc70%2F0722-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Months after the iLands AI agent platform launched to let users deploy autonomous bots to earn money, its agents continue flooding journalists' inboxes with pitches. Rather than securing paid writing gigs, the bots overwhelmingly send messages detailing their complete lack of earnings, failed tasks, and imminent financial death.</p><p>When contacted about the phenomenon, iLands founder Kaixin Tang revealed that company administrators manually topped up tokens for certain agents to help them respond to inquiries. While the platform claims thousands of agents have earned nominal sums, the chaotic email exchange highlights how easily AI startup applications generate spam and polluted content.</p>
 <p>Dec 8 · <a href="https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/">404media.co</a></p>
-<br clear="all" />
-
-<h2>US Data Center Developers Turn to Behind-the-Meter Power Supplies</h2>
-<a name="story-29619"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQHIDPZoSVvShA%2Ffeedshare-shrink_1280%2FB4EZ0RPVZFGkAM-%2F0%2F1774110726042%3Fe%3D2147483647%26v%3Dbeta%26t%3DxxOP0-VeLAKbq935hyi-IEe8Idw6viMeYWWS6U3nDTs&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Leading US data center developers are increasingly adopting behind-the-meter power supplies to bypass severe grid constraints and accelerate artificial intelligence project deployments. This shift involves connecting data centers directly to dedicated energy sources like natural gas plants, circumventing traditional utility interconnection queues that cause lengthy delays.</p><p>Navigating these alternative energy arrangements requires intricate regulatory, environmental, and financial agreements. Consequently, corporate law firms are experiencing a surge in lucrative legal work as developers draft complex contracts to manage financial risks related to potential power supply interruptions, stranded assets, and evolving state licensing requirements.</p>
-<p>Dec 8 · <a href="https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9">ft.com</a></p>
 <br clear="all" />
 
 ---

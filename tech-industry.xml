@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-09T02:13:00+00:00</updated>
+  <updated>2026-12-09T02:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Samsung Electronics Agrees to Acquire Modexus for $14.5 Billion</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push::v241</id>
+    <published>2026-12-09T02:21:00+00:00</published>
+    <updated>2026-12-09T02:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftradersunion.com%2Fuploads%2Fimages%2Ftu-news%2F02026%2F12%2F4591356%2Fsmall%2Fsamsung-eyes-15-billion_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push">bloomberg.com</a></small></p><hr/><p>Samsung Electronics has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of approximately $14.5 billion in cash. This transaction represents the largest-ever overseas corporate takeover by a South Korean company, marking a major strategic push into expanding global data center and infrastructure capabilities.</p><p>Under the definitive agreement, Samsung will pay $267.35 per share in cash for Modexus, which additionally carries $867 million in debt. The acquisition reflects intense competition among major technology conglomerates to secure advanced thermal management and cooling hardware necessary for powering high-density modern data centers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftradersunion.com%2Fuploads%2Fimages%2Ftu-news%2F02026%2F12%2F4591356%2Fsmall%2Fsamsung-eyes-15-billion_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 10:20 UTC | #29724</small>]]></content>
+  </entry>
   <entry>
     <title>Senate Banking Committee Members Linked to Anthropic-Related Contributions</title>
     <link href="https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380" rel="alternate" />
