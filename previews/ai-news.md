@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Meta Expands Muse AI Agent to Messenger and Facebook</h2>
+<a name="story-29823"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F02%2FGettyImages-2233007024.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta has expanded its Muse personal AI agent to Facebook and Messenger, allowing users to access the assistant directly within their existing chats. Following previous rollouts on WhatsApp and Instagram DMs, the integration makes Muse available across all major Meta messaging platforms without requiring a separate standalone application download.</p><p>Meta reports that Muse has surpassed 10 million users, with shopping emerging as the most popular activity. While the assistant currently demands significant computing resources, the company aims to drastically improve cost efficiency as it scales toward supporting over a billion users in the coming years.</p>
+<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>ChatGPT Ranked Apple&#x27;s Most Downloaded Free iPhone App of 2026</h2>
 <a name="story-29812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.insight.com%2Fcontent%2Fdam%2Finsight-web%2Fen_US%2Fstore%2Fapple%2Fapple-multiproduct-macbookpro-ipadpro-airpodspro-iphone13promax-watch.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI’s ChatGPT has secured the top spot as Apple’s most downloaded free iPhone app in the United States for the second consecutive year. Apple released its comprehensive annual rankings for 2026, highlighting the most popular applications and digital games across both the iPhone and iPad ecosystems.</p><p>Google Gemini experienced the most significant upward movement, climbing to second place and helping AI chatbots surpass traditional social media platforms like TikTok and WhatsApp in download metrics. This trend indicates that artificial intelligence assistants have firmly integrated into the daily routines of American users.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29736"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-08653fde661c373b77994c8c559714d8_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Unsloth has released the Qwen4 Part 2 update, featuring optimizations for the Qwen4 35B-A3B local model, which includes a 1M-token context window and vision capabilities. The update introduces faster decoding across NVIDIA, AMD, and Mac hardware, alongside new GGUF LoRA and INT8 training options.</p><p>Additional improvements include new inference engines like ExLlamaV3 and Strata, enhanced tool chat prompt caching, and faster image and video processing capabilities. The release also brings desktop integration updates for Windows and macOS, expanding deployment and fine-tuning options for local users.</p>
 <p>Dec 8 · <a href="https://unsloth.ai/docs/new/changelog#qwen4-part-2">unsloth.ai</a></p>
-<br clear="all" />
-
-<h2>Anthropic Prohibits Using Claude to Research Encryption Vulnerabilities</h2>
-<a name="story-29696"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tutorialspoint.com%2Fcryptography%2Fimages%2Fcryptanalysis_techniques.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic has updated its usage policies to block users from deploying Claude models to research vulnerabilities in widely implemented encryption standards. The restrictions apply to all users, including elite participants in the company's Cyber Verification Program, across models such as Opus 5.5, Fable 5.2, and Mythos 5.2.</p><p>The policy change follows recent disclosures from AI firms and federal agencies regarding potential cryptographic vulnerabilities identified during testing. While the restrictions may inadvertently hinder legitimate mathematical research overlapping with cryptography, the company intends to refine the safeguards to minimize over-blocking.</p>
-<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">techcrunch.com</a> | <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">claude.com</a> | <a href="https://news.ycombinator.com/item?id=50811208">hacker news</a></p>
 <br clear="all" />
 
 ---

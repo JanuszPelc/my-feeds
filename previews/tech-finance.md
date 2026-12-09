@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Giga Energy Raises $465 Million in Series B Funding</h2>
+<a name="story-29792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.modular.org%2Fwp-content%2Fuploads%2Fsites%2F1933%2F2025%2F10%2FL-Series-cutaway_1200x675-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Modular data center developer Giga Energy has raised $465 million in a Series B financing round. The new capital package comprises $155 million in equity, led by venture firm CIV with participation from Spark Capital, alongside $310 million in debt, bringing the company's valuation to nearly $2 billion.</p><p>Co-founded by CEO Matt Lohstroh, the startup transitioned from Bitcoin mining to building modular data center infrastructure to support surging artificial intelligence workloads. This funding arrives shortly after the company secured a major ten-year, $1 billion lease for a Texas AI campus project.</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Exa Secures $500 Million Series D at $7 Billion Valuation</h2>
 <a name="story-29780"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexa.ai%2Fimages%2Fblog%2FRL%2Fhero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Exa, a search platform specifically designed for AI agents, has raised $500 million in a Series D funding round led by Menlo Ventures. The financing values the startup at $7 billion, reflecting rapid growth as investors bet on an increasing volume of automated queries from AI agents rather than human users.</p><p>Founded in 2021 by Harvard alumni Will Bryk and Jeffrey Wang, Exa indexes data specifically for machine reasoning rather than human consumption. The company plans to use the fresh capital to scale its infrastructure, building on thousands of existing enterprise customers including Amazon Web Services and Vercel.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29635"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthequantuminsider.com%2Fwp-content%2Fuploads%2F2026%2F06%2FAtomComputing_AC1000-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Quantum computing company Atom Computing has raised $355 million in a Series D funding round, achieving a post-money valuation of $5.9 billion. The financing follows a $100 million Series C round earlier in the year and aims to support the continued development of its neutral-atom quantum systems.</p><p>The investment round highlights growing financial backing for neutral-atom hardware approaches designed to address error-correction and scalability challenges in quantum computing. Atom Computing develops systems utilizing neutral atoms trapped by optical tweezers to build fault-tolerant processors.</p>
 <p>Dec 8 · <a href="https://www.reuters.com/technology/quantum-computing-firm-atom-valued-6-billion-latest-funding-round-2026-12-08/">reuters.com</a> | <a href="https://atom-computing.com/author/atomcomputing/">atom-computing.com</a></p>
-<br clear="all" />
-
-<h2>Bites Raises $6 Million in Seed Funding Led by GV</h2>
-<a name="story-29638"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FApp-Store-Image.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bites, an AI-native food ordering platform co-founded by former Grubhub CEO Matt Maloney, has raised $6 million in a seed funding round led by Google Ventures. The startup connects consumers directly with restaurants through its app and AI assistants, bypassing traditional third-party delivery marketplaces to eliminate high commissions.</p><p>Launched to combat soaring delivery markups, Bites charges a flat fee per order while routing deliveries through restaurant-managed providers. The company plans to use the capital from GV for national expansion, aiming to scale its network from over 100,000 restaurants to hundreds of thousands more in the coming months.</p>
-<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-09T17:04:00+00:00</updated>
+  <updated>2026-12-09T17:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Giga Energy Raises $465 Million in Series B Funding</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million::v241</id>
+    <published>2026-12-09T17:49:00+00:00</published>
+    <updated>2026-12-09T17:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.modular.org%2Fwp-content%2Fuploads%2Fsites%2F1933%2F2025%2F10%2FL-Series-cutaway_1200x675-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million">bloomberg.com</a></small></p><hr/><p>Modular data center developer Giga Energy has raised $465 million in a Series B financing round. The new capital package comprises $155 million in equity, led by venture firm CIV with participation from Spark Capital, alongside $310 million in debt, bringing the company's valuation to nearly $2 billion.</p><p>Co-founded by CEO Matt Lohstroh, the startup transitioned from Bitcoin mining to building modular data center infrastructure to support surging artificial intelligence workloads. This funding arrives shortly after the company secured a major ten-year, $1 billion lease for a Texas AI campus project.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.modular.org%2Fwp-content%2Fuploads%2Fsites%2F1933%2F2025%2F10%2FL-Series-cutaway_1200x675-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 23:26 UTC | #29792</small>]]></content>
+  </entry>
   <entry>
     <title>Exa Secures $500 Million Series D at $7 Billion Valuation</title>
     <link href="https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/" rel="alternate" />

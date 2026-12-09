@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Examines AWS and Microsoft Role in Chinese Access to AI Chips and Models</h2>
+<a name="story-29791"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdmxvlyap9srmn.cloudfront.net%2Farticle%2Fpictures%2Ff3ece7b1-1648-4472-af80-035155ada879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>US officials are investigating whether major American cloud service providers Amazon Web Services and Microsoft are facilitating access for Chinese entities to restricted Nvidia servers and advanced artificial intelligence models. The scrutiny focuses on how foreign users leverage cloud infrastructure to bypass existing export controls.</p><p>This inquiry highlights ongoing policy challenges regarding remote access to advanced computing power through overseas data centers. Policymakers are increasingly targeting cloud loopholes that potentially undermine national security restrictions on American semiconductor technology and generative artificial intelligence capabilities deployed by adversarial entities globally.</p>
+<p>Dec 9 · <a href="https://www.culpium.com/p/us-examining-aws-microsoft-role-in">culpium.com</a></p>
+<br clear="all" />
+
 <h2>Apple Challenges EU&#x27;s €1.84 Billion Antitrust Fine at General Court</h2>
 <a name="story-29781"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffdn.gsmarena.com%2Fimgroot%2Fnews%2F24%2F05%2Fapple-challenges-1-8b-eur-fine%2Finline%2F-1200%2Fgsmarena_001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has formally appealed the European Union's €1.84 billion antitrust fine issued over App Store anti-steering rules for music streaming services. The tech giant contested the penalty at the EU's General Court, arguing that regulatory officials failed to establish credible evidence of consumer or market harm.</p><p>The penalty stems from a long-standing antitrust complaint initiated by Spotify regarding restrictions on alternative payment options. Apple characterized the unprecedented financial sanction as legally unjustified, intensifying broader regulatory battles between major global technology platforms and European competition authorities concerning digital marketplace compliance rules.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29625"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cullen-international.com%2Fdam%2Fjcr%3Adb51ccdf-fa9d-4042-8f4d-a678e10bb95c%2FCullen-International_DMA-Gatekeepers_insert.2022-09-07-07-28-37.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The European Commission has designated Microsoft’s Azure and Amazon Web Services under the Digital Markets Act, subjecting the two leading cloud providers to strict regulatory guardrails. The Brussels-based authority stated that both platforms operate as crucial gateways for businesses, maintaining durable market dominance for nearly two decades.</p><p>As designated gatekeepers, the companies must comply with specific rules designed to prevent market power abuses and ensure fair competition. This regulatory move aims to make it easier for business users to operate across different cloud environments within the European Union over the coming months.</p>
 <p>Dec 8 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules">bloomberg.com</a> | <a href="https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act">digital-strategy.ec.europa.eu</a></p>
-<br clear="all" />
-
-<h2>The New York Times Sues SpaceXSI Over Grok AI Copyright Infringement</h2>
-<a name="story-29617"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.cyberriskalliance.com%2Fwp-content%2Fuploads%2F2025%2F09%2F090425_grok.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The New York Times has filed a copyright infringement lawsuit against SpaceXSI, the artificial intelligence unit of SpaceX. The legal action alleges that the company unlawfully utilized millions of copyrighted news articles to develop and train the generative artificial intelligence models powering its Grok chatbot system.</p><p>This litigation marks the latest in a series of legal challenges brought by the publisher against major technology firms over unauthorized data scraping and model training. The complaint asserts that Grok frequently reproduces journalistic content verbatim and mimics the publication's distinctive writing style without proper authorization or compensation.</p>
-<p>Dec 8 · <a href="https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html?unlocked_article_code=1.WVE.18y3.J0d3qjQR3Ayj&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-09T02:12:00+00:00</updated>
+  <updated>2026-12-09T17:54:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Cloudflare Operating Normally Amid Unfounded Crypto Social Media Rumors of a Hack</title>
+    <link href="https://www.404media.co/cloudflare-hacked-crypto-bitcoin/" rel="alternate" />
+    <id>https://www.404media.co/cloudflare-hacked-crypto-bitcoin/::v241</id>
+    <published>2026-12-09T17:54:00+00:00</published>
+    <updated>2026-12-09T17:54:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2018%2F04%2F12%2Ffe102ec7-ef1e-45d0-8c69-7dda45f33900%2Fthumbnail%2F1200x630%2F4295444830f2f054f72581823b1089b6%2F0412-ctm-cloudflareqa-prince-1544313-640x360.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/cloudflare-hacked-crypto-bitcoin/">404media.co</a></small></p><hr/><p>Cloudflare maintains it is operating normally despite a coordinated wave of social media posts from cryptocurrency enthusiasts claiming the internet security firm has suffered a major breach. Researchers suggest the online panic is a deliberate disinformation campaign orchestrated in response to recent cryptic statements from Cloudflare's chief executive.</p><p>The rumors escalated following vague social media posts by Cloudflare CEO Matthew Prince regarding potential artificial intelligence risks to encryption and post-quantum security standards. Although the warnings coincided with a cryptocurrency market dip and routine token transfers, commentators noted that disgruntled crypto figures weaponized the ambiguity to fabricate collapse narratives.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2018%2F04%2F12%2Ffe102ec7-ef1e-45d0-8c69-7dda45f33900%2Fthumbnail%2F1200x630%2F4295444830f2f054f72581823b1089b6%2F0412-ctm-cloudflareqa-prince-1544313-640x360.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 23:40 UTC | #29825</small>]]></content>
+  </entry>
   <entry>
     <title>Microsoft December 2026 Patch Tuesday Addresses 1,329 Vulnerabilities</title>
     <link href="https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/" rel="alternate" />

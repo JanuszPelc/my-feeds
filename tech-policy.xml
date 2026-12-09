@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-09T16:48:00+00:00</updated>
+  <updated>2026-12-09T17:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>US Examines AWS and Microsoft Role in Chinese Access to AI Chips and Models</title>
+    <link href="https://www.culpium.com/p/us-examining-aws-microsoft-role-in" rel="alternate" />
+    <id>https://www.culpium.com/p/us-examining-aws-microsoft-role-in::v241</id>
+    <published>2026-12-09T17:51:00+00:00</published>
+    <updated>2026-12-09T17:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdmxvlyap9srmn.cloudfront.net%2Farticle%2Fpictures%2Ff3ece7b1-1648-4472-af80-035155ada879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.culpium.com/p/us-examining-aws-microsoft-role-in">culpium.com</a></small></p><hr/><p>US officials are investigating whether major American cloud service providers Amazon Web Services and Microsoft are facilitating access for Chinese entities to restricted Nvidia servers and advanced artificial intelligence models. The scrutiny focuses on how foreign users leverage cloud infrastructure to bypass existing export controls.</p><p>This inquiry highlights ongoing policy challenges regarding remote access to advanced computing power through overseas data centers. Policymakers are increasingly targeting cloud loopholes that potentially undermine national security restrictions on American semiconductor technology and generative artificial intelligence capabilities deployed by adversarial entities globally.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdmxvlyap9srmn.cloudfront.net%2Farticle%2Fpictures%2Ff3ece7b1-1648-4472-af80-035155ada879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 23:32 UTC | #29791</small>]]></content>
+  </entry>
   <entry>
     <title>Apple Challenges EU's €1.84 Billion Antitrust Fine at General Court</title>
     <link href="https://www.wsj.com/tech/apple-challenges-eus-2-billion-antitrust-fine-7fb20883?st=Yjzs9h&amp;reflink=desktopwebshare_permalink" rel="alternate" />

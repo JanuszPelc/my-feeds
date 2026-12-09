@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-09T19:38:00+00:00</updated>
+  <updated>2026-12-09T23:40:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>HashiCorp Issues Security Update Regarding CI Systems and Release Integrity</title>
+    <link href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844" rel="alternate" />
+    <id>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844::v241</id>
+    <published>2026-12-09T23:40:00+00:00</published>
+    <updated>2026-12-09T23:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog.sied.ar%2Fwp-content%2Fuploads%2F2026%2F03%2Fhashicorp-consul-cve-2026-2808-768x384.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">discuss.hashicorp.com</a> | <a href="https://news.ycombinator.com/item?id=50807594">hacker news</a></small></p><hr/><p>HashiCorp issued a security update regarding an ongoing investigation into unauthorized activity affecting its continuous integration systems, which was first identified on December 5, 2026. Forensic assessments indicate no evidence that published community or enterprise product releases have been compromised or that signing keys were exfiltrated.</p><p>The company continues to evaluate other software components and credentials, prioritizing Terraform providers and Vault credential engines. While validations proceed, users are advised to review activity logs, pin dependencies using lock files, rely on official distribution channels, and temporarily avoid automated software upgrades.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.sied.ar%2Fwp-content%2Fuploads%2F2026%2F03%2Fhashicorp-consul-cve-2026-2808-768x384.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 00:52 UTC | #29728 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Sentience Institute Survey: Americans Growing More Negative on Sentient AI</title>
     <link href="https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/" rel="alternate" />
