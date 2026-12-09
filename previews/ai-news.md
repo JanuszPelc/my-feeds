@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Benjamin Todd: AI Improving Rapidly on Hard-to-Verify Tasks</h2>
+<a name="story-29768"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MhYb%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F56fa3905-a65f-4c2c-99a3-28264cbcf4e9_1316x764.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Artificial intelligence is rapidly improving across hard-to-verify tasks, challenging the common argument that progress is limited to domains like mathematics and coding where correct answers are easily checked. Data across philosophy, legal reasoning, research taste, and creative writing show steady capability gains closing the gap with humans.</p><p>While some complex domains like research taste show slower advancement, general trends indicate that four more years of progress could produce superhuman performance in numerous subjective areas. These capability jumps challenge assumptions that fuzzy skills like strategic thinking and creativity will remain long-term bottlenecks for real-world deployment and development.</p>
+<p>Dec 9 · <a href="https://benjamintodd.org/p/verifiable-tasks">benjamintodd.org</a> | <a href="https://www.reddit.com/r/singularity/comments/1ygpdfp/ai_isnt_limited_to_verifiable_tasks_like_math_and/">r/singularity</a></p>
+<br clear="all" />
+
 <h2>AgentPhone Raises $4.5M to Provide Phone Numbers for AI Agents</h2>
 <a name="story-29802"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsoftwareontheweb.com%2Fstorage%2Fproduct_media%2Fmedium_agentphone-homepage-screenshot.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Startup AgentPhone has raised $4.5 million in seed funding to provide telecommunications infrastructure designed specifically for autonomous AI agents. Co-founded by brothers Manav and Meet Modi, the Y Combinator-backed company allows developers to provision dedicated phone numbers enabling agents to communicate via voice, SMS, RCS, and WhatsApp without human intervention.</p><p>Traditional telecom providers are built for human users and one-way messaging, creating compliance and API hurdles for conversational AI workflows. AgentPhone handles these regulatory and technical complexities through a unified web API, supporting over a million daily calls and texts for thousands of customers across North America and the UK.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29677"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fduo-03-video.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developed by former Netflix software engineer Freddie Carthy, Quiver is a new native newsreader application built for Apple devices that consolidates traditional RSS feeds, YouTube and Vimeo videos, podcasts, and social media networks like Mastodon and Bluesky into a single, customizable user timeline.</p><p>The app features a small, on-device artificial intelligence model trained to categorize articles by content instead of keywords. This enables users to establish custom topic filters, mute specific topics or authors, and configure targeted notifications while keeping all processing locally on the device.</p>
 <p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/">techcrunch.com</a> | <a href="https://getquiver.io/">getquiver.io</a></p>
-<br clear="all" />
-
-<h2>Canva Launches Cora AI Assistant</h2>
-<a name="story-29674"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNew-Prompt-Box.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Canva has introduced Cora, a new AI assistant designed to operate across the platform and build posters, websites, presentations, and charts from loose text prompts. The company states that the assistant runs on its proprietary models, significantly reducing AI operating costs compared to using frontier third-party models.</p><p>The release follows a difficult period for the design software company, which recently cut 22% of its staff and lowered growth forecasts amid intensifying competition from major AI chatbots and design tools. Canva is rolling out Cora to both free and paid users with tiered model options.</p>
-<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/">techcrunch.com</a> | <a href="https://www.canva.com/newsroom/news/cora-ai-creative-partner/">canva.com</a></p>
 <br clear="all" />
 
 ---

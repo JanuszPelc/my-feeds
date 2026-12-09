@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-09T15:33:00+00:00</updated>
+  <updated>2026-12-09T15:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Cognitive Offloading: Delegating Memories to Devices Can Erase Their Neural Traces, but May Not Harm Memory</title>
+    <link href="https://theconversation.com/offloading-memories-into-technology-can-delete-them-from-your-brain-why-this-might-help-with-your-to-do-list-297258" rel="alternate" />
+    <id>https://theconversation.com/offloading-memories-into-technology-can-delete-them-from-your-brain-why-this-might-help-with-your-to-do-list-297258::v241</id>
+    <published>2026-12-09T15:46:00+00:00</published>
+    <updated>2026-12-09T15:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F773855%2Foriginal%2Ffile-20261124-62-gz4v6f.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/offloading-memories-into-technology-can-delete-them-from-your-brain-why-this-might-help-with-your-to-do-list-297258">theconversation.com</a> | <a href="https://www.nature.com/articles/s41598-026-71442-0">nature.com</a></small></p><hr/><p>New research from UCL cognitive neuroscientist Sam Gilbert's lab found that when people rely on a digital reminder instead of recalling information themselves, the corresponding memory traces fade until they are statistically absent. Thirty-six participants completed a memory task while scanned with MRI, with a technique that detects the neural signature of a specific memory.</p><p>Gilbert argues this is not evidence of harm: because short-term memory holds only a few items, discarding offloaded details like shopping lists or phone numbers frees capacity for more valuable information, potentially increasing total memory capacity. He draws the same lesson for AI worries, noting a widely reported ChatGPT essay study found participants were paid a flat fee, reducing their motivation to retain what they wrote about.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F773855%2Foriginal%2Ffile-20261124-62-gz4v6f.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 21:04 UTC | #29807</small>]]></content>
+  </entry>
   <entry>
     <title>University of Ottawa Study Tracks 65-Year Radiocarbon Record in Gatineau Park Maple Leaves</title>
     <link href="https://theconversation.com/maple-leaves-in-one-park-served-as-a-65-year-diary-of-the-worlds-radiocarbon-levels-297054" rel="alternate" />
