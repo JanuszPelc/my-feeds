@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Google Launches Gemini Minis for Workspace Enterprise AI Assistants</title>
+    <link href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/::v241</id>
+    <published>2026-12-09T14:31:00+00:00</published>
+    <updated>2026-12-09T14:31:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fgoogle-gemini-saved-brand-styles-business-visuals.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/">techcrunch.com</a> | <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">blog.google</a></small></p><hr/><p>Google has introduced Gemini Minis, specialized sub-agents designed to assist users with daily tasks within Google Workspace. Available in personal and team variants, these colorful, blob-like assistants operate as extensions of a user's main Gemini agent, running under existing credentials to manage parallel workstreams and collaborate across connected tools.</p><p>The launch accompanies a broader enterprise expansion of Google's Gemini agent, which now features multi-model orchestration allowing users or automated systems to select specific AI models for individual tasks. The agent integrates with platforms like Slack, grounds itself in company data, and adheres to strict privacy and governance boundaries.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fgoogle-gemini-saved-brand-styles-business-visuals.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 20:01 UTC | #29797</small>]]></content>
+  </entry>
+  <entry>
     <title>Niantic Spatial Introduces Vega Foundation Model for Physical AI</title>
     <link href="https://www.nianticspatial.com/blog/vega" rel="alternate" />
     <id>https://www.nianticspatial.com/blog/vega::v241</id>

@@ -3,9 +3,27 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-09T12:04:00+00:00</updated>
+  <updated>2026-12-09T14:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Amazon Bee Eclipse AI Recording Device Reviewed</title>
+    <link href="https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/::v241</id>
+    <published>2026-12-09T14:01:00+00:00</published>
+    <updated>2026-12-09T14:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F01%2FIMG_0709.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/">techcrunch.com</a></small></p><hr/><p>TechCrunch reviewer Amanda Silberling tested the Amazon Bee Eclipse, a credit-card-sized ambient AI recording device that magnetically attaches to smartphones to continuously listen to conversations and generate transcripts, summaries, and action items. The device processes data locally, encrypts transcripts, and immediately deletes raw audio recordings.</p><p>The hands-on evaluation highlights significant privacy and social challenges, noting that obtaining explicit consent from surrounding individuals is exceptionally difficult in practice, and that ambient AI gadgets risk alienating people who view always-listening technology as deeply intrusive and socially unacceptable.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F01%2FIMG_0709.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 19:58 UTC | #29795</small>]]></content>
+  </entry>
+  <entry>
+    <title>Malaysia Plans to Build Dual AI Systems Using US and Chinese Technology</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china::v241</id>
+    <published>2026-12-09T13:51:00+00:00</published>
+    <updated>2026-12-09T13:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.malaymail.com%2Fmalaymail%2Fuploads%2Fimages%2F2026%2F08%2F31%2F359957.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china">bloomberg.com</a></small></p><hr/><p>Malaysia is preparing to establish two separate sovereign artificial intelligence systems utilizing both American and Chinese technology. The decision follows diplomatic pressure from the United States, after the Trump administration urged Prime Minister Anwar Ibrahim to involve American companies in the country's national AI infrastructure initiative.</p><p>In late October, US Secretary of State Marco Rubio contacted Anwar to advocate for US participation in the two billion ringgit project, which aims to secure national data control. While Washington seeks to counter Chinese influence, Malaysia is navigating competing geopolitical interests by advancing dual technological infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.malaymail.com%2Fmalaymail%2Fuploads%2Fimages%2F2026%2F08%2F31%2F359957.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 19:52 UTC | #29765</small>]]></content>
+  </entry>
   <entry>
     <title>Starlink Hired Lobby Firm Tied to South Africa's Democratic Alliance, Investigation Finds</title>
     <link href="https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/" rel="alternate" />
