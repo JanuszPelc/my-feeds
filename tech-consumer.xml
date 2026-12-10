@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-09T15:31:00+00:00</updated>
+  <updated>2026-12-09T21:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Kodak Revives Microfilm Manufacturing for Records Preservation</title>
+    <link href="https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html?unlocked_article_code=1.WlE.52hA.Y-nex5xC91mB&amp;smid=url-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html?unlocked_article_code=1.WlE.52hA.Y-nex5xC91mB&amp;smid=url-share::v241</id>
+    <published>2026-12-09T21:21:00+00:00</published>
+    <updated>2026-12-09T21:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6255d0254bc5746759a911d8%2Fcfba0c69-bd2a-4d6a-a653-964486984ccb%2FHPNL_Reel_of_25_mm._Microfilm_%287408006026%29.jpg%3Fformat%3D1000w&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html?unlocked_article_code=1.WlE.52hA.Y-nex5xC91mB&smid=url-share">nytimes.com</a> | <a href="https://investor.kodak.com/news-releases/news-release-details/kodak-revives-microfilm-long-term-records-preservation">investor.kodak.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ygjsxe/kodak_revives_microfilm_for_longterm_records/">r/technology</a></small></p><hr/><p>Kodak announced it is restarting its microfilm manufacturing operations to support long-term records preservation. The company cited growing concerns over data loss, ransomware, and cyberattacks as primary motivations for returning to traditional analog document storage solutions to protect critical information indefinitely.</p><p>The renewed production includes eight products across four lines, with Genus designated as the exclusive worldwide distributor starting in 2027. This corporate move highlights a growing industry trend toward hybrid archiving strategies that combine modern digital accessibility with physical security against escalating cyber threats.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6255d0254bc5746759a911d8%2Fcfba0c69-bd2a-4d6a-a653-964486984ccb%2FHPNL_Reel_of_25_mm._Microfilm_%287408006026%29.jpg%3Fformat%3D1000w&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 02:46 UTC | #29809</small>]]></content>
+  </entry>
   <entry>
     <title>LucasArts Veteran and Screenwriter Hal Barwood Dies at 86</title>
     <link href="https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86" rel="alternate" />
