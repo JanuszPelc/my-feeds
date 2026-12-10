@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-10T10:26:00+00:00</updated>
+  <updated>2026-12-10T13:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Conduct Raises $100 Million in Series B at $1.35 Billion Valuation</title>
+    <link href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/::v241</id>
+    <published>2026-12-10T13:01:00+00:00</published>
+    <updated>2026-12-10T13:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwiki.aiimpacts.org%2F_media%2Fwiki%2Fai_timelines%2Fai_inputs%2Fmonthly_funding_for_ai_and_software.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/">techcrunch.com</a></small></p><hr/><p>Conduct, a startup founded by former Palantir executives to help large enterprises manage and update legacy software using AI, has raised $100 million in a funding round led by Iconiq. The investment values the London and New York-based company at $1.35 billion, marking a significant valuation jump in under six months.</p><p>Unlike developer-focused coding tools, Conduct focuses on the preparatory analysis required before making large-scale enterprise software changes. The company connects to systems like SAP and Oracle to assist with major enterprise upgrades and modernization projects, serving prominent clients such as Rio Tinto, DHL, and Daimler Truck.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwiki.aiimpacts.org%2F_media%2Fwiki%2Fai_timelines%2Fai_inputs%2Fmonthly_funding_for_ai_and_software.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 18:12 UTC | #29906</small>]]></content>
+  </entry>
   <entry>
     <title>Oolka Raises $45 Million in Series B Funding Round Led by Bessemer Venture Partners</title>
     <link href="https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364" rel="alternate" />

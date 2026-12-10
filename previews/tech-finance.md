@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Conduct Raises $100 Million in Series B at $1.35 Billion Valuation</h2>
+<a name="story-29906"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwiki.aiimpacts.org%2F_media%2Fwiki%2Fai_timelines%2Fai_inputs%2Fmonthly_funding_for_ai_and_software.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Conduct, a startup founded by former Palantir executives to help large enterprises manage and update legacy software using AI, has raised $100 million in a funding round led by Iconiq. The investment values the London and New York-based company at $1.35 billion, marking a significant valuation jump in under six months.</p><p>Unlike developer-focused coding tools, Conduct focuses on the preparatory analysis required before making large-scale enterprise software changes. The company connects to systems like SAP and Oracle to assist with major enterprise upgrades and modernization projects, serving prominent clients such as Rio Tinto, DHL, and Daimler Truck.</p>
+<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Oolka Raises $45 Million in Series B Funding Round Led by Bessemer Venture Partners</h2>
 <p>Bengaluru-based personal finance AI startup Oolka has raised $45 million in a Series B funding round led by Bessemer Venture Partners, with participation from Prosus Ventures and existing investors Accel, Lightspeed, and Z47. The capital will be used to scale model development, expand compute infrastructure, and hire AI research talent.</p><p>Founded in 2024, Oolka develops an AI-powered personal finance agent named Dhruva that assists users with credit management, savings, and loan applications. The company reports over 15 million registered users and partnerships with more than 30 banks and non-banking financial companies across India.</p>
 <p>Dec 10 · <a href="https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364">entrackr.com</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29726"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2F73a25b7a084f5e10a0de60c0999ab2baa788206e892ca866e60e94a0099a44c4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Reflexivity, a New York-based startup providing AI research agents for trading desks and institutional investors, has raised a $52 million Series C funding round. The investment was led by the London Stock Exchange Group (LSEG), building on an existing commercial partnership between the two companies.</p><p>The fresh capital will support further product development and expansion of its artificial intelligence tools within financial workflows. Founded in 2019, the company previously secured a $30 million Series B round, reflecting growing adoption and institutional backing for generative AI agents across financial market trading floors.</p>
 <p>Dec 9 · <a href="https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c?st=UVvmUU&reflink=desktopwebshare_permalink">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Mecka Raises $126 Million Series C at $1.4 Billion Valuation</h2>
-<a name="story-29727"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.lebigdata.fr%2Fwp-content%2Fuploads%2F2026%2F06%2FMecka-AI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>New York-based robotics data startup Mecka has secured a $126 million Series C funding round led by Lightspeed Venture Partners. The substantial investment elevates the company's total valuation to $1.4 billion, arriving just two months after its previous venture funding milestone.</p><p>Mecka specializes in developing specialized tactile gloves and body sensors designed to capture precise human movement and interaction data. This information is utilized to train artificial intelligence models for humanoid robots and physical automation systems, addressing the industry's rapidly growing demand for training datasets.</p>
-<p>Dec 9 · <a href="https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/">forbes.com</a></p>
 <br clear="all" />
 
 ---
