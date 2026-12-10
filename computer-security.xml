@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-10T02:25:00+00:00</updated>
+  <updated>2026-12-10T02:32:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>LibreOffice Downloads and Donations Surge Amid European Digital Sovereignty Push</title>
+    <link href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394" rel="alternate" />
+    <id>https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394::v241</id>
+    <published>2026-12-10T02:32:00+00:00</published>
+    <updated>2026-12-10T02:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.sftcdn.net%2Fimages%2Ft_app-cover-l%2Cf_auto%2Fp%2Fae316ace-96d1-11e6-9a98-00163ed833e7%2F45935131%2Flibreoffice-lo52-impress-01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394">theregister.com</a> | <a href="https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/">blog.documentfoundation.org</a> | <a href="https://news.ycombinator.com/item?id=50827884">hacker news</a></small></p><hr/><p>LibreOffice experienced a substantial surge in downloads and donations between July and November 2026, with monthly downloads increasing from roughly four million to nearly six million. The Document Foundation attributes this growth to heightened international interest in digital sovereignty and open-source productivity alternatives.</p><p>The momentum coincides with mounting European concerns over heavy reliance on United States technology providers, fueled by geopolitical tensions, tariff threats, and export controls. Multiple European public sector organizations and regional governments have increasingly adopted the open-source suite as a reliable local alternative.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.sftcdn.net%2Fimages%2Ft_app-cover-l%2Cf_auto%2Fp%2Fae316ace-96d1-11e6-9a98-00163ed833e7%2F45935131%2Flibreoffice-lo52-impress-01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 09:15 UTC | #29882</small>]]></content>
+  </entry>
   <entry>
     <title>HashiCorp Issues Security Update Regarding CI Systems and HCP Terraform</title>
     <link href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844" rel="alternate" />
