@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Universal Audio Launches UA Universe Public Beta for Custom LUNA Tools</h2>
+<a name="story-29903"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fua-universe%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Universal Audio has launched a public beta for UA Universe, a new platform that enables users to create, share, and download custom tools for its LUNA digital audio workstation. Utilizing natural language prompts and AI coding assistants via LUNA Builder, producers can modify workflows and integrate plugins.</p><p>The platform provides access to nearly all LUNA features alongside UAD and third-party plugins. Creators can publish their add-ons to collect community feedback and track usage analytics. Universal Audio positions the system as a stable, professionally supported alternative to isolated AI-generated coding efforts for music production.</p>
+<p>Dec 10 · <a href="https://musictech.com/news/gear/universal-audio-ua-universe/">musictech.com</a> | <a href="https://universe.uaudio.com/">universe.uaudio.com</a></p>
+<br clear="all" />
+
 <h2>Kohina Audio Releases Keyspike Free Multiband Drum Shaper</h2>
 <a name="story-29898"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTnhZNNL8Ui4%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Kohina Audio has released Keyspike, a free multiband envelope shaper and gate plugin designed for Windows and macOS. The software allows producers to split audio signals into up to six bands and draw custom envelopes to independently shape transient attacks, sustain, and decay for drum tracks.</p><p>Developed by Joel Lindfors, the plugin features audio-based trigger detection for drums, a file analysis mode, tempo-synced envelopes, and MIDI triggering options. Available under a name-your-price model starting at zero euros, the VST3, AU, and AAX compatible tool includes offline license activation covering up to three user computers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29777"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F1-kin-hybrid-piano---both-plugins.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Composer Toys has released Kin Hybrid Piano, a virtual instrument designed for film, television, and game composers seeking a cinematic hybrid sound. The plugin combines a sampled 1964 Hamburg concert grand piano with a companion synthesizer built entirely from the piano's own recorded partials and harmonics.</p><p>The two instruments load on separate tracks and blend naturally without frequency clashes. Recorded using fifteen microphones with a variable felt piano control, the plugin runs on Windows and macOS in VST3 and AU formats. It is the first release in the developer's upcoming Kin series of hybrid scoring tools.</p>
 <p>Dec 9 · <a href="https://www.kvraudio.com/news/composer-toys-releases-kin-hybrid-piano-for-a-hybrid-cinematic-sound-without-synth-programming-au-and-vst3-70458?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70458">kvraudio.com</a> | <a href="https://composertoys.com/products/kin-hybrid-piano">composertoys.com</a></p>
-<br clear="all" />
-
-<h2>Audient iD2 MK3 Audio Interface Reviewed</h2>
-<a name="story-29767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudient-id2-mk3-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Audient has released the iD2 MK3, a desktop USB audio interface priced at £229. Aimed at home producers, the unit features class-A analogue preamps, 32-bit conversion at up to 192 kHz, optical digital expansion, and an overhauled digital control system replacing individual per-channel hardware dials.</p><p>The interface includes onboard DSP powering a free RoomTune monitor correction system, hardware-based EQ and compression, a selectable Analogue Tone Suite, and Orbit impedance switching. Connectivity includes two mic/line inputs, a JFET instrument input, four balanced line outputs, and dual front-mounted headphone sockets.</p>
-<p>Dec 9 · <a href="https://musictech.com/reviews/studio-recording-gear/audient-id2-is-an-unbeatable-audio-interface-for-2027/">musictech.com</a></p>
 <br clear="all" />
 
 ---

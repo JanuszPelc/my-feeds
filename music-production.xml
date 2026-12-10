@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-10T10:21:00+00:00</updated>
+  <updated>2026-12-10T12:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Universal Audio Launches UA Universe Public Beta for Custom LUNA Tools</title>
+    <link href="https://musictech.com/news/gear/universal-audio-ua-universe/" rel="alternate" />
+    <id>https://musictech.com/news/gear/universal-audio-ua-universe/::v241</id>
+    <published>2026-12-10T12:21:00+00:00</published>
+    <updated>2026-12-10T12:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fua-universe%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/gear/universal-audio-ua-universe/">musictech.com</a> | <a href="https://universe.uaudio.com/">universe.uaudio.com</a></small></p><hr/><p>Universal Audio has launched a public beta for UA Universe, a new platform that enables users to create, share, and download custom tools for its LUNA digital audio workstation. Utilizing natural language prompts and AI coding assistants via LUNA Builder, producers can modify workflows and integrate plugins.</p><p>The platform provides access to nearly all LUNA features alongside UAD and third-party plugins. Creators can publish their add-ons to collect community feedback and track usage analytics. Universal Audio positions the system as a stable, professionally supported alternative to isolated AI-generated coding efforts for music production.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fua-universe%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 17:23 UTC | #29903</small>]]></content>
+  </entry>
   <entry>
     <title>Kohina Audio Releases Keyspike Free Multiband Drum Shaper</title>
     <link href="https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/" rel="alternate" />
