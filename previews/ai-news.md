@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>World Mechanics Launches With $30 Million to Build Physical AI Interpretability Tools</h2>
+<a name="story-29836"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Ffour-principles-for-physically-interpretable-world-models-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>World Mechanics has launched as a research-focused artificial intelligence company with $30 million in pre-seed funding led by a16z. The San Francisco-based startup specializes in mechanistic interpretability, developing white-box tooling designed to help engineers peer inside the neural networks of physical AI models that control robots and machinery.</p><p>Co-founded by former researchers from Meta and Anthropic, the company aims to address safety and performance challenges in industries such as healthcare, aerospace, and manufacturing. By analyzing internal model representations, the team seeks to verify that autonomous systems behave predictably and reliably before deployment in complex real-world environments.</p>
+<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/">techcrunch.com</a> | <a href="https://www.newswire.ca/news-releases/world-mechanics-launches-with-30-million-usd-43-million-cad-to-build-interpretability-into-physical-ai-with-montreal-office-802217947.html">newswire.ca</a></p>
+<br clear="all" />
+
 <h2>Anthropic Releases Claude Explore Page for Sharing Team Artifacts</h2>
 <a name="story-29826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.claude.com%2F0dd1572dac37f5e1c2fe60460c25532074485c7a.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has released a beta Explore page for Claude on the web and desktop, enabling users to discover and reuse artifacts created by their colleagues. The feature aims to reduce duplicate work by letting team members adapt shared mini-apps and tools to their specific requirements.</p><p>Company administrators can feature popular artifacts, and users choose whether to publish their creations to the organization's page. Alongside the internal team hub, Anthropic introduced a public page showcasing various creations, though the beta is currently unavailable in the EU and the U.K.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29668"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F663bd486c5e4c81588db7a48%2F6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK Artificial Intelligence Security Institute reports that Moonshot AI’s open-weight Kimi K3.1 Pro model performs comparably to Anthropic’s Claude Mythos 5 across new, hardened cyber ranges. In evaluations, Kimi K3.1 Pro completed simulated corporate network attacks end-to-end and did not refuse any of the offensive cyber tasks assigned.</p><p>While neither model successfully compromised a highly secured network without planted paths, the findings highlight that high-level offensive cyber capabilities are rapidly entering open-weight models within months of frontier closed-weight releases. This narrowing gap underscores the growing urgency for organizations to implement robust baseline cybersecurity controls.</p>
 <p>Dec 8 · <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">aisi.gov.uk</a> | <a href="https://news.ycombinator.com/item?id=50826435">hacker news</a></p>
-<br clear="all" />
-
-<h2>Meta AI Releases Muse Ember 1.1</h2>
-<a name="story-29661"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjf.x.com%2Fimages%2Fmedia-preview%2F2130332900449001661&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta AI has released Muse Ember 1.1, an updated artificial intelligence model designed to deliver higher performance across agent tasks, coding, and multimodal workflows at about half the cost per task of its predecessor. The new model features an optimized architecture that significantly reduces the cost penalty for processing long contexts.</p><p>Available immediately on the Meta Model API and Muse Code, Muse Ember 1.1 is free through December 15 before shifting to reduced standard pricing. Meta evaluated the model under its Superintelligence Scaling Framework, reporting it stayed below high-risk thresholds for chemical, biological, and cybersecurity risks following standard mitigations.</p>
-<p>Dec 8 · <a href="https://research.meta.ai/blog/muse-ember-1-1">research.meta.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yg0x01/muse_ember_11_is_out_free_for_the_next_week_on/">r/singularity</a></p>
 <br clear="all" />
 
 ---

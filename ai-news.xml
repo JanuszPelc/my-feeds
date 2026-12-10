@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-09T20:16:00+00:00</updated>
+  <updated>2026-12-09T21:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>World Mechanics Launches With $30 Million to Build Physical AI Interpretability Tools</title>
+    <link href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/::v241</id>
+    <published>2026-12-09T21:19:00+00:00</published>
+    <updated>2026-12-09T21:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Ffour-principles-for-physically-interpretable-world-models-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/">techcrunch.com</a> | <a href="https://www.newswire.ca/news-releases/world-mechanics-launches-with-30-million-usd-43-million-cad-to-build-interpretability-into-physical-ai-with-montreal-office-802217947.html">newswire.ca</a></small></p><hr/><p>World Mechanics has launched as a research-focused artificial intelligence company with $30 million in pre-seed funding led by a16z. The San Francisco-based startup specializes in mechanistic interpretability, developing white-box tooling designed to help engineers peer inside the neural networks of physical AI models that control robots and machinery.</p><p>Co-founded by former researchers from Meta and Anthropic, the company aims to address safety and performance challenges in industries such as healthcare, aerospace, and manufacturing. By analyzing internal model representations, the team seeks to verify that autonomous systems behave predictably and reliably before deployment in complex real-world environments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Ffour-principles-for-physically-interpretable-world-models-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 02:26 UTC | #29836</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Releases Claude Explore Page for Sharing Team Artifacts</title>
     <link href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/" rel="alternate" />
