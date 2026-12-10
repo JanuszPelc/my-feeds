@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-10T02:43:00+00:00</updated>
+  <updated>2026-12-10T02:47:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>AI Startup Magic Cuts Staff and Rejects $10 Billion Valuation to Focus on AI Safety</title>
+    <link href="https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12" rel="alternate" />
+    <id>https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12::v241</id>
+    <published>2026-12-10T02:47:00+00:00</published>
+    <updated>2026-12-10T02:47:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b19ca74efeedefff8b7b298%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12">businessinsider.com</a> | <a href="https://www.ericsteinberger.org/alignment-pivot">ericsteinberger.org</a></small></p><hr/><p>AI startup Magic has laid off about one-third of its staff and turned down a $10 billion valuation offer to shift its focus entirely toward AI alignment research. Co-founder and CEO Eric Steinberger announced that the company is ending its frontier model work to establish a new technical research effort named Longrun.</p><p>The company plans to dedicate its accumulated computing resources and hardware to solving alignment challenges, intending to publish its findings openly. This pivot reflects growing industry concerns regarding safety and control, mirroring similar strategic shifts and training pauses at prominent artificial intelligence laboratories like OpenAI and Anthropic.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b19ca74efeedefff8b7b298%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 12:03 UTC | #29852</small>]]></content>
+  </entry>
   <entry>
     <title>Nscale Pauses Construction of West Virginia Data Center Built for Anthropic</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8" rel="alternate" />
