@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Microsoft Solitaire Collection Charges $19.99 Annually to Remove Ads on Windows 11</h2>
+<a name="story-29877"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.windowslatest.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWindows-11-Solitaire-and-Casual-Games.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Microsoft Solitaire Collection on Windows 11 now includes banner advertisements, such as mattress promotions, during gameplay. To remove these ads and access features like double daily challenge points, users can purchase a Premium subscription priced at $2.99 per month or $19.99 per year for a single PC.</p><p>Originally bundled as a free, built-in application from Windows 3.0 through Windows 7, Solitaire was transitioned into an ad-supported Microsoft Store app starting with Windows 8. Additionally, some paying subscribers have recently reported issues where advertisements unexpectedly reappeared despite having active Premium accounts.</p>
+<p>Dec 10 · <a href="https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/">windowslatest.com</a> | <a href="https://news.ycombinator.com/item?id=50825765">hacker news</a></p>
+<br clear="all" />
+
 <h2>Tencent Invests €448 Million in Ubisoft Unit for Debt Repayments</h2>
 <p>Chinese gaming giant Tencent Holdings Ltd. is investing €448 million into Ubisoft Entertainment SA to help the French game publisher address looming debt repayment deadlines. The funding agreement targets Vantage Studios, a dedicated Ubisoft unit housing major franchises like Assassin’s Creed and Far Cry.</p><p>This latest transaction builds upon a previous multi-billion-dollar partnership established when Tencent acquired a stake in Vantage Studios. By securing this fresh capital injection, Ubisoft maintains exclusive control over the subsidiary while strengthening its financial position ahead of upcoming debt maturities.</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments">bloomberg.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/09/3418564/0/en/ubisoft-announces-a-c-450-million-investment-from-tencent-supporting-ubisoft-s-strategic-roadmap.html">globenewswire.com</a> | <a href="https://www.reddit.com/r/Games/comments/1yh8xs2/chinas_tencent_to_invest_nearly_500_million_more/">r/Games</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29657"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FEar-note_White_Buttons_2_16x9.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hardware maker Nothing has announced the Ear (note), a $199 pair of wireless earbuds designed to record, transcribe, and summarize in-person meetings and phone calls. Aimed at prosumers, the device uses an aluminum case resembling a retro tape recorder equipped with dedicated physical buttons and long-range microphones.</p><p>The earbuds launch alongside the Essential companion app, available across mobile and desktop platforms, which provides AI-generated summaries and action items using customizable templates. Nothing also plans to integrate Model Context Protocol support and partners with Granola to let users feed transcripts directly into external AI assistants.</p>
 <p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Roblox Brings AI Game Creation Tool Build to the United States</h2>
-<a name="story-29652"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Froblox-build.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Roblox is launching Build, its AI-powered mobile game creation tool, in the United States. The feature enables users to generate basic playable games using simple text prompts without requiring prior programming experience.</p><p>Previously introduced in select international markets, Build has been used by more than 1.3 million players to create over 300,000 games. Roblox plans to expand the tool globally next year while working toward multimodal creation capabilities such as sketching and reference images.</p>
-<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/">techcrunch.com</a> | <a href="https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond">about.roblox.com</a></p>
 <br clear="all" />
 
 ---

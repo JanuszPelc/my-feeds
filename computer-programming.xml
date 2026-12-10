@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-10T02:03:00+00:00</updated>
+  <updated>2026-12-10T02:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Neovim 0.13 Released with Multicursor, Remote-SSH, and vim.async Support</title>
+    <link href="https://neovim.io/news/release-0.13/" rel="alternate" />
+    <id>https://neovim.io/news/release-0.13/::v241</id>
+    <published>2026-12-10T02:26:00+00:00</published>
+    <updated>2026-12-10T02:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://neovim.io/news/release-0.13/">neovim.io</a> | <a href="https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50826279">hacker news</a></small></p><hr/><p>Neovim 0.13 introduces native multicursor support, automatic remote-SSH instance discovery via the new `:connect` command, and `vim.async` for Lua-idiomatic structured concurrency. The release also overhauls the command-line window, replaces the legacy netrw file explorer with a lightweight script named `dir.lua`, and expands direct Lua option assignments.</p><p>Architecture improvements include moving more business logic from C to Lua and adding official WebAssembly (WASM) build artifacts for every commit. Planned features for version 0.14 include a unified event and hooks system, session redesigns, security posture enhancements, and further architectural refactoring to support modern development workflows.</p><hr/><small>10 Dec 2026, 08:09 UTC | #29879</small>]]></content>
+  </entry>
   <entry>
     <title>Kyle Cascade Introduces Karavel to Address Kubernetes Scaling Limits</title>
     <link href="https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Broadcom Reports Fourth-Quarter Results and Issues Strong Guidance Driven by AI Chip Sales</h2>
+<a name="story-29838"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.constellationr.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fresponsive_600w%2Fpublic%2Fmedia%2Fimage%2F2026%2F12%2Fscreenshot_2026-12-09_163758.png.webp%3Fitok%3DfKw1S9Lq&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Broadcom reported fiscal fourth-quarter revenue of $35.44 billion and adjusted earnings of $3.91 per share, beating analyst estimates as revenue climbed 97% year-over-year. Sales of artificial intelligence chips surged 245% to $22.3 billion, fueling a strong financial performance.</p><p>For the current period, the company projected revenue growth of 100% to about $38.7 billion, driven by ongoing demand for custom silicon from major technology firms. Additionally, Broadcom authorized a stock buyback of up to $20 billion through the end of 2027.</p>
+<p>Dec 10 · <a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">cnbc.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>Nvidia Discloses Business Risks and Weaknesses in Quarterly SEC Filing</h2>
 <a name="story-29849"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fbhanu-flash-finance-images%2Fe11dde9a09f943b1876ce198dfef49c3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has officially filed its delayed quarterly 10-Q report with the Securities and Exchange Commission, significantly expanding its risk factor disclosures from three to eleven. The filing acknowledges existing business problems rather than mere potential issues, including unreliable internal financial controls and potential export compliance fines.</p><p>Additional warnings cover potential fallout from executive scandals, challenges in matching manufacturing supply with demand, and heavy financial guarantees tied to neocloud partners. The company also reported financial charges related to restricted China-bound chip sales and outlined regulatory risks concerning its pending acquisition of Hugging Face.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29759"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.huffingtonpost.com%2Fasset%2F656deaf4220000b91518f242.jpeg%3Fcache%3DV5ZRjjAqfP%26ops%3D1200_630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Spotify (SPOT.N) announced Wednesday it is cutting about 5% of its workforce, or roughly 400 employees, as part of a broader restructuring that also involves closing its Netherlands office. The company said an additional 250 roles may be affected in 2027, subject to works council consultation.</p><p>In its newsroom post, Spotify framed the reorganization as a response to what it described as the biggest shift the industry has faced since piracy and the move to mobile, saying it is restructuring to pursue its opportunities with more focus. The cuts extend prior rounds, including roughly 6% in January 2023, about 200 podcast roles in June 2023, and around 17% in December 2023.</p>
 <p>Dec 9 · <a href="https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/">reuters.com</a> | <a href="https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/">newsroom.spotify.com</a> | <a href="https://news.ycombinator.com/item?id=50820721">hacker news</a></p>
-<br clear="all" />
-
-<h2>Memory Chip Prices Slip as AI Demand Questions Mount</h2>
-<a name="story-29757"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthememoryguy.com%2Fwp-content%2Fuploads%2F2023%2F06%2F2023-06-15-DRAM-NAND-Spot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The contract price of a commodity NAND chip used in smartphones fell in November 2026 for the first time in nearly two years, while server component prices have plateaued, undermining the assumption that artificial intelligence has permanently ended the memory industry's decades-old boom-bust cycle. That assumption had underpinned trillions of dollars in Asian market gains and hardware investment.</p><p>TrendForce/DRAMeXchange data show the November average for mainstream 128Gb MLC NAND dropping about 8% month over month, with spot prices earlier in the month sliding roughly 20% in two weeks on weak consumer demand and competition from China's YMTC. DRAM contract prices were still rising, leaving the supercycle debate split between DRAM strength and NAND softness.</p>
-<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
