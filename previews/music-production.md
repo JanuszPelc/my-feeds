@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>NoiseAsh Audio Releases Heater 3 AI-Powered Channel Strip</h2>
+<a name="story-29891"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fheater-3-ui-perspective-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>NoiseAsh Audio has released Heater 3, a redesigned channel strip plugin featuring neural analog modeling and an artificial intelligence mixing assistant. The software combines seven freely reorderable processors with proprietary technologies designed to provide automated sound shaping and authentic analog saturation character.</p><p>The plugin includes thirty-seven saturation models derived from classic hardware consoles, tape machines, and vacuum tubes, alongside four analog-modeled compressors and parametric EQ options. Available for macOS and Windows in standard plugin formats, Heater 3 is currently offered at an introductory price of seventy-nine dollars.</p>
+<p>Dec 10 · <a href="https://www.kvraudio.com/news/noiseash-audio-releases-heater-3---ai-powered-channel-strip-with-neural-analog-modeling-70475?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70475">kvraudio.com</a> | <a href="https://noiseash.com/heater-3/">noiseash.com</a></p>
+<br clear="all" />
+
 <h2>Sampleson Releases Stretchable Infinite Sustain Cinematic Piano Plugin</h2>
 <a name="story-29814"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstretchable-ui.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sampleson has released Stretchable, a modeled grand piano plugin for macOS and Windows available in AU and VST3 formats. Powered by the newly developed Dense Spectral Modeling Engine, the instrument allows users to continuously transform traditional piano notes into infinitely sustained cinematic soundscapes using a single real-time slider control.</p><p>The software reconstructs the residual sound of the piano—including hammer strikes and body resonance—directly from the spectrum rather than using filtered noise or recordings. It also includes a cinematic effects module with eight selectable intervals for tonal tension control, and is currently offered at an introductory price.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29708"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fopus_55_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>FKFX Audio has released Opus 55, a software synthesizer utilizing chorophonic synthesis to process individual unison voices independently. The instrument supports up to 55 unison voices, 110 chorophonic voices, and 220 oscillators per note, combining wavetable morphing, oscillator transformations, physical modeling, and mathematical curve generation.</p><p>The plugin includes a Free Mode allowing users to generate, play, save, and share unlimited presets without a license or time limits, while full sound editing requires a purchase. Opus 55 is available for Windows and macOS in major plugin formats at an introductory price of $89.</p>
 <p>Dec 8 · <a href="https://www.kvraudio.com/news/fkfx-audio-releases-opus-55-chorophonic-synthesizer-incl-free-mode-70435?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70435">kvraudio.com</a> | <a href="https://fkfxaudio.com/opus-55/">fkfxaudio.com</a></p>
-<br clear="all" />
-
-<h2>FrozenPlain Releases Mutant Piano Cinematic Scoring Instrument</h2>
-<a name="story-29709"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmutant-piano-gui-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>FrozenPlain has released Mutant Piano, a dark cinematic scoring instrument created in collaboration with composer Richard Wells. Built from a dismantled grand piano recorded at Air-Edel Studios, the library features unconventional sounds produced by striking, scraping, and hammering the instrument's strings, frame, and wooden body directly.</p><p>Designed for genres like horror and ambient music, the software includes over 300 source samples, 360 composer-crafted presets, a Trash Kit drum kit, and three independent layers per patch equipped with granular synthesis and effects. Mutant Piano runs on the free open-source Floe platform and costs £129 until January 31, 2027.</p>
-<p>Dec 8 · <a href="https://www.kvraudio.com/news/frozenplain-releases-mutant-piano---dark-cinematic-scoring-instrument-built-from-one-grand-piano-70421?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70421">kvraudio.com</a> | <a href="https://www.frozenplain.com/product/mutant-piano">frozenplain.com</a></p>
 <br clear="all" />
 
 ---
