@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-10T02:47:00+00:00</updated>
+  <updated>2026-12-10T03:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Artificial Intelligence Cyberattacks Target State Unemployment Systems</title>
+    <link href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e" rel="alternate" />
+    <id>https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e::v241</id>
+    <published>2026-12-10T03:02:00+00:00</published>
+    <updated>2026-12-10T03:02:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e">apnews.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yh82us/ai_attacks_hit_at_least_17_states_unemployment/">r/technology</a></small></p><hr/><p>Artificial intelligence attacks affected unemployment insurance systems in at least 17 states over six days, forcing multiple state agencies to take their online portals offline. State officials reported unusual spikes in fraudulent claims from deceased individuals alongside unauthorized changes to claimant banking and email information.</p><p>The incidents follow recent cyberattacks involving advanced AI tools targeting government infrastructure in Canada, Britain, and the U.S. Cybersecurity experts warn that automated offensive frameworks are increasingly probing public sector vulnerabilities, prompting some states to temporarily disable web portals to safeguard sensitive personal data.</p><hr/><small>10 Dec 2026, 13:10 UTC | #29857</small>]]></content>
+  </entry>
   <entry>
     <title>AI Startup Magic Cuts Staff and Rejects $10 Billion Valuation to Focus on AI Safety</title>
     <link href="https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12" rel="alternate" />

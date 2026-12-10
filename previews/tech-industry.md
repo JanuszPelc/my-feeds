@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Artificial Intelligence Cyberattacks Target State Unemployment Systems</h2>
+<p>Artificial intelligence attacks affected unemployment insurance systems in at least 17 states over six days, forcing multiple state agencies to take their online portals offline. State officials reported unusual spikes in fraudulent claims from deceased individuals alongside unauthorized changes to claimant banking and email information.</p><p>The incidents follow recent cyberattacks involving advanced AI tools targeting government infrastructure in Canada, Britain, and the U.S. Cybersecurity experts warn that automated offensive frameworks are increasingly probing public sector vulnerabilities, prompting some states to temporarily disable web portals to safeguard sensitive personal data.</p>
+<p>Dec 10 · <a href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e">apnews.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yh82us/ai_attacks_hit_at_least_17_states_unemployment/">r/technology</a></p>
+<br clear="all" />
+
 <h2>AI Startup Magic Cuts Staff and Rejects $10 Billion Valuation to Focus on AI Safety</h2>
 <a name="story-29852"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b19ca74efeedefff8b7b298%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI startup Magic has laid off about one-third of its staff and turned down a $10 billion valuation offer to shift its focus entirely toward AI alignment research. Co-founder and CEO Eric Steinberger announced that the company is ending its frontier model work to establish a new technical research effort named Longrun.</p><p>The company plans to dedicate its accumulated computing resources and hardware to solving alignment challenges, intending to publish its findings openly. This pivot reflects growing industry concerns regarding safety and control, mirroring similar strategic shifts and training pauses at prominent artificial intelligence laboratories like OpenAI and Anthropic.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29770"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.net%2Feng%2Fkd_image_generate%2Fa8596e13_nscale_acquires_anyscale%2F3226401.jpg%3Fver%3D2.0.15&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>British AI data center startup Nscale Plc is abandoning its $1.65 billion all-stock acquisition of Anyscale, the Ray-based software startup it agreed to buy in July, in order to relieve a cash crunch. The two companies will instead partner on a joint inference service, to be launched later this week.</p><p>The cancellation follows delays to a critical credit backstop from Nvidia Corp. and a postponed initial public offering. Scrapping the stock deal frees up Nscale equity but removes its fastest route into higher-margin software services. Nscale said existing Anyscale customer contracts are unaffected.</p><p>https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Rapidus Partners With Nvidia for Virtual Fab Chipmaking Initiative</h2>
-<a name="story-29758"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F05%2FRUMS-Rapid-and-Unified-Manufacturing-Service--1-49-screenshot.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Japanese chipmaker Rapidus announced an initiative to leverage artificial intelligence and virtual factory replicas to accelerate the development and production of advanced semiconductors. The state-backed venture is pursuing this virtual fab framework with support from U.S. technology giant Nvidia to enhance manufacturing efficiency.</p><p>Unveiled during the Semicon Japan trade show in Tokyo, the project aims to address ongoing production timelines and foster autonomous advanced-chip manufacturing. By integrating simulation tools with digital twin technology, Rapidus seeks to streamline its operations for next-generation semiconductor fabrication.</p>
-<p>Dec 9 · <a href="https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking">asia.nikkei.com</a> | <a href="https://finance.yahoo.com/technology/ai/articles/rapidus-unveils-digital-twin-integration-040000063.html">finance.yahoo.com</a></p>
 <br clear="all" />
 
 ---
