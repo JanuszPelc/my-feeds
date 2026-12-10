@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Brain Co. Raises $150 Million Series B Amid Discussions on the AI Productivity Paradox</h2>
+<a name="story-29819"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffortune.com%2Fimg-assets%2Fwp-content%2Fuploads%2F2026%2F12%2Fbrain-co-durable-advantage-brainstorm-ai-2026.jpg%3Fresize%3D1200%2C600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Leaders from Kleiner Perkins, Brain Co., and Vanguard discussed the artificial intelligence productivity paradox at a Fortune Brainstorm AI roundtable, noting that while intelligence tools significantly accelerate specific tasks like coding, organizational bottlenecks prevent these efficiency gains from translating into broader company-wide productivity improvements.</p><p>Panelists highlighted complex workflows and rigid corporate structures as primary rate limiters for enterprise adoption. Studies and corporate experiences indicate that despite widespread tool usage, overall productivity impacts remain minimal, emphasizing the need for companies to shift focus toward monitoring, evaluation, and operational alignment.</p>
+<p>Dec 9 · <a href="https://fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins/">fortune.com</a></p>
+<br clear="all" />
+
 <h2>Astrocade Raises $128 Million Total as AI Game Generation Platform Faces New Rivals</h2>
 <a name="story-29820"><img src="https://wsrv.nl/?url=https%3A%2F%2Fallaiwebsite.com%2Fwp-content%2Fuploads%2F2025%2F05%2FAstrocade.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Astrocade, a Palo Alto startup that enables users to create video games using natural language prompts, has raised $128 million in total funding. The four-year-old platform reports reaching over 15 million monthly active users, driven by a growing community of creators building simple puzzle and brain games.</p><p>Despite its rapid user growth and creator monetization programs, Astrocade faces intensifying competition from major technology companies entering the AI game-generation space. Competitors include Roblox, which recently introduced its Build creation tool in the United States, and Google with its experimental Pillowfort platform.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29733"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fbrad-lightcap-GettyImages-2147824375-1.jpg%3Fresize%3D768&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Former OpenAI Chief Operating Officer Brad Lightcap is reportedly negotiating to raise approximately $300 million for a new energy-focused data center startup named Exponential Technologies Inc. The nascent company is poised to secure a valuation of roughly $1.3 billion through the financing round.</p><p>The funding effort is reportedly being led by Thrive Capital, a prominent backer of OpenAI, with additional participation anticipated from OpenAI’s Startup Fund and Iconiq. These discussions remain ongoing, meaning the final financial terms and structure of the agreement could still shift.</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Samsung Electronics Agrees to Acquire Modexus for $14.5 Billion</h2>
-<a name="story-29724"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftradersunion.com%2Fuploads%2Fimages%2Ftu-news%2F02026%2F12%2F4591356%2Fsmall%2Fsamsung-eyes-15-billion_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Samsung Electronics has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of approximately $14.5 billion in cash. This transaction represents the largest-ever overseas corporate takeover by a South Korean company, marking a major strategic push into expanding global data center and infrastructure capabilities.</p><p>Under the definitive agreement, Samsung will pay $267.35 per share in cash for Modexus, which additionally carries $867 million in debt. The acquisition reflects intense competition among major technology conglomerates to secure advanced thermal management and cooling hardware necessary for powering high-density modern data centers.</p>
-<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

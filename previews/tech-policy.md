@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Polymarket Sues Utah Over Prediction Market Ban, Citing First Amendment</h2>
+<a name="story-29818"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fmsid-130835030%2Cwidth-1200%2Cheight-900%2Coverlay-economictimes%2Fnews%2Finternational%2Fworld-news%2Fcompletely-insane-senate-drops-hammer-on-prediction-markets-passes-betting-ban-for-lawmakers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Polymarket US filed a federal lawsuit against the state of Utah to challenge its ban on prediction markets. The company argues that the platform functions as a publisher and that its event probabilities constitute protected speech under the First Amendment rather than illegal gambling.</p><p>The legal challenge targets Utah's strict enforcement against event wagering, which previously forced competitor Kalshi to suspend operations. While critics dismiss the lawsuit as a strategic maneuver to resume business, legal experts suggest political forecasting markets could receive robust constitutional protections.</p>
+<p>Dec 9 · <a href="https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/">wired.com</a></p>
+<br clear="all" />
+
 <h2>Senator Josh Hawley Introduces Moratorium on AI Data Centers Act</h2>
 <a name="story-29833"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZHRA60WEAEpBtg%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Senator Josh Hawley introduced the Moratorium on AI Data Centers Act, proposing a one-year federal pause on the construction and upgrading of artificial intelligence data facilities. The bill aims to protect local utility ratepayers from escalating electricity bills driven by massive power demands from new tech infrastructure.</p><p>Under the legislation, data centers can bypass the freeze only by meeting strict conditions, including covering all utility costs, disclosing financial incentives, offering community input opportunities, barring non-disclosure agreements, and paying a premium for property acquired via eminent domain. Hawley is the first Republican senator to propose such a moratorium.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29692"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpinpointpolicyinstitute.org%2Fwp-content%2Fuploads%2F2026%2F06%2Ftrump401k2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. Department of Labor has finalized a regulation enabling employer-provided 401(k) retirement plans to incorporate cryptocurrency alongside various other alternative investments. The policy establishes a process-based safe harbor for plan fiduciaries, expanding menu options for retirement savers despite ongoing market volatility.</p><p>This action follows an executive order issued in August 2025 directing federal agencies to democratize access to alternative assets within retirement accounts. Proponents argue the framework offers diversification opportunities, though critics and cautious employers continue to weigh the heightened risks associated with digital asset market fluctuations.</p>
 <p>Dec 8 · <a href="https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides">coindesk.com</a> | <a href="https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208">dol.gov</a></p>
-<br clear="all" />
-
-<h2>Microsoft Proposes Five-Step AI Safety Framework and Legislation</h2>
-<a name="story-29630"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogs.microsoft.com%2Fwp-content%2Fuploads%2F2026%2F12%2FOMB-AI-Safety-Framework-Inline-Image-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Microsoft Vice Chair and President Brad Smith published a white paper calling for immediate government action and comprehensive legislation to regulate frontier artificial intelligence. The proposal urges the United States Congress to pass bipartisan AI safety laws during the first half of 2027 to ensure public protection.</p><p>The framework outlines five core recommendations, including legal limits on dangerous AI capabilities, mandatory government evaluations for advanced models, and strict requirements for cloud providers to verify customer identities. These measures aim to address escalating cyberattacks and maintain human oversight as autonomous systems rapidly advance.</p>
-<p>Dec 8 · <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">blogs.microsoft.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yfxdgf/ai_safety_cant_wait_we_need_bold_action_now_to/">r/singularity</a></p>
 <br clear="all" />
 
 ---

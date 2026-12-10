@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-09T21:52:00+00:00</updated>
+  <updated>2026-12-09T22:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Brain Co. Raises $150 Million Series B Amid Discussions on the AI Productivity Paradox</title>
+    <link href="https://fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins/" rel="alternate" />
+    <id>https://fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins/::v241</id>
+    <published>2026-12-09T22:21:00+00:00</published>
+    <updated>2026-12-09T22:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffortune.com%2Fimg-assets%2Fwp-content%2Fuploads%2F2026%2F12%2Fbrain-co-durable-advantage-brainstorm-ai-2026.jpg%3Fresize%3D1200%2C600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins/">fortune.com</a></small></p><hr/><p>Leaders from Kleiner Perkins, Brain Co., and Vanguard discussed the artificial intelligence productivity paradox at a Fortune Brainstorm AI roundtable, noting that while intelligence tools significantly accelerate specific tasks like coding, organizational bottlenecks prevent these efficiency gains from translating into broader company-wide productivity improvements.</p><p>Panelists highlighted complex workflows and rigid corporate structures as primary rate limiters for enterprise adoption. Studies and corporate experiences indicate that despite widespread tool usage, overall productivity impacts remain minimal, emphasizing the need for companies to shift focus toward monitoring, evaluation, and operational alignment.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffortune.com%2Fimg-assets%2Fwp-content%2Fuploads%2F2026%2F12%2Fbrain-co-durable-advantage-brainstorm-ai-2026.jpg%3Fresize%3D1200%2C600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 04:06 UTC | #29819</small>]]></content>
+  </entry>
   <entry>
     <title>Astrocade Raises $128 Million Total as AI Game Generation Platform Faces New Rivals</title>
     <link href="https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/" rel="alternate" />
