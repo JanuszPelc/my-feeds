@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-09T17:49:00+00:00</updated>
+  <updated>2026-12-09T21:23:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Valkai Raises $250 Million to Accelerate Clinical Trials With AI Agents</title>
+    <link href="https://www.forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process/" rel="alternate" />
+    <id>https://www.forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process/::v241</id>
+    <published>2026-12-09T21:23:00+00:00</published>
+    <updated>2026-12-09T21:23:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdatwave.ai%2Fwp-content%2Fuploads%2F2026%2F05%2FLifeSciences_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process/">forbes.com</a> | <a href="https://www.valkai.com/">valkai.com</a></small></p><hr/><p>New York-based life sciences startup Valkai has raised $250 million in a funding round led by Sequoia Capital, Andreessen Horowitz, and Index Ventures, bringing its valuation to $1.5 billion. The company develops artificial intelligence agents designed to streamline clinical trials and regulatory approval processes.</p><p>Valkai's platform is utilized by thousands of professionals across the life sciences sector, including major organizations like AbbVie and Bausch + Lomb. The newly secured capital will be directed toward expanding research and development efforts as well as accelerating the commercialization of its agent systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatwave.ai%2Fwp-content%2Fuploads%2F2026%2F05%2FLifeSciences_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 03:03 UTC | #29811</small>]]></content>
+  </entry>
   <entry>
     <title>Giga Energy Raises $465 Million in Series B Funding</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million" rel="alternate" />

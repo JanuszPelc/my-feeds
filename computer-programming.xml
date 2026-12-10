@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Installing NetBSD 11.1 on an HP Jornada 680</title>
+    <link href="https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/" rel="alternate" />
+    <id>https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/::v241</id>
+    <published>2026-12-09T21:24:00+00:00</published>
+    <updated>2026-12-09T21:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Foldcrap.org%2Fwp-content%2Fuploads%2F2022%2F12%2Fdsc_6409.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/">journal.bsd.cafe</a> | <a href="https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680">lobsters</a></small></p><hr/><p>A technical guide details the manual installation process for bringing NetBSD 11.1 to a vintage Windows CE-era HP Jornada 680 palmtop computer. Because standard automated installation tools fail on this low-powered architecture, completing the setup requires carefully executed manual disk partitioning and configuration steps.</p><p>The procedure requires preparing a CompactFlash card with a primary FAT32 partition to host the Windows CE bootloader and NetBSD kernel, combined with a separate root filesystem and swap space. Users must boot Windows CE initially before executing the hpcboot utility to run the Unix system.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Foldcrap.org%2Fwp-content%2Fuploads%2F2022%2F12%2Fdsc_6409.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 03:07 UTC | #29854</small>]]></content>
+  </entry>
+  <entry>
     <title>Rustc Gains Experimental TPDE Codegen Backend Integration</title>
     <link href="https://technop.org/blog/tpde/" rel="alternate" />
     <id>https://technop.org/blog/tpde/::v241</id>

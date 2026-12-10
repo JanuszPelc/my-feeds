@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-09T19:03:00+00:00</updated>
+  <updated>2026-12-09T21:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Reduces CEO Jensen Huang's Salary to $1</title>
+    <link href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/::v241</id>
+    <published>2026-12-09T21:49:00+00:00</published>
+    <updated>2026-12-09T21:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fts3_thumbs%2F2024%2F09%2F2024-09-15-ts3_thumbs-4b1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/">techcrunch.com</a> | <a href="https://www.sec.gov/ix?doc=/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm">sec.gov</a></small></p><hr/><p>Nvidia has reduced CEO Jensen Huang’s annual base salary to $1 through the end of fiscal 2028 following his recent reinstatement to the company. According to a recent SEC filing, Huang will also forgo cash incentive plans and new equity awards during the upcoming executive compensation review process.</p><p>The filing also disclosed retention awards of $15 million in stock for four C-suite executives, including CFO Colette Kress. Kress additionally received a $250,000 cash stipend and $20 million in stock grants for her brief service as interim chief executive officer during Huang’s temporary departure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fts3_thumbs%2F2024%2F09%2F2024-09-15-ts3_thumbs-4b1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 03:13 UTC | #29839</small>]]></content>
+  </entry>
   <entry>
     <title>Rivian Unveils D2 Autonomous SUV for Uber Network</title>
     <link href="https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv" rel="alternate" />

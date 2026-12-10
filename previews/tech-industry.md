@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Reduces CEO Jensen Huang&#x27;s Salary to $1</h2>
+<a name="story-29839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fts3_thumbs%2F2024%2F09%2F2024-09-15-ts3_thumbs-4b1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia has reduced CEO Jensen Huang’s annual base salary to $1 through the end of fiscal 2028 following his recent reinstatement to the company. According to a recent SEC filing, Huang will also forgo cash incentive plans and new equity awards during the upcoming executive compensation review process.</p><p>The filing also disclosed retention awards of $15 million in stock for four C-suite executives, including CFO Colette Kress. Kress additionally received a $250,000 cash stipend and $20 million in stock grants for her brief service as interim chief executive officer during Huang’s temporary departure.</p>
+<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/">techcrunch.com</a> | <a href="https://www.sec.gov/ix?doc=/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>Rivian Unveils D2 Autonomous SUV for Uber Network</h2>
 <p>Rivian unveiled the D2, a purpose-built robotaxi version of its R2 mid-sized SUV, at its AI and Autonomy event in Palo Alto. The autonomous vehicle is designed for high-turnover rideshare use and will be deployed across Uber’s platform, starting with initial launches in San Francisco and Miami in 2028.</p><p>The D2 features distinct exterior styling, including full-color RGB lightbars, lidar sensors integrated into the roof, and quarter-glass screens displaying rider initials. Inside, Rivian removed traditional storage pockets and added easy-to-clean components, automated door-closing mechanisms, and an integrated rear-seat touchscreen built in partnership with Uber.</p>
 <p>Dec 9 · <a href="https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv">theverge.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yh27g6/rivian_unveils_the_d2_a_purposebuilt_robotaxi/">r/technology</a></p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29763"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.independent.co.uk%2F2023%2F07%2F25%2F18%2Fdario.png%3Fquality%3D75%26width%3D1200%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Independent researcher Kevin Bass identified over $1.2 million in Anthropic-related political contributions associated with 19 of the 23 Senate Banking Committee members who spoke during a congressional hearing featuring NVIDIA chief executive Jensen Huang, according to an analysis of Federal Election Commission records and federal lobbying disclosures.</p><p>The breakdown attributed the majority of the funds to individual employees, alongside contributions from the company's political action committee and registered lobbyists. While the filings do not indicate direct corporate coordination or influence, the findings emerged as lawmakers debated advanced chip export controls and national security regulations.</p>
 <p>Dec 9 · <a href="https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380">ibtimes.co.uk</a> | <a href="https://x.com/kevinnbass/status/2128592676119351630">x.com</a> | <a href="https://news.ycombinator.com/item?id=50812001">hacker news</a></p>
-<br clear="all" />
-
-<h2>Stake.us to Halt US Account Registrations Amid Regulatory Scrutiny and Lawsuits</h2>
-<p>Crypto casino operator Stake will stop registering new users in the United States on December 11 for its Stake.us platform. The decision follows mounting regulatory pressure, state-level scrutiny, and recent lawsuits filed against the company and its sweepstakes-based online gambling model across multiple jurisdictions.</p><p>State authorities, including Utah, have previously targeted the platform for allegedly operating illegal online casinos. Additionally, civil litigation has scrutinized the site's marketing tactics involving prominent influencers. The winding down of US operations marks a major shift for the popular social casino site.</p>
-<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MTg0NCwiZXhwIjoxNzk3MzY2NjQ0LCJhcnRpY2xlSWQiOiJUUFFER0hLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJGRUIzODlCNUI2ODI0RTY0QjY5MENEODE1RTBDREZGRCJ9.YHuHhDOWfZwJDvcof0tqIYE7PJPTLsn6kg66i7ZnXWc">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

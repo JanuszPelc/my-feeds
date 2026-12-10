@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Valkai Raises $250 Million to Accelerate Clinical Trials With AI Agents</h2>
+<a name="story-29811"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatwave.ai%2Fwp-content%2Fuploads%2F2026%2F05%2FLifeSciences_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>New York-based life sciences startup Valkai has raised $250 million in a funding round led by Sequoia Capital, Andreessen Horowitz, and Index Ventures, bringing its valuation to $1.5 billion. The company develops artificial intelligence agents designed to streamline clinical trials and regulatory approval processes.</p><p>Valkai's platform is utilized by thousands of professionals across the life sciences sector, including major organizations like AbbVie and Bausch + Lomb. The newly secured capital will be directed toward expanding research and development efforts as well as accelerating the commercialization of its agent systems.</p>
+<p>Dec 9 · <a href="https://www.forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process/">forbes.com</a> | <a href="https://www.valkai.com/">valkai.com</a></p>
+<br clear="all" />
+
 <h2>Giga Energy Raises $465 Million in Series B Funding</h2>
 <a name="story-29792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.modular.org%2Fwp-content%2Fuploads%2Fsites%2F1933%2F2025%2F10%2FL-Series-cutaway_1200x675-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Modular data center developer Giga Energy has raised $465 million in a Series B financing round. The new capital package comprises $155 million in equity, led by venture firm CIV with participation from Spark Capital, alongside $310 million in debt, bringing the company's valuation to nearly $2 billion.</p><p>Co-founded by CEO Matt Lohstroh, the startup transitioned from Bitcoin mining to building modular data center infrastructure to support surging artificial intelligence workloads. This funding arrives shortly after the company secured a major ten-year, $1 billion lease for a Texas AI campus project.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29650"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ijpsjournal.com%2Fuploads%2Farticle_images%2Fckeditor_6a3b58fd19dae8.39308356.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Epana has emerged from stealth with $118 million in Series A funding to develop precision immunology therapies for autoimmune and inflammatory conditions. The company utilizes artificial intelligence and proprietary data, including its GAIA foundation model of human immunity, to target disease-causing immune cells while leaving healthy ones intact.</p><p>The financing will support the biotech firm as it advances its drug candidates toward clinical trials. Current standard treatments often rely on broad immunosuppression, and Epana aims to provide durable remissions by selectively intervening in immune pathways without compromising overall immune function.</p>
 <p>Dec 8 · <a href="https://www.wsj.com/pro/venture-capital/ai-biotech-gets-118-million-aiming-to-arrest-autoimmune-diseases-08e62da4">wsj.com</a> | <a href="https://www.epana.bio/news/epana-launches-with-118-million">epana.bio</a></p>
-<br clear="all" />
-
-<h2>Atom Computing Raises $355 Million in Series D Funding Round</h2>
-<a name="story-29635"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthequantuminsider.com%2Fwp-content%2Fuploads%2F2026%2F06%2FAtomComputing_AC1000-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Quantum computing company Atom Computing has raised $355 million in a Series D funding round, achieving a post-money valuation of $5.9 billion. The financing follows a $100 million Series C round earlier in the year and aims to support the continued development of its neutral-atom quantum systems.</p><p>The investment round highlights growing financial backing for neutral-atom hardware approaches designed to address error-correction and scalability challenges in quantum computing. Atom Computing develops systems utilizing neutral atoms trapped by optical tweezers to build fault-tolerant processors.</p>
-<p>Dec 8 · <a href="https://www.reuters.com/technology/quantum-computing-firm-atom-valued-6-billion-latest-funding-round-2026-12-08/">reuters.com</a> | <a href="https://atom-computing.com/author/atomcomputing/">atom-computing.com</a></p>
 <br clear="all" />
 
 ---

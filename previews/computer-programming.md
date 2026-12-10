@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Installing NetBSD 11.1 on an HP Jornada 680</h2>
+<a name="story-29854"><img src="https://wsrv.nl/?url=https%3A%2F%2Foldcrap.org%2Fwp-content%2Fuploads%2F2022%2F12%2Fdsc_6409.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A technical guide details the manual installation process for bringing NetBSD 11.1 to a vintage Windows CE-era HP Jornada 680 palmtop computer. Because standard automated installation tools fail on this low-powered architecture, completing the setup requires carefully executed manual disk partitioning and configuration steps.</p><p>The procedure requires preparing a CompactFlash card with a primary FAT32 partition to host the Windows CE bootloader and NetBSD kernel, combined with a separate root filesystem and swap space. Users must boot Windows CE initially before executing the hpcboot utility to run the Unix system.</p>
+<p>Dec 9 · <a href="https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/">journal.bsd.cafe</a> | <a href="https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680">lobsters</a></p>
+<br clear="all" />
+
 <h2>Rustc Gains Experimental TPDE Codegen Backend Integration</h2>
 <p>Rust compiler developers are actively integrating the alternative TPDE codegen backend into rustc to drastically speed up unoptimized debug builds. Although initial benchmarks revealed severe bottlenecks in the single-threaded IR generation frontend, parallelizing frontend generation successfully unlocked major performance gains across builds.</p><p>Combining parallel IR generation, monomorphization collection fixes, and the TPDE backend reduced clean debug build times for ripgrep significantly compared to standard LLVM. The integration is now an official Rust goal, with remaining work focused on expanding feature support and distributing TPDE through Rustup.</p>
 <p>Dec 9 · <a href="https://technop.org/blog/tpde/">technop.org</a> | <a href="https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde">lobsters</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29592"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.fastcompany.com%2Fimage%2Fupload%2Ff_webp%2Cq_auto%2Cc_fit%2Cw_1024%2Fwp-cms-2%2F2026%2F07%2Fi-1-91574976-ghost-font.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>RMIT University's newly released anti-AI font, Sans AI, obscures text by replacing characters with random codes that render visually normal to sighted humans but appear completely blank to screen readers. Testing shows that assistive technologies like macOS VoiceOver report documents using the font as empty, violating Web Content Accessibility Guidelines regarding non-text content and images of text.</p><p>While the tool attempts to protect written works from automated web scraping, it inadvertently shuts out blind and low-vision readers who rely on programmatic text extraction. Ironically, the only fallback for affected users is using AI vision tools to paraphrase the page, shifting the accessibility burden onto disabled readers while failing to provide actual text.</p>
 <p>Dec 7 · <a href="https://xogium.me/sans-ai-reads-fine-to-ai">xogium.me</a> | <a href="https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all">lobsters</a></p>
-<br clear="all" />
-
-<h2>Why Management Rejects Code Rewrites in Software Development</h2>
-<a name="story-29582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnetworkinterview.com%2Fwp-content%2Fuploads%2F2021%2F10%2FCode-refactoring-vs-rewriting-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developers frequently express frustration when management rejects proposals for codebase rewrites intended to improve quality and reduce outages. This friction stems from a fundamental disconnect between engineering desires for pristine code and business-level decision-making.</p><p>Management's refusal typically stems from one of two scenarios: either leadership is constrained by short-term metrics or poor vision, or they have rationally calculated that occasional, cheap outages are more cost-effective than a risky and expensive rewrite. Developers prioritizing code quality over business economics should anticipate resistance when requesting costly overhauls.</p>
-<p>Dec 7 · <a href="https://blog.happyfellow.dev/economics-be-damned/">blog.happyfellow.dev</a> | <a href="https://lobste.rs/s/umppdv/economics_be_damned">lobsters</a></p>
 <br clear="all" />
 
 ---
