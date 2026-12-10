@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-09T21:35:00+00:00</updated>
+  <updated>2026-12-10T00:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Joseph Junker Publishes Guide on Deriving Transducers in TypeScript</title>
+    <link href="https://jnkr.tech/blog/deriving-transducers" rel="alternate" />
+    <id>https://jnkr.tech/blog/deriving-transducers::v241</id>
+    <published>2026-12-10T00:41:00+00:00</published>
+    <updated>2026-12-10T00:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fadispring.github.io%2F2016%2F10%2F24%2FTransducers-Explained-Part-1%2Ftransduce.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://jnkr.tech/blog/deriving-transducers">jnkr.tech</a> | <a href="https://lobste.rs/s/undly4/deriving_transducers">lobsters</a></small></p><hr/><p>Joseph Junker’s blog post explores how to build a composable, typed data transformation toolkit in TypeScript using continuation-passing style. By iteratively refining transformation functions, the piece demonstrates how to achieve effect polymorphism and lazy evaluation without the performance overhead of intermediate object allocations common in standard iterators.</p><p>The analysis details the step-by-step derivation of transducers from basic mapping functions to advanced features like stateful transformations and early termination. While mirroring Clojure's generalized reduce approach, the implementation provides insights into static typing tradeoffs and internal mutability within functional programming paradigms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fadispring.github.io%2F2016%2F10%2F24%2FTransducers-Explained-Part-1%2Ftransduce.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 06:22 UTC | #29870</small>]]></content>
+  </entry>
   <entry>
     <title>Installing NetBSD 11.1 on an HP Jornada 680</title>
     <link href="https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/" rel="alternate" />
