@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-09T17:03:00+00:00</updated>
+  <updated>2026-12-09T20:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Citadel Securities and Ramp Data Suggest AI Jevons Paradox Is Fading</title>
+    <link href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/::v241</id>
+    <published>2026-12-09T20:05:00+00:00</published>
+    <updated>2026-12-09T20:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FOpenAI-and-Anthropic-diverge-in-latest-month.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/">techcrunch.com</a> | <a href="https://econlab.substack.com/p/ai-index-dec-2026">econlab.substack.com</a></small></p><hr/><p>Recent data from Citadel Securities and corporate spending platform Ramp indicates that the Jevons paradox assumption underpinning the artificial intelligence infrastructure boom is losing momentum. Although overall consumption has surged, total token spending has flattened as intense competition drives down average prices.</p><p>Enterprises are also growing more selective as adoption matures, with spending growth slowing significantly after the first year and businesses frequently switching between multiple model providers. These trends complicate efforts by artificial intelligence firms to translate high user demand into durable revenue growth.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FOpenAI-and-Anthropic-diverge-in-latest-month.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 01:07 UTC | #29831</small>]]></content>
+  </entry>
   <entry>
     <title>New Self-Cleaning Materials Could Make Solar Panels More Efficient</title>
     <link href="https://theconversation.com/new-self-cleaning-materials-could-make-solar-panels-more-efficient-297907" rel="alternate" />

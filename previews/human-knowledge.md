@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Citadel Securities and Ramp Data Suggest AI Jevons Paradox Is Fading</h2>
+<a name="story-29831"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FOpenAI-and-Anthropic-diverge-in-latest-month.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Recent data from Citadel Securities and corporate spending platform Ramp indicates that the Jevons paradox assumption underpinning the artificial intelligence infrastructure boom is losing momentum. Although overall consumption has surged, total token spending has flattened as intense competition drives down average prices.</p><p>Enterprises are also growing more selective as adoption matures, with spending growth slowing significantly after the first year and businesses frequently switching between multiple model providers. These trends complicate efforts by artificial intelligence firms to translate high user demand into durable revenue growth.</p>
+<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/">techcrunch.com</a> | <a href="https://econlab.substack.com/p/ai-index-dec-2026">econlab.substack.com</a></p>
+<br clear="all" />
+
 <h2>New Self-Cleaning Materials Could Make Solar Panels More Efficient</h2>
 <a name="story-29816"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscx1.b-cdn.net%2Fcsz%2Fnews%2F800%2F2019%2F21-2-researchersd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dust accumulation on solar panels causes billions of dollars in economic losses annually worldwide. Researchers recently combined physical experiments with computational simulations to examine how water droplets capture and remove surface particles, demonstrating that successful particle removal depends on a direct competition between capillary and friction forces.</p><p>The findings indicate that maximizing water repellency alone does not ensure optimal cleaning performance. Instead, materials featuring low particle-surface friction, such as specific silicone polymers, deliver superior cleaning efficiency and durability, which could significantly enhance solar energy generation and simplify maintenance for hard-to-reach architectural windows.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29636"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F872733823%2Foriginal%2Fca1eb7f04f%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Sentience Institute's fifth annual AIMS survey of American attitudes toward sentient AI found rising fear, less support for machine rights, and stronger desires for AI to remain subservient. AI-related anxiety rose 15 points since 2021, concern over sentient machine welfare fell 10 points, and 82 percent now expect sentient machines to harm humans, up from 69 percent.</p><p>Only 31 percent backed legal rights for AI, 37 percent included it in humanity's moral circle, and 85 percent wanted it subservient to humans; 68.9 percent supported a global ban on developing AI sentience. Belief that current AIs are sentient stayed flat at 17 to 18 percent. Lead researcher Janet Pauketat and co-author Jacy Reese Anthis said attitudes may shift as people interact with capable AI systems.</p>
 <p>Dec 8 · <a href="https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/">404media.co</a> | <a href="https://www.sentienceinstitute.org/press/aims-2026-press-release">sentienceinstitute.org</a></p>
-<br clear="all" />
-
-<h2>AI Tools in Military Intelligence Risk Skewing Analyst Thinking</h2>
-<a name="story-29639"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdailyittehad.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FAI-generated-false-intelligence.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Artificial intelligence tools increasingly assist military and intelligence analysts by managing massive data flows, but they can subtly distort human reasoning and narrow analytical hypotheses. A recent incident where an AI-generated report falsely claimed a Chinese ship carried nuclear components nearly triggered a military confrontation before being halted.</p><p>To combat these risks, scholars advocate for reflective practice, an educational approach requiring analysts to continuously question their assumptions and evaluate how AI outputs shape their conclusions. Training methods that compare human judgments with AI assistance help professionals recognize potential cognitive biases and overconfidence in model outputs.</p>
-<p>Dec 8 · <a href="https://theconversation.com/ai-might-be-skewing-intelligence-analysts-thinking-295942">theconversation.com</a></p>
 <br clear="all" />
 
 ---
