@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Nvidia Discloses SEC and DOJ Investigations in Delayed 10-Q Filing</h2>
 <a name="story-29843"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2j2uxe7jasn0r.cloudfront.net%2Fthumbnails%2Fvideo%2Fr2lpKB3W2lg55psqz%2Fvideoblocks-nvidia-grapples-with-export-controls-to-china-newspaper-title_rsr0gpggee_thumbnail-1080_01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia filed its delayed quarterly report, revealing active investigations by the Securities and Exchange Commission, Department of Justice, and Commerce Department. The probes focus on customer ties, export control compliance, and CEO Jensen Huang's relationships and management actions following internal control weaknesses.</p><p>The delayed filing also outlines increased risk disclosures, potential export control compliance costs, and significant revenue concentrations in the U.S. and Taiwan. Meanwhile, reinstated CEO Jensen Huang will take a $1 salary, and several top executives received substantial equity awards as the company works to remediate its governance controls.</p>
-<p>Dec 10 · <a href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html">cnbc.com</a></p>
+<p>Dec 10 · <a href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html">cnbc.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yhhltv/nvidia_warns_investors_of_potential_financial/">r/technology</a></p>
 <br clear="all" />
 
 <h2>UK Competition Watchdog Investigates Meta Over WhatsApp AI Restrictions</h2>
