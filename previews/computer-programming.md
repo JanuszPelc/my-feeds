@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Elixir v1.21.0-rc.0 Formally Verifies Set-Theoretic Types Using Lynx and Lean</h2>
+<a name="story-29956"><img src="https://wsrv.nl/?url=https%3A%2F%2Felixir-lang.org%2Fimages%2Fcontents%2Ftype-warning-in-editor.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Elixir v1.21.0-rc.0 features formal verification proving that its set-theoretic type system implementation satisfies 150 fundamental laws. Developed using the new Lynx verification tool and Lean proof assistant, the process uncovered more than a dozen bugs in type operations, including soundness issues that previously bypassed existing fuzz testing.</p><p>The verified laws encompass set-theoretic operations like unions and intersections, composite type projections, and updates for maps and tuples. While implementation coupling requires updating proofs when code changes, the formal verification provides a robust safety net for future optimizations and ensures adherence to literature-backed typing guarantees.</p>
+<p>Dec 10 · <a href="https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types">dashbit.co</a> | <a href="https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set">lobsters</a></p>
+<br clear="all" />
+
 <h2>Olo Desktop Beta Released for Fedora</h2>
 <a name="story-29941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F5fkvmcibs2o71.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D7c20e363f299ea0ecaef6062550ea89bc31d4a32&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Olo Desktop is a new beta Wayland window server and environment for Fedora 44 and 45, written entirely in Rust. Inspired by BeOS, it features twenty-four native applications, a unique windowing model with individual window menu bars, and seven tiling layouts designed to run smoothly alongside GNOME.</p><p>The environment includes built-in support for coding agents through Olo Agent Armada, allowing multi-agent fleets to operate via headless agent screens and secure QUIC connections. Furthermore, it prioritizes low resource consumption by eliminating background polling and optimizing idle frame rates to maximize overall modern hardware performance.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29741"><img src="https://wsrv.nl/?url=https%3A%2F%2Fratfactor.com%2Fcards%2Fimages%2Fhtml-code-dillo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Evaluates various HTML methods for displaying source code blocks, including inline code, standard pre tags, nested pre and code structures, and classes applied to code or pre elements. It highlights the tension between strict HTML semantics and practical styling requirements across different browsers.</p><p>The author concludes that using a pre element with a class is the most reliable compromise for web publishing. While strict specifications recommend nested tags, they create complex styling challenges and fail gracefully in text-mode browsers where unstyled inline elements collapse into unreadable single lines.</p>
 <p>Dec 8 · <a href="https://ratfactor.com/cards/html-code-blocks">ratfactor.com</a> | <a href="https://lobste.rs/s/1uvn7d/formatting_code_blocks_html">lobsters</a></p>
-<br clear="all" />
-
-<h2>LLM-Driven Lisp Operating System Experimentation Gains Momentum</h2>
-<a name="story-29670"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F5315344.webp%3FimageId%3D5315344%26x%3D0.00%26y%3D0.00%26cropw%3D100.00%26croph%3D100.00%26width%3D960%26height%3D720%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Large language models are lowering the barriers to entry for unconventional computing projects, inspiring a resurgence in Lisp-based operating system experimentation. Developers are increasingly leveraging tools like Anthropic's Claude to build and test bare-metal PC environments and desktop environments written in dialects such as Common Lisp and Scheme.</p><p>While veteran projects like Mezzano and ChrysaLisp established foundational architectures years before the advent of modern generative AI, newer initiatives like Modus-Lisp and Clara OS actively incorporate assistant documentation and automated workflows. This cross-pollination highlights a growing interest in escaping traditional C and Unix compilation paradigms for live, interactive environments.</p>
-<p>Dec 8 · <a href="https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291">theregister.com</a></p>
 <br clear="all" />
 
 ---

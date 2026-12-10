@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Nvidia Discloses Grand Jury Subpoena and Delays 10-Q Filing</h2>
+<a name="story-29894"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankia.pl%2Fapp%2Fuploads%2F2026%2F12%2Fnvidia-po-przesluchaniu-huanga.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia delayed its required 10-Q quarterly financial filing with federal regulators after identifying material weaknesses in its internal controls. The disclosure follows ongoing board investigations and recent revelations concerning CEO Jensen Huang, adding significant compliance scrutiny and pressure to the artificial intelligence chipmaker.</p><p>Additionally, the company revealed that federal prosecutors in California served it with a grand jury subpoena in December 2025 regarding Megaspeed and related entities. These mounting legal and regulatory challenges coincide with broader scrutiny over the firm's business practices and governance standards.</p>
+<p>Dec 10 · <a href="https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c">ft.com</a></p>
+<br clear="all" />
+
 <h2>West Virginia Data Center Law and Ridgeline Project Face Local Opposition</h2>
 <a name="story-29918"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2Fsize%2Fw2000%2F2026%2F12%2Fcoalneutral.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>West Virginia's 2025 HB 2014 law grants the governor sweeping authority to bypass local zoning ordinances and keep industrial data-center projects confidential, enabling massive developments like the proposed Ridgeline microgrid and data-center complex in Tucker County without prior public notification or debate.</p><p>Local business owners and residents express outrage over the secrecy surrounding the project, fearing it will devastate the region's thriving arts and tourism economy. While state leaders champion the initiative as an economic renaissance, communities are increasingly pushing back against this hyper-deregulation.</p>
@@ -39,7 +45,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Polymarket Sues Utah Over Prediction Market Ban, Citing First Amendment</h2>
 <a name="story-29818"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fmsid-130835030%2Cwidth-1200%2Cheight-900%2Coverlay-economictimes%2Fnews%2Finternational%2Fworld-news%2Fcompletely-insane-senate-drops-hammer-on-prediction-markets-passes-betting-ban-for-lawmakers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Polymarket US filed a federal lawsuit against the state of Utah to challenge its ban on prediction markets. The company argues that the platform functions as a publisher and that its event probabilities constitute protected speech under the First Amendment rather than illegal gambling.</p><p>The legal challenge targets Utah's strict enforcement against event wagering, which previously forced competitor Kalshi to suspend operations. While critics dismiss the lawsuit as a strategic maneuver to resume business, legal experts suggest political forecasting markets could receive robust constitutional protections.</p>
-<p>Dec 9 · <a href="https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/">wired.com</a></p>
+<p>Dec 9 · <a href="https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/">wired.com</a> | <a href="https://news.ycombinator.com/item?id=50837925">hacker news</a></p>
 <br clear="all" />
 
 <h2>Senator Josh Hawley Introduces Moratorium on AI Data Centers Act</h2>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29778"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub-e85c31bde7314905936ef999ad93aca7.r2.dev%2Fsites%2Fcapetown-today%2Ffeatured%2Fopenai_image_1771671986-1772540570766-562ea17b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A lobbying firm led by former Democratic Alliance leader Tony Leon helped Elon Musk's Starlink meet senior South African politicians while communications minister Solly Malatsi proposed weakening the 30% Black ownership rule that had kept the satellite company out of the market. Resolve Communications confirmed arranging an October 2025 meeting with then-DA leader John Steenhuisen that the company called a "complaint session" about Malatsi.</p><p>The piece, part of the Pulitzer Center-funded "Big Tech's Invisible Hand" collaboration with Agência Pública, CLIP and The Continent, cites at least eight DA parliamentary interventions between 2021 and 2024 raising Starlink ownership rules, and SpaceX formally appointing Resolve in June 2025. South Africa's Public Protector has opened a preliminary investigation into whether Resolve improperly influenced ministers; Starlink and the DA did not respond, and ICASA issued SpaceX a non-compliance notice in October 2026.</p>
 <p>Dec 9 · <a href="https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Jamie Dimon and David Solomon to Attend White House AI Security Meeting</h2>
-<a name="story-29752"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2Ffeatured-big%2F2024%2F02%2Fwhitehousecybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are set to attend a White House roundtable focused on artificial intelligence and critical-infrastructure security. The meeting, convened by the administration's Super Intelligence Task Force, aims to strengthen protections for essential U.S. systems amid growing security concerns.</p><p>Co-chaired by Director of National Intelligence Jay Clayton and OPM Director Scott Kupor, the session includes executives from IBM, FedEx, and energy and banking sectors. U.S. officials have grown increasingly alarmed that advanced AI tools could empower attackers targeting vulnerable critical infrastructure like banking, healthcare, and energy networks.</p>
-<p>Dec 9 · <a href="https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html">cnbc.com</a></p>
 <br clear="all" />
 
 ---
