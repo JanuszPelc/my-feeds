@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-10T02:44:00+00:00</updated>
+  <updated>2026-12-10T15:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Challenges of Growing Food on the Moon and Mars Explored</title>
+    <link href="https://theconversation.com/growing-food-on-the-moon-and-mars-could-be-harder-than-expected-298817" rel="alternate" />
+    <id>https://theconversation.com/growing-food-on-the-moon-and-mars-could-be-harder-than-expected-298817::v241</id>
+    <published>2026-12-10T15:08:00+00:00</published>
+    <updated>2026-12-10T15:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777587%2Foriginal%2Ffile-20261210-62-5hpybx.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/growing-food-on-the-moon-and-mars-could-be-harder-than-expected-298817">theconversation.com</a></small></p><hr/><p>While space agencies have successfully cultivated various crops aboard the International Space Station, establishing reliable agricultural systems for long-duration missions to the Moon and Mars faces significant obstacles. Scaling up from small plant growth chambers to full-scale food production requires overcoming complex constraints related to resource management and system resilience.</p><p>Space agriculture functions as a strict systems engineering challenge where water, nutrients, and energy are severely limited. Researchers explain that innovations in closed-loop recycling, artificial intelligence, and energy-efficient lighting developed for space exploration could also help improve the long-term sustainability and resilience of terrestrial agriculture across Earth.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777587%2Foriginal%2Ffile-20261210-62-5hpybx.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 20:12 UTC | #29920</small>]]></content>
+  </entry>
   <entry>
     <title>Oakland Unified School District Study Links Classroom Air Purifiers to Fewer Absences</title>
     <link href="https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/" rel="alternate" />

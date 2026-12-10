@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>West Virginia Data Center Law and Ridgeline Project Face Local Opposition</h2>
+<a name="story-29918"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2Fsize%2Fw2000%2F2026%2F12%2Fcoalneutral.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>West Virginia's 2025 HB 2014 law grants the governor sweeping authority to bypass local zoning ordinances and keep industrial data-center projects confidential, enabling massive developments like the proposed Ridgeline microgrid and data-center complex in Tucker County without prior public notification or debate.</p><p>Local business owners and residents express outrage over the secrecy surrounding the project, fearing it will devastate the region's thriving arts and tourism economy. While state leaders champion the initiative as an economic renaissance, communities are increasingly pushing back against this hyper-deregulation.</p>
+<p>Dec 10 · <a href="https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Super Micro Fired Employee Who Flagged China Chip Deal, Lawsuit Alleges</h2>
 <p>A former sales director at Super Micro Computer has filed a lawsuit alleging the company wrongfully terminated him in 2023. He claims he was fired after warning executives that a proposed artificial intelligence chip deal involving Nvidia hardware and a Chinese institution violated U.S. export controls.</p><p>The lawsuit adds to mounting legal and regulatory scrutiny surrounding Super Micro's sales practices in China. Federal investigators and shareholders have previously raised concerns regarding compliance with export restrictions and corporate governance, following broader investigations into illicit technology transfers involving advanced semiconductor components.</p>
 <p>Dec 10 · <a href="https://www.nbcnews.com/tech/security/super-micro-fired-employee-flagged-china-chip-deal-lawsuit-alleges-rcna613480">nbcnews.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29752"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2Ffeatured-big%2F2024%2F02%2Fwhitehousecybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are set to attend a White House roundtable focused on artificial intelligence and critical-infrastructure security. The meeting, convened by the administration's Super Intelligence Task Force, aims to strengthen protections for essential U.S. systems amid growing security concerns.</p><p>Co-chaired by Director of National Intelligence Jay Clayton and OPM Director Scott Kupor, the session includes executives from IBM, FedEx, and energy and banking sectors. U.S. officials have grown increasingly alarmed that advanced AI tools could empower attackers targeting vulnerable critical infrastructure like banking, healthcare, and energy networks.</p>
 <p>Dec 9 · <a href="https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html">cnbc.com</a></p>
-<br clear="all" />
-
-<h2>US Patent Office Policy Changes Under Howard Lutnick Aid Cantor Fitzgerald Lawsuits Against DraftKings and FanDuel</h2>
-<a name="story-29739"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.britannica.com%2F97%2F264597-050-B708E49A%2Fhoward-lutnick-commerce-secretary-nominated-by-donald-trump-chief-executive-at-cantor-fitzgerald.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Policy changes implemented at the US Patent and Trademark Office under Commerce Secretary Howard Lutnick have sharply reduced administrative challenges, benefiting non-practicing entities. These regulatory shifts enabled Cantor Fitzgerald, a financial firm formerly led by Lutnick and now controlled by his children, to revive patent infringement lawsuits against sports betting companies DraftKings and FanDuel.</p><p>Previously, the patent office's review board repeatedly invalidated Cantor's patents, undermining its litigation. Legal experts and critics argue that the new discretionary denial rules create significant conflicts of interest and advantage patent monetizers, potentially raising costs across tech and consumer sectors as new legal tests get underway.</p>
-<p>Dec 9 · <a href="https://www.bloomberg.com/features/2026-lutnick-patent-office-overhaul/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc3NzkzOSwiZXhwIjoxNzk3MzgyNzM5LCJhcnRpY2xlSWQiOiJUUFFZR0hLSVVQVFQwMCIsImJjb25uZWN0SWQiOiJFOTUyQTVENzk3QjI0N0IzQTE4NkIyQzg2RjhDMDU5RCJ9.eEztJzA9j9tWulY7wG2diNajP8ebyyjwuZw8mEZrGIY">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
