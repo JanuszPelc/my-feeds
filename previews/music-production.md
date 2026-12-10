@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Orchestral Tools Launches Eclectic DAW for Media Composers</h2>
+<a name="story-29944"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Feclectic-daw-cover-release-december-2026.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Orchestral Tools has released Eclectic, a digital audio workstation built specifically for film and media composers, in public beta for macOS and Windows. The software aims to streamline the workflow from initial musical sketches to full orchestration, supporting third-party VST3 instruments and effects alongside native features.</p><p>Key capabilities include local AI-assisted voice splitting and neural quantization, template building supporting over 1,000 tracks, and Berlin Contextual Orchestra integration for rendering realistic performances. The public beta runs free through March 2027, with early-adopter pricing available ahead of its commercial release.</p>
+<p>Dec 10 · <a href="https://www.kvraudio.com/news/orchestral-tools-launches-eclectic---daw-for-media-composers-70500?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70500">kvraudio.com</a> | <a href="https://www.orchestraltools.com/eclectic">orchestraltools.com</a></p>
+<br clear="all" />
+
+<h2>UJAM Releases Virtual Pianist Nocturne Upright Piano Plugin</h2>
+<a name="story-29947"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpianist20nocturne20ui20screenshot20final.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>UJAM has released Virtual Pianist Nocturne, the sixth instrument in its software piano series. Sampled from a customized 1970s Grotrian-Steinweg 110 upright piano with felt-muted hammers and exposed mechanical noises, the instrument delivers a dark, intimate tone designed for sparse arrangements, ambient soundscapes, and cinematic scores.</p><p>The plugin features a built-in player engine that generates arpeggios, textures, and melodies from single notes or chords, alongside an Instrument mode for direct playing. It includes Finisher and Ambience effects, 50 presets, and is available for Windows and macOS in major plugin formats.</p>
+<p>Dec 10 · <a href="https://www.kvraudio.com/news/ujam-releases-virtual-pianist-nocturne-70494?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70494">kvraudio.com</a> | <a href="https://www.ujam.com/pianist/nocturne/">ujam.com</a></p>
+<br clear="all" />
+
 <h2>DAWJunkie Releases Free DSS-130SE Synth Plugin</h2>
 <a name="story-29932"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYG_9Ekgfbbc%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer DAWJunkie has released DSS-130SE, a free software synthesizer inspired by the 1987 Yamaha PSS-130 consumer keyboard. Available as an AU and VST plugin for macOS and Windows systems, the virtual instrument recreates the distinctive retro character and nostalgic lo-fi tones of the original hardware.</p><p>The plugin features classic onboard sounds such as piano, xylophone, violin, and clarinet, paired with modern sound-shaping tools including an ADSR envelope, resonant filter, compression, reverb, delay, and a Crunch effect. It includes factory presets specifically tailored for chiptune and vintage electronic music production.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29801"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jester-dyne-productions.com%2Fcontent%2Fimages%2Fsize%2Fw2000%2F2023%2F04%2FNAM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>ToneGrid is a free guitar rig application for Windows, macOS, and Linux that combines Neural Amp Modeler (NAM) captures, customizable pedals, cabinet IRs, and rack effects. The standalone version also features unique external VST3 amp plugin hosting, allowing users to integrate third-party amp sims within a custom pedalboard chain.</p><p>Developed with partial AI-assisted coding, the software includes 300 curated amp captures, 13 pedals, a parallel sound engine for independent effect routing, 180 presets, and over 900 backing tracks. The platform is distributed entirely free without subscriptions or paid add-ons, though external commercial plugins require separate licenses.</p>
 <p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/">bedroomproducersblog.com</a> | <a href="https://www.tonegrid.net/">tonegrid.net</a></p>
-<br clear="all" />
-
-<h2>Manifest Audio Updates Sonification Tools to Version 1.1</h2>
-<a name="story-29784"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdm.link%2Fapp%2Fuploads%2F2025%2F02%2FData-FX-Screenshot-Jan-28-2025-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Manifest Audio has released version 1.1 of its Sonification Tools suite, bringing new data sources, enhanced modulation options, and updated FX and Synth features. The update introduces expanded ratcheting capabilities and unified scale and tuning settings across the plugin collection, streamlining the process of translating real-world information into musical elements.</p><p>The data-to-music software suite allows producers to sonify text, images, video, and OSC streams within major digital audio workstations. Alongside the version 1.1 rollout, a limited-time promotional discount offers a price reduction on the comprehensive plugin bundle for interested electronic music and audio creators through the end of the year.</p>
-<p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/">bedroomproducersblog.com</a> | <a href="https://manifest.audio/sonification-bundle">manifest.audio</a></p>
-<br clear="all" />
-
-<h2>Synapse Audio Updates DUNE 3 to Version 3.7</h2>
-<a name="story-29786"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdune37update.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Synapse Audio has updated its DUNE 3 software synthesizer to version 3.7, introducing significant enhancements focused on sequenced sounds. The release features a completely rebuilt arpeggiator with four independent units, an enhanced step sequencer with per-step note length, velocity, and modulation lanes, and a Scale Lock feature.</p><p>Additionally, version 3.7 introduces the Megadrive distortion effect, designed for aggressive, high-gain tones through heavy pre-filtering. The update further extends platform compatibility by adding native support for the CLAP plug-in format alongside existing VST, AU, and AAX options, broadening integration across modern digital audio workstations.</p>
-<p>Dec 9 · <a href="https://www.kvraudio.com/news/synapse-audio-updates-dune-3-to-v3-7---rebuilt-arpeggiator-and-step-sequencer-new-distortion-and-clap-support-70459?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70459">kvraudio.com</a> | <a href="https://www.synapse-audio.com/news-dune37update.html">synapse-audio.com</a></p>
 <br clear="all" />
 
 ---

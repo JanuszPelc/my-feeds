@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Nvidia Chip Prices Rise 30% on China Black Market Following US Export Curbs</h2>
+<a name="story-29909"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbrandsit.pl%2Fwp-content%2Fuploads%2F2026%2F12%2FNvidia-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Black-market prices for Nvidia advanced artificial intelligence chips in China have surged by roughly 30% following new US export restrictions. The Trump administration introduced rules requiring government licenses for certain chip purchases, targeting overseas data center loopholes to restrict access by Chinese companies.</p><p>Buyers, sellers, and brokers across Asia report a sharp increase in hardware listings and adjusted trading strategies as restricted components become harder to source. These tighter controls aim to prevent Chinese firms from acquiring high-performance processors through intermediary regions, driving up grey-market costs significantly.</p>
+<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Discloses Grand Jury Subpoena and Delays 10-Q Filing</h2>
 <a name="story-29894"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankia.pl%2Fapp%2Fuploads%2F2026%2F12%2Fnvidia-po-przesluchaniu-huanga.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia delayed its required 10-Q quarterly financial filing with federal regulators after identifying material weaknesses in its internal controls. The disclosure follows ongoing board investigations and recent revelations concerning CEO Jensen Huang, adding significant compliance scrutiny and pressure to the artificial intelligence chipmaker.</p><p>Additionally, the company revealed that federal prosecutors in California served it with a grand jury subpoena in December 2025 regarding Megaspeed and related entities. These mounting legal and regulatory challenges coincide with broader scrutiny over the firm's business practices and governance standards.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29765"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.malaymail.com%2Fmalaymail%2Fuploads%2Fimages%2F2026%2F08%2F31%2F359957.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Malaysia is preparing to establish two separate sovereign artificial intelligence systems utilizing both American and Chinese technology. The decision follows diplomatic pressure from the United States, after the Trump administration urged Prime Minister Anwar Ibrahim to involve American companies in the country's national AI infrastructure initiative.</p><p>In late October, US Secretary of State Marco Rubio contacted Anwar to advocate for US participation in the two billion ringgit project, which aims to secure national data control. While Washington seeks to counter Chinese influence, Malaysia is navigating competing geopolitical interests by advancing dual technological infrastructure.</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Starlink Hired Lobby Firm Tied to South Africa&#x27;s Democratic Alliance, Investigation Finds</h2>
-<a name="story-29778"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub-e85c31bde7314905936ef999ad93aca7.r2.dev%2Fsites%2Fcapetown-today%2Ffeatured%2Fopenai_image_1771671986-1772540570766-562ea17b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A lobbying firm led by former Democratic Alliance leader Tony Leon helped Elon Musk's Starlink meet senior South African politicians while communications minister Solly Malatsi proposed weakening the 30% Black ownership rule that had kept the satellite company out of the market. Resolve Communications confirmed arranging an October 2025 meeting with then-DA leader John Steenhuisen that the company called a "complaint session" about Malatsi.</p><p>The piece, part of the Pulitzer Center-funded "Big Tech's Invisible Hand" collaboration with Agência Pública, CLIP and The Continent, cites at least eight DA parliamentary interventions between 2021 and 2024 raising Starlink ownership rules, and SpaceX formally appointing Resolve in June 2025. South Africa's Public Protector has opened a preliminary investigation into whether Resolve improperly influenced ministers; Starlink and the DA did not respond, and ICASA issued SpaceX a non-compliance notice in October 2026.</p>
-<p>Dec 9 · <a href="https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/">404media.co</a></p>
 <br clear="all" />
 
 ---

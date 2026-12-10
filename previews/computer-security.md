@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Trail of Bits Discloses Unpatched Critical Vulnerabilities in orjson Library</h2>
+<a name="story-29968"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.contentstack.io%2Fv3%2Fassets%2Fblt281ecbfc2563bf9b%2Fblt10214d0bf7a9f185%2F66455ccb8b884af501b58317%2FFigure7.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Trail of Bits and OpenAI have independently discovered critical, unpatched vulnerabilities in orjson, a widely used Python JSON parsing library with millions of daily downloads. These flaws allow arbitrary code execution during data serialization and permit attackers to manipulate and forge parsed JSON payloads, posing severe risks to dependent applications.</p><p>Because the library maintainer did not respond to disclosure efforts or release patches, Trail of Bits created a temporary fork named meteorjson to address the security issues through May 2027. Developers are advised to migrate to meteorjson, the Python standard library, or pydantic_core to mitigate potential system compromises.</p>
+<p>Dec 10 · <a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">blog.trailofbits.com</a> | <a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50837317">hacker news</a></p>
+<br clear="all" />
+
 <h2>Libexpat Maintainer Warns Against Sorona.xyz Bounty Program</h2>
 <a name="story-29965"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIqUyfQXcAABw1Y.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Libexpat maintainer Sebastian Pipping has warned users against submitting project vulnerabilities through Sorona.xyz, a bug bounty platform that lists libexpat. Pipping noted that Sorona's terms allow submissions to be sold or shared with third parties without guarantees that upstream maintainers are informed or that submitters retain any rights.</p><p>Similar warnings regarding Sorona.xyz have been issued by other open-source organizations, including Eclipse, Gitea, and the OpenJS Foundation, which reported that the platform lists hundreds of projects without authorization. Pipping advises security researchers to submit issues directly to the libexpat repository rather than relying on unauthorized third-party channels.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29675"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2FNSA-AI-Deployment--1024x571.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The US National Security Agency stated it is collaborating with artificial intelligence laboratories to defend against foreign actors actively targeting the sector. The agency explicitly denied reports that it requested OpenAI and Anthropic to pause their cryptography and code-breaking research amidst growing regulatory and security scrutiny.</p><p>The developments follow reports that major AI developers temporarily halted specific research into encryption vulnerabilities. Cybersecurity authorities have raised alarms over the potential dual-use risks of advanced machine learning models in cryptography, prompting discussions regarding government clearances and oversight for sensitive code-breaking capabilities.</p>
 <p>Dec 8 · <a href="https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df">ft.com</a></p>
-<br clear="all" />
-
-<h2>HashiCorp Issues Security Update Regarding CI Systems and Release Integrity</h2>
-<a name="story-29728"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.sied.ar%2Fwp-content%2Fuploads%2F2026%2F03%2Fhashicorp-consul-cve-2026-2808-768x384.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>HashiCorp issued a security update regarding an ongoing investigation into unauthorized activity affecting its continuous integration systems, which was first identified on December 5, 2026. Forensic assessments indicate no evidence that published community or enterprise product releases have been compromised or that signing keys were exfiltrated.</p><p>The company continues to evaluate other software components and credentials, prioritizing Terraform providers and Vault credential engines. While validations proceed, users are advised to review activity logs, pin dependencies using lock files, rely on official distribution channels, and temporarily avoid automated software upgrades.</p>
-<p>Dec 8 · <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">discuss.hashicorp.com</a> | <a href="https://news.ycombinator.com/item?id=50807594">hacker news</a></p>
 <br clear="all" />
 
 ---
