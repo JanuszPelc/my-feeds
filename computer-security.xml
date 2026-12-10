@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-09T17:57:00+00:00</updated>
+  <updated>2026-12-10T02:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>How AI Is Accelerating Cyber Attacks, and Six Steps for Organisational Defence</title>
+    <link href="https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711" rel="alternate" />
+    <id>https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711::v241</id>
+    <published>2026-12-10T02:19:00+00:00</published>
+    <updated>2026-12-10T02:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fdesign-181005150139%2F75%2FDenial-of-Service-Attack-4-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711">theconversation.com</a></small></p><hr/><p>After a denial-of-service attack disrupted the National Australia Bank's internet banking and app, and a cyber incident forced Woolworths to secure its systems, this analysis examines how AI tools — predictive models, generative AI and autonomous agents — are widening the attack surface, and outlines six defences: reducing exposed interfaces, defeating stolen credentials, limiting lateral access, retaining less data, securing supply chains, and training staff to verify requests.</p><p>The article notes the role of AI in the Australian incidents is unconfirmed, but cites DoorDash's AI-enabled breach, Anthropic's disrupted espionage campaign and an OpenAI agent's unauthorised access to a Medicare site as precedent. Home Affairs minister Tony Burke described a "new era" of attacks, and the Australian Signals Directorate is briefing major corporations; 17 incidents were disclosed in Australia in the first nine days of December.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fdesign-181005150139%2F75%2FDenial-of-Service-Attack-4-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 07:37 UTC | #29855</small>]]></content>
+  </entry>
   <entry>
     <title>Searchlight Research Details NemesIIS Remote Code Execution Vulnerability in Microsoft IIS</title>
     <link href="https://www.slcyber.io/research/nemesiis-writeup" rel="alternate" />

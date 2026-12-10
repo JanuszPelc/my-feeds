@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-10T00:47:00+00:00</updated>
+  <updated>2026-12-10T02:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Kyle Cascade Introduces Karavel to Address Kubernetes Scaling Limits</title>
+    <link href="https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/" rel="alternate" />
+    <id>https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/::v241</id>
+    <published>2026-12-10T02:03:00+00:00</published>
+    <updated>2026-12-10T02:03:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/">kyle.cascade.family</a> | <a href="https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50810026">hacker news</a></small></p><hr/><p>Software engineer Kyle Cascade has introduced Karavel, an experimental Rust-based control plane prototype designed to dramatically improve Kubernetes scaling and performance. By consolidating microservices like the scheduler, node lifecycle controller, and storage backend into a single monolithic process, Karavel addresses historical scheduling bottlenecks.</p><p>Operating behind a stock kube-apiserver, Karavel communicates with unmodified kubelets through an in-memory gateway and utilizes a columnar index for scheduling. Benchmarks on a 100,000-node test cluster demonstrated a throughput of 16,000 pods per second while using significantly fewer CPU cores than stock Kubernetes configurations.</p><hr/><small>10 Dec 2026, 07:29 UTC | #29876</small>]]></content>
+  </entry>
   <entry>
     <title>Managing Ubuntu Desktops as Code with Bivouac</title>
     <link href="https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html" rel="alternate" />
