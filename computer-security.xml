@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-10T02:45:00+00:00</updated>
+  <updated>2026-12-10T16:54:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Representative Jamie Raskin States ShinyHunters FBI Breach Compromised 100,000 Records</title>
+    <link href="https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html?unlocked_article_code=1.W1E.iEkX.7wymly9v7jbn&amp;smid=nytcore-ios-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html?unlocked_article_code=1.W1E.iEkX.7wymly9v7jbn&amp;smid=nytcore-ios-share::v241</id>
+    <published>2026-12-10T16:54:00+00:00</published>
+    <updated>2026-12-10T16:54:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2F1024w%2F2026%2F09%2FSHFBIalert.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html?unlocked_article_code=1.W1E.iEkX.7wymly9v7jbn&smid=nytcore-ios-share">nytimes.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yhjc04/at_least_100000_were_compromised_in_recent_hack/">r/technology</a></small></p><hr/><p>Representative Jamie Raskin stated that a September data breach of the F.B.I. by the extortion group ShinyHunters compromised the records of more than 100,000 individuals. Raskin, the ranking Democrat on the House Judiciary Committee, criticized the bureau for severe cybersecurity negligence during the incident.</p><p>The compromised information reportedly includes sensitive security clearance details belonging to federal judges. The disclosure follows earlier claims by ShinyHunters regarding the bureau's database, prompting heightened scrutiny from congressional lawmakers regarding federal cybersecurity practices and internal agency transparency under FBI Director Kash Patel.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2F1024w%2F2026%2F09%2FSHFBIalert.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 22:09 UTC | #29902</small>]]></content>
+  </entry>
   <entry>
     <title>Alex Sciandra: Why UUIDs Are Only a Partial Fix for IDOR Vulnerabilities</title>
     <link href="https://alexsci.com/blog/uuids-and-idor/" rel="alternate" />
