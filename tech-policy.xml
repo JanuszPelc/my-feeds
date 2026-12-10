@@ -3,9 +3,17 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-09T22:22:00+00:00</updated>
+  <updated>2026-12-09T23:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Anduril Selected to Build Autonomous Wingman Drones for British Army Apache Helicopters</title>
+    <link href="https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6" rel="alternate" />
+    <id>https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6::v241</id>
+    <published>2026-12-09T23:21:00+00:00</published>
+    <updated>2026-12-09T23:21:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6">ft.com</a></small></p><hr/><p>Anduril Industries has reportedly been chosen to develop autonomous loyal wingman drones for the British Army's AH-64E Apache attack helicopters. The US-based defense technology firm successfully outcompeted established European rivals, including BAE Systems, securing a prominent position in the UK's next-generation military aviation program.</p><p>The selection of an American start-up for a sensitive defense project is expected to attract political and industry scrutiny. This decision intersects with recent government commitments to prioritize domestic suppliers for critical military capabilities, raising questions about procurement balance and international competition within the UK defense sector.</p><hr/><small>10 Dec 2026, 05:12 UTC | #29830</small>]]></content>
+  </entry>
   <entry>
     <title>Polymarket Sues Utah Over Prediction Market Ban, Citing First Amendment</title>
     <link href="https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/" rel="alternate" />

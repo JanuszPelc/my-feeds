@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Anduril Selected to Build Autonomous Wingman Drones for British Army Apache Helicopters</h2>
+<p>Anduril Industries has reportedly been chosen to develop autonomous loyal wingman drones for the British Army's AH-64E Apache attack helicopters. The US-based defense technology firm successfully outcompeted established European rivals, including BAE Systems, securing a prominent position in the UK's next-generation military aviation program.</p><p>The selection of an American start-up for a sensitive defense project is expected to attract political and industry scrutiny. This decision intersects with recent government commitments to prioritize domestic suppliers for critical military capabilities, raising questions about procurement balance and international competition within the UK defense sector.</p>
+<p>Dec 9 · <a href="https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6">ft.com</a></p>
+<br clear="all" />
+
 <h2>Polymarket Sues Utah Over Prediction Market Ban, Citing First Amendment</h2>
 <a name="story-29818"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fmsid-130835030%2Cwidth-1200%2Cheight-900%2Coverlay-economictimes%2Fnews%2Finternational%2Fworld-news%2Fcompletely-insane-senate-drops-hammer-on-prediction-markets-passes-betting-ban-for-lawmakers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Polymarket US filed a federal lawsuit against the state of Utah to challenge its ban on prediction markets. The company argues that the platform functions as a publisher and that its event probabilities constitute protected speech under the First Amendment rather than illegal gambling.</p><p>The legal challenge targets Utah's strict enforcement against event wagering, which previously forced competitor Kalshi to suspend operations. While critics dismiss the lawsuit as a strategic maneuver to resume business, legal experts suggest political forecasting markets could receive robust constitutional protections.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29694"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F65d409d73788b97d1740bfa9%2F1782443733591-6BP1QCUMLNAG647IW84E%2Fpost_production_tax_credits_v2.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>YouTube CEO Neal Mohan published an op-ed urging federal and state policymakers to modernize public policy frameworks to support the expanding creator economy. He argues that digital-first creators operate sophisticated small businesses that contribute significantly to the economy but remain largely ineligible for traditional production incentives.</p><p>Mohan outlines three key steps for lawmakers: leveling economic incentives by lowering budget thresholds, codifying "creator" as an official job category to improve financial access, and tailoring business resources for digital entrepreneurs. He highlights recent administrative progress in North Carolina and the United Kingdom as models for reform.</p>
 <p>Dec 9 · <a href="https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/">variety.com</a></p>
-<br clear="all" />
-
-<h2>U.S. Department of Labor Finalizes Rule Allowing Crypto in 401(k) Plans</h2>
-<a name="story-29692"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpinpointpolicyinstitute.org%2Fwp-content%2Fuploads%2F2026%2F06%2Ftrump401k2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The U.S. Department of Labor has finalized a regulation enabling employer-provided 401(k) retirement plans to incorporate cryptocurrency alongside various other alternative investments. The policy establishes a process-based safe harbor for plan fiduciaries, expanding menu options for retirement savers despite ongoing market volatility.</p><p>This action follows an executive order issued in August 2025 directing federal agencies to democratize access to alternative assets within retirement accounts. Proponents argue the framework offers diversification opportunities, though critics and cautious employers continue to weigh the heightened risks associated with digital asset market fluctuations.</p>
-<p>Dec 8 · <a href="https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides">coindesk.com</a> | <a href="https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208">dol.gov</a></p>
 <br clear="all" />
 
 ---
