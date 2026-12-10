@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-10T00:41:00+00:00</updated>
+  <updated>2026-12-10T00:47:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Managing Ubuntu Desktops as Code with Bivouac</title>
+    <link href="https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html" rel="alternate" />
+    <id>https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html::v241</id>
+    <published>2026-12-10T00:47:00+00:00</published>
+    <updated>2026-12-10T00:47:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html">dataswamp.org</a> | <a href="https://git.coopix.eu/public/bivouac">git.coopix.eu</a> | <a href="https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops">lobsters</a></small></p><hr/><p>Solène has developed Bivouac, a tool for managing a small fleet of Ubuntu desktop computers declaratively from a private Git repository. Instead of running a configuration tool on each machine, system settings, desktop preferences, and package lists are shipped as custom Debian packages from a personal apt repository and installed automatically.</p><p>The setup integrates tools like Syncthing, Tailscale, pam_u2f, and custom Firefox profiles to ensure newly installed machines are immediately ready to use. While the approach requires strict package version discipline, it allows for streamlined provisioning, virtual machine testing, and automated ISO generation using simple command-line scripts.</p><hr/><small>10 Dec 2026, 07:14 UTC | #29874</small>]]></content>
+  </entry>
   <entry>
     <title>Joseph Junker Publishes Guide on Deriving Transducers in TypeScript</title>
     <link href="https://jnkr.tech/blog/deriving-transducers" rel="alternate" />
