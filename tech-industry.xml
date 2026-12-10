@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-09T18:24:00+00:00</updated>
+  <updated>2026-12-09T19:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Rivian Unveils D2 Autonomous SUV for Uber Network</title>
+    <link href="https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv" rel="alternate" />
+    <id>https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv::v241</id>
+    <published>2026-12-09T19:03:00+00:00</published>
+    <updated>2026-12-09T19:03:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv">theverge.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yh27g6/rivian_unveils_the_d2_a_purposebuilt_robotaxi/">r/technology</a></small></p><hr/><p>Rivian unveiled the D2, a purpose-built robotaxi version of its R2 mid-sized SUV, at its AI and Autonomy event in Palo Alto. The autonomous vehicle is designed for high-turnover rideshare use and will be deployed across Uber’s platform, starting with initial launches in San Francisco and Miami in 2028.</p><p>The D2 features distinct exterior styling, including full-color RGB lightbars, lidar sensors integrated into the roof, and quarter-glass screens displaying rider initials. Inside, Rivian removed traditional storage pockets and added easy-to-clean components, automated door-closing mechanisms, and an integrated rear-seat touchscreen built in partnership with Uber.</p><hr/><small>10 Dec 2026, 00:49 UTC | #29798</small>]]></content>
+  </entry>
   <entry>
     <title>Australia Social Media Restrictions Shift Parental Norms Around Children Tech Use</title>
     <link href="https://theconversation.com/australias-social-media-restrictions-are-changing-social-norms-around-kids-tech-use-297981" rel="alternate" />

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Rivian Unveils D2 Autonomous SUV for Uber Network</h2>
+<p>Rivian unveiled the D2, a purpose-built robotaxi version of its R2 mid-sized SUV, at its AI and Autonomy event in Palo Alto. The autonomous vehicle is designed for high-turnover rideshare use and will be deployed across Uber’s platform, starting with initial launches in San Francisco and Miami in 2028.</p><p>The D2 features distinct exterior styling, including full-color RGB lightbars, lidar sensors integrated into the roof, and quarter-glass screens displaying rider initials. Inside, Rivian removed traditional storage pockets and added easy-to-clean components, automated door-closing mechanisms, and an integrated rear-seat touchscreen built in partnership with Uber.</p>
+<p>Dec 9 · <a href="https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv">theverge.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yh27g6/rivian_unveils_the_d2_a_purposebuilt_robotaxi/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Australia Social Media Restrictions Shift Parental Norms Around Children Tech Use</h2>
 <a name="story-29827"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolitco.com%2Fwp-content%2Fuploads%2F2025%2F09%2FScreenshot-2025-09-11-224305.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>One year after Australia introduced social media age restrictions for children under 16, research indicates the policy is influencing parental norms and behaviors. While tech platform compliance remains contested with many teens still maintaining accounts, parents increasingly view age restrictions and delayed access as standard practice.</p><p>A survey of Australian parents reveals that about seven in ten consider age 16 appropriate for a first social media account. Many parents report feeling more comfortable setting rules and delaying smartphone access for younger children, highlighting how legislative frameworks can reshape broader societal expectations regarding technology use.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Stake.us to Halt US Account Registrations Amid Regulatory Scrutiny and Lawsuits</h2>
 <p>Crypto casino operator Stake will stop registering new users in the United States on December 11 for its Stake.us platform. The decision follows mounting regulatory pressure, state-level scrutiny, and recent lawsuits filed against the company and its sweepstakes-based online gambling model across multiple jurisdictions.</p><p>State authorities, including Utah, have previously targeted the platform for allegedly operating illegal online casinos. Additionally, civil litigation has scrutinized the site's marketing tactics involving prominent influencers. The winding down of US operations marks a major shift for the popular social casino site.</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MTg0NCwiZXhwIjoxNzk3MzY2NjQ0LCJhcnRpY2xlSWQiOiJUUFFER0hLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJGRUIzODlCNUI2ODI0RTY0QjY5MENEODE1RTBDREZGRCJ9.YHuHhDOWfZwJDvcof0tqIYE7PJPTLsn6kg66i7ZnXWc">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic CEO Dario Amodei Endorses New California AI Safety Bills</h2>
-<a name="story-29713"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdxpo2rnhh%2Fimage%2Fupload%2Fv1758038705%2Fblog-images%2Fj95mj2aalexdwwinfyo1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic CEO Dario Amodei expressed strong support for newly introduced state-level artificial intelligence safety legislation, specifically highlighting recent proposals in California. He noted that the state's legislative package includes measures such as the ASSURE Act and anticipates significant movement on federal oversight in Congress early next month.</p><p>The proposed California framework lowers regulatory compute thresholds to capture advanced models like Claude Opus 5.5. These bills introduce mandatory safety evaluations, whistleblower protections, and deployment waiting periods. Amodei’s public endorsement signals alignment between major artificial intelligence developers and stricter statutory standards for emerging frontier models.</p>
-<p>Dec 9 · <a href="https://x.com/darioamodei/status/2130409054237298715">x.com</a></p>
 <br clear="all" />
 
 ---
