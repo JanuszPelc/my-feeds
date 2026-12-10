@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Auterion Raises $150 Million Series C Funding Led by Valor Equity Partners</h2>
+<p>Auterion has raised $150 million in a Series C equity funding round led by Valor Equity Partners, bringing its corporate valuation to $1.75 billion. The defense technology company develops software and avionics for autonomous systems, including coordinated drone swarms deployed by allied military forces.</p><p>The company plans to use the new capital to significantly scale its manufacturing production capacity and expand its international geographic footprint. This latest financing round roughly triples the company's previous valuation and highlights surging commercial and investor demand for scalable military robotics and autonomous defense technology.</p>
+<p>Dec 10 · <a href="https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4">ft.com</a> | <a href="https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/">auterion.com</a></p>
+<br clear="all" />
+
 <h2>Nextdc Open to Takeover Talks as Goodman and Digital Realty Raise Stake</h2>
 <p>Australian data center operator Nextdc said it is open to a takeover and engaging with potential bidders after Goodman Group and Digital Realty Trust increased their combined stake to 19.9%. The board indicated that any formal acquisition offer must exceed the A$12.25 per share paid during the recent share raid.</p><p>The development pushed Nextdc shares up by as much as 19% in early Sydney trading, valuing the company at approximately A$9.3 billion. The strategic maneuvering follows earlier opportunistic stake-building by the firms, prompting the data center operator to challenge investors to present a formal control bid.</p>
 <p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake">bloomberg.com</a></p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29714"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FlNq7rhN9VwQ8yPLIalbSU2pI1Y.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. Securities and Exchange Commission proposed rule changes allowing broker-dealers to more easily hold customer digital assets, including tokenized securities, stablecoins, Bitcoin, and Ether. The framework updates net capital, books and records, and customer protection requirements for regulated financial firms.</p><p>The regulatory package introduces a dedicated customer protection rule specifically for non-security cryptoassets. According to SEC Chairman Paul Atkins, the updates establish a clear pathway for financial intermediaries to custody digital assets safely while maintaining separate reserves against price volatility.</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets">bloomberg.com</a> | <a href="https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets?utm_medium=email&utm_source=govdelivery">sec.gov</a></p>
-<br clear="all" />
-
-<h2>Obin Raises $28 Million Series A to Automate Financial Workflows</h2>
-<a name="story-29712"><img src="https://wsrv.nl/?url=https%3A%2F%2Finc42.com%2Fcdn-cgi%2Fimage%2Fquality%3D75%2Fhttps%3A%2F%2Fasset.inc42.com%2F2023%2F06%2FSequoia-rebrands-to-Peak-XV-ftr-760x570.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Obin, a developer of artificial intelligence agents tailored for financial institutions, has secured $28 million in Series A funding. The fresh capital supports the company's platform, which is designed to execute complex operational workflows securely within established regulatory frameworks and audit controls.</p><p>This financing round brings Obin's total funding to $35 million following an earlier seed investment backed by Motive Partners. Traditional financial services firms increasingly evaluate agentic automation solutions as they navigate strategic decisions regarding whether to build proprietary internal technologies or purchase specialized vendor tools.</p>
-<p>Dec 9 · <a href="https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows">axios.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-8-obin-raises-35-million-to-scale-agentic-transformation-across-financial-services">financialcontent.com</a></p>
 <br clear="all" />
 
 ---

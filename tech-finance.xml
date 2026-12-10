@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-10T04:31:00+00:00</updated>
+  <updated>2026-12-10T10:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Auterion Raises $150 Million Series C Funding Led by Valor Equity Partners</title>
+    <link href="https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4" rel="alternate" />
+    <id>https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4::v241</id>
+    <published>2026-12-10T10:22:00+00:00</published>
+    <updated>2026-12-10T10:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4">ft.com</a> | <a href="https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/">auterion.com</a></small></p><hr/><p>Auterion has raised $150 million in a Series C equity funding round led by Valor Equity Partners, bringing its corporate valuation to $1.75 billion. The defense technology company develops software and avionics for autonomous systems, including coordinated drone swarms deployed by allied military forces.</p><p>The company plans to use the new capital to significantly scale its manufacturing production capacity and expand its international geographic footprint. This latest financing round roughly triples the company's previous valuation and highlights surging commercial and investor demand for scalable military robotics and autonomous defense technology.</p><hr/><small>10 Dec 2026, 15:46 UTC | #29867</small>]]></content>
+  </entry>
   <entry>
     <title>Nextdc Open to Takeover Talks as Goodman and Digital Realty Raise Stake</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake" rel="alternate" />
