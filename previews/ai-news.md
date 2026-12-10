@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Meta Adds Adobe, HubSpot, and Other Integrations to Muse AI Agent</h2>
+<a name="story-29925"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2j30k9.img%3Fw%3D2560%26h%3D1707%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta has announced new business tool integrations for its Muse AI agent, adding connections for Adobe, HubSpot, Airtable, Gusto, Hootsuite, Xero, and Zendesk. The update enables the agent to pull data across multiple software platforms to coordinate and execute complex, multi-step workflows for small businesses.</p><p>Additionally, Meta is beginning to test Muse within eligible Meta One professional subscription plans, offering higher usage limits and dedicated workspaces at no extra cost. This expansion aims to position Muse as a comprehensive operational assistant competing with other standalone enterprise chatbots.</p>
+<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Sunflower Launches AI-Enhanced Email App Focused on Reduced Inbox Anxiety</h2>
 <a name="story-29916"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F4sunflower.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Startup Sunflower has publicly released its AI-powered email application designed to reduce user stress and offer an alternative to traditional inbox management philosophies. The app introduces a personalized home interface that highlights relevant messages and integrates an AI assistant named Sunny to help manage clutter and draft responses.</p><p>Created by CEO Bobby Goodlatte alongside co-founders Michael Brooks Jr. and Lee Adkins, Sunflower emphasizes user privacy by processing intelligence on-device and utilizing Gemini without training on user data. Currently compatible with Gmail, the app has raised $4.2 million in seed funding from investors including Slow Ventures and Offline Ventures.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29802"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsoftwareontheweb.com%2Fstorage%2Fproduct_media%2Fmedium_agentphone-homepage-screenshot.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Startup AgentPhone has raised $4.5 million in seed funding to provide telecommunications infrastructure designed specifically for autonomous AI agents. Co-founded by brothers Manav and Meet Modi, the Y Combinator-backed company allows developers to provision dedicated phone numbers enabling agents to communicate via voice, SMS, RCS, and WhatsApp without human intervention.</p><p>Traditional telecom providers are built for human users and one-way messaging, creating compliance and API hurdles for conversational AI workflows. AgentPhone handles these regulatory and technical complexities through a unified web API, supporting over a million daily calls and texts for thousands of customers across North America and the UK.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Google Launches Gemini Minis for Workspace Enterprise AI Assistants</h2>
-<a name="story-29797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fgoogle-gemini-saved-brand-styles-business-visuals.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has introduced Gemini Minis, specialized sub-agents designed to assist users with daily tasks within Google Workspace. Available in personal and team variants, these colorful, blob-like assistants operate as extensions of a user's main Gemini agent, running under existing credentials to manage parallel workstreams and collaborate across connected tools.</p><p>The launch accompanies a broader enterprise expansion of Google's Gemini agent, which now features multi-model orchestration allowing users or automated systems to select specific AI models for individual tasks. The agent integrates with platforms like Slack, grounds itself in company data, and adheres to strict privacy and governance boundaries.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/">techcrunch.com</a> | <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">blog.google</a></p>
 <br clear="all" />
 
 ---

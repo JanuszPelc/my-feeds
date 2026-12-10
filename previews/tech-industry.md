@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Danish Nonprofit Social Network Theta Surpasses Two-Year User Goal in Two Days</h2>
+<a name="story-29959"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmaccus.fr%2Fwp-content%2Fuploads%2F2026%2F12%2Ftheta-danish-social-network-chart-en.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Theta, a nonprofit Danish social network created as an alternative to Facebook, amassed nearly 100,000 registered users within 48 hours of its launch. Run by the cooperative Os &amp; Data with backing from foundations, the platform aims to replace Facebook groups and local communities while operating without advertising or data harvesting.</p><p>The rapid adoption vastly exceeded the operator's initial goal of 50,000 users by the end of 2028. Although the milestone highlights strong European demand for ethical digital infrastructure, early tests revealed security vulnerabilities, prompting developers to introduce optional name verification alongside national digital ID logins.</p>
+<p>Dec 10 · <a href="https://maccus.fr/en/theta-danish-social-network/">maccus.fr</a> | <a href="https://news.ycombinator.com/item?id=50836606">hacker news</a></p>
+<br clear="all" />
+
 <h2>DeepSeek Weighs $250 Billion Valuation for Shanghai IPO</h2>
 <p>Chinese artificial intelligence startup DeepSeek is reportedly targeting a valuation of approximately $250 billion for its upcoming initial public offering in Shanghai. According to people familiar with the matter, the company aims to file its official listing documents by February 6, 2027, ahead of a planned market debut around mid-2027.</p><p>The preparations follow earlier reports that the firm tapped CITIC Securities to manage a domestic stock market launch. The targeted valuation marks a substantial scale-up from previous fundraising discussions, reflecting the rapid growth and massive capital requirements of leading generative artificial intelligence developers in the competitive global market.</p>
 <p>Dec 10 · <a href="https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/">reuters.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yhesd7/reuters_deepseek_weighs_250_billion_ipo_valuation/">r/LocalLLaMA</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29827"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolitco.com%2Fwp-content%2Fuploads%2F2025%2F09%2FScreenshot-2025-09-11-224305.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>One year after Australia introduced social media age restrictions for children under 16, research indicates the policy is influencing parental norms and behaviors. While tech platform compliance remains contested with many teens still maintaining accounts, parents increasingly view age restrictions and delayed access as standard practice.</p><p>A survey of Australian parents reveals that about seven in ten consider age 16 appropriate for a first social media account. Many parents report feeling more comfortable setting rules and delaying smartphone access for younger children, highlighting how legislative frameworks can reshape broader societal expectations regarding technology use.</p>
 <p>Dec 9 · <a href="https://theconversation.com/australias-social-media-restrictions-are-changing-social-norms-around-kids-tech-use-297981">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Andrew Heffernan: Online Algorithms Stalling Progress Against Gender-Based Violence</h2>
-<a name="story-29817"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFb1bACjQl9FQ%2Ffeedshare-shrink_1280%2FB56ZoA8ihuJkAw-%2F0%2F1760952462892%3Fe%3D2147483647%26v%3Dbeta%26t%3DTVJWAokHtFvROfXnbQgYS7wLPdautt-S95RWWJQfxkY&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An opinion piece argues that recommendation algorithms and digital disinformation are undermining global efforts to reduce gender-based violence. The author points out that statistical measures of abuse and femicide have stagnated over decades while online platforms actively propagate misogynistic content to young users.</p><p>The article highlights research showing how social media rapidly introduces teenage boys to toxic content, alongside shifting generational attitudes regarding gender roles. To counter this trend, the author calls for policy measures such as holding digital platforms accountable for recommender systems and improving educational curricula.</p>
-<p>Dec 9 · <a href="https://theconversation.com/from-witch-hunts-to-tiktok-toxic-algorithms-are-stalling-progress-against-gender-based-violence-298201">theconversation.com</a></p>
 <br clear="all" />
 
 ---

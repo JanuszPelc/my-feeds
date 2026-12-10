@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T15:21:00+00:00</updated>
+  <updated>2026-12-10T16:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Meta Adds Adobe, HubSpot, and Other Integrations to Muse AI Agent</title>
+    <link href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/::v241</id>
+    <published>2026-12-10T16:01:00+00:00</published>
+    <updated>2026-12-10T16:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2j30k9.img%3Fw%3D2560%26h%3D1707%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/">techcrunch.com</a></small></p><hr/><p>Meta has announced new business tool integrations for its Muse AI agent, adding connections for Adobe, HubSpot, Airtable, Gusto, Hootsuite, Xero, and Zendesk. The update enables the agent to pull data across multiple software platforms to coordinate and execute complex, multi-step workflows for small businesses.</p><p>Additionally, Meta is beginning to test Muse within eligible Meta One professional subscription plans, offering higher usage limits and dedicated workspaces at no extra cost. This expansion aims to position Muse as a comprehensive operational assistant competing with other standalone enterprise chatbots.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2j30k9.img%3Fw%3D2560%26h%3D1707%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 21:02 UTC | #29925</small>]]></content>
+  </entry>
   <entry>
     <title>Sunflower Launches AI-Enhanced Email App Focused on Reduced Inbox Anxiety</title>
     <link href="https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/" rel="alternate" />
