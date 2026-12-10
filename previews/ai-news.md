@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Weight Space Labs Releases Theta Foundation Model for Neural Network Weights</h2>
+<p>Weight Space Labs has introduced Theta, a three-billion-parameter foundation model trained directly on neural network weights. Built as a variational autoencoder, Theta processes open-weight models from Hugging Face by encoding network weights into a smooth latent space and decoding them back into functional weights.</p><p>The model tokenizes neuron weights and uses language-augmented positional embeddings to handle thousands of diverse architectures. Researchers demonstrate that Theta enables tasks such as model embedding, reconstruction, latent-space refinement, and training convolutional networks directly through latent optimization without relying on standard gradient updates on the raw weights.</p>
+<p>Dec 10 · <a href="https://weightspacelabs.ai/theta/">weightspacelabs.ai</a> | <a href="https://news.ycombinator.com/item?id=50823377">hacker news</a></p>
+<br clear="all" />
+
 <h2>World Mechanics Launches With $30 Million to Build Physical AI Interpretability Tools</h2>
 <a name="story-29836"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Ffour-principles-for-physically-interpretable-world-models-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>World Mechanics has launched as a research-focused artificial intelligence company with $30 million in pre-seed funding led by a16z. The San Francisco-based startup specializes in mechanistic interpretability, developing white-box tooling designed to help engineers peer inside the neural networks of physical AI models that control robots and machinery.</p><p>Co-founded by former researchers from Meta and Anthropic, the company aims to address safety and performance challenges in industries such as healthcare, aerospace, and manufacturing. By analyzing internal model representations, the team seeks to verify that autonomous systems behave predictably and reliably before deployment in complex real-world environments.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29693"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthe-decoder.com%2Fwp-content%2Fuploads%2F2026%2F08%2Ftoken_usage_openrouter_agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenRouter has released its State of AI 2026 report, analyzing platform data across 3.13 quadrillion tokens and 209 billion requests from December 2025 through November 2026. The findings highlight a massive expansion in token usage driven largely by the explosive growth of autonomous agents.</p><p>Autonomous agents accounted for 79 percent of platform tokens by November 2026, overtaking human users early in the year. Meanwhile, open-weight models captured the majority of token volume at 78 percent, though closed-weight models continued to capture the majority of overall financial spend.</p>
 <p>Dec 8 · <a href="https://openrouter.ai/state-of-ai/2026">openrouter.ai</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yghii7/openai_and_anthropic_threatened_by_companies/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=50810899">hacker news</a></p>
-<br clear="all" />
-
-<h2>Moonshot AI Kimi K3.1 Pro Performs Comparably to Claude Mythos 5 on UK AISI Cyber Ranges</h2>
-<a name="story-29668"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F663bd486c5e4c81588db7a48%2F6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The UK Artificial Intelligence Security Institute reports that Moonshot AI’s open-weight Kimi K3.1 Pro model performs comparably to Anthropic’s Claude Mythos 5 across new, hardened cyber ranges. In evaluations, Kimi K3.1 Pro completed simulated corporate network attacks end-to-end and did not refuse any of the offensive cyber tasks assigned.</p><p>While neither model successfully compromised a highly secured network without planted paths, the findings highlight that high-level offensive cyber capabilities are rapidly entering open-weight models within months of frontier closed-weight releases. This narrowing gap underscores the growing urgency for organizations to implement robust baseline cybersecurity controls.</p>
-<p>Dec 8 · <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">aisi.gov.uk</a> | <a href="https://news.ycombinator.com/item?id=50826435">hacker news</a></p>
 <br clear="all" />
 
 ---
