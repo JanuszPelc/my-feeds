@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-10T13:01:00+00:00</updated>
+  <updated>2026-12-10T16:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Tacit Labs Secures $48 Million Series A Funding Led by a16z and Sequoia</title>
+    <link href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/" rel="alternate" />
+    <id>https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/::v241</id>
+    <published>2026-12-10T16:56:00+00:00</published>
+    <updated>2026-12-10T16:56:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/">fortune.com</a></small></p><hr/><p>Tacit Labs, an artificial intelligence and life sciences research lab, has secured $48 million in a Series A funding round. The financing was co-led by venture capital firms a16z and Sequoia, with additional participation from Zetta, Basecase, Otherwise, and Entrepreneurs First.</p><p>Founded by Anne Marie Droste and Nicole Fitzgerald, the startup aims to accelerate drug discovery by developing agentic workflows and pushing frontier model capabilities. The team previously collaborated with OpenAI to publish LifeSciBench, a benchmark evaluating how AI models perform across modern therapeutic development tasks.</p><hr/><small>10 Dec 2026, 22:32 UTC | #29904</small>]]></content>
+  </entry>
   <entry>
     <title>Conduct Raises $100 Million in Series B at $1.35 Billion Valuation</title>
     <link href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" rel="alternate" />

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Tacit Labs Secures $48 Million Series A Funding Led by a16z and Sequoia</h2>
+<p>Tacit Labs, an artificial intelligence and life sciences research lab, has secured $48 million in a Series A funding round. The financing was co-led by venture capital firms a16z and Sequoia, with additional participation from Zetta, Basecase, Otherwise, and Entrepreneurs First.</p><p>Founded by Anne Marie Droste and Nicole Fitzgerald, the startup aims to accelerate drug discovery by developing agentic workflows and pushing frontier model capabilities. The team previously collaborated with OpenAI to publish LifeSciBench, a benchmark evaluating how AI models perform across modern therapeutic development tasks.</p>
+<p>Dec 10 · <a href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/">fortune.com</a></p>
+<br clear="all" />
+
 <h2>Conduct Raises $100 Million in Series B at $1.35 Billion Valuation</h2>
 <a name="story-29906"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwiki.aiimpacts.org%2F_media%2Fwiki%2Fai_timelines%2Fai_inputs%2Fmonthly_funding_for_ai_and_software.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Conduct, a startup founded by former Palantir executives to help large enterprises manage and update legacy software using AI, has raised $100 million in a funding round led by Iconiq. The investment values the London and New York-based company at $1.35 billion, marking a significant valuation jump in under six months.</p><p>Unlike developer-focused coding tools, Conduct focuses on the preparatory analysis required before making large-scale enterprise software changes. The company connects to systems like SAP and Oracle to assist with major enterprise upgrades and modernization projects, serving prominent clients such as Rio Tinto, DHL, and Daimler Truck.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29746"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.financemagnates.com%2Fimages%2FSource%3A%2BDune%2BAnalytics_id_a28cd486-794a-4147-95d4-6bc5b721e2ce_original.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Polymarket's effort to raise about $1bn at a valuation above $20bn has been held up, according to people familiar with the matter cited by the Financial Times. Potential investors are weighing intensified competition from rival prediction market Kalshi, which has pulled ahead, alongside growing political backlash against the sector.</p>
 <p>Dec 9 · <a href="https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234">ft.com</a></p>
-<br clear="all" />
-
-<h2>Reflexivity Raises $52 Million Series C Led by LSEG</h2>
-<a name="story-29726"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2F73a25b7a084f5e10a0de60c0999ab2baa788206e892ca866e60e94a0099a44c4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Reflexivity, a New York-based startup providing AI research agents for trading desks and institutional investors, has raised a $52 million Series C funding round. The investment was led by the London Stock Exchange Group (LSEG), building on an existing commercial partnership between the two companies.</p><p>The fresh capital will support further product development and expansion of its artificial intelligence tools within financial workflows. Founded in 2019, the company previously secured a $30 million Series B round, reflecting growing adoption and institutional backing for generative AI agents across financial market trading floors.</p>
-<p>Dec 9 · <a href="https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c?st=UVvmUU&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---
