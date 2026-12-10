@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-10T02:32:00+00:00</updated>
+  <updated>2026-12-10T02:36:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>DIY Nine-Port Wi-Fi 7 Router Built From a COM Express Module and Custom PCB</title>
+    <link href="https://www.youtube.com/watch?v=XJ351LOvpf0" rel="alternate" />
+    <id>https://www.youtube.com/watch?v=XJ351LOvpf0::v241</id>
+    <published>2026-12-10T02:36:00+00:00</published>
+    <updated>2026-12-10T02:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcomerford.net%2Fimg%2Ftestbench_frankenrouter.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.youtube.com/watch?v=XJ351LOvpf0">youtube.com</a> | <a href="https://lobste.rs/s/jp9nh6/building_home_wifi_router">lobsters</a></small></p><hr/><p>A custom home router is built from scratch rather than bought off the shelf, motivated by a second-generation Google Wi-Fi unit whose support may be discontinued and by distrust of consumer routers' security. The build targets nine Ethernet ports with up to 100 Gbps combined throughput and eight Wi-Fi 7 antennas for roughly 20 Gbps over the air.</p><p>The project starts by benchmarking the old Google router, a friend's OpenWrt-supported Acer W6x gaming router with a built-in switch, and repurposed PCs including a ZimaBoard 2. The key insight is that networking SoCs use a dedicated packet processing engine, explaining the Acer's unusually low 7-microsecond latency despite a weak quad-core ARM chip. With Qualcomm chips locked behind NDAs, the build uses eBay-sourced COM Express Type 7 modules with up to 32 PCIe lanes, paired with a self-designed carrier board; NextPCB sponsors the video.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcomerford.net%2Fimg%2Ftestbench_frankenrouter.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 09:41 UTC | #29884</small>]]></content>
+  </entry>
   <entry>
     <title>LibreOffice Downloads and Donations Surge Amid European Digital Sovereignty Push</title>
     <link href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394" rel="alternate" />

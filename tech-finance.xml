@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-09T21:51:00+00:00</updated>
+  <updated>2026-12-10T02:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Adobe Forecasts Fiscal 2027 Revenue Below Wall Street Estimates</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition::v241</id>
+    <published>2026-12-10T02:35:00+00:00</published>
+    <updated>2026-12-10T02:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.quartr.com%2Fimages%2Fconference-calls%2Fadobe-inc-q4-2025-a5fef3535ba473ad%2F1.png%3Fref%3DTWFya2V0QmVhdCBNZWRpYSBMTEM%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm">sec.gov</a></small></p><hr/><p>Adobe projected full-year revenue for fiscal 2027 below analyst expectations, pointing to ongoing pressure from emerging artificial intelligence competitors in the creative software market. The company anticipates revenue of approximately $28 billion for the period ending November 2027, trailing the average analyst estimate of $29 billion.</p><p>The lower-than-expected guidance highlights the challenges legacy software providers face as generative AI startups and tech giants roll out competing design and media tools. Despite delivering strong historical performance, Adobe continues to navigate fierce market competition that threatens its traditional dominance in digital media and creative applications.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.quartr.com%2Fimages%2Fconference-calls%2Fadobe-inc-q4-2025-a5fef3535ba473ad%2F1.png%3Fref%3DTWFya2V0QmVhdCBNZWRpYSBMTEM%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 09:32 UTC | #29847</small>]]></content>
+  </entry>
   <entry>
     <title>Odoo Valued at €10 Billion Following Secondary Share Sale</title>
     <link href="https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/" rel="alternate" />

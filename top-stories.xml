@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-10T04:33:00+00:00</updated>
+  <updated>2026-12-10T09:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Donald Knuth Discusses Artificial Intelligence in Annual Christmas Lecture</title>
+    <link href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" rel="alternate" />
+    <id>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end::v241</id>
+    <published>2026-12-10T09:41:00+00:00</published>
+    <updated>2026-12-10T09:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F260209443%2Frectangle_large_type_2_70df072e5190ec6577425277d85fc3b3.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">lesswrong.com</a> | <a href="https://www.oblomovka.com/wp/2026/12/03/donald-knuth-near-the-end/">oblomovka.com</a> | <a href="https://news.ycombinator.com/item?id=50809071">hacker news</a></small></p><hr/><p>Computer scientist Donald Knuth recently delivered his thirtieth annual Christmas lecture at Stanford University, focusing specifically on artificial intelligence and modern large language models. Titled "Claude and The Art of Computer Programming," the presentation detailed his recent experiments with chatbots alongside his evolving perspectives on technology.</p><p>The event highlighted Knuth's engagement with modern AI tools, including chatbot hallucinations and automated assistance for solving long-standing mathematical problems. Observers noted that the lecture reflected a pivotal moment as legendary figures in computer science navigate the rapid emergence of generative artificial intelligence across academic research.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F260209443%2Frectangle_large_type_2_70df072e5190ec6577425277d85fc3b3.png%3Ffit%3Dbounds%26quality%3D85%26width%3D1280&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 04:18 UTC | #29740 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>European Union Advances Controversial Chat Control Legislation for Private Messaging</title>
     <link href="https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance" rel="alternate" />
