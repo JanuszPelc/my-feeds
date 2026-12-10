@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SpaceX Clears Zoning Hurdle for Arizona Data Center</h2>
+<a name="story-29897"><img src="https://wsrv.nl/?url=https%3A%2F%2Fclickpetroleoegas.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2Fgoogle-spacex-data-center-orbital-starship-suncatcher-2030-orbital_inline2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SpaceX cleared a major hurdle in its plans to build a $50 billion data center in Arizona after a local commission voted to allow the use of land. A zoning commission in Cochise County passed a motion permitting SpaceX to use the site for its planned Colossus 3 facility.</p><p>The project still requires final approval from the Cochise County Board of Supervisors before construction can begin. The proposed campus is designed to be a massive 6-gigawatt site, following Elon Musk's broader expansion of infrastructure supporting artificial intelligence initiatives.</p>
+<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center">bloomberg.com</a> | <a href="https://www.cochise.az.gov/1014/Data-Centers">cochise.az.gov</a></p>
+<br clear="all" />
+
 <h2>Danish Nonprofit Social Network Theta Surpasses Two-Year User Goal in Two Days</h2>
 <a name="story-29959"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmaccus.fr%2Fwp-content%2Fuploads%2F2026%2F12%2Ftheta-danish-social-network-chart-en.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Theta, a nonprofit Danish social network created as an alternative to Facebook, amassed nearly 100,000 registered users within 48 hours of its launch. Run by the cooperative Os &amp; Data with backing from foundations, the platform aims to replace Facebook groups and local communities while operating without advertising or data harvesting.</p><p>The rapid adoption vastly exceeded the operator's initial goal of 50,000 users by the end of 2028. Although the milestone highlights strong European demand for ethical digital infrastructure, early tests revealed security vulnerabilities, prompting developers to introduce optional name verification alongside national digital ID logins.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Rivian Unveils D2 Autonomous SUV for Uber Network</h2>
 <p>Rivian unveiled the D2, a purpose-built robotaxi version of its R2 mid-sized SUV, at its AI and Autonomy event in Palo Alto. The autonomous vehicle is designed for high-turnover rideshare use and will be deployed across Uber’s platform, starting with initial launches in San Francisco and Miami in 2028.</p><p>The D2 features distinct exterior styling, including full-color RGB lightbars, lidar sensors integrated into the roof, and quarter-glass screens displaying rider initials. Inside, Rivian removed traditional storage pockets and added easy-to-clean components, automated door-closing mechanisms, and an integrated rear-seat touchscreen built in partnership with Uber.</p>
 <p>Dec 9 · <a href="https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv">theverge.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yh27g6/rivian_unveils_the_d2_a_purposebuilt_robotaxi/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Australia Social Media Restrictions Shift Parental Norms Around Children Tech Use</h2>
-<a name="story-29827"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolitco.com%2Fwp-content%2Fuploads%2F2025%2F09%2FScreenshot-2025-09-11-224305.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>One year after Australia introduced social media age restrictions for children under 16, research indicates the policy is influencing parental norms and behaviors. While tech platform compliance remains contested with many teens still maintaining accounts, parents increasingly view age restrictions and delayed access as standard practice.</p><p>A survey of Australian parents reveals that about seven in ten consider age 16 appropriate for a first social media account. Many parents report feeling more comfortable setting rules and delaying smartphone access for younger children, highlighting how legislative frameworks can reshape broader societal expectations regarding technology use.</p>
-<p>Dec 9 · <a href="https://theconversation.com/australias-social-media-restrictions-are-changing-social-norms-around-kids-tech-use-297981">theconversation.com</a></p>
 <br clear="all" />
 
 ---

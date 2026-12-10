@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-10T12:31:00+00:00</updated>
+  <updated>2026-12-10T16:12:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>DAWJunkie Releases Free DSS-130SE Synth Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/::v241</id>
+    <published>2026-12-10T16:12:00+00:00</published>
+    <updated>2026-12-10T16:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYG_9Ekgfbbc%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/">bedroomproducersblog.com</a> | <a href="https://dawjunkie.com/op/free-dss130se/">dawjunkie.com</a></small></p><hr/><p>Developer DAWJunkie has released DSS-130SE, a free software synthesizer inspired by the 1987 Yamaha PSS-130 consumer keyboard. Available as an AU and VST plugin for macOS and Windows systems, the virtual instrument recreates the distinctive retro character and nostalgic lo-fi tones of the original hardware.</p><p>The plugin features classic onboard sounds such as piano, xylophone, violin, and clarinet, paired with modern sound-shaping tools including an ADSR envelope, resonant filter, compression, reverb, delay, and a Crunch effect. It includes factory presets specifically tailored for chiptune and vintage electronic music production.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYG_9Ekgfbbc%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 21:18 UTC | #29932</small>]]></content>
+  </entry>
   <entry>
     <title>Sfoor Labs Launches SL Studio Music Workspace App for iOS and Mac</title>
     <link href="https://musictech.com/news/gear/sl-studio-sfoor-labs/" rel="alternate" />

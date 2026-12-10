@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>DAWJunkie Releases Free DSS-130SE Synth Plugin</h2>
+<a name="story-29932"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYG_9Ekgfbbc%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer DAWJunkie has released DSS-130SE, a free software synthesizer inspired by the 1987 Yamaha PSS-130 consumer keyboard. Available as an AU and VST plugin for macOS and Windows systems, the virtual instrument recreates the distinctive retro character and nostalgic lo-fi tones of the original hardware.</p><p>The plugin features classic onboard sounds such as piano, xylophone, violin, and clarinet, paired with modern sound-shaping tools including an ADSR envelope, resonant filter, compression, reverb, delay, and a Crunch effect. It includes factory presets specifically tailored for chiptune and vintage electronic music production.</p>
+<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/">bedroomproducersblog.com</a> | <a href="https://dawjunkie.com/op/free-dss130se/">dawjunkie.com</a></p>
+<br clear="all" />
+
 <h2>Sfoor Labs Launches SL Studio Music Workspace App for iOS and Mac</h2>
 <a name="story-29905"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsfoorlabs.com%2Fplugins%2Fassets%2Fplugin-media%2Fflux-fl-studio.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sfoor Labs has released SL Studio, a new digital audio workstation designed for iPhone, iPad, and Mac. The app combines beatmaking, sampling, MIDI editing, arrangement, and mixing tools into a single mobile and desktop workflow, allowing users to develop musical ideas from initial creation to final export.</p><p>The mobile version is free to download, with paid tiers required for track exporting and extended plugin bundles. Production features include a channel rack for drum sequencing, a smart slice tool for chopping loops, a piano roll for melodies, and a comprehensive mixer with track automation and effects.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29786"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdune37update.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Synapse Audio has updated its DUNE 3 software synthesizer to version 3.7, introducing significant enhancements focused on sequenced sounds. The release features a completely rebuilt arpeggiator with four independent units, an enhanced step sequencer with per-step note length, velocity, and modulation lanes, and a Scale Lock feature.</p><p>Additionally, version 3.7 introduces the Megadrive distortion effect, designed for aggressive, high-gain tones through heavy pre-filtering. The update further extends platform compatibility by adding native support for the CLAP plug-in format alongside existing VST, AU, and AAX options, broadening integration across modern digital audio workstations.</p>
 <p>Dec 9 · <a href="https://www.kvraudio.com/news/synapse-audio-updates-dune-3-to-v3-7---rebuilt-arpeggiator-and-step-sequencer-new-distortion-and-clap-support-70459?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70459">kvraudio.com</a> | <a href="https://www.synapse-audio.com/news-dune37update.html">synapse-audio.com</a></p>
-<br clear="all" />
-
-<h2>Sinevibes Releases Drift v3 Free Modulation Plugin</h2>
-<a name="story-29785"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2F5c1ad4e3d688e713e026929fcb5a4267-1200-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sinevibes has released Drift v3, a free chaos modulation effect plugin designed for macOS, Windows, and Linux. The software utilizes a Lorenz system to simulate wind turbulence, dynamically modulating audio parameters such as pitch, filter cutoff, flanger delay, signal level, and panning to introduce unpredictable motion into sound designs.</p><p>Building upon previous iterations, the updated version unifies multiple modulation routing capabilities into a single cohesive system. Available in AU, VST3, and AAX formats, the processor offers musicians and producers an accessible way to inject organic movement and evolving textures into their music production projects without added cost.</p>
-<p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/">bedroomproducersblog.com</a> | <a href="https://www.sinevibes.com/drift/">sinevibes.com</a></p>
 <br clear="all" />
 
 ---

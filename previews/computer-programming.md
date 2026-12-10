@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Boris Cherny Publishes New York Times Essay on AI Coding and Abundant Intelligence</h2>
+<p>Claude Code creator Boris Cherny published an essay in The New York Times exploring the rapid rise of AI-assisted software development. He compares the technological shift to Johannes Gutenberg’s invention of the printing press, arguing that artificial intelligence will fundamentally transform human creativity, productivity, and society.</p><p>Cherny examines the tension between dystopian predictions of technological displacement and the potential for a new cultural and economic renaissance. He outlines a coming era defined by abundant intelligence, where advanced tools lower barriers to creation and reshape how individuals interact with complex computational systems.</p>
+<p>Dec 10 · <a href="https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html?unlocked_article_code=1.W1E.PQtk.0CkaEPBAS0k2&smid=re-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Elixir v1.21.0-rc.0 Formally Verifies Set-Theoretic Types Using Lynx and Lean</h2>
 <a name="story-29956"><img src="https://wsrv.nl/?url=https%3A%2F%2Felixir-lang.org%2Fimages%2Fcontents%2Ftype-warning-in-editor.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elixir v1.21.0-rc.0 features formal verification proving that its set-theoretic type system implementation satisfies 150 fundamental laws. Developed using the new Lynx verification tool and Lean proof assistant, the process uncovered more than a dozen bugs in type operations, including soundness issues that previously bypassed existing fuzz testing.</p><p>The verified laws encompass set-theoretic operations like unions and intersections, composite type projections, and updates for maps and tuples. While implementation coupling requires updating proofs when code changes, the formal verification provides a robust safety net for future optimizations and ensures adherence to literature-backed typing guarantees.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQECS4m4unMdqw%2Ffeedshare-shrink_1280%2FB4EZxK75CYGwAc-%2F0%2F1770783740339%3Fe%3D2147483647%26v%3Dbeta%26t%3DCc0JvJ0-YY0dvNO6k6jUjg5Zz0B94QYs018zebR9f-o&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anneal is a formal verification and optimization framework designed for Rust programs using the Lean 4 proof assistant. It integrates directly with standard compilation pipelines to validate programs against formal specifications, extending correctness guarantees beyond basic memory safety into unsafe Rust codebases through rigorous machine-checked proofs.</p><p>Currently available as alpha-quality software via crates.io and GitHub, the tool requires developers to provide a program, a specification, and a proof. It generates human-readable receipts and audit logs detailing verified components and trusted assumptions, functioning as a diagnostic oracle for identifying bugs during development.</p>
 <p>Dec 8 · <a href="https://anneal.rs/">anneal.rs</a> | <a href="https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50818064">hacker news</a></p>
-<br clear="all" />
-
-<h2>Approaches for Formatting Code Blocks in HTML Compared</h2>
-<a name="story-29741"><img src="https://wsrv.nl/?url=https%3A%2F%2Fratfactor.com%2Fcards%2Fimages%2Fhtml-code-dillo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Evaluates various HTML methods for displaying source code blocks, including inline code, standard pre tags, nested pre and code structures, and classes applied to code or pre elements. It highlights the tension between strict HTML semantics and practical styling requirements across different browsers.</p><p>The author concludes that using a pre element with a class is the most reliable compromise for web publishing. While strict specifications recommend nested tags, they create complex styling challenges and fail gracefully in text-mode browsers where unstyled inline elements collapse into unreadable single lines.</p>
-<p>Dec 8 · <a href="https://ratfactor.com/cards/html-code-blocks">ratfactor.com</a> | <a href="https://lobste.rs/s/1uvn7d/formatting_code_blocks_html">lobsters</a></p>
 <br clear="all" />
 
 ---

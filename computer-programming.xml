@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-10T15:34:00+00:00</updated>
+  <updated>2026-12-10T16:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Boris Cherny Publishes New York Times Essay on AI Coding and Abundant Intelligence</title>
+    <link href="https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html?unlocked_article_code=1.W1E.PQtk.0CkaEPBAS0k2&amp;smid=re-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html?unlocked_article_code=1.W1E.PQtk.0CkaEPBAS0k2&amp;smid=re-share::v241</id>
+    <published>2026-12-10T16:03:00+00:00</published>
+    <updated>2026-12-10T16:03:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html?unlocked_article_code=1.W1E.PQtk.0CkaEPBAS0k2&smid=re-share">nytimes.com</a></small></p><hr/><p>Claude Code creator Boris Cherny published an essay in The New York Times exploring the rapid rise of AI-assisted software development. He compares the technological shift to Johannes Gutenberg’s invention of the printing press, arguing that artificial intelligence will fundamentally transform human creativity, productivity, and society.</p><p>Cherny examines the tension between dystopian predictions of technological displacement and the potential for a new cultural and economic renaissance. He outlines a coming era defined by abundant intelligence, where advanced tools lower barriers to creation and reshape how individuals interact with complex computational systems.</p><hr/><small>10 Dec 2026, 21:14 UTC | #29896</small>]]></content>
+  </entry>
   <entry>
     <title>Elixir v1.21.0-rc.0 Formally Verifies Set-Theoretic Types Using Lynx and Lean</title>
     <link href="https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types" rel="alternate" />
