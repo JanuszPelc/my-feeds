@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>NYC Mayor Zohran Mamdani and City Council Reach Deal on Delivery Protection Act</h2>
+<p>Mayor Zohran Mamdani and the NYC City Council reached a compromise on the Delivery Protection Act. The bill targets the regulation of Amazon’s hiring practices for delivery workers throughout the city. This negotiated agreement between Mamdani and Speaker Julie Menin seeks to establish new standards for last-mile logistics and worker protections.</p><p>The revised legislation removes a direct-hiring mandate, permitting Amazon to use third-party subcontractors under certain conditions. Although Amazon warned that the act could increase delivery costs by $5, city leadership maintains the bill is necessary to improve safety and conditions for delivery drivers in the urban environment.</p>
+<p>Dec 10 · <a href="https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html?unlocked_article_code=1.W1E.F-Dh.GeUoXw8dhV5i&smid=url-share">nytimes.com</a> | <a href="https://www.nyc.gov/site/dca/news/59-26/mayor-mamdani-backs-delivery-protection-act-rein-amazon-s-power-new-york-city-streets">nyc.gov</a></p>
+<br clear="all" />
+
 <h2>Australian Children&#x27;s Access to Instagram, TikTok Rises After Under-16 Social Media Ban, Regulator Data Shows</h2>
 <a name="story-29866"><img src="https://wsrv.nl/?url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2025%2F12%2FAustralia-Ban-For-Under-16s.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>More Australian children are using TikTok and Meta-owned Instagram and Facebook than before the country's under-16 social media ban, according to data released Thursday by Australia's online safety regulator. In a survey conducted six months after the ban, more 10- to 15-year-olds reported accessing eight of 10 restricted platforms in the preceding four weeks than before the law took effect.</p><p>The findings underscore growing concerns about Big Tech compliance with the legislation and its overall effectiveness. eSafety's evaluation follows earlier releases, including a three-month report showing the share of 10- to 15-year-olds holding an account on at least one restricted platform fell from about 52% to 42%. The regulator has also said almost 30% of children had an account shut down or deactivated.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29772"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.greaterbelize.com%2Fwp-content%2Fuploads%2F2025%2F12%2F2-Grid-View-65.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TikTok has become the first company to face financial penalties under Australia's under-16 social media ban, receiving an A$364,000 fine from the eSafety watchdog. The penalty was issued after the platform allegedly failed to surrender mandatory documents requested during an investigation into children's access to the service.</p><p>The landmark fine coincides with the one-year anniversary of the sweeping legislation, which spans ten major platforms including Instagram and Snapchat. Government officials described the penalty as a warning to major technology companies, noting that compliance remains inconsistent and further enforcement actions could follow.</p>
 <p>Dec 9 · <a href="https://www.bbc.com/news/articles/c64gn0jqnp09o">bbc.com</a></p>
-<br clear="all" />
-
-<h2>Meta Loses EU General Court Challenge Over Targeted Advertising Data Ban</h2>
-<a name="story-29773"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-www.clym.io%2Fweb%2Foverview_edpb_binding_and_urgent_binding_decisions_regarding_meta_163145869d.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The European Union's General Court dismissed Meta Platforms' challenge against an urgent privacy order, ruling that the European Data Protection Board acted lawfully. The decision upholds a mandate requiring Ireland's data protection watchdog to prohibit Meta from processing personal data for behavioral advertising on Facebook and Instagram.</p><p>The ruling stems from a 2023 binding decision aimed at curbing targeted advertising practices that lack proper user consent under European privacy regulations. This decision reinforces regulatory enforcement powers across member states, impacting how major technology companies handle user data for commercial personalization within the bloc.</p>
-<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data">bloomberg.com</a> | <a href="https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf">curia.europa.eu</a></p>
 <br clear="all" />
 
 ---
