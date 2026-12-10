@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Qwen-SVG Generates Vision, Language, and Audio via Code Representation</h2>
+<p>Qwen-SVG is a multimodal framework that generates visuals, language, and audio using a shared code representation based on scalable vector graphics. By translating images, animated video, text layouts, and audio waveforms into structured code such as SVG paths, gradients, and cosine coefficients, it bridges semantic gaps across modalities.</p><p>The system employs specialized components including CodeImage for appearance, CodeVideo for motion, CodeLanguage for subtitles and calligraphy, and CodeAudio for sound reconstruction via a JavaScript decoder. This approach transforms multimodal generation from implicit continuous signals into readable, editable, and executable structural code for enhanced control.</p>
+<p>Dec 10 · <a href="https://github.com/QwenLM/Qwen-SVG">github.com</a> | <a href="https://news.ycombinator.com/item?id=50837516">hacker news</a></p>
+<br clear="all" />
+
 <h2>OpenFreeMap Maintainer Reports GitHub Sponsors Payout Bug</h2>
 <a name="story-29963"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8aevphvgewt8%2F5fErhOtgvjrf97d7wOoARB%2Fb262e06c615977f33046c468147aa114%2Fscreenshot-windows-dark.png%3Ffm%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The maintainer of the OpenFreeMap mapping project reports that GitHub Sponsors has failed to pay out one-time financial contributions for over two years. While monthly sponsorships processed correctly, receipts and transaction exports indicate that one-time donations were incorrectly redirected and logged as platform fees instead of reaching the project.</p><p>According to the investigation, organization one-time donations had their amounts and processing fees swapped, while personal one-time donations resulted in zero payouts while full amounts were retained as fees. The maintainer is urging other open-source developers to audit their transaction logs and cautioning donors against using one-time contributions.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29751"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1155%2F1%2ARM7gPjdrUJdgTGtiyR4AoA.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tsoukalos lays out his decision rules for four systems languages: C for patching existing C projects and microcontrollers with vendor-only C compilers; Rust for untrusted-input parsers and crypto libraries where compile-time memory safety matters; Go for network services and CLI tools using cobra and viper; Zig for small UNIX tools, explicit memory control, and direct C ABI interoperability.</p><p>The post ends with a prioritized question checklist and notes the languages are complementary: Zig compiles C files, Rust and Go can call C, and the zig cc command cross-compiles C without extra setup. Caveats include Zig's pre-1.0 breakage, such as @cImport() being removed in 0.17, and cgo complicating Go builds.</p>
 <p>Dec 9 · <a href="https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/">mtsoukalos.eu</a> | <a href="https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job">lobsters</a></p>
-<br clear="all" />
-
-<h2>Deriving Parallel Maximum Subarray Sum From Sequential Definitions</h2>
-<a name="story-29744"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20221218110113%2Fkadane-Algorithm_img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>This blog post presents a mechanical derivation of the maximum subarray sum monoid starting directly from the sequential definition of Kadane's algorithm. By transitioning from scanning numbers to scanning affine functions within the tropical semiring, the author demonstrates how to eliminate intermediate passes and formulate a single data-parallel reduce operation.</p><p>Written with code examples in the functional language Futhark, the approach leverages monoid composition and matrix multiplication properties to prove associativity and distributivity. While the resulting parallel formulation reduces memory overhead, the author notes that such derivations offer less intuitive understanding compared to traditional prefix and suffix sum approaches.</p>
-<p>Dec 9 · <a href="https://liljedue.dk/blog/maximum-subarray-sum/">liljedue.dk</a> | <a href="https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum">lobsters</a></p>
 <br clear="all" />
 
 ---

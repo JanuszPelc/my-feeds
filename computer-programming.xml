@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-10T16:16:00+00:00</updated>
+  <updated>2026-12-10T17:00:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Qwen-SVG Generates Vision, Language, and Audio via Code Representation</title>
+    <link href="https://github.com/QwenLM/Qwen-SVG" rel="alternate" />
+    <id>https://github.com/QwenLM/Qwen-SVG::v241</id>
+    <published>2026-12-10T17:00:00+00:00</published>
+    <updated>2026-12-10T17:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/QwenLM/Qwen-SVG">github.com</a> | <a href="https://news.ycombinator.com/item?id=50837516">hacker news</a></small></p><hr/><p>Qwen-SVG is a multimodal framework that generates visuals, language, and audio using a shared code representation based on scalable vector graphics. By translating images, animated video, text layouts, and audio waveforms into structured code such as SVG paths, gradients, and cosine coefficients, it bridges semantic gaps across modalities.</p><p>The system employs specialized components including CodeImage for appearance, CodeVideo for motion, CodeLanguage for subtitles and calligraphy, and CodeAudio for sound reconstruction via a JavaScript decoder. This approach transforms multimodal generation from implicit continuous signals into readable, editable, and executable structural code for enhanced control.</p><hr/><small>10 Dec 2026, 23:16 UTC | #29967</small>]]></content>
+  </entry>
   <entry>
     <title>OpenFreeMap Maintainer Reports GitHub Sponsors Payout Bug</title>
     <link href="https://hyperknot.com/blog/github-sponsors-fee-bug/" rel="alternate" />
