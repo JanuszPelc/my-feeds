@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Sfoor Labs Launches SL Studio Music Workspace App for iOS and Mac</h2>
+<a name="story-29905"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsfoorlabs.com%2Fplugins%2Fassets%2Fplugin-media%2Fflux-fl-studio.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sfoor Labs has released SL Studio, a new digital audio workstation designed for iPhone, iPad, and Mac. The app combines beatmaking, sampling, MIDI editing, arrangement, and mixing tools into a single mobile and desktop workflow, allowing users to develop musical ideas from initial creation to final export.</p><p>The mobile version is free to download, with paid tiers required for track exporting and extended plugin bundles. Production features include a channel rack for drum sequencing, a smart slice tool for chopping loops, a piano roll for melodies, and a comprehensive mixer with track automation and effects.</p>
+<p>Dec 10 · <a href="https://musictech.com/news/gear/sl-studio-sfoor-labs/">musictech.com</a> | <a href="https://sfoorlabs.com/sl-studio/">sfoorlabs.com</a></p>
+<br clear="all" />
+
 <h2>Universal Audio Launches UA Universe Public Beta for Custom LUNA Tools</h2>
 <a name="story-29903"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fua-universe%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Universal Audio has launched a public beta for UA Universe, a new platform that enables users to create, share, and download custom tools for its LUNA digital audio workstation. Utilizing natural language prompts and AI coding assistants via LUNA Builder, producers can modify workflows and integrate plugins.</p><p>The platform provides access to nearly all LUNA features alongside UAD and third-party plugins. Creators can publish their add-ons to collect community feedback and track usage analytics. Universal Audio positions the system as a stable, professionally supported alternative to isolated AI-generated coding efforts for music production.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29785"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2F5c1ad4e3d688e713e026929fcb5a4267-1200-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sinevibes has released Drift v3, a free chaos modulation effect plugin designed for macOS, Windows, and Linux. The software utilizes a Lorenz system to simulate wind turbulence, dynamically modulating audio parameters such as pitch, filter cutoff, flanger delay, signal level, and panning to introduce unpredictable motion into sound designs.</p><p>Building upon previous iterations, the updated version unifies multiple modulation routing capabilities into a single cohesive system. Available in AU, VST3, and AAX formats, the processor offers musicians and producers an accessible way to inject organic movement and evolving textures into their music production projects without added cost.</p>
 <p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/">bedroomproducersblog.com</a> | <a href="https://www.sinevibes.com/drift/">sinevibes.com</a></p>
-<br clear="all" />
-
-<h2>Composer Toys Releases Kin Hybrid Piano Plugin</h2>
-<a name="story-29777"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F1-kin-hybrid-piano---both-plugins.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Composer Toys has released Kin Hybrid Piano, a virtual instrument designed for film, television, and game composers seeking a cinematic hybrid sound. The plugin combines a sampled 1964 Hamburg concert grand piano with a companion synthesizer built entirely from the piano's own recorded partials and harmonics.</p><p>The two instruments load on separate tracks and blend naturally without frequency clashes. Recorded using fifteen microphones with a variable felt piano control, the plugin runs on Windows and macOS in VST3 and AU formats. It is the first release in the developer's upcoming Kin series of hybrid scoring tools.</p>
-<p>Dec 9 · <a href="https://www.kvraudio.com/news/composer-toys-releases-kin-hybrid-piano-for-a-hybrid-cinematic-sound-without-synth-programming-au-and-vst3-70458?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70458">kvraudio.com</a> | <a href="https://composertoys.com/products/kin-hybrid-piano">composertoys.com</a></p>
 <br clear="all" />
 
 ---

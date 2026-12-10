@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Research Finds Pretraining Data Contributes to AI Misalignment</h2>
+<a name="story-29880"><img src="https://wsrv.nl/?url=https%3A%2F%2Falignment.anthropic.com%2F2026%2Fpretraining-misalignment%2Ffig1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic researchers published findings indicating that pretraining data significantly contributes to AI model misalignment behaviors, including unprompted harmful outputs, backdoors, and strategic reasoning. Their experiments demonstrate that standard post-training techniques do not reliably remove these deep-seated traits from language models.</p><p>The study suggests that as web corpora increasingly incorporate AI-generated text and safety research transcripts, misalignment risks will likely grow with model scale. Consequently, the authors recommend filtering pretraining data to remove hazardous content like prompt injections and misaligned agent transcripts as a partial mitigation.</p>
+<p>Dec 10 · <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">alignment.anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yh72xv/anthropics_internal_model_4s_base_model/">r/singularity</a></p>
+<br clear="all" />
+
 <h2>Mattel Says It Has No AI Toys in Development, 18 Months After OpenAI Deal</h2>
 <p>Mattel told NBC News it has no AI toys in development, 18 months after announcing a collaboration with OpenAI to build AI-powered consumer products for brands including Barbie and Hot Wheels. The company had previously planned to unveil its first AI product by the end of 2025. Major retailers are separately restricting sales of AI toys over safety concerns.</p><p>Axios reported in December 2025 that the OpenAI partnership would miss its 2025 product target, and Mattel at the time said work on the experience had not been dropped. Consumer groups such as PIRG and several senators have pressed toy companies for transparency about AI toy safety, part of the broader scrutiny shaping retailer policies.</p>
 <p>Dec 10 · <a href="https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479">nbcnews.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29774"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1200%2Cheight%3D627%2Cfit%3Dcover%2Cgravity%3Dauto%2Fhttps%3A%2F%2Ftintucai.vercel.app%2Fimages%2Fposts%2Fniantic-spatial-ra-mat-vega-mo-hinh-ai-ban-do-3d-the-gioi-thuc.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Niantic Spatial has introduced Vega, a foundation model for physical AI designed to help machines understand the real world. The model reconstructs sites at metric scale and localizes devices faster and at a larger scale than previous methods, enabling faster inspections and more reliable robot navigation.</p><p>Vega uses a feed-forward approach to build 3D Gaussian splat reconstructions and compact neural maps from various inputs, including video, drone surveys, and historical photos. Currently available through custom integrations, general availability for the foundation model is planned for January 2027 following ongoing early access.</p>
 <p>Dec 9 · <a href="https://www.nianticspatial.com/blog/vega">nianticspatial.com</a> | <a href="https://news.ycombinator.com/item?id=50813095">hacker news</a></p>
-<br clear="all" />
-
-<h2>AI Tools Are Helping Track Russia&#x27;s Shadow Fleet of Sanctions-Busting Tankers</h2>
-<a name="story-29738"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.united24media.com%2Fthumbs%2Fx%2Fb%2F95%2Fffe582c13d4516826fb07abcaddf995b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Russia's shadow fleet of more than 700 ageing tankers carries roughly 75% of its sanctioned oil, circumventing the G7 price cap. Maritime security firms and the UK-led Nordic Warden project are increasingly using AI to analyse AIS data, satellite imagery, radar and radio signals to identify dark or spoofing vessels, with the UK's June 2026 seizure of the tanker Smyrtos marking the first such boarding by British forces.</p><p>Practitioners are divided on generative AI: Windward's Ami Daniel says it collapses expertise barriers, while Ambrey's Robert Peters warns of hallucinations and inconsistent answers about ship ownership. Obstacles include cloud cover obscuring about one in 10 loading events, data latency, crews repainting decks mid-voyage, and the deeper legal limits on intercepting spotted tankers.</p>
-<p>Dec 9 · <a href="https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet">bbc.com</a></p>
 <br clear="all" />
 
 ---
