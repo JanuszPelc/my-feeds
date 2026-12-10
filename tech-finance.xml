@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-10T04:06:00+00:00</updated>
+  <updated>2026-12-10T04:31:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Nextdc Open to Takeover Talks as Goodman and Digital Realty Raise Stake</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake::v241</id>
+    <published>2026-12-10T04:31:00+00:00</published>
+    <updated>2026-12-10T04:31:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake">bloomberg.com</a></small></p><hr/><p>Australian data center operator Nextdc said it is open to a takeover and engaging with potential bidders after Goodman Group and Digital Realty Trust increased their combined stake to 19.9%. The board indicated that any formal acquisition offer must exceed the A$12.25 per share paid during the recent share raid.</p><p>The development pushed Nextdc shares up by as much as 19% in early Sydney trading, valuing the company at approximately A$9.3 billion. The strategic maneuvering follows earlier opportunistic stake-building by the firms, prompting the data center operator to challenge investors to present a formal control bid.</p><hr/><small>10 Dec 2026, 14:40 UTC | #29862</small>]]></content>
+  </entry>
   <entry>
     <title>Xage Security Raises $65 Million in Series C Funding Led by GI Partners</title>
     <link href="https://www.axios.com/pro/enterprise-software-deals/2026/12/09/xage-security-identity-funding" rel="alternate" />

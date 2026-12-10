@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>tonfall Releases Hiekka Free Plate Reverb for Ableton Live</h2>
+<a name="story-29888"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.rekkerd.org%2Fwp-content%2Fuploads%2F2026%2F12%2Ftonefall-HIEKKA-700x394.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer tonfall has released Hiekka, a free Max for Live plate reverb effect designed for Ableton Live. The unusual audio processor simulates a virtual steel plate covered in sand, where incoming audio signals excite virtual grains to produce distinctive ringing tones and resonant spatial textures.</p><p>The plugin follows the root notes and scales selected within Ableton Live, allowing users to adjust decay lengths from a bright 1.5 seconds to a dark 16-second tail. Available for macOS and Windows, the device requires Live Suite or Standard with Max for Live and is distributed via Gumroad.</p>
+<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/hiekka-ableton-reverb/">bedroomproducersblog.com</a> | <a href="https://www.tonfall.studio/hiekka">tonfall.studio</a></p>
+<br clear="all" />
+
 <h2>NoiseAsh Audio Releases Heater 3 AI-Powered Channel Strip</h2>
 <a name="story-29891"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fheater-3-ui-perspective-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>NoiseAsh Audio has released Heater 3, a redesigned channel strip plugin featuring neural analog modeling and an artificial intelligence mixing assistant. The software combines seven freely reorderable processors with proprietary technologies designed to provide automated sound shaping and authentic analog saturation character.</p><p>The plugin includes thirty-seven saturation models derived from classic hardware consoles, tape machines, and vacuum tubes, alongside four analog-modeled compressors and parametric EQ options. Available for macOS and Windows in standard plugin formats, Heater 3 is currently offered at an introductory price of seventy-nine dollars.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29707"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fvte2-news-1000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>DyVision Works has released Video Tape Emulator 2, a 64-bit VST3 audio plugin for Windows designed to emulate the sound of VHS video tapes. Rebuilt from the original 2013 version, the plugin provides independent controls for tape hiss, mechanical wobble, and analog saturation across mono and stereo tracks.</p><p>Priced at $29, the software supports sample rates from 44.1 to 96 kHz with fully automatable parameters and a resizable interface. A free trial demo is available that temporarily mutes audio for one second every thirty seconds, and registered owners of the original version are eligible for an upgrade discount.</p>
 <p>Dec 8 · <a href="https://www.kvraudio.com/news/dyvision-works-releases-video-tape-emulator-2---vhs-audio-plugin-for-windows-vst3-70438?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70438">kvraudio.com</a> | <a href="https://dyvision.co.uk/video-tape-emulator-2">dyvision.co.uk</a></p>
-<br clear="all" />
-
-<h2>FKFX Audio Releases Opus 55 Chorophonic Synthesizer</h2>
-<a name="story-29708"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fopus_55_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>FKFX Audio has released Opus 55, a software synthesizer utilizing chorophonic synthesis to process individual unison voices independently. The instrument supports up to 55 unison voices, 110 chorophonic voices, and 220 oscillators per note, combining wavetable morphing, oscillator transformations, physical modeling, and mathematical curve generation.</p><p>The plugin includes a Free Mode allowing users to generate, play, save, and share unlimited presets without a license or time limits, while full sound editing requires a purchase. Opus 55 is available for Windows and macOS in major plugin formats at an introductory price of $89.</p>
-<p>Dec 8 · <a href="https://www.kvraudio.com/news/fkfx-audio-releases-opus-55-chorophonic-synthesizer-incl-free-mode-70435?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70435">kvraudio.com</a> | <a href="https://fkfxaudio.com/opus-55/">fkfxaudio.com</a></p>
 <br clear="all" />
 
 ---
