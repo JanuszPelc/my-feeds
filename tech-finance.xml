@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-09T21:23:00+00:00</updated>
+  <updated>2026-12-09T21:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Odoo Valued at €10 Billion Following Secondary Share Sale</title>
+    <link href="https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/" rel="alternate" />
+    <id>https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/::v241</id>
+    <published>2026-12-09T21:51:00+00:00</published>
+    <updated>2026-12-09T21:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/">tech.eu</a> | <a href="https://www.odoo.com/blog/odoo-news-5/odoo-becomes-the-first-belgian-decacorn-2588">odoo.com</a></small></p><hr/><p>Belgian software scaleup Odoo has reached a €10 billion valuation following a €300 million secondary share sale backed by existing investors General Atlantic and Summit Partners. Expected to close in the first quarter of next year, the transaction elevates the company's worth from its previous €7 billion valuation earlier this year.</p><p>Secondary sales provide liquidity options for employees and investors amid constrained public markets. Founded in 2002, Odoo employs 7,000 people and offers an open-source enterprise resource planning platform. The company continues to expand its feature set, including native artificial intelligence agents designed for small and medium-sized business operations.</p><hr/><small>10 Dec 2026, 03:33 UTC | #29821</small>]]></content>
+  </entry>
   <entry>
     <title>Valkai Raises $250 Million to Accelerate Clinical Trials With AI Agents</title>
     <link href="https://www.forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process/" rel="alternate" />

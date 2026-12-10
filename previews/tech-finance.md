@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Odoo Valued at €10 Billion Following Secondary Share Sale</h2>
+<p>Belgian software scaleup Odoo has reached a €10 billion valuation following a €300 million secondary share sale backed by existing investors General Atlantic and Summit Partners. Expected to close in the first quarter of next year, the transaction elevates the company's worth from its previous €7 billion valuation earlier this year.</p><p>Secondary sales provide liquidity options for employees and investors amid constrained public markets. Founded in 2002, Odoo employs 7,000 people and offers an open-source enterprise resource planning platform. The company continues to expand its feature set, including native artificial intelligence agents designed for small and medium-sized business operations.</p>
+<p>Dec 9 · <a href="https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/">tech.eu</a> | <a href="https://www.odoo.com/blog/odoo-news-5/odoo-becomes-the-first-belgian-decacorn-2588">odoo.com</a></p>
+<br clear="all" />
+
 <h2>Valkai Raises $250 Million to Accelerate Clinical Trials With AI Agents</h2>
 <a name="story-29811"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatwave.ai%2Fwp-content%2Fuploads%2F2026%2F05%2FLifeSciences_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New York-based life sciences startup Valkai has raised $250 million in a funding round led by Sequoia Capital, Andreessen Horowitz, and Index Ventures, bringing its valuation to $1.5 billion. The company develops artificial intelligence agents designed to streamline clinical trials and regulatory approval processes.</p><p>Valkai's platform is utilized by thousands of professionals across the life sciences sector, including major organizations like AbbVie and Bausch + Lomb. The newly secured capital will be directed toward expanding research and development efforts as well as accelerating the commercialization of its agent systems.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29702"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.salesforce.com%2Fblog%2Fwp-content%2Fuploads%2Fsites%2F2%2F2025%2F04%2FTSK-40733_Inline-1.png%3Fw%3D1500&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Applied AI research startup Concept has emerged from stealth with $18 million in seed funding led by Andreessen Horowitz. The company launched Operator, an enterprise AI agent designed to function like a human worker by undergoing a structured onboarding process that includes a mission, job description, and specific tool access.</p><p>Unlike plug-and-play AI tools, Operator is pre-trained with a focus on communication skills and corporate alignment to address the contextual gaps that often hinder enterprise agents. The funding will be used to expand deployment, building on early-stage implementations at startups like Mecka and Backblaze.</p>
 <p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/">techcrunch.com</a> | <a href="https://www.financialcontent.com/article/bizwire-2026-12-8-concept-raises-18-million-led-by-andreessen-horowitz-to-build-company-aligned-ai-agents">financialcontent.com</a></p>
-<br clear="all" />
-
-<h2>Epana Raises $118 Million in Series A Funding for Autoimmune Disease Treatments</h2>
-<a name="story-29650"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ijpsjournal.com%2Fuploads%2Farticle_images%2Fckeditor_6a3b58fd19dae8.39308356.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Epana has emerged from stealth with $118 million in Series A funding to develop precision immunology therapies for autoimmune and inflammatory conditions. The company utilizes artificial intelligence and proprietary data, including its GAIA foundation model of human immunity, to target disease-causing immune cells while leaving healthy ones intact.</p><p>The financing will support the biotech firm as it advances its drug candidates toward clinical trials. Current standard treatments often rely on broad immunosuppression, and Epana aims to provide durable remissions by selectively intervening in immune pathways without compromising overall immune function.</p>
-<p>Dec 8 · <a href="https://www.wsj.com/pro/venture-capital/ai-biotech-gets-118-million-aiming-to-arrest-autoimmune-diseases-08e62da4">wsj.com</a> | <a href="https://www.epana.bio/news/epana-launches-with-118-million">epana.bio</a></p>
 <br clear="all" />
 
 ---

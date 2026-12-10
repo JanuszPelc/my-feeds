@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Astrocade Raises $128 Million Total as AI Game Generation Platform Faces New Rivals</h2>
+<a name="story-29820"><img src="https://wsrv.nl/?url=https%3A%2F%2Fallaiwebsite.com%2Fwp-content%2Fuploads%2F2025%2F05%2FAstrocade.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Astrocade, a Palo Alto startup that enables users to create video games using natural language prompts, has raised $128 million in total funding. The four-year-old platform reports reaching over 15 million monthly active users, driven by a growing community of creators building simple puzzle and brain games.</p><p>Despite its rapid user growth and creator monetization programs, Astrocade faces intensifying competition from major technology companies entering the AI game-generation space. Competitors include Roblox, which recently introduced its Build creation tool in the United States, and Google with its experimental Pillowfort platform.</p>
+<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Reduces CEO Jensen Huang&#x27;s Salary to $1</h2>
 <a name="story-29839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fts3_thumbs%2F2024%2F09%2F2024-09-15-ts3_thumbs-4b1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has reduced CEO Jensen Huang’s annual base salary to $1 through the end of fiscal 2028 following his recent reinstatement to the company. According to a recent SEC filing, Huang will also forgo cash incentive plans and new equity awards during the upcoming executive compensation review process.</p><p>The filing also disclosed retention awards of $15 million in stock for four C-suite executives, including CFO Colette Kress. Kress additionally received a $250,000 cash stipend and $20 million in stock grants for her brief service as interim chief executive officer during Huang’s temporary departure.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29724"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftradersunion.com%2Fuploads%2Fimages%2Ftu-news%2F02026%2F12%2F4591356%2Fsmall%2Fsamsung-eyes-15-billion_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Samsung Electronics has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of approximately $14.5 billion in cash. This transaction represents the largest-ever overseas corporate takeover by a South Korean company, marking a major strategic push into expanding global data center and infrastructure capabilities.</p><p>Under the definitive agreement, Samsung will pay $267.35 per share in cash for Modexus, which additionally carries $867 million in debt. The acquisition reflects intense competition among major technology conglomerates to secure advanced thermal management and cooling hardware necessary for powering high-density modern data centers.</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Senate Banking Committee Members Linked to Anthropic-Related Contributions</h2>
-<a name="story-29763"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.independent.co.uk%2F2023%2F07%2F25%2F18%2Fdario.png%3Fquality%3D75%26width%3D1200%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Independent researcher Kevin Bass identified over $1.2 million in Anthropic-related political contributions associated with 19 of the 23 Senate Banking Committee members who spoke during a congressional hearing featuring NVIDIA chief executive Jensen Huang, according to an analysis of Federal Election Commission records and federal lobbying disclosures.</p><p>The breakdown attributed the majority of the funds to individual employees, alongside contributions from the company's political action committee and registered lobbyists. While the filings do not indicate direct corporate coordination or influence, the findings emerged as lawmakers debated advanced chip export controls and national security regulations.</p>
-<p>Dec 9 · <a href="https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380">ibtimes.co.uk</a> | <a href="https://x.com/kevinnbass/status/2128592676119351630">x.com</a> | <a href="https://news.ycombinator.com/item?id=50812001">hacker news</a></p>
 <br clear="all" />
 
 ---
