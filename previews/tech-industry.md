@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>EU Employment Commissioner Roxana Mînzatu: HR Decisions Require Human Oversight, Not AI Delegation</h2>
+<a name="story-29871"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D22AQFo3OxkoiAbbw%2Ffeedshare-shrink_800%2FB4DZWArv4UHIAs-%2F0%2F1741620707976%3Fe%3D2147483647%26v%3Dbeta%26t%3DSoKsaIHOZeRSbZBdKBrHX5uj_jWjcQ9GOHQRzSPVxJE&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>EU Employment Commissioner Roxana Mînzatu told the Financial Times that companies should not delegate human resources processes to artificial intelligence without human oversight, arguing that where algorithmic management is used it must be matched by human involvement. A human must always be at the end of any decision to dismiss a worker.</p><p>Her comments come as the European Commission prepares workplace AI rules, expected to be delivered through the planned Quality Jobs Act, which would address AI use in recruitment, dismissal, performance assessment, rewards and sanctions, worker data collection and work intensity. Mînzatu has voiced hopes for adoption by early December, following a European Parliament resolution urging continuous, meaningful human oversight of algorithmic management.</p>
+<p>Dec 10 · <a href="https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e">ft.com</a></p>
+<br clear="all" />
+
 <h2>NYC Mayor Zohran Mamdani and City Council Reach Deal on Delivery Protection Act</h2>
 <p>Mayor Zohran Mamdani and the NYC City Council reached a compromise on the Delivery Protection Act. The bill targets the regulation of Amazon’s hiring practices for delivery workers throughout the city. This negotiated agreement between Mamdani and Speaker Julie Menin seeks to establish new standards for last-mile logistics and worker protections.</p><p>The revised legislation removes a direct-hiring mandate, permitting Amazon to use third-party subcontractors under certain conditions. Although Amazon warned that the act could increase delivery costs by $5, city leadership maintains the bill is necessary to improve safety and conditions for delivery drivers in the urban environment.</p>
 <p>Dec 10 · <a href="https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html?unlocked_article_code=1.W1E.F-Dh.GeUoXw8dhV5i&smid=url-share">nytimes.com</a> | <a href="https://www.nyc.gov/site/dca/news/59-26/mayor-mamdani-backs-delivery-protection-act-rein-amazon-s-power-new-york-city-streets">nyc.gov</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29808"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-cdn.inc.com%2Fimage%2Fupload%2Ff_webp%2Cq_auto%2Cc_fit%2Cw_1024%2Fvip%2F2026%2F06%2Fanita-verma-lallian-data-centers-inc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Investor Chamath Palihapitiya and real estate developer Anita Verma-Lallian have invested roughly $100 million to acquire properties in Arizona, planning to spend an additional $500 million. The partnership targets the state as a prime hub for artificial intelligence data centers amid growing regulatory oversight and land scarcity in Texas.</p><p>The developers acquire land, secure zoning approvals, and establish power solutions like on-site natural gas generation before selling the infrastructure packages to hyperscalers and AI labs. However, these projects face mounting local opposition over water and electricity consumption, highlighting the complex hurdles facing rapid infrastructure expansion.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>TikTok Fined by Australia Over Social Media Ban Compliance Documents</h2>
-<a name="story-29772"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.greaterbelize.com%2Fwp-content%2Fuploads%2F2025%2F12%2F2-Grid-View-65.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TikTok has become the first company to face financial penalties under Australia's under-16 social media ban, receiving an A$364,000 fine from the eSafety watchdog. The penalty was issued after the platform allegedly failed to surrender mandatory documents requested during an investigation into children's access to the service.</p><p>The landmark fine coincides with the one-year anniversary of the sweeping legislation, which spans ten major platforms including Instagram and Snapchat. Government officials described the penalty as a warning to major technology companies, noting that compliance remains inconsistent and further enforcement actions could follow.</p>
-<p>Dec 9 · <a href="https://www.bbc.com/news/articles/c64gn0jqnp09o">bbc.com</a></p>
 <br clear="all" />
 
 ---
