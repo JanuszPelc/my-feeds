@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Oolka Raises $45 Million in Series B Funding Round Led by Bessemer Venture Partners</h2>
+<p>Bengaluru-based personal finance AI startup Oolka has raised $45 million in a Series B funding round led by Bessemer Venture Partners, with participation from Prosus Ventures and existing investors Accel, Lightspeed, and Z47. The capital will be used to scale model development, expand compute infrastructure, and hire AI research talent.</p><p>Founded in 2024, Oolka develops an AI-powered personal finance agent named Dhruva that assists users with credit management, savings, and loan applications. The company reports over 15 million registered users and partnerships with more than 30 banks and non-banking financial companies across India.</p>
+<p>Dec 10 · <a href="https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364">entrackr.com</a></p>
+<br clear="all" />
+
 <h2>Auterion Raises $150 Million Series C Funding Led by Valor Equity Partners</h2>
 <p>Auterion has raised $150 million in a Series C equity funding round led by Valor Equity Partners, bringing its corporate valuation to $1.75 billion. The defense technology company develops software and avionics for autonomous systems, including coordinated drone swarms deployed by allied military forces.</p><p>The company plans to use the new capital to significantly scale its manufacturing production capacity and expand its international geographic footprint. This latest financing round roughly triples the company's previous valuation and highlights surging commercial and investor demand for scalable military robotics and autonomous defense technology.</p>
 <p>Dec 10 · <a href="https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4">ft.com</a> | <a href="https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/">auterion.com</a></p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29727"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.lebigdata.fr%2Fwp-content%2Fuploads%2F2026%2F06%2FMecka-AI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New York-based robotics data startup Mecka has secured a $126 million Series C funding round led by Lightspeed Venture Partners. The substantial investment elevates the company's total valuation to $1.4 billion, arriving just two months after its previous venture funding milestone.</p><p>Mecka specializes in developing specialized tactile gloves and body sensors designed to capture precise human movement and interaction data. This information is utilized to train artificial intelligence models for humanoid robots and physical automation systems, addressing the industry's rapidly growing demand for training datasets.</p>
 <p>Dec 9 · <a href="https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/">forbes.com</a></p>
-<br clear="all" />
-
-<h2>SEC Proposes Rule Changes for Broker-Dealers on Cryptoasset Custody</h2>
-<a name="story-29714"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FlNq7rhN9VwQ8yPLIalbSU2pI1Y.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The U.S. Securities and Exchange Commission proposed rule changes allowing broker-dealers to more easily hold customer digital assets, including tokenized securities, stablecoins, Bitcoin, and Ether. The framework updates net capital, books and records, and customer protection requirements for regulated financial firms.</p><p>The regulatory package introduces a dedicated customer protection rule specifically for non-security cryptoassets. According to SEC Chairman Paul Atkins, the updates establish a clear pathway for financial intermediaries to custody digital assets safely while maintaining separate reserves against price volatility.</p>
-<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets">bloomberg.com</a> | <a href="https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets?utm_medium=email&utm_source=govdelivery">sec.gov</a></p>
 <br clear="all" />
 
 ---

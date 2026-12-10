@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-10T10:22:00+00:00</updated>
+  <updated>2026-12-10T10:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Oolka Raises $45 Million in Series B Funding Round Led by Bessemer Venture Partners</title>
+    <link href="https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364" rel="alternate" />
+    <id>https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364::v241</id>
+    <published>2026-12-10T10:26:00+00:00</published>
+    <updated>2026-12-10T10:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364">entrackr.com</a></small></p><hr/><p>Bengaluru-based personal finance AI startup Oolka has raised $45 million in a Series B funding round led by Bessemer Venture Partners, with participation from Prosus Ventures and existing investors Accel, Lightspeed, and Z47. The capital will be used to scale model development, expand compute infrastructure, and hire AI research talent.</p><p>Founded in 2024, Oolka develops an AI-powered personal finance agent named Dhruva that assists users with credit management, savings, and loan applications. The company reports over 15 million registered users and partnerships with more than 30 banks and non-banking financial companies across India.</p><hr/><small>10 Dec 2026, 16:56 UTC | #29873</small>]]></content>
+  </entry>
   <entry>
     <title>Auterion Raises $150 Million Series C Funding Led by Valor Equity Partners</title>
     <link href="https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4" rel="alternate" />
