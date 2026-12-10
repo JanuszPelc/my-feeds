@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>OpenFreeMap Maintainer Reports GitHub Sponsors Payout Bug</h2>
+<a name="story-29963"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8aevphvgewt8%2F5fErhOtgvjrf97d7wOoARB%2Fb262e06c615977f33046c468147aa114%2Fscreenshot-windows-dark.png%3Ffm%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The maintainer of the OpenFreeMap mapping project reports that GitHub Sponsors has failed to pay out one-time financial contributions for over two years. While monthly sponsorships processed correctly, receipts and transaction exports indicate that one-time donations were incorrectly redirected and logged as platform fees instead of reaching the project.</p><p>According to the investigation, organization one-time donations had their amounts and processing fees swapped, while personal one-time donations resulted in zero payouts while full amounts were retained as fees. The maintainer is urging other open-source developers to audit their transaction logs and cautioning donors against using one-time contributions.</p>
+<p>Dec 10 · <a href="https://hyperknot.com/blog/github-sponsors-fee-bug/">hyperknot.com</a> | <a href="https://news.ycombinator.com/item?id=50837118">hacker news</a></p>
+<br clear="all" />
+
 <h2>Boris Cherny Publishes New York Times Essay on AI Coding and Abundant Intelligence</h2>
 <p>Claude Code creator Boris Cherny published an essay in The New York Times exploring the rapid rise of AI-assisted software development. He compares the technological shift to Johannes Gutenberg’s invention of the printing press, arguing that artificial intelligence will fundamentally transform human creativity, productivity, and society.</p><p>Cherny examines the tension between dystopian predictions of technological displacement and the potential for a new cultural and economic renaissance. He outlines a coming era defined by abundant intelligence, where advanced tools lower barriers to creation and reshape how individuals interact with complex computational systems.</p>
 <p>Dec 10 · <a href="https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html?unlocked_article_code=1.W1E.PQtk.0CkaEPBAS0k2&smid=re-share">nytimes.com</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29744"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2F20221218110113%2Fkadane-Algorithm_img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>This blog post presents a mechanical derivation of the maximum subarray sum monoid starting directly from the sequential definition of Kadane's algorithm. By transitioning from scanning numbers to scanning affine functions within the tropical semiring, the author demonstrates how to eliminate intermediate passes and formulate a single data-parallel reduce operation.</p><p>Written with code examples in the functional language Futhark, the approach leverages monoid composition and matrix multiplication properties to prove associativity and distributivity. While the resulting parallel formulation reduces memory overhead, the author notes that such derivations offer less intuitive understanding compared to traditional prefix and suffix sum approaches.</p>
 <p>Dec 9 · <a href="https://liljedue.dk/blog/maximum-subarray-sum/">liljedue.dk</a> | <a href="https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum">lobsters</a></p>
-<br clear="all" />
-
-<h2>Google Releases Anneal Formal Verification Framework for Rust</h2>
-<a name="story-29743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQECS4m4unMdqw%2Ffeedshare-shrink_1280%2FB4EZxK75CYGwAc-%2F0%2F1770783740339%3Fe%3D2147483647%26v%3Dbeta%26t%3DCc0JvJ0-YY0dvNO6k6jUjg5Zz0B94QYs018zebR9f-o&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anneal is a formal verification and optimization framework designed for Rust programs using the Lean 4 proof assistant. It integrates directly with standard compilation pipelines to validate programs against formal specifications, extending correctness guarantees beyond basic memory safety into unsafe Rust codebases through rigorous machine-checked proofs.</p><p>Currently available as alpha-quality software via crates.io and GitHub, the tool requires developers to provide a program, a specification, and a proof. It generates human-readable receipts and audit logs detailing verified components and trusted assumptions, functioning as a diagnostic oracle for identifying bugs during development.</p>
-<p>Dec 8 · <a href="https://anneal.rs/">anneal.rs</a> | <a href="https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50818064">hacker news</a></p>
 <br clear="all" />
 
 ---

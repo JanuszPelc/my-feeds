@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Instinct AI Agent Adds Google Messages and RCS Support</h2>
+<a name="story-29926"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-phone-hand-GettyImages-2260903444.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI startup Instinct has integrated its assistant into Google Messages, adding support for Rich Communication Services on Android devices. This partnership allows users to interact with the personal assistant through the default native messaging app across both major mobile operating systems.</p><p>The feature is rolling out first to users in the United States, where the platform handles billions of daily messages, with global RCS support planned soon. The integration leverages high-resolution photo sharing, typing indicators, and read receipts, maintaining continuity across connected user accounts and tasks.</p>
+<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/">techcrunch.com</a> | <a href="https://x.com/noahrshinn/status/2130797487413998012">x.com</a></p>
+<br clear="all" />
+
 <h2>Meta Adds Adobe, HubSpot, and Other Integrations to Muse AI Agent</h2>
 <a name="story-29925"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2j30k9.img%3Fw%3D2560%26h%3D1707%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has announced new business tool integrations for its Muse AI agent, adding connections for Adobe, HubSpot, Airtable, Gusto, Hootsuite, Xero, and Zendesk. The update enables the agent to pull data across multiple software platforms to coordinate and execute complex, multi-step workflows for small businesses.</p><p>Additionally, Meta is beginning to test Muse within eligible Meta One professional subscription plans, offering higher usage limits and dedicated workspaces at no extra cost. This expansion aims to position Muse as a comprehensive operational assistant competing with other standalone enterprise chatbots.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29768"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MhYb%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F56fa3905-a65f-4c2c-99a3-28264cbcf4e9_1316x764.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Artificial intelligence is rapidly improving across hard-to-verify tasks, challenging the common argument that progress is limited to domains like mathematics and coding where correct answers are easily checked. Data across philosophy, legal reasoning, research taste, and creative writing show steady capability gains closing the gap with humans.</p><p>While some complex domains like research taste show slower advancement, general trends indicate that four more years of progress could produce superhuman performance in numerous subjective areas. These capability jumps challenge assumptions that fuzzy skills like strategic thinking and creativity will remain long-term bottlenecks for real-world deployment and development.</p>
 <p>Dec 9 · <a href="https://benjamintodd.org/p/verifiable-tasks">benjamintodd.org</a> | <a href="https://www.reddit.com/r/singularity/comments/1ygpdfp/ai_isnt_limited_to_verifiable_tasks_like_math_and/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>AgentPhone Raises $4.5M to Provide Phone Numbers for AI Agents</h2>
-<a name="story-29802"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsoftwareontheweb.com%2Fstorage%2Fproduct_media%2Fmedium_agentphone-homepage-screenshot.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Startup AgentPhone has raised $4.5 million in seed funding to provide telecommunications infrastructure designed specifically for autonomous AI agents. Co-founded by brothers Manav and Meet Modi, the Y Combinator-backed company allows developers to provision dedicated phone numbers enabling agents to communicate via voice, SMS, RCS, and WhatsApp without human intervention.</p><p>Traditional telecom providers are built for human users and one-way messaging, creating compliance and API hurdles for conversational AI workflows. AgentPhone handles these regulatory and technical complexities through a unified web API, supporting over a million daily calls and texts for thousands of customers across North America and the UK.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
