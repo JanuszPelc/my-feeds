@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Olo Desktop Beta Released for Fedora</h2>
+<a name="story-29941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F5fkvmcibs2o71.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D7c20e363f299ea0ecaef6062550ea89bc31d4a32&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Olo Desktop is a new beta Wayland window server and environment for Fedora 44 and 45, written entirely in Rust. Inspired by BeOS, it features twenty-four native applications, a unique windowing model with individual window menu bars, and seven tiling layouts designed to run smoothly alongside GNOME.</p><p>The environment includes built-in support for coding agents through Olo Agent Armada, allowing multi-agent fleets to operate via headless agent screens and secure QUIC connections. Furthermore, it prioritizes low resource consumption by eliminating background polling and optimizing idle frame rates to maximize overall modern hardware performance.</p>
+<p>Dec 10 · <a href="https://olo-desktop.com/">olo-desktop.com</a> | <a href="https://news.ycombinator.com/item?id=50829167">hacker news</a></p>
+<br clear="all" />
+
 <h2>Redox OS Details November 2026 Development Updates With Wayland Support and Performance Improvements</h2>
 <a name="story-29911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.redox-os.org%2Fimg%2Fscreenshot%2Forbital-wayland.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The November 2026 development update for Redox OS details significant enhancements across its microkernel operating system, including initial Wayland support in the Orbital display server using Smithay modules and a nineteenfold performance improvement in POSIX poll handling. Additional updates introduce basic kernel-based out-of-memory handling and DNS caching within relibc.</p><p>The release also highlights ports of the Arti Tor daemon and Mednafen multi-system emulator, alongside crash dump support, improved memory allocation analysis tools, and enhanced parallel package decompression. Core system improvements address kernel deadlocks, POSIX compliance, and file system stability during complex package management transactions.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29670"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F5315344.webp%3FimageId%3D5315344%26x%3D0.00%26y%3D0.00%26cropw%3D100.00%26croph%3D100.00%26width%3D960%26height%3D720%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Large language models are lowering the barriers to entry for unconventional computing projects, inspiring a resurgence in Lisp-based operating system experimentation. Developers are increasingly leveraging tools like Anthropic's Claude to build and test bare-metal PC environments and desktop environments written in dialects such as Common Lisp and Scheme.</p><p>While veteran projects like Mezzano and ChrysaLisp established foundational architectures years before the advent of modern generative AI, newer initiatives like Modus-Lisp and Clara OS actively incorporate assistant documentation and automated workflows. This cross-pollination highlights a growing interest in escaping traditional C and Unix compilation paradigms for live, interactive environments.</p>
 <p>Dec 8 · <a href="https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291">theregister.com</a></p>
-<br clear="all" />
-
-<h2>Levent Alpöge Claims Proofs of ABC and Vojta Conjectures Using Claude</h2>
-<a name="story-29604"><img src="https://wsrv.nl/?url=https%3A%2F%2F0.academia-photos.com%2Fattachment_thumbnails%2F117077397%2Fmini_magick20240801-1-j8df85.png%3F1722533165&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Mathematician Levent Alpöge announced that he and an unnamed colleague heavily utilized Anthropic’s Claude to develop purported proofs and frameworks for several major number theory problems, including the abc conjecture, effective Roth, effective Mordell, and Vojta's conjecture. These findings represent a sweeping computational approach to long-standing obstacles in advanced mathematics.</p><p>The claims have generated widespread discussion within the mathematical and artificial intelligence communities. However, initial inspections of the associated Lean formalization repository revealed that the files currently rely on placeholder statements rather than complete formal verifications, meaning the results await rigorous independent scrutiny.</p>
-<p>Dec 8 · <a href="https://x.com/__alpoge__/status/2130080183470411888">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yfi6wr/levent_alp&">r/singularity</a></p>
 <br clear="all" />
 
 ---

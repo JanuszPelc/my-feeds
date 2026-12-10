@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-10T04:20:00+00:00</updated>
+  <updated>2026-12-10T13:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Olo Desktop Beta Released for Fedora</title>
+    <link href="https://olo-desktop.com/" rel="alternate" />
+    <id>https://olo-desktop.com/::v241</id>
+    <published>2026-12-10T13:03:00+00:00</published>
+    <updated>2026-12-10T13:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F5fkvmcibs2o71.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D7c20e363f299ea0ecaef6062550ea89bc31d4a32&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://olo-desktop.com/">olo-desktop.com</a> | <a href="https://news.ycombinator.com/item?id=50829167">hacker news</a></small></p><hr/><p>Olo Desktop is a new beta Wayland window server and environment for Fedora 44 and 45, written entirely in Rust. Inspired by BeOS, it features twenty-four native applications, a unique windowing model with individual window menu bars, and seven tiling layouts designed to run smoothly alongside GNOME.</p><p>The environment includes built-in support for coding agents through Olo Agent Armada, allowing multi-agent fleets to operate via headless agent screens and secure QUIC connections. Furthermore, it prioritizes low resource consumption by eliminating background polling and optimizing idle frame rates to maximize overall modern hardware performance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F5fkvmcibs2o71.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D7c20e363f299ea0ecaef6062550ea89bc31d4a32&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 19:21 UTC | #29941</small>]]></content>
+  </entry>
   <entry>
     <title>Redox OS Details November 2026 Development Updates With Wayland Support and Performance Improvements</title>
     <link href="https://www.redox-os.org/news/this-month-261130/" rel="alternate" />
