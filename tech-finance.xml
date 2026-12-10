@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-10T02:35:00+00:00</updated>
+  <updated>2026-12-10T04:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Xage Security Raises $65 Million in Series C Funding Led by GI Partners</title>
+    <link href="https://www.axios.com/pro/enterprise-software-deals/2026/12/09/xage-security-identity-funding" rel="alternate" />
+    <id>https://www.axios.com/pro/enterprise-software-deals/2026/12/09/xage-security-identity-funding::v241</id>
+    <published>2026-12-10T04:06:00+00:00</published>
+    <updated>2026-12-10T04:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/09/xage-security-identity-funding">axios.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/09/3418245/0/en/xage-security-receives-significant-growth-investment-from-gi-partners-to-lead-identity-security-in-the-ai-era.html">globenewswire.com</a></small></p><hr/><p>Xage Security has secured $65 million in a Series C funding round led by GI Partners, with participation from Piva Capital, SAIC, Aramco Ventures, and Academy Securities. The critical infrastructure identity security provider announced that the capital will support its ongoing growth and market expansion.</p><p>The new financing arrives as organizations increasingly deploy autonomous AI agents and machine-to-machine systems, heightening the demand for robust access controls. Xage reported that its annual recurring revenue more than quadrupled leading up to the investment, reflecting strong enterprise adoption of its decentralized identity and access management platform.</p><hr/><small>10 Dec 2026, 14:13 UTC | #29859</small>]]></content>
+  </entry>
   <entry>
     <title>Adobe Forecasts Fiscal 2027 Revenue Below Wall Street Estimates</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition" rel="alternate" />
