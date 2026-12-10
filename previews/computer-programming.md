@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Redox OS Details November 2026 Development Updates With Wayland Support and Performance Improvements</h2>
+<a name="story-29911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.redox-os.org%2Fimg%2Fscreenshot%2Forbital-wayland.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The November 2026 development update for Redox OS details significant enhancements across its microkernel operating system, including initial Wayland support in the Orbital display server using Smithay modules and a nineteenfold performance improvement in POSIX poll handling. Additional updates introduce basic kernel-based out-of-memory handling and DNS caching within relibc.</p><p>The release also highlights ports of the Arti Tor daemon and Mednafen multi-system emulator, alongside crash dump support, improved memory allocation analysis tools, and enhanced parallel package decompression. Core system improvements address kernel deadlocks, POSIX compliance, and file system stability during complex package management transactions.</p>
+<p>Dec 10 · <a href="https://www.redox-os.org/news/this-month-261130/">redox-os.org</a> | <a href="https://lobste.rs/s/ojdbod/this_month_redox_november_2026">lobsters</a></p>
+<br clear="all" />
+
 <h2>Neovim 0.13 Released with Multicursor, Remote-SSH, and vim.async Support</h2>
 <p>Neovim 0.13 introduces native multicursor support, automatic remote-SSH instance discovery via the new `:connect` command, and `vim.async` for Lua-idiomatic structured concurrency. The release also overhauls the command-line window, replaces the legacy netrw file explorer with a lightweight script named `dir.lua`, and expands direct Lua option assignments.</p><p>Architecture improvements include moving more business logic from C to Lua and adding official WebAssembly (WASM) build artifacts for every commit. Planned features for version 0.14 include a unified event and hooks system, session redesigns, security posture enhancements, and further architectural refactoring to support modern development workflows.</p>
 <p>Dec 10 · <a href="https://neovim.io/news/release-0.13/">neovim.io</a> | <a href="https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50826279">hacker news</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29604"><img src="https://wsrv.nl/?url=https%3A%2F%2F0.academia-photos.com%2Fattachment_thumbnails%2F117077397%2Fmini_magick20240801-1-j8df85.png%3F1722533165&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mathematician Levent Alpöge announced that he and an unnamed colleague heavily utilized Anthropic’s Claude to develop purported proofs and frameworks for several major number theory problems, including the abc conjecture, effective Roth, effective Mordell, and Vojta's conjecture. These findings represent a sweeping computational approach to long-standing obstacles in advanced mathematics.</p><p>The claims have generated widespread discussion within the mathematical and artificial intelligence communities. However, initial inspections of the associated Lean formalization repository revealed that the files currently rely on placeholder statements rather than complete formal verifications, meaning the results await rigorous independent scrutiny.</p>
 <p>Dec 8 · <a href="https://x.com/__alpoge__/status/2130080183470411888">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yfi6wr/levent_alp&">r/singularity</a></p>
-<br clear="all" />
-
-<h2>GitHub Needs Collective Moderation Primitives</h2>
-<a name="story-29621"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.yossarian.net%2Fassets%2Fslop-spammers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>GitHub currently struggles with a significant surge of low-effort, AI-generated spam pull requests that force maintainers into repetitive manual closing and blocking. Because moderation scopes are isolated to individual accounts and organizations, maintainers waste valuable time playing endless whack-a-mole across multiple separate repositories.</p><p>The author argues that GitHub should introduce collective moderation primitives, such as subscribable and shared blocklists managed collaboratively. While blocklists carry inherent risks of excluding newcomers or ossifying communities, implementing federated moderation tools would help protect the broader open-source ecosystem from overwhelming scaling spam.</p>
-<p>Dec 7 · <a href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives">blog.yossarian.net</a> | <a href="https://lobste.rs/s/xjqjem/github_needs_collective_moderation">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50797440">hacker news</a></p>
 <br clear="all" />
 
 ---
