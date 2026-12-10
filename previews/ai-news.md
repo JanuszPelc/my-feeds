@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Perfect Launches Intelligent Media Real-Time Generative Video Platform</h2>
+<a name="story-29935"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fperfect-ai.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Startup Perfect has announced Intelligent Media, a platform combining recommendation algorithms with generative video to produce interactive, real-time content tailored to individual viewers. The system dynamically creates personalized video streams where user inputs instantly alter the actions and dialogue of artificial intelligence characters on screen.</p><p>Founded by Kalshi engineer Ben Rapport, Perfect reportedly raised a $70 million seed round led by Index Ventures. Backed by prominent tech investors and executives, the company is betting that Western audiences will embrace hyper-personalized AI video feeds similar to trends in Chinese livestream commerce and short-drama markets.</p>
+<p>Dec 10 · <a href="https://www.404media.co/perfect-intelligent-media/">404media.co</a> | <a href="https://x.com/Perfect/status/2130377192735711372">x.com</a></p>
+<br clear="all" />
+
 <h2>Instinct AI Agent Adds Google Messages and RCS Support</h2>
 <a name="story-29926"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-phone-hand-GettyImages-2260903444.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI startup Instinct has integrated its assistant into Google Messages, adding support for Rich Communication Services on Android devices. This partnership allows users to interact with the personal assistant through the default native messaging app across both major mobile operating systems.</p><p>The feature is rolling out first to users in the United States, where the platform handles billions of daily messages, with global RCS support planned soon. The integration leverages high-resolution photo sharing, typing indicators, and read receipts, maintaining continuity across connected user accounts and tasks.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29782"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2iHiSH.img%3Fw%3D1620%26h%3D1000%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google Quantum AI has signed its first commercial on-premises quantum computing agreement with the Massachusetts Institute of Technology. Under the multi-year partnership, Google will deploy, operate, and support a state-of-the-art quantum computing system at MIT's new Quantum Systems Laboratory in Cambridge, Massachusetts, with installation beginning next year.</p><p>The dedicated facility aims to bring experimentalists, theorists, and algorithm developers together to accelerate research across quantum physics, error correction, and high-throughput algorithms. MIT researchers will utilize Google's superconducting processor and open-source tools to bridge theoretical simulations with practical executions in fields like life sciences and green energy.</p>
 <p>Dec 9 · <a href="https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/">blog.google</a></p>
-<br clear="all" />
-
-<h2>Benjamin Todd: AI Improving Rapidly on Hard-to-Verify Tasks</h2>
-<a name="story-29768"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MhYb%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F56fa3905-a65f-4c2c-99a3-28264cbcf4e9_1316x764.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Artificial intelligence is rapidly improving across hard-to-verify tasks, challenging the common argument that progress is limited to domains like mathematics and coding where correct answers are easily checked. Data across philosophy, legal reasoning, research taste, and creative writing show steady capability gains closing the gap with humans.</p><p>While some complex domains like research taste show slower advancement, general trends indicate that four more years of progress could produce superhuman performance in numerous subjective areas. These capability jumps challenge assumptions that fuzzy skills like strategic thinking and creativity will remain long-term bottlenecks for real-world deployment and development.</p>
-<p>Dec 9 · <a href="https://benjamintodd.org/p/verifiable-tasks">benjamintodd.org</a> | <a href="https://www.reddit.com/r/singularity/comments/1ygpdfp/ai_isnt_limited_to_verifiable_tasks_like_math_and/">r/singularity</a></p>
 <br clear="all" />
 
 ---
