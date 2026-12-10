@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Tencent Invests €448 Million in Ubisoft Unit for Debt Repayments</h2>
+<p>Chinese gaming giant Tencent Holdings Ltd. is investing €448 million into Ubisoft Entertainment SA to help the French game publisher address looming debt repayment deadlines. The funding agreement targets Vantage Studios, a dedicated Ubisoft unit housing major franchises like Assassin’s Creed and Far Cry.</p><p>This latest transaction builds upon a previous multi-billion-dollar partnership established when Tencent acquired a stake in Vantage Studios. By securing this fresh capital injection, Ubisoft maintains exclusive control over the subsidiary while strengthening its financial position ahead of upcoming debt maturities.</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments">bloomberg.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/09/3418564/0/en/ubisoft-announces-a-c-450-million-investment-from-tencent-supporting-ubisoft-s-strategic-roadmap.html">globenewswire.com</a> | <a href="https://www.reddit.com/r/Games/comments/1yh8xs2/chinas_tencent_to_invest_nearly_500_million_more/">r/Games</a></p>
+<br clear="all" />
+
 <h2>Kodak Revives Microfilm Manufacturing for Records Preservation</h2>
 <a name="story-29809"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6255d0254bc5746759a911d8%2Fcfba0c69-bd2a-4d6a-a653-964486984ccb%2FHPNL_Reel_of_25_mm._Microfilm_%287408006026%29.jpg%3Fformat%3D1000w&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Kodak announced it is restarting its microfilm manufacturing operations to support long-term records preservation. The company cited growing concerns over data loss, ransomware, and cyberattacks as primary motivations for returning to traditional analog document storage solutions to protect critical information indefinitely.</p><p>The renewed production includes eight products across four lines, with Genus designated as the exclusive worldwide distributor starting in 2027. This corporate move highlights a growing industry trend toward hybrid archiving strategies that combine modern digital accessibility with physical security against escalating cyber threats.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29652"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Froblox-build.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Roblox is launching Build, its AI-powered mobile game creation tool, in the United States. The feature enables users to generate basic playable games using simple text prompts without requiring prior programming experience.</p><p>Previously introduced in select international markets, Build has been used by more than 1.3 million players to create over 300,000 games. Roblox plans to expand the tool globally next year while working toward multimodal creation capabilities such as sketching and reference images.</p>
 <p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/">techcrunch.com</a> | <a href="https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond">about.roblox.com</a></p>
-<br clear="all" />
-
-<h2>Liliya Chuzhova Details How Unreal Engine Shaped Her Narrative Design Portfolio Piece</h2>
-<a name="story-29647"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.itch.zone%2FaW1hZ2UvMTM1NzEyOC83OTAwNTI1LnBuZw%3D%3D%2F794x1000%2FP2Tnso.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Narrative designer Liliya Chuzhova details her experience learning Unreal Engine to build a 3D horror prototype as a portfolio piece. Transitioning from traditional text-based tools like Twine, she utilized Unreal's Blueprints system, blockouts, lighting, and environmental storytelling to create a functional vertical slice that expanded her technical and spatial design skills.</p><p>The project highlights how modern narrative designers benefit from game engine familiarity to handle localization, pacing, and player guidance directly. Chuzhova notes that hands-on implementation fundamentally altered how she writes scenes and collaborates with other developers, providing a tangible way to measure professional growth and improve overall game narrative quality.</p>
-<p>Dec 8 · <a href="https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece">gamedeveloper.com</a></p>
 <br clear="all" />
 
 ---

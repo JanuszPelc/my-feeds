@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>UK Competition Watchdog Investigates Meta Over WhatsApp AI Restrictions</h2>
+<a name="story-29829"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.patrika.com%2Fwp-content%2Fuploads%2F2025%2F02%2FMeta-Zuckerberg-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The UK’s Competition and Markets Authority has launched an antitrust investigation into Meta Platforms. Regulators suspect the company is abusing its dominant market position by blocking rival artificial intelligence assistants and agents from operating on the WhatsApp messaging platform, which could limit consumer choice for AI tools.</p><p>The watchdog stated it is minded to impose interim measures to immediately restore third-party access while the formal probe continues. This UK action mirrors similar regulatory scrutiny and ongoing interventions by European authorities addressing Meta's competitive practices regarding rival artificial intelligence software integrations.</p>
+<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access">bloomberg.com</a> | <a href="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp">gov.uk</a></p>
+<br clear="all" />
+
 <h2>Anduril Selected to Build Autonomous Wingman Drones for British Army Apache Helicopters</h2>
 <p>Anduril Industries has reportedly been chosen to develop autonomous loyal wingman drones for the British Army's AH-64E Apache attack helicopters. The US-based defense technology firm successfully outcompeted established European rivals, including BAE Systems, securing a prominent position in the UK's next-generation military aviation program.</p><p>The selection of an American start-up for a sensitive defense project is expected to attract political and industry scrutiny. This decision intersects with recent government commitments to prioritize domestic suppliers for critical military capabilities, raising questions about procurement balance and international competition within the UK defense sector.</p>
 <p>Dec 9 · <a href="https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6">ft.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29749"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.patrick-breyer.de%2Fwp-content%2Fuploads%2F2024%2F07%2FSharepic-EU-MS-ChatControl-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>European Union institutions are advancing negotiations to make the "Chat Control" regulation permanent, moving toward a system that could permit the detection and scanning of private communications. Despite widespread opposition from privacy experts, scientists, and members of the European Parliament, the EU Council and Commission continue pushing the measure.</p><p>Leaked drafts suggest independent authorities could issue detection orders without court warrants, raising significant civil liberties concerns. Critics argue that generalized message scanning creates mass surveillance infrastructure while remaining ineffective against criminals, who bypass algorithms, resulting in excessive false positives that threaten user privacy and security.</p>
 <p>Dec 9 · <a href="https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance">thomasfazi.com</a> | <a href="https://news.ycombinator.com/item?id=50810882">hacker news</a></p>
-<br clear="all" />
-
-<h2>YouTube CEO Neal Mohan Urges Federal Policy Support for Creator Economy</h2>
-<a name="story-29694"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F65d409d73788b97d1740bfa9%2F1782443733591-6BP1QCUMLNAG647IW84E%2Fpost_production_tax_credits_v2.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>YouTube CEO Neal Mohan published an op-ed urging federal and state policymakers to modernize public policy frameworks to support the expanding creator economy. He argues that digital-first creators operate sophisticated small businesses that contribute significantly to the economy but remain largely ineligible for traditional production incentives.</p><p>Mohan outlines three key steps for lawmakers: leveling economic incentives by lowering budget thresholds, codifying "creator" as an official job category to improve financial access, and tailoring business resources for digital entrepreneurs. He highlights recent administrative progress in North Carolina and the United Kingdom as models for reform.</p>
-<p>Dec 9 · <a href="https://variety.com/2026/tv/news/youtube-neal-mohan-creators-incentive-mrbeast-cleo-abram-1236968295/">variety.com</a></p>
 <br clear="all" />
 
 ---
