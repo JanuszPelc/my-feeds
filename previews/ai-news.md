@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Releases Claude Explore Page for Sharing Team Artifacts</h2>
+<a name="story-29826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.claude.com%2F0dd1572dac37f5e1c2fe60460c25532074485c7a.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has released a beta Explore page for Claude on the web and desktop, enabling users to discover and reuse artifacts created by their colleagues. The feature aims to reduce duplicate work by letting team members adapt shared mini-apps and tools to their specific requirements.</p><p>Company administrators can feature popular artifacts, and users choose whether to publish their creations to the organization's page. Alongside the internal team hub, Anthropic introduced a public page showcasing various creations, though the beta is currently unavailable in the EU and the U.K.</p>
+<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/">techcrunch.com</a> | <a href="https://claude.ai/explore">claude.ai</a> | <a href="https://news.ycombinator.com/item?id=50826993">hacker news</a></p>
+<br clear="all" />
+
 <h2>Meta Expands Muse AI Agent to Messenger and Facebook</h2>
 <a name="story-29823"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F02%2FGettyImages-2233007024.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has expanded its Muse personal AI agent to Facebook and Messenger, allowing users to access the assistant directly within their existing chats. Following previous rollouts on WhatsApp and Instagram DMs, the integration makes Muse available across all major Meta messaging platforms without requiring a separate standalone application download.</p><p>Meta reports that Muse has surpassed 10 million users, with shopping emerging as the most popular activity. While the assistant currently demands significant computing resources, the company aims to drastically improve cost efficiency as it scales toward supporting over a billion users in the coming years.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29661"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjf.x.com%2Fimages%2Fmedia-preview%2F2130332900449001661&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta AI has released Muse Ember 1.1, an updated artificial intelligence model designed to deliver higher performance across agent tasks, coding, and multimodal workflows at about half the cost per task of its predecessor. The new model features an optimized architecture that significantly reduces the cost penalty for processing long contexts.</p><p>Available immediately on the Meta Model API and Muse Code, Muse Ember 1.1 is free through December 15 before shifting to reduced standard pricing. Meta evaluated the model under its Superintelligence Scaling Framework, reporting it stayed below high-risk thresholds for chemical, biological, and cybersecurity risks following standard mitigations.</p>
 <p>Dec 8 · <a href="https://research.meta.ai/blog/muse-ember-1-1">research.meta.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yg0x01/muse_ember_11_is_out_free_for_the_next_week_on/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>Unsloth Releases Qwen4 Part 2 Update with Performance and Training Enhancements</h2>
-<a name="story-29736"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-08653fde661c373b77994c8c559714d8_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Unsloth has released the Qwen4 Part 2 update, featuring optimizations for the Qwen4 35B-A3B local model, which includes a 1M-token context window and vision capabilities. The update introduces faster decoding across NVIDIA, AMD, and Mac hardware, alongside new GGUF LoRA and INT8 training options.</p><p>Additional improvements include new inference engines like ExLlamaV3 and Strata, enhanced tool chat prompt caching, and faster image and video processing capabilities. The release also brings desktop integration updates for Windows and macOS, expanding deployment and fine-tuning options for local users.</p>
-<p>Dec 8 · <a href="https://unsloth.ai/docs/new/changelog#qwen4-part-2">unsloth.ai</a></p>
 <br clear="all" />
 
 ---

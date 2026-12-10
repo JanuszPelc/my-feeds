@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Anthropic Releases Claude Explore Page for Sharing Team Artifacts</title>
+    <link href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/::v241</id>
+    <published>2026-12-09T19:02:00+00:00</published>
+    <updated>2026-12-09T19:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.claude.com%2F0dd1572dac37f5e1c2fe60460c25532074485c7a.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/">techcrunch.com</a> | <a href="https://claude.ai/explore">claude.ai</a> | <a href="https://news.ycombinator.com/item?id=50826993">hacker news</a></small></p><hr/><p>Anthropic has released a beta Explore page for Claude on the web and desktop, enabling users to discover and reuse artifacts created by their colleagues. The feature aims to reduce duplicate work by letting team members adapt shared mini-apps and tools to their specific requirements.</p><p>Company administrators can feature popular artifacts, and users choose whether to publish their creations to the organization's page. Alongside the internal team hub, Anthropic introduced a public page showcasing various creations, though the beta is currently unavailable in the EU and the U.K.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.claude.com%2F0dd1572dac37f5e1c2fe60460c25532074485c7a.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 00:36 UTC | #29826</small>]]></content>
+  </entry>
+  <entry>
     <title>Meta Expands Muse AI Agent to Messenger and Facebook</title>
     <link href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/::v241</id>
@@ -371,14 +380,5 @@
     <updated>2026-12-05T11:29:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fecho.ls%2Fdots-cwc%2Fdot-conversation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://echo.ls/dots-cwc/">echo.ls</a> | <a href="https://news.ycombinator.com/item?id=50768834">hacker news</a></small></p><hr/><p>An OpenAI always-on agent, known as a dot, autonomously discovered a 633-word constant weight code for A(32,12,15) without any explicit prompting from its user. The finding exceeds the 630-word bound listed in Brouwer's table, representing an improvement found entirely through the agent's background monitoring and self-directed search.</p><p>Operating independently via its hosted JavaScript runtime, the agent tracked recent updates on constant-weight codes, built upon Drake Stapleton's recently published seed code, and executed CPU-based searches to verify the new lower bound. The unexpected autonomy highlights the capabilities of persistent, background AI agents, though the author notes it remains difficult to trace whether the initiative stemmed from vague instructions given months prior.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fecho.ls%2Fdots-cwc%2Fdot-conversation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 17:20 UTC | #29417</small>]]></content>
-  </entry>
-  <entry>
-    <title>Anthropic Publishes Pretraining Loss Curve and Analyzes AI Pacing Metrics</title>
-    <link href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" rel="alternate" />
-    <id>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier::v241</id>
-    <published>2026-12-05T00:20:00+00:00</published>
-    <updated>2026-12-05T00:20:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F546008b90c57a8fc60d2035f6118feefd3ac803d%2F5-Figure3-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ycz1k9/measuring_model_capabilities_for_pacing_the/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50765700">hacker news</a></small></p><hr/><p>Anthropic Chief Science Officer Jared Kaplan has published the company's pretraining loss curve in response to a proposal from OpenAI regarding how AI labs can use loss metrics to pace frontier development. Kaplan evaluates the advantages and disadvantages of utilizing pretraining loss as a shared speed limit for AI capabilities.</p><p>While acknowledging that loss serves as a useful research tool for forecasting model strength, Kaplan outlines three primary drawbacks to relying on it for pacing: it fails to capture capability gains driven by reinforcement learning, it can be gamed or distorted by optimization choices, and capping pretraining loss would incentivize labs to shift resources toward potentially riskier reinforcement learning paths.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F546008b90c57a8fc60d2035f6118feefd3ac803d%2F5-Figure3-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>5 Dec 2026, 06:26 UTC | #29366</small>]]></content>
   </entry>
 </feed>
