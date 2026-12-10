@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Pew Research Center: Americans&#x27; Views of AI Turned More Negative in 2026</h2>
+<a name="story-29803"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pewresearch.org%2Fwp-content%2Fuploads%2Fsites%2F20%2F2026%2F11%2FPI_26.11.09_AIFUTUREIMPACT-dot-plot.png%3Fw%3D640&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A Pew Research Center survey of U.S. adults conducted in October 2026 reveals that public sentiment toward artificial intelligence has grown significantly more negative. The share of Americans anticipating detrimental effects over the next two decades increased sharply across multiple sectors, particularly regarding environmental impact and K-12 education.</p><p>Young adults under thirty are driving this shift, showing dramatic increases in skepticism since 2024. Furthermore, approximately 72 percent of Americans now believe AI development is advancing too rapidly, while a growing portion expects the technology to pose major existential risks to humanity in the future.</p>
+<p>Dec 9 · <a href="https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/">pewresearch.org</a></p>
+<br clear="all" />
+
 <h2>Citadel Securities and Ramp Data Suggest AI Jevons Paradox Is Fading</h2>
 <a name="story-29831"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FOpenAI-and-Anthropic-diverge-in-latest-month.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent data from Citadel Securities and corporate spending platform Ramp indicates that the Jevons paradox assumption underpinning the artificial intelligence infrastructure boom is losing momentum. Although overall consumption has surged, total token spending has flattened as intense competition drives down average prices.</p><p>Enterprises are also growing more selective as adoption matures, with spending growth slowing significantly after the first year and businesses frequently switching between multiple model providers. These trends complicate efforts by artificial intelligence firms to translate high user demand into durable revenue growth.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29651"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F625%2Fcpsprodpb%2F7445%2Fproduction%2F_91556792_nobel_leading_countries_624.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A data-driven study by mathematician Chad M. Topaz and co-authors reveals that science Nobel Prize nominators have historically chosen candidates working in their own country three to five times more often than expected by chance. This geographic clustering heavily favors researchers in a small handful of Western nations.</p><p>Because Nobel nomination records remain sealed for decades, researchers painstakingly reconstructed historical rosters from government and university archives. The findings suggest that localized nominator networks may systematically disadvantage strong scientific work originating from countries with fewer nominators, reinforcing global disparities in research prestige and institutional rankings.</p>
 <p>Dec 8 · <a href="https://theconversation.com/science-nobel-prize-laureates-tend-to-come-from-a-handful-of-countries-how-the-nomination-process-works-may-be-partly-why-298433">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Sentience Institute Survey: Americans Growing More Negative on Sentient AI</h2>
-<a name="story-29636"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F872733823%2Foriginal%2Fca1eb7f04f%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Sentience Institute's fifth annual AIMS survey of American attitudes toward sentient AI found rising fear, less support for machine rights, and stronger desires for AI to remain subservient. AI-related anxiety rose 15 points since 2021, concern over sentient machine welfare fell 10 points, and 82 percent now expect sentient machines to harm humans, up from 69 percent.</p><p>Only 31 percent backed legal rights for AI, 37 percent included it in humanity's moral circle, and 85 percent wanted it subservient to humans; 68.9 percent supported a global ban on developing AI sentience. Belief that current AIs are sentient stayed flat at 17 to 18 percent. Lead researcher Janet Pauketat and co-author Jacy Reese Anthis said attitudes may shift as people interact with capable AI systems.</p>
-<p>Dec 8 · <a href="https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/">404media.co</a> | <a href="https://www.sentienceinstitute.org/press/aims-2026-press-release">sentienceinstitute.org</a></p>
 <br clear="all" />
 
 ---
