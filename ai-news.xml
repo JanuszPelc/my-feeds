@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T00:43:00+00:00</updated>
+  <updated>2026-12-10T02:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>OpenAI Tests Outbound Calling Feature for Dots AI Agent</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls::v241</id>
+    <published>2026-12-10T02:37:00+00:00</published>
+    <updated>2026-12-10T02:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fopenai-dots-agente-personale-devday-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls">bloomberg.com</a> | <a href="https://x.com/_samirism/status/2130763442319765925">x.com</a></small></p><hr/><p>OpenAI is testing a new feature for its Dots artificial intelligence agent that allows the system to make outbound phone calls on behalf of users. A company staffer leading the project confirmed that a small group is currently evaluating the capability, which is designed to function as an advanced personal assistant.</p><p>During tests, the Dots agent is programmed to explicitly identify itself as an artificial intelligence assistant at the beginning of every call. This development aligns with broader industry efforts across major technology companies to build increasingly autonomous and versatile AI tools capable of handling real-world voice interactions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fopenai-dots-agente-personale-devday-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 09:58 UTC | #29846</small>]]></content>
+  </entry>
   <entry>
     <title>Weight Space Labs Releases Theta Foundation Model for Neural Network Weights</title>
     <link href="https://weightspacelabs.ai/theta/" rel="alternate" />

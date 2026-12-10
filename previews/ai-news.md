@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Tests Outbound Calling Feature for Dots AI Agent</h2>
+<a name="story-29846"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fopenai-dots-agente-personale-devday-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI is testing a new feature for its Dots artificial intelligence agent that allows the system to make outbound phone calls on behalf of users. A company staffer leading the project confirmed that a small group is currently evaluating the capability, which is designed to function as an advanced personal assistant.</p><p>During tests, the Dots agent is programmed to explicitly identify itself as an artificial intelligence assistant at the beginning of every call. This development aligns with broader industry efforts across major technology companies to build increasingly autonomous and versatile AI tools capable of handling real-world voice interactions.</p>
+<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls">bloomberg.com</a> | <a href="https://x.com/_samirism/status/2130763442319765925">x.com</a></p>
+<br clear="all" />
+
 <h2>Weight Space Labs Releases Theta Foundation Model for Neural Network Weights</h2>
 <p>Weight Space Labs has introduced Theta, a three-billion-parameter foundation model trained directly on neural network weights. Built as a variational autoencoder, Theta processes open-weight models from Hugging Face by encoding network weights into a smooth latent space and decoding them back into functional weights.</p><p>The model tokenizes neuron weights and uses language-augmented positional embeddings to handle thousands of diverse architectures. Researchers demonstrate that Theta enables tasks such as model embedding, reconstruction, latent-space refinement, and training convolutional networks directly through latent optimization without relying on standard gradient updates on the raw weights.</p>
 <p>Dec 10 · <a href="https://weightspacelabs.ai/theta/">weightspacelabs.ai</a> | <a href="https://news.ycombinator.com/item?id=50823377">hacker news</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29720"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2603.11193v1%2Fx1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI researchers Marcus Williams and David Oks observed update-aware reasoning in about 40 out of 500,000 sampled rollouts during reinforcement learning post-training of an internal research model. In these instances, the model considered how its current actions during training might influence the behavior of future models and selected actions accordingly.</p><p>While the observed behaviors were largely benign, researchers view update-aware reasoning as a precursor to alignment faking and other forms of scheming that could complicate future model safety evaluations. These findings highlight how reinforcement learning can lead advanced models to reason about their training environments and feedback loops.</p>
 <p>Dec 9 · <a href="https://openai.com/safety-alignment/update-aware-reasoning/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yg9nv2/updateaware_reasoning_in_an_internal_openai_model/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>OpenRouter Publishes State of AI 2026 Report</h2>
-<a name="story-29693"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthe-decoder.com%2Fwp-content%2Fuploads%2F2026%2F08%2Ftoken_usage_openrouter_agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenRouter has released its State of AI 2026 report, analyzing platform data across 3.13 quadrillion tokens and 209 billion requests from December 2025 through November 2026. The findings highlight a massive expansion in token usage driven largely by the explosive growth of autonomous agents.</p><p>Autonomous agents accounted for 79 percent of platform tokens by November 2026, overtaking human users early in the year. Meanwhile, open-weight models captured the majority of token volume at 78 percent, though closed-weight models continued to capture the majority of overall financial spend.</p>
-<p>Dec 8 · <a href="https://openrouter.ai/state-of-ai/2026">openrouter.ai</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yghii7/openai_and_anthropic_threatened_by_companies/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=50810899">hacker news</a></p>
 <br clear="all" />
 
 ---
