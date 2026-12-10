@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-09T22:21:00+00:00</updated>
+  <updated>2026-12-10T00:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Discloses Business Risks and Weaknesses in Quarterly SEC Filing</title>
+    <link href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/::v241</id>
+    <published>2026-12-10T00:39:00+00:00</published>
+    <updated>2026-12-10T00:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fbhanu-flash-finance-images%2Fe11dde9a09f943b1876ce198dfef49c3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/">techcrunch.com</a> | <a href="https://www.sec.gov/ix?doc=/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm#i21abf01582744bba980807a9ae36001b_400">sec.gov</a> | <a href="https://news.ycombinator.com/item?id=50831621">hacker news</a></small></p><hr/><p>Nvidia has officially filed its delayed quarterly 10-Q report with the Securities and Exchange Commission, significantly expanding its risk factor disclosures from three to eleven. The filing acknowledges existing business problems rather than mere potential issues, including unreliable internal financial controls and potential export compliance fines.</p><p>Additional warnings cover potential fallout from executive scandals, challenges in matching manufacturing supply with demand, and heavy financial guarantees tied to neocloud partners. The company also reported financial charges related to restricted China-bound chip sales and outlined regulatory risks concerning its pending acquisition of Hugging Face.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fbhanu-flash-finance-images%2Fe11dde9a09f943b1876ce198dfef49c3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 05:53 UTC | #29849</small>]]></content>
+  </entry>
   <entry>
     <title>Brain Co. Raises $150 Million Series B Amid Discussions on the AI Productivity Paradox</title>
     <link href="https://fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins/" rel="alternate" />
