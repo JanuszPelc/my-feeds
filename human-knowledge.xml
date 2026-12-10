@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-09T20:06:00+00:00</updated>
+  <updated>2026-12-10T02:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Oakland Unified School District Study Links Classroom Air Purifiers to Fewer Absences</title>
+    <link href="https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/" rel="alternate" />
+    <id>https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/::v241</id>
+    <published>2026-12-10T02:44:00+00:00</published>
+    <updated>2026-12-10T02:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Foaklandside.org%2Fwp-content%2Fuploads%2F2026%2F12%2FFirst-Day-of-School-2026-1-780x520.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://oaklandside.org/wp-content/uploads/2026/12/26-2513-Presentation-Indoor-Air-Quality-Study-and-Facilities-Implementation-Update-Facilities-Planning-and-Management-1222026.pdf">oaklandside.org</a> | <a href="https://news.ycombinator.com/item?id=50828982">hacker news</a></small></p><hr/><p>A study presented to the Oakland Unified School District found that installing plug-in air purifiers in classrooms significantly reduced airborne bacteria and prevented illness-related student absences. Conducted across four elementary schools, the research showed schools with the purifiers experienced lower bacteria levels and stable absence rates compared to control schools.</p><p>The evaluation led OUSD to expand air purification to early childhood centers, special education classrooms, and administrative offices. District officials noted that the technology not only protects vulnerable students and improves academic attendance, but also boosts staff morale by reducing respiratory infection risks for teachers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Foaklandside.org%2Fwp-content%2Fuploads%2F2026%2F12%2FFirst-Day-of-School-2026-1-780x520.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 11:01 UTC | #29892</small>]]></content>
+  </entry>
   <entry>
     <title>Pew Research Center: Americans' Views of AI Turned More Negative in 2026</title>
     <link href="https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/" rel="alternate" />
