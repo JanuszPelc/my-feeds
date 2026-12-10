@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-10T00:14:00+00:00</updated>
+  <updated>2026-12-10T04:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>European Union Advances Controversial Chat Control Legislation for Private Messaging</title>
+    <link href="https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance" rel="alternate" />
+    <id>https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance::v241</id>
+    <published>2026-12-10T04:33:00+00:00</published>
+    <updated>2026-12-10T04:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.patrick-breyer.de%2Fwp-content%2Fuploads%2F2024%2F07%2FSharepic-EU-MS-ChatControl-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance">thomasfazi.com</a> | <a href="https://news.ycombinator.com/item?id=50810882">hacker news</a></small></p><hr/><p>European Union institutions are advancing negotiations to make the "Chat Control" regulation permanent, moving toward a system that could permit the detection and scanning of private communications. Despite widespread opposition from privacy experts, scientists, and members of the European Parliament, the EU Council and Commission continue pushing the measure.</p><p>Leaked drafts suggest independent authorities could issue detection orders without court warrants, raising significant civil liberties concerns. Critics argue that generalized message scanning creates mass surveillance infrastructure while remaining ineffective against criminals, who bypass algorithms, resulting in excessive false positives that threaten user privacy and security.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.patrick-breyer.de%2Fwp-content%2Fuploads%2F2024%2F07%2FSharepic-EU-MS-ChatControl-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 06:42 UTC | #29749 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Automakers Brace for Potential Chip Shortage Due to AI Data Center Demand</title>
     <link href="https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?st=FeZtV7&amp;reflink=desktopwebshare_permalink" rel="alternate" />
