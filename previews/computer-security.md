@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Libexpat Maintainer Warns Against Sorona.xyz Bounty Program</h2>
+<a name="story-29965"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIqUyfQXcAABw1Y.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Libexpat maintainer Sebastian Pipping has warned users against submitting project vulnerabilities through Sorona.xyz, a bug bounty platform that lists libexpat. Pipping noted that Sorona's terms allow submissions to be sold or shared with third parties without guarantees that upstream maintainers are informed or that submitters retain any rights.</p><p>Similar warnings regarding Sorona.xyz have been issued by other open-source organizations, including Eclipse, Gitea, and the OpenJS Foundation, which reported that the platform lists hundreds of projects without authorization. Pipping advises security researchers to submit issues directly to the libexpat repository rather than relying on unauthorized third-party channels.</p>
+<p>Dec 10 · <a href="https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/">blog.hartwork.org</a> | <a href="https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team">lobsters</a></p>
+<br clear="all" />
+
 <h2>Representative Jamie Raskin States ShinyHunters FBI Breach Compromised 100,000 Records</h2>
 <a name="story-29902"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2F1024w%2F2026%2F09%2FSHFBIalert.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Representative Jamie Raskin stated that a September data breach of the F.B.I. by the extortion group ShinyHunters compromised the records of more than 100,000 individuals. Raskin, the ranking Democrat on the House Judiciary Committee, criticized the bureau for severe cybersecurity negligence during the incident.</p><p>The compromised information reportedly includes sensitive security clearance details belonging to federal judges. The disclosure follows earlier claims by ShinyHunters regarding the bureau's database, prompting heightened scrutiny from congressional lawmakers regarding federal cybersecurity practices and internal agency transparency under FBI Director Kash Patel.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29728"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.sied.ar%2Fwp-content%2Fuploads%2F2026%2F03%2Fhashicorp-consul-cve-2026-2808-768x384.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>HashiCorp issued a security update regarding an ongoing investigation into unauthorized activity affecting its continuous integration systems, which was first identified on December 5, 2026. Forensic assessments indicate no evidence that published community or enterprise product releases have been compromised or that signing keys were exfiltrated.</p><p>The company continues to evaluate other software components and credentials, prioritizing Terraform providers and Vault credential engines. While validations proceed, users are advised to review activity logs, pin dependencies using lock files, rely on official distribution channels, and temporarily avoid automated software upgrades.</p>
 <p>Dec 8 · <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">discuss.hashicorp.com</a> | <a href="https://news.ycombinator.com/item?id=50807594">hacker news</a></p>
-<br clear="all" />
-
-<h2>Bitcoin Developers Detail Post-Quantum Upgrade Proposal</h2>
-<a name="story-29632"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fapca23dfez1g39clv9kx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bitcoin developers have outlined a new cryptography upgrade design to protect the network against quantum computing and artificial intelligence threats. The proposal introduces a Merkle tree structure utilizing the SHRINCS hash-based signature scheme and the P-521 elliptic curve, while completely omitting the vulnerable secp256k1 curve.</p><p>Major institutional financial entities, including BlackRock, Coinbase, and Fidelity Digital Assets via the Bitcoin Security Consortium, have pledged support for these security efforts. The initiative follows recent cryptanalysis breakthroughs and government urgings to accelerate post-quantum security adoption across critical digital systems.</p>
-<p>Dec 8 · <a href="https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186">theblock.co</a> | <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338">delvingbitcoin.org</a></p>
 <br clear="all" />
 
 ---

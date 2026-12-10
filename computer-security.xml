@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-10T16:54:00+00:00</updated>
+  <updated>2026-12-10T16:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Libexpat Maintainer Warns Against Sorona.xyz Bounty Program</title>
+    <link href="https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/" rel="alternate" />
+    <id>https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/::v241</id>
+    <published>2026-12-10T16:58:00+00:00</published>
+    <updated>2026-12-10T16:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIqUyfQXcAABw1Y.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/">blog.hartwork.org</a> | <a href="https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team">lobsters</a></small></p><hr/><p>Libexpat maintainer Sebastian Pipping has warned users against submitting project vulnerabilities through Sorona.xyz, a bug bounty platform that lists libexpat. Pipping noted that Sorona's terms allow submissions to be sold or shared with third parties without guarantees that upstream maintainers are informed or that submitters retain any rights.</p><p>Similar warnings regarding Sorona.xyz have been issued by other open-source organizations, including Eclipse, Gitea, and the OpenJS Foundation, which reported that the platform lists hundreds of projects without authorization. Pipping advises security researchers to submit issues directly to the libexpat repository rather than relying on unauthorized third-party channels.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIqUyfQXcAABw1Y.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 22:43 UTC | #29965</small>]]></content>
+  </entry>
   <entry>
     <title>Representative Jamie Raskin States ShinyHunters FBI Breach Compromised 100,000 Records</title>
     <link href="https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html?unlocked_article_code=1.W1E.iEkX.7wymly9v7jbn&amp;smid=nytcore-ios-share" rel="alternate" />
