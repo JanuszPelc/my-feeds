@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-09T17:54:00+00:00</updated>
+  <updated>2026-12-09T17:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Searchlight Research Details NemesIIS Remote Code Execution Vulnerability in Microsoft IIS</title>
+    <link href="https://www.slcyber.io/research/nemesiis-writeup" rel="alternate" />
+    <id>https://www.slcyber.io/research/nemesiis-writeup::v241</id>
+    <published>2026-12-09T17:57:00+00:00</published>
+    <updated>2026-12-09T17:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Funderdefense.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fnemesiis-attack-path-one-crafted-request-asp-net-compiles-in-8d517e0f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.slcyber.io/research/nemesiis-writeup">slcyber.io</a> | <a href="https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis">lobsters</a></small></p><hr/><p>Searchlight Research published a technical write-up detailing a pre-authentication remote code execution chain affecting Microsoft IIS and the ASP.NET Framework. The vulnerability combines a legacy path traversal flaw, a stale-pointer bug in cookieless path rewriting, and ASP.NET code injection.</p><p>VulnCheck previously released a proof-of-concept after technical specifics were initially withheld to allow defenders time to implement mitigations. Following reports of active in-the-wild exploitation by GreyNoise, the research team released the complete documentation to assist defenders.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Funderdefense.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fnemesiis-attack-path-one-crafted-request-asp-net-compiles-in-8d517e0f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 00:01 UTC | #29844</small>]]></content>
+  </entry>
   <entry>
     <title>Cloudflare Operating Normally Amid Unfounded Crypto Social Media Rumors of a Hack</title>
     <link href="https://www.404media.co/cloudflare-hacked-crypto-bitcoin/" rel="alternate" />

@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-09T17:51:00+00:00</updated>
+  <updated>2026-12-09T17:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Megaspeed Denies Employment of Indicted Chinese Businessman Shuwei Shao</title>
+    <link href="https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09/" rel="alternate" />
+    <id>https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09/::v241</id>
+    <published>2026-12-09T17:56:00+00:00</published>
+    <updated>2026-12-09T17:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpostcutoff.com%2Fe%2F2026-12-08-doj-superseding-indictment-megaspeed-shao-nvidia-servers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ygqr0u/us_charges_3_men_with_diverting_nvidia_gpus_to/">r/technology</a></small></p><hr/><p>Megaspeed stated that Chinese businessman Shuwei Shao, whom the United States Department of Justice recently accused of conspiring to divert restricted Nvidia-equipped servers to China, has never been employed by the firm. The company forcefully distanced itself from Shao following the unsealing of federal charges.</p><p>The Justice Department's superseding indictment alleges that defendants worked to route critical American artificial intelligence technology overseas. This enforcement action highlights aggressive ongoing efforts by federal regulators to crack down on illicit technology transfers and protect vulnerable semiconductor supply chains from foreign diversion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpostcutoff.com%2Fe%2F2026-12-08-doj-superseding-indictment-megaspeed-shao-nvidia-servers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 23:56 UTC | #29794</small>]]></content>
+  </entry>
   <entry>
     <title>US Examines AWS and Microsoft Role in Chinese Access to AI Chips and Models</title>
     <link href="https://www.culpium.com/p/us-examining-aws-microsoft-role-in" rel="alternate" />

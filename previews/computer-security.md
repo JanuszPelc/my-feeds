@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Searchlight Research Details NemesIIS Remote Code Execution Vulnerability in Microsoft IIS</h2>
+<a name="story-29844"><img src="https://wsrv.nl/?url=https%3A%2F%2Funderdefense.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fnemesiis-attack-path-one-crafted-request-asp-net-compiles-in-8d517e0f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Searchlight Research published a technical write-up detailing a pre-authentication remote code execution chain affecting Microsoft IIS and the ASP.NET Framework. The vulnerability combines a legacy path traversal flaw, a stale-pointer bug in cookieless path rewriting, and ASP.NET code injection.</p><p>VulnCheck previously released a proof-of-concept after technical specifics were initially withheld to allow defenders time to implement mitigations. Following reports of active in-the-wild exploitation by GreyNoise, the research team released the complete documentation to assist defenders.</p>
+<p>Dec 9 · <a href="https://www.slcyber.io/research/nemesiis-writeup">slcyber.io</a> | <a href="https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis">lobsters</a></p>
+<br clear="all" />
+
 <h2>Cloudflare Operating Normally Amid Unfounded Crypto Social Media Rumors of a Hack</h2>
 <a name="story-29825"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2018%2F04%2F12%2Ffe102ec7-ef1e-45d0-8c69-7dda45f33900%2Fthumbnail%2F1200x630%2F4295444830f2f054f72581823b1089b6%2F0412-ctm-cloudflareqa-prince-1544313-640x360.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cloudflare maintains it is operating normally despite a coordinated wave of social media posts from cryptocurrency enthusiasts claiming the internet security firm has suffered a major breach. Researchers suggest the online panic is a deliberate disinformation campaign orchestrated in response to recent cryptic statements from Cloudflare's chief executive.</p><p>The rumors escalated following vague social media posts by Cloudflare CEO Matthew Prince regarding potential artificial intelligence risks to encryption and post-quantum security standards. Although the warnings coincided with a cryptocurrency market dip and routine token transfers, commentators noted that disgruntled crypto figures weaponized the ambiguity to fabricate collapse narratives.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29598"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jakobmaier.at%2Fblob%2Fmedia%2Fesp32-lora%2Fpath_profile_868MHz.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Engineer Jakob Maier established a long-range LoRa wireless communication link connecting an off-grid, solar-powered Alpine hut in Austria to his parents' house located approximately three kilometers away. After verifying a direct line of sight using a digital elevation model, he deployed nodes to transmit data without standard internet access.</p><p>The hardware setup utilizes ESP32-C3 Super Mini microcontrollers paired with EBYTE E32 868 MHz modules. Initial ping tests performed inside near windows confirmed a reliable connection despite adverse weather conditions, laying the groundwork for integrating environmental sensors and forwarding telemetry to an MQTT dashboard.</p>
 <p>Dec 7 · <a href="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/">jakobmaier.at</a> | <a href="https://news.ycombinator.com/item?id=50793627">hacker news</a></p>
-<br clear="all" />
-
-<h2>TeamViewer Issues Security Advisory for Critical Vulnerability Chain</h2>
-<a name="story-29588"><img src="https://wsrv.nl/?url=https%3A%2F%2Fapplescoop.org%2Fimage%2Fstory%2Fteamviewer-security-bulletin-tv-2026-1017-inline-2026-12-08.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TeamViewer has released security updates to address a critical vulnerability chain in its client software that could allow an attacker to execute code over a network. The flaw, assigned a base CVSS score of 10.0, was discovered through the company's bug bounty program, and fixed versions are now available across desktop, mobile, and legacy platforms.</p><p>To mitigate risks before users can apply the updates, TeamViewer implemented a temporary server-side protection measure restricting affected devices to accept connections only from previously connected partners. Technical details are currently being withheld to prevent exploitation, and the company reports no indication that the vulnerability has been actively exploited.</p>
-<p>Dec 7 · <a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">teamviewer.com</a> | <a href="https://news.ycombinator.com/item?id=50793983">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Australia Social Media Restrictions Shift Parental Norms Around Children Tech Use</h2>
+<a name="story-29827"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolitco.com%2Fwp-content%2Fuploads%2F2025%2F09%2FScreenshot-2025-09-11-224305.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>One year after Australia introduced social media age restrictions for children under 16, research indicates the policy is influencing parental norms and behaviors. While tech platform compliance remains contested with many teens still maintaining accounts, parents increasingly view age restrictions and delayed access as standard practice.</p><p>A survey of Australian parents reveals that about seven in ten consider age 16 appropriate for a first social media account. Many parents report feeling more comfortable setting rules and delaying smartphone access for younger children, highlighting how legislative frameworks can reshape broader societal expectations regarding technology use.</p>
+<p>Dec 9 · <a href="https://theconversation.com/australias-social-media-restrictions-are-changing-social-norms-around-kids-tech-use-297981">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Andrew Heffernan: Online Algorithms Stalling Progress Against Gender-Based Violence</h2>
 <a name="story-29817"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFb1bACjQl9FQ%2Ffeedshare-shrink_1280%2FB56ZoA8ihuJkAw-%2F0%2F1760952462892%3Fe%3D2147483647%26v%3Dbeta%26t%3DTVJWAokHtFvROfXnbQgYS7wLPdautt-S95RWWJQfxkY&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An opinion piece argues that recommendation algorithms and digital disinformation are undermining global efforts to reduce gender-based violence. The author points out that statistical measures of abuse and femicide have stagnated over decades while online platforms actively propagate misogynistic content to young users.</p><p>The article highlights research showing how social media rapidly introduces teenage boys to toxic content, alongside shifting generational attitudes regarding gender roles. To counter this trend, the author calls for policy measures such as holding digital platforms accountable for recommender systems and improving educational curricula.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29713"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdxpo2rnhh%2Fimage%2Fupload%2Fv1758038705%2Fblog-images%2Fj95mj2aalexdwwinfyo1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic CEO Dario Amodei expressed strong support for newly introduced state-level artificial intelligence safety legislation, specifically highlighting recent proposals in California. He noted that the state's legislative package includes measures such as the ASSURE Act and anticipates significant movement on federal oversight in Congress early next month.</p><p>The proposed California framework lowers regulatory compute thresholds to capture advanced models like Claude Opus 5.5. These bills introduce mandatory safety evaluations, whistleblower protections, and deployment waiting periods. Amodei’s public endorsement signals alignment between major artificial intelligence developers and stricter statutory standards for emerging frontier models.</p>
 <p>Dec 9 · <a href="https://x.com/darioamodei/status/2130409054237298715">x.com</a></p>
-<br clear="all" />
-
-<h2>ByteDance CEO Rubo Liang Takes Direct Control of AI Unit Seed</h2>
-<a name="story-29699"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-odg%21%2Cw_2400%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1fd93e01-5fd0-4f23-900e-8272f5c79194_1456x1092.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>ByteDance CEO Rubo Liang is taking direct control of the company's Seed AI division as it attempts to keep pace with industry competitors like DeepSeek and Moonshot AI. The structural shift follows directives from ByteDance founder Zhang Yiming prohibiting the use of model distillation.</p><p>The restriction on distillation requires the team to develop models through original training rather than leveraging existing models from rivals. This policy risks temporarily slowing progress as the company pursues competitive parity in artificial intelligence development.</p>
-<p>Dec 9 · <a href="https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals">theinformation.com</a></p>
 <br clear="all" />
 
 ---
