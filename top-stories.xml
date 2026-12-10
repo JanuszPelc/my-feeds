@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-10T09:41:00+00:00</updated>
+  <updated>2026-12-10T10:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>AI Tools Are Helping Track Russia's Shadow Fleet of Sanctions-Busting Tankers</title>
+    <link href="https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet" rel="alternate" />
+    <id>https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet::v241</id>
+    <published>2026-12-10T10:16:00+00:00</published>
+    <updated>2026-12-10T10:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.united24media.com%2Fthumbs%2Fx%2Fb%2F95%2Fffe582c13d4516826fb07abcaddf995b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet">bbc.com</a></small></p><hr/><p>Russia's shadow fleet of more than 700 ageing tankers carries roughly 75% of its sanctioned oil, circumventing the G7 price cap. Maritime security firms and the UK-led Nordic Warden project are increasingly using AI to analyse AIS data, satellite imagery, radar and radio signals to identify dark or spoofing vessels, with the UK's June 2026 seizure of the tanker Smyrtos marking the first such boarding by British forces.</p><p>Practitioners are divided on generative AI: Windward's Ami Daniel says it collapses expertise barriers, while Ambrey's Robert Peters warns of hallucinations and inconsistent answers about ship ownership. Obstacles include cloud cover obscuring about one in 10 loading events, data latency, crews repainting decks mid-voyage, and the deeper legal limits on intercepting spotted tankers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.united24media.com%2Fthumbs%2Fx%2Fb%2F95%2Fffe582c13d4516826fb07abcaddf995b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 13:16 UTC | #29738 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Donald Knuth Discusses Artificial Intelligence in Annual Christmas Lecture</title>
     <link href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" rel="alternate" />

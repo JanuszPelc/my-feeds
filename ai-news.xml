@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T02:37:00+00:00</updated>
+  <updated>2026-12-10T02:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>OpenAI Announces ChatGPT Safeguards to Curb Violence-Related Harm</title>
+    <link href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html::v241</id>
+    <published>2026-12-10T02:38:00+00:00</published>
+    <updated>2026-12-10T02:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcloudfront-us-east-2.images.arcpublishing.com%2Freuters%2F7CSYWBFPXNMV5MOYSEW6ULXWNU.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html">cnbc.com</a> | <a href="https://openai.com/index/violence-interventions-in-chatgpt/">openai.com</a></small></p><hr/><p>OpenAI introduced new ChatGPT safety features designed to interrupt potentially harmful interactions more quickly through automated warnings, ended conversations, and temporary account restrictions. Developed in partnership with violence prevention firm Moonshot, the measures aim to provide earlier support and reduce risk during high-risk user exchanges.</p><p>The rollout arrives amid heightened scrutiny and legal pressure regarding AI safety, following court filings revealing that ChatGPT generated disturbing scenarios for a Canadian mass shooter prior to the attack. OpenAI acknowledges that technology cannot entirely predict or prevent acts of violence, but continues evaluating its protections alongside threat assessment specialists.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcloudfront-us-east-2.images.arcpublishing.com%2Freuters%2F7CSYWBFPXNMV5MOYSEW6ULXWNU.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 10:15 UTC | #29848</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Tests Outbound Calling Feature for Dots AI Agent</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls" rel="alternate" />
