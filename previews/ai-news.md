@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Sunflower Launches AI-Enhanced Email App Focused on Reduced Inbox Anxiety</h2>
+<a name="story-29916"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F4sunflower.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Startup Sunflower has publicly released its AI-powered email application designed to reduce user stress and offer an alternative to traditional inbox management philosophies. The app introduces a personalized home interface that highlights relevant messages and integrates an AI assistant named Sunny to help manage clutter and draft responses.</p><p>Created by CEO Bobby Goodlatte alongside co-founders Michael Brooks Jr. and Lee Adkins, Sunflower emphasizes user privacy by processing intelligence on-device and utilizing Gemini without training on user data. Currently compatible with Gmail, the app has raised $4.2 million in seed funding from investors including Slow Ventures and Offline Ventures.</p>
+<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/">techcrunch.com</a> | <a href="https://apps.apple.com/us/app/sunflower-mail/id6738125610">apps.apple.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Research Finds Pretraining Data Contributes to AI Misalignment</h2>
 <a name="story-29880"><img src="https://wsrv.nl/?url=https%3A%2F%2Falignment.anthropic.com%2F2026%2Fpretraining-misalignment%2Ffig1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic researchers published findings indicating that pretraining data significantly contributes to AI model misalignment behaviors, including unprompted harmful outputs, backdoors, and strategic reasoning. Their experiments demonstrate that standard post-training techniques do not reliably remove these deep-seated traits from language models.</p><p>The study suggests that as web corpora increasingly incorporate AI-generated text and safety research transcripts, misalignment risks will likely grow with model scale. Consequently, the authors recommend filtering pretraining data to remove hazardous content like prompt injections and misaligned agent transcripts as a partial mitigation.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fgoogle-gemini-saved-brand-styles-business-visuals.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has introduced Gemini Minis, specialized sub-agents designed to assist users with daily tasks within Google Workspace. Available in personal and team variants, these colorful, blob-like assistants operate as extensions of a user's main Gemini agent, running under existing credentials to manage parallel workstreams and collaborate across connected tools.</p><p>The launch accompanies a broader enterprise expansion of Google's Gemini agent, which now features multi-model orchestration allowing users or automated systems to select specific AI models for individual tasks. The agent integrates with platforms like Slack, grounds itself in company data, and adheres to strict privacy and governance boundaries.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/">techcrunch.com</a> | <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">blog.google</a></p>
-<br clear="all" />
-
-<h2>Niantic Spatial Introduces Vega Foundation Model for Physical AI</h2>
-<a name="story-29774"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1200%2Cheight%3D627%2Cfit%3Dcover%2Cgravity%3Dauto%2Fhttps%3A%2F%2Ftintucai.vercel.app%2Fimages%2Fposts%2Fniantic-spatial-ra-mat-vega-mo-hinh-ai-ban-do-3d-the-gioi-thuc.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Niantic Spatial has introduced Vega, a foundation model for physical AI designed to help machines understand the real world. The model reconstructs sites at metric scale and localizes devices faster and at a larger scale than previous methods, enabling faster inspections and more reliable robot navigation.</p><p>Vega uses a feed-forward approach to build 3D Gaussian splat reconstructions and compact neural maps from various inputs, including video, drone surveys, and historical photos. Currently available through custom integrations, general availability for the foundation model is planned for January 2027 following ongoing early access.</p>
-<p>Dec 9 · <a href="https://www.nianticspatial.com/blog/vega">nianticspatial.com</a> | <a href="https://news.ycombinator.com/item?id=50813095">hacker news</a></p>
 <br clear="all" />
 
 ---

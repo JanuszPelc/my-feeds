@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T12:22:00+00:00</updated>
+  <updated>2026-12-10T15:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Sunflower Launches AI-Enhanced Email App Focused on Reduced Inbox Anxiety</title>
+    <link href="https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/::v241</id>
+    <published>2026-12-10T15:21:00+00:00</published>
+    <updated>2026-12-10T15:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F4sunflower.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/">techcrunch.com</a> | <a href="https://apps.apple.com/us/app/sunflower-mail/id6738125610">apps.apple.com</a></small></p><hr/><p>Startup Sunflower has publicly released its AI-powered email application designed to reduce user stress and offer an alternative to traditional inbox management philosophies. The app introduces a personalized home interface that highlights relevant messages and integrates an AI assistant named Sunny to help manage clutter and draft responses.</p><p>Created by CEO Bobby Goodlatte alongside co-founders Michael Brooks Jr. and Lee Adkins, Sunflower emphasizes user privacy by processing intelligence on-device and utilizing Gemini without training on user data. Currently compatible with Gmail, the app has raised $4.2 million in seed funding from investors including Slow Ventures and Offline Ventures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F4sunflower.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 20:23 UTC | #29916</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Research Finds Pretraining Data Contributes to AI Misalignment</title>
     <link href="https://alignment.anthropic.com/2026/pretraining-misalignment/" rel="alternate" />
