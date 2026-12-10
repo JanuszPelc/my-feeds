@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T02:38:00+00:00</updated>
+  <updated>2026-12-10T09:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>OpenAI Report Details Water and Energy Use Across Query Types</title>
+    <link href="https://www.wired.com/story/openai-power-users-water-and-energy-use/" rel="alternate" />
+    <id>https://www.wired.com/story/openai-power-users-water-and-energy-use/::v241</id>
+    <published>2026-12-10T09:37:00+00:00</published>
+    <updated>2026-12-10T09:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcms.thesun.my%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-afp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wired.com/story/openai-power-users-water-and-energy-use/">wired.com</a> | <a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">cdn.openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yh121j/how_much_water_and_electricity_does_ai_use/">r/singularity</a></small></p><hr/><p>OpenAI released a detailed report outlining energy, water consumption, and carbon emissions figures for various ChatGPT query types. The analysis reveals a significant disparity between typical light usage and resource-intensive queries run by power users, whose complex prompts drive up overall averages.</p><p>The findings show that while a median query uses minimal water and electricity, queries in the 90th percentile consume substantially more resources. Experts note that as technology companies push users toward more complex AI tasks, the growing environmental footprint remains a concern despite improvements in query-level efficiency.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.thesun.my%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-afp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 15:01 UTC | #29863</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Announces ChatGPT Safeguards to Curb Violence-Related Harm</title>
     <link href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html" rel="alternate" />

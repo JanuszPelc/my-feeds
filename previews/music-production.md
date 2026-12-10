@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>FeelYourSound Releases SongEngine 1.10.0 MIDI Generator Update</h2>
+<a name="story-29890"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsongengine_boxshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>FeelYourSound has updated SongEngine, its free MIDI generator plug-in that converts chord progressions into arpeggios, basslines and piano phrases, to version 1.10.0. The release adds chord flow optimization and pedal note detection via right-click options on the chords timeline, plus a plug-in-wide mute button.</p><p>Other additions include drag-and-drop import of MIDI chords onto the timeline, clipboard paste and file loading for chord progressions, an option to append expansion names when exporting MIDI files in bulk, and folder content info in the Chord Pad Source Selector. A linked video walkthrough demonstrates the workflow.</p>
+<p>Dec 10 · <a href="https://www.kvraudio.com/news/feelyoursound-updates-free-songengine-to-v1-10-0---adds-new-chord-optimization-features-70481?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70481">kvraudio.com</a> | <a href="https://feelyoursound.com/songengine/">feelyoursound.com</a></p>
+<br clear="all" />
+
+<h2>Fangtooth Instruments Releases D&#x27;Orchestra, a Free Sampled Crumar Performer String Machine Plugin</h2>
+<a name="story-29887"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.soundshockaudio.com%2Fproducts%2Fmonster-strings%2Fthumb.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>D'Orchestra, a free virtual instrument from Fangtooth Instruments, reproduces the sound of a vintage Crumar Performer, the late-1970s Italian analog string and brass machine. The library is sampled from the hardware and ships as a 64-bit VST3 for Windows 10+ and macOS 11+, plus Audio Units on Mac, with no Kontakt player required.</p><p>Coverage notes three channels and three round robins per key across the 49-key instrument's range, aiming at the warm, slightly unstable string-pad character associated with 1970s string machines — the same instrument Duran Duran's Nick Rhodes favored. Free downloads of this kind typically carry an activation/registration step on the developer's site.</p>
+<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/">bedroomproducersblog.com</a> | <a href="https://www.fangtoothinstruments.com/dorchestra">fangtoothinstruments.com</a></p>
+<br clear="all" />
+
 <h2>tonfall Releases Hiekka Free Plate Reverb for Ableton Live</h2>
 <a name="story-29888"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.rekkerd.org%2Fwp-content%2Fuploads%2F2026%2F12%2Ftonefall-HIEKKA-700x394.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer tonfall has released Hiekka, a free Max for Live plate reverb effect designed for Ableton Live. The unusual audio processor simulates a virtual steel plate covered in sand, where incoming audio signals excite virtual grains to produce distinctive ringing tones and resonant spatial textures.</p><p>The plugin follows the root notes and scales selected within Ableton Live, allowing users to adjust decay lengths from a bright 1.5 seconds to a dark 16-second tail. Available for macOS and Windows, the device requires Live Suite or Standard with Max for Live and is distributed via Gumroad.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29716"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Foutland4_productshot_kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Very Loud Indeed Co. has released Outland IV: Dark Scoring Drones, a sound library designed for the full version of Native Instruments Kontakt 6.8 and later. The collection comprises one hundred cinematic drones tailored primarily for dark drama, thrillers, tension scoring, and action projects.</p><p>The sounds respond dynamically to MIDI velocity and modulation, allowing users to reshape the audio into percussive pulses, pads, or leads using integrated envelope, filter, and effects controls. The library includes 24-bit WAV files for use in external samplers and features an introductory price of twenty-nine dollars.</p>
 <p>Dec 8 · <a href="https://www.kvraudio.com/news/the-very-loud-indeed-co-releases-outland-iv-dark-scoring-drones-for-kontakt-70444?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70444">kvraudio.com</a> | <a href="https://www.veryloudindeed.com/products/outland-iv-dark-scoring-drones">veryloudindeed.com</a></p>
-<br clear="all" />
-
-<h2>Goodhertz Launches Mega Pre Beta Lofi Preamp</h2>
-<a name="story-29706"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fgoodhertz-mega-pre-3-15-full-en-dark_shadow.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Goodhertz has released the first beta for Mega Pre, a lofi preamp plugin derived from the front end of its Megaverb plugin. Developed following a suggestion by producer Ariel Rechtshaid, the plugin utilizes Megaverb's transistors, emphasis filtering, and 1980s digital converters while omitting the reverb effect.</p><p>Available through a $29 presale, the beta grants customers immediate access to current and upcoming test builds alongside the final release. The plugin supports VST, VST3, and AAX formats on macOS and Windows, as well as AU on macOS, with user feedback intended to shape the final version.</p>
-<p>Dec 8 · <a href="https://www.kvraudio.com/news/goodhertz-launches-mega-pre-beta---lofi-preamp-based-on-megaverbs-front-end-70178?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70178">kvraudio.com</a> | <a href="https://goodhertz.com/mega-pre/">goodhertz.com</a></p>
-<br clear="all" />
-
-<h2>DyVision Works Releases Video Tape Emulator 2 VHS Audio Plugin</h2>
-<a name="story-29707"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fvte2-news-1000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>DyVision Works has released Video Tape Emulator 2, a 64-bit VST3 audio plugin for Windows designed to emulate the sound of VHS video tapes. Rebuilt from the original 2013 version, the plugin provides independent controls for tape hiss, mechanical wobble, and analog saturation across mono and stereo tracks.</p><p>Priced at $29, the software supports sample rates from 44.1 to 96 kHz with fully automatable parameters and a resizable interface. A free trial demo is available that temporarily mutes audio for one second every thirty seconds, and registered owners of the original version are eligible for an upgrade discount.</p>
-<p>Dec 8 · <a href="https://www.kvraudio.com/news/dyvision-works-releases-video-tape-emulator-2---vhs-audio-plugin-for-windows-vst3-70438?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70438">kvraudio.com</a> | <a href="https://dyvision.co.uk/video-tape-emulator-2">dyvision.co.uk</a></p>
 <br clear="all" />
 
 ---

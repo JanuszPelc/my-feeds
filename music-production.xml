@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-10T09:35:00+00:00</updated>
+  <updated>2026-12-10T09:45:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>FeelYourSound Releases SongEngine 1.10.0 MIDI Generator Update</title>
+    <link href="https://www.kvraudio.com/news/feelyoursound-updates-free-songengine-to-v1-10-0---adds-new-chord-optimization-features-70481?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70481" rel="alternate" />
+    <id>https://www.kvraudio.com/news/feelyoursound-updates-free-songengine-to-v1-10-0---adds-new-chord-optimization-features-70481?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70481::v241</id>
+    <published>2026-12-10T09:45:00+00:00</published>
+    <updated>2026-12-10T09:45:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsongengine_boxshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/feelyoursound-updates-free-songengine-to-v1-10-0---adds-new-chord-optimization-features-70481?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70481">kvraudio.com</a> | <a href="https://feelyoursound.com/songengine/">feelyoursound.com</a></small></p><hr/><p>FeelYourSound has updated SongEngine, its free MIDI generator plug-in that converts chord progressions into arpeggios, basslines and piano phrases, to version 1.10.0. The release adds chord flow optimization and pedal note detection via right-click options on the chords timeline, plus a plug-in-wide mute button.</p><p>Other additions include drag-and-drop import of MIDI chords onto the timeline, clipboard paste and file loading for chord progressions, an option to append expansion names when exporting MIDI files in bulk, and folder content info in the Chord Pad Source Selector. A linked video walkthrough demonstrates the workflow.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsongengine_boxshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 15:09 UTC | #29890</small>]]></content>
+  </entry>
+  <entry>
+    <title>Fangtooth Instruments Releases D'Orchestra, a Free Sampled Crumar Performer String Machine Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/::v241</id>
+    <published>2026-12-10T09:44:00+00:00</published>
+    <updated>2026-12-10T09:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.soundshockaudio.com%2Fproducts%2Fmonster-strings%2Fthumb.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/">bedroomproducersblog.com</a> | <a href="https://www.fangtoothinstruments.com/dorchestra">fangtoothinstruments.com</a></small></p><hr/><p>D'Orchestra, a free virtual instrument from Fangtooth Instruments, reproduces the sound of a vintage Crumar Performer, the late-1970s Italian analog string and brass machine. The library is sampled from the hardware and ships as a 64-bit VST3 for Windows 10+ and macOS 11+, plus Audio Units on Mac, with no Kontakt player required.</p><p>Coverage notes three channels and three round robins per key across the 49-key instrument's range, aiming at the warm, slightly unstable string-pad character associated with 1970s string machines — the same instrument Duran Duran's Nick Rhodes favored. Free downloads of this kind typically carry an activation/registration step on the developer's site.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.soundshockaudio.com%2Fproducts%2Fmonster-strings%2Fthumb.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 15:06 UTC | #29887</small>]]></content>
+  </entry>
   <entry>
     <title>tonfall Releases Hiekka Free Plate Reverb for Ableton Live</title>
     <link href="https://bedroomproducersblog.com/2026/12/10/hiekka-ableton-reverb/" rel="alternate" />
