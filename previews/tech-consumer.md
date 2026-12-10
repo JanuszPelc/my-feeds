@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>404 Media Restocks DOOM Code Shirts and Heavy Hoodies</h2>
+<a name="story-29927"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fmerch.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>404 Media has restocked several of its popular merchandise items, including its DOOM Code t-shirts in both short- and long-sleeved variants, alongside its heavyweight black fleece hoodies. The garments are manufactured and printed in the United States using heavy-duty Los Angeles Apparel blanks.</p><p>The publication stated that new designs, cuts, and sizes are planned for release early next year in response to reader feedback. While the store is processing holiday orders as quickly as possible, Christmas delivery cannot be guaranteed, particularly for international shipments.</p>
+<p>Dec 10 · <a href="https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/">404media.co</a></p>
+<br clear="all" />
+
+<h2>Amazon Plans Mobile Devices for Alexa Agent Starting in 2027</h2>
+<a name="story-29900"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FkoY72eAk6TrPTmCzZ75HZK-1920-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon is developing a new lineup of mobile hardware designed to house an advanced, agent-like version of its Alexa voice assistant. Senior Vice President Panos Panay confirmed that the company plans to roll out these mobile artificial intelligence gadgets starting in 2027, expanding its ecosystem beyond traditional smart speakers.</p><p>The upcoming devices represent a strategic push to position Alexa as an ambient assistant capable of handling complex tasks outside the home. This hardware expansion follows previous efforts in e-readers and smart displays, marking a significant step into the competitive mobile AI device market.</p>
+<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjkxMTE3MywiZXhwIjoxNzk3NTE1OTczLCJhcnRpY2xlSWQiOiJUUFJJVDhOM04wQkwwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.VVfd_U4eHSYvfBCRJX6YfIIJRy33Ceoih8NbDKBtTWo">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Microsoft Solitaire Collection Charges $19.99 Annually to Remove Ads on Windows 11</h2>
 <a name="story-29877"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.windowslatest.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWindows-11-Solitaire-and-Casual-Games.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Microsoft Solitaire Collection on Windows 11 now includes banner advertisements, such as mattress promotions, during gameplay. To remove these ads and access features like double daily challenge points, users can purchase a Premium subscription priced at $2.99 per month or $19.99 per year for a single PC.</p><p>Originally bundled as a free, built-in application from Windows 3.0 through Windows 7, Solitaire was transitioned into an ad-supported Microsoft Store app starting with Windows 8. Additionally, some paying subscribers have recently reported issues where advertisements unexpectedly reappeared despite having active Premium accounts.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29691"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt41902b81da0887d4%2F6b183bb7b4fd7e1f542a7bdb%2Fraymanlegendsretold.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Players have discovered a hidden anti-AI speech embedded within Ubisoft's newly released platformer, Rayman Legends Retold. Accessible via a secret button combination on PlayStation 5 and PC, the debug string sharply criticizes publisher Ubisoft for its heavy investments in artificial intelligence and internal policies restricting remote work.</p><p>The message was uncovered online after a user shared a video utilizing the game's on-screen text narration accessibility setting to read the text aloud. The discovery highlights internal friction at Ubisoft, which recently established a dedicated division called Motherbrain to integrate artificial intelligence into its development pipelines.</p>
 <p>Dec 8 · <a href="https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title">gamedeveloper.com</a></p>
-<br clear="all" />
-
-<h2>Bonfire Studios Shuts Down Eleven Days After Arkheron Launch</h2>
-<a name="story-29660"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.gamekult.com%2Foptim%2Fimages%2Fnews%2F30%2F3050865849%2Fbonfire-studios-ex-blizzard-presente-arkheron-un-action-rpg-facon-battle-royale-55f8de4d__1920_1080__0-174-3840-1409.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bonfire Studios has announced its closure and the discontinuation of its debut game, Arkheron, just eleven days after its release into Steam Early Access, Xbox Game Pass, and PlayStation 5. The developer cited insufficient revenue and marketing challenges as the primary drivers behind the sudden studio shutdown.</p><p>Founded in 2018 by former Blizzard chief creative officer Rob Pardo, the studio spent nearly a decade developing the team-based PvP title. Bonfire will issue refunds, keep servers running until December 31, 2026, and release a final content update before completely winding down operations.</p>
-<p>Dec 8 · <a href="https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch">gamedeveloper.com</a> | <a href="https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/">arkheron.com</a></p>
-<br clear="all" />
-
-<h2>Nothing Launches Ear (note) AI Notetaking Earbuds</h2>
-<a name="story-29657"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FEar-note_White_Buttons_2_16x9.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hardware maker Nothing has announced the Ear (note), a $199 pair of wireless earbuds designed to record, transcribe, and summarize in-person meetings and phone calls. Aimed at prosumers, the device uses an aluminum case resembling a retro tape recorder equipped with dedicated physical buttons and long-range microphones.</p><p>The earbuds launch alongside the Essential companion app, available across mobile and desktop platforms, which provides AI-generated summaries and action items using customizable templates. Nothing also plans to integrate Model Context Protocol support and partners with Granola to let users feed transcripts directly into external AI assistants.</p>
-<p>Dec 8 · <a href="https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

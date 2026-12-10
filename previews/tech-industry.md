@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Human Mathematicians Remain Essential for Industry Despite AI Advancements</h2>
+<a name="story-29933"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepe.brightspotcdn.com%2Fdims4%2Fdefault%2F5ce5a36%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1320x896%2B0%2B0%2Fresize%2F840x570%21%2Fquality%2F90%2F%3Furl%3Dhttps%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F4c%2F5e%2F19d3769349f2b209810d6978ae0f%2F2025-tech-counts-math-ai-survey.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Despite rapid artificial intelligence advancements tackling complex theoretical math problems, human mathematicians remain vital for industry applications. Drawing on insights from work-integrated learning programs, human expertise is essential for applying proper mathematical judgment, reframing practical challenges, and successfully navigating real-world constraints.</p><p>As early-career researchers express growing career unease due to expanding artificial intelligence capabilities, industry demand for quantitative problem-solving continues to grow. Effective collaboration requires professionals who can select appropriate mathematical models, communicate technical solutions clearly across diverse organizations, and adapt existing technologies creatively.</p>
+<p>Dec 10 · <a href="https://theconversation.com/why-industry-still-needs-the-skills-of-human-mathematicians-despite-ai-295863">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>SpaceX Clears Zoning Hurdle for Arizona Data Center</h2>
 <a name="story-29897"><img src="https://wsrv.nl/?url=https%3A%2F%2Fclickpetroleoegas.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2Fgoogle-spacex-data-center-orbital-starship-suncatcher-2030-orbital_inline2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX cleared a major hurdle in its plans to build a $50 billion data center in Arizona after a local commission voted to allow the use of land. A zoning commission in Cochise County passed a motion permitting SpaceX to use the site for its planned Colossus 3 facility.</p><p>The project still requires final approval from the Cochise County Board of Supervisors before construction can begin. The proposed campus is designed to be a massive 6-gigawatt site, following Elon Musk's broader expansion of infrastructure supporting artificial intelligence initiatives.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fts3_thumbs%2F2024%2F09%2F2024-09-15-ts3_thumbs-4b1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has reduced CEO Jensen Huang’s annual base salary to $1 through the end of fiscal 2028 following his recent reinstatement to the company. According to a recent SEC filing, Huang will also forgo cash incentive plans and new equity awards during the upcoming executive compensation review process.</p><p>The filing also disclosed retention awards of $15 million in stock for four C-suite executives, including CFO Colette Kress. Kress additionally received a $250,000 cash stipend and $20 million in stock grants for her brief service as interim chief executive officer during Huang’s temporary departure.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/">techcrunch.com</a> | <a href="https://www.sec.gov/ix?doc=/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm">sec.gov</a></p>
-<br clear="all" />
-
-<h2>Rivian Unveils D2 Autonomous SUV for Uber Network</h2>
-<p>Rivian unveiled the D2, a purpose-built robotaxi version of its R2 mid-sized SUV, at its AI and Autonomy event in Palo Alto. The autonomous vehicle is designed for high-turnover rideshare use and will be deployed across Uber’s platform, starting with initial launches in San Francisco and Miami in 2028.</p><p>The D2 features distinct exterior styling, including full-color RGB lightbars, lidar sensors integrated into the roof, and quarter-glass screens displaying rider initials. Inside, Rivian removed traditional storage pockets and added easy-to-clean components, automated door-closing mechanisms, and an integrated rear-seat touchscreen built in partnership with Uber.</p>
-<p>Dec 9 · <a href="https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv">theverge.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yh27g6/rivian_unveils_the_d2_a_purposebuilt_robotaxi/">r/technology</a></p>
 <br clear="all" />
 
 ---
