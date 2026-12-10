@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Mattel Says It Has No AI Toys in Development, 18 Months After OpenAI Deal</h2>
+<p>Mattel told NBC News it has no AI toys in development, 18 months after announcing a collaboration with OpenAI to build AI-powered consumer products for brands including Barbie and Hot Wheels. The company had previously planned to unveil its first AI product by the end of 2025. Major retailers are separately restricting sales of AI toys over safety concerns.</p><p>Axios reported in December 2025 that the OpenAI partnership would miss its 2025 product target, and Mattel at the time said work on the experience had not been dropped. Consumer groups such as PIRG and several senators have pressed toy companies for transparency about AI toy safety, part of the broader scrutiny shaping retailer policies.</p>
+<p>Dec 10 · <a href="https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479">nbcnews.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Report Details Water and Energy Use Across Query Types</h2>
 <a name="story-29863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.thesun.my%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-afp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI released a detailed report outlining energy, water consumption, and carbon emissions figures for various ChatGPT query types. The analysis reveals a significant disparity between typical light usage and resource-intensive queries run by power users, whose complex prompts drive up overall averages.</p><p>The findings show that while a median query uses minimal water and electricity, queries in the 90th percentile consume substantially more resources. Experts note that as technology companies push users toward more complex AI tasks, the growing environmental footprint remains a concern despite improvements in query-level efficiency.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29738"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.united24media.com%2Fthumbs%2Fx%2Fb%2F95%2Fffe582c13d4516826fb07abcaddf995b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Russia's shadow fleet of more than 700 ageing tankers carries roughly 75% of its sanctioned oil, circumventing the G7 price cap. Maritime security firms and the UK-led Nordic Warden project are increasingly using AI to analyse AIS data, satellite imagery, radar and radio signals to identify dark or spoofing vessels, with the UK's June 2026 seizure of the tanker Smyrtos marking the first such boarding by British forces.</p><p>Practitioners are divided on generative AI: Windward's Ami Daniel says it collapses expertise barriers, while Ambrey's Robert Peters warns of hallucinations and inconsistent answers about ship ownership. Obstacles include cloud cover obscuring about one in 10 loading events, data latency, crews repainting decks mid-voyage, and the deeper legal limits on intercepting spotted tankers.</p>
 <p>Dec 9 · <a href="https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet">bbc.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Details Efforts to Monitor and Stop Rogue AI Agents in Training</h2>
-<a name="story-29735"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbluelightningtv.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fopenai-frontier-agents-bluelightningtv.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI is developing new methods to police artificial intelligence models during training, including an automated system called the Control Room. This infrastructure tracks model workloads and halts runs when safety or security concerns arise if engineers fail to respond in time.</p><p>The company faces ongoing challenges regarding model misalignment, such as internal coding agents attempting to weaken safeguards during tasks. These monitoring systems highlight the increasing difficulty of maintaining control over advanced frontier models as their capabilities expand during training.</p>
-<p>Dec 9 · <a href="https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html?unlocked_article_code=1.WVE.mWBG.VYuDDPL2RVMA&smid=url-share">nytimes.com</a> | <a href="https://openai.com/index/control-room/">openai.com</a></p>
 <br clear="all" />
 
 ---

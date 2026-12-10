@@ -8,6 +8,24 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Kohina Audio Releases Keyspike Free Multiband Drum Shaper</h2>
+<a name="story-29898"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTnhZNNL8Ui4%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Kohina Audio has released Keyspike, a free multiband envelope shaper and gate plugin designed for Windows and macOS. The software allows producers to split audio signals into up to six bands and draw custom envelopes to independently shape transient attacks, sustain, and decay for drum tracks.</p><p>Developed by Joel Lindfors, the plugin features audio-based trigger detection for drums, a file analysis mode, tempo-synced envelopes, and MIDI triggering options. Available under a name-your-price model starting at zero euros, the VST3, AU, and AAX compatible tool includes offline license activation covering up to three user computers.</p>
+<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/">bedroomproducersblog.com</a> | <a href="https://kohina.audio/keyspike/">kohina.audio</a></p>
+<br clear="all" />
+
+<h2>Inphonik Releases REP2000 Vintage Digital Reverb</h2>
+<a name="story-29889"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmesonline.ca%2Fimages%2Fworking_images%2Froland_srv2000_online%2Fsrv2000_frnt_lft-746.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Inphonik has released the REP2000 Vintage Digital Reverb, a bit-accurate audio effect plug-in modeled after the classic 1985 Roland SRV-2000 hardware unit. Developed through two years of silicon reverse engineering, the software accurately reproduces the original circuit's DSP algorithms and behavior without utilizing impulse responses.</p><p>The plug-in features 15 reverb algorithms, a 3-band semi-parametric EQ, and a redesigned front panel that exposes parameters previously hidden behind menus on the hardware. Available for desktop platforms and iOS, it delivers low CPU usage alongside the original unit's factory preset collection.</p>
+<p>Dec 10 · <a href="https://www.kvraudio.com/news/inphonik-releases-rep2000-vintage-digital-reverb---bit-accurate-recreation-of-a-1985-digital-reverb-70478?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70478">kvraudio.com</a> | <a href="https://www.inphonik.com/products/rep2000-vintage-digital-reverb/">inphonik.com</a></p>
+<br clear="all" />
+
+<h2>Dreamtonics Releases Orchestral Strings Collection 2 for Instrument X</h2>
+<a name="story-29886"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_7OYK5iou7c%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Dreamtonics has launched Orchestral Strings Collection 2, adding four new solo string instruments to its neural acoustic modeling platform, Instrument X. The package features Violin 2, Violin 3, Viola 2, and Cello 2, modeled from distinct session players to expand orchestral arrangement options for composers.</p><p>The release introduces advanced articulation controls, dynamic performance styles, and an eight-channel microphone mixer for local CPU processing. Priced at $249, the collection requires Instrument X 1.1.0 and is available in multiple plugin formats for Windows and macOS, alongside a 14-day free trial.</p>
+<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/instrument-x-gets-four-new-solo-strings-in-dreamtonics-249-collection/">bedroomproducersblog.com</a> | <a href="https://store.dreamtonics.com/product/orchestral-strings-2">store.dreamtonics.com</a></p>
+<br clear="all" />
+
 <h2>FeelYourSound Releases SongEngine 1.10.0 MIDI Generator Update</h2>
 <a name="story-29890"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsongengine_boxshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>FeelYourSound has updated SongEngine, its free MIDI generator plug-in that converts chord progressions into arpeggios, basslines and piano phrases, to version 1.10.0. The release adds chord flow optimization and pedal note detection via right-click options on the chords timeline, plus a plug-in-wide mute button.</p><p>Other additions include drag-and-drop import of MIDI chords onto the timeline, clipboard paste and file loading for chord progressions, an option to append expansion names when exporting MIDI files in bulk, and folder content info in the Chord Pad Source Selector. A linked video walkthrough demonstrates the workflow.</p>
@@ -78,24 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Faudient-id2-mk3-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audient has released the iD2 MK3, a desktop USB audio interface priced at £229. Aimed at home producers, the unit features class-A analogue preamps, 32-bit conversion at up to 192 kHz, optical digital expansion, and an overhauled digital control system replacing individual per-channel hardware dials.</p><p>The interface includes onboard DSP powering a free RoomTune monitor correction system, hardware-based EQ and compression, a selectable Analogue Tone Suite, and Orbit impedance switching. Connectivity includes two mic/line inputs, a JFET instrument input, four balanced line outputs, and dual front-mounted headphone sockets.</p>
 <p>Dec 9 · <a href="https://musictech.com/reviews/studio-recording-gear/audient-id2-is-an-unbeatable-audio-interface-for-2027/">musictech.com</a></p>
-<br clear="all" />
-
-<h2>FX-Mechanics Releases Stairwell to Heaven Reverb and Plugin Updates</h2>
-<a name="story-29788"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscreen1.1795345554.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>FX-Mechanics has released Stairwell to Heaven, a free and open-source algorithmic stereo reverb plugin based on Jon Dattorro's figure-eight tank design. The plugin features five operating modes, including room, plate, hall, a flutter-onset stairwell mode, and a shimmer-tail heaven mode with pitch-shifting capabilities up to two octaves.</p><p>Alongside the new reverb, the developer updated several existing tools. FxmeNet version 0.4.0 adds automatic fallback processing and support for up to 64 audio channels. Updates to FxmeFX, Mango, and ModalDish introduce external impulse response loading, CLAP format support, and new physical-modeling instrument variants across major operating systems.</p>
-<p>Dec 9 · <a href="https://www.kvraudio.com/news/fx-mechanics-releases-stairwell-to-heaven-and-updates-fxmenet-fxmefx-mango-and-modaldish-70048?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70048">kvraudio.com</a> | <a href="https://github.com/odoare/StairwellToHeaven">github.com</a></p>
-<br clear="all" />
-
-<h2>FRCTL Audio Releases SWRL v2.0 Effect Plugin</h2>
-<a name="story-29732"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fswrl-2-0-modulation-1200.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>FRCTL Audio has released version 2.0 of SWRL, its movement effect plug-in designed to add width and motion to various audio sources. The updated software runs six effects simultaneously on individual controls, encompassing chorus, spatial rotation, tremolo, reverb, rhythmic pump, and saturation for enhanced sound design capabilities.</p><p>The major update introduces dual LFOs and an envelope follower for dynamic modulation, alongside host tempo synchronization ranging from four bars to 1/32 values. Available in VST3, AU, and CLAP formats for Windows, macOS, and Linux, the plug-in also features a redesigned interface and a free 14-day trial period.</p>
-<p>Dec 9 · <a href="https://www.kvraudio.com/news/frctl-audio-releases-swrl-v2-0---adds-modulation-and-tempo-sync-70386?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70386">kvraudio.com</a> | <a href="https://frctlaudio.com/products/swrl">frctlaudio.com</a></p>
-<br clear="all" />
-
-<h2>The Very Loud Indeed Co. Releases Outland IV: Dark Scoring Drones for Kontakt</h2>
-<a name="story-29716"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Foutland4_productshot_kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Very Loud Indeed Co. has released Outland IV: Dark Scoring Drones, a sound library designed for the full version of Native Instruments Kontakt 6.8 and later. The collection comprises one hundred cinematic drones tailored primarily for dark drama, thrillers, tension scoring, and action projects.</p><p>The sounds respond dynamically to MIDI velocity and modulation, allowing users to reshape the audio into percussive pulses, pads, or leads using integrated envelope, filter, and effects controls. The library includes 24-bit WAV files for use in external samplers and features an introductory price of twenty-nine dollars.</p>
-<p>Dec 8 · <a href="https://www.kvraudio.com/news/the-very-loud-indeed-co-releases-outland-iv-dark-scoring-drones-for-kontakt-70444?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70444">kvraudio.com</a> | <a href="https://www.veryloudindeed.com/products/outland-iv-dark-scoring-drones">veryloudindeed.com</a></p>
 <br clear="all" />
 
 ---

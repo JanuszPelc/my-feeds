@@ -3,9 +3,17 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T09:37:00+00:00</updated>
+  <updated>2026-12-10T09:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Mattel Says It Has No AI Toys in Development, 18 Months After OpenAI Deal</title>
+    <link href="https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479" rel="alternate" />
+    <id>https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479::v241</id>
+    <published>2026-12-10T09:46:00+00:00</published>
+    <updated>2026-12-10T09:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479">nbcnews.com</a></small></p><hr/><p>Mattel told NBC News it has no AI toys in development, 18 months after announcing a collaboration with OpenAI to build AI-powered consumer products for brands including Barbie and Hot Wheels. The company had previously planned to unveil its first AI product by the end of 2025. Major retailers are separately restricting sales of AI toys over safety concerns.</p><p>Axios reported in December 2025 that the OpenAI partnership would miss its 2025 product target, and Mattel at the time said work on the experience had not been dropped. Consumer groups such as PIRG and several senators have pressed toy companies for transparency about AI toy safety, part of the broader scrutiny shaping retailer policies.</p><hr/><small>10 Dec 2026, 15:22 UTC | #29865</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Report Details Water and Energy Use Across Query Types</title>
     <link href="https://www.wired.com/story/openai-power-users-water-and-energy-use/" rel="alternate" />
