@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Updates Gemini in Chrome to Automatically Apply Saved AI Skills</h2>
+<a name="story-29937"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.digitbin.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fadding-a-skill-in-the-Chrome-Gemini-Skills-prompt.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google has updated Gemini in Chrome to automatically apply saved AI skills when they are relevant to current tasks and webpages. Users can also create skills by conversing directly with Gemini and attach reference files to provide context without requiring long prompts.</p><p>The update gives Gemini greater autonomy to adapt to users' everyday workflows, such as matching personal writing styles or checking recipes against dietary restrictions. The new features are currently rolling out to desktop users across all supported regions and languages.</p>
+<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/">blog.google</a></p>
+<br clear="all" />
+
 <h2>Perfect Launches Intelligent Media Real-Time Generative Video Platform</h2>
 <a name="story-29935"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fperfect-ai.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Startup Perfect has announced Intelligent Media, a platform combining recommendation algorithms with generative video to produce interactive, real-time content tailored to individual viewers. The system dynamically creates personalized video streams where user inputs instantly alter the actions and dialogue of artificial intelligence characters on screen.</p><p>Founded by Kalshi engineer Ben Rapport, Perfect reportedly raised a $70 million seed round led by Index Ventures. Backed by prominent tech investors and executives, the company is betting that Western audiences will embrace hyper-personalized AI video feeds similar to trends in Chinese livestream commerce and short-drama markets.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.insight.com%2Fcontent%2Fdam%2Finsight-web%2Fen_US%2Fstore%2Fapple%2Fapple-multiproduct-macbookpro-ipadpro-airpodspro-iphone13promax-watch.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI’s ChatGPT has secured the top spot as Apple’s most downloaded free iPhone app in the United States for the second consecutive year. Apple released its comprehensive annual rankings for 2026, highlighting the most popular applications and digital games across both the iPhone and iPad ecosystems.</p><p>Google Gemini experienced the most significant upward movement, climbing to second place and helping AI chatbots surpass traditional social media platforms like TikTok and WhatsApp in download metrics. This trend indicates that artificial intelligence assistants have firmly integrated into the daily routines of American users.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/">techcrunch.com</a> | <a href="https://apps.apple.com/us/iphone/story/id6822888594">apps.apple.com</a></p>
-<br clear="all" />
-
-<h2>Google Announces First On-Premises Commercial Quantum Computer Agreement with MIT</h2>
-<a name="story-29782"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2iHiSH.img%3Fw%3D1620%26h%3D1000%26m%3D4%26q%3D79&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google Quantum AI has signed its first commercial on-premises quantum computing agreement with the Massachusetts Institute of Technology. Under the multi-year partnership, Google will deploy, operate, and support a state-of-the-art quantum computing system at MIT's new Quantum Systems Laboratory in Cambridge, Massachusetts, with installation beginning next year.</p><p>The dedicated facility aims to bring experimentalists, theorists, and algorithm developers together to accelerate research across quantum physics, error correction, and high-throughput algorithms. MIT researchers will utilize Google's superconducting processor and open-source tools to bridge theoretical simulations with practical executions in fields like life sciences and green energy.</p>
-<p>Dec 9 · <a href="https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/">blog.google</a></p>
 <br clear="all" />
 
 ---

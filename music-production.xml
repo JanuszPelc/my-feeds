@@ -3,9 +3,36 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-10T18:45:00+00:00</updated>
+  <updated>2026-12-10T18:48:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Imaginando Releases LUME Free Music Visualizer</title>
+    <link href="https://www.kvraudio.com/news/imaginando-releases-lume---free-music-visualizer-70496?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70496" rel="alternate" />
+    <id>https://www.kvraudio.com/news/imaginando-releases-lume---free-music-visualizer-70496?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70496::v241</id>
+    <published>2026-12-10T18:48:00+00:00</published>
+    <updated>2026-12-10T18:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flume-1-0-interface.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/imaginando-releases-lume---free-music-visualizer-70496?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70496">kvraudio.com</a> | <a href="https://www.imaginando.pt/products/lume-music-visualizer">imaginando.pt</a></small></p><hr/><p>Imaginando has released LUME, a free music visualizer application designed for macOS and Windows systems. The software generates dynamic visuals by directly monitoring system audio output without requiring virtual audio cables, while also supporting microphone input, track tempo detection, and direct audio file playback.</p><p>Developed by the team behind the VS visual synthesizer, LUME includes fourteen built-in visuals and three custom color palettes. It features automatic visual switching, picture-in-picture functionality, and a battery saver option for laptops, running on modern operating systems equipped with compatible graphics processing units.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flume-1-0-interface.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 23:55 UTC | #29946</small>]]></content>
+  </entry>
+  <entry>
+    <title>NoiseWorks Releases VoiceAssist 2.0 Audio Editing Plugin</title>
+    <link href="https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70501" rel="alternate" />
+    <id>https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70501::v241</id>
+    <published>2026-12-10T18:47:00+00:00</published>
+    <updated>2026-12-10T18:47:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fnoiseworks_voiceassist-advanced-2-0_kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70501">kvraudio.com</a> | <a href="https://noiseworksaudio.com/products/voiceassist/">noiseworksaudio.com</a></small></p><hr/><p>NoiseWorks has released VoiceAssist 2.0, a major update to its vocal and dialogue editing plug-in. The new version introduces a completely redesigned interface featuring individual tracks or lanes for every processing module beneath the waveform, allowing engineers to make precise adjustments directly on the timeline using standard keyboard shortcuts.</p><p>The updated software includes a faster Clean module for removing background noise and reworked bandwidth extension tools to restore thin or dull recordings. VoiceAssist 2.0 operates locally as an ARA extension or standalone application, with basic, standard, and advanced tiers available for macOS and Windows systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fnoiseworks_voiceassist-advanced-2-0_kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 23:55 UTC | #29943</small>]]></content>
+  </entry>
+  <entry>
+    <title>Overloud Releases Studio Sessions III Impulse Response Library for REmatrix</title>
+    <link href="https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70495" rel="alternate" />
+    <id>https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70495::v241</id>
+    <published>2026-12-10T18:46:00+00:00</published>
+    <updated>2026-12-10T18:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstudio-sessions-3-icon-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70495">kvraudio.com</a> | <a href="https://www.ilio.com/studio-sessions-3">ilio.com</a></small></p><hr/><p>Overloud has released Studio Sessions III, a new impulse response library designed for its REmatrix convolution reverb plugin. The collection features classic studio reverb units, expanding the total Studio Sessions series to over 500 impulse responses and hundreds of presets for Windows and macOS music producers.</p><p>Available for a discounted introductory price through January 7, 2027, the library is compatible with both the full REmatrix processor and the free REmatrix Player. Additionally, a limited free sampler containing selected vintage hardware impulse responses is available for download through the end of December 2026.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstudio-sessions-3-icon-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 23:54 UTC | #29945</small>]]></content>
+  </entry>
   <entry>
     <title>Orchestral Tools Launches Eclectic DAW for Media Composers</title>
     <link href="https://www.kvraudio.com/news/orchestral-tools-launches-eclectic---daw-for-media-composers-70500?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70500" rel="alternate" />

@@ -8,6 +8,24 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Imaginando Releases LUME Free Music Visualizer</h2>
+<a name="story-29946"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flume-1-0-interface.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Imaginando has released LUME, a free music visualizer application designed for macOS and Windows systems. The software generates dynamic visuals by directly monitoring system audio output without requiring virtual audio cables, while also supporting microphone input, track tempo detection, and direct audio file playback.</p><p>Developed by the team behind the VS visual synthesizer, LUME includes fourteen built-in visuals and three custom color palettes. It features automatic visual switching, picture-in-picture functionality, and a battery saver option for laptops, running on modern operating systems equipped with compatible graphics processing units.</p>
+<p>Dec 10 · <a href="https://www.kvraudio.com/news/imaginando-releases-lume---free-music-visualizer-70496?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70496">kvraudio.com</a> | <a href="https://www.imaginando.pt/products/lume-music-visualizer">imaginando.pt</a></p>
+<br clear="all" />
+
+<h2>NoiseWorks Releases VoiceAssist 2.0 Audio Editing Plugin</h2>
+<a name="story-29943"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fnoiseworks_voiceassist-advanced-2-0_kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>NoiseWorks has released VoiceAssist 2.0, a major update to its vocal and dialogue editing plug-in. The new version introduces a completely redesigned interface featuring individual tracks or lanes for every processing module beneath the waveform, allowing engineers to make precise adjustments directly on the timeline using standard keyboard shortcuts.</p><p>The updated software includes a faster Clean module for removing background noise and reworked bandwidth extension tools to restore thin or dull recordings. VoiceAssist 2.0 operates locally as an ARA extension or standalone application, with basic, standard, and advanced tiers available for macOS and Windows systems.</p>
+<p>Dec 10 · <a href="https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70501">kvraudio.com</a> | <a href="https://noiseworksaudio.com/products/voiceassist/">noiseworksaudio.com</a></p>
+<br clear="all" />
+
+<h2>Overloud Releases Studio Sessions III Impulse Response Library for REmatrix</h2>
+<a name="story-29945"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstudio-sessions-3-icon-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Overloud has released Studio Sessions III, a new impulse response library designed for its REmatrix convolution reverb plugin. The collection features classic studio reverb units, expanding the total Studio Sessions series to over 500 impulse responses and hundreds of presets for Windows and macOS music producers.</p><p>Available for a discounted introductory price through January 7, 2027, the library is compatible with both the full REmatrix processor and the free REmatrix Player. Additionally, a limited free sampler containing selected vintage hardware impulse responses is available for download through the end of December 2026.</p>
+<p>Dec 10 · <a href="https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70495">kvraudio.com</a> | <a href="https://www.ilio.com/studio-sessions-3">ilio.com</a></p>
+<br clear="all" />
+
 <h2>Orchestral Tools Launches Eclectic DAW for Media Composers</h2>
 <a name="story-29944"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Feclectic-daw-cover-release-december-2026.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Orchestral Tools has released Eclectic, a digital audio workstation built specifically for film and media composers, in public beta for macOS and Windows. The software aims to streamline the workflow from initial musical sketches to full orchestration, supporting third-party VST3 instruments and effects alongside native features.</p><p>Key capabilities include local AI-assisted voice splitting and neural quantization, template building supporting over 1,000 tracks, and Berlin Contextual Orchestra integration for rendering realistic performances. The public beta runs free through March 2027, with early-adopter pricing available ahead of its commercial release.</p>
@@ -78,24 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29891"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fheater-3-ui-perspective-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>NoiseAsh Audio has released Heater 3, a redesigned channel strip plugin featuring neural analog modeling and an artificial intelligence mixing assistant. The software combines seven freely reorderable processors with proprietary technologies designed to provide automated sound shaping and authentic analog saturation character.</p><p>The plugin includes thirty-seven saturation models derived from classic hardware consoles, tape machines, and vacuum tubes, alongside four analog-modeled compressors and parametric EQ options. Available for macOS and Windows in standard plugin formats, Heater 3 is currently offered at an introductory price of seventy-nine dollars.</p>
 <p>Dec 10 · <a href="https://www.kvraudio.com/news/noiseash-audio-releases-heater-3---ai-powered-channel-strip-with-neural-analog-modeling-70475?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70475">kvraudio.com</a> | <a href="https://noiseash.com/heater-3/">noiseash.com</a></p>
-<br clear="all" />
-
-<h2>Sampleson Releases Stretchable Infinite Sustain Cinematic Piano Plugin</h2>
-<a name="story-29814"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstretchable-ui.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sampleson has released Stretchable, a modeled grand piano plugin for macOS and Windows available in AU and VST3 formats. Powered by the newly developed Dense Spectral Modeling Engine, the instrument allows users to continuously transform traditional piano notes into infinitely sustained cinematic soundscapes using a single real-time slider control.</p><p>The software reconstructs the residual sound of the piano—including hammer strikes and body resonance—directly from the spectrum rather than using filtered noise or recordings. It also includes a cinematic effects module with eight selectable intervals for tonal tension control, and is currently offered at an introductory price.</p>
-<p>Dec 9 · <a href="https://www.kvraudio.com/news/sampleson-releases-stretchable---infinite-sustain-cinematic-piano-au-and-vst3-70464?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70464">kvraudio.com</a> | <a href="https://sampleson.com/stretchable.html">sampleson.com</a></p>
-<br clear="all" />
-
-<h2>Sound Dust Releases Naive Test Drive Free Tape Instrument for Kontakt</h2>
-<a name="story-29800"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjM7gXjvwAew%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sound Dust has released Naive Test Drive, a free tape-layered instrument designed for the full version of Native Instruments Kontakt. The library maps eight tape repeats recorded through a Roland Space Echo to keyboard velocity layers, giving softer notes more degradation and harder hits a cleaner sound.</p><p>The free version includes a single sound cell featuring a Yamaha TQ5 FM patch, a fake choir, and a 1970s calculator piano source. An inverse Underdub switch reverses the velocity response, providing a distinctive and creative sonic option for ambient and lo-fi music production.</p>
-<p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/">bedroomproducersblog.com</a> | <a href="https://www.sound-dust.com/naive">sound-dust.com</a></p>
-<br clear="all" />
-
-<h2>ToneGrid Free Guitar Rig App Released with NAM Support and VST3 Hosting</h2>
-<a name="story-29801"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jester-dyne-productions.com%2Fcontent%2Fimages%2Fsize%2Fw2000%2F2023%2F04%2FNAM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>ToneGrid is a free guitar rig application for Windows, macOS, and Linux that combines Neural Amp Modeler (NAM) captures, customizable pedals, cabinet IRs, and rack effects. The standalone version also features unique external VST3 amp plugin hosting, allowing users to integrate third-party amp sims within a custom pedalboard chain.</p><p>Developed with partial AI-assisted coding, the software includes 300 curated amp captures, 13 pedals, a parallel sound engine for independent effect routing, 180 presets, and over 900 backing tracks. The platform is distributed entirely free without subscriptions or paid add-ons, though external commercial plugins require separate licenses.</p>
-<p>Dec 9 · <a href="https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/">bedroomproducersblog.com</a> | <a href="https://www.tonegrid.net/">tonegrid.net</a></p>
 <br clear="all" />
 
 ---

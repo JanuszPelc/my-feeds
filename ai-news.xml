@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T18:27:00+00:00</updated>
+  <updated>2026-12-10T18:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Google Updates Gemini in Chrome to Automatically Apply Saved AI Skills</title>
+    <link href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/::v241</id>
+    <published>2026-12-10T18:51:00+00:00</published>
+    <updated>2026-12-10T18:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.digitbin.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fadding-a-skill-in-the-Chrome-Gemini-Skills-prompt.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/">blog.google</a></small></p><hr/><p>Google has updated Gemini in Chrome to automatically apply saved AI skills when they are relevant to current tasks and webpages. Users can also create skills by conversing directly with Gemini and attach reference files to provide context without requiring long prompts.</p><p>The update gives Gemini greater autonomy to adapt to users' everyday workflows, such as matching personal writing styles or checking recipes against dietary restrictions. The new features are currently rolling out to desktop users across all supported regions and languages.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.digitbin.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fadding-a-skill-in-the-Chrome-Gemini-Skills-prompt.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 23:56 UTC | #29937</small>]]></content>
+  </entry>
   <entry>
     <title>Perfect Launches Intelligent Media Real-Time Generative Video Platform</title>
     <link href="https://www.404media.co/perfect-intelligent-media/" rel="alternate" />
