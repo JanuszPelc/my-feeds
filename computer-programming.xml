@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-10T20:10:00+00:00</updated>
+  <updated>2026-12-10T20:12:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Daniel Lemire Proposes Revised x86-64 Microarchitecture Levels</title>
+    <link href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/" rel="alternate" />
+    <id>https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/::v241</id>
+    <published>2026-12-10T20:12:00+00:00</published>
+    <updated>2026-12-10T20:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FoTtLUzKA.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/">lemire.me</a> | <a href="https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50831660">hacker news</a></small></p><hr/><p>Daniel Lemire argues that the official x86-64 microarchitecture levels (v2, v3, and v4) fail to accurately reflect real-world hardware capabilities. He points out that level v3 omits common instructions like carry-less multiplication and AES, while level v4 includes early processors with performance penalties and lacks later, essential instructions.</p><p>To fix these discrepancies, Lemire proposes new v2+, v3+, and v4+ tiers that align compiler targets with modern processors like Intel Westmere, Haswell, and Ice Lake. These revisions allow developers to safely utilize critical performance features without sacrificing compatibility on widely deployed hardware.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FoTtLUzKA.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 02:14 UTC | #29975</small>]]></content>
+  </entry>
   <entry>
     <title>iDroid Open-Source Project Runs Unmodified iOS Natively on Android Devices</title>
     <link href="https://github.com/tiann/iDroid" rel="alternate" />

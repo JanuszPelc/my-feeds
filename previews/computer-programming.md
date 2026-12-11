@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Daniel Lemire Proposes Revised x86-64 Microarchitecture Levels</h2>
+<a name="story-29975"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FoTtLUzKA.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Daniel Lemire argues that the official x86-64 microarchitecture levels (v2, v3, and v4) fail to accurately reflect real-world hardware capabilities. He points out that level v3 omits common instructions like carry-less multiplication and AES, while level v4 includes early processors with performance penalties and lacks later, essential instructions.</p><p>To fix these discrepancies, Lemire proposes new v2+, v3+, and v4+ tiers that align compiler targets with modern processors like Intel Westmere, Haswell, and Ice Lake. These revisions allow developers to safely utilize critical performance features without sacrificing compatibility on widely deployed hardware.</p>
+<p>Dec 10 · <a href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/">lemire.me</a> | <a href="https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50831660">hacker news</a></p>
+<br clear="all" />
+
 <h2>iDroid Open-Source Project Runs Unmodified iOS Natively on Android Devices</h2>
 <a name="story-29974"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F2rvs0jzveyo61.jpg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D5b50eac661fb5c8abbde3ef740fe2b32af48b352&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The iDroid open-source project enables users to run unmodified Apple iOS natively on arm64 Android devices inside an ordinary application. Operating without root access, system flashing, or CPU emulation, the software utilizes a custom kernel replacement called ikernel to intercept system calls and execute iOS processes directly on the host hardware.</p><p>Designed as an early-stage work in progress, iDroid supports hardware-accelerated graphics via Vulkan translation and shares the host device's network connection. While users can install unencrypted .ipa application builds and boot to the Home Screen within a minute, the project requires specific processor capabilities, substantial storage, and downloaded firmware.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29766"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-bb546734924a13e88d924d2e39ed27b0_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>LexiFi has implemented a continuous verification process for the OCaml compiler's bootstrap binaries using a diverse double-compiling approach. By developing a specialized OCaml source-level interpreter, the team addresses potential vulnerabilities related to the trusting trust problem, ensuring that the source code and binary artifacts match across release branches.</p><p>The verification process employs a two-stage compilation method that bypasses the need for a full type checker by representing constructors and records by name. This setup allows continuous checking of OCaml development and release branches since version 5.1, with results publicly published online to increase confidence in compiler safety.</p>
 <p>Dec 9 · <a href="https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/">lexifi.com</a> | <a href="https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml">lobsters</a></p>
-<br clear="all" />
-
-<h2>Intel 8087 Logarithm Microcode and Algorithms Analyzed</h2>
-<a name="story-29755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.righto.com%2Fimages%2F8087-log%2F8087-datapath-zoom-diagram2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ken Shirriff examines the microcode and circuitry behind the Intel 8087 floating-point coprocessor's logarithm instructions, which are among its most complex operations. By analyzing high-resolution die photographs, he explores how the chip computes transcendental functions using a hybrid algorithm combining CORDIC techniques and rational polynomial approximations.</p><p>The article traces the historical roots of the 8087's logarithm algorithm back to Henry Briggs's 1617 mathematical tables and subsequent developments by John Meggitt and Hewlett-Packard. It also evaluates and disputes a claim that physicist Richard Feynman invented the bitwise logarithm algorithm while working on the Manhattan Project.</p>
-<p>Dec 9 · <a href="https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html">righto.com</a> | <a href="https://lobste.rs/s/g2hqby/inside_intel_8087_chip_logarithm">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50819142">hacker news</a></p>
 <br clear="all" />
 
 ---
