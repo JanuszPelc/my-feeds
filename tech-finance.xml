@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-10T23:37:00+00:00</updated>
+  <updated>2026-12-11T00:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Stock Loses All Post-Reinstatement Gains</title>
+    <link href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/::v241</id>
+    <published>2026-12-11T00:56:00+00:00</published>
+    <updated>2026-12-11T00:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-at-4.42.12-PM.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/">techcrunch.com</a></small></p><hr/><p>Nvidia’s stock price has wiped out the entire market rally that followed Jensen Huang’s return as CEO on November 23. Closing at $125.57, the stock dropped 5.5% to sit just four cents above its pre-reinstatement level as investor enthusiasm rapidly faded.</p><p>The semiconductor company faces mounting headwinds, including recent regulatory risk disclosures regarding potential export-rule fines and financing setbacks for neocloud infrastructure partners. Nscale recently paused construction on a major West Virginia data center as broader market anxiety surrounding artificial intelligence intensifies.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-at-4.42.12-PM.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 05:59 UTC | #29971</small>]]></content>
+  </entry>
   <entry>
     <title>Runlayer Raises $90 Million Series B Funding Led by Iconiq</title>
     <link href="https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls" rel="alternate" />

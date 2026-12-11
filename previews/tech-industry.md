@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nscale Weighs Sale of Flagship West Virginia Site Amid IPO Delay</h2>
+<p>AI infrastructure start-up Nscale is reportedly considering selling its flagship West Virginia data centre site and urgently raising capital as its planned $35 billion initial public offering is delayed. The company faces mounting financial pressures and a massive funding gap to build out its infrastructure projects.</p><p>The capital-raising talks follow reports that the British neocloud provider has pushed its stock market listing into 2027 following weak investor feedback and high capital requirements. The West Virginia Monarch campus is central to a major contract with Anthropic, raising the stakes for the company's funding strategy.</p>
+<p>Dec 10 · <a href="https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3">ft.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Signs Launch Deal with Relativity Space for Leo Satellites</h2>
 <a name="story-29921"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F06%2F28%2F7e%2F06287ea10082eb312719c7b5fc4456df.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon has signed an agreement with Relativity Space to purchase more than 70 rocket launches for its Leo internet satellite constellation. The contract includes 28 firm flights using Relativity's heavy-lift Terran R rocket, with initial missions scheduled to begin lifting off from Cape Canaveral in 2028.</p><p>The multi-billion-dollar commitment helps Amazon scale its low Earth orbit broadband network and catch up to market leader SpaceX Starlink. Amazon faces industrywide rocket shortages and recent setbacks with partner Blue Origin, making the partnership a vital diversification of its commercial launch providers.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29850"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQE2P2nieexCnw%2Ffeedshare-shrink_800%2FB4EZz2pvk4HAAc-%2F0%2F1773664664255%3Fe%3D2147483647%26v%3Dbeta%26t%3DBKA-sgz20zLex8l1y4CYuwfCJADzd2qowxhl3K0bDw8&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nscale Plc is starting a managed ramp-down of work at its Monarch Compute Campus in West Virginia, a project intended to support Anthropic PBC. The London-based company said construction will temporarily pause while it addresses project financing, which it expects to close in the first quarter of 2027.</p><p>Nscale announced the pause in a statement posted to Facebook rather than a formal filing. The campus has required enormous capital outlays, and reporting around the project points to broader financing pressure on the company, including questions about its planned IPO timeline. The pause is described as temporary, pending the financing close.</p>
 <p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8">bloomberg.com</a> | <a href="https://www.facebook.com/share/p/1Gvgr4EFJ1/">facebook.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yhm6z8/nvidiabacked_nscale_halts_work_on_anthropic_data/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Broadcom Reports Fourth-Quarter Results and Issues Strong Guidance Driven by AI Chip Sales</h2>
-<a name="story-29838"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.constellationr.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fresponsive_600w%2Fpublic%2Fmedia%2Fimage%2F2026%2F12%2Fscreenshot_2026-12-09_163758.png.webp%3Fitok%3DfKw1S9Lq&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Broadcom reported fiscal fourth-quarter revenue of $35.44 billion and adjusted earnings of $3.91 per share, beating analyst estimates as revenue climbed 97% year-over-year. Sales of artificial intelligence chips surged 245% to $22.3 billion, fueling a strong financial performance.</p><p>For the current period, the company projected revenue growth of 100% to about $38.7 billion, driven by ongoing demand for custom silicon from major technology firms. Additionally, Broadcom authorized a stock buyback of up to $20 billion through the end of 2027.</p>
-<p>Dec 10 · <a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">cnbc.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---

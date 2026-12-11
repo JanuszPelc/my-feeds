@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Nvidia Stock Loses All Post-Reinstatement Gains</h2>
+<a name="story-29971"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-at-4.42.12-PM.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia’s stock price has wiped out the entire market rally that followed Jensen Huang’s return as CEO on November 23. Closing at $125.57, the stock dropped 5.5% to sit just four cents above its pre-reinstatement level as investor enthusiasm rapidly faded.</p><p>The semiconductor company faces mounting headwinds, including recent regulatory risk disclosures regarding potential export-rule fines and financing setbacks for neocloud infrastructure partners. Nscale recently paused construction on a major West Virginia data center as broader market anxiety surrounding artificial intelligence intensifies.</p>
+<p>Dec 11 · <a href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Runlayer Raises $90 Million Series B Funding Led by Iconiq</h2>
 <a name="story-29951"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F622611a2b23d0e6b270fba81%2F69d8cfc52b1bda9a18a8fc2c_g%C3%B6rsel_2026-04-10_132405431.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Enterprise AI agent monitoring and governance startup Runlayer has raised a $90 million Series B funding round led by Iconiq. The investment values the company at $850 million post-money, pushing its total capital raised past $132 million as demand for agent controls accelerates.</p><p>The funding round reportedly includes backing from Microsoft CEO Satya Nadella, positioning the startup as a notable competitor to Microsoft's own enterprise agent control initiatives. Runlayer provides software tools for organizations to manage, secure, and monitor autonomous AI agents deployed across corporate networks.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29813"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHercules-demo-hospital.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hercules, an AI app builder startup founded by Fig creator Brendan Falk, has raised $41 million in a Series A funding round led by General Catalyst. The round brings the company's total funding to $46 million, following an earlier undisclosed seed investment from Andreessen Horowitz.</p><p>Unlike consumer-focused vibe-coding platforms, Hercules targets traditional industries like construction, logistics, and manufacturing to build custom enterprise software. The San Francisco-based company provides its own underlying infrastructure and aims to compete directly with legacy enterprise platforms like Salesforce, SAP, and ServiceNow by optimizing business workflows.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>PaleBlueDot AI&#x27;s Lenders Push Neocloud Startup to Drop Xiaohongshu</h2>
-<a name="story-29753"><img src="https://wsrv.nl/?url=https%3A%2F%2Fascendants.in%2Fwp-content%2Fuploads%2F2026%2F01%2FPHOTO-2026-01-28-21-46-33-e1769617253930.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>PaleBlueDot AI lenders, including Brookfield Asset Management and Tor Investment Management, are pressing the neocloud startup to replace Chinese clients at Asian data center facilities. The pressure targets popular social media platform Xiaohongshu, serving as a key offtaker at sites in South Korea and Japan.</p><p>The push stems from growing regulatory risks and recent United States restrictions aimed at limiting remote access to advanced artificial intelligence chips. By urging the removal of Chinese customers, financial backers seek to navigate tightening compliance mandates affecting cross-border technology infrastructure financing.</p>
-<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

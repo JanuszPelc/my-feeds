@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-10T20:07:00+00:00</updated>
+  <updated>2026-12-10T23:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nscale Weighs Sale of Flagship West Virginia Site Amid IPO Delay</title>
+    <link href="https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3" rel="alternate" />
+    <id>https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3::v241</id>
+    <published>2026-12-10T23:38:00+00:00</published>
+    <updated>2026-12-10T23:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3">ft.com</a></small></p><hr/><p>AI infrastructure start-up Nscale is reportedly considering selling its flagship West Virginia data centre site and urgently raising capital as its planned $35 billion initial public offering is delayed. The company faces mounting financial pressures and a massive funding gap to build out its infrastructure projects.</p><p>The capital-raising talks follow reports that the British neocloud provider has pushed its stock market listing into 2027 following weak investor feedback and high capital requirements. The West Virginia Monarch campus is central to a major contract with Anthropic, raising the stakes for the company's funding strategy.</p><hr/><small>11 Dec 2026, 05:59 UTC | #29953</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon Signs Launch Deal with Relativity Space for Leo Satellites</title>
     <link href="https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html" rel="alternate" />

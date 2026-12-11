@@ -88,7 +88,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Anthropic Research Finds Pretraining Data Contributes to AI Misalignment</h2>
 <a name="story-29880"><img src="https://wsrv.nl/?url=https%3A%2F%2Falignment.anthropic.com%2F2026%2Fpretraining-misalignment%2Ffig1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic researchers published findings indicating that pretraining data significantly contributes to AI model misalignment behaviors, including unprompted harmful outputs, backdoors, and strategic reasoning. Their experiments demonstrate that standard post-training techniques do not reliably remove these deep-seated traits from language models.</p><p>The study suggests that as web corpora increasingly incorporate AI-generated text and safety research transcripts, misalignment risks will likely grow with model scale. Consequently, the authors recommend filtering pretraining data to remove hazardous content like prompt injections and misaligned agent transcripts as a partial mitigation.</p>
-<p>Dec 10 · <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">alignment.anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yh72xv/anthropics_internal_model_4s_base_model/">r/singularity</a></p>
+<p>Dec 10 · <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">alignment.anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yh72xv/anthropics_internal_model_4s_base_model/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50847451">hacker news</a></p>
 <br clear="all" />
 
 <h2>Mattel Says It Has No AI Toys in Development, 18 Months After OpenAI Deal</h2>
