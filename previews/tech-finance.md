@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Rogo Raises $400 Million Series E at $3.75 Billion Valuation</h2>
+<a name="story-29964"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2FRaising-money.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Financial analysis artificial intelligence startup Rogo has raised a $400 million Series E funding round, bringing its valuation to $3.75 billion. The financing was co-led by Bessemer Venture Partners and General Catalyst, following a previous funding round earlier in the year that valued the company at $2 billion.</p><p>Rogo reports that its annual recurring revenue has surpassed $100 million, marking a sixfold increase since January. The company serves over 500 institutional clients, including most of the world's major investment banks, with backing from numerous prominent venture capital and private equity firms.</p>
+<p>Dec 11 · <a href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/">techcrunch.com</a> | <a href="https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance">rogo.com</a></p>
+<br clear="all" />
+
 <h2>Nasdaq and Cboe Announce Initiatives to Bring Tokenized Securities On-Chain</h2>
 <a name="story-29957"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.marketsmedia.com%2Fwp-content%2Fuploads%2F2025%2F09%2FTAM-equities-tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nasdaq and Cboe have announced distinct initiatives to bring traditional equities and exchange-traded funds onto blockchain-based infrastructure. Nasdaq plans to launch Latitude ATS, an issuer-sponsored trading venue for tokenized stocks, by the second quarter of 2027, while Cboe is collaborating with Ondo Finance to explore on-chain ETFs.</p><p>Both exchanges are emphasizing issuer-led models that require explicit corporate consent, contrasting with alternative platforms that encountered pushback over corporate control. This push toward tokenization aims to support 24/7 trading, fractional ownership, faster settlements, and expanded international investor access as traditional financial markets transition toward blockchain systems.</p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29811"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatwave.ai%2Fwp-content%2Fuploads%2F2026%2F05%2FLifeSciences_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New York-based life sciences startup Valkai has raised $250 million in a funding round led by Sequoia Capital, Andreessen Horowitz, and Index Ventures, bringing its valuation to $1.5 billion. The company develops artificial intelligence agents designed to streamline clinical trials and regulatory approval processes.</p><p>Valkai's platform is utilized by thousands of professionals across the life sciences sector, including major organizations like AbbVie and Bausch + Lomb. The newly secured capital will be directed toward expanding research and development efforts as well as accelerating the commercialization of its agent systems.</p>
 <p>Dec 9 · <a href="https://www.forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process/">forbes.com</a> | <a href="https://www.valkai.com/">valkai.com</a></p>
-<br clear="all" />
-
-<h2>Giga Energy Raises $465 Million in Series B Funding</h2>
-<a name="story-29792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.modular.org%2Fwp-content%2Fuploads%2Fsites%2F1933%2F2025%2F10%2FL-Series-cutaway_1200x675-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Modular data center developer Giga Energy has raised $465 million in a Series B financing round. The new capital package comprises $155 million in equity, led by venture firm CIV with participation from Spark Capital, alongside $310 million in debt, bringing the company's valuation to nearly $2 billion.</p><p>Co-founded by CEO Matt Lohstroh, the startup transitioned from Bitcoin mining to building modular data center infrastructure to support surging artificial intelligence workloads. This funding arrives shortly after the company secured a major ten-year, $1 billion lease for a Texas AI campus project.</p>
-<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
