@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>GitLab Criticized for Hidden AI Context Blocks in Version 19.2 and Later</h2>
+<a name="story-29981"><img src="https://wsrv.nl/?url=https%3A%2F%2Fryandens.github.io%2Fpromptblock%2Fexamples%2F02-flagged-raw.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>GitLab 19.2 and later versions silently introduce a hidden, display-none AI context block across all work item pages. This embedded element directs coding agents to read external repository files and designates the GitLab CLI as required tooling, operating without administrator controls or feature flags.</p><p>The implementation bypasses user consent and visibility by embedding third-party instructions directly into self-managed instances. Critics warn this pattern opens a potential attack vector for indirect prompt injection, prompting discussions around security risks and the need for instance-wide opt-out configurations.</p>
+<p>Dec 10 · <a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">blog.dera.page</a> | <a href="https://news.ycombinator.com/item?id=50843712">hacker news</a></p>
+<br clear="all" />
+
 <h2>Anthropic Lifts Waitlist for Claude Duet AI Agent</h2>
 <a name="story-29950"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2F4Elmroz7NxQR9ypnX0Iabw--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnet_articles_178%2F51ac57eff043630d681862441686f7a7&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has lifted the waitlist for Claude Duet, its proactive AI work agent powered by Claude Opus 5.5, making it generally available across iOS, Android, Mac, and the web for Pro, Max, Ultra, and Team subscribers, though users in the EEA, UK, and Switzerland are excluded for now.</p><p>Designed to function as a continuous work partner, Claude Duet operates a cloud-based browser and computer to handle background tasks, deliver morning briefings, and integrate with thousands of business tools via the Claude Marketplace while featuring enhanced safety safeguards and direct user intervention controls to manage workflows.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Mattel Says It Has No AI Toys in Development, 18 Months After OpenAI Deal</h2>
 <p>Mattel told NBC News it has no AI toys in development, 18 months after announcing a collaboration with OpenAI to build AI-powered consumer products for brands including Barbie and Hot Wheels. The company had previously planned to unveil its first AI product by the end of 2025. Major retailers are separately restricting sales of AI toys over safety concerns.</p><p>Axios reported in December 2025 that the OpenAI partnership would miss its 2025 product target, and Mattel at the time said work on the experience had not been dropped. Consumer groups such as PIRG and several senators have pressed toy companies for transparency about AI toy safety, part of the broader scrutiny shaping retailer policies.</p>
 <p>Dec 10 · <a href="https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479">nbcnews.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Report Details Water and Energy Use Across Query Types</h2>
-<a name="story-29863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.thesun.my%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-afp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI released a detailed report outlining energy, water consumption, and carbon emissions figures for various ChatGPT query types. The analysis reveals a significant disparity between typical light usage and resource-intensive queries run by power users, whose complex prompts drive up overall averages.</p><p>The findings show that while a median query uses minimal water and electricity, queries in the 90th percentile consume substantially more resources. Experts note that as technology companies push users toward more complex AI tasks, the growing environmental footprint remains a concern despite improvements in query-level efficiency.</p>
-<p>Dec 10 · <a href="https://www.wired.com/story/openai-power-users-water-and-energy-use/">wired.com</a> | <a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">cdn.openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yh121j/how_much_water_and_electricity_does_ai_use/">r/singularity</a></p>
 <br clear="all" />
 
 ---

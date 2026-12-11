@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>GitLab Criticized for Hidden AI Context Blocks in Version 19.2 and Later</title>
+    <link href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" rel="alternate" />
+    <id>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/::v241</id>
+    <published>2026-12-10T23:35:00+00:00</published>
+    <updated>2026-12-10T23:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fryandens.github.io%2Fpromptblock%2Fexamples%2F02-flagged-raw.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">blog.dera.page</a> | <a href="https://news.ycombinator.com/item?id=50843712">hacker news</a></small></p><hr/><p>GitLab 19.2 and later versions silently introduce a hidden, display-none AI context block across all work item pages. This embedded element directs coding agents to read external repository files and designates the GitLab CLI as required tooling, operating without administrator controls or feature flags.</p><p>The implementation bypasses user consent and visibility by embedding third-party instructions directly into self-managed instances. Critics warn this pattern opens a potential attack vector for indirect prompt injection, prompting discussions around security risks and the need for instance-wide opt-out configurations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fryandens.github.io%2Fpromptblock%2Fexamples%2F02-flagged-raw.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 05:35 UTC | #29981</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Lifts Waitlist for Claude Duet AI Agent</title>
     <link href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" rel="alternate" />
     <id>https://claude.com/resources/articles/claude-duet-waitlist-lifted::v241</id>
