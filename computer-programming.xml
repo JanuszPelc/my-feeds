@@ -373,13 +373,4 @@
     <updated>2026-12-06T06:53:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html">rodrigodd.github.io</a> | <a href="https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch">lobsters</a></small></p><hr/><p>This guide details how to build a bare-metal Rust application for an ARM-based microcontroller without relying on third-party libraries. Using a Microchip PIC32CM Curiosity Nano evaluation kit with an ARM Cortex-M0+ core, the tutorial explains how to target the thumbv6m-none-eabi architecture, disable the standard library using no_std, and configure custom linker scripts.</p><p>The author walks through setting up cargo configurations, inspecting ELF headers and program segments with binary utilities like readelf and objdump, and mapping memory sections for runtime data. All associated source code and project files are available in a companion open-source repository.</p><hr/><small>6 Dec 2026, 14:20 UTC | #29452</small>]]></content>
   </entry>
-  <entry>
-    <title>The RSS Universe Directory of RSS Readers and Tools</title>
-    <link href="https://toolbox.rss.here.now/" rel="alternate" />
-    <id>https://toolbox.rss.here.now/::v241</id>
-    <published>2026-12-06T04:46:00+00:00</published>
-    <updated>2026-12-06T04:46:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2FA7FKf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://toolbox.rss.here.now/">toolbox.rss.here.now</a> | <a href="https://news.ycombinator.com/item?id=50778105">hacker news</a></small></p><hr/><p>The RSS Universe is a curated, independently maintained directory cataloging web-hosted, self-hosted, desktop, and mobile RSS readers, feed generators, and monitoring tools. It provides descriptions, feature overviews, pricing structures, and direct links for over 150 applications designed for feed management.</p><p>The directory spans traditional chronological readers, AI-enhanced news aggregators, terminal utilities, and multi-protocol clients that support APIs such as Google Reader, Fever, and FreshRSS. It serves as a central reference for users evaluating feed management solutions across platforms ranging from native mobile apps to self-hosted server deployments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2FA7FKf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>6 Dec 2026, 11:58 UTC | #29448</small>]]></content>
-  </entry>
 </feed>

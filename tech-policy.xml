@@ -3,9 +3,17 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-10T21:21:00+00:00</updated>
+  <updated>2026-12-10T23:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>US Air Force Restricts Platform One Access Following Discovery of Chinese-Made Code</title>
+    <link href="https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/" rel="alternate" />
+    <id>https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/::v241</id>
+    <published>2026-12-10T23:26:00+00:00</published>
+    <updated>2026-12-10T23:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/">reuters.com</a> | <a href="https://www.americanintelligence.com/news/iron-bank-supply-chain-findings">americanintelligence.com</a></small></p><hr/><p>The US Air Force has restricted access to its flagship software delivery platform, Platform One, following disclosures from AI startup American Intelligence. The firm reported that components within the Iron Bank container images rely on code originating from Chinese companies including Alibaba, Tencent, Huawei, and Baidu.</p><p>The security lockdown follows heightened scrutiny over military software infrastructure and supply chain vulnerabilities. American Intelligence stated it privately disclosed the findings to the Air Force weeks prior before publishing its detailed supply chain assessment.</p><hr/><small>11 Dec 2026, 04:56 UTC | #29938</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia Adopts End-to-End Compliance Model to Curb Chip Diversion</title>
     <link href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" rel="alternate" />

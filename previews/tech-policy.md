@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Air Force Restricts Platform One Access Following Discovery of Chinese-Made Code</h2>
+<p>The US Air Force has restricted access to its flagship software delivery platform, Platform One, following disclosures from AI startup American Intelligence. The firm reported that components within the Iron Bank container images rely on code originating from Chinese companies including Alibaba, Tencent, Huawei, and Baidu.</p><p>The security lockdown follows heightened scrutiny over military software infrastructure and supply chain vulnerabilities. American Intelligence stated it privately disclosed the findings to the Air Force weeks prior before publishing its detailed supply chain assessment.</p>
+<p>Dec 10 · <a href="https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/">reuters.com</a> | <a href="https://www.americanintelligence.com/news/iron-bank-supply-chain-findings">americanintelligence.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Adopts End-to-End Compliance Model to Curb Chip Diversion</h2>
 <a name="story-29961"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.financemagnates.com%2Fimages%2FNvidia%2BVoyager%2C%2BSanta%2BClara_id_d5ca911e-de3c-4533-8912-9d6c25a14941_size900.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>During a closed-door briefing with the House Intelligence Committee, Nvidia CEO Jensen Huang announced that the company will shift to an end-to-end compliance business model. Under this approach, Nvidia will supply complete computer systems rather than individual parts to cloud providers, retaining ownership and requiring end-user disclosures and Department of Commerce licensing.</p><p>Huang stated these measures would have prevented the chip diversion involving Singapore-based neocloud Megaspeed, which is linked to his former affair partner and alleged Chinese spy Alice Huang. Lawmakers remain skeptical about his handling of the situation and device security, with further congressional hearings scheduled for January.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29791"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdmxvlyap9srmn.cloudfront.net%2Farticle%2Fpictures%2Ff3ece7b1-1648-4472-af80-035155ada879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US officials are investigating whether major American cloud service providers Amazon Web Services and Microsoft are facilitating access for Chinese entities to restricted Nvidia servers and advanced artificial intelligence models. The scrutiny focuses on how foreign users leverage cloud infrastructure to bypass existing export controls.</p><p>This inquiry highlights ongoing policy challenges regarding remote access to advanced computing power through overseas data centers. Policymakers are increasingly targeting cloud loopholes that potentially undermine national security restrictions on American semiconductor technology and generative artificial intelligence capabilities deployed by adversarial entities globally.</p>
 <p>Dec 9 · <a href="https://www.culpium.com/p/us-examining-aws-microsoft-role-in">culpium.com</a></p>
-<br clear="all" />
-
-<h2>Apple Challenges EU&#x27;s €1.84 Billion Antitrust Fine at General Court</h2>
-<a name="story-29781"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffdn.gsmarena.com%2Fimgroot%2Fnews%2F24%2F05%2Fapple-challenges-1-8b-eur-fine%2Finline%2F-1200%2Fgsmarena_001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Apple has formally appealed the European Union's €1.84 billion antitrust fine issued over App Store anti-steering rules for music streaming services. The tech giant contested the penalty at the EU's General Court, arguing that regulatory officials failed to establish credible evidence of consumer or market harm.</p><p>The penalty stems from a long-standing antitrust complaint initiated by Spotify regarding restrictions on alternative payment options. Apple characterized the unprecedented financial sanction as legally unjustified, intensifying broader regulatory battles between major global technology platforms and European competition authorities concerning digital marketplace compliance rules.</p>
-<p>Dec 9 · <a href="https://www.wsj.com/tech/apple-challenges-eus-2-billion-antitrust-fine-7fb20883?st=Yjzs9h&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---
