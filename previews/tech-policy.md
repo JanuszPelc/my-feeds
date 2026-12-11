@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Independent Music Labels Navigate Generative AI Licensing Challenges</h2>
+<a name="story-30010"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F08%2FSuno%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Independent record labels are confronting the rapid rise of generative artificial intelligence as major music companies establish multi-million-dollar licensing deals with firms like Suno and ElevenLabs. Organizations such as the American Association of Independent Music and Secretly Publishing are working to establish protective guardrails, advocating for transparency, artist consent, and collective bargaining rights.</p><p>While some independent artists and labels remain open to commercial partnerships, many creators express deep skepticism and resistance toward generative technology. Industry leaders emphasize that despite streaming platforms flooding with AI-generated audio, human-created music continues to resonate strongly with audiences seeking authentic and lasting cultural connection.</p>
+<p>Dec 11 · <a href="https://musictech.com/features/interviews/indie-labels-ai-music-licensing/">musictech.com</a></p>
+<br clear="all" />
+
 <h2>STOP CSAM Act Included in FY2027 NDAA Bill</h2>
 <a name="story-29982"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffacia.ai%2Fwp-content%2Fuploads%2F2025%2F03%2Fimage1-3-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cryptographer Matthew Green reported that the STOP CSAM Act was incorporated into the text of the Fiscal Year 2027 National Defense Authorization Act. The legislation establishes a legal liability framework that privacy advocates warn will effectively compel technology companies to scan encrypted user communications.</p><p>Critics argue the measure endangers robust encryption standards by holding service providers legally responsible for illicit content despite their inability to access end-to-end encrypted messages. The inclusion in the defense bill bypasses traditional legislative scrutiny, sparking sharp pushback from digital rights organizations.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Super Micro Fired Employee Who Flagged China Chip Deal, Lawsuit Alleges</h2>
 <p>A former sales director at Super Micro Computer has filed a lawsuit alleging the company wrongfully terminated him in 2023. He claims he was fired after warning executives that a proposed artificial intelligence chip deal involving Nvidia hardware and a Chinese institution violated U.S. export controls.</p><p>The lawsuit adds to mounting legal and regulatory scrutiny surrounding Super Micro's sales practices in China. Federal investigators and shareholders have previously raised concerns regarding compliance with export restrictions and corporate governance, following broader investigations into illicit technology transfers involving advanced semiconductor components.</p>
 <p>Dec 10 · <a href="https://www.nbcnews.com/tech/security/super-micro-fired-employee-flagged-china-chip-deal-lawsuit-alleges-rcna613480">nbcnews.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Discloses SEC and DOJ Investigations in Delayed 10-Q Filing</h2>
-<a name="story-29843"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2j2uxe7jasn0r.cloudfront.net%2Fthumbnails%2Fvideo%2Fr2lpKB3W2lg55psqz%2Fvideoblocks-nvidia-grapples-with-export-controls-to-china-newspaper-title_rsr0gpggee_thumbnail-1080_01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia filed its delayed quarterly report, revealing active investigations by the Securities and Exchange Commission, Department of Justice, and Commerce Department. The probes focus on customer ties, export control compliance, and CEO Jensen Huang's relationships and management actions following internal control weaknesses.</p><p>The delayed filing also outlines increased risk disclosures, potential export control compliance costs, and significant revenue concentrations in the U.S. and Taiwan. Meanwhile, reinstated CEO Jensen Huang will take a $1 salary, and several top executives received substantial equity awards as the company works to remediate its governance controls.</p>
-<p>Dec 10 · <a href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html">cnbc.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yhhltv/nvidia_warns_investors_of_potential_financial/">r/technology</a></p>
 <br clear="all" />
 
 ---

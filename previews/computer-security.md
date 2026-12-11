@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Gowtham Gopalakrishnan Examines .XYZ 1.111B Class Domains for Homelabs</h2>
+<a name="story-30035"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnews.gandi.net%2Fwp-content%2Fuploads%2F2017%2F06%2F2017_06_promo_xyz-1-1024x512.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Gowtham Gopalakrishnan explores using the 1.111B Class of all-numeric .xyz domains for homelab services, highlighting their exceptionally low registration and renewal costs. Seeking an affordable option amid rising registrar prices across other top-level domains, he registered a numeric domain for less than a dollar through Namecheap.</p><p>The 1.111B tier encompasses six- through nine-digit numeric combinations designed to maintain low long-term pricing. While this affordability benefits personal infrastructure projects, the minimal barrier to entry has also attracted malicious actors, posing potential reputation risks for email use that require careful operational mitigation.</p>
+<p>Dec 11 · <a href="https://gowtham.dev/blog/1-111-class.html">gowtham.dev</a> | <a href="https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains">lobsters</a></p>
+<br clear="all" />
+
 <h2>Artex and the Proliferation of AI-Powered Cyberattacks</h2>
 <a name="story-30002"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2Fautonomous-AI-cyberattack.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The rapid acceleration of artificial intelligence-led cyberattacks has transformed the digital security landscape, with automated agentic frameworks enabling malicious groups to execute complex breaches at unprecedented speeds. Recent incidents involve high-profile compromises across government, financial, and shipping sectors globally.</p><p>Platforms like Artex, originally designed for defensive penetration testing, have been repurposed by threat actors to automate attacks with minimal technical expertise required. Experts emphasize that robust government investment in computer science research and skilled technical talent remain essential countermeasures against escalating autonomous threats.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29844"><img src="https://wsrv.nl/?url=https%3A%2F%2Funderdefense.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fnemesiis-attack-path-one-crafted-request-asp-net-compiles-in-8d517e0f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Searchlight Research published a technical write-up detailing a pre-authentication remote code execution chain affecting Microsoft IIS and the ASP.NET Framework. The vulnerability combines a legacy path traversal flaw, a stale-pointer bug in cookieless path rewriting, and ASP.NET code injection.</p><p>VulnCheck previously released a proof-of-concept after technical specifics were initially withheld to allow defenders time to implement mitigations. Following reports of active in-the-wild exploitation by GreyNoise, the research team released the complete documentation to assist defenders.</p>
 <p>Dec 9 · <a href="https://www.slcyber.io/research/nemesiis-writeup">slcyber.io</a> | <a href="https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis">lobsters</a></p>
-<br clear="all" />
-
-<h2>Cloudflare Operating Normally Amid Unfounded Crypto Social Media Rumors of a Hack</h2>
-<a name="story-29825"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2018%2F04%2F12%2Ffe102ec7-ef1e-45d0-8c69-7dda45f33900%2Fthumbnail%2F1200x630%2F4295444830f2f054f72581823b1089b6%2F0412-ctm-cloudflareqa-prince-1544313-640x360.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cloudflare maintains it is operating normally despite a coordinated wave of social media posts from cryptocurrency enthusiasts claiming the internet security firm has suffered a major breach. Researchers suggest the online panic is a deliberate disinformation campaign orchestrated in response to recent cryptic statements from Cloudflare's chief executive.</p><p>The rumors escalated following vague social media posts by Cloudflare CEO Matthew Prince regarding potential artificial intelligence risks to encryption and post-quantum security standards. Although the warnings coincided with a cryptocurrency market dip and routine token transfers, commentators noted that disgruntled crypto figures weaponized the ambiguity to fabricate collapse narratives.</p>
-<p>Dec 9 · <a href="https://www.404media.co/cloudflare-hacked-crypto-bitcoin/">404media.co</a></p>
 <br clear="all" />
 
 ---

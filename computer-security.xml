@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-11T13:17:00+00:00</updated>
+  <updated>2026-12-11T15:34:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Gowtham Gopalakrishnan Examines .XYZ 1.111B Class Domains for Homelabs</title>
+    <link href="https://gowtham.dev/blog/1-111-class.html" rel="alternate" />
+    <id>https://gowtham.dev/blog/1-111-class.html::v242</id>
+    <published>2026-12-11T15:34:00+00:00</published>
+    <updated>2026-12-11T15:34:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnews.gandi.net%2Fwp-content%2Fuploads%2F2017%2F06%2F2017_06_promo_xyz-1-1024x512.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://gowtham.dev/blog/1-111-class.html">gowtham.dev</a> | <a href="https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains">lobsters</a></small></p><hr/><p>Gowtham Gopalakrishnan explores using the 1.111B Class of all-numeric .xyz domains for homelab services, highlighting their exceptionally low registration and renewal costs. Seeking an affordable option amid rising registrar prices across other top-level domains, he registered a numeric domain for less than a dollar through Namecheap.</p><p>The 1.111B tier encompasses six- through nine-digit numeric combinations designed to maintain low long-term pricing. While this affordability benefits personal infrastructure projects, the minimal barrier to entry has also attracted malicious actors, posing potential reputation risks for email use that require careful operational mitigation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnews.gandi.net%2Fwp-content%2Fuploads%2F2017%2F06%2F2017_06_promo_xyz-1-1024x512.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 20:55 UTC | #30035</small>]]></content>
+  </entry>
   <entry>
     <title>Artex and the Proliferation of AI-Powered Cyberattacks</title>
     <link href="https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585" rel="alternate" />
