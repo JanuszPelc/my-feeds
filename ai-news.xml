@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T19:17:00+00:00</updated>
+  <updated>2026-12-10T20:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Sam Henri Gold Analyzes Proposals to Rearchitect iOS for AI Agents</title>
+    <link href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/" rel="alternate" />
+    <id>https://samhenri.gold/blog/20261209-rebuild-what-exactly/::v241</id>
+    <published>2026-12-10T20:06:00+00:00</published>
+    <updated>2026-12-10T20:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsamhenri.gold%2F.netlify%2Fimages%3Furl%3D_astro%252Fiphone-runs-os-x.CWMR6wUd.jpg%26w%3D800%26h%3D533%26dpl%3D6b19f24957125fcd048b36c5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/">samhenri.gold</a> | <a href="https://lobste.rs/s/d11dew/rebuild_what_exactly">lobsters</a></small></p><hr/><p>Sam Henri Gold analyzes recent public calls, specifically from Mark Gurman, to fundamentally rearchitect iOS for the AI era, questioning what such a software rewrite actually entails at the architectural level rather than merely altering the home screen app grid or user interface conventions and operating system infrastructure.</p><p>The essay argues that discussions around agentic computing often misunderstand applications as mere graphical rectangles rather than distribution units with specific entitlements and execution rules. Apple already possesses the necessary underlying platform infrastructure to introduce advanced background capabilities and system daemons without discarding core operating system foundations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamhenri.gold%2F.netlify%2Fimages%3Furl%3D_astro%252Fiphone-runs-os-x.CWMR6wUd.jpg%26w%3D800%26h%3D533%26dpl%3D6b19f24957125fcd048b36c5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 01:26 UTC | #29973</small>]]></content>
+  </entry>
   <entry>
     <title>AI Security Institute Publishes First Technical Best Practices for Frontier AI Development</title>
     <link href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices" rel="alternate" />

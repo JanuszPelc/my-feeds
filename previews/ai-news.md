@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Sam Henri Gold Analyzes Proposals to Rearchitect iOS for AI Agents</h2>
+<a name="story-29973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamhenri.gold%2F.netlify%2Fimages%3Furl%3D_astro%252Fiphone-runs-os-x.CWMR6wUd.jpg%26w%3D800%26h%3D533%26dpl%3D6b19f24957125fcd048b36c5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sam Henri Gold analyzes recent public calls, specifically from Mark Gurman, to fundamentally rearchitect iOS for the AI era, questioning what such a software rewrite actually entails at the architectural level rather than merely altering the home screen app grid or user interface conventions and operating system infrastructure.</p><p>The essay argues that discussions around agentic computing often misunderstand applications as mere graphical rectangles rather than distribution units with specific entitlements and execution rules. Apple already possesses the necessary underlying platform infrastructure to introduce advanced background capabilities and system daemons without discarding core operating system foundations.</p>
+<p>Dec 10 · <a href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/">samhenri.gold</a> | <a href="https://lobste.rs/s/d11dew/rebuild_what_exactly">lobsters</a></p>
+<br clear="all" />
+
 <h2>AI Security Institute Publishes First Technical Best Practices for Frontier AI Development</h2>
 <p>The UK AI Security Institute has published draft technical best practices for frontier AI development. The guidelines focus on three critical areas: monitoring high-risk internal deployments, ensuring transparency regarding AI research and development automation, and enforcing rigorous risk documentation for high-stakes activities.</p><p>Released as discussion documents rather than final rules, the framework asks developers to make testable safety claims, provide verifiable evidence, and maintain government transparency. These measures aim to support existing accords and ensure humans retain control over increasingly capable artificial intelligence systems.</p>
 <p>Dec 10 · <a href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices">aisi.gov.uk</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29836"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Ffour-principles-for-physically-interpretable-world-models-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>World Mechanics has launched as a research-focused artificial intelligence company with $30 million in pre-seed funding led by a16z. The San Francisco-based startup specializes in mechanistic interpretability, developing white-box tooling designed to help engineers peer inside the neural networks of physical AI models that control robots and machinery.</p><p>Co-founded by former researchers from Meta and Anthropic, the company aims to address safety and performance challenges in industries such as healthcare, aerospace, and manufacturing. By analyzing internal model representations, the team seeks to verify that autonomous systems behave predictably and reliably before deployment in complex real-world environments.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/">techcrunch.com</a> | <a href="https://www.newswire.ca/news-releases/world-mechanics-launches-with-30-million-usd-43-million-cad-to-build-interpretability-into-physical-ai-with-montreal-office-802217947.html">newswire.ca</a></p>
-<br clear="all" />
-
-<h2>Anthropic Releases Claude Explore Page for Sharing Team Artifacts</h2>
-<a name="story-29826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.claude.com%2F0dd1572dac37f5e1c2fe60460c25532074485c7a.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic has released a beta Explore page for Claude on the web and desktop, enabling users to discover and reuse artifacts created by their colleagues. The feature aims to reduce duplicate work by letting team members adapt shared mini-apps and tools to their specific requirements.</p><p>Company administrators can feature popular artifacts, and users choose whether to publish their creations to the organization's page. Alongside the internal team hub, Anthropic introduced a public page showcasing various creations, though the beta is currently unavailable in the EU and the U.K.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/">techcrunch.com</a> | <a href="https://claude.ai/explore">claude.ai</a> | <a href="https://news.ycombinator.com/item?id=50826993">hacker news</a></p>
 <br clear="all" />
 
 ---
