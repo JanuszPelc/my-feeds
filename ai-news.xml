@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Apple Releases HomeView 27.3 with Third-Party AI Chatbot Support</title>
+    <link href="https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/" rel="alternate" />
+    <id>https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/::v241</id>
+    <published>2026-12-11T01:01:00+00:00</published>
+    <updated>2026-12-11T01:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2F9to5mac.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2026%2F11%2Fhomeview-hand-touch.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/">9to5mac.com</a> | <a href="https://support.apple.com/127196">support.apple.com</a></small></p><hr/><p>Apple has released the HomeView 27.3 software update, introducing support for third-party conversational AI apps. Users can now access services like ChatGPT, Claude, and Gemini directly on their HomeView devices, provided the corresponding applications are installed on a paired iPhone running iOS 27.3.</p><p>The integration leverages Apple's framework for automatically porting eligible CarPlay apps to the smart home interface. Because these programs are essentially resized CarPlay applications rather than native integrations, their functionality remains basic, offering users a simple way to interact with AI models on the smart home screen.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5mac.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2026%2F11%2Fhomeview-hand-touch.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 06:44 UTC | #29958</small>]]></content>
+  </entry>
+  <entry>
     <title>GitLab Criticized for Hidden AI Context Blocks in Version 19.2 and Later</title>
     <link href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" rel="alternate" />
     <id>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/::v241</id>
