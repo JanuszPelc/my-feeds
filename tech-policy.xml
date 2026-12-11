@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-11T01:07:00+00:00</updated>
+  <updated>2026-12-11T09:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Rowan Digital Infrastructure Pauses Texas Data Center Project Amid Grid Audit</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a::v242</id>
+    <published>2026-12-11T09:14:00+00:00</published>
+    <updated>2026-12-11T09:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgproxy.divecdn.com%2Fru-tKRaiZKYcqVP3c8o06RsKQAHVi1E7Xh7cfNnG6wI%2Fg%3Ace%2Frs%3Afit%3A770%3A435%2FZ3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HcmVnQWJib3R0LmpwZw%3D%3D.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a">bloomberg.com</a></small></p><hr/><p>Rowan Digital Infrastructure has paused construction on its large data center project in Temple, Texas, following a state-ordered audit of the electrical grid interconnection queue. Company CEO Charley Daitch stated that the regulatory scrutiny would cause severe delays in connecting the facility to local power supplies.</p><p>The statewide review, directed by Texas Governor Greg Abbott, targets numerous proposed data centers seeking access to the ERCOT grid. This high-profile halt highlights growing friction between the massive electricity demands of artificial intelligence expansion and mounting concerns over regional grid reliability and infrastructure capacity.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgproxy.divecdn.com%2Fru-tKRaiZKYcqVP3c8o06RsKQAHVi1E7Xh7cfNnG6wI%2Fg%3Ace%2Frs%3Afit%3A770%3A435%2FZ3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HcmVnQWJib3R0LmpwZw%3D%3D.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 12:52 UTC | #29976</small>]]></content>
+  </entry>
   <entry>
     <title>Kirsten Davies Outlines Priorities During National Cyber Director Confirmation Hearing</title>
     <link href="https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-confirmation-hearing-senate/876994/" rel="alternate" />

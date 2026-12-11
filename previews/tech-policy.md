@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Rowan Digital Infrastructure Pauses Texas Data Center Project Amid Grid Audit</h2>
+<a name="story-29976"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgproxy.divecdn.com%2Fru-tKRaiZKYcqVP3c8o06RsKQAHVi1E7Xh7cfNnG6wI%2Fg%3Ace%2Frs%3Afit%3A770%3A435%2FZ3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HcmVnQWJib3R0LmpwZw%3D%3D.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Rowan Digital Infrastructure has paused construction on its large data center project in Temple, Texas, following a state-ordered audit of the electrical grid interconnection queue. Company CEO Charley Daitch stated that the regulatory scrutiny would cause severe delays in connecting the facility to local power supplies.</p><p>The statewide review, directed by Texas Governor Greg Abbott, targets numerous proposed data centers seeking access to the ERCOT grid. This high-profile halt highlights growing friction between the massive electricity demands of artificial intelligence expansion and mounting concerns over regional grid reliability and infrastructure capacity.</p>
+<p>Dec 11 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Kirsten Davies Outlines Priorities During National Cyber Director Confirmation Hearing</h2>
 <a name="story-29966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ntd.com%2Fassets%2Fuploads%2F2026%2F12%2Fid1190127-Kirsten-Davies-GettyImages-2267720183.jpg-900x506.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nominated national cyber director Kirsten Davies told lawmakers during a Senate confirmation hearing that she aims to accelerate threat information sharing, strengthen federal cybersecurity workforces, and modernize defenses against artificial intelligence threats. She emphasized cooperation between public agencies and private technology companies to protect critical infrastructure.</p><p>The hearing addressed mounting concerns over AI vulnerabilities and past federal personnel reductions. While Democratic senators questioned recent staffing cuts and Davies's past stock transactions, Davies defended administration policies, pledged transparent communication regarding AI vetting frameworks, and promised to prioritize underfunded rural utilities.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Anduril Selected to Build Autonomous Wingman Drones for British Army Apache Helicopters</h2>
 <p>Anduril Industries has reportedly been chosen to develop autonomous loyal wingman drones for the British Army's AH-64E Apache attack helicopters. The US-based defense technology firm successfully outcompeted established European rivals, including BAE Systems, securing a prominent position in the UK's next-generation military aviation program.</p><p>The selection of an American start-up for a sensitive defense project is expected to attract political and industry scrutiny. This decision intersects with recent government commitments to prioritize domestic suppliers for critical military capabilities, raising questions about procurement balance and international competition within the UK defense sector.</p>
 <p>Dec 9 · <a href="https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6">ft.com</a></p>
-<br clear="all" />
-
-<h2>Polymarket Sues Utah Over Prediction Market Ban, Citing First Amendment</h2>
-<a name="story-29818"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fmsid-130835030%2Cwidth-1200%2Cheight-900%2Coverlay-economictimes%2Fnews%2Finternational%2Fworld-news%2Fcompletely-insane-senate-drops-hammer-on-prediction-markets-passes-betting-ban-for-lawmakers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Polymarket US filed a federal lawsuit against the state of Utah to challenge its ban on prediction markets. The company argues that the platform functions as a publisher and that its event probabilities constitute protected speech under the First Amendment rather than illegal gambling.</p><p>The legal challenge targets Utah's strict enforcement against event wagering, which previously forced competitor Kalshi to suspend operations. While critics dismiss the lawsuit as a strategic maneuver to resume business, legal experts suggest political forecasting markets could receive robust constitutional protections.</p>
-<p>Dec 9 · <a href="https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/">wired.com</a> | <a href="https://news.ycombinator.com/item?id=50837925">hacker news</a></p>
 <br clear="all" />
 
 ---
