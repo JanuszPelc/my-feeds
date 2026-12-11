@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Audiomodern Releases Free Filterstep 2 for iPad</h2>
+<a name="story-30000"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2020%2F05%2FFilterstep-copy%401400x1050.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audiomodern has released Filterstep 2 for iPad, a free creative motion filter and rhythmic multi-effect application designed for mobile music production. The software features five distinct sequencing modes, independent stereo sequencing, and custom filter curves to generate evolving audio patterns and complex rhythmic variations.</p><p>Operating as both a standalone app and an AUv3 plug-in, the release incorporates five effect engines including Density, Drive, Crush, Comb, and Lo-Fi. It ships with 65 factory presets, 100 editable filter shapes, and MIDI control support, requiring iPadOS 13 or later for installation.</p>
+<p>Dec 11 · <a href="https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70516">kvraudio.com</a> | <a href="https://apps.apple.com/us/app/filterstep-2/id6793899152">apps.apple.com</a></p>
+<br clear="all" />
+
 <h2>Imaginando Releases LUME Free Music Visualizer</h2>
 <a name="story-29946"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flume-1-0-interface.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Imaginando has released LUME, a free music visualizer application designed for macOS and Windows systems. The software generates dynamic visuals by directly monitoring system audio output without requiring virtual audio cables, while also supporting microphone input, track tempo detection, and direct audio file playback.</p><p>Developed by the team behind the VS visual synthesizer, LUME includes fourteen built-in visuals and three custom color palettes. It features automatic visual switching, picture-in-picture functionality, and a battery saver option for laptops, running on modern operating systems equipped with compatible graphics processing units.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29888"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.rekkerd.org%2Fwp-content%2Fuploads%2F2026%2F12%2Ftonefall-HIEKKA-700x394.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer tonfall has released Hiekka, a free Max for Live plate reverb effect designed for Ableton Live. The unusual audio processor simulates a virtual steel plate covered in sand, where incoming audio signals excite virtual grains to produce distinctive ringing tones and resonant spatial textures.</p><p>The plugin follows the root notes and scales selected within Ableton Live, allowing users to adjust decay lengths from a bright 1.5 seconds to a dark 16-second tail. Available for macOS and Windows, the device requires Live Suite or Standard with Max for Live and is distributed via Gumroad.</p>
 <p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/hiekka-ableton-reverb/">bedroomproducersblog.com</a> | <a href="https://www.tonfall.studio/hiekka">tonfall.studio</a></p>
-<br clear="all" />
-
-<h2>NoiseAsh Audio Releases Heater 3 AI-Powered Channel Strip</h2>
-<a name="story-29891"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fheater-3-ui-perspective-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>NoiseAsh Audio has released Heater 3, a redesigned channel strip plugin featuring neural analog modeling and an artificial intelligence mixing assistant. The software combines seven freely reorderable processors with proprietary technologies designed to provide automated sound shaping and authentic analog saturation character.</p><p>The plugin includes thirty-seven saturation models derived from classic hardware consoles, tape machines, and vacuum tubes, alongside four analog-modeled compressors and parametric EQ options. Available for macOS and Windows in standard plugin formats, Heater 3 is currently offered at an introductory price of seventy-nine dollars.</p>
-<p>Dec 10 · <a href="https://www.kvraudio.com/news/noiseash-audio-releases-heater-3---ai-powered-channel-strip-with-neural-analog-modeling-70475?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70475">kvraudio.com</a> | <a href="https://noiseash.com/heater-3/">noiseash.com</a></p>
 <br clear="all" />
 
 ---
