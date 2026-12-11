@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>The Crow Hill Company Releases Bell Drifts Free Vaults Instrument</h2>
+<p>The Crow Hill Company has released Bell Drifts, a new free software addition to its ongoing Vaults series of virtual instruments. The plugin features aleatoric bell tremolandi recorded live from glockenspiels, vibraphones, and celestas, offering atmospheric and shifting mallet textures designed specifically for seasonal and cinematic music productions.</p><p>Like other releases in the collection, Bell Drifts is available as a free download for a limited introductory period before shifting into donationware. The instrument provides producers with lightweight, expressive controls designed to shape the organic movement, natural resonance, and chaotic character of the sampled bell performances.</p>
+<p>Dec 11 · <a href="https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/">bedroomproducersblog.com</a> | <a href="https://thecrowhillcompany.com/bell-drifts/">thecrowhillcompany.com</a></p>
+<br clear="all" />
+
 <h2>Audiomodern Releases Free Filterstep 2 for iPad</h2>
 <a name="story-30000"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2020%2F05%2FFilterstep-copy%401400x1050.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audiomodern has released Filterstep 2 for iPad, a free creative motion filter and rhythmic multi-effect application designed for mobile music production. The software features five distinct sequencing modes, independent stereo sequencing, and custom filter curves to generate evolving audio patterns and complex rhythmic variations.</p><p>Operating as both a standalone app and an AUv3 plug-in, the release incorporates five effect engines including Density, Drive, Crush, Comb, and Lo-Fi. It ships with 65 factory presets, 100 editable filter shapes, and MIDI control support, requiring iPadOS 13 or later for installation.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29887"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.soundshockaudio.com%2Fproducts%2Fmonster-strings%2Fthumb.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>D'Orchestra, a free virtual instrument from Fangtooth Instruments, reproduces the sound of a vintage Crumar Performer, the late-1970s Italian analog string and brass machine. The library is sampled from the hardware and ships as a 64-bit VST3 for Windows 10+ and macOS 11+, plus Audio Units on Mac, with no Kontakt player required.</p><p>Coverage notes three channels and three round robins per key across the 49-key instrument's range, aiming at the warm, slightly unstable string-pad character associated with 1970s string machines — the same instrument Duran Duran's Nick Rhodes favored. Free downloads of this kind typically carry an activation/registration step on the developer's site.</p>
 <p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/">bedroomproducersblog.com</a> | <a href="https://www.fangtoothinstruments.com/dorchestra">fangtoothinstruments.com</a></p>
-<br clear="all" />
-
-<h2>tonfall Releases Hiekka Free Plate Reverb for Ableton Live</h2>
-<a name="story-29888"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.rekkerd.org%2Fwp-content%2Fuploads%2F2026%2F12%2Ftonefall-HIEKKA-700x394.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer tonfall has released Hiekka, a free Max for Live plate reverb effect designed for Ableton Live. The unusual audio processor simulates a virtual steel plate covered in sand, where incoming audio signals excite virtual grains to produce distinctive ringing tones and resonant spatial textures.</p><p>The plugin follows the root notes and scales selected within Ableton Live, allowing users to adjust decay lengths from a bright 1.5 seconds to a dark 16-second tail. Available for macOS and Windows, the device requires Live Suite or Standard with Max for Live and is distributed via Gumroad.</p>
-<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/hiekka-ableton-reverb/">bedroomproducersblog.com</a> | <a href="https://www.tonfall.studio/hiekka">tonfall.studio</a></p>
 <br clear="all" />
 
 ---
