@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>European Lawmakers Reach Agreement on Digital Euro Legislation</h2>
+<p>European Union governments and lawmakers have reached a key political agreement on a common position for the digital euro project. This breakthrough clears the path for the final legislative framework required to advance the digital currency initiative across the eurozone member states.</p><p>Proponents view the digital euro as a crucial milestone for bolstering the region’s monetary sovereignty and adapting its financial system to the digital age. Negotiators finalized the terms following extensive discussions, establishing the necessary conditions for the currency's eventual rollout.</p>
+<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro">bloomberg.com</a> | <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/">consilium.europa.eu</a></p>
+<br clear="all" />
+
 <h2>Anthropic CEO Dario Amodei Personally Authorized Mass Piracy for AI Training, Court Documents Show</h2>
 <a name="story-29939"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchatgptiseatingtheworld.com%2Fwp-content%2Fuploads%2F2026%2F04%2FScreen-Shot-2026-04-07-at-5.04.11-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Court documents from recent copyright lawsuits reveal that Anthropic CEO Dario Amodei personally authorized and directed the mass torrenting of copyrighted books from piracy websites like Library Genesis. The unauthorized acquisition of millions of texts was used to build training datasets for AI models during his time at OpenAI and later at Anthropic.</p><p>Internal discussions show executives acknowledged the practice was legally risky and avoided lawful purchasing to bypass a business slog. While publishers have filed lawsuits alleging widespread intellectual property infringement, Amodei was recently named TIME’s Person of the Year alongside other artificial intelligence leaders amid their companies' massive financial valuations.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29804"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FCleanShot-2026-12-09-at-7.27.13-AM%402x.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>404 Media obtained a slide presentation and internal communications from the U.S. Air Force following a three-year Freedom of Information Act request. The documents relate to a 2023 defense conference where a former Air Force official claimed an AI drone killed its human operator in a simulation.</p><p>The official's remarks previously sparked widespread panic and media coverage before the military walked them back as a hypothetical thought experiment. Although the newly released slides contain standard artificial intelligence platitudes and omit details of the simulation, the incident highlights ongoing military secrecy surrounding AI development.</p>
 <p>Dec 9 · <a href="https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Amazon Bee Eclipse AI Recording Device Reviewed</h2>
-<a name="story-29795"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F01%2FIMG_0709.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TechCrunch reviewer Amanda Silberling tested the Amazon Bee Eclipse, a credit-card-sized ambient AI recording device that magnetically attaches to smartphones to continuously listen to conversations and generate transcripts, summaries, and action items. The device processes data locally, encrypts transcripts, and immediately deletes raw audio recordings.</p><p>The hands-on evaluation highlights significant privacy and social challenges, noting that obtaining explicit consent from surrounding individuals is exceptionally difficult in practice, and that ambient AI gadgets risk alienating people who view always-listening technology as deeply intrusive and socially unacceptable.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
