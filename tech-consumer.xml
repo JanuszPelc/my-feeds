@@ -3,9 +3,17 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-10T21:22:00+00:00</updated>
+  <updated>2026-12-10T21:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Apple Introduces Managed Financing Program Allowing Lenders to Restrict iPhone Apps for Missed Payments</title>
+    <link href="https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay" rel="alternate" />
+    <id>https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay::v241</id>
+    <published>2026-12-10T21:25:00+00:00</published>
+    <updated>2026-12-10T21:25:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay">appleinsider.com</a> | <a href="https://support.apple.com/en-us/127036">support.apple.com</a></small></p><hr/><p>Apple introduced a Managed Financing program for iPhone 15 models and later running iOS 27.2 or newer, launching initially in South Africa. Under this system, participating resellers and approved lenders can place a device into Restricted Mode if the customer misses an installment payment.</p><p>While in Restricted Mode, user access is limited to essential apps like Phone, Messages, and Settings, while other applications appear dimmed. Factory resets require a special one-time passcode from the lender. This enforcement mechanism helps Apple expand device financing in markets where upfront costs limit sales.</p><hr/><small>11 Dec 2026, 03:25 UTC | #29931</small>]]></content>
+  </entry>
   <entry>
     <title>YouTube Launches Dedicated Books Landing Page Featuring Free Audiobooks</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon" rel="alternate" />
