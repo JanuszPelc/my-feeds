@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Kirsten Davies Outlines Priorities During National Cyber Director Confirmation Hearing</h2>
+<a name="story-29966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ntd.com%2Fassets%2Fuploads%2F2026%2F12%2Fid1190127-Kirsten-Davies-GettyImages-2267720183.jpg-900x506.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nominated national cyber director Kirsten Davies told lawmakers during a Senate confirmation hearing that she aims to accelerate threat information sharing, strengthen federal cybersecurity workforces, and modernize defenses against artificial intelligence threats. She emphasized cooperation between public agencies and private technology companies to protect critical infrastructure.</p><p>The hearing addressed mounting concerns over AI vulnerabilities and past federal personnel reductions. While Democratic senators questioned recent staffing cuts and Davies's past stock transactions, Davies defended administration policies, pledged transparent communication regarding AI vetting frameworks, and promised to prioritize underfunded rural utilities.</p>
+<p>Dec 11 · <a href="https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-confirmation-hearing-senate/876994/">cybersecuritydive.com</a></p>
+<br clear="all" />
+
 <h2>Private Equity Acquisition of Veterinary Clinics Raises Concerns in Berkeley</h2>
 <p>After his dog died at a corporate-owned Berkeley veterinary hospital, a local pet owner founded a tracking website to expose private equity's growing control over animal care. Vets and pet owners report rising costs, reduced staff, and declining service quality as corporations acquire long-standing independent clinics.</p><p>Corporate consolidators and private equity firms now own a quarter of general veterinary practices and over seventy-five percent of specialty emergency centers nationwide. In response to soaring prices and corporate management practices, some local veterinarians are launching independent clinics to restore a personalized, family-oriented approach to animal care.</p>
 <p>Dec 11 · <a href="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care">berkeleyside.org</a> | <a href="https://news.ycombinator.com/item?id=50842022">hacker news</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29818"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fmsid-130835030%2Cwidth-1200%2Cheight-900%2Coverlay-economictimes%2Fnews%2Finternational%2Fworld-news%2Fcompletely-insane-senate-drops-hammer-on-prediction-markets-passes-betting-ban-for-lawmakers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Polymarket US filed a federal lawsuit against the state of Utah to challenge its ban on prediction markets. The company argues that the platform functions as a publisher and that its event probabilities constitute protected speech under the First Amendment rather than illegal gambling.</p><p>The legal challenge targets Utah's strict enforcement against event wagering, which previously forced competitor Kalshi to suspend operations. While critics dismiss the lawsuit as a strategic maneuver to resume business, legal experts suggest political forecasting markets could receive robust constitutional protections.</p>
 <p>Dec 9 · <a href="https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/">wired.com</a> | <a href="https://news.ycombinator.com/item?id=50837925">hacker news</a></p>
-<br clear="all" />
-
-<h2>Senator Josh Hawley Introduces Moratorium on AI Data Centers Act</h2>
-<a name="story-29833"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZHRA60WEAEpBtg%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Senator Josh Hawley introduced the Moratorium on AI Data Centers Act, proposing a one-year federal pause on the construction and upgrading of artificial intelligence data facilities. The bill aims to protect local utility ratepayers from escalating electricity bills driven by massive power demands from new tech infrastructure.</p><p>Under the legislation, data centers can bypass the freeze only by meeting strict conditions, including covering all utility costs, disclosing financial incentives, offering community input opportunities, barring non-disclosure agreements, and paying a premium for property acquired via eminent domain. Hawley is the first Republican senator to propose such a moratorium.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">techcrunch.com</a> | <a href="https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/">hawley.senate.gov</a></p>
 <br clear="all" />
 
 ---
