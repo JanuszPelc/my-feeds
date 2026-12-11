@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Launches Pilot Allowing AI Ultra Subscribers to Use Gemini 4 in Coding Agents</h2>
+<a name="story-29922"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Foriginal_images%2FCustomize_Chrome_Inline.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google launched a pilot program enabling Google AI Ultra subscribers to access Gemini 4 models directly within several third-party coding agents, including Amp, Vercel's fx, and Hermes Agent. Running through January 9, 2027, the trial grants participants a separate monthly allowance without impacting their existing usage limits.</p><p>The integration provides four Gemini 4 tiers tailored for tasks ranging from everyday interactive coding to complex debugging and long-horizon projects. Eligible users include individual subscribers with personal accounts, while workspace and family group members must connect a paid API key to participate.</p>
+<p>Dec 10 · <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50830140">hacker news</a></p>
+<br clear="all" />
+
 <h2>Sam Henri Gold Analyzes Proposals to Rearchitect iOS for AI Agents</h2>
 <a name="story-29973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamhenri.gold%2F.netlify%2Fimages%3Furl%3D_astro%252Fiphone-runs-os-x.CWMR6wUd.jpg%26w%3D800%26h%3D533%26dpl%3D6b19f24957125fcd048b36c5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sam Henri Gold analyzes recent public calls, specifically from Mark Gurman, to fundamentally rearchitect iOS for the AI era, questioning what such a software rewrite actually entails at the architectural level rather than merely altering the home screen app grid or user interface conventions and operating system infrastructure.</p><p>The essay argues that discussions around agentic computing often misunderstand applications as mere graphical rectangles rather than distribution units with specific entitlements and execution rules. Apple already possesses the necessary underlying platform infrastructure to introduce advanced background capabilities and system daemons without discarding core operating system foundations.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Weight Space Labs Releases Theta Foundation Model for Neural Network Weights</h2>
 <p>Weight Space Labs has introduced Theta, a three-billion-parameter foundation model trained directly on neural network weights. Built as a variational autoencoder, Theta processes open-weight models from Hugging Face by encoding network weights into a smooth latent space and decoding them back into functional weights.</p><p>The model tokenizes neuron weights and uses language-augmented positional embeddings to handle thousands of diverse architectures. Researchers demonstrate that Theta enables tasks such as model embedding, reconstruction, latent-space refinement, and training convolutional networks directly through latent optimization without relying on standard gradient updates on the raw weights.</p>
 <p>Dec 10 · <a href="https://weightspacelabs.ai/theta/">weightspacelabs.ai</a> | <a href="https://news.ycombinator.com/item?id=50823377">hacker news</a></p>
-<br clear="all" />
-
-<h2>World Mechanics Launches With $30 Million to Build Physical AI Interpretability Tools</h2>
-<a name="story-29836"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoonlight-paper-snapshot.s3.ap-northeast-2.amazonaws.com%2Farxiv%2Ffour-principles-for-physically-interpretable-world-models-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>World Mechanics has launched as a research-focused artificial intelligence company with $30 million in pre-seed funding led by a16z. The San Francisco-based startup specializes in mechanistic interpretability, developing white-box tooling designed to help engineers peer inside the neural networks of physical AI models that control robots and machinery.</p><p>Co-founded by former researchers from Meta and Anthropic, the company aims to address safety and performance challenges in industries such as healthcare, aerospace, and manufacturing. By analyzing internal model representations, the team seeks to verify that autonomous systems behave predictably and reliably before deployment in complex real-world environments.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/">techcrunch.com</a> | <a href="https://www.newswire.ca/news-releases/world-mechanics-launches-with-30-million-usd-43-million-cad-to-build-interpretability-into-physical-ai-with-montreal-office-802217947.html">newswire.ca</a></p>
 <br clear="all" />
 
 ---

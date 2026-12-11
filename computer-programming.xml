@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-10T17:00:00+00:00</updated>
+  <updated>2026-12-10T20:10:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>iDroid Open-Source Project Runs Unmodified iOS Natively on Android Devices</title>
+    <link href="https://github.com/tiann/iDroid" rel="alternate" />
+    <id>https://github.com/tiann/iDroid::v241</id>
+    <published>2026-12-10T20:10:00+00:00</published>
+    <updated>2026-12-10T20:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F2rvs0jzveyo61.jpg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D5b50eac661fb5c8abbde3ef740fe2b32af48b352&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/tiann/iDroid">github.com</a> | <a href="https://news.ycombinator.com/item?id=50833569">hacker news</a></small></p><hr/><p>The iDroid open-source project enables users to run unmodified Apple iOS natively on arm64 Android devices inside an ordinary application. Operating without root access, system flashing, or CPU emulation, the software utilizes a custom kernel replacement called ikernel to intercept system calls and execute iOS processes directly on the host hardware.</p><p>Designed as an early-stage work in progress, iDroid supports hardware-accelerated graphics via Vulkan translation and shares the host device's network connection. While users can install unencrypted .ipa application builds and boot to the Home Screen within a minute, the project requires specific processor capabilities, substantial storage, and downloaded firmware.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F2rvs0jzveyo61.jpg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D5b50eac661fb5c8abbde3ef740fe2b32af48b352&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 02:02 UTC | #29974</small>]]></content>
+  </entry>
   <entry>
     <title>Qwen-SVG Generates Vision, Language, and Audio via Code Representation</title>
     <link href="https://github.com/QwenLM/Qwen-SVG" rel="alternate" />

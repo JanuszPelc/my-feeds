@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>iDroid Open-Source Project Runs Unmodified iOS Natively on Android Devices</h2>
+<a name="story-29974"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F2rvs0jzveyo61.jpg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D5b50eac661fb5c8abbde3ef740fe2b32af48b352&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The iDroid open-source project enables users to run unmodified Apple iOS natively on arm64 Android devices inside an ordinary application. Operating without root access, system flashing, or CPU emulation, the software utilizes a custom kernel replacement called ikernel to intercept system calls and execute iOS processes directly on the host hardware.</p><p>Designed as an early-stage work in progress, iDroid supports hardware-accelerated graphics via Vulkan translation and shares the host device's network connection. While users can install unencrypted .ipa application builds and boot to the Home Screen within a minute, the project requires specific processor capabilities, substantial storage, and downloaded firmware.</p>
+<p>Dec 10 · <a href="https://github.com/tiann/iDroid">github.com</a> | <a href="https://news.ycombinator.com/item?id=50833569">hacker news</a></p>
+<br clear="all" />
+
 <h2>Qwen-SVG Generates Vision, Language, and Audio via Code Representation</h2>
 <p>Qwen-SVG is a multimodal framework that generates visuals, language, and audio using a shared code representation based on scalable vector graphics. By translating images, animated video, text layouts, and audio waveforms into structured code such as SVG paths, gradients, and cosine coefficients, it bridges semantic gaps across modalities.</p><p>The system employs specialized components including CodeImage for appearance, CodeVideo for motion, CodeLanguage for subtitles and calligraphy, and CodeAudio for sound reconstruction via a JavaScript decoder. This approach transforms multimodal generation from implicit continuous signals into readable, editable, and executable structural code for enhanced control.</p>
 <p>Dec 10 · <a href="https://github.com/QwenLM/Qwen-SVG">github.com</a> | <a href="https://news.ycombinator.com/item?id=50837516">hacker news</a></p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.righto.com%2Fimages%2F8087-log%2F8087-datapath-zoom-diagram2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ken Shirriff examines the microcode and circuitry behind the Intel 8087 floating-point coprocessor's logarithm instructions, which are among its most complex operations. By analyzing high-resolution die photographs, he explores how the chip computes transcendental functions using a hybrid algorithm combining CORDIC techniques and rational polynomial approximations.</p><p>The article traces the historical roots of the 8087's logarithm algorithm back to Henry Briggs's 1617 mathematical tables and subsequent developments by John Meggitt and Hewlett-Packard. It also evaluates and disputes a claim that physicist Richard Feynman invented the bitwise logarithm algorithm while working on the Manhattan Project.</p>
 <p>Dec 9 · <a href="https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html">righto.com</a> | <a href="https://lobste.rs/s/g2hqby/inside_intel_8087_chip_logarithm">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50819142">hacker news</a></p>
-<br clear="all" />
-
-<h2>Mihalis Tsoukalos: When to Choose C, Rust, Go or Zig for Systems Programming</h2>
-<a name="story-29751"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1155%2F1%2ARM7gPjdrUJdgTGtiyR4AoA.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Tsoukalos lays out his decision rules for four systems languages: C for patching existing C projects and microcontrollers with vendor-only C compilers; Rust for untrusted-input parsers and crypto libraries where compile-time memory safety matters; Go for network services and CLI tools using cobra and viper; Zig for small UNIX tools, explicit memory control, and direct C ABI interoperability.</p><p>The post ends with a prioritized question checklist and notes the languages are complementary: Zig compiles C files, Rust and Go can call C, and the zig cc command cross-compiles C without extra setup. Caveats include Zig's pre-1.0 breakage, such as @cImport() being removed in 0.17, and cgo complicating Go builds.</p>
-<p>Dec 9 · <a href="https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/">mtsoukalos.eu</a> | <a href="https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job">lobsters</a></p>
 <br clear="all" />
 
 ---
