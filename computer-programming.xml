@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-11T01:06:00+00:00</updated>
+  <updated>2026-12-11T09:12:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Evangelion UI: 41 React Components for Alarms, Telemetry and Control Rooms</title>
+    <link href="https://www.ff.bio/ui/evangelion" rel="alternate" />
+    <id>https://www.ff.bio/ui/evangelion::v242</id>
+    <published>2026-12-11T09:12:00+00:00</published>
+    <updated>2026-12-11T09:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffiles.ably.io%2Fghost%2Fprod%2F2023%2F11%2Fbest-react-component-libraries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ff.bio/ui/evangelion">ff.bio</a> | <a href="https://news.ycombinator.com/item?id=50842081">hacker news</a></small></p><hr/><p>Evangelion UI is a React component library of 41 accessible components for building alarm, telemetry and control-room interfaces, styled after the NERV/MAGI screens of Neon Genesis Evangelion. The components ship in three themes — ORIGINAL, MODERN and MONO — are MIT licensed, and are intended to be copied directly into a project and modified rather than installed as a dependency.</p><p>The showcase page demonstrates the aesthetic in detail: bilingual English/Japanese labels, synchro-ratio and A.T. field gauges, phase monitors with drift and offset readouts, power-draw and core-output charts, sector telemetry tables with temperature and status codes, and combat-style checklists. It is distinct from NERV-UI, a separate Evangelion-inspired React library.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.ably.io%2Fghost%2Fprod%2F2023%2F11%2Fbest-react-component-libraries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 10:58 UTC | #29989</small>]]></content>
+  </entry>
   <entry>
     <title>Nix-Quiz Programming Language Testing Tool Released</title>
     <link href="https://figsoda.github.io/nix-quiz/" rel="alternate" />

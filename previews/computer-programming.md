@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Evangelion UI: 41 React Components for Alarms, Telemetry and Control Rooms</h2>
+<a name="story-29989"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.ably.io%2Fghost%2Fprod%2F2023%2F11%2Fbest-react-component-libraries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Evangelion UI is a React component library of 41 accessible components for building alarm, telemetry and control-room interfaces, styled after the NERV/MAGI screens of Neon Genesis Evangelion. The components ship in three themes — ORIGINAL, MODERN and MONO — are MIT licensed, and are intended to be copied directly into a project and modified rather than installed as a dependency.</p><p>The showcase page demonstrates the aesthetic in detail: bilingual English/Japanese labels, synchro-ratio and A.T. field gauges, phase monitors with drift and offset readouts, power-draw and core-output charts, sector telemetry tables with temperature and status codes, and combat-style checklists. It is distinct from NERV-UI, a separate Evangelion-inspired React library.</p>
+<p>Dec 11 · <a href="https://www.ff.bio/ui/evangelion">ff.bio</a> | <a href="https://news.ycombinator.com/item?id=50842081">hacker news</a></p>
+<br clear="all" />
+
 <h2>Nix-Quiz Programming Language Testing Tool Released</h2>
 <a name="story-29986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgetnix.io%2Fog-what-is-nix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nix-quiz is an interactive web-based quiz designed to test knowledge of the Nix programming language. It features twelve specialized topic subpages covering advanced or complex language mechanics, along with a score counter and navigation controls for resetting, revealing answers, and advancing questions.</p><p>The application provides developers with a targeted way to evaluate their understanding of edge cases and specific features within the Nix ecosystem. The source code for the quiz is publicly available on GitHub under the Mozilla Public License 2.0.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29870"><img src="https://wsrv.nl/?url=https%3A%2F%2Fadispring.github.io%2F2016%2F10%2F24%2FTransducers-Explained-Part-1%2Ftransduce.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Joseph Junker’s blog post explores how to build a composable, typed data transformation toolkit in TypeScript using continuation-passing style. By iteratively refining transformation functions, the piece demonstrates how to achieve effect polymorphism and lazy evaluation without the performance overhead of intermediate object allocations common in standard iterators.</p><p>The analysis details the step-by-step derivation of transducers from basic mapping functions to advanced features like stateful transformations and early termination. While mirroring Clojure's generalized reduce approach, the implementation provides insights into static typing tradeoffs and internal mutability within functional programming paradigms.</p>
 <p>Dec 10 · <a href="https://jnkr.tech/blog/deriving-transducers">jnkr.tech</a> | <a href="https://lobste.rs/s/undly4/deriving_transducers">lobsters</a></p>
-<br clear="all" />
-
-<h2>Installing NetBSD 11.1 on an HP Jornada 680</h2>
-<a name="story-29854"><img src="https://wsrv.nl/?url=https%3A%2F%2Foldcrap.org%2Fwp-content%2Fuploads%2F2022%2F12%2Fdsc_6409.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A technical guide details the manual installation process for bringing NetBSD 11.1 to a vintage Windows CE-era HP Jornada 680 palmtop computer. Because standard automated installation tools fail on this low-powered architecture, completing the setup requires carefully executed manual disk partitioning and configuration steps.</p><p>The procedure requires preparing a CompactFlash card with a primary FAT32 partition to host the Windows CE bootloader and NetBSD kernel, combined with a separate root filesystem and swap space. Users must boot Windows CE initially before executing the hpcboot utility to run the Unix system.</p>
-<p>Dec 9 · <a href="https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/">journal.bsd.cafe</a> | <a href="https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680">lobsters</a></p>
 <br clear="all" />
 
 ---
