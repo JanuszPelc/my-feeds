@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-11T16:13:00+00:00</updated>
+  <updated>2026-12-11T16:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Tesla Self-Driving Software Backed by Majority of Europeans in Survey Ahead of EU Vote</title>
+    <link href="https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/" rel="alternate" />
+    <id>https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/::v242</id>
+    <published>2026-12-11T16:55:00+00:00</published>
+    <updated>2026-12-11T16:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcyprus-mail.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11T070009Z_616018326_RC23RKACIK1Z_RTRMADP_3_TESLA-AUTONOMOUS-EUROPE-SURVEY.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/">reuters.com</a></small></p><hr/><p>A new survey of more than 5,000 adults across six European countries indicates that 52% of respondents support Tesla's self-driving software, while 33% oppose the technology and 14% remain undecided. The findings highlight significant regional discussion regarding autonomous vehicle adoption as the European Union prepares for a critical regulatory vote.</p><p>The upcoming European Union vote will determine type approval for the assisted driving system across member states following required technical adjustments, such as dropping the full self-driving moniker and capping speed-limit offsets. Public opinion remains polarized as automakers push for broader autonomous vehicle access within European markets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyprus-mail.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11T070009Z_616018326_RC23RKACIK1Z_RTRMADP_3_TESLA-AUTONOMOUS-EUROPE-SURVEY.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 23:09 UTC | #29996</small>]]></content>
+  </entry>
   <entry>
     <title>TRACE Act Proposes Registration Requirements for Open-Source AI Platforms</title>
     <link href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" rel="alternate" />
