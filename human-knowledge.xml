@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-10T19:07:00+00:00</updated>
+  <updated>2026-12-11T09:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Nick Alexander Examines the Decline of Focused Attention in the Digital Age</title>
+    <link href="https://nickalexander.org/attention-really-is-all-you-need.html" rel="alternate" />
+    <id>https://nickalexander.org/attention-really-is-all-you-need.html::v242</id>
+    <published>2026-12-11T09:21:00+00:00</published>
+    <updated>2026-12-11T09:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnickalexander.org%2Fassets%2Fimages%2Fmedia%2Fattention-messages-per-day.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://nickalexander.org/attention-really-is-all-you-need.html">nickalexander.org</a> | <a href="https://news.ycombinator.com/item?id=50843521">hacker news</a></small></p><hr/><p>Nick Alexander's essay explores how human attention has declined to historic lows due to the constant presence of smartphones and digital distractions. Contrasting modern productivity metrics with historical examples of deep contemplation, the author argues that true creative and intellectual work requires sustained, uninterrupted focus.</p><p>Drawing parallels to George Orwell's telescreens and Aldous Huxley's soma, the piece suggests that modern pocket devices combine both surveillance and voluntary distraction. The author contends that an economy valuing deep attention over rapid output would foster higher-quality craftsmanship and a more deliberate, fulfilling approach to labor.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnickalexander.org%2Fassets%2Fimages%2Fmedia%2Fattention-messages-per-day.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 13:33 UTC | #29999</small>]]></content>
+  </entry>
   <entry>
     <title>Why Meteor Showers Occur at Predictable Times Every Year</title>
     <link href="https://theconversation.com/why-do-meteor-showers-happen-at-the-same-time-every-year-297500" rel="alternate" />
