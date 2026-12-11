@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-10T20:13:00+00:00</updated>
+  <updated>2026-12-10T23:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Runlayer Raises $90 Million Series B Funding Led by Iconiq</title>
+    <link href="https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls" rel="alternate" />
+    <id>https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls::v241</id>
+    <published>2026-12-10T23:37:00+00:00</published>
+    <updated>2026-12-10T23:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F622611a2b23d0e6b270fba81%2F69d8cfc52b1bda9a18a8fc2c_g%C3%B6rsel_2026-04-10_132405431.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls">theinformation.com</a> | <a href="https://www.runlayer.com/blog/series-b">runlayer.com</a></small></p><hr/><p>Enterprise AI agent monitoring and governance startup Runlayer has raised a $90 million Series B funding round led by Iconiq. The investment values the company at $850 million post-money, pushing its total capital raised past $132 million as demand for agent controls accelerates.</p><p>The funding round reportedly includes backing from Microsoft CEO Satya Nadella, positioning the startup as a notable competitor to Microsoft's own enterprise agent control initiatives. Runlayer provides software tools for organizations to manage, secure, and monitor autonomous AI agents deployed across corporate networks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F622611a2b23d0e6b270fba81%2F69d8cfc52b1bda9a18a8fc2c_g%C3%B6rsel_2026-04-10_132405431.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 05:48 UTC | #29951</small>]]></content>
+  </entry>
   <entry>
     <title>IBM Projects $30 Billion in Annual Quantum Revenue Potential Within a Decade</title>
     <link href="https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Runlayer Raises $90 Million Series B Funding Led by Iconiq</h2>
+<a name="story-29951"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F622611a2b23d0e6b270fba81%2F69d8cfc52b1bda9a18a8fc2c_g%C3%B6rsel_2026-04-10_132405431.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Enterprise AI agent monitoring and governance startup Runlayer has raised a $90 million Series B funding round led by Iconiq. The investment values the company at $850 million post-money, pushing its total capital raised past $132 million as demand for agent controls accelerates.</p><p>The funding round reportedly includes backing from Microsoft CEO Satya Nadella, positioning the startup as a notable competitor to Microsoft's own enterprise agent control initiatives. Runlayer provides software tools for organizations to manage, secure, and monitor autonomous AI agents deployed across corporate networks.</p>
+<p>Dec 10 · <a href="https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls">theinformation.com</a> | <a href="https://www.runlayer.com/blog/series-b">runlayer.com</a></p>
+<br clear="all" />
+
 <h2>IBM Projects $30 Billion in Annual Quantum Revenue Potential Within a Decade</h2>
 <a name="story-29924"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vantagemarkets.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIBM_2026-12-04_09-44-01-1024x576.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>International Business Machines projects its annual quantum revenue potential will reach $30 billion within a decade. Announced during the company's Quantum Day investor event in New York, the projection accompanies a broader roadmap detailing ongoing progress toward fault-tolerant quantum computing systems and commercial scaling.</p><p>The company previously committed more than $10 billion to quantum investments over five years and recently acquired research firm HRL Laboratories. IBM currently operates the world's largest fleet of quantum computers and holds a leading position in developing post-quantum cryptography standards to secure enterprise infrastructure.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29753"><img src="https://wsrv.nl/?url=https%3A%2F%2Fascendants.in%2Fwp-content%2Fuploads%2F2026%2F01%2FPHOTO-2026-01-28-21-46-33-e1769617253930.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PaleBlueDot AI lenders, including Brookfield Asset Management and Tor Investment Management, are pressing the neocloud startup to replace Chinese clients at Asian data center facilities. The pressure targets popular social media platform Xiaohongshu, serving as a key offtaker at sites in South Korea and Japan.</p><p>The push stems from growing regulatory risks and recent United States restrictions aimed at limiting remote access to advanced artificial intelligence chips. By urging the removal of Chinese customers, financial backers seek to navigate tightening compliance mandates affecting cross-border technology infrastructure financing.</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Navi Raises Additional $100 Million in Series B Led by Elevation Capital and Prosus</h2>
-<a name="story-29745"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F2%2Febefb4a0b2a011edb86579ca40e04503%2FCopyofNewPPTTemplates62-1737980102754.jpg%3Fmode%3Dfit%26crop%3Dfaces%26ar%3D16%3A9%26format%3Dauto%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Navi Limited raised an additional $100 million in a Series B round led by Elevation Capital and Prosus, bringing Elevation on as a new institutional investor and deepening Prosus' stake in the Sachin Bansal-founded fintech. The round follows Prosus' $100 million investment in August 2026, Navi's first institutional capital raise.</p><p>Navi Finserv reported net profit of Rs 237.6 crore in Q2 FY27, up 9.4x year-on-year, with revenue from operations rising 90.6% to Rs 1,079.4 crore; first-half net profit climbed 434.1% to Rs 436.8 crore. Group lending AUM exceeded Rs 23,000 crore as of June 2026, and its UPI app logged over 110 crore monthly transactions in September 2026.</p>
-<p>Dec 9 · <a href="https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014">entrackr.com</a></p>
 <br clear="all" />
 
 ---
