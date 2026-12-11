@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Ron Garret Recounts Avis Rental Dispute Over False Vehicle Damage Claim</h2>
+<a name="story-29979"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.icarhireinsurance.com%2Fimages%2Fjch-optimize%2Fng%2Fimages_blog_avis-rental-car-document-collision-damage-waiver-loss-damage-waiver.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ron Garret rented a Dodge Hornet from Avis in Seattle, which overheated and was towed in Oregon. Months later, Avis and a collection firm billed him nearly $18,000 for a total loss due to alleged hail damage, despite photographic evidence and auction records showing no such damage.</p><p>The author successfully disputed the initial rental charges through his bank, triggering a cascade of automated collection letters and rental blacklisting. He argues that broken corporate customer service systems and automated processes threaten consumers' ability to challenge erroneous corporate claims safely.</p>
+<p>Dec 10 · <a href="https://blog.rongarret.info/2026/12/worst-car-rental-ever.html">blog.rongarret.info</a> | <a href="https://news.ycombinator.com/item?id=50843242">hacker news</a></p>
+<br clear="all" />
+
 <h2>US Air Force Restricts Platform One Access Following Discovery of Chinese-Made Code</h2>
 <p>The US Air Force has restricted access to its flagship software delivery platform, Platform One, following disclosures from AI startup American Intelligence. The firm reported that components within the Iron Bank container images rely on code originating from Chinese companies including Alibaba, Tencent, Huawei, and Baidu.</p><p>The security lockdown follows heightened scrutiny over military software infrastructure and supply chain vulnerabilities. American Intelligence stated it privately disclosed the findings to the Air Force weeks prior before publishing its detailed supply chain assessment.</p>
 <p>Dec 10 · <a href="https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/">reuters.com</a> | <a href="https://www.americanintelligence.com/news/iron-bank-supply-chain-findings">americanintelligence.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29794"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpostcutoff.com%2Fe%2F2026-12-08-doj-superseding-indictment-megaspeed-shao-nvidia-servers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Megaspeed stated that Chinese businessman Shuwei Shao, whom the United States Department of Justice recently accused of conspiring to divert restricted Nvidia-equipped servers to China, has never been employed by the firm. The company forcefully distanced itself from Shao following the unsealing of federal charges.</p><p>The Justice Department's superseding indictment alleges that defendants worked to route critical American artificial intelligence technology overseas. This enforcement action highlights aggressive ongoing efforts by federal regulators to crack down on illicit technology transfers and protect vulnerable semiconductor supply chains from foreign diversion.</p>
 <p>Dec 9 · <a href="https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ygqr0u/us_charges_3_men_with_diverting_nvidia_gpus_to/">r/technology</a></p>
-<br clear="all" />
-
-<h2>US Examines AWS and Microsoft Role in Chinese Access to AI Chips and Models</h2>
-<a name="story-29791"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdmxvlyap9srmn.cloudfront.net%2Farticle%2Fpictures%2Ff3ece7b1-1648-4472-af80-035155ada879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>US officials are investigating whether major American cloud service providers Amazon Web Services and Microsoft are facilitating access for Chinese entities to restricted Nvidia servers and advanced artificial intelligence models. The scrutiny focuses on how foreign users leverage cloud infrastructure to bypass existing export controls.</p><p>This inquiry highlights ongoing policy challenges regarding remote access to advanced computing power through overseas data centers. Policymakers are increasingly targeting cloud loopholes that potentially undermine national security restrictions on American semiconductor technology and generative artificial intelligence capabilities deployed by adversarial entities globally.</p>
-<p>Dec 9 · <a href="https://www.culpium.com/p/us-examining-aws-microsoft-role-in">culpium.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-10T23:26:00+00:00</updated>
+  <updated>2026-12-10T23:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Ron Garret Recounts Avis Rental Dispute Over False Vehicle Damage Claim</title>
+    <link href="https://blog.rongarret.info/2026/12/worst-car-rental-ever.html" rel="alternate" />
+    <id>https://blog.rongarret.info/2026/12/worst-car-rental-ever.html::v241</id>
+    <published>2026-12-10T23:29:00+00:00</published>
+    <updated>2026-12-10T23:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.icarhireinsurance.com%2Fimages%2Fjch-optimize%2Fng%2Fimages_blog_avis-rental-car-document-collision-damage-waiver-loss-damage-waiver.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.rongarret.info/2026/12/worst-car-rental-ever.html">blog.rongarret.info</a> | <a href="https://news.ycombinator.com/item?id=50843242">hacker news</a></small></p><hr/><p>Ron Garret rented a Dodge Hornet from Avis in Seattle, which overheated and was towed in Oregon. Months later, Avis and a collection firm billed him nearly $18,000 for a total loss due to alleged hail damage, despite photographic evidence and auction records showing no such damage.</p><p>The author successfully disputed the initial rental charges through his bank, triggering a cascade of automated collection letters and rental blacklisting. He argues that broken corporate customer service systems and automated processes threaten consumers' ability to challenge erroneous corporate claims safely.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.icarhireinsurance.com%2Fimages%2Fjch-optimize%2Fng%2Fimages_blog_avis-rental-car-document-collision-damage-waiver-loss-damage-waiver.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 05:10 UTC | #29979</small>]]></content>
+  </entry>
   <entry>
     <title>US Air Force Restricts Platform One Access Following Discovery of Chinese-Made Code</title>
     <link href="https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/" rel="alternate" />
