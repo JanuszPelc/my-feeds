@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-11T01:04:00+00:00</updated>
+  <updated>2026-12-11T09:13:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Plaid Hires Bankers for Initial Public Offering Planned for 2027</title>
+    <link href="https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e" rel="alternate" />
+    <id>https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e::v242</id>
+    <published>2026-12-11T09:13:00+00:00</published>
+    <updated>2026-12-11T09:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.bizj.us%2Fview%2Fimg%2F11578816%2Fplaid010820tj-1%2A1200xx6209-3493-0-326.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e">wsj.com</a></small></p><hr/><p>Fintech company Plaid has reportedly hired investment bankers to prepare for an initial public offering that could occur as early as the first quarter of 2027. The financial technology firm is aiming for a valuation of approximately $15 billion or more during the upcoming market debut.</p><p>This potential public offering follows an earlier valuation of about $8 billion earlier this year. The planned IPO marks a significant milestone for the company following abandoned acquisition plans and shifts in private market valuations across the broader financial technology sector in recent years.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.bizj.us%2Fview%2Fimg%2F11578816%2Fplaid010820tj-1%2A1200xx6209-3493-0-326.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 11:11 UTC | #29972</small>]]></content>
+  </entry>
   <entry>
     <title>Rogo Raises $400 Million Series E at $3.75 Billion Valuation</title>
     <link href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/" rel="alternate" />

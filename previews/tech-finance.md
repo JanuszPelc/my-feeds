@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Plaid Hires Bankers for Initial Public Offering Planned for 2027</h2>
+<a name="story-29972"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.bizj.us%2Fview%2Fimg%2F11578816%2Fplaid010820tj-1%2A1200xx6209-3493-0-326.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Fintech company Plaid has reportedly hired investment bankers to prepare for an initial public offering that could occur as early as the first quarter of 2027. The financial technology firm is aiming for a valuation of approximately $15 billion or more during the upcoming market debut.</p><p>This potential public offering follows an earlier valuation of about $8 billion earlier this year. The planned IPO marks a significant milestone for the company following abandoned acquisition plans and shifts in private market valuations across the broader financial technology sector in recent years.</p>
+<p>Dec 11 · <a href="https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Rogo Raises $400 Million Series E at $3.75 Billion Valuation</h2>
 <a name="story-29964"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2FRaising-money.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Financial analysis artificial intelligence startup Rogo has raised a $400 million Series E funding round, bringing its valuation to $3.75 billion. The financing was co-led by Bessemer Venture Partners and General Catalyst, following a previous funding round earlier in the year that valued the company at $2 billion.</p><p>Rogo reports that its annual recurring revenue has surpassed $100 million, marking a sixfold increase since January. The company serves over 500 institutional clients, including most of the world's major investment banks, with backing from numerous prominent venture capital and private equity firms.</p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Odoo Valued at €10 Billion Following Secondary Share Sale</h2>
 <p>Belgian software scaleup Odoo has reached a €10 billion valuation following a €300 million secondary share sale backed by existing investors General Atlantic and Summit Partners. Expected to close in the first quarter of next year, the transaction elevates the company's worth from its previous €7 billion valuation earlier this year.</p><p>Secondary sales provide liquidity options for employees and investors amid constrained public markets. Founded in 2002, Odoo employs 7,000 people and offers an open-source enterprise resource planning platform. The company continues to expand its feature set, including native artificial intelligence agents designed for small and medium-sized business operations.</p>
 <p>Dec 9 · <a href="https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/">tech.eu</a> | <a href="https://www.odoo.com/blog/odoo-news-5/odoo-becomes-the-first-belgian-decacorn-2588">odoo.com</a></p>
-<br clear="all" />
-
-<h2>Valkai Raises $250 Million to Accelerate Clinical Trials With AI Agents</h2>
-<a name="story-29811"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatwave.ai%2Fwp-content%2Fuploads%2F2026%2F05%2FLifeSciences_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>New York-based life sciences startup Valkai has raised $250 million in a funding round led by Sequoia Capital, Andreessen Horowitz, and Index Ventures, bringing its valuation to $1.5 billion. The company develops artificial intelligence agents designed to streamline clinical trials and regulatory approval processes.</p><p>Valkai's platform is utilized by thousands of professionals across the life sciences sector, including major organizations like AbbVie and Bausch + Lomb. The newly secured capital will be directed toward expanding research and development efforts as well as accelerating the commercialization of its agent systems.</p>
-<p>Dec 9 · <a href="https://www.forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process/">forbes.com</a> | <a href="https://www.valkai.com/">valkai.com</a></p>
 <br clear="all" />
 
 ---
