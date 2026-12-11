@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-10T17:10:00+00:00</updated>
+  <updated>2026-12-10T20:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Amazon Signs Launch Deal with Relativity Space for Leo Satellites</title>
+    <link href="https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html::v241</id>
+    <published>2026-12-10T20:07:00+00:00</published>
+    <updated>2026-12-10T20:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F06%2F28%2F7e%2F06287ea10082eb312719c7b5fc4456df.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html">cnbc.com</a> | <a href="https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches">aboutamazon.com</a></small></p><hr/><p>Amazon has signed an agreement with Relativity Space to purchase more than 70 rocket launches for its Leo internet satellite constellation. The contract includes 28 firm flights using Relativity's heavy-lift Terran R rocket, with initial missions scheduled to begin lifting off from Cape Canaveral in 2028.</p><p>The multi-billion-dollar commitment helps Amazon scale its low Earth orbit broadband network and catch up to market leader SpaceX Starlink. Amazon faces industrywide rocket shortages and recent setbacks with partner Blue Origin, making the partnership a vital diversification of its commercial launch providers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F06%2F28%2F7e%2F06287ea10082eb312719c7b5fc4456df.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 01:48 UTC | #29921</small>]]></content>
+  </entry>
   <entry>
     <title>TIME Names Anthropic CEO Dario Amodei 2026 Person of the Year</title>
     <link href="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" rel="alternate" />
