@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenFace Launches Decentralized Archive for Open-Source AI Models</h2>
+<p>OpenFace is a decentralized, MIT-licensed platform designed to permanently preserve open-source AI models and datasets without central storage. It distributes verified archives using BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors to maintain reliable long-term access for the artificial intelligence community.</p><p>The system offers command-line tools that allow users to pull verified model weights, seed their Hugging Face cache, or operate independent mirrors on virtual private servers. It also incorporates automated stream-hashing to process public repositories and prioritize endangered archives based on active network copies.</p>
+<p>Dec 11 · <a href="https://openface.co/">openface.co</a> | <a href="https://news.ycombinator.com/item?id=50850418">hacker news</a></p>
+<br clear="all" />
+
 <h2>Tesla Self-Driving Software Backed by Majority of Europeans in Survey Ahead of EU Vote</h2>
 <a name="story-29996"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyprus-mail.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11T070009Z_616018326_RC23RKACIK1Z_RTRMADP_3_TESLA-AUTONOMOUS-EUROPE-SURVEY.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A new survey of more than 5,000 adults across six European countries indicates that 52% of respondents support Tesla's self-driving software, while 33% oppose the technology and 14% remain undecided. The findings highlight significant regional discussion regarding autonomous vehicle adoption as the European Union prepares for a critical regulatory vote.</p><p>The upcoming European Union vote will determine type approval for the assisted driving system across member states following required technical adjustments, such as dropping the full self-driving moniker and capping speed-limit offsets. Public opinion remains polarized as automakers push for broader autonomous vehicle access within European markets.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>AI Security Institute Publishes First Technical Best Practices for Frontier AI Development</h2>
 <p>The UK AI Security Institute has published draft technical best practices for frontier AI development. The guidelines focus on three critical areas: monitoring high-risk internal deployments, ensuring transparency regarding AI research and development automation, and enforcing rigorous risk documentation for high-stakes activities.</p><p>Released as discussion documents rather than final rules, the framework asks developers to make testable safety claims, provide verifiable evidence, and maintain government transparency. These measures aim to support existing accords and ensure humans retain control over increasingly capable artificial intelligence systems.</p>
 <p>Dec 10 · <a href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices">aisi.gov.uk</a></p>
-<br clear="all" />
-
-<h2>NSA Officials Warn Leading AI Labs Lack Secure Office Infrastructure</h2>
-<a name="story-29914"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.axios.com%2FxN8C6QsKKAOW_CQw776GBQiopiA%3D%2F0x0%3A1920x1080%2F1920x1080%2F2026%2F12%2F07%2F1796659546854.jpeg%3Fw%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>National security officials warn that leading artificial intelligence companies including Anthropic, OpenAI, and Google develop powerful frontier models within ordinary, loosely secured office buildings. Unlike nuclear facilities or defense contractors, these laboratories lack strict operational security and counterespionage safeguards against potential foreign state espionage and data theft.</p><p>Although the intelligence community reviews unreleased models for national security risks, staff members frequently retain broad access via remote laptops. Critics argue that treating advanced artificial intelligence with startup mentalities creates severe vulnerabilities, prompting calls for mandatory government security standards and dedicated secure facilities.</p>
-<p>Dec 10 · <a href="https://www.axios.com/2026/12/10/ai-nsa-safety-offices">axios.com</a> | <a href="https://news.ycombinator.com/item?id=50842713">hacker news</a></p>
 <br clear="all" />
 
 ---
