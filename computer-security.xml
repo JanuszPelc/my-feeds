@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-11T15:34:00+00:00</updated>
+  <updated>2026-12-11T16:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>UK Investigates Passport Data Exposure Following Security Flaws Disclosed by Researcher</title>
+    <link href="https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/" rel="alternate" />
+    <id>https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/::v242</id>
+    <published>2026-12-11T16:07:00+00:00</published>
+    <updated>2026-12-11T16:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.technadu.com%2Fwp-content%2Fuploads%2F2026%2F05%2FVisa-Applicants-Immigration-Terminal-Identity-Documents-Public-Exposure.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/">reuters.com</a> | <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">eaton-works.com</a> | <a href="https://news.ycombinator.com/item?id=50850084">hacker news</a></small></p><hr/><p>The United Kingdom government is investigating a potential data breach after researcher Eaton Zveare disclosed security vulnerabilities across immigration systems in six countries. These now-fixed flaws reportedly exposed the passport and visa records of millions of individuals, including prominent public figures and business leaders.</p><p>The affected systems in nations such as Nigeria and Sri Lanka suffered from broken access controls that allowed unauthorized retrieval of sensitive travel documents. While British authorities launched an urgent inquiry into the incident, they emphasized that the exposed information did not originate from domestic UK databases.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.technadu.com%2Fwp-content%2Fuploads%2F2026%2F05%2FVisa-Applicants-Immigration-Terminal-Identity-Documents-Public-Exposure.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 21:28 UTC | #29991</small>]]></content>
+  </entry>
   <entry>
     <title>Gowtham Gopalakrishnan Examines .XYZ 1.111B Class Domains for Homelabs</title>
     <link href="https://gowtham.dev/blog/1-111-class.html" rel="alternate" />

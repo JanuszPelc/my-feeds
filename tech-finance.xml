@@ -3,9 +3,27 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-11T09:13:00+00:00</updated>
+  <updated>2026-12-11T16:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Karman Industries Raises $320 Million to Expand Data Center Cooling Technology</title>
+    <link href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/::v242</id>
+    <published>2026-12-11T16:11:00+00:00</published>
+    <updated>2026-12-11T16:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.risingtrends.co%2Fblog-screens%2Fkarman-industries-hpu-page-1791001798329.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">techcrunch.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html">globenewswire.com</a></small></p><hr/><p>Karman Industries raised $320 million in a Series B funding round at a $1.6 billion valuation, led by Interlagos and Riot Ventures. The company shifted its focus from industrial heat pumps to data center cooling, developing a high-powered thermal system called a heat processing unit (HPU).</p><p>Utilizing carbon dioxide as a working fluid and rocket-inspired turbomachinery, Karman's HPU moves 10 megawatts of heat while taking up significantly less space than conventional chillers. The capital will fund a new factory near Los Angeles to meet over 3 gigawatts of reported customer demand by summer 2027.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.risingtrends.co%2Fblog-screens%2Fkarman-industries-hpu-page-1791001798329.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 21:30 UTC | #30014</small>]]></content>
+  </entry>
+  <entry>
+    <title>Salesforce in Talks to Acquire Noma Security for Up to $1.7 Billion</title>
+    <link href="https://www.calcalistech.com/ctechnews/article/ankmtuatz" rel="alternate" />
+    <id>https://www.calcalistech.com/ctechnews/article/ankmtuatz::v242</id>
+    <published>2026-12-11T16:08:00+00:00</published>
+    <updated>2026-12-11T16:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2025%2F07%2F31%2FB1m6raOwge%2FB1m6raOwge_0_0_2800_1866_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.calcalistech.com/ctechnews/article/ankmtuatz">calcalistech.com</a></small></p><hr/><p>American software company Salesforce is reportedly negotiating to acquire Noma Security, an Israeli cybersecurity startup, for $1.6 billion to $1.7 billion. Founded in 2023 by Unit 8200 veterans, Noma develops platforms designed to secure enterprise artificial intelligence systems and autonomous agents throughout their operational lifecycles.</p><p>The potential acquisition aligns with Salesforce's history of expanding its research and development presence through Israeli technology investments, following multiple recent purchases in cloud data protection and enterprise search. Noma has experienced rapid business growth recently, significantly increasing its annual recurring revenue and securing major enterprise clients.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2025%2F07%2F31%2FB1m6raOwge%2FB1m6raOwge_0_0_2800_1866_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 21:28 UTC | #29992</small>]]></content>
+  </entry>
   <entry>
     <title>Plaid Hires Bankers for Initial Public Offering Planned for 2027</title>
     <link href="https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e" rel="alternate" />

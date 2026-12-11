@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Karman Industries Raises $320 Million to Expand Data Center Cooling Technology</h2>
+<a name="story-30014"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.risingtrends.co%2Fblog-screens%2Fkarman-industries-hpu-page-1791001798329.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Karman Industries raised $320 million in a Series B funding round at a $1.6 billion valuation, led by Interlagos and Riot Ventures. The company shifted its focus from industrial heat pumps to data center cooling, developing a high-powered thermal system called a heat processing unit (HPU).</p><p>Utilizing carbon dioxide as a working fluid and rocket-inspired turbomachinery, Karman's HPU moves 10 megawatts of heat while taking up significantly less space than conventional chillers. The capital will fund a new factory near Los Angeles to meet over 3 gigawatts of reported customer demand by summer 2027.</p>
+<p>Dec 11 · <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">techcrunch.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html">globenewswire.com</a></p>
+<br clear="all" />
+
+<h2>Salesforce in Talks to Acquire Noma Security for Up to $1.7 Billion</h2>
+<a name="story-29992"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2025%2F07%2F31%2FB1m6raOwge%2FB1m6raOwge_0_0_2800_1866_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>American software company Salesforce is reportedly negotiating to acquire Noma Security, an Israeli cybersecurity startup, for $1.6 billion to $1.7 billion. Founded in 2023 by Unit 8200 veterans, Noma develops platforms designed to secure enterprise artificial intelligence systems and autonomous agents throughout their operational lifecycles.</p><p>The potential acquisition aligns with Salesforce's history of expanding its research and development presence through Israeli technology investments, following multiple recent purchases in cloud data protection and enterprise search. Noma has experienced rapid business growth recently, significantly increasing its annual recurring revenue and securing major enterprise clients.</p>
+<p>Dec 11 · <a href="https://www.calcalistech.com/ctechnews/article/ankmtuatz">calcalistech.com</a></p>
+<br clear="all" />
+
 <h2>Plaid Hires Bankers for Initial Public Offering Planned for 2027</h2>
 <a name="story-29972"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.bizj.us%2Fview%2Fimg%2F11578816%2Fplaid010820tj-1%2A1200xx6209-3493-0-326.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fintech company Plaid has reportedly hired investment bankers to prepare for an initial public offering that could occur as early as the first quarter of 2027. The financial technology firm is aiming for a valuation of approximately $15 billion or more during the upcoming market debut.</p><p>This potential public offering follows an earlier valuation of about $8 billion earlier this year. The planned IPO marks a significant milestone for the company following abandoned acquisition plans and shifts in private market valuations across the broader financial technology sector in recent years.</p>
@@ -78,17 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Xage Security Raises $65 Million in Series C Funding Led by GI Partners</h2>
 <p>Xage Security has secured $65 million in a Series C funding round led by GI Partners, with participation from Piva Capital, SAIC, Aramco Ventures, and Academy Securities. The critical infrastructure identity security provider announced that the capital will support its ongoing growth and market expansion.</p><p>The new financing arrives as organizations increasingly deploy autonomous AI agents and machine-to-machine systems, heightening the demand for robust access controls. Xage reported that its annual recurring revenue more than quadrupled leading up to the investment, reflecting strong enterprise adoption of its decentralized identity and access management platform.</p>
 <p>Dec 10 · <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/09/xage-security-identity-funding">axios.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/09/3418245/0/en/xage-security-receives-significant-growth-investment-from-gi-partners-to-lead-identity-security-in-the-ai-era.html">globenewswire.com</a></p>
-<br clear="all" />
-
-<h2>Adobe Forecasts Fiscal 2027 Revenue Below Wall Street Estimates</h2>
-<a name="story-29847"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.quartr.com%2Fimages%2Fconference-calls%2Fadobe-inc-q4-2025-a5fef3535ba473ad%2F1.png%3Fref%3DTWFya2V0QmVhdCBNZWRpYSBMTEM%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Adobe projected full-year revenue for fiscal 2027 below analyst expectations, pointing to ongoing pressure from emerging artificial intelligence competitors in the creative software market. The company anticipates revenue of approximately $28 billion for the period ending November 2027, trailing the average analyst estimate of $29 billion.</p><p>The lower-than-expected guidance highlights the challenges legacy software providers face as generative AI startups and tech giants roll out competing design and media tools. Despite delivering strong historical performance, Adobe continues to navigate fierce market competition that threatens its traditional dominance in digital media and creative applications.</p>
-<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm">sec.gov</a></p>
-<br clear="all" />
-
-<h2>Odoo Valued at €10 Billion Following Secondary Share Sale</h2>
-<p>Belgian software scaleup Odoo has reached a €10 billion valuation following a €300 million secondary share sale backed by existing investors General Atlantic and Summit Partners. Expected to close in the first quarter of next year, the transaction elevates the company's worth from its previous €7 billion valuation earlier this year.</p><p>Secondary sales provide liquidity options for employees and investors amid constrained public markets. Founded in 2002, Odoo employs 7,000 people and offers an open-source enterprise resource planning platform. The company continues to expand its feature set, including native artificial intelligence agents designed for small and medium-sized business operations.</p>
-<p>Dec 9 · <a href="https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/">tech.eu</a> | <a href="https://www.odoo.com/blog/odoo-news-5/odoo-becomes-the-first-belgian-decacorn-2588">odoo.com</a></p>
 <br clear="all" />
 
 ---
