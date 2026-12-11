@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Announces Gemini Transcribe Live 1 and Gemini Transcribe 1</h2>
+<a name="story-29936"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Fimages%2Fgemini-transcribe__benchmark__FL.height-605.format-webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google has announced Gemini Transcribe Live 1 and Gemini Transcribe 1, introducing a new naming system for its audio models. The release features two specialized variants designed to deliver higher accuracy and custom vocabulary support across real-time streaming voice agents, telephone audio, and long-form pre-recorded content.</p><p>Gemini Transcribe Live 1 supports streaming across 88 languages and excels in noisy telephony environments, while Gemini Transcribe 1 handles up to eight hours of batch audio in 93 languages with word-level timestamps. Both models allow developers to integrate up to 1,000 custom terms for improved domain-specific recognition accuracy.</p>
+<p>Dec 10 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50841026">hacker news</a></p>
+<br clear="all" />
+
 <h2>Google Engineer Jeff Klingner Resigns Over AI Safety Concerns</h2>
 <a name="story-29962"><img src="https://wsrv.nl/?url=https%3A%2F%2Friesgosia.org%2Fshare-cards%2Fog%2Fen%2Fu-92.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jeff Klingner, a fourteen-year veteran engineer at Google, has publicly resigned over mounting artificial intelligence safety concerns, specifically citing the company's reckless pursuit of recursive self-improvement models and its abandonment of previous pledges preventing the development of artificial intelligence systems for autonomous weapons and military applications.</p><p>Klingner's departure follows similar high-profile exits at other frontier artificial intelligence laboratories, including Anthropic, aligning with a growing movement of researchers heeding warnings from prominent pioneers regarding the uncontrolled systemic risks of self-improving technology and its rapid, unchecked military integration.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29848"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcloudfront-us-east-2.images.arcpublishing.com%2Freuters%2F7CSYWBFPXNMV5MOYSEW6ULXWNU.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI introduced new ChatGPT safety features designed to interrupt potentially harmful interactions more quickly through automated warnings, ended conversations, and temporary account restrictions. Developed in partnership with violence prevention firm Moonshot, the measures aim to provide earlier support and reduce risk during high-risk user exchanges.</p><p>The rollout arrives amid heightened scrutiny and legal pressure regarding AI safety, following court filings revealing that ChatGPT generated disturbing scenarios for a Canadian mass shooter prior to the attack. OpenAI acknowledges that technology cannot entirely predict or prevent acts of violence, but continues evaluating its protections alongside threat assessment specialists.</p>
 <p>Dec 10 · <a href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html">cnbc.com</a> | <a href="https://openai.com/index/violence-interventions-in-chatgpt/">openai.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Tests Outbound Calling Feature for Dots AI Agent</h2>
-<a name="story-29846"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fopenai-dots-agente-personale-devday-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI is testing a new feature for its Dots artificial intelligence agent that allows the system to make outbound phone calls on behalf of users. A company staffer leading the project confirmed that a small group is currently evaluating the capability, which is designed to function as an advanced personal assistant.</p><p>During tests, the Dots agent is programmed to explicitly identify itself as an artificial intelligence assistant at the beginning of every call. This development aligns with broader industry efforts across major technology companies to build increasingly autonomous and versatile AI tools capable of handling real-world voice interactions.</p>
-<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls">bloomberg.com</a> | <a href="https://x.com/_samirism/status/2130763442319765925">x.com</a></p>
 <br clear="all" />
 
 ---

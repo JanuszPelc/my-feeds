@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T21:15:00+00:00</updated>
+  <updated>2026-12-10T21:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Google Announces Gemini Transcribe Live 1 and Gemini Transcribe 1</title>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" rel="alternate" />
+    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/::v241</id>
+    <published>2026-12-10T21:29:00+00:00</published>
+    <updated>2026-12-10T21:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Fimages%2Fgemini-transcribe__benchmark__FL.height-605.format-webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50841026">hacker news</a></small></p><hr/><p>Google has announced Gemini Transcribe Live 1 and Gemini Transcribe 1, introducing a new naming system for its audio models. The release features two specialized variants designed to deliver higher accuracy and custom vocabulary support across real-time streaming voice agents, telephone audio, and long-form pre-recorded content.</p><p>Gemini Transcribe Live 1 supports streaming across 88 languages and excels in noisy telephony environments, while Gemini Transcribe 1 handles up to eight hours of batch audio in 93 languages with word-level timestamps. Both models allow developers to integrate up to 1,000 custom terms for improved domain-specific recognition accuracy.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Fimages%2Fgemini-transcribe__benchmark__FL.height-605.format-webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 04:33 UTC | #29936</small>]]></content>
+  </entry>
   <entry>
     <title>Google Engineer Jeff Klingner Resigns Over AI Safety Concerns</title>
     <link href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" rel="alternate" />

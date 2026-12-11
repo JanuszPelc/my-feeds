@@ -3,9 +3,17 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-10T21:28:00+00:00</updated>
+  <updated>2026-12-10T23:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Solid Pods Provide User-Controlled Personal Data Storage</title>
+    <link href="https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719" rel="alternate" />
+    <id>https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719::v241</id>
+    <published>2026-12-10T23:25:00+00:00</published>
+    <updated>2026-12-10T23:25:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719">theconversation.com</a></small></p><hr/><p>Recent large-scale data breaches affecting millions of Australians highlight the severe security risks of storing personal information in centralized corporate databases. As cyberattacks and data theft become increasingly frequent, technology advocates are pushing for a decentralized approach that shifts data storage and control back to individual users.</p><p>Invented by World Wide Web creator Tim Berners-Lee, the open standard known as Solid allows individuals to securely store their data in personal online pods. Applications and organizations must request temporary permission to access specific data fields, minimizing security risks and eliminating single points of failure across the internet.</p><hr/><small>11 Dec 2026, 04:34 UTC | #29969</small>]]></content>
+  </entry>
   <entry>
     <title>Eaton Discloses Vulnerabilities in International Passport and Immigration Systems</title>
     <link href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/" rel="alternate" />

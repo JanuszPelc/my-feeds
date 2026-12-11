@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Solid Pods Provide User-Controlled Personal Data Storage</h2>
+<p>Recent large-scale data breaches affecting millions of Australians highlight the severe security risks of storing personal information in centralized corporate databases. As cyberattacks and data theft become increasingly frequent, technology advocates are pushing for a decentralized approach that shifts data storage and control back to individual users.</p><p>Invented by World Wide Web creator Tim Berners-Lee, the open standard known as Solid allows individuals to securely store their data in personal online pods. Applications and organizations must request temporary permission to access specific data fields, minimizing security risks and eliminating single points of failure across the internet.</p>
+<p>Dec 10 · <a href="https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Eaton Discloses Vulnerabilities in International Passport and Immigration Systems</h2>
 <a name="story-29978"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.manilastandard.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fborder-security-system.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Eaton disclosed critical API vulnerabilities affecting passport, visa, and border management systems across multiple countries, including Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. Presented at the Black Hat Europe 2026 conference, the research revealed unauthorized access to millions of sensitive immigration applications and backoffice controls.</p><p>The flaws exposed extensive personal data, including passport scans, birth certificates, and travel details belonging to prominent global figures. The disclosure detailed authorization bypasses via manipulated tokens and role overrides, enabling actions such as approving applications and modifying fees. The researcher confirmed all vulnerabilities have been resolved by the affected governments.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29718"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwatchtowr.com%2Fwp-content%2Fuploads%2Fnemesiis-microsoft-iis-cve-2026-142748-faq.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft's December 2026 Patch Tuesday update addresses 1,329 vulnerabilities across multiple product lines, including two actively exploited zero-day security flaws affecting Azure API Management and Exchange Server. The release additionally resolves two publicly known vulnerabilities, notably a critical privilege escalation bug impacting Microsoft Entra Connect.</p><p>This update brings Microsoft's total disclosed vulnerabilities for 2026 to 6,861, highlighting growing security risks associated with IT vendor centralization. Furthermore, the patch cycle addresses a critical remote code execution flaw in the .NET Framework and IIS web server discovered by researchers at Searchlight Cyber.</p>
 <p>Dec 9 · <a href="https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/">cyberscoop.com</a> | <a href="https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec">msrc.microsoft.com</a></p>
-<br clear="all" />
-
-<h2>Datastar Author Delaney Gillilan Argues Single-Page Apps Fail at Scale, Contests Remix Benchmarks</h2>
-<a name="story-29756"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2020%2F08%2F04%2Fweb-framework-benchmark%2Fsnap0523.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Datastar author Delaney Gillilan published an open letter arguing that single-page applications and full-stack JavaScript are architecturally a dead end, redundant with the browser's built-in links, forms, history and HTTP cache, and prone to the kind of framework bugs seen in CVE-2025-55182 (React Server Components) and CVE-2025-29927 (Next.js). He benchmarks three versions of the StarMaster shop: Remix on Node, Datastar on Bun, and a new Datastar/Go port.</p><p>Gillilan examines four claims Michael Jackson made after rebuilding StarMaster in Remix 3 with a coding agent, finding the Datastar/Go version equal or better on most Core Web Vitals and identical median INP of 16 ms across all three apps. Datastar ships ~30 KB less JavaScript and needs far less server RAM; the Go build peaks at 69 MB with an 18.8 MB image versus 2.1 GB and 673 MB for Remix.</p>
-<p>Dec 9 · <a href="https://open-letter-web-devs.stardustdb.com/">open-letter-web-devs.stardustdb.com</a> | <a href="https://lobste.rs/s/cghdnp/open_letter_web_framework_authors">lobsters</a></p>
 <br clear="all" />
 
 ---
