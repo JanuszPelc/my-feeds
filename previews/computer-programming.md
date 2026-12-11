@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Ben Joffe Develops 10x Faster Hebrew Date Algorithm</h2>
+<a name="story-29980"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.fivedoves.com%2Fletters%2Fmar2024%2FPicture1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Ben Joffe has introduced a highly optimized algorithm for converting a day-count into a Hebrew year, month, and day. Operating entirely within a native 32-bit scope, the new method achieves throughput speeds comparable to standard Gregorian date algorithms while completely bypassing traditional performance bottlenecks.</p><p>The Hebrew calendar presents unique computational challenges due to its intricate variations in year lengths and intercalary months. By employing a branchless, memory-free approach that avoids lookup tables, the open-source C++ implementation significantly outperforms existing software libraries that rely on heavy caching or conditional branching.</p>
+<p>Dec 10 · <a href="https://www.benjoffe.com/fast-hebrew-date">benjoffe.com</a> | <a href="https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm">lobsters</a></p>
+<br clear="all" />
+
 <h2>Daniel Lemire Proposes Revised x86-64 Microarchitecture Levels</h2>
 <a name="story-29975"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FoTtLUzKA.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Daniel Lemire argues that the official x86-64 microarchitecture levels (v2, v3, and v4) fail to accurately reflect real-world hardware capabilities. He points out that level v3 omits common instructions like carry-less multiplication and AES, while level v4 includes early processors with performance penalties and lacks later, essential instructions.</p><p>To fix these discrepancies, Lemire proposes new v2+, v3+, and v4+ tiers that align compiler targets with modern processors like Intel Westmere, Haswell, and Ice Lake. These revisions allow developers to safely utilize critical performance features without sacrificing compatibility on widely deployed hardware.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Rustc Gains Experimental TPDE Codegen Backend Integration</h2>
 <p>Rust compiler developers are actively integrating the alternative TPDE codegen backend into rustc to drastically speed up unoptimized debug builds. Although initial benchmarks revealed severe bottlenecks in the single-threaded IR generation frontend, parallelizing frontend generation successfully unlocked major performance gains across builds.</p><p>Combining parallel IR generation, monomorphization collection fixes, and the TPDE backend reduced clean debug build times for ripgrep significantly compared to standard LLVM. The integration is now an official Rust goal, with remaining work focused on expanding feature support and distributing TPDE through Rustup.</p>
 <p>Dec 9 · <a href="https://technop.org/blog/tpde/">technop.org</a> | <a href="https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde">lobsters</a></p>
-<br clear="all" />
-
-<h2>LexiFi Details Continuous Verification Process for OCaml Bootstrap Compilers</h2>
-<a name="story-29766"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.zhimg.com%2Fv2-bb546734924a13e88d924d2e39ed27b0_r.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>LexiFi has implemented a continuous verification process for the OCaml compiler's bootstrap binaries using a diverse double-compiling approach. By developing a specialized OCaml source-level interpreter, the team addresses potential vulnerabilities related to the trusting trust problem, ensuring that the source code and binary artifacts match across release branches.</p><p>The verification process employs a two-stage compilation method that bypasses the need for a full type checker by representing constructors and records by name. This setup allows continuous checking of OCaml development and release branches since version 5.1, with results publicly published online to increase confidence in compiler safety.</p>
-<p>Dec 9 · <a href="https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/">lexifi.com</a> | <a href="https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml">lobsters</a></p>
 <br clear="all" />
 
 ---

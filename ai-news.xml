@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Anthropic Lifts Waitlist for Claude Duet AI Agent</title>
+    <link href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" rel="alternate" />
+    <id>https://claude.com/resources/articles/claude-duet-waitlist-lifted::v241</id>
+    <published>2026-12-10T23:32:00+00:00</published>
+    <updated>2026-12-10T23:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2F4Elmroz7NxQR9ypnX0Iabw--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnet_articles_178%2F51ac57eff043630d681862441686f7a7&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">claude.com</a></small></p><hr/><p>Anthropic has lifted the waitlist for Claude Duet, its proactive AI work agent powered by Claude Opus 5.5, making it generally available across iOS, Android, Mac, and the web for Pro, Max, Ultra, and Team subscribers, though users in the EEA, UK, and Switzerland are excluded for now.</p><p>Designed to function as a continuous work partner, Claude Duet operates a cloud-based browser and computer to handle background tasks, deliver morning briefings, and integrate with thousands of business tools via the Claude Marketplace while featuring enhanced safety safeguards and direct user intervention controls to manage workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2F4Elmroz7NxQR9ypnX0Iabw--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnet_articles_178%2F51ac57eff043630d681862441686f7a7&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 05:22 UTC | #29950</small>]]></content>
+  </entry>
+  <entry>
     <title>Google Announces Gemini Transcribe Live 1 and Gemini Transcribe 1</title>
     <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" rel="alternate" />
     <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/::v241</id>

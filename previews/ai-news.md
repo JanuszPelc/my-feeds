@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Lifts Waitlist for Claude Duet AI Agent</h2>
+<a name="story-29950"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2F4Elmroz7NxQR9ypnX0Iabw--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnet_articles_178%2F51ac57eff043630d681862441686f7a7&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has lifted the waitlist for Claude Duet, its proactive AI work agent powered by Claude Opus 5.5, making it generally available across iOS, Android, Mac, and the web for Pro, Max, Ultra, and Team subscribers, though users in the EEA, UK, and Switzerland are excluded for now.</p><p>Designed to function as a continuous work partner, Claude Duet operates a cloud-based browser and computer to handle background tasks, deliver morning briefings, and integrate with thousands of business tools via the Claude Marketplace while featuring enhanced safety safeguards and direct user intervention controls to manage workflows.</p>
+<p>Dec 10 · <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">claude.com</a></p>
+<br clear="all" />
+
 <h2>Google Announces Gemini Transcribe Live 1 and Gemini Transcribe 1</h2>
 <a name="story-29936"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Fimages%2Fgemini-transcribe__benchmark__FL.height-605.format-webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has announced Gemini Transcribe Live 1 and Gemini Transcribe 1, introducing a new naming system for its audio models. The release features two specialized variants designed to deliver higher accuracy and custom vocabulary support across real-time streaming voice agents, telephone audio, and long-form pre-recorded content.</p><p>Gemini Transcribe Live 1 supports streaming across 88 languages and excels in noisy telephony environments, while Gemini Transcribe 1 handles up to eight hours of batch audio in 93 languages with word-level timestamps. Both models allow developers to integrate up to 1,000 custom terms for improved domain-specific recognition accuracy.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.thesun.my%2Fwp-content%2Fuploads%2F2026%2F11%2Fopenai-afp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI released a detailed report outlining energy, water consumption, and carbon emissions figures for various ChatGPT query types. The analysis reveals a significant disparity between typical light usage and resource-intensive queries run by power users, whose complex prompts drive up overall averages.</p><p>The findings show that while a median query uses minimal water and electricity, queries in the 90th percentile consume substantially more resources. Experts note that as technology companies push users toward more complex AI tasks, the growing environmental footprint remains a concern despite improvements in query-level efficiency.</p>
 <p>Dec 10 · <a href="https://www.wired.com/story/openai-power-users-water-and-energy-use/">wired.com</a> | <a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">cdn.openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yh121j/how_much_water_and_electricity_does_ai_use/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>OpenAI Announces ChatGPT Safeguards to Curb Violence-Related Harm</h2>
-<a name="story-29848"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcloudfront-us-east-2.images.arcpublishing.com%2Freuters%2F7CSYWBFPXNMV5MOYSEW6ULXWNU.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI introduced new ChatGPT safety features designed to interrupt potentially harmful interactions more quickly through automated warnings, ended conversations, and temporary account restrictions. Developed in partnership with violence prevention firm Moonshot, the measures aim to provide earlier support and reduce risk during high-risk user exchanges.</p><p>The rollout arrives amid heightened scrutiny and legal pressure regarding AI safety, following court filings revealing that ChatGPT generated disturbing scenarios for a Canadian mass shooter prior to the attack. OpenAI acknowledges that technology cannot entirely predict or prevent acts of violence, but continues evaluating its protections alongside threat assessment specialists.</p>
-<p>Dec 10 · <a href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html">cnbc.com</a> | <a href="https://openai.com/index/violence-interventions-in-chatgpt/">openai.com</a></p>
 <br clear="all" />
 
 ---
