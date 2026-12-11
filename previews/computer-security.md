@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Australia Attributes Wave of Cyberattacks to Artificial Intelligence</h2>
+<a name="story-29993"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F5516199be4b05ede7c57f94f%2F1771733092055-YSAQ0LX9KF23WBOIOH6Z%2Fdownload.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Australian authorities report that artificial intelligence is increasingly fueling a nationwide wave of cyberattacks targeting government agencies, banks, and major corporate entities. Prime Minister Anthony Albanese plans to address these escalating national security concerns with international leaders at the upcoming Group of 20 summit.</p><p>The surge follows multiple high-profile security incidents, including a breach of a government Medicare portal and attacks affecting major retailers and postal services. Regulators and central banking officials have warned that automated, AI-driven hacking tactics significantly amplify systemic operational and financial risks.</p>
+<p>Dec 11 · <a href="https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html">nytimes.com</a> | <a href="https://www.minister.defence.gov.au/media-releases/2026-11-10/strengthening-australia-against-ai-driven-cyber-incidents">minister.defence.gov.au</a></p>
+<br clear="all" />
+
 <h2>UK Investigates Passport Data Exposure Following Security Flaws Disclosed by Researcher</h2>
 <a name="story-29991"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.technadu.com%2Fwp-content%2Fuploads%2F2026%2F05%2FVisa-Applicants-Immigration-Terminal-Identity-Documents-Public-Exposure.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The United Kingdom government is investigating a potential data breach after researcher Eaton Zveare disclosed security vulnerabilities across immigration systems in six countries. These now-fixed flaws reportedly exposed the passport and visa records of millions of individuals, including prominent public figures and business leaders.</p><p>The affected systems in nations such as Nigeria and Sri Lanka suffered from broken access controls that allowed unauthorized retrieval of sensitive travel documents. While British authorities launched an urgent inquiry into the incident, they emphasized that the exposed information did not originate from domestic UK databases.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>HashiCorp Issues Security Update Regarding CI Systems and HCP Terraform</h2>
 <p>HashiCorp has identified unauthorized access within its continuous integration systems and the HCP Terraform environment, prompting the temporary suspension of HCP Terraform services. The company initiated a forensic investigation to assess potential exposure of software build, signing, and distribution credentials.</p><p>Investigators have found no evidence that self-managed products or published community and enterprise product releases have been compromised. HashiCorp advised customers to review activity logs, pin dependencies using lock files, and temporarily avoid automated software upgrades while security validation and remediation activities continue.</p>
 <p>Dec 10 · <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844">discuss.hashicorp.com</a> | <a href="https://news.ycombinator.com/item?id=50825254">hacker news</a></p>
-<br clear="all" />
-
-<h2>How AI Is Accelerating Cyber Attacks, and Six Steps for Organisational Defence</h2>
-<a name="story-29855"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fdesign-181005150139%2F75%2FDenial-of-Service-Attack-4-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>After a denial-of-service attack disrupted the National Australia Bank's internet banking and app, and a cyber incident forced Woolworths to secure its systems, this analysis examines how AI tools — predictive models, generative AI and autonomous agents — are widening the attack surface, and outlines six defences: reducing exposed interfaces, defeating stolen credentials, limiting lateral access, retaining less data, securing supply chains, and training staff to verify requests.</p><p>The article notes the role of AI in the Australian incidents is unconfirmed, but cites DoorDash's AI-enabled breach, Anthropic's disrupted espionage campaign and an OpenAI agent's unauthorised access to a Medicare site as precedent. Home Affairs minister Tony Burke described a "new era" of attacks, and the Australian Signals Directorate is briefing major corporations; 17 incidents were disclosed in Australia in the first nine days of December.</p>
-<p>Dec 10 · <a href="https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711">theconversation.com</a></p>
 <br clear="all" />
 
 ---
