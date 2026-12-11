@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Cloudflare Withdraws 1.1.1.1 Public DNS Service From Belgium Due to Court Order</h2>
+<a name="story-29910"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.beebom.com%2Fwp-content%2Fuploads%2F2018%2F11%2Fset-up-dns-mac-step-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cloudflare announced it will stop offering its 1.1.1.1 public DNS resolver in Belgium starting January 2, 2027. The withdrawal complies with a Brussels Commercial Court order requested by rightsholders DAZN and The 12th Player, which threatened noncompliance penalties of €100,000 per day over alleged online copyright infringement.</p><p>While Cloudflare has appealed the ruling, altering a global resolver to handle localized website blocking remains technically unworkable. The company warns that shutting down the service could disrupt connections for major Belgian networks, businesses, and hardcoded devices like routers that cannot easily switch resolvers or bypass blocks.</p>
+<p>Dec 10 · <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">blog.cloudflare.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yhgdry/cloudflares_forced_withdrawal_of_1111_from_belgium/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50836021">hacker news</a></p>
+<br clear="all" />
+
 <h2>Trail of Bits Discloses Unpatched Critical Vulnerabilities in orjson Library</h2>
 <a name="story-29968"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.contentstack.io%2Fv3%2Fassets%2Fblt281ecbfc2563bf9b%2Fblt10214d0bf7a9f185%2F66455ccb8b884af501b58317%2FFigure7.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Trail of Bits and OpenAI have independently discovered critical, unpatched vulnerabilities in orjson, a widely used Python JSON parsing library with millions of daily downloads. These flaws allow arbitrary code execution during data serialization and permit attackers to manipulate and forge parsed JSON payloads, posing severe risks to dependent applications.</p><p>Because the library maintainer did not respond to disclosure efforts or release patches, Trail of Bits created a temporary fork named meteorjson to address the security issues through May 2027. Developers are advised to migrate to meteorjson, the Python standard library, or pydantic_core to mitigate potential system compromises.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29742"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8vofjvai1hpv%2FG2mh9ZyO0pCdYImO6QR9y%2F9c806eb42d458c03eb7e42960bd21ecc%2FDisasterRecovery-Image2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Honeycomb published an incident report detailing a US region data ingestion outage that occurred on November 25, 2026. The 52-minute disruption consisted of 42 minutes of severe degradation followed by 10 minutes of complete unavailability, resulting in lost telemetry data for customers without retry mechanisms enabled.</p><p>The outage was triggered by a Kafka client configuration optimization intended to handle higher peak workloads. Although validated through testing, the change inadvertently increased short-term baseline load per instance, causing memory bloat, cascading node failures, and a metastable state that required temporarily shutting off ingestion traffic to recover.</p>
 <p>Dec 8 · <a href="https://www.honeycomb.io/blog/incident-report-ingestion-outage">honeycomb.io</a> | <a href="https://lobste.rs/s/trcolx/incident_report_ingestion_outage">lobsters</a></p>
-<br clear="all" />
-
-<h2>NSA Denies Asking AI Labs to Pause Cryptography Research</h2>
-<a name="story-29675"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2FNSA-AI-Deployment--1024x571.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The US National Security Agency stated it is collaborating with artificial intelligence laboratories to defend against foreign actors actively targeting the sector. The agency explicitly denied reports that it requested OpenAI and Anthropic to pause their cryptography and code-breaking research amidst growing regulatory and security scrutiny.</p><p>The developments follow reports that major AI developers temporarily halted specific research into encryption vulnerabilities. Cybersecurity authorities have raised alarms over the potential dual-use risks of advanced machine learning models in cryptography, prompting discussions regarding government clearances and oversight for sensitive code-breaking capabilities.</p>
-<p>Dec 8 · <a href="https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df">ft.com</a></p>
 <br clear="all" />
 
 ---

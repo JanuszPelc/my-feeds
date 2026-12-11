@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-10T18:30:00+00:00</updated>
+  <updated>2026-12-10T18:52:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Cloudflare Withdraws 1.1.1.1 Public DNS Service From Belgium Due to Court Order</title>
+    <link href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" rel="alternate" />
+    <id>https://blog.cloudflare.com/1111-withdrawal-from-belgium/::v241</id>
+    <published>2026-12-10T18:52:00+00:00</published>
+    <updated>2026-12-10T18:52:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.beebom.com%2Fwp-content%2Fuploads%2F2018%2F11%2Fset-up-dns-mac-step-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">blog.cloudflare.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yhgdry/cloudflares_forced_withdrawal_of_1111_from_belgium/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50836021">hacker news</a></small></p><hr/><p>Cloudflare announced it will stop offering its 1.1.1.1 public DNS resolver in Belgium starting January 2, 2027. The withdrawal complies with a Brussels Commercial Court order requested by rightsholders DAZN and The 12th Player, which threatened noncompliance penalties of €100,000 per day over alleged online copyright infringement.</p><p>While Cloudflare has appealed the ruling, altering a global resolver to handle localized website blocking remains technically unworkable. The company warns that shutting down the service could disrupt connections for major Belgian networks, businesses, and hardcoded devices like routers that cannot easily switch resolvers or bypass blocks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.beebom.com%2Fwp-content%2Fuploads%2F2018%2F11%2Fset-up-dns-mac-step-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 00:08 UTC | #29910</small>]]></content>
+  </entry>
   <entry>
     <title>Trail of Bits Discloses Unpatched Critical Vulnerabilities in orjson Library</title>
     <link href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/" rel="alternate" />

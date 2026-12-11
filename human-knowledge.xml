@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-10T15:31:00+00:00</updated>
+  <updated>2026-12-10T19:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Why Meteor Showers Occur at Predictable Times Every Year</title>
+    <link href="https://theconversation.com/why-do-meteor-showers-happen-at-the-same-time-every-year-297500" rel="alternate" />
+    <id>https://theconversation.com/why-do-meteor-showers-happen-at-the-same-time-every-year-297500::v241</id>
+    <published>2026-12-10T19:07:00+00:00</published>
+    <updated>2026-12-10T19:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776546%2Foriginal%2Ffile-20261207-62-f468u.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/why-do-meteor-showers-happen-at-the-same-time-every-year-297500">theconversation.com</a></small></p><hr/><p>Meteor showers occur annually at predictable times because Earth regularly intersects vast trails of space debris left behind by comets and asteroids along their orbits. As these parent bodies swing close to the Sun, they eject dust that forms continuous elliptical tubes of particulate matter spanning across space.</p><p>While most debris trails miss our planet entirely, specific streams like the Geminids and Taurids intersect Earth's path at exact points during our planet's annual revolution. When Earth ploughs through this concentrated cosmic material, the dust particles burn up in the atmosphere to create visible annual displays.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776546%2Foriginal%2Ffile-20261207-62-f468u.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 00:10 UTC | #29949</small>]]></content>
+  </entry>
   <entry>
     <title>University of Nottingham Study Examines Meaning and Variation in Emoticons</title>
     <link href="https://www.404media.co/emoticon-study-kaomojis/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Anthropic CEO Dario Amodei Personally Authorized Mass Piracy for AI Training, Court Documents Show</h2>
+<a name="story-29939"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchatgptiseatingtheworld.com%2Fwp-content%2Fuploads%2F2026%2F04%2FScreen-Shot-2026-04-07-at-5.04.11-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Court documents from recent copyright lawsuits reveal that Anthropic CEO Dario Amodei personally authorized and directed the mass torrenting of copyrighted books from piracy websites like Library Genesis. The unauthorized acquisition of millions of texts was used to build training datasets for AI models during his time at OpenAI and later at Anthropic.</p><p>Internal discussions show executives acknowledged the practice was legally risky and avoided lawful purchasing to bypass a business slog. While publishers have filed lawsuits alleging widespread intellectual property infringement, Amodei was recently named TIME’s Person of the Year alongside other artificial intelligence leaders amid their companies' massive financial valuations.</p>
+<p>Dec 10 · <a href="https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=50842601">hacker news</a></p>
+<br clear="all" />
+
 <h2>Nvidia Chip Prices Rise 30% on China Black Market Following US Export Curbs</h2>
 <a name="story-29909"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbrandsit.pl%2Fwp-content%2Fuploads%2F2026%2F12%2FNvidia-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Black-market prices for Nvidia advanced artificial intelligence chips in China have surged by roughly 30% following new US export restrictions. The Trump administration introduced rules requiring government licenses for certain chip purchases, targeting overseas data center loopholes to restrict access by Chinese companies.</p><p>Buyers, sellers, and brokers across Asia report a sharp increase in hardware listings and adjusted trading strategies as restricted components become harder to source. These tighter controls aim to prevent Chinese firms from acquiring high-performance processors through intermediary regions, driving up grey-market costs significantly.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29795"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F01%2FIMG_0709.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch reviewer Amanda Silberling tested the Amazon Bee Eclipse, a credit-card-sized ambient AI recording device that magnetically attaches to smartphones to continuously listen to conversations and generate transcripts, summaries, and action items. The device processes data locally, encrypts transcripts, and immediately deletes raw audio recordings.</p><p>The hands-on evaluation highlights significant privacy and social challenges, noting that obtaining explicit consent from surrounding individuals is exceptionally difficult in practice, and that ambient AI gadgets risk alienating people who view always-listening technology as deeply intrusive and socially unacceptable.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Malaysia Plans to Build Dual AI Systems Using US and Chinese Technology</h2>
-<a name="story-29765"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.malaymail.com%2Fmalaymail%2Fuploads%2Fimages%2F2026%2F08%2F31%2F359957.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Malaysia is preparing to establish two separate sovereign artificial intelligence systems utilizing both American and Chinese technology. The decision follows diplomatic pressure from the United States, after the Trump administration urged Prime Minister Anwar Ibrahim to involve American companies in the country's national AI infrastructure initiative.</p><p>In late October, US Secretary of State Marco Rubio contacted Anwar to advocate for US participation in the two billion ringgit project, which aims to secure national data control. While Washington seeks to counter Chinese influence, Malaysia is navigating competing geopolitical interests by advancing dual technological infrastructure.</p>
-<p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
