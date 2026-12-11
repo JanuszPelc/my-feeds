@@ -3,7 +3,7 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-11T09:09:00+00:00</updated>
+  <updated>2026-12-11T12:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
   <entry>
@@ -91,8 +91,8 @@
     <link href="https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/" rel="alternate" />
     <id>https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/::v241</id>
     <published>2026-12-10T13:04:00+00:00</published>
-    <updated>2026-12-10T13:04:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/">reuters.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yhesd7/reuters_deepseek_weighs_250_billion_ipo_valuation/">r/LocalLLaMA</a></small></p><hr/><p>Chinese artificial intelligence startup DeepSeek is reportedly targeting a valuation of approximately $250 billion for its upcoming initial public offering in Shanghai. According to people familiar with the matter, the company aims to file its official listing documents by February 6, 2027, ahead of a planned market debut around mid-2027.</p><p>The preparations follow earlier reports that the firm tapped CITIC Securities to manage a domestic stock market launch. The targeted valuation marks a substantial scale-up from previous fundraising discussions, reflecting the rapid growth and massive capital requirements of leading generative artificial intelligence developers in the competitive global market.</p><hr/><small>10 Dec 2026, 19:59 UTC | #29885</small>]]></content>
+    <updated>2026-12-11T12:17:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/">reuters.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yhesd7/reuters_deepseek_weighs_250_billion_ipo_valuation/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=50836838">hacker news</a></small></p><hr/><p>Chinese artificial intelligence startup DeepSeek is reportedly targeting a valuation of approximately $250 billion for its upcoming initial public offering in Shanghai. According to people familiar with the matter, the company aims to file its official listing documents by February 6, 2027, ahead of a planned market debut around mid-2027.</p><p>The preparations follow earlier reports that the firm tapped CITIC Securities to manage a domestic stock market launch. The targeted valuation marks a substantial scale-up from previous fundraising discussions, reflecting the rapid growth and massive capital requirements of leading generative artificial intelligence developers in the competitive global market.</p><hr/><small>10 Dec 2026, 19:59 UTC | #29885</small>]]></content>
   </entry>
   <entry>
     <title>EU Employment Commissioner Roxana Mînzatu: HR Decisions Require Human Oversight, Not AI Delegation</title>

@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-10T23:25:00+00:00</updated>
+  <updated>2026-12-11T12:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -19,9 +19,9 @@
     <link href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/" rel="alternate" />
     <id>https://eaton-works.com/2026/12/10/god-mode-at-the-border/::v241</id>
     <published>2026-12-10T21:28:00+00:00</published>
-    <updated>2026-12-10T21:28:00+00:00</updated>
+    <updated>2026-12-11T12:17:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.manilastandard.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fborder-security-system.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">eaton-works.com</a> | <a href="https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global">lobsters</a></small></p><hr/><p>Security researcher Eaton disclosed critical API vulnerabilities affecting passport, visa, and border management systems across multiple countries, including Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. Presented at the Black Hat Europe 2026 conference, the research revealed unauthorized access to millions of sensitive immigration applications and backoffice controls.</p><p>The flaws exposed extensive personal data, including passport scans, birth certificates, and travel details belonging to prominent global figures. The disclosure detailed authorization bypasses via manipulated tokens and role overrides, enabling actions such as approving applications and modifying fees. The researcher confirmed all vulnerabilities have been resolved by the affected governments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.manilastandard.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fborder-security-system.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 04:11 UTC | #29978</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">eaton-works.com</a> | <a href="https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50850084">hacker news</a></small></p><hr/><p>Security researcher Eaton disclosed critical API vulnerabilities affecting passport, visa, and border management systems across multiple countries, including Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. Presented at the Black Hat Europe 2026 conference, the research revealed unauthorized access to millions of sensitive immigration applications and backoffice controls.</p><p>The flaws exposed extensive personal data, including passport scans, birth certificates, and travel details belonging to prominent global figures. The disclosure detailed authorization bypasses via manipulated tokens and role overrides, enabling actions such as approving applications and modifying fees. The researcher confirmed all vulnerabilities have been resolved by the affected governments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.manilastandard.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fborder-security-system.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 04:11 UTC | #29978</small>]]></content>
   </entry>
   <entry>
     <title>Defense Department Systems Targeted in Recent Cyber Incidents</title>
