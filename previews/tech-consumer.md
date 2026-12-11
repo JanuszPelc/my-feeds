@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>YouTube Launches Dedicated Books Landing Page Featuring Free Audiobooks</h2>
+<a name="story-29929"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.minitool.com%2Fyoutubedownload.minitool.com%2Fimages%2Fuploads%2F2023%2F08%2Fbest-audiobooks-on-youtube-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Alphabet Inc.'s YouTube has launched a dedicated books landing page featuring complete free audiobooks, community reviews, and user-generated creator videos. The new feature also integrates with YouTube Shopping to enable authors and creators to link directly to books for direct consumer sales, expanding the platform's media offerings.</p><p>This move positions the video streaming giant to compete more directly with established audiobook market leaders such as Spotify and Amazon's Audible. By combining community-driven content with free listening options and direct-purchase tools, YouTube aims to capture a larger share of the growing digital audio market.</p>
+<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>ESA Requests U.S. Federal Tax Credit for Video Game Development</h2>
 <a name="story-29954"><img src="https://wsrv.nl/?url=https%3A%2F%2Frespawnfirst.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fvideo-game-preservation.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Electronic Software Association has petitioned the United States House of Representatives to include video games in federal production tax credits. In an open letter to the Ways and Means Committee, ESA president Stanley Pierre-Louis argued that nationwide incentives are necessary to retain development jobs and maintain national competitiveness.</p><p>The push coincides with congressional hearings on the bipartisan Motion Picture, Television, and Entertainment Revitalization Act, which proposes federal subsidies for film and television production. Pierre-Louis noted that unlike countries like Canada and the United Kingdom, the United States currently lacks a dedicated nationwide tax credit for video game developers.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29711"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fbltdb8a31d37f5406d0%2F6ada5e4716268baa793646d9%2Fbiddyblasfeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>BAFTA announced the longlist for the 2027 Games Awards, celebrating exceptional titles released between late 2025 and late 2026. Rockstar Games' Grand Theft Auto VI leads the contenders, appearing alongside prominent major releases such as IO Interactive's 007 First Light and Remedy Entertainment's Control Resonant.</p><p>The comprehensive longlist spans multiple categories including animation, audio achievement, debut game, and British game. It recognizes both industry blockbusters and independent projects like House House's Big Walk and Beethoven &amp; Dinosaur's Mixtape, alongside standout voice and motion-capture performances across the medium.</p>
 <p>Dec 8 · <a href="https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations">gamedeveloper.com</a> | <a href="https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/">bafta.org</a></p>
-<br clear="all" />
-
-<h2>Camouflaj Returns as Independent Studio After Meta Layoffs</h2>
-<a name="story-29698"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.shanethegamer.com%2Fwp-content%2Fuploads%2F2020%2F06%2FRyan-Payton-Founder-of-Camoflaj-Studio.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Video game developer Camouflaj has re-emerged as an independent studio nearly a year after parent company Meta drastically downsized its staff and nearly shut it down. Founder Ryan Payton successfully negotiated with Meta to regain ownership of the studio name and key proprietary technology.</p><p>Now employing a team of over 30 people, the studio resurfaced during the VR Games Showcase to announce its first new project: a Meta Quest 3 port of Enhance's Lumines Arise, with several additional unannounced games currently in development for virtual reality platforms.</p>
-<p>Dec 8 · <a href="https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta">gamedeveloper.com</a> | <a href="https://camouflaj.games/">camouflaj.games</a></p>
 <br clear="all" />
 
 ---
