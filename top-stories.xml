@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-11T22:09:00+00:00</updated>
+  <updated>2026-12-11T22:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Nasdaq and Cboe Announce Initiatives to Bring Tokenized Securities On-Chain</title>
+    <link href="https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html::v241</id>
+    <published>2026-12-11T22:55:00+00:00</published>
+    <updated>2026-12-11T22:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.marketsmedia.com%2Fwp-content%2Fuploads%2F2025%2F09%2FTAM-equities-tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html">cnbc.com</a> | <a href="https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities">ir.nasdaq.com</a></small></p><hr/><p>Nasdaq and Cboe have announced distinct initiatives to bring traditional equities and exchange-traded funds onto blockchain-based infrastructure. Nasdaq plans to launch Latitude ATS, an issuer-sponsored trading venue for tokenized stocks, by the second quarter of 2027, while Cboe is collaborating with Ondo Finance to explore on-chain ETFs.</p><p>Both exchanges are emphasizing issuer-led models that require explicit corporate consent, contrasting with alternative platforms that encountered pushback over corporate control. This push toward tokenization aims to support 24/7 trading, fractional ownership, faster settlements, and expanded international investor access as traditional financial markets transition toward blockchain systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.marketsmedia.com%2Fwp-content%2Fuploads%2F2025%2F09%2FTAM-equities-tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 06:56 UTC | #29957 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>TRACE Act Proposes Registration Requirements for Open-Source AI Platforms</title>
     <link href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" rel="alternate" />
