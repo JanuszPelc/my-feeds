@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Hillel Wayne Analyzes &#x27;Formal Methods Theater&#x27; in Software Verification</h2>
+<a name="story-29998"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A931%2F1%2ArZsUsZwkUWDkCxXzMpl0Og.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software engineer Hillel Wayne introduces the concept of "formal methods theater," describing it as performative software verification that fails to enhance safety. As artificial intelligence simplifies code formalization, many developers adopt tools like TLA+ and Lean without evaluating their suitability or ensuring genuine correctness.</p><p>Wayne identifies multiple warning signs of this practice, including unreadable specifications, unstated environmental assumptions, weak unit properties, and a dangerous reliance on automated proof claims without proper human comprehension, code review, or traditional system testing.</p>
+<p>Dec 11 · <a href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/">buttondown.com</a> | <a href="https://lobste.rs/s/dzwut4/formal_methods_theater">lobsters</a></p>
+<br clear="all" />
+
 <h2>Evangelion UI: 41 React Components for Alarms, Telemetry and Control Rooms</h2>
 <a name="story-29989"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.ably.io%2Fghost%2Fprod%2F2023%2F11%2Fbest-react-component-libraries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Evangelion UI is a React component library of 41 accessible components for building alarm, telemetry and control-room interfaces, styled after the NERV/MAGI screens of Neon Genesis Evangelion. The components ship in three themes — ORIGINAL, MODERN and MONO — are MIT licensed, and are intended to be copied directly into a project and modified rather than installed as a dependency.</p><p>The showcase page demonstrates the aesthetic in detail: bilingual English/Japanese labels, synchro-ratio and A.T. field gauges, phase monitors with drift and offset readouts, power-draw and core-output charts, sector telemetry tables with temperature and status codes, and combat-style checklists. It is distinct from NERV-UI, a separate Evangelion-inspired React library.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Managing Ubuntu Desktops as Code with Bivouac</h2>
 <p>Solène has developed Bivouac, a tool for managing a small fleet of Ubuntu desktop computers declaratively from a private Git repository. Instead of running a configuration tool on each machine, system settings, desktop preferences, and package lists are shipped as custom Debian packages from a personal apt repository and installed automatically.</p><p>The setup integrates tools like Syncthing, Tailscale, pam_u2f, and custom Firefox profiles to ensure newly installed machines are immediately ready to use. While the approach requires strict package version discipline, it allows for streamlined provisioning, virtual machine testing, and automated ISO generation using simple command-line scripts.</p>
 <p>Dec 10 · <a href="https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html">dataswamp.org</a> | <a href="https://git.coopix.eu/public/bivouac">git.coopix.eu</a> | <a href="https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops">lobsters</a></p>
-<br clear="all" />
-
-<h2>Joseph Junker Publishes Guide on Deriving Transducers in TypeScript</h2>
-<a name="story-29870"><img src="https://wsrv.nl/?url=https%3A%2F%2Fadispring.github.io%2F2016%2F10%2F24%2FTransducers-Explained-Part-1%2Ftransduce.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Joseph Junker’s blog post explores how to build a composable, typed data transformation toolkit in TypeScript using continuation-passing style. By iteratively refining transformation functions, the piece demonstrates how to achieve effect polymorphism and lazy evaluation without the performance overhead of intermediate object allocations common in standard iterators.</p><p>The analysis details the step-by-step derivation of transducers from basic mapping functions to advanced features like stateful transformations and early termination. While mirroring Clojure's generalized reduce approach, the implementation provides insights into static typing tradeoffs and internal mutability within functional programming paradigms.</p>
-<p>Dec 10 · <a href="https://jnkr.tech/blog/deriving-transducers">jnkr.tech</a> | <a href="https://lobste.rs/s/undly4/deriving_transducers">lobsters</a></p>
 <br clear="all" />
 
 ---
