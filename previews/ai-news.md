@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>AI Security Institute Publishes First Technical Best Practices for Frontier AI Development</h2>
+<p>The UK AI Security Institute has published draft technical best practices for frontier AI development. The guidelines focus on three critical areas: monitoring high-risk internal deployments, ensuring transparency regarding AI research and development automation, and enforcing rigorous risk documentation for high-stakes activities.</p><p>Released as discussion documents rather than final rules, the framework asks developers to make testable safety claims, provide verifiable evidence, and maintain government transparency. These measures aim to support existing accords and ensure humans retain control over increasingly capable artificial intelligence systems.</p>
+<p>Dec 10 · <a href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices">aisi.gov.uk</a></p>
+<br clear="all" />
+
 <h2>NSA Officials Warn Leading AI Labs Lack Secure Office Infrastructure</h2>
 <a name="story-29914"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.axios.com%2FxN8C6QsKKAOW_CQw776GBQiopiA%3D%2F0x0%3A1920x1080%2F1920x1080%2F2026%2F12%2F07%2F1796659546854.jpeg%3Fw%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>National security officials warn that leading artificial intelligence companies including Anthropic, OpenAI, and Google develop powerful frontier models within ordinary, loosely secured office buildings. Unlike nuclear facilities or defense contractors, these laboratories lack strict operational security and counterespionage safeguards against potential foreign state espionage and data theft.</p><p>Although the intelligence community reviews unreleased models for national security risks, staff members frequently retain broad access via remote laptops. Critics argue that treating advanced artificial intelligence with startup mentalities creates severe vulnerabilities, prompting calls for mandatory government security standards and dedicated secure facilities.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.claude.com%2F0dd1572dac37f5e1c2fe60460c25532074485c7a.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has released a beta Explore page for Claude on the web and desktop, enabling users to discover and reuse artifacts created by their colleagues. The feature aims to reduce duplicate work by letting team members adapt shared mini-apps and tools to their specific requirements.</p><p>Company administrators can feature popular artifacts, and users choose whether to publish their creations to the organization's page. Alongside the internal team hub, Anthropic introduced a public page showcasing various creations, though the beta is currently unavailable in the EU and the U.K.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/">techcrunch.com</a> | <a href="https://claude.ai/explore">claude.ai</a> | <a href="https://news.ycombinator.com/item?id=50826993">hacker news</a></p>
-<br clear="all" />
-
-<h2>Meta Expands Muse AI Agent to Messenger and Facebook</h2>
-<a name="story-29823"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F02%2FGettyImages-2233007024.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta has expanded its Muse personal AI agent to Facebook and Messenger, allowing users to access the assistant directly within their existing chats. Following previous rollouts on WhatsApp and Instagram DMs, the integration makes Muse available across all major Meta messaging platforms without requiring a separate standalone application download.</p><p>Meta reports that Muse has surpassed 10 million users, with shopping emerging as the most popular activity. While the assistant currently demands significant computing resources, the company aims to drastically improve cost efficiency as it scales toward supporting over a billion users in the coming years.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
