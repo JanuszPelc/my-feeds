@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>TRACE Act Proposes Registration Requirements for Open-Source AI Platforms</h2>
+<a name="story-30042"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Ff_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F506c9229-1834-4c0b-866f-3f907f04db2e_1806x1190.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Representatives Josh Gottheimer and John Moolenaar introduced the TRACE Act to address cybercriminals using open-source AI tools, requiring platforms like Hugging Face and GitHub to register users of covered models. The legislation targets foreign entities of concern, capturing widely used Chinese model families such as Qwen and DeepSeek and their numerous derivatives.</p><p>The bill's introduction follows extensive political engagement and financial backing involving Anthropic, which has previously advocated for model weight export controls and funded advocacy groups promoting the sponsoring lawmakers. Critics argue the broad geographic and derivative definitions could heavily restrict local inference and open-source development, potentially benefiting commercial proprietary providers.</p>
+<p>Dec 11 · <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">impidev.substack.com</a> | <a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools">gottheimer.house.gov</a> | <a href="https://news.ycombinator.com/item?id=50852005">hacker news</a></p>
+<br clear="all" />
+
 <h2>Unsloth Updates Changelog With GGUF Training and Live Monitoring</h2>
 <a name="story-30006"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHGHkI_ybkAAq9E_.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Unsloth has released a new update featuring live performance monitoring and support for training Qwen4 GGUF models on free GPUs like Kaggle and Colab T4s. The update also brings accelerated QLoRA performance on hardware such as the RTX 5090 and L4, along with improved 4-bit quantization accuracy.</p><p>Additional enhancements include faster inference speeds across NVIDIA, AMD, and Apple Silicon hardware, alongside expanded capabilities for character group chats, remote tools, and image generation. The release aims to optimize resource utilization and streamline local and cloud-based machine learning workflows.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29937"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.digitbin.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fadding-a-skill-in-the-Chrome-Gemini-Skills-prompt.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has updated Gemini in Chrome to automatically apply saved AI skills when they are relevant to current tasks and webpages. Users can also create skills by conversing directly with Gemini and attach reference files to provide context without requiring long prompts.</p><p>The update gives Gemini greater autonomy to adapt to users' everyday workflows, such as matching personal writing styles or checking recipes against dietary restrictions. The new features are currently rolling out to desktop users across all supported regions and languages.</p>
 <p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/">blog.google</a></p>
-<br clear="all" />
-
-<h2>Perfect Launches Intelligent Media Real-Time Generative Video Platform</h2>
-<a name="story-29935"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fperfect-ai.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Startup Perfect has announced Intelligent Media, a platform combining recommendation algorithms with generative video to produce interactive, real-time content tailored to individual viewers. The system dynamically creates personalized video streams where user inputs instantly alter the actions and dialogue of artificial intelligence characters on screen.</p><p>Founded by Kalshi engineer Ben Rapport, Perfect reportedly raised a $70 million seed round led by Index Ventures. Backed by prominent tech investors and executives, the company is betting that Western audiences will embrace hyper-personalized AI video feeds similar to trends in Chinese livestream commerce and short-drama markets.</p>
-<p>Dec 10 · <a href="https://www.404media.co/perfect-intelligent-media/">404media.co</a> | <a href="https://x.com/Perfect/status/2130377192735711372">x.com</a></p>
 <br clear="all" />
 
 ---
