@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Private Equity Acquisition of Veterinary Clinics Raises Concerns in Berkeley</h2>
+<p>After his dog died at a corporate-owned Berkeley veterinary hospital, a local pet owner founded a tracking website to expose private equity's growing control over animal care. Vets and pet owners report rising costs, reduced staff, and declining service quality as corporations acquire long-standing independent clinics.</p><p>Corporate consolidators and private equity firms now own a quarter of general veterinary practices and over seventy-five percent of specialty emergency centers nationwide. In response to soaring prices and corporate management practices, some local veterinarians are launching independent clinics to restore a personalized, family-oriented approach to animal care.</p>
+<p>Dec 11 · <a href="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care">berkeleyside.org</a> | <a href="https://news.ycombinator.com/item?id=50842022">hacker news</a></p>
+<br clear="all" />
+
 <h2>Ron Garret Recounts Avis Rental Dispute Over False Vehicle Damage Claim</h2>
 <a name="story-29979"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.icarhireinsurance.com%2Fimages%2Fjch-optimize%2Fng%2Fimages_blog_avis-rental-car-document-collision-damage-waiver-loss-damage-waiver.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ron Garret rented a Dodge Hornet from Avis in Seattle, which overheated and was towed in Oregon. Months later, Avis and a collection firm billed him nearly $18,000 for a total loss due to alleged hail damage, despite photographic evidence and auction records showing no such damage.</p><p>The author successfully disputed the initial rental charges through his bank, triggering a cascade of automated collection letters and rental blacklisting. He argues that broken corporate customer service systems and automated processes threaten consumers' ability to challenge erroneous corporate claims safely.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29833"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZHRA60WEAEpBtg%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Senator Josh Hawley introduced the Moratorium on AI Data Centers Act, proposing a one-year federal pause on the construction and upgrading of artificial intelligence data facilities. The bill aims to protect local utility ratepayers from escalating electricity bills driven by massive power demands from new tech infrastructure.</p><p>Under the legislation, data centers can bypass the freeze only by meeting strict conditions, including covering all utility costs, disclosing financial incentives, offering community input opportunities, barring non-disclosure agreements, and paying a premium for property acquired via eminent domain. Hawley is the first Republican senator to propose such a moratorium.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">techcrunch.com</a> | <a href="https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/">hawley.senate.gov</a></p>
-<br clear="all" />
-
-<h2>Megaspeed Denies Employment of Indicted Chinese Businessman Shuwei Shao</h2>
-<a name="story-29794"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpostcutoff.com%2Fe%2F2026-12-08-doj-superseding-indictment-megaspeed-shao-nvidia-servers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Megaspeed stated that Chinese businessman Shuwei Shao, whom the United States Department of Justice recently accused of conspiring to divert restricted Nvidia-equipped servers to China, has never been employed by the firm. The company forcefully distanced itself from Shao following the unsealing of federal charges.</p><p>The Justice Department's superseding indictment alleges that defendants worked to route critical American artificial intelligence technology overseas. This enforcement action highlights aggressive ongoing efforts by federal regulators to crack down on illicit technology transfers and protect vulnerable semiconductor supply chains from foreign diversion.</p>
-<p>Dec 9 · <a href="https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ygqr0u/us_charges_3_men_with_diverting_nvidia_gpus_to/">r/technology</a></p>
 <br clear="all" />
 
 ---

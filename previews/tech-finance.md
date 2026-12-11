@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>ZaiNar Raises $190 Million Series A2 Funding at $3.5 Billion Valuation</h2>
+<p>ZaiNar has raised $190 million in a Series A2 funding round, bringing its post-money valuation to $3.5 billion. The financing was co-led by investor Steve Jurvetson and IfMagic Ventures to support the company's ongoing expansion of spatial intelligence infrastructure designed specifically for physical artificial intelligence applications.</p><p>The startup's technology transforms standard wireless networks into high-precision 3D spatial sensors without requiring additional satellites, cameras, or device-side computing power. This network-side approach enables robots and autonomous systems to navigate complex environments efficiently, supporting growing commercial deployments across multiple industrial sectors.</p>
+<p>Dec 11 · <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/10/zainar-physical-ai-funding">axios.com</a> | <a href="https://zainartech.com/news/series-a2">zainartech.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Stock Loses All Post-Reinstatement Gains</h2>
 <a name="story-29971"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-at-4.42.12-PM.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia’s stock price has wiped out the entire market rally that followed Jensen Huang’s return as CEO on November 23. Closing at $125.57, the stock dropped 5.5% to sit just four cents above its pre-reinstatement level as investor enthusiasm rapidly faded.</p><p>The semiconductor company faces mounting headwinds, including recent regulatory risk disclosures regarding potential export-rule fines and financing setbacks for neocloud infrastructure partners. Nscale recently paused construction on a major West Virginia data center as broader market anxiety surrounding artificial intelligence intensifies.</p>
@@ -84,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29780"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexa.ai%2Fimages%2Fblog%2FRL%2Fhero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Exa, a search platform specifically designed for AI agents, has raised $500 million in a Series D funding round led by Menlo Ventures. The financing values the startup at $7 billion, reflecting rapid growth as investors bet on an increasing volume of automated queries from AI agents rather than human users.</p><p>Founded in 2021 by Harvard alumni Will Bryk and Jeffrey Wang, Exa indexes data specifically for machine reasoning rather than human consumption. The company plans to use the fresh capital to scale its infrastructure, building on thousands of existing enterprise customers including Amazon Web Services and Vercel.</p>
 <p>Dec 9 · <a href="https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/">fortune.com</a> | <a href="https://exa.ai/blog/announcing-series-d">exa.ai</a></p>
-<br clear="all" />
-
-<h2>Fig Founder Brendan Falk&#x27;s Startup Hercules Raises $41 Million in Series A Funding</h2>
-<a name="story-29813"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHercules-demo-hospital.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hercules, an AI app builder startup founded by Fig creator Brendan Falk, has raised $41 million in a Series A funding round led by General Catalyst. The round brings the company's total funding to $46 million, following an earlier undisclosed seed investment from Andreessen Horowitz.</p><p>Unlike consumer-focused vibe-coding platforms, Hercules targets traditional industries like construction, logistics, and manufacturing to build custom enterprise software. The San Francisco-based company provides its own underlying infrastructure and aims to compete directly with legacy enterprise platforms like Salesforce, SAP, and ServiceNow by optimizing business workflows.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

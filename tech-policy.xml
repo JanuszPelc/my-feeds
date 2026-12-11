@@ -3,9 +3,17 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-10T23:29:00+00:00</updated>
+  <updated>2026-12-11T00:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Private Equity Acquisition of Veterinary Clinics Raises Concerns in Berkeley</title>
+    <link href="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care" rel="alternate" />
+    <id>https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care::v241</id>
+    <published>2026-12-11T00:59:00+00:00</published>
+    <updated>2026-12-11T00:59:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care">berkeleyside.org</a> | <a href="https://news.ycombinator.com/item?id=50842022">hacker news</a></small></p><hr/><p>After his dog died at a corporate-owned Berkeley veterinary hospital, a local pet owner founded a tracking website to expose private equity's growing control over animal care. Vets and pet owners report rising costs, reduced staff, and declining service quality as corporations acquire long-standing independent clinics.</p><p>Corporate consolidators and private equity firms now own a quarter of general veterinary practices and over seventy-five percent of specialty emergency centers nationwide. In response to soaring prices and corporate management practices, some local veterinarians are launching independent clinics to restore a personalized, family-oriented approach to animal care.</p><hr/><small>11 Dec 2026, 06:33 UTC | #29983</small>]]></content>
+  </entry>
   <entry>
     <title>Ron Garret Recounts Avis Rental Dispute Over False Vehicle Damage Claim</title>
     <link href="https://blog.rongarret.info/2026/12/worst-car-rental-ever.html" rel="alternate" />
