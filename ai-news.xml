@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>AI Agent Instinct Expands to Standalone App and Android Messaging</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app::v241</id>
+    <published>2026-12-11T01:03:00+00:00</published>
+    <updated>2026-12-11T01:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn-fastly.ce-sphere.com%2Fmedia%2F2026%2F12%2F10%2F12161%2Finstinct-adds-its-ai-agent-to-google-messages-with-rcs.jpg%3Fsize%3D1200x628&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app">bloomberg.com</a></small></p><hr/><p>Personal AI assistant Instinct is launching a standalone mobile application alongside support for Google's Android messaging platform, Signal, and Telegram. Previously operating primarily within Apple's iMessage, the startup now serves millions of active users while remaining free to the public.</p><p>The San Francisco-based company is funding its operations through revenue-sharing agreements with integrated commerce partners like DoorDash and Fandango. According to Chief Executive Officer Noah Shinn, falling service delivery costs have allowed the firm to broaden its distribution and introduce transaction-based monetization models.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-fastly.ce-sphere.com%2Fmedia%2F2026%2F12%2F10%2F12161%2Finstinct-adds-its-ai-agent-to-google-messages-with-rcs.jpg%3Fsize%3D1200x628&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 06:56 UTC | #29960</small>]]></content>
+  </entry>
+  <entry>
     <title>Apple Releases HomeView 27.3 with Third-Party AI Chatbot Support</title>
     <link href="https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/" rel="alternate" />
     <id>https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/::v241</id>
@@ -523,13 +532,5 @@
     <updated>2026-12-06T16:46:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.ai%2Fwp-content%2Fuploads%2F2026%2F12%2FFrame_2147265679.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://microsoft.ai/news/mai-transcribe-2-5/">microsoft.ai</a> | <a href="https://news.ycombinator.com/item?id=50780836">hacker news</a></small></p><hr/><p>Microsoft AI has released MAI Transcribe 2.5, an upgraded speech recognition model that outperforms its predecessor across speed, accuracy, and speaker diarization. The model supports 65 languages, incorporates 10,000-term keyword biasing, and transcribes an hour of audio in under six seconds while priced at $0.10 per hour.</p><p>The system reduces the word error rate by 23% compared to MAI Transcribe 2 and cuts the word diarization error rate by 66% in complex meetings. Available through platforms like Microsoft Foundry and OpenRouter, the model ranks first on the FLEURS benchmark across 64 languages and demonstrates strong performance in noisy, real-world audio conditions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.ai%2Fwp-content%2Fuploads%2F2026%2F12%2FFrame_2147265679.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>7 Dec 2026, 00:18 UTC | #29481</small>]]></content>
-  </entry>
-  <entry>
-    <title>Arjun Kumar Examines the Bitter Lesson for Agent Memory</title>
-    <link href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" rel="alternate" />
-    <id>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory::v241</id>
-    <published>2026-12-06T06:55:00+00:00</published>
-    <updated>2026-12-06T06:55:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">hatchery.build</a> | <a href="https://news.ycombinator.com/item?id=50779419">hacker news</a></small></p><hr/><p>Arjun Kumar explores how complex agent memory systems often underperform simpler, more general approaches, drawing parallels to Richard Sutton's "The Bitter Lesson." By allowing an agent to run SQL queries and full-text search directly over an immutable event log without prior encoding or consolidation, performance matches or exceeds specialized memory architectures across major benchmarks.</p><p>The research evaluates raw-log retrieval setups across diverse benchmarks like DolphinBench, LongMemEval, and BEAM using OpenAI frontier models. The findings suggest that deferring information compression until query time prevents the loss of task-relevant data, allowing memory capabilities to scale naturally alongside model intelligence.</p><hr/><small>6 Dec 2026, 15:47 UTC | #29453</small>]]></content>
   </entry>
 </feed>

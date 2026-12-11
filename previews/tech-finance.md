@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Nasdaq and Cboe Announce Initiatives to Bring Tokenized Securities On-Chain</h2>
+<a name="story-29957"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.marketsmedia.com%2Fwp-content%2Fuploads%2F2025%2F09%2FTAM-equities-tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nasdaq and Cboe have announced distinct initiatives to bring traditional equities and exchange-traded funds onto blockchain-based infrastructure. Nasdaq plans to launch Latitude ATS, an issuer-sponsored trading venue for tokenized stocks, by the second quarter of 2027, while Cboe is collaborating with Ondo Finance to explore on-chain ETFs.</p><p>Both exchanges are emphasizing issuer-led models that require explicit corporate consent, contrasting with alternative platforms that encountered pushback over corporate control. This push toward tokenization aims to support 24/7 trading, fractional ownership, faster settlements, and expanded international investor access as traditional financial markets transition toward blockchain systems.</p>
+<p>Dec 11 · <a href="https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html">cnbc.com</a> | <a href="https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities">ir.nasdaq.com</a></p>
+<br clear="all" />
+
 <h2>ZaiNar Raises $190 Million Series A2 Funding at $3.5 Billion Valuation</h2>
 <p>ZaiNar has raised $190 million in a Series A2 funding round, bringing its post-money valuation to $3.5 billion. The financing was co-led by investor Steve Jurvetson and IfMagic Ventures to support the company's ongoing expansion of spatial intelligence infrastructure designed specifically for physical artificial intelligence applications.</p><p>The startup's technology transforms standard wireless networks into high-precision 3D spatial sensors without requiring additional satellites, cameras, or device-side computing power. This network-side approach enables robots and autonomous systems to navigate complex environments efficiently, supporting growing commercial deployments across multiple industrial sectors.</p>
 <p>Dec 11 · <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/10/zainar-physical-ai-funding">axios.com</a> | <a href="https://zainartech.com/news/series-a2">zainartech.com</a></p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.modular.org%2Fwp-content%2Fuploads%2Fsites%2F1933%2F2025%2F10%2FL-Series-cutaway_1200x675-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Modular data center developer Giga Energy has raised $465 million in a Series B financing round. The new capital package comprises $155 million in equity, led by venture firm CIV with participation from Spark Capital, alongside $310 million in debt, bringing the company's valuation to nearly $2 billion.</p><p>Co-founded by CEO Matt Lohstroh, the startup transitioned from Bitcoin mining to building modular data center infrastructure to support surging artificial intelligence workloads. This funding arrives shortly after the company secured a major ten-year, $1 billion lease for a Texas AI campus project.</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Exa Secures $500 Million Series D at $7 Billion Valuation</h2>
-<a name="story-29780"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexa.ai%2Fimages%2Fblog%2FRL%2Fhero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Exa, a search platform specifically designed for AI agents, has raised $500 million in a Series D funding round led by Menlo Ventures. The financing values the startup at $7 billion, reflecting rapid growth as investors bet on an increasing volume of automated queries from AI agents rather than human users.</p><p>Founded in 2021 by Harvard alumni Will Bryk and Jeffrey Wang, Exa indexes data specifically for machine reasoning rather than human consumption. The company plans to use the fresh capital to scale its infrastructure, building on thousands of existing enterprise customers including Amazon Web Services and Vercel.</p>
-<p>Dec 9 · <a href="https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/">fortune.com</a> | <a href="https://exa.ai/blog/announcing-series-d">exa.ai</a></p>
 <br clear="all" />
 
 ---

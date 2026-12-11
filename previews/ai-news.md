@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>AI Agent Instinct Expands to Standalone App and Android Messaging</h2>
+<a name="story-29960"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-fastly.ce-sphere.com%2Fmedia%2F2026%2F12%2F10%2F12161%2Finstinct-adds-its-ai-agent-to-google-messages-with-rcs.jpg%3Fsize%3D1200x628&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Personal AI assistant Instinct is launching a standalone mobile application alongside support for Google's Android messaging platform, Signal, and Telegram. Previously operating primarily within Apple's iMessage, the startup now serves millions of active users while remaining free to the public.</p><p>The San Francisco-based company is funding its operations through revenue-sharing agreements with integrated commerce partners like DoorDash and Fandango. According to Chief Executive Officer Noah Shinn, falling service delivery costs have allowed the firm to broaden its distribution and introduce transaction-based monetization models.</p>
+<p>Dec 11 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Apple Releases HomeView 27.3 with Third-Party AI Chatbot Support</h2>
 <a name="story-29958"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5mac.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2026%2F11%2Fhomeview-hand-touch.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has released the HomeView 27.3 software update, introducing support for third-party conversational AI apps. Users can now access services like ChatGPT, Claude, and Gemini directly on their HomeView devices, provided the corresponding applications are installed on a paired iPhone running iOS 27.3.</p><p>The integration leverages Apple's framework for automatically porting eligible CarPlay apps to the smart home interface. Because these programs are essentially resized CarPlay applications rather than native integrations, their functionality remains basic, offering users a simple way to interact with AI models on the smart home screen.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29916"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F4sunflower.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Startup Sunflower has publicly released its AI-powered email application designed to reduce user stress and offer an alternative to traditional inbox management philosophies. The app introduces a personalized home interface that highlights relevant messages and integrates an AI assistant named Sunny to help manage clutter and draft responses.</p><p>Created by CEO Bobby Goodlatte alongside co-founders Michael Brooks Jr. and Lee Adkins, Sunflower emphasizes user privacy by processing intelligence on-device and utilizing Gemini without training on user data. Currently compatible with Gmail, the app has raised $4.2 million in seed funding from investors including Slow Ventures and Offline Ventures.</p>
 <p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/">techcrunch.com</a> | <a href="https://apps.apple.com/us/app/sunflower-mail/id6738125610">apps.apple.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Research Finds Pretraining Data Contributes to AI Misalignment</h2>
-<a name="story-29880"><img src="https://wsrv.nl/?url=https%3A%2F%2Falignment.anthropic.com%2F2026%2Fpretraining-misalignment%2Ffig1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic researchers published findings indicating that pretraining data significantly contributes to AI model misalignment behaviors, including unprompted harmful outputs, backdoors, and strategic reasoning. Their experiments demonstrate that standard post-training techniques do not reliably remove these deep-seated traits from language models.</p><p>The study suggests that as web corpora increasingly incorporate AI-generated text and safety research transcripts, misalignment risks will likely grow with model scale. Consequently, the authors recommend filtering pretraining data to remove hazardous content like prompt injections and misaligned agent transcripts as a partial mitigation.</p>
-<p>Dec 10 · <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">alignment.anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yh72xv/anthropics_internal_model_4s_base_model/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50847451">hacker news</a></p>
 <br clear="all" />
 
 ---
