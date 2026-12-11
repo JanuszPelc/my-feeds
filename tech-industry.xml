@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-11T13:38:00+00:00</updated>
+  <updated>2026-12-11T15:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>OpenAI Establishes First Mainland China Subsidiary in Shanghai</title>
+    <link href="https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/" rel="alternate" />
+    <id>https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/::v242</id>
+    <published>2026-12-11T15:51:00+00:00</published>
+    <updated>2026-12-11T15:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftickernews.co%2Fwp-content%2Fuploads%2F2026%2F01%2Fmaxresdefault-153-1000x600.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/">reuters.com</a></small></p><hr/><p>OpenAI has established its first mainland China subsidiary, a Shanghai-based supply chain management company named Aolian. Wholly owned through OAI International, the new corporate entity is designed to support the artificial intelligence developer's broader expansion into consumer electronics and hardware manufacturing operations.</p><p>The move underscores the company's deepening ties with Asian hardware manufacturing networks as it works on proprietary consumer devices. By establishing a local operational footprint, OpenAI aims to streamline component sourcing and production logistics for its upcoming hardware products in the highly competitive tech market.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftickernews.co%2Fwp-content%2Fuploads%2F2026%2F01%2Fmaxresdefault-153-1000x600.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 21:10 UTC | #29990</small>]]></content>
+  </entry>
   <entry>
     <title>TSMC Spouses Launch New Businesses Amid Phoenix Expansion</title>
     <link href="https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover" rel="alternate" />

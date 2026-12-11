@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Government and AI Companies Discuss Soft Nationalization and Security Clearances</h2>
+<a name="story-30011"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E12AQEp5OqoM9kfHA%2Farticle-cover_image-shrink_720_1280%2FB4EZzkRlTSHQAI-%2F0%2F1773356350500%3Fe%3D2147483647%26v%3Dbeta%26t%3D3ZaM8WOZn-lcdswFFTEeM5bFU3eeDWD4j-OJtFtIaaA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>U.S. national security officials and major artificial intelligence companies are reportedly discussing potential soft nationalization measures for frontier AI development. Proposals include classifying advanced research under national security secrets, embedding federal personnel within private companies, and requiring government approval prior to deploying cutting-edge models.</p><p>However, these plans face significant hurdles, as many top AI researchers are foreign nationals who would struggle to obtain standard security clearances. Additionally, prevailing industry lifestyles involving polyamory and recreational drug use complicate background monitoring and vulnerability assessments for potential blackmail or foreign espionage attempts.</p>
+<p>Dec 11 · <a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/">techcrunch.com</a> | <a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance">axios.com</a></p>
+<br clear="all" />
+
+<h2>Nvidia CEO Jensen Huang Faces Lawmaker Scrutiny in Classified House Hearing</h2>
+<a name="story-30012"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNvidia-CEO-Jensen-Huang-Senate-hearings.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia CEO Jensen Huang recently appeared before the House Intelligence Committee for a classified hearing concerning chip diversion and export controls. Several lawmakers expressed deep concern following the session, questioning the adequacy of the company's anti-smuggling safeguards and citing potential regulatory negligence.</p><p>The tense Capitol Hill session has prompted lawmakers to launch a broader investigation into how the Commerce Department manages semiconductor export controls. Despite Nvidia presenting detailed anti-diversion plans ahead of the meeting, lawmakers remain unsatisfied with the technology executive's explanations.</p>
+<p>Dec 11 · <a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Independent Music Labels Navigate Generative AI Licensing Challenges</h2>
 <a name="story-30010"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F08%2FSuno%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Independent record labels are confronting the rapid rise of generative artificial intelligence as major music companies establish multi-million-dollar licensing deals with firms like Suno and ElevenLabs. Organizations such as the American Association of Independent Music and Secretly Publishing are working to establish protective guardrails, advocating for transparency, artist consent, and collective bargaining rights.</p><p>While some independent artists and labels remain open to commercial partnerships, many creators express deep skepticism and resistance toward generative technology. Industry leaders emphasize that despite streaming platforms flooding with AI-generated audio, human-created music continues to resonate strongly with audiences seeking authentic and lasting cultural connection.</p>
@@ -81,17 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29894"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankia.pl%2Fapp%2Fuploads%2F2026%2F12%2Fnvidia-po-przesluchaniu-huanga.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia delayed its required 10-Q quarterly financial filing with federal regulators after identifying material weaknesses in its internal controls. The disclosure follows ongoing board investigations and recent revelations concerning CEO Jensen Huang, adding significant compliance scrutiny and pressure to the artificial intelligence chipmaker.</p><p>Additionally, the company revealed that federal prosecutors in California served it with a grand jury subpoena in December 2025 regarding Megaspeed and related entities. These mounting legal and regulatory challenges coincide with broader scrutiny over the firm's business practices and governance standards.</p>
 <p>Dec 10 · <a href="https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c">ft.com</a></p>
-<br clear="all" />
-
-<h2>West Virginia Data Center Law and Ridgeline Project Face Local Opposition</h2>
-<a name="story-29918"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2Fsize%2Fw2000%2F2026%2F12%2Fcoalneutral.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>West Virginia's 2025 HB 2014 law grants the governor sweeping authority to bypass local zoning ordinances and keep industrial data-center projects confidential, enabling massive developments like the proposed Ridgeline microgrid and data-center complex in Tucker County without prior public notification or debate.</p><p>Local business owners and residents express outrage over the secrecy surrounding the project, fearing it will devastate the region's thriving arts and tourism economy. While state leaders champion the initiative as an economic renaissance, communities are increasingly pushing back against this hyper-deregulation.</p>
-<p>Dec 10 · <a href="https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Super Micro Fired Employee Who Flagged China Chip Deal, Lawsuit Alleges</h2>
-<p>A former sales director at Super Micro Computer has filed a lawsuit alleging the company wrongfully terminated him in 2023. He claims he was fired after warning executives that a proposed artificial intelligence chip deal involving Nvidia hardware and a Chinese institution violated U.S. export controls.</p><p>The lawsuit adds to mounting legal and regulatory scrutiny surrounding Super Micro's sales practices in China. Federal investigators and shareholders have previously raised concerns regarding compliance with export restrictions and corporate governance, following broader investigations into illicit technology transfers involving advanced semiconductor components.</p>
-<p>Dec 10 · <a href="https://www.nbcnews.com/tech/security/super-micro-fired-employee-flagged-china-chip-deal-lawsuit-alleges-rcna613480">nbcnews.com</a></p>
 <br clear="all" />
 
 ---
