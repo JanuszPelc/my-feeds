@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>NSA Officials Warn Leading AI Labs Lack Secure Office Infrastructure</h2>
 <a name="story-29914"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.axios.com%2FxN8C6QsKKAOW_CQw776GBQiopiA%3D%2F0x0%3A1920x1080%2F1920x1080%2F2026%2F12%2F07%2F1796659546854.jpeg%3Fw%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>National security officials warn that leading artificial intelligence companies including Anthropic, OpenAI, and Google develop powerful frontier models within ordinary, loosely secured office buildings. Unlike nuclear facilities or defense contractors, these laboratories lack strict operational security and counterespionage safeguards against potential foreign state espionage and data theft.</p><p>Although the intelligence community reviews unreleased models for national security risks, staff members frequently retain broad access via remote laptops. Critics argue that treating advanced artificial intelligence with startup mentalities creates severe vulnerabilities, prompting calls for mandatory government security standards and dedicated secure facilities.</p>
-<p>Dec 10 · <a href="https://www.axios.com/2026/12/10/ai-nsa-safety-offices">axios.com</a></p>
+<p>Dec 10 · <a href="https://www.axios.com/2026/12/10/ai-nsa-safety-offices">axios.com</a> | <a href="https://news.ycombinator.com/item?id=50842713">hacker news</a></p>
 <br clear="all" />
 
 <h2>Google Updates Gemini in Chrome to Automatically Apply Saved AI Skills</h2>
