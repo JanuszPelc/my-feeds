@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-11T09:14:00+00:00</updated>
+  <updated>2026-12-11T09:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>India Drops Proposed SIM-Binding Mandate for WhatsApp and Other Messaging Apps</title>
+    <link href="https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/" rel="alternate" />
+    <id>https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/::v242</id>
+    <published>2026-12-11T09:22:00+00:00</published>
+    <updated>2026-12-11T09:22:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.telegraphindia.com%2Fabp%2F2026%2FFeb%2F1772242315_sim-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/">reuters.com</a></small></p><hr/><p>India has withdrawn its controversial proposal requiring WhatsApp and other messaging apps to cease functioning if a phone's SIM card is removed. Instead, the government sent a letter urging technology companies to implement graded measures like automatic account linking and mobile alerts where feasible, responding to heavy industry pushback.</p><p>The original SIM-binding directive was introduced by the Department of Telecommunications to curb digital fraud and prevent the misuse of telecom identifiers. By backing away from a strict service-blocking mandate, officials hope to balance cybersecurity goals with user accessibility while avoiding severe disruptions to millions of active messaging accounts.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.telegraphindia.com%2Fabp%2F2026%2FFeb%2F1772242315_sim-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 13:46 UTC | #29977</small>]]></content>
+  </entry>
   <entry>
     <title>Rowan Digital Infrastructure Pauses Texas Data Center Project Amid Grid Audit</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a" rel="alternate" />

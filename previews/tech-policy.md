@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>India Drops Proposed SIM-Binding Mandate for WhatsApp and Other Messaging Apps</h2>
+<a name="story-29977"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.telegraphindia.com%2Fabp%2F2026%2FFeb%2F1772242315_sim-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>India has withdrawn its controversial proposal requiring WhatsApp and other messaging apps to cease functioning if a phone's SIM card is removed. Instead, the government sent a letter urging technology companies to implement graded measures like automatic account linking and mobile alerts where feasible, responding to heavy industry pushback.</p><p>The original SIM-binding directive was introduced by the Department of Telecommunications to curb digital fraud and prevent the misuse of telecom identifiers. By backing away from a strict service-blocking mandate, officials hope to balance cybersecurity goals with user accessibility while avoiding severe disruptions to millions of active messaging accounts.</p>
+<p>Dec 11 · <a href="https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Rowan Digital Infrastructure Pauses Texas Data Center Project Amid Grid Audit</h2>
 <a name="story-29976"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgproxy.divecdn.com%2Fru-tKRaiZKYcqVP3c8o06RsKQAHVi1E7Xh7cfNnG6wI%2Fg%3Ace%2Frs%3Afit%3A770%3A435%2FZ3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HcmVnQWJib3R0LmpwZw%3D%3D.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Rowan Digital Infrastructure has paused construction on its large data center project in Temple, Texas, following a state-ordered audit of the electrical grid interconnection queue. Company CEO Charley Daitch stated that the regulatory scrutiny would cause severe delays in connecting the facility to local power supplies.</p><p>The statewide review, directed by Texas Governor Greg Abbott, targets numerous proposed data centers seeking access to the ERCOT grid. This high-profile halt highlights growing friction between the massive electricity demands of artificial intelligence expansion and mounting concerns over regional grid reliability and infrastructure capacity.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29829"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.patrika.com%2Fwp-content%2Fuploads%2F2025%2F02%2FMeta-Zuckerberg-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK’s Competition and Markets Authority has launched an antitrust investigation into Meta Platforms. Regulators suspect the company is abusing its dominant market position by blocking rival artificial intelligence assistants and agents from operating on the WhatsApp messaging platform, which could limit consumer choice for AI tools.</p><p>The watchdog stated it is minded to impose interim measures to immediately restore third-party access while the formal probe continues. This UK action mirrors similar regulatory scrutiny and ongoing interventions by European authorities addressing Meta's competitive practices regarding rival artificial intelligence software integrations.</p>
 <p>Dec 9 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access">bloomberg.com</a> | <a href="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp">gov.uk</a></p>
-<br clear="all" />
-
-<h2>Anduril Selected to Build Autonomous Wingman Drones for British Army Apache Helicopters</h2>
-<p>Anduril Industries has reportedly been chosen to develop autonomous loyal wingman drones for the British Army's AH-64E Apache attack helicopters. The US-based defense technology firm successfully outcompeted established European rivals, including BAE Systems, securing a prominent position in the UK's next-generation military aviation program.</p><p>The selection of an American start-up for a sensitive defense project is expected to attract political and industry scrutiny. This decision intersects with recent government commitments to prioritize domestic suppliers for critical military capabilities, raising questions about procurement balance and international competition within the UK defense sector.</p>
-<p>Dec 9 · <a href="https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6">ft.com</a></p>
 <br clear="all" />
 
 ---
