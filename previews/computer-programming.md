@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Servo 0.9.0 Released with Popover Support and Google Docs Compatibility</h2>
+<a name="story-30030"><img src="https://wsrv.nl/?url=https%3A%2F%2Fservo.org%2Fimg%2Fblog%2F2026-12-servo-0.9.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Servo Project has released version 0.9.0 of its lightweight, high-performance web rendering engine, featuring 585 commits from 67 contributors. The update introduces native support for HTML popovers and dialogs, enhanced form pseudo-classes, new CSS capabilities, and improved compatibility that allows Google Docs to load successfully.</p><p>Performance has also increased significantly, with Speedometer 3.1 scores improving by 55 percent and memory usage decreasing substantially compared to earlier builds. Additional updates include HarfRust as the default text shaping backend, new embedding API improvements for Android and C, and experimental support for vertical writing modes and WebGL 2.</p>
+<p>Dec 11 · <a href="https://servo.org/blog/2026/12/11/servo-0.9.0-release/">servo.org</a> | <a href="https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo">lobsters</a></p>
+<br clear="all" />
+
 <h2>VAGUE Desktop Project Introduced as No-AI Fork of CDE</h2>
 <a name="story-30005"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.daily.dev%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fv1%2Fposts%2F2fea140108b02311b57b4aec6519cfbb%3F_a%3DAQAEuop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>VAGUE is a newly introduced desktop environment designed as a fork of the Common Desktop Environment. Tailored for modern Linux and UNIX systems, the project explicitly rejects artificial intelligence technologies, embracing a deliberately dated visual style and traditional infrastructure like X.org to deliver a nostalgic computing experience.</p><p>While the project website remains under construction, developers have established a Codeberg organization page to host source code repositories. The desktop environment specifically targets users seeking alternatives to contemporary software trends by preserving classic retro aesthetics and architectural conventions reminiscent of historical Unix workstations.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Neovim 0.13 Released with Multicursor, Remote-SSH, and vim.async Support</h2>
 <p>Neovim 0.13 introduces native multicursor support, automatic remote-SSH instance discovery via the new `:connect` command, and `vim.async` for Lua-idiomatic structured concurrency. The release also overhauls the command-line window, replaces the legacy netrw file explorer with a lightweight script named `dir.lua`, and expands direct Lua option assignments.</p><p>Architecture improvements include moving more business logic from C to Lua and adding official WebAssembly (WASM) build artifacts for every commit. Planned features for version 0.14 include a unified event and hooks system, session redesigns, security posture enhancements, and further architectural refactoring to support modern development workflows.</p>
 <p>Dec 10 · <a href="https://neovim.io/news/release-0.13/">neovim.io</a> | <a href="https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50826279">hacker news</a></p>
-<br clear="all" />
-
-<h2>Kyle Cascade Introduces Karavel to Address Kubernetes Scaling Limits</h2>
-<p>Software engineer Kyle Cascade has introduced Karavel, an experimental Rust-based control plane prototype designed to dramatically improve Kubernetes scaling and performance. By consolidating microservices like the scheduler, node lifecycle controller, and storage backend into a single monolithic process, Karavel addresses historical scheduling bottlenecks.</p><p>Operating behind a stock kube-apiserver, Karavel communicates with unmodified kubelets through an in-memory gateway and utilizes a columnar index for scheduling. Benchmarks on a 100,000-node test cluster demonstrated a throughput of 16,000 pods per second while using significantly fewer CPU cores than stock Kubernetes configurations.</p>
-<p>Dec 10 · <a href="https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/">kyle.cascade.family</a> | <a href="https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50810026">hacker news</a></p>
 <br clear="all" />
 
 ---
