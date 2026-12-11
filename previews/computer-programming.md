@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Nix-Quiz Programming Language Testing Tool Released</h2>
+<a name="story-29986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgetnix.io%2Fog-what-is-nix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nix-quiz is an interactive web-based quiz designed to test knowledge of the Nix programming language. It features twelve specialized topic subpages covering advanced or complex language mechanics, along with a score counter and navigation controls for resetting, revealing answers, and advancing questions.</p><p>The application provides developers with a targeted way to evaluate their understanding of edge cases and specific features within the Nix ecosystem. The source code for the quiz is publicly available on GitHub under the Mozilla Public License 2.0.</p>
+<p>Dec 11 · <a href="https://figsoda.github.io/nix-quiz/">figsoda.github.io</a> | <a href="https://lobste.rs/s/lcytmk/nix_quiz">lobsters</a></p>
+<br clear="all" />
+
 <h2>Ben Joffe Develops 10x Faster Hebrew Date Algorithm</h2>
 <a name="story-29980"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.fivedoves.com%2Fletters%2Fmar2024%2FPicture1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Ben Joffe has introduced a highly optimized algorithm for converting a day-count into a Hebrew year, month, and day. Operating entirely within a native 32-bit scope, the new method achieves throughput speeds comparable to standard Gregorian date algorithms while completely bypassing traditional performance bottlenecks.</p><p>The Hebrew calendar presents unique computational challenges due to its intricate variations in year lengths and intercalary months. By employing a branchless, memory-free approach that avoids lookup tables, the open-source C++ implementation significantly outperforms existing software libraries that rely on heavy caching or conditional branching.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29854"><img src="https://wsrv.nl/?url=https%3A%2F%2Foldcrap.org%2Fwp-content%2Fuploads%2F2022%2F12%2Fdsc_6409.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A technical guide details the manual installation process for bringing NetBSD 11.1 to a vintage Windows CE-era HP Jornada 680 palmtop computer. Because standard automated installation tools fail on this low-powered architecture, completing the setup requires carefully executed manual disk partitioning and configuration steps.</p><p>The procedure requires preparing a CompactFlash card with a primary FAT32 partition to host the Windows CE bootloader and NetBSD kernel, combined with a separate root filesystem and swap space. Users must boot Windows CE initially before executing the hpcboot utility to run the Unix system.</p>
 <p>Dec 9 · <a href="https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/">journal.bsd.cafe</a> | <a href="https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680">lobsters</a></p>
-<br clear="all" />
-
-<h2>Rustc Gains Experimental TPDE Codegen Backend Integration</h2>
-<p>Rust compiler developers are actively integrating the alternative TPDE codegen backend into rustc to drastically speed up unoptimized debug builds. Although initial benchmarks revealed severe bottlenecks in the single-threaded IR generation frontend, parallelizing frontend generation successfully unlocked major performance gains across builds.</p><p>Combining parallel IR generation, monomorphization collection fixes, and the TPDE backend reduced clean debug build times for ripgrep significantly compared to standard LLVM. The integration is now an official Rust goal, with remaining work focused on expanding feature support and distributing TPDE through Rustup.</p>
-<p>Dec 9 · <a href="https://technop.org/blog/tpde/">technop.org</a> | <a href="https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde">lobsters</a></p>
 <br clear="all" />
 
 ---

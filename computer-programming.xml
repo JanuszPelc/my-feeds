@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-10T23:33:00+00:00</updated>
+  <updated>2026-12-11T01:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Nix-Quiz Programming Language Testing Tool Released</title>
+    <link href="https://figsoda.github.io/nix-quiz/" rel="alternate" />
+    <id>https://figsoda.github.io/nix-quiz/::v241</id>
+    <published>2026-12-11T01:06:00+00:00</published>
+    <updated>2026-12-11T01:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgetnix.io%2Fog-what-is-nix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://figsoda.github.io/nix-quiz/">figsoda.github.io</a> | <a href="https://lobste.rs/s/lcytmk/nix_quiz">lobsters</a></small></p><hr/><p>Nix-quiz is an interactive web-based quiz designed to test knowledge of the Nix programming language. It features twelve specialized topic subpages covering advanced or complex language mechanics, along with a score counter and navigation controls for resetting, revealing answers, and advancing questions.</p><p>The application provides developers with a targeted way to evaluate their understanding of edge cases and specific features within the Nix ecosystem. The source code for the quiz is publicly available on GitHub under the Mozilla Public License 2.0.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgetnix.io%2Fog-what-is-nix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 08:24 UTC | #29986</small>]]></content>
+  </entry>
   <entry>
     <title>Ben Joffe Develops 10x Faster Hebrew Date Algorithm</title>
     <link href="https://www.benjoffe.com/fast-hebrew-date" rel="alternate" />
