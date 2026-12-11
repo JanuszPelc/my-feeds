@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-10T18:52:00+00:00</updated>
+  <updated>2026-12-10T21:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Defense Department Systems Targeted in Recent Cyber Incidents</title>
+    <link href="https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881" rel="alternate" />
+    <id>https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881::v241</id>
+    <published>2026-12-10T21:24:00+00:00</published>
+    <updated>2026-12-10T21:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia4.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExc3JqczM0ZDNvOGpucW9jYWE0MjFoeDZ1Ym81d3hoZjIwNTZudnlhOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n%2Fr6QPFSjEPsnsvU7Ns9%2Fgiphy.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881">nbcnews.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yhoa2l/hackers_recently_accessed_two_us_cyber_command/">r/technology</a></small></p><hr/><p>Hackers recently accessed two U.S. Cyber Command networks and attempted to target software platforms used by the Pentagon. Sources familiar with the matter reported the breaches, which form part of a broader series of cyberattacks targeting multiple federal government agencies in recent weeks.</p><p>The incidents follow other recent security breaches affecting federal systems, including a payment tool shutdown at the State Department and an unauthorized intrusion into an Air Force computing platform. Officials continue investigating the scope and origin of these coordinated cyber intrusions against critical defense infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia4.giphy.com%2Fmedia%2Fv1.Y2lkPTc5MGI3NjExc3JqczM0ZDNvOGpucW9jYWE0MjFoeDZ1Ym81d3hoZjIwNTZudnlhOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n%2Fr6QPFSjEPsnsvU7Ns9%2Fgiphy.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 03:14 UTC | #29930</small>]]></content>
+  </entry>
   <entry>
     <title>Cloudflare Withdraws 1.1.1.1 Public DNS Service From Belgium Due to Court Order</title>
     <link href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" rel="alternate" />
