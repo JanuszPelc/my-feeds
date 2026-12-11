@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>ESA Requests U.S. Federal Tax Credit for Video Game Development</h2>
+<a name="story-29954"><img src="https://wsrv.nl/?url=https%3A%2F%2Frespawnfirst.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fvideo-game-preservation.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Electronic Software Association has petitioned the United States House of Representatives to include video games in federal production tax credits. In an open letter to the Ways and Means Committee, ESA president Stanley Pierre-Louis argued that nationwide incentives are necessary to retain development jobs and maintain national competitiveness.</p><p>The push coincides with congressional hearings on the bipartisan Motion Picture, Television, and Entertainment Revitalization Act, which proposes federal subsidies for film and television production. Pierre-Louis noted that unlike countries like Canada and the United Kingdom, the United States currently lacks a dedicated nationwide tax credit for video game developers.</p>
+<p>Dec 10 · <a href="https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit">gamedeveloper.com</a> | <a href="https://www.theesa.com/tax-policy-and-the-american-film-and-television-industries/">theesa.com</a></p>
+<br clear="all" />
+
 <h2>Google Intelligent Eyewear Reviewed</h2>
 <a name="story-29913"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engadget.com%2Fimg%2Fgallery%2Fgoogle-intelligent-eyewear-review-the-best-vessel-for-gemini-yet%2Fintro-1796857546.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google’s new Intelligent Eyewear line, powered by Android XR and developed with hardware from Samsung and designs from Warby Parker and Gentle Monster, offers a display-free smartglasses experience. Featuring a 12-megapixel camera and Qualcomm Snapdragon processors, the glasses integrate Gemini to enable hands-free voice control and real-time translation.</p><p>Reviewers note that while the lightweight frames excel in design, camera quality, and everyday usability, certain limitations remain. Audio volume can struggle in loud environments, app integrations are restricted, and the artificial intelligence assistant occasionally requires manual intervention to stop listening, though software updates are planned.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29698"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.shanethegamer.com%2Fwp-content%2Fuploads%2F2020%2F06%2FRyan-Payton-Founder-of-Camoflaj-Studio.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Video game developer Camouflaj has re-emerged as an independent studio nearly a year after parent company Meta drastically downsized its staff and nearly shut it down. Founder Ryan Payton successfully negotiated with Meta to regain ownership of the studio name and key proprietary technology.</p><p>Now employing a team of over 30 people, the studio resurfaced during the VR Games Showcase to announce its first new project: a Meta Quest 3 port of Enhance's Lumines Arise, with several additional unannounced games currently in development for virtual reality platforms.</p>
 <p>Dec 8 · <a href="https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta">gamedeveloper.com</a> | <a href="https://camouflaj.games/">camouflaj.games</a></p>
-<br clear="all" />
-
-<h2>Amazon Signs Multiyear Content and Development Agreement with Kai Cenat</h2>
-<a name="story-29642"><img src="https://wsrv.nl/?url=https%3A%2F%2Fapexmagazine.co.uk%2Fwp-content%2Fuploads%2F2026%2F02%2FKai-Cenat-Net-Worth-Apex.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon has signed a broad, multiyear agreement with digital creator Kai Cenat, who currently ranks as the most-followed streamer on Twitch. The comprehensive partnership covers day-to-day content distribution, exclusive original titles, library features, and major livestreamed tentpole events spanning Twitch, Prime Video, and YouTube platforms.</p><p>Wondery and Amazon will exclusively manage advertising sales and sponsorships across Cenat's programming slate. Furthermore, Prime Video will distribute selected library content worldwide, while Amazon MGM Studios has secured an exclusive first-look development deal covering future scripted and unscripted film and television projects.</p>
-<p>Dec 8 · <a href="https://variety.com/2026/digital/news/kai-cenat-amazon-exclusive-twitch-livestreams-prime-video-1236965613/">variety.com</a> | <a href="https://www.aboutamazon.com/news/entertainment/kai-cenat-amazon-prime-video-twitch-wondery">aboutamazon.com</a></p>
 <br clear="all" />
 
 ---

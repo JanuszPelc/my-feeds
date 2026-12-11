@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-10T19:08:00+00:00</updated>
+  <updated>2026-12-10T20:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>ESA Requests U.S. Federal Tax Credit for Video Game Development</title>
+    <link href="https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit" rel="alternate" />
+    <id>https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit::v241</id>
+    <published>2026-12-10T20:04:00+00:00</published>
+    <updated>2026-12-10T20:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Frespawnfirst.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fvideo-game-preservation.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit">gamedeveloper.com</a> | <a href="https://www.theesa.com/tax-policy-and-the-american-film-and-television-industries/">theesa.com</a></small></p><hr/><p>The Electronic Software Association has petitioned the United States House of Representatives to include video games in federal production tax credits. In an open letter to the Ways and Means Committee, ESA president Stanley Pierre-Louis argued that nationwide incentives are necessary to retain development jobs and maintain national competitiveness.</p><p>The push coincides with congressional hearings on the bipartisan Motion Picture, Television, and Entertainment Revitalization Act, which proposes federal subsidies for film and television production. Pierre-Louis noted that unlike countries like Canada and the United Kingdom, the United States currently lacks a dedicated nationwide tax credit for video game developers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Frespawnfirst.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fvideo-game-preservation.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 01:12 UTC | #29954</small>]]></content>
+  </entry>
   <entry>
     <title>Google Intelligent Eyewear Reviewed</title>
     <link href="https://www.engadget.com/2341637/google-intelligent-eyewear-review/" rel="alternate" />
