@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Gabrielle Principe: Why Holiday Memories Keep Changing and How Misremembering Bonds Families</h2>
+<a name="story-30001"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbaremarriage.com%2Fwp-content%2Fuploads%2F2023%2F11%2F10-Christmas-Memories-with-Extended-Family-480x720.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Human memory does not record events like a camera, but reconstructs them anew during each recall. Psychologist Gabrielle Principe explains that telling stories, verbal overshadowing, and social interactions constantly reshape how people remember past holidays and shared family experiences.</p><p>While these shape-shifting memories can distort facts or create false source memories, they serve a vital purpose by bonding groups together and reducing psychological pain. Rather than striving for rigid factual accuracy, shared reminiscence helps families build a collective history and protect emotional well-being.</p>
+<p>Dec 11 · <a href="https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Psychologists Assess Jordan Peterson&#x27;s Claims Linking Casual Sex to Dark Personality Traits</h2>
 <a name="story-29994"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPgjmNndVzm4%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Psychologists evaluate claims made by conservative psychologist Jordan Peterson during a 2023 podcast interview, where he asserted that individuals who prefer one-night stands exhibit or develop dark tetrad traits like psychopathy and narcissism. Researchers examine whether existing scientific evidence supports this sweeping assertion about casual sexual behavior.</p><p>Studies show a statistical correlation between psychopathic traits and openness to uncommitted sex, but researchers emphasize that personality traits are stable and correlation does not equal causation. Experts warn against self-diagnosis from viral online clips, noting that motivations and relationship expectations play a larger role in post-sex well-being.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29806"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkffhealthnews.org%2Fwp-content%2Fuploads%2Fsites%2F8%2F2025%2F01%2FHospitalDogs_03.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Companion animals provide vital emotional support and a sense of purpose by fulfilling the fundamental human need to matter. Drawing on research in hospital emergency rooms and with military veterans, studies demonstrate that therapy and service dogs alleviate acute isolation, reduce distress, and offer unconditional presence during severe crises.</p><p>Because animals require daily care, they establish a reciprocal bond that encourages vulnerable individuals to keep going when human systems fall short. Public policy and healthcare practices should recognize pets as essential lifelines rather than disposable luxuries, ensuring that animal welfare remains protected alongside human healing.</p>
 <p>Dec 9 · <a href="https://theconversation.com/is-your-dog-your-best-friend-a-researcher-explains-why-296789">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Study Finds Malaria Shaped Early Human Populations and Settlement for 74,000 Years</h2>
-<a name="story-29796"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai2-s2-public.s3.amazonaws.com%2Ffigures%2F2017-08-08%2Fb3ab8fdaec2c08a6dfeacda4b93e136c09815106%2F3-Figure1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers have developed multidisciplinary maps showing that malaria transmission risks significantly influenced human evolution and settlement patterns in sub-Saharan Africa over the past 74,000 years. Combining palaeoclimate data, mosquito distribution models, and archaeological records, the study demonstrates that ancient populations largely avoided high-risk transmission zones long before the emergence of agriculture.</p><p>The findings challenge the traditional view that malaria only became a major selective pressure after farming began roughly 10,000 years ago. Around 15,000 years ago, human populations began expanding into previously inaccessible high-risk areas, a shift coinciding with the genetic evolution of sickle-cell mutations offering partial protection against severe forms of the disease.</p>
-<p>Dec 9 · <a href="https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656">theconversation.com</a> | <a href="https://doi.org/10.1126/sciadv.aea2316">doi.org</a></p>
 <br clear="all" />
 
 ---

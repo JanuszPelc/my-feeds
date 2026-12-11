@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-11T12:17:00+00:00</updated>
+  <updated>2026-12-11T13:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Artex and the Proliferation of AI-Powered Cyberattacks</title>
+    <link href="https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585" rel="alternate" />
+    <id>https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585::v242</id>
+    <published>2026-12-11T13:17:00+00:00</published>
+    <updated>2026-12-11T13:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2Fautonomous-AI-cyberattack.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585">theconversation.com</a></small></p><hr/><p>The rapid acceleration of artificial intelligence-led cyberattacks has transformed the digital security landscape, with automated agentic frameworks enabling malicious groups to execute complex breaches at unprecedented speeds. Recent incidents involve high-profile compromises across government, financial, and shipping sectors globally.</p><p>Platforms like Artex, originally designed for defensive penetration testing, have been repurposed by threat actors to automate attacks with minimal technical expertise required. Experts emphasize that robust government investment in computer science research and skilled technical talent remain essential countermeasures against escalating autonomous threats.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2Fautonomous-AI-cyberattack.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 18:24 UTC | #30002</small>]]></content>
+  </entry>
   <entry>
     <title>Solid Pods Provide User-Controlled Personal Data Storage</title>
     <link href="https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719" rel="alternate" />

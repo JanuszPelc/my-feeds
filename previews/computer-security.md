@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Artex and the Proliferation of AI-Powered Cyberattacks</h2>
+<a name="story-30002"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2Fautonomous-AI-cyberattack.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The rapid acceleration of artificial intelligence-led cyberattacks has transformed the digital security landscape, with automated agentic frameworks enabling malicious groups to execute complex breaches at unprecedented speeds. Recent incidents involve high-profile compromises across government, financial, and shipping sectors globally.</p><p>Platforms like Artex, originally designed for defensive penetration testing, have been repurposed by threat actors to automate attacks with minimal technical expertise required. Experts emphasize that robust government investment in computer science research and skilled technical talent remain essential countermeasures against escalating autonomous threats.</p>
+<p>Dec 11 · <a href="https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Solid Pods Provide User-Controlled Personal Data Storage</h2>
 <p>Recent large-scale data breaches affecting millions of Australians highlight the severe security risks of storing personal information in centralized corporate databases. As cyberattacks and data theft become increasingly frequent, technology advocates are pushing for a decentralized approach that shifts data storage and control back to individual users.</p><p>Invented by World Wide Web creator Tim Berners-Lee, the open standard known as Solid allows individuals to securely store their data in personal online pods. Applications and organizations must request temporary permission to access specific data fields, minimizing security risks and eliminating single points of failure across the internet.</p>
 <p>Dec 10 · <a href="https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719">theconversation.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29825"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2018%2F04%2F12%2Ffe102ec7-ef1e-45d0-8c69-7dda45f33900%2Fthumbnail%2F1200x630%2F4295444830f2f054f72581823b1089b6%2F0412-ctm-cloudflareqa-prince-1544313-640x360.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cloudflare maintains it is operating normally despite a coordinated wave of social media posts from cryptocurrency enthusiasts claiming the internet security firm has suffered a major breach. Researchers suggest the online panic is a deliberate disinformation campaign orchestrated in response to recent cryptic statements from Cloudflare's chief executive.</p><p>The rumors escalated following vague social media posts by Cloudflare CEO Matthew Prince regarding potential artificial intelligence risks to encryption and post-quantum security standards. Although the warnings coincided with a cryptocurrency market dip and routine token transfers, commentators noted that disgruntled crypto figures weaponized the ambiguity to fabricate collapse narratives.</p>
 <p>Dec 9 · <a href="https://www.404media.co/cloudflare-hacked-crypto-bitcoin/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Microsoft December 2026 Patch Tuesday Addresses 1,329 Vulnerabilities</h2>
-<a name="story-29718"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwatchtowr.com%2Fwp-content%2Fuploads%2Fnemesiis-microsoft-iis-cve-2026-142748-faq.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Microsoft's December 2026 Patch Tuesday update addresses 1,329 vulnerabilities across multiple product lines, including two actively exploited zero-day security flaws affecting Azure API Management and Exchange Server. The release additionally resolves two publicly known vulnerabilities, notably a critical privilege escalation bug impacting Microsoft Entra Connect.</p><p>This update brings Microsoft's total disclosed vulnerabilities for 2026 to 6,861, highlighting growing security risks associated with IT vendor centralization. Furthermore, the patch cycle addresses a critical remote code execution flaw in the .NET Framework and IIS web server discovered by researchers at Searchlight Cyber.</p>
-<p>Dec 9 · <a href="https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/">cyberscoop.com</a> | <a href="https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec">msrc.microsoft.com</a></p>
 <br clear="all" />
 
 ---
