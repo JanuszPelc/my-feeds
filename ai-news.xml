@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-11T05:59:00+00:00</updated>
+  <updated>2026-12-11T09:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Grafana Labs Releases Grafana O11y-1 Flash Open-Weight Observability Model</title>
+    <link href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/" rel="alternate" />
+    <id>https://grafana.com/blog/introducing-grafana-o11y-1-flash/::v242</id>
+    <published>2026-12-11T09:08:00+00:00</published>
+    <updated>2026-12-11T09:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgrafana.com%2Fmw%2F_next%2Fimage%2F%3Furl%3Dhttps%3A%2F%2Fs3.amazonaws.com%2Fa-us.storyblok.com%2Ff%2F1022730%2Fb52189e732%2Fgrafana-otel-lgtm-diagram.png%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/">grafana.com</a></small></p><hr/><p>Grafana Labs has released Grafana O11y-1 Flash, a 27-billion-parameter open-weight model fine-tuned from Qwen3.8-27B using LoRA. Licensed under Apache 2.0, the model is purpose-built to help AI agents construct dashboards, write telemetry queries, and investigate infrastructure incidents across open-source observability stacks.</p><p>Available in BF16 and FP8 formats on Hugging Face, the model integrates with the Grafana Model Context Protocol server for self-hosted deployments. In evaluations using o11y-bench, it reliably completed 81.3 percent of tasks across three attempts, offering performance comparable to much larger open models.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrafana.com%2Fmw%2F_next%2Fimage%2F%3Furl%3Dhttps%3A%2F%2Fs3.amazonaws.com%2Fa-us.storyblok.com%2Ff%2F1022730%2Fb52189e732%2Fgrafana-otel-lgtm-diagram.png%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 09:11 UTC | #29987</small>]]></content>
+  </entry>
   <entry>
     <title>AI Agent Instinct Expands to Standalone App and Android Messaging</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app" rel="alternate" />

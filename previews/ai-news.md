@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Grafana Labs Releases Grafana O11y-1 Flash Open-Weight Observability Model</h2>
+<a name="story-29987"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrafana.com%2Fmw%2F_next%2Fimage%2F%3Furl%3Dhttps%3A%2F%2Fs3.amazonaws.com%2Fa-us.storyblok.com%2Ff%2F1022730%2Fb52189e732%2Fgrafana-otel-lgtm-diagram.png%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Grafana Labs has released Grafana O11y-1 Flash, a 27-billion-parameter open-weight model fine-tuned from Qwen3.8-27B using LoRA. Licensed under Apache 2.0, the model is purpose-built to help AI agents construct dashboards, write telemetry queries, and investigate infrastructure incidents across open-source observability stacks.</p><p>Available in BF16 and FP8 formats on Hugging Face, the model integrates with the Grafana Model Context Protocol server for self-hosted deployments. In evaluations using o11y-bench, it reliably completed 81.3 percent of tasks across three attempts, offering performance comparable to much larger open models.</p>
+<p>Dec 11 · <a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/">grafana.com</a></p>
+<br clear="all" />
+
 <h2>AI Agent Instinct Expands to Standalone App and Android Messaging</h2>
 <a name="story-29960"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-fastly.ce-sphere.com%2Fmedia%2F2026%2F12%2F10%2F12161%2Finstinct-adds-its-ai-agent-to-google-messages-with-rcs.jpg%3Fsize%3D1200x628&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Personal AI assistant Instinct is launching a standalone mobile application alongside support for Google's Android messaging platform, Signal, and Telegram. Previously operating primarily within Apple's iMessage, the startup now serves millions of active users while remaining free to the public.</p><p>The San Francisco-based company is funding its operations through revenue-sharing agreements with integrated commerce partners like DoorDash and Fandango. According to Chief Executive Officer Noah Shinn, falling service delivery costs have allowed the firm to broaden its distribution and introduce transaction-based monetization models.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29925"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2j30k9.img%3Fw%3D2560%26h%3D1707%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has announced new business tool integrations for its Muse AI agent, adding connections for Adobe, HubSpot, Airtable, Gusto, Hootsuite, Xero, and Zendesk. The update enables the agent to pull data across multiple software platforms to coordinate and execute complex, multi-step workflows for small businesses.</p><p>Additionally, Meta is beginning to test Muse within eligible Meta One professional subscription plans, offering higher usage limits and dedicated workspaces at no extra cost. This expansion aims to position Muse as a comprehensive operational assistant competing with other standalone enterprise chatbots.</p>
 <p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Sunflower Launches AI-Enhanced Email App Focused on Reduced Inbox Anxiety</h2>
-<a name="story-29916"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F4sunflower.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Startup Sunflower has publicly released its AI-powered email application designed to reduce user stress and offer an alternative to traditional inbox management philosophies. The app introduces a personalized home interface that highlights relevant messages and integrates an AI assistant named Sunny to help manage clutter and draft responses.</p><p>Created by CEO Bobby Goodlatte alongside co-founders Michael Brooks Jr. and Lee Adkins, Sunflower emphasizes user privacy by processing intelligence on-device and utilizing Gemini without training on user data. Currently compatible with Gmail, the app has raised $4.2 million in seed funding from investors including Slow Ventures and Offline Ventures.</p>
-<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/">techcrunch.com</a> | <a href="https://apps.apple.com/us/app/sunflower-mail/id6738125610">apps.apple.com</a></p>
 <br clear="all" />
 
 ---
