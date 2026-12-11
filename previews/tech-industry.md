@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>India Faces Rising Public Protests Against Planned AI Data Centers</h2>
+<a name="story-29984"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA29XADu.img%3Fw%3D768%26h%3D576%26m%3D6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>India is facing mounting local opposition against massive artificial intelligence data center projects led by global tech giants and domestic conglomerates like Reliance Industries and the Adani Group. Residents and farmers near cities like Mumbai and Visakhapatnam are pushing back against multi-billion-dollar investments due to severe concerns over straining local water supplies, electricity grids, and surrounding environments.</p><p>Prime Minister Narendra Modi's government has positioned India as a burgeoning global hub for digital infrastructure, attracting over $200 billion in planned commitments from companies including Amazon, Google, and Microsoft. However, grassroots pushback threatens to derail these ambitious expansion timelines and complicate the nation's strategy to capture a dominant share of the global artificial intelligence market.</p>
+<p>Dec 11 · <a href="https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Hires Former Uber Executive Georgie Jeffreys as Chief Marketing Officer</h2>
 <a name="story-29970"><img src="https://wsrv.nl/?url=https%3A%2F%2Falchetron.com%2Fcdn%2Fjill-hazelbaker-41c07e8e-e511-4bcf-8162-75fca8c1ca6-resize-750.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has appointed former Uber marketing executive Georgie Jeffreys as its chief marketing officer. In her new role, Jeffreys will report directly to chief corporate affairs officer Jill Hazelbaker, marking another significant leadership addition from the ride-hailing company as the artificial intelligence firm expands its executive ranks.</p><p>President Greg Brockman confirmed the appointment in a staff note, emphasizing the ongoing challenge of bridging the gap between advanced artificial intelligence capabilities and actual public adoption. Jeffreys brings extensive international marketing experience from her decade-long tenure at Uber, where she recently served in regional leadership positions.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Artificial Intelligence Cyberattacks Target State Unemployment Systems</h2>
 <p>Artificial intelligence attacks affected unemployment insurance systems in at least 17 states over six days, forcing multiple state agencies to take their online portals offline. State officials reported unusual spikes in fraudulent claims from deceased individuals alongside unauthorized changes to claimant banking and email information.</p><p>The incidents follow recent cyberattacks involving advanced AI tools targeting government infrastructure in Canada, Britain, and the U.S. Cybersecurity experts warn that automated offensive frameworks are increasingly probing public sector vulnerabilities, prompting some states to temporarily disable web portals to safeguard sensitive personal data.</p>
 <p>Dec 10 · <a href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e">apnews.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yh82us/ai_attacks_hit_at_least_17_states_unemployment/">r/technology</a></p>
-<br clear="all" />
-
-<h2>AI Startup Magic Cuts Staff and Rejects $10 Billion Valuation to Focus on AI Safety</h2>
-<a name="story-29852"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b19ca74efeedefff8b7b298%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI startup Magic has laid off about one-third of its staff and turned down a $10 billion valuation offer to shift its focus entirely toward AI alignment research. Co-founder and CEO Eric Steinberger announced that the company is ending its frontier model work to establish a new technical research effort named Longrun.</p><p>The company plans to dedicate its accumulated computing resources and hardware to solving alignment challenges, intending to publish its findings openly. This pivot reflects growing industry concerns regarding safety and control, mirroring similar strategic shifts and training pauses at prominent artificial intelligence laboratories like OpenAI and Anthropic.</p>
-<p>Dec 10 · <a href="https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12">businessinsider.com</a> | <a href="https://www.ericsteinberger.org/alignment-pivot">ericsteinberger.org</a></p>
 <br clear="all" />
 
 ---
