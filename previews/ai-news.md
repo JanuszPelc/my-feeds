@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>NSA Officials Warn Leading AI Labs Lack Secure Office Infrastructure</h2>
+<a name="story-29914"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.axios.com%2FxN8C6QsKKAOW_CQw776GBQiopiA%3D%2F0x0%3A1920x1080%2F1920x1080%2F2026%2F12%2F07%2F1796659546854.jpeg%3Fw%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>National security officials warn that leading artificial intelligence companies including Anthropic, OpenAI, and Google develop powerful frontier models within ordinary, loosely secured office buildings. Unlike nuclear facilities or defense contractors, these laboratories lack strict operational security and counterespionage safeguards against potential foreign state espionage and data theft.</p><p>Although the intelligence community reviews unreleased models for national security risks, staff members frequently retain broad access via remote laptops. Critics argue that treating advanced artificial intelligence with startup mentalities creates severe vulnerabilities, prompting calls for mandatory government security standards and dedicated secure facilities.</p>
+<p>Dec 10 · <a href="https://www.axios.com/2026/12/10/ai-nsa-safety-offices">axios.com</a></p>
+<br clear="all" />
+
 <h2>Google Updates Gemini in Chrome to Automatically Apply Saved AI Skills</h2>
 <a name="story-29937"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.digitbin.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fadding-a-skill-in-the-Chrome-Gemini-Skills-prompt.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has updated Gemini in Chrome to automatically apply saved AI skills when they are relevant to current tasks and webpages. Users can also create skills by conversing directly with Gemini and attach reference files to provide context without requiring long prompts.</p><p>The update gives Gemini greater autonomy to adapt to users' everyday workflows, such as matching personal writing styles or checking recipes against dietary restrictions. The new features are currently rolling out to desktop users across all supported regions and languages.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29823"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F02%2FGettyImages-2233007024.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has expanded its Muse personal AI agent to Facebook and Messenger, allowing users to access the assistant directly within their existing chats. Following previous rollouts on WhatsApp and Instagram DMs, the integration makes Muse available across all major Meta messaging platforms without requiring a separate standalone application download.</p><p>Meta reports that Muse has surpassed 10 million users, with shopping emerging as the most popular activity. While the assistant currently demands significant computing resources, the company aims to drastically improve cost efficiency as it scales toward supporting over a billion users in the coming years.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>ChatGPT Ranked Apple&#x27;s Most Downloaded Free iPhone App of 2026</h2>
-<a name="story-29812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.insight.com%2Fcontent%2Fdam%2Finsight-web%2Fen_US%2Fstore%2Fapple%2Fapple-multiproduct-macbookpro-ipadpro-airpodspro-iphone13promax-watch.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI’s ChatGPT has secured the top spot as Apple’s most downloaded free iPhone app in the United States for the second consecutive year. Apple released its comprehensive annual rankings for 2026, highlighting the most popular applications and digital games across both the iPhone and iPad ecosystems.</p><p>Google Gemini experienced the most significant upward movement, climbing to second place and helping AI chatbots surpass traditional social media platforms like TikTok and WhatsApp in download metrics. This trend indicates that artificial intelligence assistants have firmly integrated into the daily routines of American users.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/">techcrunch.com</a> | <a href="https://apps.apple.com/us/iphone/story/id6822888594">apps.apple.com</a></p>
 <br clear="all" />
 
 ---
