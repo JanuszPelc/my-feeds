@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Franz Bruckhoff Reports Rumors of Government and Lab Push Against Open-Weight AI Models</h2>
+<a name="story-29995"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFzMDgoDgnEPg%2Ffeedshare-shrink_800%2Ffeedshare-shrink_800%2F0%2F1728930363256%3Fe%3D2147483647%26v%3Dbeta%26t%3DiCIcErQWMrvUBnKN9VOsPQqXJrjw9uQyuJsbGDhC78c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI researcher Franz Bruckhoff shared unconfirmed rumors on social media claiming that the United States government and frontier artificial intelligence laboratories are allegedly plotting to restrict or phase out open-weight AI models. The post suggests this potential crackdown is driven by the rapid mainstream adoption of powerful open alternatives.</p><p>The claims have sparked industry debate concerning the future governance of artificial intelligence development. Observers note that while open-weight models foster broader accessibility and innovation, policymakers and major lab developers increasingly voice security and misuse concerns regarding unfettered distribution of advanced weights, fueling ongoing policy discussions around potential restrictions.</p>
+<p>Dec 11 · <a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">x.com</a> | <a href="https://news.ycombinator.com/item?id=50847856">hacker news</a></p>
+<br clear="all" />
+
 <h2>Grafana Labs Releases Grafana O11y-1 Flash Open-Weight Observability Model</h2>
 <a name="story-29987"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrafana.com%2Fmw%2F_next%2Fimage%2F%3Furl%3Dhttps%3A%2F%2Fs3.amazonaws.com%2Fa-us.storyblok.com%2Ff%2F1022730%2Fb52189e732%2Fgrafana-otel-lgtm-diagram.png%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Grafana Labs has released Grafana O11y-1 Flash, a 27-billion-parameter open-weight model fine-tuned from Qwen3.8-27B using LoRA. Licensed under Apache 2.0, the model is purpose-built to help AI agents construct dashboards, write telemetry queries, and investigate infrastructure incidents across open-source observability stacks.</p><p>Available in BF16 and FP8 formats on Hugging Face, the model integrates with the Grafana Model Context Protocol server for self-hosted deployments. In evaluations using o11y-bench, it reliably completed 81.3 percent of tasks across three attempts, offering performance comparable to much larger open models.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29926"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-phone-hand-GettyImages-2260903444.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI startup Instinct has integrated its assistant into Google Messages, adding support for Rich Communication Services on Android devices. This partnership allows users to interact with the personal assistant through the default native messaging app across both major mobile operating systems.</p><p>The feature is rolling out first to users in the United States, where the platform handles billions of daily messages, with global RCS support planned soon. The integration leverages high-resolution photo sharing, typing indicators, and read receipts, maintaining continuity across connected user accounts and tasks.</p>
 <p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/">techcrunch.com</a> | <a href="https://x.com/noahrshinn/status/2130797487413998012">x.com</a></p>
-<br clear="all" />
-
-<h2>Meta Adds Adobe, HubSpot, and Other Integrations to Muse AI Agent</h2>
-<a name="story-29925"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2j30k9.img%3Fw%3D2560%26h%3D1707%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta has announced new business tool integrations for its Muse AI agent, adding connections for Adobe, HubSpot, Airtable, Gusto, Hootsuite, Xero, and Zendesk. The update enables the agent to pull data across multiple software platforms to coordinate and execute complex, multi-step workflows for small businesses.</p><p>Additionally, Meta is beginning to test Muse within eligible Meta One professional subscription plans, offering higher usage limits and dedicated workspaces at no extra cost. This expansion aims to position Muse as a comprehensive operational assistant competing with other standalone enterprise chatbots.</p>
-<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-11T09:08:00+00:00</updated>
+  <updated>2026-12-11T09:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Franz Bruckhoff Reports Rumors of Government and Lab Push Against Open-Weight AI Models</title>
+    <link href="https://twitter.com/franzbruckhoff/status/2130839147124519241" rel="alternate" />
+    <id>https://twitter.com/franzbruckhoff/status/2130839147124519241::v242</id>
+    <published>2026-12-11T09:17:00+00:00</published>
+    <updated>2026-12-11T09:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFzMDgoDgnEPg%2Ffeedshare-shrink_800%2Ffeedshare-shrink_800%2F0%2F1728930363256%3Fe%3D2147483647%26v%3Dbeta%26t%3DiCIcErQWMrvUBnKN9VOsPQqXJrjw9uQyuJsbGDhC78c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">x.com</a> | <a href="https://news.ycombinator.com/item?id=50847856">hacker news</a></small></p><hr/><p>AI researcher Franz Bruckhoff shared unconfirmed rumors on social media claiming that the United States government and frontier artificial intelligence laboratories are allegedly plotting to restrict or phase out open-weight AI models. The post suggests this potential crackdown is driven by the rapid mainstream adoption of powerful open alternatives.</p><p>The claims have sparked industry debate concerning the future governance of artificial intelligence development. Observers note that while open-weight models foster broader accessibility and innovation, policymakers and major lab developers increasingly voice security and misuse concerns regarding unfettered distribution of advanced weights, fueling ongoing policy discussions around potential restrictions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFzMDgoDgnEPg%2Ffeedshare-shrink_800%2Ffeedshare-shrink_800%2F0%2F1728930363256%3Fe%3D2147483647%26v%3Dbeta%26t%3DiCIcErQWMrvUBnKN9VOsPQqXJrjw9uQyuJsbGDhC78c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 13:07 UTC | #29995</small>]]></content>
+  </entry>
   <entry>
     <title>Grafana Labs Releases Grafana O11y-1 Flash Open-Weight Observability Model</title>
     <link href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/" rel="alternate" />
