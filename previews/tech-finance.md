@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>IBM Projects $30 Billion in Annual Quantum Revenue Potential Within a Decade</h2>
+<a name="story-29924"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vantagemarkets.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIBM_2026-12-04_09-44-01-1024x576.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>International Business Machines projects its annual quantum revenue potential will reach $30 billion within a decade. Announced during the company's Quantum Day investor event in New York, the projection accompanies a broader roadmap detailing ongoing progress toward fault-tolerant quantum computing systems and commercial scaling.</p><p>The company previously committed more than $10 billion to quantum investments over five years and recently acquired research firm HRL Laboratories. IBM currently operates the world's largest fleet of quantum computers and holds a leading position in developing post-quantum cryptography standards to secure enterprise infrastructure.</p>
+<p>Dec 10 · <a href="https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html">cnbc.com</a> | <a href="https://www.newswire.ca/news-releases/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade-867529669.html">newswire.ca</a></p>
+<br clear="all" />
+
 <h2>Tacit Labs Secures $48 Million Series A Funding Led by a16z and Sequoia</h2>
 <p>Tacit Labs, an artificial intelligence and life sciences research lab, has secured $48 million in a Series A funding round. The financing was co-led by venture capital firms a16z and Sequoia, with additional participation from Zetta, Basecase, Otherwise, and Entrepreneurs First.</p><p>Founded by Anne Marie Droste and Nicole Fitzgerald, the startup aims to accelerate drug discovery by developing agentic workflows and pushing frontier model capabilities. The team previously collaborated with OpenAI to publish LifeSciBench, a benchmark evaluating how AI models perform across modern therapeutic development tasks.</p>
 <p>Dec 10 · <a href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/">fortune.com</a></p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29745"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F2%2Febefb4a0b2a011edb86579ca40e04503%2FCopyofNewPPTTemplates62-1737980102754.jpg%3Fmode%3Dfit%26crop%3Dfaces%26ar%3D16%3A9%26format%3Dauto%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Navi Limited raised an additional $100 million in a Series B round led by Elevation Capital and Prosus, bringing Elevation on as a new institutional investor and deepening Prosus' stake in the Sachin Bansal-founded fintech. The round follows Prosus' $100 million investment in August 2026, Navi's first institutional capital raise.</p><p>Navi Finserv reported net profit of Rs 237.6 crore in Q2 FY27, up 9.4x year-on-year, with revenue from operations rising 90.6% to Rs 1,079.4 crore; first-half net profit climbed 434.1% to Rs 436.8 crore. Group lending AUM exceeded Rs 23,000 crore as of June 2026, and its UPI app logged over 110 crore monthly transactions in September 2026.</p>
 <p>Dec 9 · <a href="https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014">entrackr.com</a></p>
-<br clear="all" />
-
-<h2>Polymarket&#x27;s $1bn Fundraising Round at $20bn+ Valuation Stalled, FT Reports</h2>
-<a name="story-29746"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.financemagnates.com%2Fimages%2FSource%3A%2BDune%2BAnalytics_id_a28cd486-794a-4147-95d4-6bc5b721e2ce_original.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Polymarket's effort to raise about $1bn at a valuation above $20bn has been held up, according to people familiar with the matter cited by the Financial Times. Potential investors are weighing intensified competition from rival prediction market Kalshi, which has pulled ahead, alongside growing political backlash against the sector.</p>
-<p>Dec 9 · <a href="https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234">ft.com</a></p>
 <br clear="all" />
 
 ---

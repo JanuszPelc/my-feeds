@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-10T20:09:00+00:00</updated>
+  <updated>2026-12-10T21:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Google Engineer Jeff Klingner Resigns Over AI Safety Concerns</title>
+    <link href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/::v241</id>
+    <published>2026-12-10T21:15:00+00:00</published>
+    <updated>2026-12-10T21:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Friesgosia.org%2Fshare-cards%2Fog%2Fen%2Fu-92.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/">techcrunch.com</a> | <a href="https://whyileftgoogle.ai/">whyileftgoogle.ai</a> | <a href="https://news.ycombinator.com/item?id=50839045">hacker news</a></small></p><hr/><p>Jeff Klingner, a fourteen-year veteran engineer at Google, has publicly resigned over mounting artificial intelligence safety concerns, specifically citing the company's reckless pursuit of recursive self-improvement models and its abandonment of previous pledges preventing the development of artificial intelligence systems for autonomous weapons and military applications.</p><p>Klingner's departure follows similar high-profile exits at other frontier artificial intelligence laboratories, including Anthropic, aligning with a growing movement of researchers heeding warnings from prominent pioneers regarding the uncontrolled systemic risks of self-improving technology and its rapid, unchecked military integration.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Friesgosia.org%2Fshare-cards%2Fog%2Fen%2Fu-92.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 02:26 UTC | #29962</small>]]></content>
+  </entry>
   <entry>
     <title>Google Launches Pilot Allowing AI Ultra Subscribers to Use Gemini 4 in Coding Agents</title>
     <link href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" rel="alternate" />

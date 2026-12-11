@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Engineer Jeff Klingner Resigns Over AI Safety Concerns</h2>
+<a name="story-29962"><img src="https://wsrv.nl/?url=https%3A%2F%2Friesgosia.org%2Fshare-cards%2Fog%2Fen%2Fu-92.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Jeff Klingner, a fourteen-year veteran engineer at Google, has publicly resigned over mounting artificial intelligence safety concerns, specifically citing the company's reckless pursuit of recursive self-improvement models and its abandonment of previous pledges preventing the development of artificial intelligence systems for autonomous weapons and military applications.</p><p>Klingner's departure follows similar high-profile exits at other frontier artificial intelligence laboratories, including Anthropic, aligning with a growing movement of researchers heeding warnings from prominent pioneers regarding the uncontrolled systemic risks of self-improving technology and its rapid, unchecked military integration.</p>
+<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/">techcrunch.com</a> | <a href="https://whyileftgoogle.ai/">whyileftgoogle.ai</a> | <a href="https://news.ycombinator.com/item?id=50839045">hacker news</a></p>
+<br clear="all" />
+
 <h2>Google Launches Pilot Allowing AI Ultra Subscribers to Use Gemini 4 in Coding Agents</h2>
 <a name="story-29922"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Foriginal_images%2FCustomize_Chrome_Inline.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google launched a pilot program enabling Google AI Ultra subscribers to access Gemini 4 models directly within several third-party coding agents, including Amp, Vercel's fx, and Hermes Agent. Running through January 9, 2027, the trial grants participants a separate monthly allowance without impacting their existing usage limits.</p><p>The integration provides four Gemini 4 tiers tailored for tasks ranging from everyday interactive coding to complex debugging and long-horizon projects. Eligible users include individual subscribers with personal accounts, while workspace and family group members must connect a paid API key to participate.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29846"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fopenai-dots-agente-personale-devday-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI is testing a new feature for its Dots artificial intelligence agent that allows the system to make outbound phone calls on behalf of users. A company staffer leading the project confirmed that a small group is currently evaluating the capability, which is designed to function as an advanced personal assistant.</p><p>During tests, the Dots agent is programmed to explicitly identify itself as an artificial intelligence assistant at the beginning of every call. This development aligns with broader industry efforts across major technology companies to build increasingly autonomous and versatile AI tools capable of handling real-world voice interactions.</p>
 <p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls">bloomberg.com</a> | <a href="https://x.com/_samirism/status/2130763442319765925">x.com</a></p>
-<br clear="all" />
-
-<h2>Weight Space Labs Releases Theta Foundation Model for Neural Network Weights</h2>
-<p>Weight Space Labs has introduced Theta, a three-billion-parameter foundation model trained directly on neural network weights. Built as a variational autoencoder, Theta processes open-weight models from Hugging Face by encoding network weights into a smooth latent space and decoding them back into functional weights.</p><p>The model tokenizes neuron weights and uses language-augmented positional embeddings to handle thousands of diverse architectures. Researchers demonstrate that Theta enables tasks such as model embedding, reconstruction, latent-space refinement, and training convolutional networks directly through latent optimization without relying on standard gradient updates on the raw weights.</p>
-<p>Dec 10 · <a href="https://weightspacelabs.ai/theta/">weightspacelabs.ai</a> | <a href="https://news.ycombinator.com/item?id=50823377">hacker news</a></p>
 <br clear="all" />
 
 ---

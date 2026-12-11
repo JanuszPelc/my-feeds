@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-10T20:49:00+00:00</updated>
+  <updated>2026-12-10T21:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Adopts End-to-End Compliance Model to Curb Chip Diversion</title>
+    <link href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/::v241</id>
+    <published>2026-12-10T21:21:00+00:00</published>
+    <updated>2026-12-10T21:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.financemagnates.com%2Fimages%2FNvidia%2BVoyager%2C%2BSanta%2BClara_id_d5ca911e-de3c-4533-8912-9d6c25a14941_size900.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/">techcrunch.com</a></small></p><hr/><p>During a closed-door briefing with the House Intelligence Committee, Nvidia CEO Jensen Huang announced that the company will shift to an end-to-end compliance business model. Under this approach, Nvidia will supply complete computer systems rather than individual parts to cloud providers, retaining ownership and requiring end-user disclosures and Department of Commerce licensing.</p><p>Huang stated these measures would have prevented the chip diversion involving Singapore-based neocloud Megaspeed, which is linked to his former affair partner and alleged Chinese spy Alice Huang. Lawmakers remain skeptical about his handling of the situation and device security, with further congressional hearings scheduled for January.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.financemagnates.com%2Fimages%2FNvidia%2BVoyager%2C%2BSanta%2BClara_id_d5ca911e-de3c-4533-8912-9d6c25a14941_size900.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 02:28 UTC | #29961</small>]]></content>
+  </entry>
   <entry>
     <title>European Lawmakers Reach Agreement on Digital Euro Legislation</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro" rel="alternate" />

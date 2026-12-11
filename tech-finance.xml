@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-10T16:56:00+00:00</updated>
+  <updated>2026-12-10T20:13:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>IBM Projects $30 Billion in Annual Quantum Revenue Potential Within a Decade</title>
+    <link href="https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html::v241</id>
+    <published>2026-12-10T20:13:00+00:00</published>
+    <updated>2026-12-10T20:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.vantagemarkets.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIBM_2026-12-04_09-44-01-1024x576.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html">cnbc.com</a> | <a href="https://www.newswire.ca/news-releases/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade-867529669.html">newswire.ca</a></small></p><hr/><p>International Business Machines projects its annual quantum revenue potential will reach $30 billion within a decade. Announced during the company's Quantum Day investor event in New York, the projection accompanies a broader roadmap detailing ongoing progress toward fault-tolerant quantum computing systems and commercial scaling.</p><p>The company previously committed more than $10 billion to quantum investments over five years and recently acquired research firm HRL Laboratories. IBM currently operates the world's largest fleet of quantum computers and holds a leading position in developing post-quantum cryptography standards to secure enterprise infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vantagemarkets.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIBM_2026-12-04_09-44-01-1024x576.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 02:25 UTC | #29924</small>]]></content>
+  </entry>
   <entry>
     <title>Tacit Labs Secures $48 Million Series A Funding Led by a16z and Sequoia</title>
     <link href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/" rel="alternate" />
