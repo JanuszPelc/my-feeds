@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-11T09:19:00+00:00</updated>
+  <updated>2026-12-11T09:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>VAGUE Desktop Project Introduced as No-AI Fork of CDE</title>
+    <link href="https://vague-desktop.org/" rel="alternate" />
+    <id>https://vague-desktop.org/::v242</id>
+    <published>2026-12-11T09:25:00+00:00</published>
+    <updated>2026-12-11T09:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.daily.dev%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fv1%2Fposts%2F2fea140108b02311b57b4aec6519cfbb%3F_a%3DAQAEuop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://vague-desktop.org/">vague-desktop.org</a> | <a href="https://lobste.rs/s/loe1wi/vague_desktop_project">lobsters</a></small></p><hr/><p>VAGUE is a newly introduced desktop environment designed as a fork of the Common Desktop Environment. Tailored for modern Linux and UNIX systems, the project explicitly rejects artificial intelligence technologies, embracing a deliberately dated visual style and traditional infrastructure like X.org to deliver a nostalgic computing experience.</p><p>While the project website remains under construction, developers have established a Codeberg organization page to host source code repositories. The desktop environment specifically targets users seeking alternatives to contemporary software trends by preserving classic retro aesthetics and architectural conventions reminiscent of historical Unix workstations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.daily.dev%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fv1%2Fposts%2F2fea140108b02311b57b4aec6519cfbb%3F_a%3DAQAEuop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 14:55 UTC | #30005</small>]]></content>
+  </entry>
   <entry>
     <title>Hillel Wayne Analyzes 'Formal Methods Theater' in Software Verification</title>
     <link href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/" rel="alternate" />

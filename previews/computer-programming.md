@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>VAGUE Desktop Project Introduced as No-AI Fork of CDE</h2>
+<a name="story-30005"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.daily.dev%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fv1%2Fposts%2F2fea140108b02311b57b4aec6519cfbb%3F_a%3DAQAEuop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>VAGUE is a newly introduced desktop environment designed as a fork of the Common Desktop Environment. Tailored for modern Linux and UNIX systems, the project explicitly rejects artificial intelligence technologies, embracing a deliberately dated visual style and traditional infrastructure like X.org to deliver a nostalgic computing experience.</p><p>While the project website remains under construction, developers have established a Codeberg organization page to host source code repositories. The desktop environment specifically targets users seeking alternatives to contemporary software trends by preserving classic retro aesthetics and architectural conventions reminiscent of historical Unix workstations.</p>
+<p>Dec 11 · <a href="https://vague-desktop.org/">vague-desktop.org</a> | <a href="https://lobste.rs/s/loe1wi/vague_desktop_project">lobsters</a></p>
+<br clear="all" />
+
 <h2>Hillel Wayne Analyzes &#x27;Formal Methods Theater&#x27; in Software Verification</h2>
 <a name="story-29998"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A931%2F1%2ArZsUsZwkUWDkCxXzMpl0Og.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software engineer Hillel Wayne introduces the concept of "formal methods theater," describing it as performative software verification that fails to enhance safety. As artificial intelligence simplifies code formalization, many developers adopt tools like TLA+ and Lean without evaluating their suitability or ensuring genuine correctness.</p><p>Wayne identifies multiple warning signs of this practice, including unreadable specifications, unstated environmental assumptions, weak unit properties, and a dangerous reliance on automated proof claims without proper human comprehension, code review, or traditional system testing.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Kyle Cascade Introduces Karavel to Address Kubernetes Scaling Limits</h2>
 <p>Software engineer Kyle Cascade has introduced Karavel, an experimental Rust-based control plane prototype designed to dramatically improve Kubernetes scaling and performance. By consolidating microservices like the scheduler, node lifecycle controller, and storage backend into a single monolithic process, Karavel addresses historical scheduling bottlenecks.</p><p>Operating behind a stock kube-apiserver, Karavel communicates with unmodified kubelets through an in-memory gateway and utilizes a columnar index for scheduling. Benchmarks on a 100,000-node test cluster demonstrated a throughput of 16,000 pods per second while using significantly fewer CPU cores than stock Kubernetes configurations.</p>
 <p>Dec 10 · <a href="https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/">kyle.cascade.family</a> | <a href="https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50810026">hacker news</a></p>
-<br clear="all" />
-
-<h2>Managing Ubuntu Desktops as Code with Bivouac</h2>
-<p>Solène has developed Bivouac, a tool for managing a small fleet of Ubuntu desktop computers declaratively from a private Git repository. Instead of running a configuration tool on each machine, system settings, desktop preferences, and package lists are shipped as custom Debian packages from a personal apt repository and installed automatically.</p><p>The setup integrates tools like Syncthing, Tailscale, pam_u2f, and custom Firefox profiles to ensure newly installed machines are immediately ready to use. While the approach requires strict package version discipline, it allows for streamlined provisioning, virtual machine testing, and automated ISO generation using simple command-line scripts.</p>
-<p>Dec 10 · <a href="https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html">dataswamp.org</a> | <a href="https://git.coopix.eu/public/bivouac">git.coopix.eu</a> | <a href="https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops">lobsters</a></p>
 <br clear="all" />
 
 ---

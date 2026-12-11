@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-11T09:17:00+00:00</updated>
+  <updated>2026-12-11T09:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Unsloth Updates Changelog With GGUF Training and Live Monitoring</title>
+    <link href="https://unsloth.ai/docs/new/changelog#train-on-ggufs--monitor" rel="alternate" />
+    <id>https://unsloth.ai/docs/new/changelog#train-on-ggufs--monitor::v242</id>
+    <published>2026-12-11T09:26:00+00:00</published>
+    <updated>2026-12-11T09:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHGHkI_ybkAAq9E_.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://unsloth.ai/docs/new/changelog#train-on-ggufs--monitor">unsloth.ai</a></small></p><hr/><p>Unsloth has released a new update featuring live performance monitoring and support for training Qwen4 GGUF models on free GPUs like Kaggle and Colab T4s. The update also brings accelerated QLoRA performance on hardware such as the RTX 5090 and L4, along with improved 4-bit quantization accuracy.</p><p>Additional enhancements include faster inference speeds across NVIDIA, AMD, and Apple Silicon hardware, alongside expanded capabilities for character group chats, remote tools, and image generation. The release aims to optimize resource utilization and streamline local and cloud-based machine learning workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHGHkI_ybkAAq9E_.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 14:58 UTC | #30006</small>]]></content>
+  </entry>
   <entry>
     <title>Franz Bruckhoff Reports Rumors of Government and Lab Push Against Open-Weight AI Models</title>
     <link href="https://twitter.com/franzbruckhoff/status/2130839147124519241" rel="alternate" />

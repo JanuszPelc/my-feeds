@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Unsloth Updates Changelog With GGUF Training and Live Monitoring</h2>
+<a name="story-30006"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHGHkI_ybkAAq9E_.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Unsloth has released a new update featuring live performance monitoring and support for training Qwen4 GGUF models on free GPUs like Kaggle and Colab T4s. The update also brings accelerated QLoRA performance on hardware such as the RTX 5090 and L4, along with improved 4-bit quantization accuracy.</p><p>Additional enhancements include faster inference speeds across NVIDIA, AMD, and Apple Silicon hardware, alongside expanded capabilities for character group chats, remote tools, and image generation. The release aims to optimize resource utilization and streamline local and cloud-based machine learning workflows.</p>
+<p>Dec 11 · <a href="https://unsloth.ai/docs/new/changelog#train-on-ggufs--monitor">unsloth.ai</a></p>
+<br clear="all" />
+
 <h2>Franz Bruckhoff Reports Rumors of Government and Lab Push Against Open-Weight AI Models</h2>
 <a name="story-29995"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFzMDgoDgnEPg%2Ffeedshare-shrink_800%2Ffeedshare-shrink_800%2F0%2F1728930363256%3Fe%3D2147483647%26v%3Dbeta%26t%3DiCIcErQWMrvUBnKN9VOsPQqXJrjw9uQyuJsbGDhC78c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI researcher Franz Bruckhoff shared unconfirmed rumors on social media claiming that the United States government and frontier artificial intelligence laboratories are allegedly plotting to restrict or phase out open-weight AI models. The post suggests this potential crackdown is driven by the rapid mainstream adoption of powerful open alternatives.</p><p>The claims have sparked industry debate concerning the future governance of artificial intelligence development. Observers note that while open-weight models foster broader accessibility and innovation, policymakers and major lab developers increasingly voice security and misuse concerns regarding unfettered distribution of advanced weights, fueling ongoing policy discussions around potential restrictions.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29935"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fperfect-ai.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Startup Perfect has announced Intelligent Media, a platform combining recommendation algorithms with generative video to produce interactive, real-time content tailored to individual viewers. The system dynamically creates personalized video streams where user inputs instantly alter the actions and dialogue of artificial intelligence characters on screen.</p><p>Founded by Kalshi engineer Ben Rapport, Perfect reportedly raised a $70 million seed round led by Index Ventures. Backed by prominent tech investors and executives, the company is betting that Western audiences will embrace hyper-personalized AI video feeds similar to trends in Chinese livestream commerce and short-drama markets.</p>
 <p>Dec 10 · <a href="https://www.404media.co/perfect-intelligent-media/">404media.co</a> | <a href="https://x.com/Perfect/status/2130377192735711372">x.com</a></p>
-<br clear="all" />
-
-<h2>Instinct AI Agent Adds Google Messages and RCS Support</h2>
-<a name="story-29926"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-phone-hand-GettyImages-2260903444.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI startup Instinct has integrated its assistant into Google Messages, adding support for Rich Communication Services on Android devices. This partnership allows users to interact with the personal assistant through the default native messaging app across both major mobile operating systems.</p><p>The feature is rolling out first to users in the United States, where the platform handles billions of daily messages, with global RCS support planned soon. The integration leverages high-resolution photo sharing, typing indicators, and read receipts, maintaining continuity across connected user accounts and tasks.</p>
-<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/">techcrunch.com</a> | <a href="https://x.com/noahrshinn/status/2130797487413998012">x.com</a></p>
 <br clear="all" />
 
 ---
