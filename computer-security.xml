@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-12T03:40:00+00:00</updated>
+  <updated>2026-12-12T03:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Sony Alpha 7 IV Lacks Secure Boot and Exposes Serial Bootloader Backdoor</title>
+    <link href="https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html" rel="alternate" />
+    <id>https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html::v242</id>
+    <published>2026-12-12T03:44:00+00:00</published>
+    <updated>2026-12-12T03:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.da.vidbuchanan.co.uk%2Fblog%2Fstatic%2Ff74e2bd0ff5bf564243e726120643b44f5734d42746f234a41eb7b9ce0112c0f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html">da.vidbuchanan.co.uk</a> | <a href="https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor">lobsters</a></small></p><hr/><p>Security researcher David Buchanan (retr0id) analysed the Sony Alpha 7 IV — the cheapest C2PA-supporting camera he could buy — and found no secure boot chain, no IOMMU, an EOL Linux 4.9 kernel, and a bootrom serial bootloader with a 32-bit auth code stored in plaintext and shared across units, plus an auth bypass. Sony's HackerOne scope explicitly excludes such findings.</p><p>Using a £50 FPGA board in the CFexpress slot for DMA, Buchanan patched the camera's SSH service for a root shell, reversed a Themida-packed library under QEMU to extract the firmware decryption key (upstreamed to fwtool.py), and dumped both coprocessor and main SoC bootroms. Much of the work was LLM-assisted, avoiding physical disassembly or risky fault injection.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.da.vidbuchanan.co.uk%2Fblog%2Fstatic%2Ff74e2bd0ff5bf564243e726120643b44f5734d42746f234a41eb7b9ce0112c0f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 11:01 UTC | #30076</small>]]></content>
+  </entry>
   <entry>
     <title>DHS Inspector General: CISA Deployed Continuous Diagnostics and Mitigation Tools Without Required Testing</title>
     <link href="https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/" rel="alternate" />
