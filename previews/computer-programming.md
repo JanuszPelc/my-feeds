@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Jank Programming Language Renamed to ClojureNative</h2>
+<p>The jank programming language is being renamed to ClojureNative following discussions with Clojure creator Rich Hickey at Clojure Conj 2026. Project creator Jeaye Wilkerson announced that the transition will take place prior to the upcoming beta release, aiming to better unite the community under the official brand.</p><p>The comprehensive migration path entails updating package names, changing the binary to cljn, and shifting file extensions and reader conditionals to the cljn format. Wilkerson will maintain temporary support for legacy jank naming conventions to help users transition smoothly into the updated ecosystem.</p>
+<p>Dec 11 · <a href="https://jank-lang.org/blog/2026-12-11-clojurenative/">jank-lang.org</a> | <a href="https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50857365">hacker news</a></p>
+<br clear="all" />
+
 <h2>Servo 0.9.0 Released with Popover Support and Google Docs Compatibility</h2>
 <a name="story-30030"><img src="https://wsrv.nl/?url=https%3A%2F%2Fservo.org%2Fimg%2Fblog%2F2026-12-servo-0.9.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Servo Project has released version 0.9.0 of its lightweight, high-performance web rendering engine, featuring 585 commits from 67 contributors. The update introduces native support for HTML popovers and dialogs, enhanced form pseudo-classes, new CSS capabilities, and improved compatibility that allows Google Docs to load successfully.</p><p>Performance has also increased significantly, with Speedometer 3.1 scores improving by 55 percent and memory usage decreasing substantially compared to earlier builds. Additional updates include HarfRust as the default text shaping backend, new embedding API improvements for Android and C, and experimental support for vertical writing modes and WebGL 2.</p>
@@ -88,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.redox-os.org%2Fimg%2Fscreenshot%2Forbital-wayland.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The November 2026 development update for Redox OS details significant enhancements across its microkernel operating system, including initial Wayland support in the Orbital display server using Smithay modules and a nineteenfold performance improvement in POSIX poll handling. Additional updates introduce basic kernel-based out-of-memory handling and DNS caching within relibc.</p><p>The release also highlights ports of the Arti Tor daemon and Mednafen multi-system emulator, alongside crash dump support, improved memory allocation analysis tools, and enhanced parallel package decompression. Core system improvements address kernel deadlocks, POSIX compliance, and file system stability during complex package management transactions.</p>
 <p>Dec 10 · <a href="https://www.redox-os.org/news/this-month-261130/">redox-os.org</a> | <a href="https://lobste.rs/s/ojdbod/this_month_redox_november_2026">lobsters</a></p>
-<br clear="all" />
-
-<h2>Neovim 0.13 Released with Multicursor, Remote-SSH, and vim.async Support</h2>
-<p>Neovim 0.13 introduces native multicursor support, automatic remote-SSH instance discovery via the new `:connect` command, and `vim.async` for Lua-idiomatic structured concurrency. The release also overhauls the command-line window, replaces the legacy netrw file explorer with a lightweight script named `dir.lua`, and expands direct Lua option assignments.</p><p>Architecture improvements include moving more business logic from C to Lua and adding official WebAssembly (WASM) build artifacts for every commit. Planned features for version 0.14 include a unified event and hooks system, session redesigns, security posture enhancements, and further architectural refactoring to support modern development workflows.</p>
-<p>Dec 10 · <a href="https://neovim.io/news/release-0.13/">neovim.io</a> | <a href="https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50826279">hacker news</a></p>
 <br clear="all" />
 
 ---
