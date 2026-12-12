@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic Co-Founder Tom Brown Gifts Personal Shares to U.S. Children</h2>
+<a name="story-30028"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-62665344%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic co-founder and chief compute officer Tom Brown and his wife are donating their personal company shares to approximately 20 million American children through Trump Accounts. The announcement follows Anthropic's recent initial public offering and builds on similar share-pledging initiatives by other major tech executives.</p><p>Children born between 2022 and 2026 are slated to receive the gift shares. The move highlights growing philanthropic commitments among tech leadership following massive industry valuations, while also signaling a warming relationship between the artificial intelligence company and the federal administration.</p>
+<p>Dec 12 · <a href="https://www.axios.com/2026/12/11/anthropic-shares-trump-announts">axios.com</a> | <a href="https://x.com/NotTomBrown/status/2131402783832056235?s=20">x.com</a></p>
+<br clear="all" />
+
 <h2>Hyprlabs Introduces Roobot Shape-Shifting Delivery Robot</h2>
 <a name="story-30051"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.automotiveworld.com%2Fapp%2Fuploads%2F2026%2F12%2F11085625%2Fhyprlabs-robo-courier-1024x515.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hyprlabs has unveiled Roobot, an autonomous delivery robot designed to ferry food from restaurants to consumers. Founded by former Zoox CEO Tim Kentley-Klay, the startup spent four years developing the machine, which features a transformer design allowing it to shift between an upright mobile configuration and a compact storage mode.</p><p>The company plans a zero-delivery-fee business model for customers, charging restaurants a flat ten percent commission instead. Capable of traveling up to 25 miles per hour across roads, sidewalks, and indoor environments, Roobot is currently undergoing manufacturing in Germany ahead of an anticipated United States pilot program next year.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29897"><img src="https://wsrv.nl/?url=https%3A%2F%2Fclickpetroleoegas.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2Fgoogle-spacex-data-center-orbital-starship-suncatcher-2030-orbital_inline2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX cleared a major hurdle in its plans to build a $50 billion data center in Arizona after a local commission voted to allow the use of land. A zoning commission in Cochise County passed a motion permitting SpaceX to use the site for its planned Colossus 3 facility.</p><p>The project still requires final approval from the Cochise County Board of Supervisors before construction can begin. The proposed campus is designed to be a massive 6-gigawatt site, following Elon Musk's broader expansion of infrastructure supporting artificial intelligence initiatives.</p>
 <p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center">bloomberg.com</a> | <a href="https://www.cochise.az.gov/1014/Data-Centers">cochise.az.gov</a></p>
-<br clear="all" />
-
-<h2>Danish Nonprofit Social Network Theta Surpasses Two-Year User Goal in Two Days</h2>
-<a name="story-29959"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmaccus.fr%2Fwp-content%2Fuploads%2F2026%2F12%2Ftheta-danish-social-network-chart-en.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Theta, a nonprofit Danish social network created as an alternative to Facebook, amassed nearly 100,000 registered users within 48 hours of its launch. Run by the cooperative Os &amp; Data with backing from foundations, the platform aims to replace Facebook groups and local communities while operating without advertising or data harvesting.</p><p>The rapid adoption vastly exceeded the operator's initial goal of 50,000 users by the end of 2028. Although the milestone highlights strong European demand for ethical digital infrastructure, early tests revealed security vulnerabilities, prompting developers to introduce optional name verification alongside national digital ID logins.</p>
-<p>Dec 10 · <a href="https://maccus.fr/en/theta-danish-social-network/">maccus.fr</a> | <a href="https://news.ycombinator.com/item?id=50836606">hacker news</a></p>
 <br clear="all" />
 
 ---

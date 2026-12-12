@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Researchers Publish Study on Acceleration in AI Capabilities and Recursive Self-Improvement</h2>
+<a name="story-30029"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpicx.zhimg.com%2Fv2-5bb293fc20d4db4ec84290cf6c76a1c3_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researchers affiliated with Anthropic have published a working paper modeling the potential acceleration of artificial intelligence capabilities through recursive self-improvement. The study examines how automation feedback loops, diminishing returns, and research bottlenecks influence the speed at which AI systems might autonomously enhance their own successors.</p><p>Using the Anthropic Epoch Capabilities Index across various scenarios, the authors estimate a significant probability that AI capabilities could surpass the best human experts in most cognitive tasks by late 2028, barring major interventions. However, the researchers note uncertainties regarding real-world translation and the impact of pacing efforts.</p>
+<p>Dec 12 · <a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yhvi69/understanding_the_acceleration_in_ai_capabilities/">r/singularity</a></p>
+<br clear="all" />
+
 <h2>OpenAI Releases GPT-6.3 Astra Model with Audio and Video Perception</h2>
 <a name="story-30025"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3b.cashify.in%2Fgpro%2Fuploads%2F2026%2F09%2F08125646%2FHow-To-Use-ChatGPT-GPT-6-Astra-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has released GPT-6.3 Astra, its new flagship model designed for advanced coding, visual design, and professional workflows. The model introduces native perception of motion and sound, enabling it to interpret speech, audio, and action details simultaneously to enhance performance across complex tasks.</p><p>GPT-6.3 Astra features a persistent mode enabling independent task execution for hours or days, alongside improved coding and test-fixing capabilities. OpenAI is rolling out the model to ChatGPT and API users with a threefold usage increase for subscribers and faster API serving speeds.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29936"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Fimages%2Fgemini-transcribe__benchmark__FL.height-605.format-webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has announced Gemini Transcribe Live 1 and Gemini Transcribe 1, introducing a new naming system for its audio models. The release features two specialized variants designed to deliver higher accuracy and custom vocabulary support across real-time streaming voice agents, telephone audio, and long-form pre-recorded content.</p><p>Gemini Transcribe Live 1 supports streaming across 88 languages and excels in noisy telephony environments, while Gemini Transcribe 1 handles up to eight hours of batch audio in 93 languages with word-level timestamps. Both models allow developers to integrate up to 1,000 custom terms for improved domain-specific recognition accuracy.</p>
 <p>Dec 10 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50841026">hacker news</a></p>
-<br clear="all" />
-
-<h2>Google Engineer Jeff Klingner Resigns Over AI Safety Concerns</h2>
-<a name="story-29962"><img src="https://wsrv.nl/?url=https%3A%2F%2Friesgosia.org%2Fshare-cards%2Fog%2Fen%2Fu-92.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Jeff Klingner, a fourteen-year veteran engineer at Google, has publicly resigned over mounting artificial intelligence safety concerns, specifically citing the company's reckless pursuit of recursive self-improvement models and its abandonment of previous pledges preventing the development of artificial intelligence systems for autonomous weapons and military applications.</p><p>Klingner's departure follows similar high-profile exits at other frontier artificial intelligence laboratories, including Anthropic, aligning with a growing movement of researchers heeding warnings from prominent pioneers regarding the uncontrolled systemic risks of self-improving technology and its rapid, unchecked military integration.</p>
-<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/">techcrunch.com</a> | <a href="https://whyileftgoogle.ai/">whyileftgoogle.ai</a> | <a href="https://news.ycombinator.com/item?id=50839045">hacker news</a></p>
 <br clear="all" />
 
 ---

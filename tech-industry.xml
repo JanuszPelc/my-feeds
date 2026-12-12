@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-12T00:12:00+00:00</updated>
+  <updated>2026-12-12T00:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Anthropic Co-Founder Tom Brown Gifts Personal Shares to U.S. Children</title>
+    <link href="https://www.axios.com/2026/12/11/anthropic-shares-trump-announts" rel="alternate" />
+    <id>https://www.axios.com/2026/12/11/anthropic-shares-trump-announts::v242</id>
+    <published>2026-12-12T00:15:00+00:00</published>
+    <updated>2026-12-12T00:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-62665344%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/2026/12/11/anthropic-shares-trump-announts">axios.com</a> | <a href="https://x.com/NotTomBrown/status/2131402783832056235?s=20">x.com</a></small></p><hr/><p>Anthropic co-founder and chief compute officer Tom Brown and his wife are donating their personal company shares to approximately 20 million American children through Trump Accounts. The announcement follows Anthropic's recent initial public offering and builds on similar share-pledging initiatives by other major tech executives.</p><p>Children born between 2022 and 2026 are slated to receive the gift shares. The move highlights growing philanthropic commitments among tech leadership following massive industry valuations, while also signaling a warming relationship between the artificial intelligence company and the federal administration.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-62665344%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 05:55 UTC | #30028</small>]]></content>
+  </entry>
   <entry>
     <title>Hyprlabs Introduces Roobot Shape-Shifting Delivery Robot</title>
     <link href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/" rel="alternate" />

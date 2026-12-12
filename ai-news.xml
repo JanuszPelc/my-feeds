@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Anthropic Researchers Publish Study on Acceleration in AI Capabilities and Recursive Self-Improvement</title>
+    <link href="https://www.anthropic.com/research/acceleration-in-ai-capabilities" rel="alternate" />
+    <id>https://www.anthropic.com/research/acceleration-in-ai-capabilities::v242</id>
+    <published>2026-12-12T00:14:00+00:00</published>
+    <updated>2026-12-12T00:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpicx.zhimg.com%2Fv2-5bb293fc20d4db4ec84290cf6c76a1c3_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yhvi69/understanding_the_acceleration_in_ai_capabilities/">r/singularity</a></small></p><hr/><p>Researchers affiliated with Anthropic have published a working paper modeling the potential acceleration of artificial intelligence capabilities through recursive self-improvement. The study examines how automation feedback loops, diminishing returns, and research bottlenecks influence the speed at which AI systems might autonomously enhance their own successors.</p><p>Using the Anthropic Epoch Capabilities Index across various scenarios, the authors estimate a significant probability that AI capabilities could surpass the best human experts in most cognitive tasks by late 2028, barring major interventions. However, the researchers note uncertainties regarding real-world translation and the impact of pacing efforts.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpicx.zhimg.com%2Fv2-5bb293fc20d4db4ec84290cf6c76a1c3_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 05:53 UTC | #30029</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenAI Releases GPT-6.3 Astra Model with Audio and Video Perception</title>
     <link href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/" rel="alternate" />
     <id>https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/::v242</id>
