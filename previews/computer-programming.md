@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Ruby Central and André Arko Reach Agreement to End Dispute</h2>
+<a name="story-30090"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2025%2F09%2F22%2Fruby-centrals-attack-on-rubygems%2Fimg-snap0587_m.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ruby Central and former maintainer André Arko have signed a mutual release, officially ending their long-running dispute regarding the governance and stewardship of RubyGems and Bundler. Board President Ran Craycraft announced the settlement following direct conversations held during the SF Ruby conference in San Francisco.</p><p>The resolution follows a turbulent period of community friction surrounding repository ownership and transitions involving Ruby core. Craycraft expressed optimism about Ruby Central's future, highlighting ongoing engineering support through the Ruby Alliance and preparations for the upcoming RubyConf event following the closure of the dispute.</p>
+<p>Dec 12 · <a href="https://rubycentral.org/news/an-agreement-and-whats-next/">rubycentral.org</a> | <a href="https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next">lobsters</a></p>
+<br clear="all" />
+
 <h2>Thomas Ptacek Examines L4 Microkernel Architecture and Toy Implementation</h2>
 <a name="story-30087"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fl4-microkernel-121128012134-phpapp01%2F85%2FL4-Microkernel-Design-Overview-30-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a recent blog post, Thomas Ptacek argues that Jochen Liedtke’s minimalist L4 microkernel serves as an ideal, lightweight foundation for modern operating system development. He demonstrates this by walking through the construction of a toy RISC-V kernel, covering basic boot procedures, address-space context switching, and system calls.</p><p>Ptacek highlights how L4 strips out non-essential kernel objects, shifting memory management, virtual memory handling, and device drivers into userland via inter-process communication. This architecture allows developers to design flexible, highly customized operating systems without the massive complexity and overhead traditionally associated with monolithic designs like Unix.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Qwen-SVG Generates Vision, Language, and Audio via Code Representation</h2>
 <p>Qwen-SVG is a multimodal framework that generates visuals, language, and audio using a shared code representation based on scalable vector graphics. By translating images, animated video, text layouts, and audio waveforms into structured code such as SVG paths, gradients, and cosine coefficients, it bridges semantic gaps across modalities.</p><p>The system employs specialized components including CodeImage for appearance, CodeVideo for motion, CodeLanguage for subtitles and calligraphy, and CodeAudio for sound reconstruction via a JavaScript decoder. This approach transforms multimodal generation from implicit continuous signals into readable, editable, and executable structural code for enhanced control.</p>
 <p>Dec 10 · <a href="https://github.com/QwenLM/Qwen-SVG">github.com</a> | <a href="https://news.ycombinator.com/item?id=50837516">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenFreeMap Maintainer Reports GitHub Sponsors Payout Bug</h2>
-<a name="story-29963"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8aevphvgewt8%2F5fErhOtgvjrf97d7wOoARB%2Fb262e06c615977f33046c468147aa114%2Fscreenshot-windows-dark.png%3Ffm%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The maintainer of the OpenFreeMap mapping project reports that GitHub Sponsors has failed to pay out one-time financial contributions for over two years. While monthly sponsorships processed correctly, receipts and transaction exports indicate that one-time donations were incorrectly redirected and logged as platform fees instead of reaching the project.</p><p>According to the investigation, organization one-time donations had their amounts and processing fees swapped, while personal one-time donations resulted in zero payouts while full amounts were retained as fees. The maintainer is urging other open-source developers to audit their transaction logs and cautioning donors against using one-time contributions.</p>
-<p>Dec 10 · <a href="https://hyperknot.com/blog/github-sponsors-fee-bug/">hyperknot.com</a> | <a href="https://news.ycombinator.com/item?id=50837118">hacker news</a></p>
 <br clear="all" />
 
 ---

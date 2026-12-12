@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-12T12:08:00+00:00</updated>
+  <updated>2026-12-12T12:10:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Ruby Central and André Arko Reach Agreement to End Dispute</title>
+    <link href="https://rubycentral.org/news/an-agreement-and-whats-next/" rel="alternate" />
+    <id>https://rubycentral.org/news/an-agreement-and-whats-next/::v242</id>
+    <published>2026-12-12T12:10:00+00:00</published>
+    <updated>2026-12-12T12:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2025%2F09%2F22%2Fruby-centrals-attack-on-rubygems%2Fimg-snap0587_m.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://rubycentral.org/news/an-agreement-and-whats-next/">rubycentral.org</a> | <a href="https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next">lobsters</a></small></p><hr/><p>Ruby Central and former maintainer André Arko have signed a mutual release, officially ending their long-running dispute regarding the governance and stewardship of RubyGems and Bundler. Board President Ran Craycraft announced the settlement following direct conversations held during the SF Ruby conference in San Francisco.</p><p>The resolution follows a turbulent period of community friction surrounding repository ownership and transitions involving Ruby core. Craycraft expressed optimism about Ruby Central's future, highlighting ongoing engineering support through the Ruby Alliance and preparations for the upcoming RubyConf event following the closure of the dispute.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2025%2F09%2F22%2Fruby-centrals-attack-on-rubygems%2Fimg-snap0587_m.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 19:03 UTC | #30090</small>]]></content>
+  </entry>
   <entry>
     <title>Thomas Ptacek Examines L4 Microkernel Architecture and Toy Implementation</title>
     <link href="https://tk.inc/blog/l4-in-small-pieces/" rel="alternate" />
