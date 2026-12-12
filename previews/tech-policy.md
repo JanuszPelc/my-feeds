@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>California Governor Gavin Newsom Sets Out New AI Safety Measures</h2>
+<a name="story-30023"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.implicator.ai%2Fcontent%2Fimages%2F2026%2F03%2F2026-03-30-23.44.54-xl2_newsom_ai_safety%402x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>California Governor Gavin Newsom is advancing a new executive order in his final weeks in office to direct state agencies to prepare for pending artificial intelligence safety legislation. The directive focuses on implementing emergency shutdown protocols and restrictions on recursive self-improvement for advanced models.</p><p>This late-term measure highlights the growing political and regulatory urgency surrounding artificial intelligence safety. As state lawmakers continue debating comprehensive oversight laws, the outgoing governor's actions establish foundational frameworks for incoming administration policies, reflecting broader debates over emerging technological risks and government oversight.</p>
+<p>Dec 11 · <a href="https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254">politico.com</a></p>
+<br clear="all" />
+
 <h2>Brazil Congress Approves 5 Percent Digital Services Tax on Large Technology Companies</h2>
 <a name="story-30019"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.adrenaline.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcide-digital-governo-propoe-taxar-big-techs-5-receita-bruta-pl-6155-2026-2-640x427.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Brazil's Congress has approved a 5 percent digital services tax targeting multinational technology companies with global turnovers exceeding €750 million. The measure, which awaits presidential sanction, is projected to affect major firms such as Meta and Google as part of a broader fiscal adjustment package.</p><p>The legislative action moves forward despite potential trade tensions and tariff threats from the United States. Alongside the digital tax, the approved fiscal package includes an increase in the bank profit levy from 20 percent to 25 percent to help boost government revenues.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29939"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchatgptiseatingtheworld.com%2Fwp-content%2Fuploads%2F2026%2F04%2FScreen-Shot-2026-04-07-at-5.04.11-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Court documents from recent copyright lawsuits reveal that Anthropic CEO Dario Amodei personally authorized and directed the mass torrenting of copyrighted books from piracy websites like Library Genesis. The unauthorized acquisition of millions of texts was used to build training datasets for AI models during his time at OpenAI and later at Anthropic.</p><p>Internal discussions show executives acknowledged the practice was legally risky and avoided lawful purchasing to bypass a business slog. While publishers have filed lawsuits alleging widespread intellectual property infringement, Amodei was recently named TIME’s Person of the Year alongside other artificial intelligence leaders amid their companies' massive financial valuations.</p>
 <p>Dec 10 · <a href="https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=50842601">hacker news</a></p>
-<br clear="all" />
-
-<h2>Nvidia Chip Prices Rise 30% on China Black Market Following US Export Curbs</h2>
-<a name="story-29909"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbrandsit.pl%2Fwp-content%2Fuploads%2F2026%2F12%2FNvidia-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Black-market prices for Nvidia advanced artificial intelligence chips in China have surged by roughly 30% following new US export restrictions. The Trump administration introduced rules requiring government licenses for certain chip purchases, targeting overseas data center loopholes to restrict access by Chinese companies.</p><p>Buyers, sellers, and brokers across Asia report a sharp increase in hardware listings and adjusted trading strategies as restricted components become harder to source. These tighter controls aim to prevent Chinese firms from acquiring high-performance processors through intermediary regions, driving up grey-market costs significantly.</p>
-<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
