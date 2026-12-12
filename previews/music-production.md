@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Kazrog Releases KComp British VCA Bus Compressor Plugin</h2>
+<a name="story-30063"><img src="https://wsrv.nl/?url=https%3A%2F%2Frvb-img.reverb.com%2Fi%2Fs--jweOrfMv--%2Fquality%3Dmedium-low%2Cheight%3D800%2Cwidth%3D800%2Cfit%3Dcontain%2Fsswewflsnc7qibhn8nkh.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audio software developer Kazrog has released KComp, a stereo bus compressor plugin modeled after classic British VCA hardware. Designed for professional mixing and mastering applications, the processor aims to combine traditional analog characteristics with modern digital workflows while providing granular control over compression behavior.</p><p>The plugin features variable attack and release times, program-dependent auto-release, sidechain filtering, mid/side processing, and a CRUSH mode that adds a FET gain stage boost. It also includes parallel compression controls, component tolerance modeling, and oversampling up to 256x offline across multiple plugin formats.</p>
+<p>Dec 12 · <a href="https://www.kvraudio.com/news/kazrog-releases-kcomp---classic-british-vca-bus-compressor-70532?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70532">kvraudio.com</a> | <a href="https://kazrog.com/products/kcomp">kazrog.com</a></p>
+<br clear="all" />
+
 <h2>Psylus Audio Releases Hard Kick 1.3 with New Layering View and Undo Support</h2>
 <a name="story-30065"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhardkick-front-1-3-edit.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Psylus Audio has released version 1.3 of Hard Kick, its kick builder plugin designed for hardstyle and related electronic music genres. The update introduces a Layering View that displays every layer of a single note on a shared time axis, complete with phase alignment controls and effect processing visibility.</p><p>Additional enhancements include full undo and redo support spanning manual edits and random generator rolls, favorite sound starring with filtered dice selection, and a sound bank information panel. The update also features a larger default window size, improved sample browser filtering, and several workflow and bug fixes.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29889"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmesonline.ca%2Fimages%2Fworking_images%2Froland_srv2000_online%2Fsrv2000_frnt_lft-746.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Inphonik has released the REP2000 Vintage Digital Reverb, a bit-accurate audio effect plug-in modeled after the classic 1985 Roland SRV-2000 hardware unit. Developed through two years of silicon reverse engineering, the software accurately reproduces the original circuit's DSP algorithms and behavior without utilizing impulse responses.</p><p>The plug-in features 15 reverb algorithms, a 3-band semi-parametric EQ, and a redesigned front panel that exposes parameters previously hidden behind menus on the hardware. Available for desktop platforms and iOS, it delivers low CPU usage alongside the original unit's factory preset collection.</p>
 <p>Dec 10 · <a href="https://www.kvraudio.com/news/inphonik-releases-rep2000-vintage-digital-reverb---bit-accurate-recreation-of-a-1985-digital-reverb-70478?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70478">kvraudio.com</a> | <a href="https://www.inphonik.com/products/rep2000-vintage-digital-reverb/">inphonik.com</a></p>
-<br clear="all" />
-
-<h2>Dreamtonics Releases Orchestral Strings Collection 2 for Instrument X</h2>
-<a name="story-29886"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_7OYK5iou7c%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Dreamtonics has launched Orchestral Strings Collection 2, adding four new solo string instruments to its neural acoustic modeling platform, Instrument X. The package features Violin 2, Violin 3, Viola 2, and Cello 2, modeled from distinct session players to expand orchestral arrangement options for composers.</p><p>The release introduces advanced articulation controls, dynamic performance styles, and an eight-channel microphone mixer for local CPU processing. Priced at $249, the collection requires Instrument X 1.1.0 and is available in multiple plugin formats for Windows and macOS, alongside a 14-day free trial.</p>
-<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/instrument-x-gets-four-new-solo-strings-in-dreamtonics-249-collection/">bedroomproducersblog.com</a> | <a href="https://store.dreamtonics.com/product/orchestral-strings-2">store.dreamtonics.com</a></p>
 <br clear="all" />
 
 ---
