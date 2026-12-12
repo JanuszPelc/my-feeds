@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Zeta Global Closes $525 Million Acquisition of Tealium</h2>
+<a name="story-30072"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwpmedia.tealium.com%2Fwp-content%2Fuploads%2F2023%2F10%2Ftealiums-customer-data-hub-tealium-iq-video-screenshot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Zeta Global has completed its $525 million acquisition of enterprise customer data platform Tealium. The transaction includes an additional $200 million in potential earnouts tied to financial performance targets through fiscal 2029, expanding Zeta's capabilities in customer data collection, consent management, and enterprise marketing solutions.</p><p>The deal reflects ongoing consolidation within the independent customer data platform market as major enterprise software providers absorb specialized data vendors. Tealium brings significant recurring revenue streams to Zeta, enhancing its positioning in the competitive customer experience and digital marketing technology sector.</p>
+<p>Dec 12 · <a href="https://www.hpcwire.com/bigdatawire/2026/12/10/zeta-closes-525m-tealium-deal-as-independent-cdps-keep-disappearing/">hpcwire.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001851003/000119312526491004/zeta-ex99_1.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>FDIC Board Approves Final Rule Implementing GENIUS Act</h2>
 <a name="story-30003"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Fcontent%2F019d6aa3-b1f7-782f-8c17-67e9de37de72.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Federal Deposit Insurance Corporation Board of Directors approved a final rule implementing the GENIUS Act, establishing a regulatory framework for FDIC-supervised banks to issue payment stablecoins through subsidiaries. The rules outline application procedures, capital minimums, and strict reserve-backing standards to govern bank involvement in the digital asset sector.</p><p>Taking effect on January 18, 2027, the framework mandates 1:1 reserve backing with strict counterparty limits, details redemption requirements, and clarifies that stablecoin reserves held as bank deposits do not receive pass-through deposit insurance. Industry groups welcomed the principles-based approach to reserve management and the exclusion of stablecoin interest restrictions.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Auterion Raises $150 Million Series C Funding Led by Valor Equity Partners</h2>
 <p>Auterion has raised $150 million in a Series C equity funding round led by Valor Equity Partners, bringing its corporate valuation to $1.75 billion. The defense technology company develops software and avionics for autonomous systems, including coordinated drone swarms deployed by allied military forces.</p><p>The company plans to use the new capital to significantly scale its manufacturing production capacity and expand its international geographic footprint. This latest financing round roughly triples the company's previous valuation and highlights surging commercial and investor demand for scalable military robotics and autonomous defense technology.</p>
 <p>Dec 10 · <a href="https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4">ft.com</a> | <a href="https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/">auterion.com</a></p>
-<br clear="all" />
-
-<h2>Nextdc Open to Takeover Talks as Goodman and Digital Realty Raise Stake</h2>
-<p>Australian data center operator Nextdc said it is open to a takeover and engaging with potential bidders after Goodman Group and Digital Realty Trust increased their combined stake to 19.9%. The board indicated that any formal acquisition offer must exceed the A$12.25 per share paid during the recent share raid.</p><p>The development pushed Nextdc shares up by as much as 19% in early Sydney trading, valuing the company at approximately A$9.3 billion. The strategic maneuvering follows earlier opportunistic stake-building by the firms, prompting the data center operator to challenge investors to present a formal control bid.</p>
-<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
