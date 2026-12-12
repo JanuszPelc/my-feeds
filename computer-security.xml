@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-11T16:14:00+00:00</updated>
+  <updated>2026-12-11T21:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Cryptography Researchers Issue Open Letter on AI Model Restrictions</title>
+    <link href="https://cryptography-letter.ai/" rel="alternate" />
+    <id>https://cryptography-letter.ai/::v242</id>
+    <published>2026-12-11T21:11:00+00:00</published>
+    <updated>2026-12-11T21:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.pymnts.com%2Fwp-content%2Fuploads%2F2024%2F08%2FOpenAI-Anthropic.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://cryptography-letter.ai/">cryptography-letter.ai</a> | <a href="https://lobste.rs/s/qtl2h5/statement_from_cryptography">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50852427">hacker news</a></small></p><hr/><p>More than a hundred academic and industry cryptographers published an open letter calling on Anthropic and OpenAI to grant the research community access to frontier AI models. The statement responds to recent restrictions imposed by both companies after unreleased models revealed vulnerabilities in digital infrastructure cryptography.</p><p>The signatories argue that restricting access hinders defenders from finding and fixing security flaws before malicious actors exploit them, as adversaries can leverage alternative models for similar tasks. They urge the companies to collaborate with experts to establish narrow safeguards that support critical vulnerability research without increasing risks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pymnts.com%2Fwp-content%2Fuploads%2F2024%2F08%2FOpenAI-Anthropic.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 04:22 UTC | #30059</small>]]></content>
+  </entry>
   <entry>
     <title>Australia Attributes Wave of Cyberattacks to Artificial Intelligence</title>
     <link href="https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html" rel="alternate" />
