@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Targets First-Half 2027 IPO Following Anthropic Public Debut</h2>
+<a name="story-30045"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b089f580b69407d788a6f7d%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI is reportedly signaling to the IPO industry that it aims to go public in the first half of 2027. Following Anthropic's successful market debut and strong post-IPO performance, executives are optimistic about meeting investor demand and securing a valuation exceeding its previous capital raise.</p><p>While Anthropic leveraged an enterprise-focused model to achieve a high valuation, OpenAI remains more consumer-oriented with less predictable revenue growth. Additionally, a potential valuation disconnect exists between private markets and public stock exchanges, posing a challenge as the company pursues massive capital to fund its compute infrastructure.</p>
+<p>Dec 12 · <a href="https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12">businessinsider.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Co-Founder Tom Brown Gifts Personal Shares to U.S. Children</h2>
 <a name="story-30028"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-62665344%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic co-founder and chief compute officer Tom Brown and his wife are donating their personal company shares to approximately 20 million American children through Trump Accounts. The announcement follows Anthropic's recent initial public offering and builds on similar share-pledging initiatives by other major tech executives.</p><p>Children born between 2022 and 2026 are slated to receive the gift shares. The move highlights growing philanthropic commitments among tech leadership following massive industry valuations, while also signaling a warming relationship between the artificial intelligence company and the federal administration.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29933"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepe.brightspotcdn.com%2Fdims4%2Fdefault%2F5ce5a36%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1320x896%2B0%2B0%2Fresize%2F840x570%21%2Fquality%2F90%2F%3Furl%3Dhttps%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F4c%2F5e%2F19d3769349f2b209810d6978ae0f%2F2025-tech-counts-math-ai-survey.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Despite rapid artificial intelligence advancements tackling complex theoretical math problems, human mathematicians remain vital for industry applications. Drawing on insights from work-integrated learning programs, human expertise is essential for applying proper mathematical judgment, reframing practical challenges, and successfully navigating real-world constraints.</p><p>As early-career researchers express growing career unease due to expanding artificial intelligence capabilities, industry demand for quantitative problem-solving continues to grow. Effective collaboration requires professionals who can select appropriate mathematical models, communicate technical solutions clearly across diverse organizations, and adapt existing technologies creatively.</p>
 <p>Dec 10 · <a href="https://theconversation.com/why-industry-still-needs-the-skills-of-human-mathematicians-despite-ai-295863">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>SpaceX Clears Zoning Hurdle for Arizona Data Center</h2>
-<a name="story-29897"><img src="https://wsrv.nl/?url=https%3A%2F%2Fclickpetroleoegas.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2Fgoogle-spacex-data-center-orbital-starship-suncatcher-2030-orbital_inline2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SpaceX cleared a major hurdle in its plans to build a $50 billion data center in Arizona after a local commission voted to allow the use of land. A zoning commission in Cochise County passed a motion permitting SpaceX to use the site for its planned Colossus 3 facility.</p><p>The project still requires final approval from the Cochise County Board of Supervisors before construction can begin. The proposed campus is designed to be a massive 6-gigawatt site, following Elon Musk's broader expansion of infrastructure supporting artificial intelligence initiatives.</p>
-<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center">bloomberg.com</a> | <a href="https://www.cochise.az.gov/1014/Data-Centers">cochise.az.gov</a></p>
 <br clear="all" />
 
 ---
