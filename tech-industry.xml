@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-11T15:51:00+00:00</updated>
+  <updated>2026-12-11T19:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Volkswagen AG Plans Custom Chip Design for Next-Generation Vehicles</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing::v242</id>
+    <published>2026-12-11T19:04:00+00:00</published>
+    <updated>2026-12-11T19:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.motortrend.com%2Fuploads%2F2023%2F04%2F2025-VW-ID7-EV-sedan-21.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing">bloomberg.com</a></small></p><hr/><p>Volkswagen AG announced plans to develop custom microchips with technology partners for its upcoming vehicle generations. The automaker aims to gain greater control over the specialized semiconductors that power increasingly sophisticated artificial intelligence, advanced driver-assistance systems, and software-defined applications, moving away from off-the-shelf components.</p><p>The initiative builds on previous regional development efforts, including semiconductor research hubs in Europe and joint ventures targeting specific markets like China. By designing processors tailored directly to its proprietary software architectures, the company seeks to enhance performance and secure its supply chain amid intense global competition in automotive computing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.motortrend.com%2Fuploads%2F2023%2F04%2F2025-VW-ID7-EV-sedan-21.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 01:07 UTC | #30007</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Establishes First Mainland China Subsidiary in Shanghai</title>
     <link href="https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/" rel="alternate" />

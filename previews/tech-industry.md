@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Volkswagen AG Plans Custom Chip Design for Next-Generation Vehicles</h2>
+<a name="story-30007"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.motortrend.com%2Fuploads%2F2023%2F04%2F2025-VW-ID7-EV-sedan-21.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Volkswagen AG announced plans to develop custom microchips with technology partners for its upcoming vehicle generations. The automaker aims to gain greater control over the specialized semiconductors that power increasingly sophisticated artificial intelligence, advanced driver-assistance systems, and software-defined applications, moving away from off-the-shelf components.</p><p>The initiative builds on previous regional development efforts, including semiconductor research hubs in Europe and joint ventures targeting specific markets like China. By designing processors tailored directly to its proprietary software architectures, the company seeks to enhance performance and secure its supply chain amid intense global competition in automotive computing.</p>
+<p>Dec 11 · <a href="https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Establishes First Mainland China Subsidiary in Shanghai</h2>
 <a name="story-29990"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftickernews.co%2Fwp-content%2Fuploads%2F2026%2F01%2Fmaxresdefault-153-1000x600.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has established its first mainland China subsidiary, a Shanghai-based supply chain management company named Aolian. Wholly owned through OAI International, the new corporate entity is designed to support the artificial intelligence developer's broader expansion into consumer electronics and hardware manufacturing operations.</p><p>The move underscores the company's deepening ties with Asian hardware manufacturing networks as it works on proprietary consumer devices. By establishing a local operational footprint, OpenAI aims to streamline component sourcing and production logistics for its upcoming hardware products in the highly competitive tech market.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29871"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D22AQFo3OxkoiAbbw%2Ffeedshare-shrink_800%2FB4DZWArv4UHIAs-%2F0%2F1741620707976%3Fe%3D2147483647%26v%3Dbeta%26t%3DSoKsaIHOZeRSbZBdKBrHX5uj_jWjcQ9GOHQRzSPVxJE&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>EU Employment Commissioner Roxana Mînzatu told the Financial Times that companies should not delegate human resources processes to artificial intelligence without human oversight, arguing that where algorithmic management is used it must be matched by human involvement. A human must always be at the end of any decision to dismiss a worker.</p><p>Her comments come as the European Commission prepares workplace AI rules, expected to be delivered through the planned Quality Jobs Act, which would address AI use in recruitment, dismissal, performance assessment, rewards and sanctions, worker data collection and work intensity. Mînzatu has voiced hopes for adoption by early December, following a European Parliament resolution urging continuous, meaningful human oversight of algorithmic management.</p>
 <p>Dec 10 · <a href="https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e">ft.com</a></p>
-<br clear="all" />
-
-<h2>NYC Mayor Zohran Mamdani and City Council Reach Deal on Delivery Protection Act</h2>
-<p>Mayor Zohran Mamdani and the NYC City Council reached a compromise on the Delivery Protection Act. The bill targets the regulation of Amazon’s hiring practices for delivery workers throughout the city. This negotiated agreement between Mamdani and Speaker Julie Menin seeks to establish new standards for last-mile logistics and worker protections.</p><p>The revised legislation removes a direct-hiring mandate, permitting Amazon to use third-party subcontractors under certain conditions. Although Amazon warned that the act could increase delivery costs by $5, city leadership maintains the bill is necessary to improve safety and conditions for delivery drivers in the urban environment.</p>
-<p>Dec 10 · <a href="https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html?unlocked_article_code=1.W1E.F-Dh.GeUoXw8dhV5i&smid=url-share">nytimes.com</a> | <a href="https://www.nyc.gov/site/dca/news/59-26/mayor-mamdani-backs-delivery-protection-act-rein-amazon-s-power-new-york-city-streets">nyc.gov</a></p>
 <br clear="all" />
 
 ---
