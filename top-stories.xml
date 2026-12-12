@@ -3,9 +3,17 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-12T15:38:00+00:00</updated>
+  <updated>2026-12-12T23:30:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>OpenFace Launches Decentralized Archive for Open-Source AI Models</title>
+    <link href="https://openface.co/" rel="alternate" />
+    <id>https://openface.co/::v242</id>
+    <published>2026-12-12T23:30:00+00:00</published>
+    <updated>2026-12-12T23:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://openface.co/">openface.co</a> | <a href="https://news.ycombinator.com/item?id=50850418">hacker news</a></small></p><hr/><p>OpenFace is a decentralized, MIT-licensed platform designed to permanently preserve open-source AI models and datasets without central storage. It distributes verified archives using BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors to maintain reliable long-term access for the artificial intelligence community.</p><p>The system offers command-line tools that allow users to pull verified model weights, seed their Hugging Face cache, or operate independent mirrors on virtual private servers. It also incorporates automated stream-hashing to process public repositories and prioritize endangered archives based on active network copies.</p><hr/><small>11 Dec 2026, 23:35 UTC | #30048 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Evangelion UI: 41 React Components for Alarms, Telemetry and Control Rooms</title>
     <link href="https://www.ff.bio/ui/evangelion" rel="alternate" />
