@@ -3,9 +3,27 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-11T22:55:00+00:00</updated>
+  <updated>2026-12-12T01:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Hillel Wayne Analyzes 'Formal Methods Theater' in Software Verification</title>
+    <link href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/" rel="alternate" />
+    <id>https://buttondown.com/hillelwayne/archive/formal-methods-theater/::v242</id>
+    <published>2026-12-12T01:46:00+00:00</published>
+    <updated>2026-12-12T01:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A931%2F1%2ArZsUsZwkUWDkCxXzMpl0Og.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/">buttondown.com</a> | <a href="https://lobste.rs/s/dzwut4/formal_methods_theater">lobsters</a></small></p><hr/><p>Software engineer Hillel Wayne introduces the concept of "formal methods theater," describing it as performative software verification that fails to enhance safety. As artificial intelligence simplifies code formalization, many developers adopt tools like TLA+ and Lean without evaluating their suitability or ensuring genuine correctness.</p><p>Wayne identifies multiple warning signs of this practice, including unreadable specifications, unstated environmental assumptions, weak unit properties, and a dangerous reliance on automated proof claims without proper human comprehension, code review, or traditional system testing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A931%2F1%2ArZsUsZwkUWDkCxXzMpl0Og.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 13:22 UTC | #29998 | r,ht</small>]]></content>
+  </entry>
+  <entry>
+    <title>Pew Research Center: Americans' Views of AI Turned More Negative in 2026</title>
+    <link href="https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/" rel="alternate" />
+    <id>https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/::v241</id>
+    <published>2026-12-12T01:46:00+00:00</published>
+    <updated>2026-12-12T01:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.pewresearch.org%2Fwp-content%2Fuploads%2Fsites%2F20%2F2026%2F11%2FPI_26.11.09_AIFUTUREIMPACT-dot-plot.png%3Fw%3D640&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/">pewresearch.org</a></small></p><hr/><p>A Pew Research Center survey of U.S. adults conducted in October 2026 reveals that public sentiment toward artificial intelligence has grown significantly more negative. The share of Americans anticipating detrimental effects over the next two decades increased sharply across multiple sectors, particularly regarding environmental impact and K-12 education.</p><p>Young adults under thirty are driving this shift, showing dramatic increases in skepticism since 2024. Furthermore, approximately 72 percent of Americans now believe AI development is advancing too rapidly, while a growing portion expects the technology to pose major existential risks to humanity in the future.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pewresearch.org%2Fwp-content%2Fuploads%2Fsites%2F20%2F2026%2F11%2FPI_26.11.09_AIFUTUREIMPACT-dot-plot.png%3Fw%3D640&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 01:41 UTC | #29803 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Nasdaq and Cboe Announce Initiatives to Bring Tokenized Securities On-Chain</title>
     <link href="https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html" rel="alternate" />
