@@ -3,9 +3,17 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-11T21:11:00+00:00</updated>
+  <updated>2026-12-11T21:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Project Nightcrawler Announces Death of Security Researcher</title>
+    <link href="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/" rel="alternate" />
+    <id>https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/::v242</id>
+    <published>2026-12-11T21:14:00+00:00</published>
+    <updated>2026-12-11T21:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/">blog.projectnightcrawler.dev</a> | <a href="https://news.ycombinator.com/item?id=50856761">hacker news</a></small></p><hr/><p>The Project Nightcrawler blog has announced the death of an affiliated security researcher, warning that fabricated stories and false accusations may soon emerge. The post states that any upcoming claims are entirely untrue and intended to posthumously smear his reputation among admirers of his work.</p><p>According to the announcement, law enforcement recently raided the researcher and confiscated his equipment, phones, and passwords prior to his death. Consequently, the team urges the public to disregard any online activity originating from his accounts over the preceding twenty-four hours and avoid messaging him.</p><hr/><small>12 Dec 2026, 05:14 UTC | #30060</small>]]></content>
+  </entry>
   <entry>
     <title>Cryptography Researchers Issue Open Letter on AI Model Restrictions</title>
     <link href="https://cryptography-letter.ai/" rel="alternate" />
