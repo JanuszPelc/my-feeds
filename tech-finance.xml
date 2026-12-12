@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-11T16:11:00+00:00</updated>
+  <updated>2026-12-11T18:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>FDIC Board Approves Final Rule Implementing GENIUS Act</title>
+    <link href="https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693" rel="alternate" />
+    <id>https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693::v242</id>
+    <published>2026-12-11T18:03:00+00:00</published>
+    <updated>2026-12-11T18:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Fcontent%2F019d6aa3-b1f7-782f-8c17-67e9de37de72.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693">theblock.co</a> | <a href="https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act">fdic.gov</a></small></p><hr/><p>The Federal Deposit Insurance Corporation Board of Directors approved a final rule implementing the GENIUS Act, establishing a regulatory framework for FDIC-supervised banks to issue payment stablecoins through subsidiaries. The rules outline application procedures, capital minimums, and strict reserve-backing standards to govern bank involvement in the digital asset sector.</p><p>Taking effect on January 18, 2027, the framework mandates 1:1 reserve backing with strict counterparty limits, details redemption requirements, and clarifies that stablecoin reserves held as bank deposits do not receive pass-through deposit insurance. Industry groups welcomed the principles-based approach to reserve management and the exclusion of stablecoin interest restrictions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Fcontent%2F019d6aa3-b1f7-782f-8c17-67e9de37de72.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 00:00 UTC | #30003</small>]]></content>
+  </entry>
   <entry>
     <title>Karman Industries Raises $320 Million to Expand Data Center Cooling Technology</title>
     <link href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>FDIC Board Approves Final Rule Implementing GENIUS Act</h2>
+<a name="story-30003"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Fcontent%2F019d6aa3-b1f7-782f-8c17-67e9de37de72.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Federal Deposit Insurance Corporation Board of Directors approved a final rule implementing the GENIUS Act, establishing a regulatory framework for FDIC-supervised banks to issue payment stablecoins through subsidiaries. The rules outline application procedures, capital minimums, and strict reserve-backing standards to govern bank involvement in the digital asset sector.</p><p>Taking effect on January 18, 2027, the framework mandates 1:1 reserve backing with strict counterparty limits, details redemption requirements, and clarifies that stablecoin reserves held as bank deposits do not receive pass-through deposit insurance. Industry groups welcomed the principles-based approach to reserve management and the exclusion of stablecoin interest restrictions.</p>
+<p>Dec 11 · <a href="https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693">theblock.co</a> | <a href="https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act">fdic.gov</a></p>
+<br clear="all" />
+
 <h2>Karman Industries Raises $320 Million to Expand Data Center Cooling Technology</h2>
 <a name="story-30014"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.risingtrends.co%2Fblog-screens%2Fkarman-industries-hpu-page-1791001798329.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Karman Industries raised $320 million in a Series B funding round at a $1.6 billion valuation, led by Interlagos and Riot Ventures. The company shifted its focus from industrial heat pumps to data center cooling, developing a high-powered thermal system called a heat processing unit (HPU).</p><p>Utilizing carbon dioxide as a working fluid and rocket-inspired turbomachinery, Karman's HPU moves 10 megawatts of heat while taking up significantly less space than conventional chillers. The capital will fund a new factory near Los Angeles to meet over 3 gigawatts of reported customer demand by summer 2027.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Nextdc Open to Takeover Talks as Goodman and Digital Realty Raise Stake</h2>
 <p>Australian data center operator Nextdc said it is open to a takeover and engaging with potential bidders after Goodman Group and Digital Realty Trust increased their combined stake to 19.9%. The board indicated that any formal acquisition offer must exceed the A$12.25 per share paid during the recent share raid.</p><p>The development pushed Nextdc shares up by as much as 19% in early Sydney trading, valuing the company at approximately A$9.3 billion. The strategic maneuvering follows earlier opportunistic stake-building by the firms, prompting the data center operator to challenge investors to present a formal control bid.</p>
 <p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Xage Security Raises $65 Million in Series C Funding Led by GI Partners</h2>
-<p>Xage Security has secured $65 million in a Series C funding round led by GI Partners, with participation from Piva Capital, SAIC, Aramco Ventures, and Academy Securities. The critical infrastructure identity security provider announced that the capital will support its ongoing growth and market expansion.</p><p>The new financing arrives as organizations increasingly deploy autonomous AI agents and machine-to-machine systems, heightening the demand for robust access controls. Xage reported that its annual recurring revenue more than quadrupled leading up to the investment, reflecting strong enterprise adoption of its decentralized identity and access management platform.</p>
-<p>Dec 10 · <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/09/xage-security-identity-funding">axios.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/09/3418245/0/en/xage-security-receives-significant-growth-investment-from-gi-partners-to-lead-identity-security-in-the-ai-era.html">globenewswire.com</a></p>
 <br clear="all" />
 
 ---
