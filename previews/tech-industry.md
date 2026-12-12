@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic Co-Founder Jared Kaplan Discusses AI&#x27;s Future in Science</h2>
+<a name="story-30079"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2F54570800231_8b80a7a0e3_o.jpg%3Fresize%3D1200%2C800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nature spoke with Anthropic co-founder and chief science officer Jared Kaplan about the company's focus on biology and biomedical research. Kaplan highlighted that integrating artificial intelligence into scientific workflows is a top priority, noting that thousands of researchers are already utilizing discounted access programmes to apply Claude to their work.</p><p>Looking ahead, Kaplan predicted that by 2027 nearly all major scientific discoveries will involve artificial intelligence in some capacity, fundamentally transforming research. He also addressed data privacy concerns, emphasizing that Anthropic does not train its models on user data or confidential health records without explicit permission.</p>
+<p>Dec 12 · <a href="https://www.nature.com/articles/d41586-026-04061-4">nature.com</a></p>
+<br clear="all" />
+
 <h2>ERCOT Report Shows Two-Thirds of Planned Texas Data Centers Lack Customers</h2>
 <p>Two-thirds of the data center projects seeking connections to the Texas power grid do not yet have customers lined up, according to a report from the Electric Reliability Council of Texas. Out of 429 facilities applying for grid access, 286 lack confirmed clients.</p><p>This lack of committed customers highlights potential speculation or uncertainty surrounding the rapid expansion of artificial intelligence infrastructure in the state. Grid operators face growing pressure to manage massive power demand requests while ensuring that proposed projects are commercially viable and capable of moving forward.</p>
 <p>Dec 12 · <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">bloomberg.com</a> | <a href="https://interchange.puc.texas.gov/search/filings/?ControlNumber=59142">interchange.puc.texas.gov</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29984"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA29XADu.img%3Fw%3D768%26h%3D576%26m%3D6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>India is facing mounting local opposition against massive artificial intelligence data center projects led by global tech giants and domestic conglomerates like Reliance Industries and the Adani Group. Residents and farmers near cities like Mumbai and Visakhapatnam are pushing back against multi-billion-dollar investments due to severe concerns over straining local water supplies, electricity grids, and surrounding environments.</p><p>Prime Minister Narendra Modi's government has positioned India as a burgeoning global hub for digital infrastructure, attracting over $200 billion in planned commitments from companies including Amazon, Google, and Microsoft. However, grassroots pushback threatens to derail these ambitious expansion timelines and complicate the nation's strategy to capture a dominant share of the global artificial intelligence market.</p>
 <p>Dec 11 · <a href="https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Hires Former Uber Executive Georgie Jeffreys as Chief Marketing Officer</h2>
-<a name="story-29970"><img src="https://wsrv.nl/?url=https%3A%2F%2Falchetron.com%2Fcdn%2Fjill-hazelbaker-41c07e8e-e511-4bcf-8162-75fca8c1ca6-resize-750.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has appointed former Uber marketing executive Georgie Jeffreys as its chief marketing officer. In her new role, Jeffreys will report directly to chief corporate affairs officer Jill Hazelbaker, marking another significant leadership addition from the ride-hailing company as the artificial intelligence firm expands its executive ranks.</p><p>President Greg Brockman confirmed the appointment in a staff note, emphasizing the ongoing challenge of bridging the gap between advanced artificial intelligence capabilities and actual public adoption. Jeffreys brings extensive international marketing experience from her decade-long tenure at Uber, where she recently served in regional leadership positions.</p>
-<p>Dec 11 · <a href="https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/">adweek.com</a></p>
 <br clear="all" />
 
 ---
