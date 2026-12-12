@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Legislative Branch Spending Bill Proposes Presidential Appointment of Copyright Office Director</h2>
+<a name="story-30040"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21LuHh%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7c3b258-9133-43e1-b956-2382a6647df1_1220x1972.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A stopgap funding bill advancing in the U.S. Congress includes a provision to shift control of the U.S. Copyright Office. The measure would grant the president the authority to appoint and remove the register of copyrights, altering the agency's traditional independence from the executive branch.</p><p>The proposed change has drawn significant attention from intellectual property lawyers, the music industry, and technology firms. Critics and lawmakers have raised concerns about executive overreach and potential impacts on copyright enforcement, particularly regarding artificial intelligence training data and future digital policy decisions.</p>
+<p>Dec 12 · <a href="https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>US Commerce Department Imposes Export Controls on Quantum Computing Technology</h2>
 <a name="story-30041"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2024%2F09%2F08%2Fus-new-quantum-computing-implements%2FP5507_m.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The United States administration is introducing strict export controls on software and equipment essential for quantum computing, citing national security risks associated with the emerging technology. The Commerce Department's Bureau of Industry and Security issued an interim final rule requiring government licenses for certain overseas shipments.</p><p>The new regulations specifically target large-scale helium refrigeration systems, ultra-stable resonator cavities, specialized cryogenic chip-design software, and advanced backside power delivery technology. These components are essential for manufacturing powerful quantum-capable microchips amidst escalating global technological competition and security concerns.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>US Air Force Restricts Platform One Access Following Discovery of Chinese-Made Code</h2>
 <p>The US Air Force has restricted access to its flagship software delivery platform, Platform One, following disclosures from AI startup American Intelligence. The firm reported that components within the Iron Bank container images rely on code originating from Chinese companies including Alibaba, Tencent, Huawei, and Baidu.</p><p>The security lockdown follows heightened scrutiny over military software infrastructure and supply chain vulnerabilities. American Intelligence stated it privately disclosed the findings to the Air Force weeks prior before publishing its detailed supply chain assessment.</p>
 <p>Dec 10 · <a href="https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/">reuters.com</a> | <a href="https://www.americanintelligence.com/news/iron-bank-supply-chain-findings">americanintelligence.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Adopts End-to-End Compliance Model to Curb Chip Diversion</h2>
-<a name="story-29961"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.financemagnates.com%2Fimages%2FNvidia%2BVoyager%2C%2BSanta%2BClara_id_d5ca911e-de3c-4533-8912-9d6c25a14941_size900.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>During a closed-door briefing with the House Intelligence Committee, Nvidia CEO Jensen Huang announced that the company will shift to an end-to-end compliance business model. Under this approach, Nvidia will supply complete computer systems rather than individual parts to cloud providers, retaining ownership and requiring end-user disclosures and Department of Commerce licensing.</p><p>Huang stated these measures would have prevented the chip diversion involving Singapore-based neocloud Megaspeed, which is linked to his former affair partner and alleged Chinese spy Alice Huang. Lawmakers remain skeptical about his handling of the situation and device security, with further congressional hearings scheduled for January.</p>
-<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
