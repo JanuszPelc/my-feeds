@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-12T12:10:00+00:00</updated>
+  <updated>2026-12-12T12:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Portable Markdown Format Introduces Fixed Page Layouts for Documents</title>
+    <link href="https://portablemarkdown.com" rel="alternate" />
+    <id>https://portablemarkdown.com::v242</id>
+    <published>2026-12-12T12:14:00+00:00</published>
+    <updated>2026-12-12T12:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F1908863%2F28227953-eb6eefa4-68a1-11e7-8769-96ea83facf3b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://portablemarkdown.com">portablemarkdown.com</a> | <a href="https://news.ycombinator.com/item?id=50859578">hacker news</a></small></p><hr/><p>Portable Markdown is a document format combining standard Markdown syntax with fixed page layouts, embedded fonts, and precise styling rules. It uses UTF-8 text files ending with dedicated metadata, body, layout, and form sections to ensure consistent rendering across different devices without requiring pre-installed system typefaces.</p><p>The project provides a Rust reference implementation and an interactive web viewer for compiling, checking, and exporting documents to tagged PDF, SVG, or JSON. By recording precise word positions, the format enables software to preserve reading order, verify structural integrity, and maintain exact pagination for professional printing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F1908863%2F28227953-eb6eefa4-68a1-11e7-8769-96ea83facf3b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 21:04 UTC | #30094</small>]]></content>
+  </entry>
   <entry>
     <title>Ruby Central and André Arko Reach Agreement to End Dispute</title>
     <link href="https://rubycentral.org/news/an-agreement-and-whats-next/" rel="alternate" />

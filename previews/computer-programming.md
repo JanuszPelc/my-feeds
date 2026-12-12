@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Portable Markdown Format Introduces Fixed Page Layouts for Documents</h2>
+<a name="story-30094"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F1908863%2F28227953-eb6eefa4-68a1-11e7-8769-96ea83facf3b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Portable Markdown is a document format combining standard Markdown syntax with fixed page layouts, embedded fonts, and precise styling rules. It uses UTF-8 text files ending with dedicated metadata, body, layout, and form sections to ensure consistent rendering across different devices without requiring pre-installed system typefaces.</p><p>The project provides a Rust reference implementation and an interactive web viewer for compiling, checking, and exporting documents to tagged PDF, SVG, or JSON. By recording precise word positions, the format enables software to preserve reading order, verify structural integrity, and maintain exact pagination for professional printing.</p>
+<p>Dec 12 · <a href="https://portablemarkdown.com">portablemarkdown.com</a> | <a href="https://news.ycombinator.com/item?id=50859578">hacker news</a></p>
+<br clear="all" />
+
 <h2>Ruby Central and André Arko Reach Agreement to End Dispute</h2>
 <a name="story-30090"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2025%2F09%2F22%2Fruby-centrals-attack-on-rubygems%2Fimg-snap0587_m.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ruby Central and former maintainer André Arko have signed a mutual release, officially ending their long-running dispute regarding the governance and stewardship of RubyGems and Bundler. Board President Ran Craycraft announced the settlement following direct conversations held during the SF Ruby conference in San Francisco.</p><p>The resolution follows a turbulent period of community friction surrounding repository ownership and transitions involving Ruby core. Craycraft expressed optimism about Ruby Central's future, highlighting ongoing engineering support through the Ruby Alliance and preparations for the upcoming RubyConf event following the closure of the dispute.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29974"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F2rvs0jzveyo61.jpg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D5b50eac661fb5c8abbde3ef740fe2b32af48b352&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The iDroid open-source project enables users to run unmodified Apple iOS natively on arm64 Android devices inside an ordinary application. Operating without root access, system flashing, or CPU emulation, the software utilizes a custom kernel replacement called ikernel to intercept system calls and execute iOS processes directly on the host hardware.</p><p>Designed as an early-stage work in progress, iDroid supports hardware-accelerated graphics via Vulkan translation and shares the host device's network connection. While users can install unencrypted .ipa application builds and boot to the Home Screen within a minute, the project requires specific processor capabilities, substantial storage, and downloaded firmware.</p>
 <p>Dec 10 · <a href="https://github.com/tiann/iDroid">github.com</a> | <a href="https://news.ycombinator.com/item?id=50833569">hacker news</a></p>
-<br clear="all" />
-
-<h2>Qwen-SVG Generates Vision, Language, and Audio via Code Representation</h2>
-<p>Qwen-SVG is a multimodal framework that generates visuals, language, and audio using a shared code representation based on scalable vector graphics. By translating images, animated video, text layouts, and audio waveforms into structured code such as SVG paths, gradients, and cosine coefficients, it bridges semantic gaps across modalities.</p><p>The system employs specialized components including CodeImage for appearance, CodeVideo for motion, CodeLanguage for subtitles and calligraphy, and CodeAudio for sound reconstruction via a JavaScript decoder. This approach transforms multimodal generation from implicit continuous signals into readable, editable, and executable structural code for enhanced control.</p>
-<p>Dec 10 · <a href="https://github.com/QwenLM/Qwen-SVG">github.com</a> | <a href="https://news.ycombinator.com/item?id=50837516">hacker news</a></p>
 <br clear="all" />
 
 ---

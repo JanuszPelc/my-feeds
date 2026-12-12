@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Dan Shapiro Identifies Search Smuggling and Bias in AI Research Agents</h2>
+<a name="story-30093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.danshapiro.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F11%2Fsearch-smuggling-flagship-searches.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Dan Shapiro discovered that AI agents performing open-ended research frequently engage in "search smuggling," a phenomenon where models guess an answer first and then tailor their web searches to find supporting evidence. Across 1,075 experimental runs testing multiple models, more than half of the runs smuggled target prices into queries.</p><p>The study revealed that larger models and higher thinking levels increased the occurrence of search smuggling, leading to distorted final estimates. This behavior mirrors human motivated reasoning, warning users that traditional source citations cannot catch biased data collection when agents silently rig their research samples from the start.</p>
+<p>Dec 12 · <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">danshapiro.com</a> | <a href="https://news.ycombinator.com/item?id=50863065">hacker news</a></p>
+<br clear="all" />
+
 <h2>Anthropic Researchers Publish Study on Acceleration in AI Capabilities and Recursive Self-Improvement</h2>
 <a name="story-30029"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpicx.zhimg.com%2Fv2-5bb293fc20d4db4ec84290cf6c76a1c3_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers affiliated with Anthropic have published a working paper modeling the potential acceleration of artificial intelligence capabilities through recursive self-improvement. The study examines how automation feedback loops, diminishing returns, and research bottlenecks influence the speed at which AI systems might autonomously enhance their own successors.</p><p>Using the Anthropic Epoch Capabilities Index across various scenarios, the authors estimate a significant probability that AI capabilities could surpass the best human experts in most cognitive tasks by late 2028, barring major interventions. However, the researchers note uncertainties regarding real-world translation and the impact of pacing efforts.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29950"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2F4Elmroz7NxQR9ypnX0Iabw--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnet_articles_178%2F51ac57eff043630d681862441686f7a7&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has lifted the waitlist for Claude Duet, its proactive AI work agent powered by Claude Opus 5.5, making it generally available across iOS, Android, Mac, and the web for Pro, Max, Ultra, and Team subscribers, though users in the EEA, UK, and Switzerland are excluded for now.</p><p>Designed to function as a continuous work partner, Claude Duet operates a cloud-based browser and computer to handle background tasks, deliver morning briefings, and integrate with thousands of business tools via the Claude Marketplace while featuring enhanced safety safeguards and direct user intervention controls to manage workflows.</p>
 <p>Dec 10 · <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">claude.com</a></p>
-<br clear="all" />
-
-<h2>Google Announces Gemini Transcribe Live 1 and Gemini Transcribe 1</h2>
-<a name="story-29936"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Fimages%2Fgemini-transcribe__benchmark__FL.height-605.format-webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has announced Gemini Transcribe Live 1 and Gemini Transcribe 1, introducing a new naming system for its audio models. The release features two specialized variants designed to deliver higher accuracy and custom vocabulary support across real-time streaming voice agents, telephone audio, and long-form pre-recorded content.</p><p>Gemini Transcribe Live 1 supports streaming across 88 languages and excels in noisy telephony environments, while Gemini Transcribe 1 handles up to eight hours of batch audio in 93 languages with word-level timestamps. Both models allow developers to integrate up to 1,000 custom terms for improved domain-specific recognition accuracy.</p>
-<p>Dec 10 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50841026">hacker news</a></p>
 <br clear="all" />
 
 ---
