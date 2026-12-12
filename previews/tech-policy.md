@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>White House Weighs Hoover Institution Proposal for Industry-Backed AI Safety Institute</h2>
+<a name="story-30047"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com%2Fmedia%2F2023%2F11%2FgfHqDfRW_image.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The White House is reviewing a proposal for technology companies to fund an independent institute that would establish safety standards for artificial intelligence and evaluate corporate practices. The initiative would set security baselines and employ engineers to confidentially assess the development and testing of advanced AI models.</p><p>Developed by researchers at Stanford University’s Hoover Institution, the recommendations are currently being evaluated by a presidential task force. This deliberation follows a Government Accountability Office report warning that artificial intelligence capabilities can accelerate and heighten the precision of complex cyberattacks, including autonomous agent operations.</p>
+<p>Dec 12 · <a href="https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240">politico.com</a> | <a href="https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/research/docs/Charting%20a%20Course%20through%20the%20Storm_Hoover.pdf">hoover-s3-website.s3.us-west-2.amazonaws.com</a></p>
+<br clear="all" />
+
 <h2>Howard Lutnick Blames Scott Bessent for Nvidia Chip Export Oversight Lapses Ahead of Senate Hearing</h2>
 <a name="story-30044"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image_scmp_generic%2Fpublic%2Fd8%2Fimages%2Fcanvas%2F2024%2F12%2F09%2F2bb6aef9-794b-4fb3-9b81-fc52e3179dda_d68c93b4.jpg%3Fitok%3DSgLBBdtl%26v%3D1733745821&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Commerce Secretary Howard Lutnick has privately urged U.S. senators to shift blame to Treasury Secretary Scott Bessent regarding oversight lapses that allowed Nvidia artificial intelligence chips to reach China. Ahead of a high-stakes congressional hearing, Lutnick reportedly hired outside advisers to prepare for intense questioning regarding export controls.</p><p>The conflict highlights escalating tensions within the administration over technology export enforcement and semiconductor restrictions targeting Beijing. Both officials face mounting pressure from lawmakers demanding accountability for regulatory enforcement gaps that allegedly enabled unauthorized semiconductor shipments into restricted foreign markets.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Private Equity Acquisition of Veterinary Clinics Raises Concerns in Berkeley</h2>
 <p>After his dog died at a corporate-owned Berkeley veterinary hospital, a local pet owner founded a tracking website to expose private equity's growing control over animal care. Vets and pet owners report rising costs, reduced staff, and declining service quality as corporations acquire long-standing independent clinics.</p><p>Corporate consolidators and private equity firms now own a quarter of general veterinary practices and over seventy-five percent of specialty emergency centers nationwide. In response to soaring prices and corporate management practices, some local veterinarians are launching independent clinics to restore a personalized, family-oriented approach to animal care.</p>
 <p>Dec 11 · <a href="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care">berkeleyside.org</a> | <a href="https://news.ycombinator.com/item?id=50842022">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ron Garret Recounts Avis Rental Dispute Over False Vehicle Damage Claim</h2>
-<a name="story-29979"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.icarhireinsurance.com%2Fimages%2Fjch-optimize%2Fng%2Fimages_blog_avis-rental-car-document-collision-damage-waiver-loss-damage-waiver.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ron Garret rented a Dodge Hornet from Avis in Seattle, which overheated and was towed in Oregon. Months later, Avis and a collection firm billed him nearly $18,000 for a total loss due to alleged hail damage, despite photographic evidence and auction records showing no such damage.</p><p>The author successfully disputed the initial rental charges through his bank, triggering a cascade of automated collection letters and rental blacklisting. He argues that broken corporate customer service systems and automated processes threaten consumers' ability to challenge erroneous corporate claims safely.</p>
-<p>Dec 10 · <a href="https://blog.rongarret.info/2026/12/worst-car-rental-ever.html">blog.rongarret.info</a> | <a href="https://news.ycombinator.com/item?id=50843242">hacker news</a></p>
 <br clear="all" />
 
 ---
