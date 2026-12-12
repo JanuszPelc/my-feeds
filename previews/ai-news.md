@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Restricts TensorFlow Development to Bug Fixes and Dependency Updates in Version 2.22</h2>
+<a name="story-30013"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscottmax.com%2Fwp-content%2Fuploads%2F2023%2F08%2Fimage-36.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google has released TensorFlow 2.22 with the announcement that future development will focus exclusively on critical bug fixes and dependency updates rather than new features. The update introduces support for Python 3.14 and updated CUDA toolkits, signaling a shift in the long-standing machine learning library's lifecycle.</p><p>The decision marks a major milestone in the decade-long competition between machine learning frameworks, with PyTorch largely capturing the preference of AI researchers and developers. Google recommends transitioning generative AI workloads to alternatives like Keras, JAX, or PyTorch on its Tensor Processing Units.</p>
+<p>Dec 11 · <a href="https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937">theregister.com</a> | <a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/">developers.googleblog.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yhxysn/pour_one_out_for_tensorflow_as_google_stops/">r/technology</a></p>
+<br clear="all" />
+
 <h2>OpenFace Launches Decentralized Archive for Open-Source AI Models</h2>
 <p>OpenFace is a decentralized, MIT-licensed platform designed to permanently preserve open-source AI models and datasets without central storage. It distributes verified archives using BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors to maintain reliable long-term access for the artificial intelligence community.</p><p>The system offers command-line tools that allow users to pull verified model weights, seed their Hugging Face cache, or operate independent mirrors on virtual private servers. It also incorporates automated stream-hashing to process public repositories and prioritize endangered archives based on active network copies.</p>
 <p>Dec 11 · <a href="https://openface.co/">openface.co</a> | <a href="https://news.ycombinator.com/item?id=50850418">hacker news</a></p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamhenri.gold%2F.netlify%2Fimages%3Furl%3D_astro%252Fiphone-runs-os-x.CWMR6wUd.jpg%26w%3D800%26h%3D533%26dpl%3D6b19f24957125fcd048b36c5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sam Henri Gold analyzes recent public calls, specifically from Mark Gurman, to fundamentally rearchitect iOS for the AI era, questioning what such a software rewrite actually entails at the architectural level rather than merely altering the home screen app grid or user interface conventions and operating system infrastructure.</p><p>The essay argues that discussions around agentic computing often misunderstand applications as mere graphical rectangles rather than distribution units with specific entitlements and execution rules. Apple already possesses the necessary underlying platform infrastructure to introduce advanced background capabilities and system daemons without discarding core operating system foundations.</p>
 <p>Dec 10 · <a href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/">samhenri.gold</a> | <a href="https://lobste.rs/s/d11dew/rebuild_what_exactly">lobsters</a></p>
-<br clear="all" />
-
-<h2>AI Security Institute Publishes First Technical Best Practices for Frontier AI Development</h2>
-<p>The UK AI Security Institute has published draft technical best practices for frontier AI development. The guidelines focus on three critical areas: monitoring high-risk internal deployments, ensuring transparency regarding AI research and development automation, and enforcing rigorous risk documentation for high-stakes activities.</p><p>Released as discussion documents rather than final rules, the framework asks developers to make testable safety claims, provide verifiable evidence, and maintain government transparency. These measures aim to support existing accords and ensure humans retain control over increasingly capable artificial intelligence systems.</p>
-<p>Dec 10 · <a href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices">aisi.gov.uk</a></p>
 <br clear="all" />
 
 ---
