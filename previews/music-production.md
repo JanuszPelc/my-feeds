@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>APU Software Updates Loudness Series to v6.1.7</h2>
+<a name="story-30062"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdemo-sync-720p.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>APU Software has updated its entire Loudness Series—including Loudness Sync, Leveler, TrueGain, Contour, Spectrum Analyzer, Meter, Compressor, Dynamics Optimizer, and Limiter—to version 6.1.7. The update introduces numerous improvements, particularly focusing on ARA stability, memory usage optimization, and bug fixes across multiple Digital Audio Workstations.</p><p>Key changes involve significantly faster analysis times, per-panel sidechain configurations replacing previous companion display options, and crash fixes related to mixed sample rates and multi-channel audio in hosts like Nuendo and REAPER. Additionally, the developers have reset the trial period for all users across the entire plugin suite.</p>
+<p>Dec 12 · <a href="https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v6-1-7-70519?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70519">kvraudio.com</a> | <a href="https://apu.software/release-notes/">apu.software</a></p>
+<br clear="all" />
+
 <h2>Kazrog Releases KComp British VCA Bus Compressor Plugin</h2>
 <a name="story-30063"><img src="https://wsrv.nl/?url=https%3A%2F%2Frvb-img.reverb.com%2Fi%2Fs--jweOrfMv--%2Fquality%3Dmedium-low%2Cheight%3D800%2Cwidth%3D800%2Cfit%3Dcontain%2Fsswewflsnc7qibhn8nkh.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio software developer Kazrog has released KComp, a stereo bus compressor plugin modeled after classic British VCA hardware. Designed for professional mixing and mastering applications, the processor aims to combine traditional analog characteristics with modern digital workflows while providing granular control over compression behavior.</p><p>The plugin features variable attack and release times, program-dependent auto-release, sidechain filtering, mid/side processing, and a CRUSH mode that adds a FET gain stage boost. It also includes parallel compression controls, component tolerance modeling, and oversampling up to 256x offline across multiple plugin formats.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29898"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTnhZNNL8Ui4%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Kohina Audio has released Keyspike, a free multiband envelope shaper and gate plugin designed for Windows and macOS. The software allows producers to split audio signals into up to six bands and draw custom envelopes to independently shape transient attacks, sustain, and decay for drum tracks.</p><p>Developed by Joel Lindfors, the plugin features audio-based trigger detection for drums, a file analysis mode, tempo-synced envelopes, and MIDI triggering options. Available under a name-your-price model starting at zero euros, the VST3, AU, and AAX compatible tool includes offline license activation covering up to three user computers.</p>
 <p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/">bedroomproducersblog.com</a> | <a href="https://kohina.audio/keyspike/">kohina.audio</a></p>
-<br clear="all" />
-
-<h2>Inphonik Releases REP2000 Vintage Digital Reverb</h2>
-<a name="story-29889"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmesonline.ca%2Fimages%2Fworking_images%2Froland_srv2000_online%2Fsrv2000_frnt_lft-746.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Inphonik has released the REP2000 Vintage Digital Reverb, a bit-accurate audio effect plug-in modeled after the classic 1985 Roland SRV-2000 hardware unit. Developed through two years of silicon reverse engineering, the software accurately reproduces the original circuit's DSP algorithms and behavior without utilizing impulse responses.</p><p>The plug-in features 15 reverb algorithms, a 3-band semi-parametric EQ, and a redesigned front panel that exposes parameters previously hidden behind menus on the hardware. Available for desktop platforms and iOS, it delivers low CPU usage alongside the original unit's factory preset collection.</p>
-<p>Dec 10 · <a href="https://www.kvraudio.com/news/inphonik-releases-rep2000-vintage-digital-reverb---bit-accurate-recreation-of-a-1985-digital-reverb-70478?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70478">kvraudio.com</a> | <a href="https://www.inphonik.com/products/rep2000-vintage-digital-reverb/">inphonik.com</a></p>
 <br clear="all" />
 
 ---
