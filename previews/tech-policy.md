@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>STOP CSAM Act Included in FY2027 NDAA Bill</h2>
 <a name="story-29982"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffacia.ai%2Fwp-content%2Fuploads%2F2025%2F03%2Fimage1-3-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cryptographer Matthew Green reported that the STOP CSAM Act was incorporated into the text of the Fiscal Year 2027 National Defense Authorization Act. The legislation establishes a legal liability framework that privacy advocates warn will effectively compel technology companies to scan encrypted user communications.</p><p>Critics argue the measure endangers robust encryption standards by holding service providers legally responsible for illicit content despite their inability to access end-to-end encrypted messages. The inclusion in the defense bill bypasses traditional legislative scrutiny, sparking sharp pushback from digital rights organizations.</p>
-<p>Dec 11 · <a href="https://x.com/matthew_d_green/status/2131211650216636517">x.com</a></p>
+<p>Dec 11 · <a href="https://x.com/matthew_d_green/status/2131211650216636517">x.com</a> | <a href="https://news.ycombinator.com/item?id=50854703">hacker news</a></p>
 <br clear="all" />
 
 <h2>India Drops Proposed SIM-Binding Mandate for WhatsApp and Other Messaging Apps</h2>

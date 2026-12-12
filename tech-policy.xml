@@ -3,7 +3,7 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-11T16:06:00+00:00</updated>
+  <updated>2026-12-12T00:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
@@ -38,9 +38,9 @@
     <link href="https://x.com/matthew_d_green/status/2131211650216636517" rel="alternate" />
     <id>https://x.com/matthew_d_green/status/2131211650216636517::v242</id>
     <published>2026-12-11T09:27:00+00:00</published>
-    <updated>2026-12-11T09:27:00+00:00</updated>
+    <updated>2026-12-12T00:43:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffacia.ai%2Fwp-content%2Fuploads%2F2025%2F03%2Fimage1-3-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://x.com/matthew_d_green/status/2131211650216636517">x.com</a></small></p><hr/><p>Cryptographer Matthew Green reported that the STOP CSAM Act was incorporated into the text of the Fiscal Year 2027 National Defense Authorization Act. The legislation establishes a legal liability framework that privacy advocates warn will effectively compel technology companies to scan encrypted user communications.</p><p>Critics argue the measure endangers robust encryption standards by holding service providers legally responsible for illicit content despite their inability to access end-to-end encrypted messages. The inclusion in the defense bill bypasses traditional legislative scrutiny, sparking sharp pushback from digital rights organizations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffacia.ai%2Fwp-content%2Fuploads%2F2025%2F03%2Fimage1-3-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 15:44 UTC | #29982</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://x.com/matthew_d_green/status/2131211650216636517">x.com</a> | <a href="https://news.ycombinator.com/item?id=50854703">hacker news</a></small></p><hr/><p>Cryptographer Matthew Green reported that the STOP CSAM Act was incorporated into the text of the Fiscal Year 2027 National Defense Authorization Act. The legislation establishes a legal liability framework that privacy advocates warn will effectively compel technology companies to scan encrypted user communications.</p><p>Critics argue the measure endangers robust encryption standards by holding service providers legally responsible for illicit content despite their inability to access end-to-end encrypted messages. The inclusion in the defense bill bypasses traditional legislative scrutiny, sparking sharp pushback from digital rights organizations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffacia.ai%2Fwp-content%2Fuploads%2F2025%2F03%2Fimage1-3-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>11 Dec 2026, 15:44 UTC | #29982</small>]]></content>
   </entry>
   <entry>
     <title>India Drops Proposed SIM-Binding Mandate for WhatsApp and Other Messaging Apps</title>
