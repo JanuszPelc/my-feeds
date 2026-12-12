@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Bedroom Producers Blog Opens Voting for Best Free Plugins of 2026</h2>
+<a name="story-30031"><img src="https://wsrv.nl/?url=https%3A%2F%2Famnerhunter.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fweebb-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bedroom Producers Blog has opened its annual reader poll to determine the best free audio plugins released throughout the year. Publisher Tomislav Zlatic narrowed down an exceptionally busy year of software releases—heavily influenced by AI development—to a curated list of top fifty virtual instruments and effect plugins.</p><p>Participants can select up to ten favorite plugins across multiple categories before voting closes on January seventh. To encourage participation, IK Multimedia is sponsoring a worldwide giveaway, offering an iLoud Micro Monitor 2 system to one randomly selected voter whose winner will be announced on January eighth.</p>
+<p>Dec 11 · <a href="https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
 <h2>The Crow Hill Company Releases Bell Drifts Free Vaults Instrument</h2>
 <p>The Crow Hill Company has released Bell Drifts, a new free software addition to its ongoing Vaults series of virtual instruments. The plugin features aleatoric bell tremolandi recorded live from glockenspiels, vibraphones, and celestas, offering atmospheric and shifting mallet textures designed specifically for seasonal and cinematic music productions.</p><p>Like other releases in the collection, Bell Drifts is available as a free download for a limited introductory period before shifting into donationware. The instrument provides producers with lightweight, expressive controls designed to shape the organic movement, natural resonance, and chaotic character of the sampled bell performances.</p>
 <p>Dec 11 · <a href="https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/">bedroomproducersblog.com</a> | <a href="https://thecrowhillcompany.com/bell-drifts/">thecrowhillcompany.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29890"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsongengine_boxshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>FeelYourSound has updated SongEngine, its free MIDI generator plug-in that converts chord progressions into arpeggios, basslines and piano phrases, to version 1.10.0. The release adds chord flow optimization and pedal note detection via right-click options on the chords timeline, plus a plug-in-wide mute button.</p><p>Other additions include drag-and-drop import of MIDI chords onto the timeline, clipboard paste and file loading for chord progressions, an option to append expansion names when exporting MIDI files in bulk, and folder content info in the Chord Pad Source Selector. A linked video walkthrough demonstrates the workflow.</p>
 <p>Dec 10 · <a href="https://www.kvraudio.com/news/feelyoursound-updates-free-songengine-to-v1-10-0---adds-new-chord-optimization-features-70481?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70481">kvraudio.com</a> | <a href="https://feelyoursound.com/songengine/">feelyoursound.com</a></p>
-<br clear="all" />
-
-<h2>Fangtooth Instruments Releases D&#x27;Orchestra, a Free Sampled Crumar Performer String Machine Plugin</h2>
-<a name="story-29887"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.soundshockaudio.com%2Fproducts%2Fmonster-strings%2Fthumb.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>D'Orchestra, a free virtual instrument from Fangtooth Instruments, reproduces the sound of a vintage Crumar Performer, the late-1970s Italian analog string and brass machine. The library is sampled from the hardware and ships as a 64-bit VST3 for Windows 10+ and macOS 11+, plus Audio Units on Mac, with no Kontakt player required.</p><p>Coverage notes three channels and three round robins per key across the 49-key instrument's range, aiming at the warm, slightly unstable string-pad character associated with 1970s string machines — the same instrument Duran Duran's Nick Rhodes favored. Free downloads of this kind typically carry an activation/registration step on the developer's site.</p>
-<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/">bedroomproducersblog.com</a> | <a href="https://www.fangtoothinstruments.com/dorchestra">fangtoothinstruments.com</a></p>
 <br clear="all" />
 
 ---
