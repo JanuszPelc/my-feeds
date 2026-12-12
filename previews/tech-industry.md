@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Huawei Reports Ascend AI Chip Shipments Exceeded 1 Million in 2026</h2>
+<a name="story-30066"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftelecomlead.com%2Fwp-content%2Fuploads%2F2025%2F09%2FEric-Xu-Huaweis-Rotating-Chairman.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Huawei Technologies Co. announced that shipments of its Ascend artificial intelligence computing products surpassed one million units in 2026, significantly exceeding initial corporate expectations. Rotating Chairman Eric Xu revealed this production milestone during a keynote speech delivered at the company's annual global core supplier conference.</p><p>Xu projected that Ascend sales will increase tenfold over the next five years amid strong domestic demand. He emphasized that supply shortages will continue to constrain operational growth, urging partner suppliers to scale up production capacity and accelerate the development of reliable domestic component alternatives.</p>
+<p>Dec 12 · <a href="https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Delays Unveiling of Jony Ive-Designed Hardware Device to 2027</h2>
 <a name="story-30054"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gadgets360cdn.com%2Flarge%2Fai_device_openai_jony_ive_ben_geskin_x_1747973368775.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has delayed the planned 2026 public unveiling of its highly anticipated consumer hardware device to 2027. During a recent press call, CEO Sam Altman confirmed the schedule shift and urged reporters to avoid publishing potential leaks about the screenless AI companion device being developed alongside former Apple designer Jony Ive.</p><p>The hardware effort has faced complications, including manufacturing friction tied to an ongoing trade secrets lawsuit with Apple. Meanwhile, competitors like Meta have already entered the AI hardware market. OpenAI intends to integrate the device with its Dots agentic assistant, targeting consumer and enterprise revenue streams ahead of an expected initial public offering.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29907"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.net%2Feng%2Fwp-content%2Fmezha-og-r205%2Fkd_image_generate%2Feng%2F3767542-850657f07840.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>German artificial intelligence company Black Forest Labs has acquired Swiss robotics firm Mimic Robotics in a reported nine-figure transaction. The newly formed Black Forest Labs Robotics division will integrate advanced AI models into robotic arms designed to execute complex factory automation and manufacturing tasks.</p><p>The strategic purchase aims to merge visual AI systems with real-world robot learning to help Western manufacturers reduce reliance on Chinese production. Although physical AI presents significant technical challenges and adoption may proceed slowly, proponents argue that automated robotics can effectively offset labor cost discrepancies.</p>
 <p>Dec 10 · <a href="https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/">wired.com</a> | <a href="https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics">bfl.ai</a></p>
-<br clear="all" />
-
-<h2>OpenAI and Anthropic Commit $200 Million to San Francisco Housing Fund</h2>
-<a name="story-29901"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.funcheap.com%2Fwp-content%2Fuploads%2F2025%2F11%2FEventbrite-Banner-Graphics-.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI and Anthropic have each committed $100 million to anchor the new $240 million San Francisco Housing Catalyst Fund. The initiative seeks to jumpstart stalled residential construction projects across the city, addressing severe housing shortages and soaring rents driven by the rapid growth of the local technology sector.</p><p>The fund aims to unlock thousands of new homes over the next few years by providing flexible capital to developers facing financing hurdles. While the major tech investment is welcomed by city leaders, it also responds to mounting local criticism regarding the tech industry's impact on housing affordability.</p>
-<p>Dec 10 · <a href="https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?st=NMUzQF&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.sfhaf.org/openai-anthropic-join-forces-to-jumpstart-housing-construction-and-make-san-francisco-more-affordable-for-families/">sfhaf.org</a></p>
 <br clear="all" />
 
 ---
