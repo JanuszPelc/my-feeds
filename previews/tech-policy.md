@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Commerce Department Imposes Export Controls on Quantum Computing Technology</h2>
+<a name="story-30041"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2024%2F09%2F08%2Fus-new-quantum-computing-implements%2FP5507_m.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The United States administration is introducing strict export controls on software and equipment essential for quantum computing, citing national security risks associated with the emerging technology. The Commerce Department's Bureau of Industry and Security issued an interim final rule requiring government licenses for certain overseas shipments.</p><p>The new regulations specifically target large-scale helium refrigeration systems, ultra-stable resonator cavities, specialized cryogenic chip-design software, and advanced backside power delivery technology. These components are essential for manufacturing powerful quantum-capable microchips amidst escalating global technological competition and security concerns.</p>
+<p>Dec 12 · <a href="https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing">bloomberg.com</a> | <a href="https://public-inspection.federalregister.gov/2026-25447.pdf?utm_campaign=pi+subscription+mailing+list&utm_medium=email&utm_source=federalregister.gov">public-inspection.federalregister.gov</a></p>
+<br clear="all" />
+
 <h2>Congress Pursues Billions in NSA Funding Following AI Encryption Threat Briefings</h2>
 <a name="story-30034"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankvise.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fnsa-suite-b-encryption-guide-1374x2048.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Lawmakers pushed to add two billion dollars in funding for the National Security Administration following classified briefings detailing how artificial intelligence could compromise existing encryption standards. The proposed funding is intended to help the agency rapidly transition to more secure cryptographic architectures.</p><p>A stopgap funding bill passed by the House includes a two billion dollar allowance designated for cybersecurity and artificial intelligence within the Department of Defense. The measure currently awaits approval in the Senate as lawmakers negotiate a larger package encompassing multiple national security and fiscal priorities.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29961"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.financemagnates.com%2Fimages%2FNvidia%2BVoyager%2C%2BSanta%2BClara_id_d5ca911e-de3c-4533-8912-9d6c25a14941_size900.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>During a closed-door briefing with the House Intelligence Committee, Nvidia CEO Jensen Huang announced that the company will shift to an end-to-end compliance business model. Under this approach, Nvidia will supply complete computer systems rather than individual parts to cloud providers, retaining ownership and requiring end-user disclosures and Department of Commerce licensing.</p><p>Huang stated these measures would have prevented the chip diversion involving Singapore-based neocloud Megaspeed, which is linked to his former affair partner and alleged Chinese spy Alice Huang. Lawmakers remain skeptical about his handling of the situation and device security, with further congressional hearings scheduled for January.</p>
 <p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>European Lawmakers Reach Agreement on Digital Euro Legislation</h2>
-<p>European Union governments and lawmakers have reached a key political agreement on a common position for the digital euro project. This breakthrough clears the path for the final legislative framework required to advance the digital currency initiative across the eurozone member states.</p><p>Proponents view the digital euro as a crucial milestone for bolstering the region’s monetary sovereignty and adapting its financial system to the digital age. Negotiators finalized the terms following extensive discussions, establishing the necessary conditions for the currency's eventual rollout.</p>
-<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro">bloomberg.com</a> | <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/">consilium.europa.eu</a></p>
 <br clear="all" />
 
 ---
