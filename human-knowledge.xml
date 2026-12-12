@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-11T13:18:00+00:00</updated>
+  <updated>2026-12-12T00:30:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Blacklight Reports Hundreds of Published Papers Present Randomly Generated Numbers as Data</title>
+    <link href="https://blacklight.science/posts/papers-report-rng-data" rel="alternate" />
+    <id>https://blacklight.science/posts/papers-report-rng-data::v242</id>
+    <published>2026-12-12T00:30:00+00:00</published>
+    <updated>2026-12-12T00:30:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fpseudo-131027090818-phpapp02%2F75%2FPseudo-Random-Number-Generators-A-New-Approach-1-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blacklight.science/posts/papers-report-rng-data">blacklight.science</a> | <a href="https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50846518">hacker news</a></small></p><hr/><p>Blacklight scanned the source data of over one million scientific papers and identified 500 published studies where numbers presented as measured data match the outputs of common random number generators run with specific seeds. The affected papers lack statements indicating the data was simulated and feature no retractions or editorial notices.</p><p>The organization estimates that more than one percent of empirical papers may contain similar issues, with the proportion doubling over the past year. While some instances may involve unreplaced placeholders or omitted simulation descriptions, the findings suggest that the conclusions of these studies require careful re-examination.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fpseudo-131027090818-phpapp02%2F75%2FPseudo-Random-Number-Generators-A-New-Approach-1-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 08:39 UTC | #30075</small>]]></content>
+  </entry>
   <entry>
     <title>Gabrielle Principe: Why Holiday Memories Keep Changing and How Misremembering Bonds Families</title>
     <link href="https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119" rel="alternate" />

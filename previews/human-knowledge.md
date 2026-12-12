@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Blacklight Reports Hundreds of Published Papers Present Randomly Generated Numbers as Data</h2>
+<a name="story-30075"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fpseudo-131027090818-phpapp02%2F75%2FPseudo-Random-Number-Generators-A-New-Approach-1-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Blacklight scanned the source data of over one million scientific papers and identified 500 published studies where numbers presented as measured data match the outputs of common random number generators run with specific seeds. The affected papers lack statements indicating the data was simulated and feature no retractions or editorial notices.</p><p>The organization estimates that more than one percent of empirical papers may contain similar issues, with the proportion doubling over the past year. While some instances may involve unreplaced placeholders or omitted simulation descriptions, the findings suggest that the conclusions of these studies require careful re-examination.</p>
+<p>Dec 12 · <a href="https://blacklight.science/posts/papers-report-rng-data">blacklight.science</a> | <a href="https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50846518">hacker news</a></p>
+<br clear="all" />
+
 <h2>Gabrielle Principe: Why Holiday Memories Keep Changing and How Misremembering Bonds Families</h2>
 <a name="story-30001"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbaremarriage.com%2Fwp-content%2Fuploads%2F2023%2F11%2F10-Christmas-Memories-with-Extended-Family-480x720.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Human memory does not record events like a camera, but reconstructs them anew during each recall. Psychologist Gabrielle Principe explains that telling stories, verbal overshadowing, and social interactions constantly reshape how people remember past holidays and shared family experiences.</p><p>While these shape-shifting memories can distort facts or create false source memories, they serve a vital purpose by bonding groups together and reducing psychological pain. Rather than striving for rigid factual accuracy, shared reminiscence helps families build a collective history and protect emotional well-being.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29805"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai2-s2-public.s3.amazonaws.com%2Ffigures%2F2017-08-08%2F1b6e6ea77643fbe1a66efebe979f51c2f89cc4d5%2F3-Figure2-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at the University of Ottawa analyzed a 65-year record of radiocarbon levels extracted from sugar maple leaves collected in Canada's Gatineau Park. Spanning from 1961 to 2026, the dataset tracks how atmospheric carbon-14 concentrations doubled during Cold War nuclear weapons testing before gradually declining toward baseline levels.</p><p>The study revealed that maple leaves track atmospheric radiocarbon with a two-year lag due to the plants utilizing stored carbohydrates from previous growing seasons. This long-term biological archive demonstrates that radioactive signatures from above-ground nuclear tests persisted locally until 2024, providing a reliable method for tracking historical atmospheric changes.</p>
 <p>Dec 9 · <a href="https://theconversation.com/maple-leaves-in-one-park-served-as-a-65-year-diary-of-the-worlds-radiocarbon-levels-297054">theconversation.com</a> | <a href="https://doi.org/10.1038/s41598-026-76700-9">doi.org</a></p>
-<br clear="all" />
-
-<h2>Alexandria R. Pavelich Examines How Therapy Dogs Support Mental Health and Crisis Care</h2>
-<a name="story-29806"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkffhealthnews.org%2Fwp-content%2Fuploads%2Fsites%2F8%2F2025%2F01%2FHospitalDogs_03.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Companion animals provide vital emotional support and a sense of purpose by fulfilling the fundamental human need to matter. Drawing on research in hospital emergency rooms and with military veterans, studies demonstrate that therapy and service dogs alleviate acute isolation, reduce distress, and offer unconditional presence during severe crises.</p><p>Because animals require daily care, they establish a reciprocal bond that encourages vulnerable individuals to keep going when human systems fall short. Public policy and healthcare practices should recognize pets as essential lifelines rather than disposable luxuries, ensuring that animal welfare remains protected alongside human healing.</p>
-<p>Dec 9 · <a href="https://theconversation.com/is-your-dog-your-best-friend-a-researcher-explains-why-296789">theconversation.com</a></p>
 <br clear="all" />
 
 ---
