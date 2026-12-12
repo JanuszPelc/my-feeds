@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>GitHub Confirms Customer Data Stolen in May Cyberattack</h2>
+<a name="story-30033"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F3b0688_5d11f209cf6d4050813454ff1b1a3d7b~mv2.png%2Fv1%2Ffill%2Fw_1000%2Ch_667%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2F3b0688_5d11f209cf6d4050813454ff1b1a3d7b~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>GitHub has confirmed that enterprise customer information was stolen during a cyberattack in May 2026. Following an investigation, the company reported that hackers copied approximately 4,300 private internal repositories containing limited account management records and contact information.</p><p>The breach originated from a supply chain attack involving a malicious update to an employee's developer extension. The TeamPCP hacking group claimed responsibility, attempting to sell the stolen data. GitHub has since notified affected enterprise customers, secured its systems, and tightened employee extension restrictions.</p>
+<p>Dec 12 · <a href="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/">securityweek.com</a> | <a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/">blog.github.com</a></p>
+<br clear="all" />
+
 <h2>Project Nightcrawler Announces Death of Security Researcher</h2>
 <p>The Project Nightcrawler blog has announced the death of an affiliated security researcher, warning that fabricated stories and false accusations may soon emerge. The post states that any upcoming claims are entirely untrue and intended to posthumously smear his reputation among admirers of his work.</p><p>According to the announcement, law enforcement recently raided the researcher and confiscated his equipment, phones, and passwords prior to his death. Consequently, the team urges the public to disregard any online activity originating from his accounts over the preceding twenty-four hours and avoid messaging him.</p>
 <p>Dec 11 · <a href="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/">blog.projectnightcrawler.dev</a> | <a href="https://news.ycombinator.com/item?id=50856761">hacker news</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-29893"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2023%2F10%2F23%2Fuuid-v7%2F00.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of Insecure Direct Object Reference (IDOR) argues that replacing auto-increment IDs with UUIDs in public storage like S3 only partially mitigates risk. Secret URLs still leak via browser history, logs, and accidental sharing, and rotation is difficult, so every request for sensitive data should pass an authorization check.</p><p>The post recommends proxying file access through the web app or using short-lived S3 pre-signed URLs, and cites YouTube's "unlisted" videos and AWS billing share links as case studies of URL-based access control. It also examines UUIDv7 guessability: Python 3.14's implementation uses a 42-bit counter, leaving just 32 random bits, which brute-forcing at feasible request rates could exhaust against S3.</p>
 <p>Dec 10 · <a href="https://alexsci.com/blog/uuids-and-idor/">alexsci.com</a> | <a href="https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets">lobsters</a></p>
-<br clear="all" />
-
-<h2>DIY Nine-Port Wi-Fi 7 Router Built From a COM Express Module and Custom PCB</h2>
-<a name="story-29884"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcomerford.net%2Fimg%2Ftestbench_frankenrouter.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A custom home router is built from scratch rather than bought off the shelf, motivated by a second-generation Google Wi-Fi unit whose support may be discontinued and by distrust of consumer routers' security. The build targets nine Ethernet ports with up to 100 Gbps combined throughput and eight Wi-Fi 7 antennas for roughly 20 Gbps over the air.</p><p>The project starts by benchmarking the old Google router, a friend's OpenWrt-supported Acer W6x gaming router with a built-in switch, and repurposed PCs including a ZimaBoard 2. The key insight is that networking SoCs use a dedicated packet processing engine, explaining the Acer's unusually low 7-microsecond latency despite a weak quad-core ARM chip. With Qualcomm chips locked behind NDAs, the build uses eBay-sourced COM Express Type 7 modules with up to 32 PCIe lanes, paired with a self-designed carrier board; NextPCB sponsors the video.</p>
-<p>Dec 10 · <a href="https://www.youtube.com/watch?v=XJ351LOvpf0">youtube.com</a> | <a href="https://lobste.rs/s/jp9nh6/building_home_wifi_router">lobsters</a></p>
 <br clear="all" />
 
 ---
