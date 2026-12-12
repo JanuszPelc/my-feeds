@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Brazil Congress Approves 5 Percent Digital Services Tax on Large Technology Companies</h2>
+<a name="story-30019"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.adrenaline.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcide-digital-governo-propoe-taxar-big-techs-5-receita-bruta-pl-6155-2026-2-640x427.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Brazil's Congress has approved a 5 percent digital services tax targeting multinational technology companies with global turnovers exceeding €750 million. The measure, which awaits presidential sanction, is projected to affect major firms such as Meta and Google as part of a broader fiscal adjustment package.</p><p>The legislative action moves forward despite potential trade tensions and tariff threats from the United States. Alongside the digital tax, the approved fiscal package includes an increase in the bank profit levy from 20 percent to 25 percent to help boost government revenues.</p>
+<p>Dec 11 · <a href="https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6">ft.com</a></p>
+<br clear="all" />
+
 <h2>US Government and AI Companies Discuss Soft Nationalization and Security Clearances</h2>
 <a name="story-30011"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E12AQEp5OqoM9kfHA%2Farticle-cover_image-shrink_720_1280%2FB4EZzkRlTSHQAI-%2F0%2F1773356350500%3Fe%3D2147483647%26v%3Dbeta%26t%3D3ZaM8WOZn-lcdswFFTEeM5bFU3eeDWD4j-OJtFtIaaA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>U.S. national security officials and major artificial intelligence companies are reportedly discussing potential soft nationalization measures for frontier AI development. Proposals include classifying advanced research under national security secrets, embedding federal personnel within private companies, and requiring government approval prior to deploying cutting-edge models.</p><p>However, these plans face significant hurdles, as many top AI researchers are foreign nationals who would struggle to obtain standard security clearances. Additionally, prevailing industry lifestyles involving polyamory and recreational drug use complicate background monitoring and vulnerability assessments for potential blackmail or foreign espionage attempts.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29909"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbrandsit.pl%2Fwp-content%2Fuploads%2F2026%2F12%2FNvidia-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Black-market prices for Nvidia advanced artificial intelligence chips in China have surged by roughly 30% following new US export restrictions. The Trump administration introduced rules requiring government licenses for certain chip purchases, targeting overseas data center loopholes to restrict access by Chinese companies.</p><p>Buyers, sellers, and brokers across Asia report a sharp increase in hardware listings and adjusted trading strategies as restricted components become harder to source. These tighter controls aim to prevent Chinese firms from acquiring high-performance processors through intermediary regions, driving up grey-market costs significantly.</p>
 <p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Discloses Grand Jury Subpoena and Delays 10-Q Filing</h2>
-<a name="story-29894"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankia.pl%2Fapp%2Fuploads%2F2026%2F12%2Fnvidia-po-przesluchaniu-huanga.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia delayed its required 10-Q quarterly financial filing with federal regulators after identifying material weaknesses in its internal controls. The disclosure follows ongoing board investigations and recent revelations concerning CEO Jensen Huang, adding significant compliance scrutiny and pressure to the artificial intelligence chipmaker.</p><p>Additionally, the company revealed that federal prosecutors in California served it with a grand jury subpoena in December 2025 regarding Megaspeed and related entities. These mounting legal and regulatory challenges coincide with broader scrutiny over the firm's business practices and governance standards.</p>
-<p>Dec 10 · <a href="https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c">ft.com</a></p>
 <br clear="all" />
 
 ---

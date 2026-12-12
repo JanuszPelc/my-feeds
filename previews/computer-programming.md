@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Cynthia Dunlop Explores Motivations Behind Tech Blogging in Interview Series</h2>
+<a name="story-30058"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhdccdn.com%2Fblog%2Fsubstack-homepage.png-resized.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cynthia Dunlop’s interview series features prominent software engineers and technical bloggers—such as Simon Willison, Sean Goedecke, and Gergely Orosz—sharing why they started and continue writing personal tech blogs. Contributors reflect on decades of publishing, detailing how online communities and documentation gaps shaped their early work.</p><p>Participants emphasize that blogging clarifies complex concepts, acts as a public knowledge repository, and creates enduring professional connections. Despite the rise of fast-paced chat platforms, they advocate for structured long-form writing as an essential mental exercise and a vital historical record for the software engineering community.</p>
+<p>Dec 11 · <a href="https://writethatblog.substack.com/p/why-write-engineering-blog-posts">writethatblog.substack.com</a> | <a href="https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts">lobsters</a></p>
+<br clear="all" />
+
 <h2>Jank Programming Language Renamed to ClojureNative</h2>
 <p>The jank programming language is being renamed to ClojureNative following discussions with Clojure creator Rich Hickey at Clojure Conj 2026. Project creator Jeaye Wilkerson announced that the transition will take place prior to the upcoming beta release, aiming to better unite the community under the official brand.</p><p>The comprehensive migration path entails updating package names, changing the binary to cljn, and shifting file extensions and reader conditionals to the cljn format. Wilkerson will maintain temporary support for legacy jank naming conventions to help users transition smoothly into the updated ecosystem.</p>
 <p>Dec 11 · <a href="https://jank-lang.org/blog/2026-12-11-clojurenative/">jank-lang.org</a> | <a href="https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50857365">hacker news</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F5fkvmcibs2o71.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D7c20e363f299ea0ecaef6062550ea89bc31d4a32&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Olo Desktop is a new beta Wayland window server and environment for Fedora 44 and 45, written entirely in Rust. Inspired by BeOS, it features twenty-four native applications, a unique windowing model with individual window menu bars, and seven tiling layouts designed to run smoothly alongside GNOME.</p><p>The environment includes built-in support for coding agents through Olo Agent Armada, allowing multi-agent fleets to operate via headless agent screens and secure QUIC connections. Furthermore, it prioritizes low resource consumption by eliminating background polling and optimizing idle frame rates to maximize overall modern hardware performance.</p>
 <p>Dec 10 · <a href="https://olo-desktop.com/">olo-desktop.com</a> | <a href="https://news.ycombinator.com/item?id=50829167">hacker news</a></p>
-<br clear="all" />
-
-<h2>Redox OS Details November 2026 Development Updates With Wayland Support and Performance Improvements</h2>
-<a name="story-29911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.redox-os.org%2Fimg%2Fscreenshot%2Forbital-wayland.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The November 2026 development update for Redox OS details significant enhancements across its microkernel operating system, including initial Wayland support in the Orbital display server using Smithay modules and a nineteenfold performance improvement in POSIX poll handling. Additional updates introduce basic kernel-based out-of-memory handling and DNS caching within relibc.</p><p>The release also highlights ports of the Arti Tor daemon and Mednafen multi-system emulator, alongside crash dump support, improved memory allocation analysis tools, and enhanced parallel package decompression. Core system improvements address kernel deadlocks, POSIX compliance, and file system stability during complex package management transactions.</p>
-<p>Dec 10 · <a href="https://www.redox-os.org/news/this-month-261130/">redox-os.org</a> | <a href="https://lobste.rs/s/ojdbod/this_month_redox_november_2026">lobsters</a></p>
 <br clear="all" />
 
 ---
