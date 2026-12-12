@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Chainalysis Acquires Gen Labs in Estimated $100 Million Deal</h2>
+<a name="story-30071"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F07%2FHkvUQGVlXg%2FHkvUQGVlXg_0_0_2000_1334_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Blockchain intelligence firm Chainalysis has acquired Israeli startup Gen Labs, which operated in stealth mode while developing blockchain payment infrastructure for autonomous AI agents. The transaction is estimated at approximately $100 million in stock, following Gen Labs' $34 million fundraising round backed by a16z crypto.</p><p>Gen Labs co-founders Itay Malinger, Dan Yadlin, and Shemer Schwartz have joined Chainalysis's global leadership team, alongside over 30 engineering professionals who will operate primarily from Tel Aviv. The acquisition strengthens Chainalysis's platform capabilities to detect financial crime and secure automated transactions initiated by machines.</p>
+<p>Dec 12 · <a href="https://www.calcalistech.com/ctechnews/article/rjul11eegxx">calcalistech.com</a></p>
+<br clear="all" />
+
 <h2>Huawei Chip Unit HiSilicon Doubles Smartphone Market Share in Third Quarter</h2>
 <a name="story-30069"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.chinasmartbuy.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Fchip-smartphone-q3-2026-84d1b905-aa2d-45fd-9a0b-b5ba-savag29dvc.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Huawei Technologies' chip design subsidiary HiSilicon doubled its global smartphone chipset market share to 6 per cent in the third quarter of 2026, rising from 3 per cent a year earlier, according to data published by market intelligence firm Counterpoint Research during a wider industry downturn.</p><p>The growth was driven by increased shipments of flagship Huawei handsets, such as the Mate 90 series and foldable Mate X8, utilizing the advanced Kirin 9050 Pro processor. This progress demonstrates the company's advancing semiconductor capabilities despite facing ongoing strict United States sanctions restricting access to foreign manufacturing tools.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Nscale Weighs Sale of Flagship West Virginia Site Amid IPO Delay</h2>
 <p>AI infrastructure start-up Nscale is reportedly considering selling its flagship West Virginia data centre site and urgently raising capital as its planned $35 billion initial public offering is delayed. The company faces mounting financial pressures and a massive funding gap to build out its infrastructure projects.</p><p>The capital-raising talks follow reports that the British neocloud provider has pushed its stock market listing into 2027 following weak investor feedback and high capital requirements. The West Virginia Monarch campus is central to a major contract with Anthropic, raising the stakes for the company's funding strategy.</p>
 <p>Dec 10 · <a href="https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3">ft.com</a></p>
-<br clear="all" />
-
-<h2>Amazon Signs Launch Deal with Relativity Space for Leo Satellites</h2>
-<a name="story-29921"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F06%2F28%2F7e%2F06287ea10082eb312719c7b5fc4456df.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon has signed an agreement with Relativity Space to purchase more than 70 rocket launches for its Leo internet satellite constellation. The contract includes 28 firm flights using Relativity's heavy-lift Terran R rocket, with initial missions scheduled to begin lifting off from Cape Canaveral in 2028.</p><p>The multi-billion-dollar commitment helps Amazon scale its low Earth orbit broadband network and catch up to market leader SpaceX Starlink. Amazon faces industrywide rocket shortages and recent setbacks with partner Blue Origin, making the partnership a vital diversification of its commercial launch providers.</p>
-<p>Dec 10 · <a href="https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html">cnbc.com</a> | <a href="https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches">aboutamazon.com</a></p>
 <br clear="all" />
 
 ---

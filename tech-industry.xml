@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-12T07:03:00+00:00</updated>
+  <updated>2026-12-12T12:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Chainalysis Acquires Gen Labs in Estimated $100 Million Deal</title>
+    <link href="https://www.calcalistech.com/ctechnews/article/rjul11eegxx" rel="alternate" />
+    <id>https://www.calcalistech.com/ctechnews/article/rjul11eegxx::v242</id>
+    <published>2026-12-12T12:02:00+00:00</published>
+    <updated>2026-12-12T12:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F07%2FHkvUQGVlXg%2FHkvUQGVlXg_0_0_2000_1334_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.calcalistech.com/ctechnews/article/rjul11eegxx">calcalistech.com</a></small></p><hr/><p>Blockchain intelligence firm Chainalysis has acquired Israeli startup Gen Labs, which operated in stealth mode while developing blockchain payment infrastructure for autonomous AI agents. The transaction is estimated at approximately $100 million in stock, following Gen Labs' $34 million fundraising round backed by a16z crypto.</p><p>Gen Labs co-founders Itay Malinger, Dan Yadlin, and Shemer Schwartz have joined Chainalysis's global leadership team, alongside over 30 engineering professionals who will operate primarily from Tel Aviv. The acquisition strengthens Chainalysis's platform capabilities to detect financial crime and secure automated transactions initiated by machines.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F07%2FHkvUQGVlXg%2FHkvUQGVlXg_0_0_2000_1334_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 17:26 UTC | #30071</small>]]></content>
+  </entry>
   <entry>
     <title>Huawei Chip Unit HiSilicon Doubles Smartphone Market Share in Third Quarter</title>
     <link href="https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip" rel="alternate" />
