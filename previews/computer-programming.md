@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Zellij Publishes Official Position on Rex and Superlogical</h2>
+<a name="story-30077"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvictorhckinthefreeworld.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fzellij.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Zellij creator Aram Drevekenin has published an official statement regarding Rex, a closed-source terminal and multiplexer developed by the venture-capital-backed company Superlogical. The post examines Rex's technical capabilities and addresses comparisons made by its founders regarding open-source terminal tools.</p><p>The statement argues that while Rex introduces interesting features like the OSC 7501 protocol and a polished mobile client, its architecture does not represent a fundamental breakthrough over existing tools like Zellij and WezTerm. It also critiques the business model of venture-backed, closed-source software compared to community-funded alternatives.</p>
+<p>Dec 12 · <a href="https://zellij.dev/news/rex-closed-source">zellij.dev</a> | <a href="https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical">lobsters</a></p>
+<br clear="all" />
+
 <h2>Inko 0.22.0 Released With Native Sandboxing and Stack-Allocated Arrays</h2>
 <a name="story-30074"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.askfile.com%2Fpicdictionary%2Fimages%2Fx100-000-000-809-13.jpg.pagespeed.ic.9GYdz2l_Sl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Inko 0.22.0 programming language release introduces native application sandboxing via operating system APIs like Landlock and Seatbelt, stack-allocated fixed-size arrays through a new InlineArray type, and expanded support for updating inline values via mutable references. These additions enhance memory efficiency and security for concurrent software development.</p><p>The update also marks the project's complete migration from GitHub to Codeberg, citing platform reliability issues and unwanted automated AI contributions. Additionally, the release adds packed extern types for C FFI compatibility, pattern matching on array slices, simplified dependency additions, and new Alpine-based OCI container images.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Boris Cherny Publishes New York Times Essay on AI Coding and Abundant Intelligence</h2>
 <p>Claude Code creator Boris Cherny published an essay in The New York Times exploring the rapid rise of AI-assisted software development. He compares the technological shift to Johannes Gutenberg’s invention of the printing press, arguing that artificial intelligence will fundamentally transform human creativity, productivity, and society.</p><p>Cherny examines the tension between dystopian predictions of technological displacement and the potential for a new cultural and economic renaissance. He outlines a coming era defined by abundant intelligence, where advanced tools lower barriers to creation and reshape how individuals interact with complex computational systems.</p>
 <p>Dec 10 · <a href="https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html?unlocked_article_code=1.W1E.PQtk.0CkaEPBAS0k2&smid=re-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Elixir v1.21.0-rc.0 Formally Verifies Set-Theoretic Types Using Lynx and Lean</h2>
-<a name="story-29956"><img src="https://wsrv.nl/?url=https%3A%2F%2Felixir-lang.org%2Fimages%2Fcontents%2Ftype-warning-in-editor.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Elixir v1.21.0-rc.0 features formal verification proving that its set-theoretic type system implementation satisfies 150 fundamental laws. Developed using the new Lynx verification tool and Lean proof assistant, the process uncovered more than a dozen bugs in type operations, including soundness issues that previously bypassed existing fuzz testing.</p><p>The verified laws encompass set-theoretic operations like unions and intersections, composite type projections, and updates for maps and tuples. While implementation coupling requires updating proofs when code changes, the formal verification provides a robust safety net for future optimizations and ensures adherence to literature-backed typing guarantees.</p>
-<p>Dec 10 · <a href="https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types">dashbit.co</a> | <a href="https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set">lobsters</a></p>
 <br clear="all" />
 
 ---

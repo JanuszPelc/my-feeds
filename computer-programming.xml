@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-12T00:26:00+00:00</updated>
+  <updated>2026-12-12T06:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Zellij Publishes Official Position on Rex and Superlogical</title>
+    <link href="https://zellij.dev/news/rex-closed-source" rel="alternate" />
+    <id>https://zellij.dev/news/rex-closed-source::v242</id>
+    <published>2026-12-12T06:08:00+00:00</published>
+    <updated>2026-12-12T06:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fvictorhckinthefreeworld.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fzellij.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://zellij.dev/news/rex-closed-source">zellij.dev</a> | <a href="https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical">lobsters</a></small></p><hr/><p>Zellij creator Aram Drevekenin has published an official statement regarding Rex, a closed-source terminal and multiplexer developed by the venture-capital-backed company Superlogical. The post examines Rex's technical capabilities and addresses comparisons made by its founders regarding open-source terminal tools.</p><p>The statement argues that while Rex introduces interesting features like the OSC 7501 protocol and a polished mobile client, its architecture does not represent a fundamental breakthrough over existing tools like Zellij and WezTerm. It also critiques the business model of venture-backed, closed-source software compared to community-funded alternatives.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fvictorhckinthefreeworld.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fzellij.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 12:05 UTC | #30077</small>]]></content>
+  </entry>
   <entry>
     <title>Inko 0.22.0 Released With Native Sandboxing and Stack-Allocated Arrays</title>
     <link href="https://inko-lang.org/news/inko-0-22-0-released/" rel="alternate" />
