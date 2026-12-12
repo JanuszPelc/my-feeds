@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-11T21:06:00+00:00</updated>
+  <updated>2026-12-12T00:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Inko 0.22.0 Released With Native Sandboxing and Stack-Allocated Arrays</title>
+    <link href="https://inko-lang.org/news/inko-0-22-0-released/" rel="alternate" />
+    <id>https://inko-lang.org/news/inko-0-22-0-released/::v242</id>
+    <published>2026-12-12T00:26:00+00:00</published>
+    <updated>2026-12-12T00:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.askfile.com%2Fpicdictionary%2Fimages%2Fx100-000-000-809-13.jpg.pagespeed.ic.9GYdz2l_Sl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://inko-lang.org/news/inko-0-22-0-released/">inko-lang.org</a> | <a href="https://lobste.rs/s/b6ajw0/inko_0_22_0_released">lobsters</a></small></p><hr/><p>The Inko 0.22.0 programming language release introduces native application sandboxing via operating system APIs like Landlock and Seatbelt, stack-allocated fixed-size arrays through a new InlineArray type, and expanded support for updating inline values via mutable references. These additions enhance memory efficiency and security for concurrent software development.</p><p>The update also marks the project's complete migration from GitHub to Codeberg, citing platform reliability issues and unwanted automated AI contributions. Additionally, the release adds packed extern types for C FFI compatibility, pattern matching on array slices, simplified dependency additions, and new Alpine-based OCI container images.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.askfile.com%2Fpicdictionary%2Fimages%2Fx100-000-000-809-13.jpg.pagespeed.ic.9GYdz2l_Sl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 08:11 UTC | #30074</small>]]></content>
+  </entry>
   <entry>
     <title>Cynthia Dunlop Explores Motivations Behind Tech Blogging in Interview Series</title>
     <link href="https://writethatblog.substack.com/p/why-write-engineering-blog-posts" rel="alternate" />

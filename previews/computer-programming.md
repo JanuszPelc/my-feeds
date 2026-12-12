@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Inko 0.22.0 Released With Native Sandboxing and Stack-Allocated Arrays</h2>
+<a name="story-30074"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.askfile.com%2Fpicdictionary%2Fimages%2Fx100-000-000-809-13.jpg.pagespeed.ic.9GYdz2l_Sl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Inko 0.22.0 programming language release introduces native application sandboxing via operating system APIs like Landlock and Seatbelt, stack-allocated fixed-size arrays through a new InlineArray type, and expanded support for updating inline values via mutable references. These additions enhance memory efficiency and security for concurrent software development.</p><p>The update also marks the project's complete migration from GitHub to Codeberg, citing platform reliability issues and unwanted automated AI contributions. Additionally, the release adds packed extern types for C FFI compatibility, pattern matching on array slices, simplified dependency additions, and new Alpine-based OCI container images.</p>
+<p>Dec 12 · <a href="https://inko-lang.org/news/inko-0-22-0-released/">inko-lang.org</a> | <a href="https://lobste.rs/s/b6ajw0/inko_0_22_0_released">lobsters</a></p>
+<br clear="all" />
+
 <h2>Cynthia Dunlop Explores Motivations Behind Tech Blogging in Interview Series</h2>
 <a name="story-30058"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhdccdn.com%2Fblog%2Fsubstack-homepage.png-resized.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cynthia Dunlop’s interview series features prominent software engineers and technical bloggers—such as Simon Willison, Sean Goedecke, and Gergely Orosz—sharing why they started and continue writing personal tech blogs. Contributors reflect on decades of publishing, detailing how online communities and documentation gaps shaped their early work.</p><p>Participants emphasize that blogging clarifies complex concepts, acts as a public knowledge repository, and creates enduring professional connections. Despite the rise of fast-paced chat platforms, they advocate for structured long-form writing as an essential mental exercise and a vital historical record for the software engineering community.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29956"><img src="https://wsrv.nl/?url=https%3A%2F%2Felixir-lang.org%2Fimages%2Fcontents%2Ftype-warning-in-editor.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elixir v1.21.0-rc.0 features formal verification proving that its set-theoretic type system implementation satisfies 150 fundamental laws. Developed using the new Lynx verification tool and Lean proof assistant, the process uncovered more than a dozen bugs in type operations, including soundness issues that previously bypassed existing fuzz testing.</p><p>The verified laws encompass set-theoretic operations like unions and intersections, composite type projections, and updates for maps and tuples. While implementation coupling requires updating proofs when code changes, the formal verification provides a robust safety net for future optimizations and ensures adherence to literature-backed typing guarantees.</p>
 <p>Dec 10 · <a href="https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types">dashbit.co</a> | <a href="https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set">lobsters</a></p>
-<br clear="all" />
-
-<h2>Olo Desktop Beta Released for Fedora</h2>
-<a name="story-29941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F5fkvmcibs2o71.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D7c20e363f299ea0ecaef6062550ea89bc31d4a32&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Olo Desktop is a new beta Wayland window server and environment for Fedora 44 and 45, written entirely in Rust. Inspired by BeOS, it features twenty-four native applications, a unique windowing model with individual window menu bars, and seven tiling layouts designed to run smoothly alongside GNOME.</p><p>The environment includes built-in support for coding agents through Olo Agent Armada, allowing multi-agent fleets to operate via headless agent screens and secure QUIC connections. Furthermore, it prioritizes low resource consumption by eliminating background polling and optimizing idle frame rates to maximize overall modern hardware performance.</p>
-<p>Dec 10 · <a href="https://olo-desktop.com/">olo-desktop.com</a> | <a href="https://news.ycombinator.com/item?id=50829167">hacker news</a></p>
 <br clear="all" />
 
 ---
