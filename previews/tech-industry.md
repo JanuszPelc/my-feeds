@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>ERCOT Report Shows Two-Thirds of Planned Texas Data Centers Lack Customers</h2>
+<p>Two-thirds of the data center projects seeking connections to the Texas power grid do not yet have customers lined up, according to a report from the Electric Reliability Council of Texas. Out of 429 facilities applying for grid access, 286 lack confirmed clients.</p><p>This lack of committed customers highlights potential speculation or uncertainty surrounding the rapid expansion of artificial intelligence infrastructure in the state. Grid operators face growing pressure to manage massive power demand requests while ensuring that proposed projects are commercially viable and capable of moving forward.</p>
+<p>Dec 12 · <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">bloomberg.com</a> | <a href="https://interchange.puc.texas.gov/search/filings/?ControlNumber=59142">interchange.puc.texas.gov</a></p>
+<br clear="all" />
+
 <h2>Chainalysis Acquires Gen Labs in Estimated $100 Million Deal</h2>
 <a name="story-30071"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F07%2FHkvUQGVlXg%2FHkvUQGVlXg_0_0_2000_1334_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Blockchain intelligence firm Chainalysis has acquired Israeli startup Gen Labs, which operated in stealth mode while developing blockchain payment infrastructure for autonomous AI agents. The transaction is estimated at approximately $100 million in stock, following Gen Labs' $34 million fundraising round backed by a16z crypto.</p><p>Gen Labs co-founders Itay Malinger, Dan Yadlin, and Shemer Schwartz have joined Chainalysis's global leadership team, alongside over 30 engineering professionals who will operate primarily from Tel Aviv. The acquisition strengthens Chainalysis's platform capabilities to detect financial crime and secure automated transactions initiated by machines.</p>
@@ -90,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-29970"><img src="https://wsrv.nl/?url=https%3A%2F%2Falchetron.com%2Fcdn%2Fjill-hazelbaker-41c07e8e-e511-4bcf-8162-75fca8c1ca6-resize-750.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has appointed former Uber marketing executive Georgie Jeffreys as its chief marketing officer. In her new role, Jeffreys will report directly to chief corporate affairs officer Jill Hazelbaker, marking another significant leadership addition from the ride-hailing company as the artificial intelligence firm expands its executive ranks.</p><p>President Greg Brockman confirmed the appointment in a staff note, emphasizing the ongoing challenge of bridging the gap between advanced artificial intelligence capabilities and actual public adoption. Jeffreys brings extensive international marketing experience from her decade-long tenure at Uber, where she recently served in regional leadership positions.</p>
 <p>Dec 11 · <a href="https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/">adweek.com</a></p>
-<br clear="all" />
-
-<h2>Nscale Weighs Sale of Flagship West Virginia Site Amid IPO Delay</h2>
-<p>AI infrastructure start-up Nscale is reportedly considering selling its flagship West Virginia data centre site and urgently raising capital as its planned $35 billion initial public offering is delayed. The company faces mounting financial pressures and a massive funding gap to build out its infrastructure projects.</p><p>The capital-raising talks follow reports that the British neocloud provider has pushed its stock market listing into 2027 following weak investor feedback and high capital requirements. The West Virginia Monarch campus is central to a major contract with Anthropic, raising the stakes for the company's funding strategy.</p>
-<p>Dec 10 · <a href="https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3">ft.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-12T06:08:00+00:00</updated>
+  <updated>2026-12-12T12:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Thomas Ptacek Examines L4 Microkernel Architecture and Toy Implementation</title>
+    <link href="https://tk.inc/blog/l4-in-small-pieces/" rel="alternate" />
+    <id>https://tk.inc/blog/l4-in-small-pieces/::v242</id>
+    <published>2026-12-12T12:08:00+00:00</published>
+    <updated>2026-12-12T12:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fl4-microkernel-121128012134-phpapp01%2F85%2FL4-Microkernel-Design-Overview-30-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://tk.inc/blog/l4-in-small-pieces/">tk.inc</a> | <a href="https://lobste.rs/s/nfy9ny/l4_small_pieces">lobsters</a></small></p><hr/><p>In a recent blog post, Thomas Ptacek argues that Jochen Liedtke’s minimalist L4 microkernel serves as an ideal, lightweight foundation for modern operating system development. He demonstrates this by walking through the construction of a toy RISC-V kernel, covering basic boot procedures, address-space context switching, and system calls.</p><p>Ptacek highlights how L4 strips out non-essential kernel objects, shifting memory management, virtual memory handling, and device drivers into userland via inter-process communication. This architecture allows developers to design flexible, highly customized operating systems without the massive complexity and overhead traditionally associated with monolithic designs like Unix.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fl4-microkernel-121128012134-phpapp01%2F85%2FL4-Microkernel-Design-Overview-30-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 18:06 UTC | #30087</small>]]></content>
+  </entry>
   <entry>
     <title>Zellij Publishes Official Position on Rex and Superlogical</title>
     <link href="https://zellij.dev/news/rex-closed-source" rel="alternate" />

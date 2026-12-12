@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Thomas Ptacek Examines L4 Microkernel Architecture and Toy Implementation</h2>
+<a name="story-30087"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fl4-microkernel-121128012134-phpapp01%2F85%2FL4-Microkernel-Design-Overview-30-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a recent blog post, Thomas Ptacek argues that Jochen Liedtke’s minimalist L4 microkernel serves as an ideal, lightweight foundation for modern operating system development. He demonstrates this by walking through the construction of a toy RISC-V kernel, covering basic boot procedures, address-space context switching, and system calls.</p><p>Ptacek highlights how L4 strips out non-essential kernel objects, shifting memory management, virtual memory handling, and device drivers into userland via inter-process communication. This architecture allows developers to design flexible, highly customized operating systems without the massive complexity and overhead traditionally associated with monolithic designs like Unix.</p>
+<p>Dec 12 · <a href="https://tk.inc/blog/l4-in-small-pieces/">tk.inc</a> | <a href="https://lobste.rs/s/nfy9ny/l4_small_pieces">lobsters</a></p>
+<br clear="all" />
+
 <h2>Zellij Publishes Official Position on Rex and Superlogical</h2>
 <a name="story-30077"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvictorhckinthefreeworld.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fzellij.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Zellij creator Aram Drevekenin has published an official statement regarding Rex, a closed-source terminal and multiplexer developed by the venture-capital-backed company Superlogical. The post examines Rex's technical capabilities and addresses comparisons made by its founders regarding open-source terminal tools.</p><p>The statement argues that while Rex introduces interesting features like the OSC 7501 protocol and a polished mobile client, its architecture does not represent a fundamental breakthrough over existing tools like Zellij and WezTerm. It also critiques the business model of venture-backed, closed-source software compared to community-funded alternatives.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29963"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8aevphvgewt8%2F5fErhOtgvjrf97d7wOoARB%2Fb262e06c615977f33046c468147aa114%2Fscreenshot-windows-dark.png%3Ffm%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The maintainer of the OpenFreeMap mapping project reports that GitHub Sponsors has failed to pay out one-time financial contributions for over two years. While monthly sponsorships processed correctly, receipts and transaction exports indicate that one-time donations were incorrectly redirected and logged as platform fees instead of reaching the project.</p><p>According to the investigation, organization one-time donations had their amounts and processing fees swapped, while personal one-time donations resulted in zero payouts while full amounts were retained as fees. The maintainer is urging other open-source developers to audit their transaction logs and cautioning donors against using one-time contributions.</p>
 <p>Dec 10 · <a href="https://hyperknot.com/blog/github-sponsors-fee-bug/">hyperknot.com</a> | <a href="https://news.ycombinator.com/item?id=50837118">hacker news</a></p>
-<br clear="all" />
-
-<h2>Boris Cherny Publishes New York Times Essay on AI Coding and Abundant Intelligence</h2>
-<p>Claude Code creator Boris Cherny published an essay in The New York Times exploring the rapid rise of AI-assisted software development. He compares the technological shift to Johannes Gutenberg’s invention of the printing press, arguing that artificial intelligence will fundamentally transform human creativity, productivity, and society.</p><p>Cherny examines the tension between dystopian predictions of technological displacement and the potential for a new cultural and economic renaissance. He outlines a coming era defined by abundant intelligence, where advanced tools lower barriers to creation and reshape how individuals interact with complex computational systems.</p>
-<p>Dec 10 · <a href="https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html?unlocked_article_code=1.W1E.PQtk.0CkaEPBAS0k2&smid=re-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
