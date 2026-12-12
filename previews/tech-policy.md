@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Congress Pursues Billions in NSA Funding Following AI Encryption Threat Briefings</h2>
+<a name="story-30034"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankvise.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fnsa-suite-b-encryption-guide-1374x2048.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Lawmakers pushed to add two billion dollars in funding for the National Security Administration following classified briefings detailing how artificial intelligence could compromise existing encryption standards. The proposed funding is intended to help the agency rapidly transition to more secure cryptographic architectures.</p><p>A stopgap funding bill passed by the House includes a two billion dollar allowance designated for cybersecurity and artificial intelligence within the Department of Defense. The measure currently awaits approval in the Senate as lawmakers negotiate a larger package encompassing multiple national security and fiscal priorities.</p>
+<p>Dec 12 · <a href="https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043">politico.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yi252t/congress_asks_for_billions_for_nsa_after/">r/technology</a></p>
+<br clear="all" />
+
 <h2>California Governor Gavin Newsom Sets Out New AI Safety Measures</h2>
 <a name="story-30023"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.implicator.ai%2Fcontent%2Fimages%2F2026%2F03%2F2026-03-30-23.44.54-xl2_newsom_ai_safety%402x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>California Governor Gavin Newsom is advancing a new executive order in his final weeks in office to direct state agencies to prepare for pending artificial intelligence safety legislation. The directive focuses on implementing emergency shutdown protocols and restrictions on recursive self-improvement for advanced models.</p><p>This late-term measure highlights the growing political and regulatory urgency surrounding artificial intelligence safety. As state lawmakers continue debating comprehensive oversight laws, the outgoing governor's actions establish foundational frameworks for incoming administration policies, reflecting broader debates over emerging technological risks and government oversight.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>European Lawmakers Reach Agreement on Digital Euro Legislation</h2>
 <p>European Union governments and lawmakers have reached a key political agreement on a common position for the digital euro project. This breakthrough clears the path for the final legislative framework required to advance the digital currency initiative across the eurozone member states.</p><p>Proponents view the digital euro as a crucial milestone for bolstering the region’s monetary sovereignty and adapting its financial system to the digital age. Negotiators finalized the terms following extensive discussions, establishing the necessary conditions for the currency's eventual rollout.</p>
 <p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro">bloomberg.com</a> | <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/">consilium.europa.eu</a></p>
-<br clear="all" />
-
-<h2>Anthropic CEO Dario Amodei Personally Authorized Mass Piracy for AI Training, Court Documents Show</h2>
-<a name="story-29939"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchatgptiseatingtheworld.com%2Fwp-content%2Fuploads%2F2026%2F04%2FScreen-Shot-2026-04-07-at-5.04.11-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Court documents from recent copyright lawsuits reveal that Anthropic CEO Dario Amodei personally authorized and directed the mass torrenting of copyrighted books from piracy websites like Library Genesis. The unauthorized acquisition of millions of texts was used to build training datasets for AI models during his time at OpenAI and later at Anthropic.</p><p>Internal discussions show executives acknowledged the practice was legally risky and avoided lawful purchasing to bypass a business slog. While publishers have filed lawsuits alleging widespread intellectual property infringement, Amodei was recently named TIME’s Person of the Year alongside other artificial intelligence leaders amid their companies' massive financial valuations.</p>
-<p>Dec 10 · <a href="https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=50842601">hacker news</a></p>
 <br clear="all" />
 
 ---

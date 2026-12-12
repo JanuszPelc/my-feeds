@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-11T19:01:00+00:00</updated>
+  <updated>2026-12-12T00:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Psylus Audio Releases Hard Kick 1.3 with New Layering View and Undo Support</title>
+    <link href="https://www.kvraudio.com/news/psylus-audio-updates-hard-kick-to-v1-3-70524?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70524" rel="alternate" />
+    <id>https://www.kvraudio.com/news/psylus-audio-updates-hard-kick-to-v1-3-70524?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70524::v242</id>
+    <published>2026-12-12T00:19:00+00:00</published>
+    <updated>2026-12-12T00:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhardkick-front-1-3-edit.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/psylus-audio-updates-hard-kick-to-v1-3-70524?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70524">kvraudio.com</a> | <a href="https://hardkickplugin.com/hard-kick-builder-update-version-1-3/">hardkickplugin.com</a></small></p><hr/><p>Psylus Audio has released version 1.3 of Hard Kick, its kick builder plugin designed for hardstyle and related electronic music genres. The update introduces a Layering View that displays every layer of a single note on a shared time axis, complete with phase alignment controls and effect processing visibility.</p><p>Additional enhancements include full undo and redo support spanning manual edits and random generator rolls, favorite sound starring with filtered dice selection, and a sound bank information panel. The update also features a larger default window size, improved sample browser filtering, and several workflow and bug fixes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhardkick-front-1-3-edit.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 06:26 UTC | #30065</small>]]></content>
+  </entry>
   <entry>
     <title>Bedroom Producers Blog Opens Voting for Best Free Plugins of 2026</title>
     <link href="https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/" rel="alternate" />

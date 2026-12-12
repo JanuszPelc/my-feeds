@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Psylus Audio Releases Hard Kick 1.3 with New Layering View and Undo Support</h2>
+<a name="story-30065"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhardkick-front-1-3-edit.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Psylus Audio has released version 1.3 of Hard Kick, its kick builder plugin designed for hardstyle and related electronic music genres. The update introduces a Layering View that displays every layer of a single note on a shared time axis, complete with phase alignment controls and effect processing visibility.</p><p>Additional enhancements include full undo and redo support spanning manual edits and random generator rolls, favorite sound starring with filtered dice selection, and a sound bank information panel. The update also features a larger default window size, improved sample browser filtering, and several workflow and bug fixes.</p>
+<p>Dec 12 · <a href="https://www.kvraudio.com/news/psylus-audio-updates-hard-kick-to-v1-3-70524?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70524">kvraudio.com</a> | <a href="https://hardkickplugin.com/hard-kick-builder-update-version-1-3/">hardkickplugin.com</a></p>
+<br clear="all" />
+
 <h2>Bedroom Producers Blog Opens Voting for Best Free Plugins of 2026</h2>
 <a name="story-30031"><img src="https://wsrv.nl/?url=https%3A%2F%2Famnerhunter.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fweebb-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bedroom Producers Blog has opened its annual reader poll to determine the best free audio plugins released throughout the year. Publisher Tomislav Zlatic narrowed down an exceptionally busy year of software releases—heavily influenced by AI development—to a curated list of top fifty virtual instruments and effect plugins.</p><p>Participants can select up to ten favorite plugins across multiple categories before voting closes on January seventh. To encourage participation, IK Multimedia is sponsoring a worldwide giveaway, offering an iLoud Micro Monitor 2 system to one randomly selected voter whose winner will be announced on January eighth.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29886"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_7OYK5iou7c%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dreamtonics has launched Orchestral Strings Collection 2, adding four new solo string instruments to its neural acoustic modeling platform, Instrument X. The package features Violin 2, Violin 3, Viola 2, and Cello 2, modeled from distinct session players to expand orchestral arrangement options for composers.</p><p>The release introduces advanced articulation controls, dynamic performance styles, and an eight-channel microphone mixer for local CPU processing. Priced at $249, the collection requires Instrument X 1.1.0 and is available in multiple plugin formats for Windows and macOS, alongside a 14-day free trial.</p>
 <p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/instrument-x-gets-four-new-solo-strings-in-dreamtonics-249-collection/">bedroomproducersblog.com</a> | <a href="https://store.dreamtonics.com/product/orchestral-strings-2">store.dreamtonics.com</a></p>
-<br clear="all" />
-
-<h2>FeelYourSound Releases SongEngine 1.10.0 MIDI Generator Update</h2>
-<a name="story-29890"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsongengine_boxshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>FeelYourSound has updated SongEngine, its free MIDI generator plug-in that converts chord progressions into arpeggios, basslines and piano phrases, to version 1.10.0. The release adds chord flow optimization and pedal note detection via right-click options on the chords timeline, plus a plug-in-wide mute button.</p><p>Other additions include drag-and-drop import of MIDI chords onto the timeline, clipboard paste and file loading for chord progressions, an option to append expansion names when exporting MIDI files in bulk, and folder content info in the Chord Pad Source Selector. A linked video walkthrough demonstrates the workflow.</p>
-<p>Dec 10 · <a href="https://www.kvraudio.com/news/feelyoursound-updates-free-songengine-to-v1-10-0---adds-new-chord-optimization-features-70481?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70481">kvraudio.com</a> | <a href="https://feelyoursound.com/songengine/">feelyoursound.com</a></p>
 <br clear="all" />
 
 ---
