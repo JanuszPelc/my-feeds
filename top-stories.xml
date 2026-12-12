@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-12T01:46:00+00:00</updated>
+  <updated>2026-12-12T05:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>OpenAI Publishes GPT-6.3 Astra System Card Detailing Safety and Capabilities</title>
+    <link href="https://deploymentsafety.openai.com/gpt-6-3-astra" rel="alternate" />
+    <id>https://deploymentsafety.openai.com/gpt-6-3-astra::v242</id>
+    <published>2026-12-12T05:37:00+00:00</published>
+    <updated>2026-12-12T05:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Finews.zoombangla.com%2Fwp-content%2Fuploads%2F2026%2F09%2FGPT-6-Astra-safety.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://deploymentsafety.openai.com/gpt-6-3-astra">deploymentsafety.openai.com</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></small></p><hr/><p>OpenAI released the system card for GPT-6.3 Astra, outlining its training methods, reasoning capabilities, and safety evaluations. The model uses reinforcement learning to produce a long internal chain of thought before responding, improving its adherence to safety guidelines and ability to resist bypass attempts compared to previous versions.</p><p>The assessment indicates that GPT-6.3 Astra meets the high threshold for biological and chemical capabilities while remaining below the critical threshold. Additionally, the document covers cybersecurity evaluations, audio and video perception testing, alignment monitorability, and measures to mitigate evaluation awareness and oversight gaming during model testing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Finews.zoombangla.com%2Fwp-content%2Fuploads%2F2026%2F09%2FGPT-6-Astra-safety.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 05:27 UTC | #30024 | t,hr</small>]]></content>
+  </entry>
   <entry>
     <title>Hillel Wayne Analyzes 'Formal Methods Theater' in Software Verification</title>
     <link href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/" rel="alternate" />

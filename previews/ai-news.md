@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Releases GPT-6.3 Astra Model with Audio and Video Perception</h2>
+<a name="story-30025"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3b.cashify.in%2Fgpro%2Fuploads%2F2026%2F09%2F08125646%2FHow-To-Use-ChatGPT-GPT-6-Astra-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI has released GPT-6.3 Astra, its new flagship model designed for advanced coding, visual design, and professional workflows. The model introduces native perception of motion and sound, enabling it to interpret speech, audio, and action details simultaneously to enhance performance across complex tasks.</p><p>GPT-6.3 Astra features a persistent mode enabling independent task execution for hours or days, alongside improved coding and test-fixing capabilities. OpenAI is rolling out the model to ChatGPT and API users with a threefold usage increase for subscribers and faster API serving speeds.</p>
+<p>Dec 11 · <a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5mac.com</a> | <a href="https://openai.com/index/introducing-gpt-6-3-astra/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></p>
+<br clear="all" />
+
+<h2>OpenAI Publishes GPT-6.3 Astra System Card Detailing Safety and Capabilities</h2>
+<a name="story-30024"><img src="https://wsrv.nl/?url=https%3A%2F%2Finews.zoombangla.com%2Fwp-content%2Fuploads%2F2026%2F09%2FGPT-6-Astra-safety.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI released the system card for GPT-6.3 Astra, outlining its training methods, reasoning capabilities, and safety evaluations. The model uses reinforcement learning to produce a long internal chain of thought before responding, improving its adherence to safety guidelines and ability to resist bypass attempts compared to previous versions.</p><p>The assessment indicates that GPT-6.3 Astra meets the high threshold for biological and chemical capabilities while remaining below the critical threshold. Additionally, the document covers cybersecurity evaluations, audio and video perception testing, alignment monitorability, and measures to mitigate evaluation awareness and oversight gaming during model testing.</p>
+<p>Dec 11 · <a href="https://deploymentsafety.openai.com/gpt-6-3-astra">deploymentsafety.openai.com</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></p>
+<br clear="all" />
+
 <h2>Google Restricts TensorFlow Development to Bug Fixes and Dependency Updates in Version 2.22</h2>
 <a name="story-30013"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscottmax.com%2Fwp-content%2Fuploads%2F2023%2F08%2Fimage-36.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has released TensorFlow 2.22 with the announcement that future development will focus exclusively on critical bug fixes and dependency updates rather than new features. The update introduces support for Python 3.14 and updated CUDA toolkits, signaling a shift in the long-standing machine learning library's lifecycle.</p><p>The decision marks a major milestone in the decade-long competition between machine learning frameworks, with PyTorch largely capturing the preference of AI researchers and developers. Google recommends transitioning generative AI workloads to alternatives like Keras, JAX, or PyTorch on its Tensor Processing Units.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29962"><img src="https://wsrv.nl/?url=https%3A%2F%2Friesgosia.org%2Fshare-cards%2Fog%2Fen%2Fu-92.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jeff Klingner, a fourteen-year veteran engineer at Google, has publicly resigned over mounting artificial intelligence safety concerns, specifically citing the company's reckless pursuit of recursive self-improvement models and its abandonment of previous pledges preventing the development of artificial intelligence systems for autonomous weapons and military applications.</p><p>Klingner's departure follows similar high-profile exits at other frontier artificial intelligence laboratories, including Anthropic, aligning with a growing movement of researchers heeding warnings from prominent pioneers regarding the uncontrolled systemic risks of self-improving technology and its rapid, unchecked military integration.</p>
 <p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/">techcrunch.com</a> | <a href="https://whyileftgoogle.ai/">whyileftgoogle.ai</a> | <a href="https://news.ycombinator.com/item?id=50839045">hacker news</a></p>
-<br clear="all" />
-
-<h2>Google Launches Pilot Allowing AI Ultra Subscribers to Use Gemini 4 in Coding Agents</h2>
-<a name="story-29922"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Foriginal_images%2FCustomize_Chrome_Inline.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google launched a pilot program enabling Google AI Ultra subscribers to access Gemini 4 models directly within several third-party coding agents, including Amp, Vercel's fx, and Hermes Agent. Running through January 9, 2027, the trial grants participants a separate monthly allowance without impacting their existing usage limits.</p><p>The integration provides four Gemini 4 tiers tailored for tasks ranging from everyday interactive coding to complex debugging and long-horizon projects. Eligible users include individual subscribers with personal accounts, while workspace and family group members must connect a paid API key to participate.</p>
-<p>Dec 10 · <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50830140">hacker news</a></p>
-<br clear="all" />
-
-<h2>Sam Henri Gold Analyzes Proposals to Rearchitect iOS for AI Agents</h2>
-<a name="story-29973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamhenri.gold%2F.netlify%2Fimages%3Furl%3D_astro%252Fiphone-runs-os-x.CWMR6wUd.jpg%26w%3D800%26h%3D533%26dpl%3D6b19f24957125fcd048b36c5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sam Henri Gold analyzes recent public calls, specifically from Mark Gurman, to fundamentally rearchitect iOS for the AI era, questioning what such a software rewrite actually entails at the architectural level rather than merely altering the home screen app grid or user interface conventions and operating system infrastructure.</p><p>The essay argues that discussions around agentic computing often misunderstand applications as mere graphical rectangles rather than distribution units with specific entitlements and execution rules. Apple already possesses the necessary underlying platform infrastructure to introduce advanced background capabilities and system daemons without discarding core operating system foundations.</p>
-<p>Dec 10 · <a href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/">samhenri.gold</a> | <a href="https://lobste.rs/s/d11dew/rebuild_what_exactly">lobsters</a></p>
 <br clear="all" />
 
 ---

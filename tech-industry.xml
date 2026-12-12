@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-11T20:58:00+00:00</updated>
+  <updated>2026-12-12T00:12:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Hyprlabs Introduces Roobot Shape-Shifting Delivery Robot</title>
+    <link href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/::v242</id>
+    <published>2026-12-12T00:12:00+00:00</published>
+    <updated>2026-12-12T00:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.automotiveworld.com%2Fapp%2Fuploads%2F2026%2F12%2F11085625%2Fhyprlabs-robo-courier-1024x515.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/">techcrunch.com</a> | <a href="https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier.">businesswire.com</a></small></p><hr/><p>Hyprlabs has unveiled Roobot, an autonomous delivery robot designed to ferry food from restaurants to consumers. Founded by former Zoox CEO Tim Kentley-Klay, the startup spent four years developing the machine, which features a transformer design allowing it to shift between an upright mobile configuration and a compact storage mode.</p><p>The company plans a zero-delivery-fee business model for customers, charging restaurants a flat ten percent commission instead. Capable of traveling up to 25 miles per hour across roads, sidewalks, and indoor environments, Roobot is currently undergoing manufacturing in Germany ahead of an anticipated United States pilot program next year.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.automotiveworld.com%2Fapp%2Fuploads%2F2026%2F12%2F11085625%2Fhyprlabs-robo-courier-1024x515.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 05:36 UTC | #30051</small>]]></content>
+  </entry>
   <entry>
     <title>SpaceX Plans 64-Foot Wall Around Southaven Data Center to Mitigate Noise</title>
     <link href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/" rel="alternate" />
