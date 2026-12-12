@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>OpenAI Releases GPT-6.3 Astra Model with Audio and Video Perception</h2>
 <a name="story-30025"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3b.cashify.in%2Fgpro%2Fuploads%2F2026%2F09%2F08125646%2FHow-To-Use-ChatGPT-GPT-6-Astra-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has released GPT-6.3 Astra, its new flagship model designed for advanced coding, visual design, and professional workflows. The model introduces native perception of motion and sound, enabling it to interpret speech, audio, and action details simultaneously to enhance performance across complex tasks.</p><p>GPT-6.3 Astra features a persistent mode enabling independent task execution for hours or days, alongside improved coding and test-fixing capabilities. OpenAI is rolling out the model to ChatGPT and API users with a threefold usage increase for subscribers and faster API serving speeds.</p>
-<p>Dec 11 · <a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5mac.com</a> | <a href="https://openai.com/index/introducing-gpt-6-3-astra/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></p>
+<p>Dec 11 · <a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5mac.com</a> | <a href="https://openai.com/index/introducing-gpt-6-3-astra/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yijga1/gpt_63_astra_is_out/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></p>
 <br clear="all" />
 
 <h2>OpenAI Publishes GPT-6.3 Astra System Card Detailing Safety and Capabilities</h2>

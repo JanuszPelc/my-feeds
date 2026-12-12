@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-12T06:26:00+00:00</updated>
+  <updated>2026-12-12T07:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -20,9 +20,9 @@
     <link href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/" rel="alternate" />
     <id>https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/::v242</id>
     <published>2026-12-11T21:17:00+00:00</published>
-    <updated>2026-12-11T21:17:00+00:00</updated>
+    <updated>2026-12-12T07:02:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fs3b.cashify.in%2Fgpro%2Fuploads%2F2026%2F09%2F08125646%2FHow-To-Use-ChatGPT-GPT-6-Astra-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5mac.com</a> | <a href="https://openai.com/index/introducing-gpt-6-3-astra/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></small></p><hr/><p>OpenAI has released GPT-6.3 Astra, its new flagship model designed for advanced coding, visual design, and professional workflows. The model introduces native perception of motion and sound, enabling it to interpret speech, audio, and action details simultaneously to enhance performance across complex tasks.</p><p>GPT-6.3 Astra features a persistent mode enabling independent task execution for hours or days, alongside improved coding and test-fixing capabilities. OpenAI is rolling out the model to ChatGPT and API users with a threefold usage increase for subscribers and faster API serving speeds.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3b.cashify.in%2Fgpro%2Fuploads%2F2026%2F09%2F08125646%2FHow-To-Use-ChatGPT-GPT-6-Astra-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 05:33 UTC | #30025</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5mac.com</a> | <a href="https://openai.com/index/introducing-gpt-6-3-astra/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yijga1/gpt_63_astra_is_out/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></small></p><hr/><p>OpenAI has released GPT-6.3 Astra, its new flagship model designed for advanced coding, visual design, and professional workflows. The model introduces native perception of motion and sound, enabling it to interpret speech, audio, and action details simultaneously to enhance performance across complex tasks.</p><p>GPT-6.3 Astra features a persistent mode enabling independent task execution for hours or days, alongside improved coding and test-fixing capabilities. OpenAI is rolling out the model to ChatGPT and API users with a threefold usage increase for subscribers and faster API serving speeds.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3b.cashify.in%2Fgpro%2Fuploads%2F2026%2F09%2F08125646%2FHow-To-Use-ChatGPT-GPT-6-Astra-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 05:33 UTC | #30025</small>]]></content>
   </entry>
   <entry>
     <title>OpenAI Publishes GPT-6.3 Astra System Card Detailing Safety and Capabilities</title>

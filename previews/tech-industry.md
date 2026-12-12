@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>OpenAI Establishes First Mainland China Subsidiary in Shanghai</h2>
 <a name="story-29990"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftickernews.co%2Fwp-content%2Fuploads%2F2026%2F01%2Fmaxresdefault-153-1000x600.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has established its first mainland China subsidiary, a Shanghai-based supply chain management company named Aolian. Wholly owned through OAI International, the new corporate entity is designed to support the artificial intelligence developer's broader expansion into consumer electronics and hardware manufacturing operations.</p><p>The move underscores the company's deepening ties with Asian hardware manufacturing networks as it works on proprietary consumer devices. By establishing a local operational footprint, OpenAI aims to streamline component sourcing and production logistics for its upcoming hardware products in the highly competitive tech market.</p>
-<p>Dec 11 · <a href="https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/">reuters.com</a></p>
+<p>Dec 11 · <a href="https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yivxor/openai_sets_up_first_mainland_china_subsidiary/">r/technology</a></p>
 <br clear="all" />
 
 <h2>TSMC Spouses Launch New Businesses Amid Phoenix Expansion</h2>
