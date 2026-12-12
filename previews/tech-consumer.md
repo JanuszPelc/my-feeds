@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Netflix Secures US Broadcast Rights for 2030 and 2034 FIFA World Cups</h2>
+<a name="story-30021"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.designrush.com%2Farticles%2F954847%2Fconversions%2Fnetflix-fifa-world-cup-details.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Netflix has reportedly secured the US broadcast rights for the 2030 and 2034 FIFA World Cup tournaments in a deal valued between $3.75 billion and $4 billion. The streaming platform outbid competitors by roughly $700 million, shifting major tournament coverage away from traditional television networks.</p><p>Rival broadcaster Fox Sports criticized the agreement, warning that placing the tournament behind an exclusive streaming paywall threatens soccer momentum in the United States and reduces accessibility for fans. Netflix has increasingly pursued major sports rights, despite facing past technical criticisms and subscriber backlash over live broadcasts.</p>
+<p>Dec 11 · <a href="https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/">nypost.com</a></p>
+<br clear="all" />
+
 <h2>Game Developers Call for Free Palestine and Xbox Boycott at The Game Awards</h2>
 <a name="story-30036"><img src="https://wsrv.nl/?url=https%3A%2F%2Foutputlag.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fbig-walk-the-game-awards-2026-1-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>During The Game Awards ceremony, multiple game developers used their acceptance speeches to voice support for Palestine, breaking a multiyear industry trend. House House co-designer Jake Strasser and Yacht Club Games developers concluded their remarks by calling to free Palestine and urging an active boycott against Xbox.</p><p>Strasser's call highlighted Microsoft's ties to the Israeli Ministry of Defense, drawing a public response from Xbox noting its human rights commitments and recent service restrictions. The event follows prior controversies regarding political neutrality at the ceremony and the dissolution of its advisory Future Class program.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fviralmango.com%2Fblog%2Fwp-content%2Fuploads%2F2024%2F09%2Ftop_onlyfans-_earners-692x1024.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An in-depth examination of how top OnlyFans creators monetize parasocial relationships and personal intimacy rather than just explicit adult content, detailing the intense daily labor, targeted social media marketing, and complex management structures required to sustain exceptionally high earnings on the platform.</p><p>Focusing on creator Siri Dahl and the broader structural shift in the contemporary pornography industry, the feature highlights the increasingly blurred boundaries between private lives and digital products, alongside the controversial rise of management agencies employing third-party chatters to scale fan interactions.</p>
 <p>Dec 9 · <a href="https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yftds1/what_are_onlyfans_creators_really_selling/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50814242">hacker news</a></p>
-<br clear="all" />
-
-<h2>GameStop Exits Entire Bitcoin Position at a Loss</h2>
-<a name="story-29731"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcryptoslate.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fexec-384c222c-58d9-4950-bf40-d40e0d2f1d50-wordpress.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>GameStop sold $328.7 million worth of bitcoin during the quarter ended October 31, completely exiting the cryptocurrency position it originally established for approximately $500 million in 2025. According to the company's SEC quarterly filing, the remaining holdings were used to settle covered call options.</p><p>The retail company liquidated its digital assets at roughly 20 percent below its initial purchase price, concluding a volatile crypto strategy that previously involved pledging thousands of coins as collateral on Coinbase. The exit marks a definitive end to GameStop's corporate treasury experiment with bitcoin holdings.</p>
-<p>Dec 9 · <a href="https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price">coindesk.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm">sec.gov</a> | <a href="https://news.ycombinator.com/item?id=50816784">hacker news</a></p>
 <br clear="all" />
 
 ---
