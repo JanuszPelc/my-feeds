@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-12T12:14:00+00:00</updated>
+  <updated>2026-12-12T18:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Robert Smith Releases Miser Common Lisp Implementation</title>
+    <link href="https://www.stylewarning.com/posts/miser/" rel="alternate" />
+    <id>https://www.stylewarning.com/posts/miser/::v242</id>
+    <published>2026-12-12T18:09:00+00:00</published>
+    <updated>2026-12-12T18:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.stylewarning.com%2Fposts%2Fmiser%2Fmemory.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.stylewarning.com/posts/miser/">stylewarning.com</a> | <a href="https://lobste.rs/s/ya5mq2/miser_economical_common_lisp">lobsters</a></small></p><hr/><p>Robert Smith has introduced Miser, a new cross-platform ANSI Common Lisp implementation designed to reduce executable sizes and memory consumption. Featuring built-in tree shaking, a 'Hello, World' binary weighs around 1 megabyte, while the runtime avoids fixed heap limits by employing a dynamic, conservative heap growth strategy.</p><p>Built using portable bytecode, Miser runs on Windows, macOS, and Linux across x64 and ARM architectures. Although performance is slower than specialized compilers like SBCL on number-crunching tasks, it matches or outperforms alternatives like ECL and CLISP while maintaining full ANSI compliance and supporting complex projects like Coalton.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.stylewarning.com%2Fposts%2Fmiser%2Fmemory.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 00:54 UTC | #30101</small>]]></content>
+  </entry>
   <entry>
     <title>Portable Markdown Format Introduces Fixed Page Layouts for Documents</title>
     <link href="https://portablemarkdown.com" rel="alternate" />

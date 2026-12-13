@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Robert Smith Releases Miser Common Lisp Implementation</h2>
+<a name="story-30101"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.stylewarning.com%2Fposts%2Fmiser%2Fmemory.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Robert Smith has introduced Miser, a new cross-platform ANSI Common Lisp implementation designed to reduce executable sizes and memory consumption. Featuring built-in tree shaking, a 'Hello, World' binary weighs around 1 megabyte, while the runtime avoids fixed heap limits by employing a dynamic, conservative heap growth strategy.</p><p>Built using portable bytecode, Miser runs on Windows, macOS, and Linux across x64 and ARM architectures. Although performance is slower than specialized compilers like SBCL on number-crunching tasks, it matches or outperforms alternatives like ECL and CLISP while maintaining full ANSI compliance and supporting complex projects like Coalton.</p>
+<p>Dec 12 · <a href="https://www.stylewarning.com/posts/miser/">stylewarning.com</a> | <a href="https://lobste.rs/s/ya5mq2/miser_economical_common_lisp">lobsters</a></p>
+<br clear="all" />
+
 <h2>Portable Markdown Format Introduces Fixed Page Layouts for Documents</h2>
 <a name="story-30094"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F1908863%2F28227953-eb6eefa4-68a1-11e7-8769-96ea83facf3b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Portable Markdown is a document format combining standard Markdown syntax with fixed page layouts, embedded fonts, and precise styling rules. It uses UTF-8 text files ending with dedicated metadata, body, layout, and form sections to ensure consistent rendering across different devices without requiring pre-installed system typefaces.</p><p>The project provides a Rust reference implementation and an interactive web viewer for compiling, checking, and exporting documents to tagged PDF, SVG, or JSON. By recording precise word positions, the format enables software to preserve reading order, verify structural integrity, and maintain exact pagination for professional printing.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29975"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FoTtLUzKA.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Daniel Lemire argues that the official x86-64 microarchitecture levels (v2, v3, and v4) fail to accurately reflect real-world hardware capabilities. He points out that level v3 omits common instructions like carry-less multiplication and AES, while level v4 includes early processors with performance penalties and lacks later, essential instructions.</p><p>To fix these discrepancies, Lemire proposes new v2+, v3+, and v4+ tiers that align compiler targets with modern processors like Intel Westmere, Haswell, and Ice Lake. These revisions allow developers to safely utilize critical performance features without sacrificing compatibility on widely deployed hardware.</p>
 <p>Dec 10 · <a href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/">lemire.me</a> | <a href="https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50831660">hacker news</a></p>
-<br clear="all" />
-
-<h2>iDroid Open-Source Project Runs Unmodified iOS Natively on Android Devices</h2>
-<a name="story-29974"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F2rvs0jzveyo61.jpg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D5b50eac661fb5c8abbde3ef740fe2b32af48b352&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The iDroid open-source project enables users to run unmodified Apple iOS natively on arm64 Android devices inside an ordinary application. Operating without root access, system flashing, or CPU emulation, the software utilizes a custom kernel replacement called ikernel to intercept system calls and execute iOS processes directly on the host hardware.</p><p>Designed as an early-stage work in progress, iDroid supports hardware-accelerated graphics via Vulkan translation and shares the host device's network connection. While users can install unencrypted .ipa application builds and boot to the Home Screen within a minute, the project requires specific processor capabilities, substantial storage, and downloaded firmware.</p>
-<p>Dec 10 · <a href="https://github.com/tiann/iDroid">github.com</a> | <a href="https://news.ycombinator.com/item?id=50833569">hacker news</a></p>
 <br clear="all" />
 
 ---
