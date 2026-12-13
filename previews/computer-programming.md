@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Solène Builds Webcam Data Diode for Offline Computer</h2>
+<a name="story-30104"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.markertek.com%2FproductImage%2Falternate-2%2Fhi-res%2FSFX-SC24DR-0031B.JPG&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Solène has constructed a physical data diode using a webcam and a screen to transfer data in only one direction to an air-gapped Ubuntu desktop. Utilizing libcimbar software to flash animated color codes, the setup achieves practical transfer speeds of approximately thirty kilobytes per second without network connectivity.</p><p>The experiment involved deploying container images and managing packages using Bivouac while maintaining strict security rules that forbid network cards and external storage media. Although the project required custom scripting and meticulous calibration to automate transfers, it demonstrates a functional method for securely updating isolated systems.</p>
+<p>Dec 12 · <a href="https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html">dataswamp.org</a> | <a href="https://lobste.rs/s/3uabp6/offline_computer_fed_through_webcam_data">lobsters</a></p>
+<br clear="all" />
+
 <h2>EmacsConf 2026 Set for December 12 and 13</h2>
 <a name="story-30103"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd3f1iyfxxz8i1e.cloudfront.net%2Fcourses%2Fcourse_image%2Fe44045030ce5.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>EmacsConf 2026 is scheduled to take place online on December 12 and 13, 2026. The annual community conference focuses on GNU Emacs and Emacs Lisp, bringing together users and developers to discuss various aspects of the extensible text editor and its ecosystem through presentations and collaborative sessions.</p><p>Organizers are preparing the event schedule and welcoming community participation, volunteers, and discussion proposals. Maintaining its commitment to digital freedom, the conference will utilize an infrastructure powered entirely by free software for its streaming setup. Attendees can coordinate via mailing lists and the dedicated IRC channel.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgetnix.io%2Fog-what-is-nix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nix-quiz is an interactive web-based quiz designed to test knowledge of the Nix programming language. It features twelve specialized topic subpages covering advanced or complex language mechanics, along with a score counter and navigation controls for resetting, revealing answers, and advancing questions.</p><p>The application provides developers with a targeted way to evaluate their understanding of edge cases and specific features within the Nix ecosystem. The source code for the quiz is publicly available on GitHub under the Mozilla Public License 2.0.</p>
 <p>Dec 11 · <a href="https://figsoda.github.io/nix-quiz/">figsoda.github.io</a> | <a href="https://lobste.rs/s/lcytmk/nix_quiz">lobsters</a></p>
-<br clear="all" />
-
-<h2>Ben Joffe Develops 10x Faster Hebrew Date Algorithm</h2>
-<a name="story-29980"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.fivedoves.com%2Fletters%2Fmar2024%2FPicture1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Ben Joffe has introduced a highly optimized algorithm for converting a day-count into a Hebrew year, month, and day. Operating entirely within a native 32-bit scope, the new method achieves throughput speeds comparable to standard Gregorian date algorithms while completely bypassing traditional performance bottlenecks.</p><p>The Hebrew calendar presents unique computational challenges due to its intricate variations in year lengths and intercalary months. By employing a branchless, memory-free approach that avoids lookup tables, the open-source C++ implementation significantly outperforms existing software libraries that rely on heavy caching or conditional branching.</p>
-<p>Dec 10 · <a href="https://www.benjoffe.com/fast-hebrew-date">benjoffe.com</a> | <a href="https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm">lobsters</a></p>
 <br clear="all" />
 
 ---
