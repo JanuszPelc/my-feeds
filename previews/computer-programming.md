@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Critique of realloc Memory Management and the Case for In-Place Expansion</h2>
+<a name="story-30106"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.labri.fr%2Fperso%2Fbetrema%2Fwinnt%2Fimages%2Fheapmm_1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Jordan Rose argues that the C realloc function's mandatory memcpy semantics and memory movement are fundamentally flawed, wasting performance during resizes like hash table expansions and invalidating existing memory pointers. While convenient for simple vectors, this approach forces unnecessary copying and breaks references for self-referential or non-trivial data types.</p><p>Although alternative in-place resize functions exist in Windows, mimalloc, jemalloc, and Zig, standard C, POSIX, and Rust's allocator APIs lack native support. Overcoming this requires breaking ecosystem inertia and securing proper code generation support from compilers like LLVM to preserve pointer validity during expansion.</p>
+<p>Dec 12 · <a href="https://belkadan.com/blog/2026/12/realloc/">belkadan.com</a> | <a href="https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc">lobsters</a></p>
+<br clear="all" />
+
 <h2>Solène Builds Webcam Data Diode for Offline Computer</h2>
 <a name="story-30104"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.markertek.com%2FproductImage%2Falternate-2%2Fhi-res%2FSFX-SC24DR-0031B.JPG&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Solène has constructed a physical data diode using a webcam and a screen to transfer data in only one direction to an air-gapped Ubuntu desktop. Utilizing libcimbar software to flash animated color codes, the setup achieves practical transfer speeds of approximately thirty kilobytes per second without network connectivity.</p><p>The experiment involved deploying container images and managing packages using Bivouac while maintaining strict security rules that forbid network cards and external storage media. Although the project required custom scripting and meticulous calibration to automate transfers, it demonstrates a functional method for securely updating isolated systems.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29989"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.ably.io%2Fghost%2Fprod%2F2023%2F11%2Fbest-react-component-libraries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Evangelion UI is a React component library of 41 accessible components for building alarm, telemetry and control-room interfaces, styled after the NERV/MAGI screens of Neon Genesis Evangelion. The components ship in three themes — ORIGINAL, MODERN and MONO — are MIT licensed, and are intended to be copied directly into a project and modified rather than installed as a dependency.</p><p>The showcase page demonstrates the aesthetic in detail: bilingual English/Japanese labels, synchro-ratio and A.T. field gauges, phase monitors with drift and offset readouts, power-draw and core-output charts, sector telemetry tables with temperature and status codes, and combat-style checklists. It is distinct from NERV-UI, a separate Evangelion-inspired React library.</p>
 <p>Dec 11 · <a href="https://www.ff.bio/ui/evangelion">ff.bio</a> | <a href="https://news.ycombinator.com/item?id=50842081">hacker news</a></p>
-<br clear="all" />
-
-<h2>Nix-Quiz Programming Language Testing Tool Released</h2>
-<a name="story-29986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgetnix.io%2Fog-what-is-nix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nix-quiz is an interactive web-based quiz designed to test knowledge of the Nix programming language. It features twelve specialized topic subpages covering advanced or complex language mechanics, along with a score counter and navigation controls for resetting, revealing answers, and advancing questions.</p><p>The application provides developers with a targeted way to evaluate their understanding of edge cases and specific features within the Nix ecosystem. The source code for the quiz is publicly available on GitHub under the Mozilla Public License 2.0.</p>
-<p>Dec 11 · <a href="https://figsoda.github.io/nix-quiz/">figsoda.github.io</a> | <a href="https://lobste.rs/s/lcytmk/nix_quiz">lobsters</a></p>
 <br clear="all" />
 
 ---

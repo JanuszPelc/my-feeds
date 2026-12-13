@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-12T20:57:00+00:00</updated>
+  <updated>2026-12-12T21:00:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Critique of realloc Memory Management and the Case for In-Place Expansion</title>
+    <link href="https://belkadan.com/blog/2026/12/realloc/" rel="alternate" />
+    <id>https://belkadan.com/blog/2026/12/realloc/::v242</id>
+    <published>2026-12-12T21:00:00+00:00</published>
+    <updated>2026-12-12T21:00:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.labri.fr%2Fperso%2Fbetrema%2Fwinnt%2Fimages%2Fheapmm_1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://belkadan.com/blog/2026/12/realloc/">belkadan.com</a> | <a href="https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc">lobsters</a></small></p><hr/><p>Jordan Rose argues that the C realloc function's mandatory memcpy semantics and memory movement are fundamentally flawed, wasting performance during resizes like hash table expansions and invalidating existing memory pointers. While convenient for simple vectors, this approach forces unnecessary copying and breaks references for self-referential or non-trivial data types.</p><p>Although alternative in-place resize functions exist in Windows, mimalloc, jemalloc, and Zig, standard C, POSIX, and Rust's allocator APIs lack native support. Overcoming this requires breaking ecosystem inertia and securing proper code generation support from compilers like LLVM to preserve pointer validity during expansion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.labri.fr%2Fperso%2Fbetrema%2Fwinnt%2Fimages%2Fheapmm_1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 03:43 UTC | #30106</small>]]></content>
+  </entry>
   <entry>
     <title>Solène Builds Webcam Data Diode for Offline Computer</title>
     <link href="https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html" rel="alternate" />
