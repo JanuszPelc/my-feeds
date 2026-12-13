@@ -58,7 +58,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Ruby Central and André Arko Reach Agreement to End Dispute</h2>
 <a name="story-30090"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2025%2F09%2F22%2Fruby-centrals-attack-on-rubygems%2Fimg-snap0587_m.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ruby Central and former maintainer André Arko have signed a mutual release, officially ending their long-running dispute regarding the governance and stewardship of RubyGems and Bundler. Board President Ran Craycraft announced the settlement following direct conversations held during the SF Ruby conference in San Francisco.</p><p>The resolution follows a turbulent period of community friction surrounding repository ownership and transitions involving Ruby core. Craycraft expressed optimism about Ruby Central's future, highlighting ongoing engineering support through the Ruby Alliance and preparations for the upcoming RubyConf event following the closure of the dispute.</p>
-<p>Dec 12 · <a href="https://rubycentral.org/news/an-agreement-and-whats-next/">rubycentral.org</a> | <a href="https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next">lobsters</a></p>
+<p>Dec 12 · <a href="https://rubycentral.org/news/an-agreement-and-whats-next/">rubycentral.org</a> | <a href="https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50872758">hacker news</a></p>
 <br clear="all" />
 
 <h2>Thomas Ptacek Examines L4 Microkernel Architecture and Toy Implementation</h2>
