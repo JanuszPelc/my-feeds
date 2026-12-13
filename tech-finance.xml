@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-12T21:04:00+00:00</updated>
+  <updated>2026-12-13T10:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Moscow-Based Fintech A7 Moved $10 Billion in USDT to Evade Sanctions, Leaks Show</title>
+    <link href="https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328" rel="alternate" />
+    <id>https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328::v242</id>
+    <published>2026-12-13T10:22:00+00:00</published>
+    <updated>2026-12-13T10:22:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Felliptic-assets.ryze.uk%2Fcdn-cgi%2Fimage%2Fq%3D80%2Cw%3D800%2Ch%3D556%2Fhttps%3A%2F%2Fd13k95gd4bp92z.cloudfront.net%2Fimages%2Farticle-images%2Fundefined-Sep-26-2025-09-37-32-7392-AM_2026-07-14-163742_dxiv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328">ft.com</a></small></p><hr/><p>Leaked documents indicate that Moscow-based fintech A7 operated a Kremlin-backed network that transferred over $10 billion worth of the stablecoin USDT in the six months leading up to August 2025. The operation heavily utilized cryptocurrency to help Russian businesses finance imports and bypass Western economic sanctions.</p><p>The findings highlight the growing role of digital assets in facilitating large-scale sanctions evasion and international financial flows. Western intelligence officials and blockchain analytics firms have increasingly scrutinized these networks, noting their use of stablecoins to obscure illicit transactions and maintain access to global markets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Felliptic-assets.ryze.uk%2Fcdn-cgi%2Fimage%2Fq%3D80%2Cw%3D800%2Ch%3D556%2Fhttps%3A%2F%2Fd13k95gd4bp92z.cloudfront.net%2Fimages%2Farticle-images%2Fundefined-Sep-26-2025-09-37-32-7392-AM_2026-07-14-163742_dxiv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 16:16 UTC | #30113</small>]]></content>
+  </entry>
   <entry>
     <title>Zoomlogi Raises $28 Million to Scale Biopharma Logistics Platform</title>
     <link href="https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>India Mandates SIM Binding for Messaging Apps Starting January</h2>
+<a name="story-30114"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D12AQEwlPqq6lhYzg%2Farticle-cover_image-shrink_720_1280%2FB4DZraZw1dJcAI-%2F0%2F1764600788330%3Fe%3D2147483647%26v%3Dbeta%26t%3DDTyG3UlLTTcxNxNz9-84NBABr7ymp02poZXy3nTcFRI&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>India’s Department of Telecommunications announced that messaging applications such as WhatsApp and Telegram must enforce strict SIM binding for new user accounts starting January 1. The directive requires accounts to be permanently linked to the physical SIM card installed in a device to effectively curb escalating cyber fraud.</p><p>The regulatory mandate also introduces tightened compliance protocols for existing account holders, prompting extensive industry discussions regarding technical implementation feasibility and potential disruptions to multi-device access. Authorities designed the policy to enhance national digital security by preventing unauthorized account cloning and remote scam operations.</p>
+<p>Dec 13 · <a href="https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/">reuters.com</a> | <a href="https://www.dot.gov.in/static/uploads/2025/12/4599a9925468a2648d43e3ff724e7f0c.pdf">dot.gov.in</a></p>
+<br clear="all" />
+
 <h2>Seagate Sells Out Next Year&#x27;s HDD Supply Amid Persistent Shortages and Rising Prices</h2>
 <a name="story-30110"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.diskpart.com%2Fscreenshot%2Fen%2Fothers%2Fothers%2Fhdd-ssd-price-trend.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Seagate has reportedly sold out its entire hard disk drive production volume for the coming year, locking in delivery schedules and pricing amid a prolonged industry-wide shortage. Executive vice president and CFO Gianluca Romano stated that customer demand remains exceptionally high, with no price ceiling yet encountered.</p><p>Speaking at a recent technology conference, Romano noted that pre-committed purchase orders now cover multiple quarters. Any remaining supply is auctioned off at elevated rates to gauge ongoing market demand. This sustained pricing power has driven significant margin expansion for the manufacturer during the ongoing shortage.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30045"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b089f580b69407d788a6f7d%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI is reportedly signaling to the IPO industry that it aims to go public in the first half of 2027. Following Anthropic's successful market debut and strong post-IPO performance, executives are optimistic about meeting investor demand and securing a valuation exceeding its previous capital raise.</p><p>While Anthropic leveraged an enterprise-focused model to achieve a high valuation, OpenAI remains more consumer-oriented with less predictable revenue growth. Additionally, a potential valuation disconnect exists between private markets and public stock exchanges, posing a challenge as the company pursues massive capital to fund its compute infrastructure.</p>
 <p>Dec 12 · <a href="https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12">businessinsider.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Co-Founder Tom Brown Gifts Personal Shares to U.S. Children</h2>
-<a name="story-30028"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-62665344%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic co-founder and chief compute officer Tom Brown and his wife are donating their personal company shares to approximately 20 million American children through Trump Accounts. The announcement follows Anthropic's recent initial public offering and builds on similar share-pledging initiatives by other major tech executives.</p><p>Children born between 2022 and 2026 are slated to receive the gift shares. The move highlights growing philanthropic commitments among tech leadership following massive industry valuations, while also signaling a warming relationship between the artificial intelligence company and the federal administration.</p>
-<p>Dec 12 · <a href="https://www.axios.com/2026/12/11/anthropic-shares-trump-announts">axios.com</a> | <a href="https://x.com/NotTomBrown/status/2131402783832056235?s=20">x.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Moscow-Based Fintech A7 Moved $10 Billion in USDT to Evade Sanctions, Leaks Show</h2>
+<a name="story-30113"><img src="https://wsrv.nl/?url=https%3A%2F%2Felliptic-assets.ryze.uk%2Fcdn-cgi%2Fimage%2Fq%3D80%2Cw%3D800%2Ch%3D556%2Fhttps%3A%2F%2Fd13k95gd4bp92z.cloudfront.net%2Fimages%2Farticle-images%2Fundefined-Sep-26-2025-09-37-32-7392-AM_2026-07-14-163742_dxiv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Leaked documents indicate that Moscow-based fintech A7 operated a Kremlin-backed network that transferred over $10 billion worth of the stablecoin USDT in the six months leading up to August 2025. The operation heavily utilized cryptocurrency to help Russian businesses finance imports and bypass Western economic sanctions.</p><p>The findings highlight the growing role of digital assets in facilitating large-scale sanctions evasion and international financial flows. Western intelligence officials and blockchain analytics firms have increasingly scrutinized these networks, noting their use of stablecoins to obscure illicit transactions and maintain access to global markets.</p>
+<p>Dec 13 · <a href="https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328">ft.com</a></p>
+<br clear="all" />
+
 <h2>Zoomlogi Raises $28 Million to Scale Biopharma Logistics Platform</h2>
 <a name="story-30089"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FjfOAXczF2Xxj8zdItDwwYhzNMs.png%3Fscale-down-to%3D1024%26width%3D2027%26height%3D1500&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Zoomlogi secured $28 million in combined seed and Series A funding to expand its artificial intelligence-powered logistics platform. Co-founders Olivier Causse and Saad Shahzad announced the financing exclusively, highlighting the company's focus on managing increasingly sensitive, expensive, and complex pharmaceutical shipments across global supply chains.</p><p>As modern therapeutics require strict temperature control and precise timing, shipping delays or failures carry severe clinical consequences. The newly acquired capital will help the startup scale its operations to meet rising industry demand for reliable, specialized healthcare logistics solutions that prevent costly supply chain disruptions.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Tacit Labs Secures $48 Million Series A Funding Led by a16z and Sequoia</h2>
 <p>Tacit Labs, an artificial intelligence and life sciences research lab, has secured $48 million in a Series A funding round. The financing was co-led by venture capital firms a16z and Sequoia, with additional participation from Zetta, Basecase, Otherwise, and Entrepreneurs First.</p><p>Founded by Anne Marie Droste and Nicole Fitzgerald, the startup aims to accelerate drug discovery by developing agentic workflows and pushing frontier model capabilities. The team previously collaborated with OpenAI to publish LifeSciBench, a benchmark evaluating how AI models perform across modern therapeutic development tasks.</p>
 <p>Dec 10 · <a href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/">fortune.com</a></p>
-<br clear="all" />
-
-<h2>Conduct Raises $100 Million in Series B at $1.35 Billion Valuation</h2>
-<a name="story-29906"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwiki.aiimpacts.org%2F_media%2Fwiki%2Fai_timelines%2Fai_inputs%2Fmonthly_funding_for_ai_and_software.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Conduct, a startup founded by former Palantir executives to help large enterprises manage and update legacy software using AI, has raised $100 million in a funding round led by Iconiq. The investment values the London and New York-based company at $1.35 billion, marking a significant valuation jump in under six months.</p><p>Unlike developer-focused coding tools, Conduct focuses on the preparatory analysis required before making large-scale enterprise software changes. The company connects to systems like SAP and Oracle to assist with major enterprise upgrades and modernization projects, serving prominent clients such as Rio Tinto, DHL, and Daimler Truck.</p>
-<p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
