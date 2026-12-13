@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Rise of AI-Generated Viking Slop and Historical Misinformation Online</h2>
+<a name="story-30138"><img src="https://wsrv.nl/?url=https%3A%2F%2Fviking.style%2Fwp-content%2Fuploads%2F2023%2F04%2FVikings-Origin.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI-generated videos and songs featuring Viking themes, colloquially known as Viking slop, are circulating widely on social media platforms like TikTok. These synthetic tracks and clips often depict emotional scenes of fathers and sons preparing for battle, pulling millions of views and blending catchy audio with fabricated historical narratives.</p><p>Historians and medieval scholars note that this imagery mirrors far-right and white supremacist co-optation of Norse symbolism, emphasizing a toxic masculine archetype protecting an idealized West against perceived threats. Critics warn that such polished generative AI content accelerates the passive adoption of historical misinformation among unsuspecting internet audiences.</p>
+<p>Dec 13 · <a href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Sonera Raises $126 Million in Growth Investment from Silversmith</h2>
 <a name="story-30117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fventureburn.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSonera-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Communications technology firm Sonera has secured $126 million in growth capital from Silversmith to expand its compliance and outbound call deliverability platform. The company also announced the appointment of Chris Hecht, a former executive at Databricks and Salesforce, as its new chief executive officer.</p><p>The funding will support the rollout of OneSonera, a unified platform combining compliance, deliverability, and customer engagement tools designed for enterprise communications and emerging AI agents. Formed through the merger of Contact Center Compliance and Pure CallerID, Sonera screens billions of phone numbers monthly to help businesses manage regulatory risks.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30066"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftelecomlead.com%2Fwp-content%2Fuploads%2F2025%2F09%2FEric-Xu-Huaweis-Rotating-Chairman.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Huawei Technologies Co. announced that shipments of its Ascend artificial intelligence computing products surpassed one million units in 2026, significantly exceeding initial corporate expectations. Rotating Chairman Eric Xu revealed this production milestone during a keynote speech delivered at the company's annual global core supplier conference.</p><p>Xu projected that Ascend sales will increase tenfold over the next five years amid strong domestic demand. He emphasized that supply shortages will continue to constrain operational growth, urging partner suppliers to scale up production capacity and accelerate the development of reliable domestic component alternatives.</p>
 <p>Dec 12 · <a href="https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Delays Unveiling of Jony Ive-Designed Hardware Device to 2027</h2>
-<a name="story-30054"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gadgets360cdn.com%2Flarge%2Fai_device_openai_jony_ive_ben_geskin_x_1747973368775.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has delayed the planned 2026 public unveiling of its highly anticipated consumer hardware device to 2027. During a recent press call, CEO Sam Altman confirmed the schedule shift and urged reporters to avoid publishing potential leaks about the screenless AI companion device being developed alongside former Apple designer Jony Ive.</p><p>The hardware effort has faced complications, including manufacturing friction tied to an ongoing trade secrets lawsuit with Apple. Meanwhile, competitors like Meta have already entered the AI hardware market. OpenAI intends to integrate the device with its Dots agentic assistant, targeting consumer and enterprise revenue streams ahead of an expected initial public offering.</p>
-<p>Dec 12 · <a href="https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/">fortune.com</a></p>
 <br clear="all" />
 
 ---
