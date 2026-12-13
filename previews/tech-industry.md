@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Peru&#x27;s Central Bank Pilots TAPP, an Open Payments Platform Aimed at Yape&#x27;s Dominance</h2>
+<a name="story-30109"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.amny.com%2Fwp-content%2Fuploads%2F2024%2F03%2F20240320_112913.jpg%3Fresize%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Peru's central bank is piloting TAPP, an open, UPI-inspired instant payments platform that lets users pay directly from any participating wallet, opening a digital payments market long dominated by Yape, which is used by roughly half the population. Banks and fintechs must be certified to join the network.</p><p>The BCRP scheduled the controlled pilot for late December 2026, following a closed test with a small group of participants and about a dozen firms preparing to join, including BBVA Perú. TAPP is the next phase of Peru's payments interoperability push, which linked Yape and Plin in 2023 under the central bank's interoperability strategy.</p>
+<p>Dec 13 · <a href="https://www.bloomberg.com/news/features/2026-12-11/peru-fintechs-digital-wallet-yape-is-about-to-get-more-competition">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Japan&#x27;s Elderly Companion Robot Market Projected to Reach $16.7 Billion by 2034</h2>
 <a name="story-30092"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gov-online.go.jp%2Feng%2Fpublicity%2Fbook%2Fhlj%2Fhtml%2F202106%2Fimg%2Fimg_10_01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Older adults in Japan are increasingly turning to companion robots such as Groove X’s Lovot and Sharp’s Poketomo for emotional comfort and care. This trend highlights a growing reliance on artificial intelligence and robotics to address social isolation and caregiving shortages among aging populations.</p><p>The global market for robotic elderly companions is expanding rapidly, with projections estimating it will triple to $16.7 billion by 2034. These devices offer interactive features designed to simulate affection, providing a glimpse into how humans may increasingly live and form emotional bonds alongside machines.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30051"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.automotiveworld.com%2Fapp%2Fuploads%2F2026%2F12%2F11085625%2Fhyprlabs-robo-courier-1024x515.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hyprlabs has unveiled Roobot, an autonomous delivery robot designed to ferry food from restaurants to consumers. Founded by former Zoox CEO Tim Kentley-Klay, the startup spent four years developing the machine, which features a transformer design allowing it to shift between an upright mobile configuration and a compact storage mode.</p><p>The company plans a zero-delivery-fee business model for customers, charging restaurants a flat ten percent commission instead. Capable of traveling up to 25 miles per hour across roads, sidewalks, and indoor environments, Roobot is currently undergoing manufacturing in Germany ahead of an anticipated United States pilot program next year.</p>
 <p>Dec 12 · <a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/">techcrunch.com</a> | <a href="https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier.">businesswire.com</a></p>
-<br clear="all" />
-
-<h2>SpaceX Plans 64-Foot Wall Around Southaven Data Center to Mitigate Noise</h2>
-<a name="story-30038"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcostar.brightspotcdn.com%2Fdims4%2Fdefault%2F3bb9a02%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F2100x1457%2B0%2B0%2Fresize%2F2100x1457%21%2Fquality%2F100%2F%3Furl%3Dhttp%3A%2F%2Fcostar-brightspot.s3.us-east-1.amazonaws.com%2Fd9%2Fb5%2Fdab61b05425e96433682ecf6b23c%2Ftva.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SpaceX is planning to construct a 64-foot wall around the power plant feeding its Colossus data centers in Southaven, Mississippi. According to the city's mayor, the structure aims to mitigate persistent noise levels that have drawn prolonged complaints and a lawsuit from nearby residents.</p><p>While the proposed wall may reduce acoustic disturbances, it is not expected to address significant air pollution concerns linked to the facility's gas turbines. Recent studies indicate the site emits high levels of nitrogen oxide, highlighting ongoing tensions between rapid technological expansion and environmental regulations.</p>
-<p>Dec 11 · <a href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
