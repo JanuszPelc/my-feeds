@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Andrew Sutherland Reports Successful Verification of Extended Riemann Hypothesis in Lean</h2>
+<a name="story-30125"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F07785326d9f493d323b729166ff7ad8f2b5c59299f6600a539e2a8a241bc9d1a%2Fbridgerlogan9%2Friemann-hypothesis-lean&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Andrew Sutherland at MIT has published verification results confirming that the Lean formalizations for OpenAI's Extended Riemann Hypothesis and Hecke-Artin challenges pass all kernel checks. Running on an AWS machine using Lean 4, the verified proofs span over two thousand modules and thousands of lines of code.</p><p>The verification process utilized independent replay tools including leanchecker and lean4lean to validate the source code and ensure the theorems depend only on standard foundational axioms. While confirming that the code compiles successfully, the checks do not independently verify whether the statements precisely match the underlying mathematical literature.</p>
+<p>Dec 12 · <a href="https://math.mit.edu/~drew/erh/">math.mit.edu</a> | <a href="https://news.ycombinator.com/item?id=50870672">hacker news</a></p>
+<br clear="all" />
+
 <h2>New Jersey Online Gambling Growth Triggers Addiction and Debt Crisis</h2>
 <a name="story-30096"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia-cldnry.s-nbcnews.com%2Fimage%2Fupload%2Ft_fit-760w%2Cf_avif%2Cq_auto%3Abest%2Frockcms%2F2026-12%2F261203-online-gambling-addiction-main-v2-cs-c3eefc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An NBC News investigation reveals that New Jersey's eight-year online gambling boom has driven many residents into severe debt, compulsive addiction, and financial ruin. Utilizing exclusive data, the report highlights how accessible digital sports betting and casino apps have led individuals to drain savings and compromise their personal lives.</p><p>The findings underscore growing concerns over the societal costs of legalized digital wagering as states across the country increasingly embrace online betting. While proponents point to tax revenue and economic growth, public health advocates warn that ubiquitous smartphone access accelerates compulsive behaviors and deepens financial vulnerabilities among players.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29803"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pewresearch.org%2Fwp-content%2Fuploads%2Fsites%2F20%2F2026%2F11%2FPI_26.11.09_AIFUTUREIMPACT-dot-plot.png%3Fw%3D640&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Pew Research Center survey of U.S. adults conducted in October 2026 reveals that public sentiment toward artificial intelligence has grown significantly more negative. The share of Americans anticipating detrimental effects over the next two decades increased sharply across multiple sectors, particularly regarding environmental impact and K-12 education.</p><p>Young adults under thirty are driving this shift, showing dramatic increases in skepticism since 2024. Furthermore, approximately 72 percent of Americans now believe AI development is advancing too rapidly, while a growing portion expects the technology to pose major existential risks to humanity in the future.</p>
 <p>Dec 9 · <a href="https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/">pewresearch.org</a></p>
-<br clear="all" />
-
-<h2>Citadel Securities and Ramp Data Suggest AI Jevons Paradox Is Fading</h2>
-<a name="story-29831"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FOpenAI-and-Anthropic-diverge-in-latest-month.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Recent data from Citadel Securities and corporate spending platform Ramp indicates that the Jevons paradox assumption underpinning the artificial intelligence infrastructure boom is losing momentum. Although overall consumption has surged, total token spending has flattened as intense competition drives down average prices.</p><p>Enterprises are also growing more selective as adoption matures, with spending growth slowing significantly after the first year and businesses frequently switching between multiple model providers. These trends complicate efforts by artificial intelligence firms to translate high user demand into durable revenue growth.</p>
-<p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/">techcrunch.com</a> | <a href="https://econlab.substack.com/p/ai-index-dec-2026">econlab.substack.com</a></p>
 <br clear="all" />
 
 ---
