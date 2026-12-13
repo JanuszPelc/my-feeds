@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>New Jersey Online Gambling Growth Triggers Addiction and Debt Crisis</h2>
+<a name="story-30096"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia-cldnry.s-nbcnews.com%2Fimage%2Fupload%2Ft_fit-760w%2Cf_avif%2Cq_auto%3Abest%2Frockcms%2F2026-12%2F261203-online-gambling-addiction-main-v2-cs-c3eefc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An NBC News investigation reveals that New Jersey's eight-year online gambling boom has driven many residents into severe debt, compulsive addiction, and financial ruin. Utilizing exclusive data, the report highlights how accessible digital sports betting and casino apps have led individuals to drain savings and compromise their personal lives.</p><p>The findings underscore growing concerns over the societal costs of legalized digital wagering as states across the country increasingly embrace online betting. While proponents point to tax revenue and economic growth, public health advocates warn that ubiquitous smartphone access accelerates compulsive behaviors and deepens financial vulnerabilities among players.</p>
+<p>Dec 12 · <a href="https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631">nbcnews.com</a></p>
+<br clear="all" />
+
 <h2>Casey Handmer Finds Reused Images in Alzheimer&#x27;s Research Papers</h2>
 <a name="story-30112"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbigthink.com%2Fwp-content%2Fuploads%2F2026%2F04%2FCasey-Handmar-profile-01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researcher Casey Handmer used an AI-assisted image-matching engine to audit open-access papers from the top 200 most-cited Alzheimer's research groups. The analysis identified apparent image recycling and data duplication across multiple prominent publications, building on a field already plagued by high-profile scandals and retractions.</p><p>While the audit highlights widespread potential errors rather than definitively proving deliberate fraud, it underscores persistent vulnerabilities in a heavily funded research area that has struggled with slow progress and unreliable data. Handmer notes that automated tools make such large-scale literature screenings exponentially faster and cheaper.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29831"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FOpenAI-and-Anthropic-diverge-in-latest-month.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent data from Citadel Securities and corporate spending platform Ramp indicates that the Jevons paradox assumption underpinning the artificial intelligence infrastructure boom is losing momentum. Although overall consumption has surged, total token spending has flattened as intense competition drives down average prices.</p><p>Enterprises are also growing more selective as adoption matures, with spending growth slowing significantly after the first year and businesses frequently switching between multiple model providers. These trends complicate efforts by artificial intelligence firms to translate high user demand into durable revenue growth.</p>
 <p>Dec 9 · <a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/">techcrunch.com</a> | <a href="https://econlab.substack.com/p/ai-index-dec-2026">econlab.substack.com</a></p>
-<br clear="all" />
-
-<h2>New Self-Cleaning Materials Could Make Solar Panels More Efficient</h2>
-<a name="story-29816"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscx1.b-cdn.net%2Fcsz%2Fnews%2F800%2F2019%2F21-2-researchersd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Dust accumulation on solar panels causes billions of dollars in economic losses annually worldwide. Researchers recently combined physical experiments with computational simulations to examine how water droplets capture and remove surface particles, demonstrating that successful particle removal depends on a direct competition between capillary and friction forces.</p><p>The findings indicate that maximizing water repellency alone does not ensure optimal cleaning performance. Instead, materials featuring low particle-surface friction, such as specific silicone polymers, deliver superior cleaning efficiency and durability, which could significantly enhance solar energy generation and simplify maintenance for hard-to-reach architectural windows.</p>
-<p>Dec 9 · <a href="https://theconversation.com/new-self-cleaning-materials-could-make-solar-panels-more-efficient-297907">theconversation.com</a></p>
 <br clear="all" />
 
 ---
