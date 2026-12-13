@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Six String Audio Releases Ultimate Rock Guitar 2.0 for Kontakt</h2>
+<a name="story-30141"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fa%2Fa1b2n3%2F20241224%2F20241224143930.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Six String Audio has released version 2.0 of Ultimate Rock Guitar for Native Instruments Kontakt. The major update introduces a completely redesigned graphical user interface along with new creative performance features and expanded sound-shaping tools for music producers.</p><p>The update adds tremolo pick tapping as a new articulation, replicating the sharp, overtone-rich solo technique popularized by Joe Satriani. Furthermore, users can load custom cabinet impulse responses and save entire effect racks within the completely redesigned effects section.</p>
+<p>Dec 13 · <a href="https://www.kvraudio.com/news/six-string-audio-updates-ultimate-rock-guitar-to-v2-0-for-kontakt-70535?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70535">kvraudio.com</a> | <a href="https://sixstringaudio.com/home/urg6-2/">sixstringaudio.com</a></p>
+<br clear="all" />
+
+<h2>Authentic Soundware Releases Christmas Toolkit for Kontakt</h2>
+<a name="story-30140"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fso-xmas-800px.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Authentic Soundware has released the Christmas Toolkit, a sample library designed for the full version of Native Instruments Kontakt. Recorded at Sear Sound Studios using both vintage and modern microphones, the library features chimes, a glockenspiel, and five unique sets of sleigh bells intended for holiday-themed music production.</p><p>Created to blend seamlessly with the developer's existing Space Age Orchestra collection, the instrument library draws stylistic inspiration from classic 1950s and 1960s Christmas music. It is available at an introductory price of $29 through December 25, 2026, prior to returning to its regular price of $39.</p>
+<p>Dec 13 · <a href="https://www.kvraudio.com/news/authentic-soundware-releases-christmas-toolkit-for-kontakt-70534?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70534">kvraudio.com</a> | <a href="https://authentic-soundware.com/products/christmas-toolkit">authentic-soundware.com</a></p>
+<br clear="all" />
+
 <h2>RiverFlux Audio Updates Relic Free Effect Bundle to 22 Plugins</h2>
 <a name="story-30127"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F10%2Frelic-riverflux-1536x439.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>RiverFlux Audio has updated its free Relic effect collection to version 0.5.5, adding the RF-37 tape machine and the RF-3A optical leveling amplifier. These additions expand the total bundle size to 22 plugins, incorporating valve recorder emulation and automatic attack and release compression features.</p><p>The update also introduces a unified Relic Hub window for managing skins and settings, a compressor analysis view, and improved parameter smoothness. Compatible with major plugin formats across Windows, macOS, and Linux, the entire bundle remains available as a free download through the developer's store page.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29932"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYG_9Ekgfbbc%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer DAWJunkie has released DSS-130SE, a free software synthesizer inspired by the 1987 Yamaha PSS-130 consumer keyboard. Available as an AU and VST plugin for macOS and Windows systems, the virtual instrument recreates the distinctive retro character and nostalgic lo-fi tones of the original hardware.</p><p>The plugin features classic onboard sounds such as piano, xylophone, violin, and clarinet, paired with modern sound-shaping tools including an ADSR envelope, resonant filter, compression, reverb, delay, and a Crunch effect. It includes factory presets specifically tailored for chiptune and vintage electronic music production.</p>
 <p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/">bedroomproducersblog.com</a> | <a href="https://dawjunkie.com/op/free-dss130se/">dawjunkie.com</a></p>
-<br clear="all" />
-
-<h2>Sfoor Labs Launches SL Studio Music Workspace App for iOS and Mac</h2>
-<a name="story-29905"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsfoorlabs.com%2Fplugins%2Fassets%2Fplugin-media%2Fflux-fl-studio.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sfoor Labs has released SL Studio, a new digital audio workstation designed for iPhone, iPad, and Mac. The app combines beatmaking, sampling, MIDI editing, arrangement, and mixing tools into a single mobile and desktop workflow, allowing users to develop musical ideas from initial creation to final export.</p><p>The mobile version is free to download, with paid tiers required for track exporting and extended plugin bundles. Production features include a channel rack for drum sequencing, a smart slice tool for chopping loops, a piano roll for melodies, and a comprehensive mixer with track automation and effects.</p>
-<p>Dec 10 · <a href="https://musictech.com/news/gear/sl-studio-sfoor-labs/">musictech.com</a> | <a href="https://sfoorlabs.com/sl-studio/">sfoorlabs.com</a></p>
-<br clear="all" />
-
-<h2>Universal Audio Launches UA Universe Public Beta for Custom LUNA Tools</h2>
-<a name="story-29903"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fua-universe%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Universal Audio has launched a public beta for UA Universe, a new platform that enables users to create, share, and download custom tools for its LUNA digital audio workstation. Utilizing natural language prompts and AI coding assistants via LUNA Builder, producers can modify workflows and integrate plugins.</p><p>The platform provides access to nearly all LUNA features alongside UAD and third-party plugins. Creators can publish their add-ons to collect community feedback and track usage analytics. Universal Audio positions the system as a stable, professionally supported alternative to isolated AI-generated coding efforts for music production.</p>
-<p>Dec 10 · <a href="https://musictech.com/news/gear/universal-audio-ua-universe/">musictech.com</a> | <a href="https://universe.uaudio.com/">universe.uaudio.com</a></p>
 <br clear="all" />
 
 ---
