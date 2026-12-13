@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>RiverFlux Audio Updates Relic Free Effect Bundle to 22 Plugins</h2>
+<a name="story-30127"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F10%2Frelic-riverflux-1536x439.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>RiverFlux Audio has updated its free Relic effect collection to version 0.5.5, adding the RF-37 tape machine and the RF-3A optical leveling amplifier. These additions expand the total bundle size to 22 plugins, incorporating valve recorder emulation and automatic attack and release compression features.</p><p>The update also introduces a unified Relic Hub window for managing skins and settings, a compressor analysis view, and improved parameter smoothness. Compatible with major plugin formats across Windows, macOS, and Linux, the entire bundle remains available as a free download through the developer's store page.</p>
+<p>Dec 13 · <a href="https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/">bedroomproducersblog.com</a> | <a href="https://shop.riverfluxaudio.com/l/Relic">shop.riverfluxaudio.com</a></p>
+<br clear="all" />
+
 <h2>APU Software Updates Loudness Series to v6.1.7</h2>
 <a name="story-30062"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdemo-sync-720p.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>APU Software has updated its entire Loudness Series—including Loudness Sync, Leveler, TrueGain, Contour, Spectrum Analyzer, Meter, Compressor, Dynamics Optimizer, and Limiter—to version 6.1.7. The update introduces numerous improvements, particularly focusing on ARA stability, memory usage optimization, and bug fixes across multiple Digital Audio Workstations.</p><p>Key changes involve significantly faster analysis times, per-panel sidechain configurations replacing previous companion display options, and crash fixes related to mixed sample rates and multi-channel audio in hosts like Nuendo and REAPER. Additionally, the developers have reset the trial period for all users across the entire plugin suite.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29903"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fua-universe%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Universal Audio has launched a public beta for UA Universe, a new platform that enables users to create, share, and download custom tools for its LUNA digital audio workstation. Utilizing natural language prompts and AI coding assistants via LUNA Builder, producers can modify workflows and integrate plugins.</p><p>The platform provides access to nearly all LUNA features alongside UAD and third-party plugins. Creators can publish their add-ons to collect community feedback and track usage analytics. Universal Audio positions the system as a stable, professionally supported alternative to isolated AI-generated coding efforts for music production.</p>
 <p>Dec 10 · <a href="https://musictech.com/news/gear/universal-audio-ua-universe/">musictech.com</a> | <a href="https://universe.uaudio.com/">universe.uaudio.com</a></p>
-<br clear="all" />
-
-<h2>Kohina Audio Releases Keyspike Free Multiband Drum Shaper</h2>
-<a name="story-29898"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTnhZNNL8Ui4%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Kohina Audio has released Keyspike, a free multiband envelope shaper and gate plugin designed for Windows and macOS. The software allows producers to split audio signals into up to six bands and draw custom envelopes to independently shape transient attacks, sustain, and decay for drum tracks.</p><p>Developed by Joel Lindfors, the plugin features audio-based trigger detection for drums, a file analysis mode, tempo-synced envelopes, and MIDI triggering options. Available under a name-your-price model starting at zero euros, the VST3, AU, and AAX compatible tool includes offline license activation covering up to three user computers.</p>
-<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/">bedroomproducersblog.com</a> | <a href="https://kohina.audio/keyspike/">kohina.audio</a></p>
 <br clear="all" />
 
 ---
