@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Zoomlogi Raises $28 Million to Scale Biopharma Logistics Platform</h2>
+<a name="story-30089"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FjfOAXczF2Xxj8zdItDwwYhzNMs.png%3Fscale-down-to%3D1024%26width%3D2027%26height%3D1500&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Zoomlogi secured $28 million in combined seed and Series A funding to expand its artificial intelligence-powered logistics platform. Co-founders Olivier Causse and Saad Shahzad announced the financing exclusively, highlighting the company's focus on managing increasingly sensitive, expensive, and complex pharmaceutical shipments across global supply chains.</p><p>As modern therapeutics require strict temperature control and precise timing, shipping delays or failures carry severe clinical consequences. The newly acquired capital will help the startup scale its operations to meet rising industry demand for reliable, specialized healthcare logistics solutions that prevent costly supply chain disruptions.</p>
+<p>Dec 12 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m">axios.com</a></p>
+<br clear="all" />
+
 <h2>Kaon Launches With $265M to Decode Brain Activity</h2>
 <a name="story-30080"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgproxy.divecdn.com%2FD84p5WaI7cfvAKE1k4ohhaHqrSDcPSAffP6hlsdKY8U%2Fg%3Ace%2Frs%3Afill%3A1200%3A675%3A1%2FZ3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eV8xOTgwMzU3OTQ2XzEyODB4NzIwXzEuanBn.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Brain technology startup Kaon has launched out of stealth mode with $265 million in funding. Founded by Eddie Chang and Peng Cong, the company aims to develop artificial intelligence models that decode human neural activity, initially focusing on helping paralyzed patients regain their ability to speak.</p><p>The financing round was led by institutional backers including Andreessen Horowitz and UC Investments, with additional participation from Cerberus, Radical Ventures, and Blue Owl Healthcare Opportunities. Beyond speech restoration, the startup's brain-computer interface technology intends to address various neurological and psychiatric conditions by mapping complex brain signals.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29906"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwiki.aiimpacts.org%2F_media%2Fwiki%2Fai_timelines%2Fai_inputs%2Fmonthly_funding_for_ai_and_software.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Conduct, a startup founded by former Palantir executives to help large enterprises manage and update legacy software using AI, has raised $100 million in a funding round led by Iconiq. The investment values the London and New York-based company at $1.35 billion, marking a significant valuation jump in under six months.</p><p>Unlike developer-focused coding tools, Conduct focuses on the preparatory analysis required before making large-scale enterprise software changes. The company connects to systems like SAP and Oracle to assist with major enterprise upgrades and modernization projects, serving prominent clients such as Rio Tinto, DHL, and Daimler Truck.</p>
 <p>Dec 10 · <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Oolka Raises $45 Million in Series B Funding Round Led by Bessemer Venture Partners</h2>
-<p>Bengaluru-based personal finance AI startup Oolka has raised $45 million in a Series B funding round led by Bessemer Venture Partners, with participation from Prosus Ventures and existing investors Accel, Lightspeed, and Z47. The capital will be used to scale model development, expand compute infrastructure, and hire AI research talent.</p><p>Founded in 2024, Oolka develops an AI-powered personal finance agent named Dhruva that assists users with credit management, savings, and loan applications. The company reports over 15 million registered users and partnerships with more than 30 banks and non-banking financial companies across India.</p>
-<p>Dec 10 · <a href="https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364">entrackr.com</a></p>
 <br clear="all" />
 
 ---

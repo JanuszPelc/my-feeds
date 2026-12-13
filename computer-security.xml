@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>MediaTek mt_wifi AP Driver Vulnerabilities Expose WPA2 and WPA3 Flaws</title>
+    <link href="https://www.openwall.com/lists/oss-security/2026/12/12/5" rel="alternate" />
+    <id>https://www.openwall.com/lists/oss-security/2026/12/12/5::v242</id>
+    <published>2026-12-12T21:05:00+00:00</published>
+    <updated>2026-12-12T21:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbalramdot11b.com%2Fwp-content%2Fuploads%2F2020%2F05%2Fimage-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.openwall.com/lists/oss-security/2026/12/12/5">openwall.com</a> | <a href="https://subjective.work/blog/saenguine/en.html">subjective.work</a> | <a href="https://news.ycombinator.com/item?id=50867581">hacker news</a></small></p><hr/><p>Mohammed al-Ramadany published a security advisory detailing multiple vulnerabilities in MediaTek’s proprietary mt_wifi access point driver. Tested on a GL.iNet router, the flaws include authentication bypasses for WPA2 and WPA3, passive SAE session key recovery, predictable group keys, and pre-authentication denial-of-service conditions leading to router reboots.</p><p>The researcher notes that mt_wifi runs authentication and handshakes directly in the kernel without hostapd, affecting stock firmware across several router brands like ASUS, Xiaomi, and TP-Link. Furthermore, many discovered memory safety bugs and vulnerabilities lack official fixes in currently shipped firmware versions, raising ongoing security risks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbalramdot11b.com%2Fwp-content%2Fuploads%2F2020%2F05%2Fimage-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 04:09 UTC | #30108</small>]]></content>
+  </entry>
+  <entry>
     <title>Virgin Atlantic, Ryanair, and Jet2 Customer Data Affected by Apexx Payment Breach</title>
     <link href="https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674" rel="alternate" />
     <id>https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674::v242</id>
