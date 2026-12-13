@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>EmacsConf 2026 Set for December 12 and 13</h2>
+<a name="story-30103"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd3f1iyfxxz8i1e.cloudfront.net%2Fcourses%2Fcourse_image%2Fe44045030ce5.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>EmacsConf 2026 is scheduled to take place online on December 12 and 13, 2026. The annual community conference focuses on GNU Emacs and Emacs Lisp, bringing together users and developers to discuss various aspects of the extensible text editor and its ecosystem through presentations and collaborative sessions.</p><p>Organizers are preparing the event schedule and welcoming community participation, volunteers, and discussion proposals. Maintaining its commitment to digital freedom, the conference will utilize an infrastructure powered entirely by free software for its streaming setup. Attendees can coordinate via mailing lists and the dedicated IRC channel.</p>
+<p>Dec 12 · <a href="https://www.emacsconf.org/2026/">emacsconf.org</a> | <a href="https://lobste.rs/s/ocmtxq/emacsconf_2026">lobsters</a></p>
+<br clear="all" />
+
 <h2>Robert Smith Releases Miser Common Lisp Implementation</h2>
 <a name="story-30101"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.stylewarning.com%2Fposts%2Fmiser%2Fmemory.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Robert Smith has introduced Miser, a new cross-platform ANSI Common Lisp implementation designed to reduce executable sizes and memory consumption. Featuring built-in tree shaking, a 'Hello, World' binary weighs around 1 megabyte, while the runtime avoids fixed heap limits by employing a dynamic, conservative heap growth strategy.</p><p>Built using portable bytecode, Miser runs on Windows, macOS, and Linux across x64 and ARM architectures. Although performance is slower than specialized compilers like SBCL on number-crunching tasks, it matches or outperforms alternatives like ECL and CLISP while maintaining full ANSI compliance and supporting complex projects like Coalton.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-29980"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.fivedoves.com%2Fletters%2Fmar2024%2FPicture1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Ben Joffe has introduced a highly optimized algorithm for converting a day-count into a Hebrew year, month, and day. Operating entirely within a native 32-bit scope, the new method achieves throughput speeds comparable to standard Gregorian date algorithms while completely bypassing traditional performance bottlenecks.</p><p>The Hebrew calendar presents unique computational challenges due to its intricate variations in year lengths and intercalary months. By employing a branchless, memory-free approach that avoids lookup tables, the open-source C++ implementation significantly outperforms existing software libraries that rely on heavy caching or conditional branching.</p>
 <p>Dec 10 · <a href="https://www.benjoffe.com/fast-hebrew-date">benjoffe.com</a> | <a href="https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm">lobsters</a></p>
-<br clear="all" />
-
-<h2>Daniel Lemire Proposes Revised x86-64 Microarchitecture Levels</h2>
-<a name="story-29975"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FoTtLUzKA.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Daniel Lemire argues that the official x86-64 microarchitecture levels (v2, v3, and v4) fail to accurately reflect real-world hardware capabilities. He points out that level v3 omits common instructions like carry-less multiplication and AES, while level v4 includes early processors with performance penalties and lacks later, essential instructions.</p><p>To fix these discrepancies, Lemire proposes new v2+, v3+, and v4+ tiers that align compiler targets with modern processors like Intel Westmere, Haswell, and Ice Lake. These revisions allow developers to safely utilize critical performance features without sacrificing compatibility on widely deployed hardware.</p>
-<p>Dec 10 · <a href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/">lemire.me</a> | <a href="https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50831660">hacker news</a></p>
 <br clear="all" />
 
 ---

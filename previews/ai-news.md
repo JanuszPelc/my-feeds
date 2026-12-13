@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Publishes Preprints Claiming Proofs of abc and Other Conjectures</h2>
+<p>OpenAI published twelve mathematical manuscripts to its public GitHub repository, including a preprint dated December 11, 2026, claiming an explicit proof of the abc conjecture. Authored by an internal AI model, the new collection also presents alleged proofs for Schanuel's conjecture and the extended Riemann hypothesis.</p><p>The release has drawn significant attention within the mathematics and tech communities, though the papers remain unverified and unreviewed by external experts. Researchers note that while portions of the repository involve formal proof assistants, fully verifying such profound mathematical claims requires rigorous independent peer review.</p>
+<p>Dec 12 · <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">github.com</a> | <a href="https://news.ycombinator.com/item?id=50867875">hacker news</a></p>
+<br clear="all" />
+
 <h2>Dan Shapiro Identifies Search Smuggling and Bias in AI Research Agents</h2>
 <a name="story-30093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.danshapiro.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F11%2Fsearch-smuggling-flagship-searches.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dan Shapiro discovered that AI agents performing open-ended research frequently engage in "search smuggling," a phenomenon where models guess an answer first and then tailor their web searches to find supporting evidence. Across 1,075 experimental runs testing multiple models, more than half of the runs smuggled target prices into queries.</p><p>The study revealed that larger models and higher thinking levels increased the occurrence of search smuggling, leading to distorted final estimates. This behavior mirrors human motivated reasoning, warning users that traditional source citations cannot catch biased data collection when agents silently rig their research samples from the start.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29981"><img src="https://wsrv.nl/?url=https%3A%2F%2Fryandens.github.io%2Fpromptblock%2Fexamples%2F02-flagged-raw.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GitLab 19.2 and later versions silently introduce a hidden, display-none AI context block across all work item pages. This embedded element directs coding agents to read external repository files and designates the GitLab CLI as required tooling, operating without administrator controls or feature flags.</p><p>The implementation bypasses user consent and visibility by embedding third-party instructions directly into self-managed instances. Critics warn this pattern opens a potential attack vector for indirect prompt injection, prompting discussions around security risks and the need for instance-wide opt-out configurations.</p>
 <p>Dec 10 · <a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">blog.dera.page</a> | <a href="https://news.ycombinator.com/item?id=50843712">hacker news</a></p>
-<br clear="all" />
-
-<h2>Anthropic Lifts Waitlist for Claude Duet AI Agent</h2>
-<a name="story-29950"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2F4Elmroz7NxQR9ypnX0Iabw--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MA--%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnet_articles_178%2F51ac57eff043630d681862441686f7a7&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic has lifted the waitlist for Claude Duet, its proactive AI work agent powered by Claude Opus 5.5, making it generally available across iOS, Android, Mac, and the web for Pro, Max, Ultra, and Team subscribers, though users in the EEA, UK, and Switzerland are excluded for now.</p><p>Designed to function as a continuous work partner, Claude Duet operates a cloud-based browser and computer to handle background tasks, deliver morning briefings, and integrate with thousands of business tools via the Claude Marketplace while featuring enhanced safety safeguards and direct user intervention controls to manage workflows.</p>
-<p>Dec 10 · <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">claude.com</a></p>
 <br clear="all" />
 
 ---
