@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Nord Quantique Closes Series A Round at $64 Million USD</h2>
+<a name="story-30115"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.betakit.com%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-05-26-Nord-Quantique-mater-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sherbrooke-based quantum computing firm Nord Quantique has finalized the second close of its Series A equity round at $64 million USD, maintaining a valuation of $1.4 billion USD. The expanded financing includes backing from Canadian telecom giant Bell Ventures, BDC Capital, and Fidelity Investments.</p><p>The company plans to use the new capital to scale its workforce to 100 employees and accelerate research into superconducting qubits featuring qubit-level error correction. Nord Quantique aims to deliver a system with 256 logical qubits by 2030 while competing in major government quantum initiatives.</p>
+<p>Dec 13 · <a href="https://betakit.com/quantum-unicorn-nord-quantique-closes-series-a-round-at-64-million-usd/">betakit.com</a> | <a href="https://www.businesswire.com/news/home/20261207379632/en/Nord-Quantique-More-Than-Doubles-Series-A-to-US$64M-as-Additional-Investors-Join">businesswire.com</a></p>
+<br clear="all" />
+
 <h2>Moscow-Based Fintech A7 Moved $10 Billion in USDT to Evade Sanctions, Leaks Show</h2>
 <a name="story-30113"><img src="https://wsrv.nl/?url=https%3A%2F%2Felliptic-assets.ryze.uk%2Fcdn-cgi%2Fimage%2Fq%3D80%2Cw%3D800%2Ch%3D556%2Fhttps%3A%2F%2Fd13k95gd4bp92z.cloudfront.net%2Fimages%2Farticle-images%2Fundefined-Sep-26-2025-09-37-32-7392-AM_2026-07-14-163742_dxiv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Leaked documents indicate that Moscow-based fintech A7 operated a Kremlin-backed network that transferred over $10 billion worth of the stablecoin USDT in the six months leading up to August 2025. The operation heavily utilized cryptocurrency to help Russian businesses finance imports and bypass Western economic sanctions.</p><p>The findings highlight the growing role of digital assets in facilitating large-scale sanctions evasion and international financial flows. Western intelligence officials and blockchain analytics firms have increasingly scrutinized these networks, noting their use of stablecoins to obscure illicit transactions and maintain access to global markets.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29924"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vantagemarkets.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIBM_2026-12-04_09-44-01-1024x576.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>International Business Machines projects its annual quantum revenue potential will reach $30 billion within a decade. Announced during the company's Quantum Day investor event in New York, the projection accompanies a broader roadmap detailing ongoing progress toward fault-tolerant quantum computing systems and commercial scaling.</p><p>The company previously committed more than $10 billion to quantum investments over five years and recently acquired research firm HRL Laboratories. IBM currently operates the world's largest fleet of quantum computers and holds a leading position in developing post-quantum cryptography standards to secure enterprise infrastructure.</p>
 <p>Dec 10 · <a href="https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html">cnbc.com</a> | <a href="https://www.newswire.ca/news-releases/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade-867529669.html">newswire.ca</a></p>
-<br clear="all" />
-
-<h2>Tacit Labs Secures $48 Million Series A Funding Led by a16z and Sequoia</h2>
-<p>Tacit Labs, an artificial intelligence and life sciences research lab, has secured $48 million in a Series A funding round. The financing was co-led by venture capital firms a16z and Sequoia, with additional participation from Zetta, Basecase, Otherwise, and Entrepreneurs First.</p><p>Founded by Anne Marie Droste and Nicole Fitzgerald, the startup aims to accelerate drug discovery by developing agentic workflows and pushing frontier model capabilities. The team previously collaborated with OpenAI to publish LifeSciBench, a benchmark evaluating how AI models perform across modern therapeutic development tasks.</p>
-<p>Dec 10 · <a href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/">fortune.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Shanghai Party Chief Chen Jining Ousted Amid Dissatisfaction Over AI Policy</h2>
+<a name="story-30116"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image_scmp_generic%2Fpublic%2F2015%2F03%2F07%2Ftpbje201503071f5_48779353.jpg%3Fitok%3DLi_qR3Ah&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese President Xi Jinping's dissatisfaction with Shanghai's artificial intelligence industry progress contributed to the ouster of former party chief Chen Jining. Investigators probing Chen have questioned executives from local AI companies, reflecting heightened scrutiny over the region's technology sector development and policy execution under his leadership.</p><p>The investigation into Chen, a prominent Politburo member, highlights Beijing's intense focus on aligning local industrial output with national strategic goals. While analysts expect China's broader tech ambitions to persist, the crackdown has already caused disruptions, including halted initial public offerings for several prominent regional artificial intelligence startups.</p>
+<p>Dec 13 · <a href="https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=d3ck8v&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Reports Allege Apple Store Employees Signed Customers Up for Subscription Trials Without Consent</h2>
 <a name="story-30099"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pcmag.com%2Fimagery%2Farticles%2F06TLc9n5swL3Fjagph1jksJ-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following allegations raised by consumer advocate Louis Rossmann and detailed in a MacRumors report in late 2026, some Apple Store employees allegedly signed device-buying customers up for auto-renewing subscription trials without informed consent, sometimes tapping the approval prompt themselves to meet internal retail metrics.</p><p>In response to the controversy, Apple reportedly removed a 40% services attach rate target from at least some U.S. stores and issued an internal memo reminding staff to obtain explicit customer consent, though the company attributed the metric's temporary suspension to standard holiday season adjustments.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30010"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F08%2FSuno%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Independent record labels are confronting the rapid rise of generative artificial intelligence as major music companies establish multi-million-dollar licensing deals with firms like Suno and ElevenLabs. Organizations such as the American Association of Independent Music and Secretly Publishing are working to establish protective guardrails, advocating for transparency, artist consent, and collective bargaining rights.</p><p>While some independent artists and labels remain open to commercial partnerships, many creators express deep skepticism and resistance toward generative technology. Industry leaders emphasize that despite streaming platforms flooding with AI-generated audio, human-created music continues to resonate strongly with audiences seeking authentic and lasting cultural connection.</p>
 <p>Dec 11 · <a href="https://musictech.com/features/interviews/indie-labels-ai-music-licensing/">musictech.com</a></p>
-<br clear="all" />
-
-<h2>STOP CSAM Act Included in FY2027 NDAA Bill</h2>
-<a name="story-29982"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffacia.ai%2Fwp-content%2Fuploads%2F2025%2F03%2Fimage1-3-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cryptographer Matthew Green reported that the STOP CSAM Act was incorporated into the text of the Fiscal Year 2027 National Defense Authorization Act. The legislation establishes a legal liability framework that privacy advocates warn will effectively compel technology companies to scan encrypted user communications.</p><p>Critics argue the measure endangers robust encryption standards by holding service providers legally responsible for illicit content despite their inability to access end-to-end encrypted messages. The inclusion in the defense bill bypasses traditional legislative scrutiny, sparking sharp pushback from digital rights organizations.</p>
-<p>Dec 11 · <a href="https://x.com/matthew_d_green/status/2131211650216636517">x.com</a> | <a href="https://news.ycombinator.com/item?id=50854703">hacker news</a></p>
 <br clear="all" />
 
 ---
