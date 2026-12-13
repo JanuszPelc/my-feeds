@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-12T17:29:00+00:00</updated>
+  <updated>2026-12-12T18:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>How Diplomats See the World</title>
+    <link href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world" rel="alternate" />
+    <id>https://asteriskmag.com/issues/15/how-diplomats-see-the-world::v242</id>
+    <published>2026-12-12T18:07:00+00:00</published>
+    <updated>2026-12-12T18:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F945416016%2Foriginal%2F49ad5c9c80%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world">asteriskmag.com</a> | <a href="https://news.ycombinator.com/item?id=50861500">hacker news</a></small></p><hr/><p>Former Foreign Service officer Abi Olvera argues that at its best the national security apparatus functions as a "distributed fact-checking machine," distinct from journalism and advocacy. Drawing on her posting as an economic officer in Egypt, she describes how diplomats build small, boring, continuously updated models of the world through private practitioner sources and terse two-to-five-page diplomatic cables.</p><p>She contrasts journalists' and advocates' incentives with the diplomat's obligation to write accounts that survive review by multiple embassy sections and agencies, using coverage of Sama's Kenya data-labeling wages as an example. She also explains the exam-based, rotation-heavy hiring and promotion culture that keeps the roughly 14,000-person Foreign Service less partisan than Washington, while acknowledging failures like the 2002 Iraq WMD consensus.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F945416016%2Foriginal%2F49ad5c9c80%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 00:32 UTC | #30100</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Co-Founder Jared Kaplan Discusses AI's Future in Science</title>
     <link href="https://www.nature.com/articles/d41586-026-04061-4" rel="alternate" />
