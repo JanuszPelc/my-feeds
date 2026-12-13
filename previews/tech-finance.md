@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Rematiq Raises $23M Series A to Expand AI Compliance Platform for Life Sciences</h2>
+<a name="story-30120"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FuaI45GbAsuNgmVHNli79ZspNhQ.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Berlin-based compliance software provider Rematiq has secured $23 million in a Series A funding round co-led by Acton Capital and Karma Ventures. The company develops artificial intelligence agents designed to automate regulatory processes and product compliance for medical device and life sciences organizations.</p><p>Additional participation in the financing round came from Project A, Amino Collective, and HelloWorld. Rematiq plans to use the new capital to accelerate its expansion into the United States market and extend its platform capabilities into manufacturing, quality management, and post-market activities.</p>
+<p>Dec 13 · <a href="https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/">techfundingnews.com</a> | <a href="https://rematiq.com/articles/rematiq-raises-23m-series-a">rematiq.com</a></p>
+<br clear="all" />
+
 <h2>Nord Quantique Closes Series A Round at $64 Million USD</h2>
 <a name="story-30115"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.betakit.com%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-05-26-Nord-Quantique-mater-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sherbrooke-based quantum computing firm Nord Quantique has finalized the second close of its Series A equity round at $64 million USD, maintaining a valuation of $1.4 billion USD. The expanded financing includes backing from Canadian telecom giant Bell Ventures, BDC Capital, and Fidelity Investments.</p><p>The company plans to use the new capital to scale its workforce to 100 employees and accelerate research into superconducting qubits featuring qubit-level error correction. Nord Quantique aims to deliver a system with 256 logical qubits by 2030 while competing in major government quantum initiatives.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29951"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F622611a2b23d0e6b270fba81%2F69d8cfc52b1bda9a18a8fc2c_g%C3%B6rsel_2026-04-10_132405431.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Enterprise AI agent monitoring and governance startup Runlayer has raised a $90 million Series B funding round led by Iconiq. The investment values the company at $850 million post-money, pushing its total capital raised past $132 million as demand for agent controls accelerates.</p><p>The funding round reportedly includes backing from Microsoft CEO Satya Nadella, positioning the startup as a notable competitor to Microsoft's own enterprise agent control initiatives. Runlayer provides software tools for organizations to manage, secure, and monitor autonomous AI agents deployed across corporate networks.</p>
 <p>Dec 10 · <a href="https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls">theinformation.com</a> | <a href="https://www.runlayer.com/blog/series-b">runlayer.com</a></p>
-<br clear="all" />
-
-<h2>IBM Projects $30 Billion in Annual Quantum Revenue Potential Within a Decade</h2>
-<a name="story-29924"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vantagemarkets.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIBM_2026-12-04_09-44-01-1024x576.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>International Business Machines projects its annual quantum revenue potential will reach $30 billion within a decade. Announced during the company's Quantum Day investor event in New York, the projection accompanies a broader roadmap detailing ongoing progress toward fault-tolerant quantum computing systems and commercial scaling.</p><p>The company previously committed more than $10 billion to quantum investments over five years and recently acquired research firm HRL Laboratories. IBM currently operates the world's largest fleet of quantum computers and holds a leading position in developing post-quantum cryptography standards to secure enterprise infrastructure.</p>
-<p>Dec 10 · <a href="https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html">cnbc.com</a> | <a href="https://www.newswire.ca/news-releases/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade-867529669.html">newswire.ca</a></p>
 <br clear="all" />
 
 ---

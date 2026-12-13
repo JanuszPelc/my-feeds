@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Sonera Raises $126 Million in Growth Investment from Silversmith</h2>
+<a name="story-30117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fventureburn.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSonera-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Communications technology firm Sonera has secured $126 million in growth capital from Silversmith to expand its compliance and outbound call deliverability platform. The company also announced the appointment of Chris Hecht, a former executive at Databricks and Salesforce, as its new chief executive officer.</p><p>The funding will support the rollout of OneSonera, a unified platform combining compliance, deliverability, and customer engagement tools designed for enterprise communications and emerging AI agents. Formed through the merger of Contact Center Compliance and Pure CallerID, Sonera screens billions of phone numbers monthly to help businesses manage regulatory risks.</p>
+<p>Dec 13 · <a href="https://ventureburn.com/sonera-raises-126m-growth-investment-silversmith/">ventureburn.com</a></p>
+<br clear="all" />
+
 <h2>India Mandates SIM Binding for Messaging Apps Starting January</h2>
 <a name="story-30114"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D12AQEwlPqq6lhYzg%2Farticle-cover_image-shrink_720_1280%2FB4DZraZw1dJcAI-%2F0%2F1764600788330%3Fe%3D2147483647%26v%3Dbeta%26t%3DDTyG3UlLTTcxNxNz9-84NBABr7ymp02poZXy3nTcFRI&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>India’s Department of Telecommunications announced that messaging applications such as WhatsApp and Telegram must enforce strict SIM binding for new user accounts starting January 1. The directive requires accounts to be permanently linked to the physical SIM card installed in a device to effectively curb escalating cyber fraud.</p><p>The regulatory mandate also introduces tightened compliance protocols for existing account holders, prompting extensive industry discussions regarding technical implementation feasibility and potential disruptions to multi-device access. Authorities designed the policy to enhance national digital security by preventing unauthorized account cloning and remote scam operations.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30054"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gadgets360cdn.com%2Flarge%2Fai_device_openai_jony_ive_ben_geskin_x_1747973368775.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has delayed the planned 2026 public unveiling of its highly anticipated consumer hardware device to 2027. During a recent press call, CEO Sam Altman confirmed the schedule shift and urged reporters to avoid publishing potential leaks about the screenless AI companion device being developed alongside former Apple designer Jony Ive.</p><p>The hardware effort has faced complications, including manufacturing friction tied to an ongoing trade secrets lawsuit with Apple. Meanwhile, competitors like Meta have already entered the AI hardware market. OpenAI intends to integrate the device with its Dots agentic assistant, targeting consumer and enterprise revenue streams ahead of an expected initial public offering.</p>
 <p>Dec 12 · <a href="https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/">fortune.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Targets First-Half 2027 IPO Following Anthropic Public Debut</h2>
-<a name="story-30045"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b089f580b69407d788a6f7d%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI is reportedly signaling to the IPO industry that it aims to go public in the first half of 2027. Following Anthropic's successful market debut and strong post-IPO performance, executives are optimistic about meeting investor demand and securing a valuation exceeding its previous capital raise.</p><p>While Anthropic leveraged an enterprise-focused model to achieve a high valuation, OpenAI remains more consumer-oriented with less predictable revenue growth. Additionally, a potential valuation disconnect exists between private markets and public stock exchanges, posing a challenge as the company pursues massive capital to fund its compute infrastructure.</p>
-<p>Dec 12 · <a href="https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12">businessinsider.com</a></p>
 <br clear="all" />
 
 ---

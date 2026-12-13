@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-13T10:21:00+00:00</updated>
+  <updated>2026-12-13T10:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Sonera Raises $126 Million in Growth Investment from Silversmith</title>
+    <link href="https://ventureburn.com/sonera-raises-126m-growth-investment-silversmith/" rel="alternate" />
+    <id>https://ventureburn.com/sonera-raises-126m-growth-investment-silversmith/::v242</id>
+    <published>2026-12-13T10:27:00+00:00</published>
+    <updated>2026-12-13T10:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fventureburn.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSonera-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ventureburn.com/sonera-raises-126m-growth-investment-silversmith/">ventureburn.com</a></small></p><hr/><p>Communications technology firm Sonera has secured $126 million in growth capital from Silversmith to expand its compliance and outbound call deliverability platform. The company also announced the appointment of Chris Hecht, a former executive at Databricks and Salesforce, as its new chief executive officer.</p><p>The funding will support the rollout of OneSonera, a unified platform combining compliance, deliverability, and customer engagement tools designed for enterprise communications and emerging AI agents. Formed through the merger of Contact Center Compliance and Pure CallerID, Sonera screens billions of phone numbers monthly to help businesses manage regulatory risks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fventureburn.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSonera-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 16:44 UTC | #30117</small>]]></content>
+  </entry>
   <entry>
     <title>India Mandates SIM Binding for Messaging Apps Starting January</title>
     <link href="https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Cat Petting Simulator Browser Game</h2>
+<a name="story-30137"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdl.memuplay.com%2Fnew_market%2Fimg%2Fcom.tt.my.pets.cat.simulator.catsim.kitties.wildcraft.life.escape.sc0.2024-07-24-23-45-36.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cat Petting Simulator is a free browser-based game that allows users to virtually stroke a cat's head and back or drag its tail to stretch it. Designed as a simple and relaxing interactive experience, the title provides straightforward controls for players seeking a casual digital diversion.</p><p>Players can also use keyboard shortcuts, pressing the spacebar to pet the cat's back and the T key to interact with its tail. Created by developer @zubububu, the project has since inspired similar animal-themed spin-off versions featuring alternative creatures like horses and rabbits for web browsers.</p>
+<p>Dec 13 · <a href="https://pet-the-cat.pages.dev/">pet-the-cat.pages.dev</a> | <a href="https://news.ycombinator.com/item?id=50869171">hacker news</a></p>
+<br clear="all" />
+
 <h2>Advent of NT 4: Solving Advent of Code 2026 in Java 1.3.1 on Windows NT 4</h2>
 <a name="story-30135"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmovq.de%2Fblog%2Fpostings%2F2026-12-12%2F0%2Fdesk.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A developer solved the 2026 Advent of Code programming puzzles using Java 1.3.1 running on a vintage 1997 Pentium 133 computer with 64 megabytes of RAM. The project continues a personal retro-themed tradition of completing the December challenges on historical operating systems and period-appropriate hardware configurations.</p><p>Setting up the environment involved configuring Windows NT 4 with Service Pack 2, using a local Samba share for data exchange with a modern Linux laptop, and employing text editors like Proton and gVim 5.0. A custom Python proxy handled fetching puzzle inputs, allowing the retro setup to successfully process all twelve days.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30074"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.askfile.com%2Fpicdictionary%2Fimages%2Fx100-000-000-809-13.jpg.pagespeed.ic.9GYdz2l_Sl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Inko 0.22.0 programming language release introduces native application sandboxing via operating system APIs like Landlock and Seatbelt, stack-allocated fixed-size arrays through a new InlineArray type, and expanded support for updating inline values via mutable references. These additions enhance memory efficiency and security for concurrent software development.</p><p>The update also marks the project's complete migration from GitHub to Codeberg, citing platform reliability issues and unwanted automated AI contributions. Additionally, the release adds packed extern types for C FFI compatibility, pattern matching on array slices, simplified dependency additions, and new Alpine-based OCI container images.</p>
 <p>Dec 12 · <a href="https://inko-lang.org/news/inko-0-22-0-released/">inko-lang.org</a> | <a href="https://lobste.rs/s/b6ajw0/inko_0_22_0_released">lobsters</a></p>
-<br clear="all" />
-
-<h2>Cynthia Dunlop Explores Motivations Behind Tech Blogging in Interview Series</h2>
-<a name="story-30058"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhdccdn.com%2Fblog%2Fsubstack-homepage.png-resized.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cynthia Dunlop’s interview series features prominent software engineers and technical bloggers—such as Simon Willison, Sean Goedecke, and Gergely Orosz—sharing why they started and continue writing personal tech blogs. Contributors reflect on decades of publishing, detailing how online communities and documentation gaps shaped their early work.</p><p>Participants emphasize that blogging clarifies complex concepts, acts as a public knowledge repository, and creates enduring professional connections. Despite the rise of fast-paced chat platforms, they advocate for structured long-form writing as an essential mental exercise and a vital historical record for the software engineering community.</p>
-<p>Dec 11 · <a href="https://writethatblog.substack.com/p/why-write-engineering-blog-posts">writethatblog.substack.com</a> | <a href="https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts">lobsters</a></p>
 <br clear="all" />
 
 ---
