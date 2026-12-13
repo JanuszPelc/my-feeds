@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-12T21:02:00+00:00</updated>
+  <updated>2026-12-12T21:48:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>JPEG XL Art Gallery and Procedural Image Generation Overview</title>
+    <link href="https://jpegxl.info/art/" rel="alternate" />
+    <id>https://jpegxl.info/art/::v242</id>
+    <published>2026-12-12T21:48:00+00:00</published>
+    <updated>2026-12-12T21:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://jpegxl.info/art/">jpegxl.info</a> | <a href="https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl">lobsters</a></small></p><hr/><p>JXL art is a form of procedural image generation that leverages the meta-adaptive context model and entropy coding tools of the JPEG XL format to create tiny, expressive image files. The movement originated in early 2021 shortly after the bitstream was finalized, following experiments with cellular automata representation.</p><p>Over the years, community members have developed online tools for editing and sharing these procedural pieces, along with introducing support for animations and splines. The community has also hosted several competitions, showcasing complex and abstract winning works created within extremely small file size constraints.</p><hr/><small>13 Dec 2026, 06:52 UTC | #30119</small>]]></content>
+  </entry>
   <entry>
     <title>Analysis of the Hard-Coded HyperTerminal Check in Windows WinExec</title>
     <link href="https://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/" rel="alternate" />

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>JPEG XL Art Gallery and Procedural Image Generation Overview</h2>
+<p>JXL art is a form of procedural image generation that leverages the meta-adaptive context model and entropy coding tools of the JPEG XL format to create tiny, expressive image files. The movement originated in early 2021 shortly after the bitstream was finalized, following experiments with cellular automata representation.</p><p>Over the years, community members have developed online tools for editing and sharing these procedural pieces, along with introducing support for animations and splines. The community has also hosted several competitions, showcasing complex and abstract winning works created within extremely small file size constraints.</p>
+<p>Dec 12 · <a href="https://jpegxl.info/art/">jpegxl.info</a> | <a href="https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl">lobsters</a></p>
+<br clear="all" />
+
 <h2>Analysis of the Hard-Coded HyperTerminal Check in Windows WinExec</h2>
 <a name="story-30107"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjoxeankoret.com%2Fimages%2Fclaris-works.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Joxean Koret examines a historical hard-coded string check for HyperTerminal within the WinExec function of Windows kernel32.dll, spanning from Windows 2000 through Windows Vista. By analyzing disassembled code and Windows source code leaks, Koret traces the workaround back to a bug in Claris Works 5.0, which incorrectly appended a quotation mark when launching hypertrm.exe.</p><p>The investigation details how Claris Works 5.0 stored resource strings and executed external programs, prompting Microsoft to implement a special fallback routine in the operating system kernel to strip trailing quotation marks. Koret uses tools such as IDA Pro and LIEF to locate the specific resource identifiers and code references within the vintage office suite binary.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30005"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.daily.dev%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fv1%2Fposts%2F2fea140108b02311b57b4aec6519cfbb%3F_a%3DAQAEuop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>VAGUE is a newly introduced desktop environment designed as a fork of the Common Desktop Environment. Tailored for modern Linux and UNIX systems, the project explicitly rejects artificial intelligence technologies, embracing a deliberately dated visual style and traditional infrastructure like X.org to deliver a nostalgic computing experience.</p><p>While the project website remains under construction, developers have established a Codeberg organization page to host source code repositories. The desktop environment specifically targets users seeking alternatives to contemporary software trends by preserving classic retro aesthetics and architectural conventions reminiscent of historical Unix workstations.</p>
 <p>Dec 11 · <a href="https://vague-desktop.org/">vague-desktop.org</a> | <a href="https://lobste.rs/s/loe1wi/vague_desktop_project">lobsters</a></p>
-<br clear="all" />
-
-<h2>Hillel Wayne Analyzes &#x27;Formal Methods Theater&#x27; in Software Verification</h2>
-<a name="story-29998"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A931%2F1%2ArZsUsZwkUWDkCxXzMpl0Og.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software engineer Hillel Wayne introduces the concept of "formal methods theater," describing it as performative software verification that fails to enhance safety. As artificial intelligence simplifies code formalization, many developers adopt tools like TLA+ and Lean without evaluating their suitability or ensuring genuine correctness.</p><p>Wayne identifies multiple warning signs of this practice, including unreadable specifications, unstated environmental assumptions, weak unit properties, and a dangerous reliance on automated proof claims without proper human comprehension, code review, or traditional system testing.</p>
-<p>Dec 11 · <a href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/">buttondown.com</a> | <a href="https://lobste.rs/s/dzwut4/formal_methods_theater">lobsters</a></p>
 <br clear="all" />
 
 ---
