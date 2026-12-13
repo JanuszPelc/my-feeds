@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Elia Scotto Publishes Common Lisp Data Structures Reference Guide</h2>
+<a name="story-30124"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2F670a75100f8d0130db53123138154b94%2Fslide_6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Elia Scotto has published a comprehensive quick reference guide detailing the primary data structures available in Common Lisp. The guide covers lists, association lists, property lists, vectors, multi-dimensional arrays, hash tables, and custom structures, providing practical code examples for each type.</p><p>The reference also includes a comparative time complexity analysis for common operations like access, search, and insertion across different collection types. Additionally, it highlights best practices for choosing the most efficient structure based on memory overhead, mutation requirements, and specific use cases such as stack operations or key-value storage.</p>
+<p>Dec 12 · <a href="https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/">scotto.me</a> | <a href="https://lobste.rs/s/3pawso/common_lisp_data_structures">lobsters</a></p>
+<br clear="all" />
+
 <h2>JPEG XL Art Gallery and Procedural Image Generation Overview</h2>
 <p>JXL art is a form of procedural image generation that leverages the meta-adaptive context model and entropy coding tools of the JPEG XL format to create tiny, expressive image files. The movement originated in early 2021 shortly after the bitstream was finalized, following experiments with cellular automata representation.</p><p>Over the years, community members have developed online tools for editing and sharing these procedural pieces, along with introducing support for animations and splines. The community has also hosted several competitions, showcasing complex and abstract winning works created within extremely small file size constraints.</p>
 <p>Dec 12 · <a href="https://jpegxl.info/art/">jpegxl.info</a> | <a href="https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30030"><img src="https://wsrv.nl/?url=https%3A%2F%2Fservo.org%2Fimg%2Fblog%2F2026-12-servo-0.9.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Servo Project has released version 0.9.0 of its lightweight, high-performance web rendering engine, featuring 585 commits from 67 contributors. The update introduces native support for HTML popovers and dialogs, enhanced form pseudo-classes, new CSS capabilities, and improved compatibility that allows Google Docs to load successfully.</p><p>Performance has also increased significantly, with Speedometer 3.1 scores improving by 55 percent and memory usage decreasing substantially compared to earlier builds. Additional updates include HarfRust as the default text shaping backend, new embedding API improvements for Android and C, and experimental support for vertical writing modes and WebGL 2.</p>
 <p>Dec 11 · <a href="https://servo.org/blog/2026/12/11/servo-0.9.0-release/">servo.org</a> | <a href="https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo">lobsters</a></p>
-<br clear="all" />
-
-<h2>VAGUE Desktop Project Introduced as No-AI Fork of CDE</h2>
-<a name="story-30005"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.daily.dev%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fv1%2Fposts%2F2fea140108b02311b57b4aec6519cfbb%3F_a%3DAQAEuop&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>VAGUE is a newly introduced desktop environment designed as a fork of the Common Desktop Environment. Tailored for modern Linux and UNIX systems, the project explicitly rejects artificial intelligence technologies, embracing a deliberately dated visual style and traditional infrastructure like X.org to deliver a nostalgic computing experience.</p><p>While the project website remains under construction, developers have established a Codeberg organization page to host source code repositories. The desktop environment specifically targets users seeking alternatives to contemporary software trends by preserving classic retro aesthetics and architectural conventions reminiscent of historical Unix workstations.</p>
-<p>Dec 11 · <a href="https://vague-desktop.org/">vague-desktop.org</a> | <a href="https://lobste.rs/s/loe1wi/vague_desktop_project">lobsters</a></p>
 <br clear="all" />
 
 ---
