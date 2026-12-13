@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-13T04:11:00+00:00</updated>
+  <updated>2026-12-13T04:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Seagate Sells Out Next Year's HDD Supply Amid Persistent Shortages and Rising Prices</title>
+    <link href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" rel="alternate" />
+    <id>https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage::v242</id>
+    <published>2026-12-13T04:41:00+00:00</published>
+    <updated>2026-12-13T04:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.diskpart.com%2Fscreenshot%2Fen%2Fothers%2Fothers%2Fhdd-ssd-price-trend.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage">tomshardware.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yjlgas/seagate_has_sold_out_all_of_2027s_hdd_supply/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50871734">hacker news</a></small></p><hr/><p>Seagate has reportedly sold out its entire hard disk drive production volume for the coming year, locking in delivery schedules and pricing amid a prolonged industry-wide shortage. Executive vice president and CFO Gianluca Romano stated that customer demand remains exceptionally high, with no price ceiling yet encountered.</p><p>Speaking at a recent technology conference, Romano noted that pre-committed purchase orders now cover multiple quarters. Any remaining supply is auctioned off at elevated rates to gauge ongoing market demand. This sustained pricing power has driven significant margin expansion for the manufacturer during the ongoing shortage.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.diskpart.com%2Fscreenshot%2Fen%2Fothers%2Fothers%2Fhdd-ssd-price-trend.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 14:47 UTC | #30110</small>]]></content>
+  </entry>
   <entry>
     <title>Peru's Central Bank Pilots TAPP, an Open Payments Platform Aimed at Yape's Dominance</title>
     <link href="https://www.bloomberg.com/news/features/2026-12-11/peru-fintechs-digital-wallet-yape-is-about-to-get-more-competition" rel="alternate" />
