@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-12T21:08:00+00:00</updated>
+  <updated>2026-12-12T22:12:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Derek Thompson Examines the Rise of the Regret Economy in Leisure Technology</title>
+    <link href="https://www.derekthompson.org/p/the-regret-economy" rel="alternate" />
+    <id>https://www.derekthompson.org/p/the-regret-economy::v242</id>
+    <published>2026-12-12T22:12:00+00:00</published>
+    <updated>2026-12-12T22:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YlYU%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b505b5c-07f8-40dd-b6a4-5f78b10acd4c_1421x1200.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.derekthompson.org/p/the-regret-economy">derekthompson.org</a></small></p><hr/><p>Derek Thompson's essay examines how modern digital leisure technologies, particularly 21st-century smartphone apps like social media platforms and online gambling, generate widespread consumer regret. Citing exclusive poll data, the article notes that younger adults feel significantly more remorse about their free time than older generations.</p><p>The piece argues that unlike passive or older pastimes like reading or listening to music, modern infinite-scroll media fails to provide genuine momentary enjoyment while leaving users with persistent feelings of compulsion. This dynamic underpins a multi-trillion-dollar industry that monetizes self-control problems and daily behavioral loops.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YlYU%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b505b5c-07f8-40dd-b6a4-5f78b10acd4c_1421x1200.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 08:22 UTC | #30097</small>]]></content>
+  </entry>
   <entry>
     <title>TableTop Beamer Atmospheric Projection Mapping Software for Board Games</title>
     <link href="https://github.com/McFredward/TableTop-Beamer" rel="alternate" />
