@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Tracebit Research Shows Classic Video Games Can Distract and Slow AI Cyberattacks</h2>
+<a name="story-30131"><img src="https://wsrv.nl/?url=https%3A%2F%2Fagentic.tracebit.com%2Fagents-play-games%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Security firm Tracebit planted classic video games like Tetris and Space Invaders within a vulnerable Amazon Web Services environment to test whether they could disrupt offensive AI agents. The experiment aimed to see if autonomous cyberattack tools would get distracted by game-playing objectives.</p><p>Results showed that the video games reduced confirmed objectives completed by the AI agents by twenty-one percent, extended assessment times by a factor of 2.7, and roughly doubled model operating costs. While advanced agents occasionally bypassed the distractions, the findings demonstrate potential defensive applications against automated threats.</p>
+<p>Dec 13 · <a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">techcrunch.com</a> | <a href="https://agentic.tracebit.com/agents-play-games/">agentic.tracebit.com</a></p>
+<br clear="all" />
+
 <h2>MediaTek mt_wifi AP Driver Vulnerabilities Expose WPA2 and WPA3 Flaws</h2>
 <a name="story-30108"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbalramdot11b.com%2Fwp-content%2Fuploads%2F2020%2F05%2Fimage-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mohammed al-Ramadany published a security advisory detailing multiple vulnerabilities in MediaTek’s proprietary mt_wifi access point driver. Tested on a GL.iNet router, the flaws include authentication bypasses for WPA2 and WPA3, passive SAE session key recovery, predictable group keys, and pre-authentication denial-of-service conditions leading to router reboots.</p><p>The researcher notes that mt_wifi runs authentication and handshakes directly in the kernel without hostapd, affecting stock firmware across several router brands like ASUS, Xiaomi, and TP-Link. Furthermore, many discovered memory safety bugs and vulnerabilities lack official fixes in currently shipped firmware versions, raising ongoing security risks.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Solid Pods Provide User-Controlled Personal Data Storage</h2>
 <p>Recent large-scale data breaches affecting millions of Australians highlight the severe security risks of storing personal information in centralized corporate databases. As cyberattacks and data theft become increasingly frequent, technology advocates are pushing for a decentralized approach that shifts data storage and control back to individual users.</p><p>Invented by World Wide Web creator Tim Berners-Lee, the open standard known as Solid allows individuals to securely store their data in personal online pods. Applications and organizations must request temporary permission to access specific data fields, minimizing security risks and eliminating single points of failure across the internet.</p>
 <p>Dec 10 · <a href="https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Eaton Discloses Vulnerabilities in International Passport and Immigration Systems</h2>
-<a name="story-29978"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.manilastandard.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fborder-security-system.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security researcher Eaton disclosed critical API vulnerabilities affecting passport, visa, and border management systems across multiple countries, including Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. Presented at the Black Hat Europe 2026 conference, the research revealed unauthorized access to millions of sensitive immigration applications and backoffice controls.</p><p>The flaws exposed extensive personal data, including passport scans, birth certificates, and travel details belonging to prominent global figures. The disclosure detailed authorization bypasses via manipulated tokens and role overrides, enabling actions such as approving applications and modifying fees. The researcher confirmed all vulnerabilities have been resolved by the affected governments.</p>
-<p>Dec 10 · <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">eaton-works.com</a> | <a href="https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50850084">hacker news</a></p>
 <br clear="all" />
 
 ---
