@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Force56 Audio Software Releases RebornX11 Drums VST</h2>
+<a name="story-30142"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frebornx11-hero.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Force56 Audio Software has launched RebornX11 Drums VST, a sample-based virtual drum instrument emulating the 1984 Yamaha RX-11 hardware drum machine. Aimed at retro producers and beatmakers, the plugin features all 29 original factory sounds packaged within a modern software interface designed for digital audio workstations.</p><p>The instrument provides 16 playable pads equipped with independent volume, pan, and tuning controls, expanding on the original hardware's capabilities. It also includes multi-output routing, 10 factory presets, MIDI velocity sensitivity, and preset management, available for Windows and macOS in VST3, AU, and standalone formats for $39.</p>
+<p>Dec 13 · <a href="https://www.kvraudio.com/news/force56-audio-software-releases-rebornx11-drums-vst---yamaha-rx-11-inspired-drum-machine-70540?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70540">kvraudio.com</a> | <a href="https://www.force56audio.com/en/products/rebornx11/">force56audio.com</a></p>
+<br clear="all" />
+
 <h2>Six String Audio Releases Ultimate Rock Guitar 2.0 for Kontakt</h2>
 <a name="story-30141"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fa%2Fa1b2n3%2F20241224%2F20241224143930.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Six String Audio has released version 2.0 of Ultimate Rock Guitar for Native Instruments Kontakt. The major update introduces a completely redesigned graphical user interface along with new creative performance features and expanded sound-shaping tools for music producers.</p><p>The update adds tremolo pick tapping as a new articulation, replicating the sharp, overtone-rich solo technique popularized by Joe Satriani. Furthermore, users can load custom cabinet impulse responses and save entire effect racks within the completely redesigned effects section.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29947"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpianist20nocturne20ui20screenshot20final.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UJAM has released Virtual Pianist Nocturne, the sixth instrument in its software piano series. Sampled from a customized 1970s Grotrian-Steinweg 110 upright piano with felt-muted hammers and exposed mechanical noises, the instrument delivers a dark, intimate tone designed for sparse arrangements, ambient soundscapes, and cinematic scores.</p><p>The plugin features a built-in player engine that generates arpeggios, textures, and melodies from single notes or chords, alongside an Instrument mode for direct playing. It includes Finisher and Ambience effects, 50 presets, and is available for Windows and macOS in major plugin formats.</p>
 <p>Dec 10 · <a href="https://www.kvraudio.com/news/ujam-releases-virtual-pianist-nocturne-70494?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70494">kvraudio.com</a> | <a href="https://www.ujam.com/pianist/nocturne/">ujam.com</a></p>
-<br clear="all" />
-
-<h2>DAWJunkie Releases Free DSS-130SE Synth Plugin</h2>
-<a name="story-29932"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYG_9Ekgfbbc%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer DAWJunkie has released DSS-130SE, a free software synthesizer inspired by the 1987 Yamaha PSS-130 consumer keyboard. Available as an AU and VST plugin for macOS and Windows systems, the virtual instrument recreates the distinctive retro character and nostalgic lo-fi tones of the original hardware.</p><p>The plugin features classic onboard sounds such as piano, xylophone, violin, and clarinet, paired with modern sound-shaping tools including an ADSR envelope, resonant filter, compression, reverb, delay, and a Crunch effect. It includes factory presets specifically tailored for chiptune and vintage electronic music production.</p>
-<p>Dec 10 · <a href="https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/">bedroomproducersblog.com</a> | <a href="https://dawjunkie.com/op/free-dss130se/">dawjunkie.com</a></p>
 <br clear="all" />
 
 ---
