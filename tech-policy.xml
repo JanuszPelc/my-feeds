@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-12T18:01:00+00:00</updated>
+  <updated>2026-12-12T18:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Reports Allege Apple Store Employees Signed Customers Up for Subscription Trials Without Consent</title>
+    <link href="https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups" rel="alternate" />
+    <id>https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups::v242</id>
+    <published>2026-12-12T18:05:00+00:00</published>
+    <updated>2026-12-12T18:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.pcmag.com%2Fimagery%2Farticles%2F06TLc9n5swL3Fjagph1jksJ-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups">consumerrights.wiki</a> | <a href="https://macrumors.com/2026/11/08/apple-store-subscription-controversy">macrumors.com</a> | <a href="https://news.ycombinator.com/item?id=50864336">hacker news</a></small></p><hr/><p>Following allegations raised by consumer advocate Louis Rossmann and detailed in a MacRumors report in late 2026, some Apple Store employees allegedly signed device-buying customers up for auto-renewing subscription trials without informed consent, sometimes tapping the approval prompt themselves to meet internal retail metrics.</p><p>In response to the controversy, Apple reportedly removed a 40% services attach rate target from at least some U.S. stores and issued an internal memo reminding staff to obtain explicit customer consent, though the company attributed the metric's temporary suspension to standard holiday season adjustments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pcmag.com%2Fimagery%2Farticles%2F06TLc9n5swL3Fjagph1jksJ-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 00:06 UTC | #30099</small>]]></content>
+  </entry>
   <entry>
     <title>Ex-OpenAI and Anthropic Safety Researchers Join Encode to Push for AI Regulation</title>
     <link href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" rel="alternate" />

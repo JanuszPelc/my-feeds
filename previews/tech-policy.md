@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Reports Allege Apple Store Employees Signed Customers Up for Subscription Trials Without Consent</h2>
+<a name="story-30099"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pcmag.com%2Fimagery%2Farticles%2F06TLc9n5swL3Fjagph1jksJ-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Following allegations raised by consumer advocate Louis Rossmann and detailed in a MacRumors report in late 2026, some Apple Store employees allegedly signed device-buying customers up for auto-renewing subscription trials without informed consent, sometimes tapping the approval prompt themselves to meet internal retail metrics.</p><p>In response to the controversy, Apple reportedly removed a 40% services attach rate target from at least some U.S. stores and issued an internal memo reminding staff to obtain explicit customer consent, though the company attributed the metric's temporary suspension to standard holiday season adjustments.</p>
+<p>Dec 12 · <a href="https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups">consumerrights.wiki</a> | <a href="https://macrumors.com/2026/11/08/apple-store-subscription-controversy">macrumors.com</a> | <a href="https://news.ycombinator.com/item?id=50864336">hacker news</a></p>
+<br clear="all" />
+
 <h2>Ex-OpenAI and Anthropic Safety Researchers Join Encode to Push for AI Regulation</h2>
 <a name="story-30088"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.executiveacademy.at%2Ff%2F311994%2F1440x758%2F0e1210a941%2Fai-act-gehirn.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Former safety employees from OpenAI and Anthropic have joined the nonprofit Encode to advocate for government-enforced artificial intelligence regulations. These insiders argue that leading AI labs prioritize commercial competition over safety and cannot be trusted to self-regulate, particularly regarding the escalating risks of recursive self-improvement.</p><p>The researchers are advising on policy measures like California's proposed Senate Bill 27, which would grant the state authority to limit computing power and pace frontier AI development. While major labs support some oversight, critics contend voluntary commitments remain insufficient without mandatory legal frameworks.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-29982"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffacia.ai%2Fwp-content%2Fuploads%2F2025%2F03%2Fimage1-3-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cryptographer Matthew Green reported that the STOP CSAM Act was incorporated into the text of the Fiscal Year 2027 National Defense Authorization Act. The legislation establishes a legal liability framework that privacy advocates warn will effectively compel technology companies to scan encrypted user communications.</p><p>Critics argue the measure endangers robust encryption standards by holding service providers legally responsible for illicit content despite their inability to access end-to-end encrypted messages. The inclusion in the defense bill bypasses traditional legislative scrutiny, sparking sharp pushback from digital rights organizations.</p>
 <p>Dec 11 · <a href="https://x.com/matthew_d_green/status/2131211650216636517">x.com</a> | <a href="https://news.ycombinator.com/item?id=50854703">hacker news</a></p>
-<br clear="all" />
-
-<h2>India Drops Proposed SIM-Binding Mandate for WhatsApp and Other Messaging Apps</h2>
-<a name="story-29977"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.telegraphindia.com%2Fabp%2F2026%2FFeb%2F1772242315_sim-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>India has withdrawn its controversial proposal requiring WhatsApp and other messaging apps to cease functioning if a phone's SIM card is removed. Instead, the government sent a letter urging technology companies to implement graded measures like automatic account linking and mobile alerts where feasible, responding to heavy industry pushback.</p><p>The original SIM-binding directive was introduced by the Department of Telecommunications to curb digital fraud and prevent the misuse of telecom identifiers. By backing away from a strict service-blocking mandate, officials hope to balance cybersecurity goals with user accessibility while avoiding severe disruptions to millions of active messaging accounts.</p>
-<p>Dec 11 · <a href="https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/">reuters.com</a></p>
 <br clear="all" />
 
 ---
