@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Multiple Return Values Without Boxing</h2>
+<a name="story-30147"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsmlhelp.github.io%2Fbook%2Fassets%2Fimages%2Fstack-fc9b47abba6f98a6684f330fd0453c55.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Joseph Junker proposes a continuation-passing style technique to return multiple values from a function without boxing objects. Applied to an unfold function in TypeScript, the method avoids object allocation on every function invocation by reusing closure-based callback functions instead of creating temporary structures.</p><p>Benchmarks indicate that this unboxed approach runs approximately 1.29 times faster and yields more predictable execution times by reducing garbage collection pressure. The optimization pattern requires higher-rank polymorphism and provides a situational performance improvement for specific higher-order functions across compatible languages.</p>
+<p>Dec 13 · <a href="https://jnkr.tech/blog/unboxed-multiple-returns">jnkr.tech</a> | <a href="https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing">lobsters</a></p>
+<br clear="all" />
+
 <h2>Cat Petting Simulator Browser Game</h2>
 <a name="story-30137"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdl.memuplay.com%2Fnew_market%2Fimg%2Fcom.tt.my.pets.cat.simulator.catsim.kitties.wildcraft.life.escape.sc0.2024-07-24-23-45-36.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cat Petting Simulator is a free browser-based game that allows users to virtually stroke a cat's head and back or drag its tail to stretch it. Designed as a simple and relaxing interactive experience, the title provides straightforward controls for players seeking a casual digital diversion.</p><p>Players can also use keyboard shortcuts, pressing the spacebar to pet the cat's back and the T key to interact with its tail. Created by developer @zubububu, the project has since inspired similar animal-themed spin-off versions featuring alternative creatures like horses and rabbits for web browsers.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30077"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvictorhckinthefreeworld.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fzellij.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Zellij creator Aram Drevekenin has published an official statement regarding Rex, a closed-source terminal and multiplexer developed by the venture-capital-backed company Superlogical. The post examines Rex's technical capabilities and addresses comparisons made by its founders regarding open-source terminal tools.</p><p>The statement argues that while Rex introduces interesting features like the OSC 7501 protocol and a polished mobile client, its architecture does not represent a fundamental breakthrough over existing tools like Zellij and WezTerm. It also critiques the business model of venture-backed, closed-source software compared to community-funded alternatives.</p>
 <p>Dec 12 · <a href="https://zellij.dev/news/rex-closed-source">zellij.dev</a> | <a href="https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical">lobsters</a></p>
-<br clear="all" />
-
-<h2>Inko 0.22.0 Released With Native Sandboxing and Stack-Allocated Arrays</h2>
-<a name="story-30074"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.askfile.com%2Fpicdictionary%2Fimages%2Fx100-000-000-809-13.jpg.pagespeed.ic.9GYdz2l_Sl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Inko 0.22.0 programming language release introduces native application sandboxing via operating system APIs like Landlock and Seatbelt, stack-allocated fixed-size arrays through a new InlineArray type, and expanded support for updating inline values via mutable references. These additions enhance memory efficiency and security for concurrent software development.</p><p>The update also marks the project's complete migration from GitHub to Codeberg, citing platform reliability issues and unwanted automated AI contributions. Additionally, the release adds packed extern types for C FFI compatibility, pattern matching on array slices, simplified dependency additions, and new Alpine-based OCI container images.</p>
-<p>Dec 12 · <a href="https://inko-lang.org/news/inko-0-22-0-released/">inko-lang.org</a> | <a href="https://lobste.rs/s/b6ajw0/inko_0_22_0_released">lobsters</a></p>
 <br clear="all" />
 
 ---
