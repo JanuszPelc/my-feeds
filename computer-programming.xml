@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-12T21:00:00+00:00</updated>
+  <updated>2026-12-12T21:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Analysis of the Hard-Coded HyperTerminal Check in Windows WinExec</title>
+    <link href="https://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/" rel="alternate" />
+    <id>https://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/::v242</id>
+    <published>2026-12-12T21:02:00+00:00</published>
+    <updated>2026-12-12T21:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fjoxeankoret.com%2Fimages%2Fclaris-works.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/">joxeankoret.com</a> | <a href="https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check">lobsters</a></small></p><hr/><p>Security researcher Joxean Koret examines a historical hard-coded string check for HyperTerminal within the WinExec function of Windows kernel32.dll, spanning from Windows 2000 through Windows Vista. By analyzing disassembled code and Windows source code leaks, Koret traces the workaround back to a bug in Claris Works 5.0, which incorrectly appended a quotation mark when launching hypertrm.exe.</p><p>The investigation details how Claris Works 5.0 stored resource strings and executed external programs, prompting Microsoft to implement a special fallback routine in the operating system kernel to strip trailing quotation marks. Koret uses tools such as IDA Pro and LIEF to locate the specific resource identifiers and code references within the vintage office suite binary.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fjoxeankoret.com%2Fimages%2Fclaris-works.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 03:55 UTC | #30107</small>]]></content>
+  </entry>
   <entry>
     <title>Critique of realloc Memory Management and the Case for In-Place Expansion</title>
     <link href="https://belkadan.com/blog/2026/12/realloc/" rel="alternate" />
