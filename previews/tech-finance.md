@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Kairos Materials Raises Nearly $100 Million in Pre-A Funding</h2>
+<a name="story-30122"><img src="https://wsrv.nl/?url=https%3A%2F%2Fallaboutenglishmastery.com%2Fwp-content%2Fuploads%2F2026%2F01%2FAI-materials-discovery-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI materials startup Kairos Materials has secured nearly $100 million in a Pre-A funding round co-led by the Beijing Artificial Intelligence Fund and Beijing New Materials Industry Fund. The financing drew participation from multiple institutional investors, including CICC-affiliated funds, Sinovation Ventures, and Baidu Ventures.</p><p>The company develops artificial intelligence tools like its Prophet and Creator models to predict atomic properties and design new crystal structures. Kairos is expanding from computational discovery into experimental validation, operating a Shanghai laboratory while constructing a new facility in Beijing.</p>
+<p>Dec 13 · <a href="https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/">technode.com</a></p>
+<br clear="all" />
+
+<h2>Setpoint Raises $330m from Hg to Expand Asset-Backed Finance Platform to Europe</h2>
+<a name="story-30123"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.globalstartupsinsights.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSetpoint-raises-approximately-330-million-in-growth-equity-from-Hg-to-expand-its-AI-powered-asset-backed-finance-platform-and-enter-European-markets.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Asset-backed finance platform Setpoint has secured approximately $330 million in growth equity from Hg. The funding aims to fuel the company's expansion into the European market and accelerate the development of artificial intelligence products designed to automate manual tasks in private credit markets.</p><p>Operating as an independent layer between capital providers and borrowers, Setpoint utilizes products like Data OS and Capital OS to standardise collateral data and streamline funding workflows. The platform currently supports over $550 billion in annual transaction volume across more than 16 asset classes for over 230 lenders.</p>
+<p>Dec 13 · <a href="https://fintech.global/2026/12/10/setpoint-lands-330m-to-take-abf-verification-to-europe/">fintech.global</a></p>
+<br clear="all" />
+
 <h2>Rematiq Raises $23M Series A to Expand AI Compliance Platform for Life Sciences</h2>
 <a name="story-30120"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FuaI45GbAsuNgmVHNli79ZspNhQ.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Berlin-based compliance software provider Rematiq has secured $23 million in a Series A funding round co-led by Acton Capital and Karma Ventures. The company develops artificial intelligence agents designed to automate regulatory processes and product compliance for medical device and life sciences organizations.</p><p>Additional participation in the financing round came from Project A, Amino Collective, and HelloWorld. Rematiq plans to use the new capital to accelerate its expansion into the United States market and extend its platform capabilities into manufacturing, quality management, and post-market activities.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>ZaiNar Raises $190 Million Series A2 Funding at $3.5 Billion Valuation</h2>
 <p>ZaiNar has raised $190 million in a Series A2 funding round, bringing its post-money valuation to $3.5 billion. The financing was co-led by investor Steve Jurvetson and IfMagic Ventures to support the company's ongoing expansion of spatial intelligence infrastructure designed specifically for physical artificial intelligence applications.</p><p>The startup's technology transforms standard wireless networks into high-precision 3D spatial sensors without requiring additional satellites, cameras, or device-side computing power. This network-side approach enables robots and autonomous systems to navigate complex environments efficiently, supporting growing commercial deployments across multiple industrial sectors.</p>
 <p>Dec 11 · <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/10/zainar-physical-ai-funding">axios.com</a> | <a href="https://zainartech.com/news/series-a2">zainartech.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Stock Loses All Post-Reinstatement Gains</h2>
-<a name="story-29971"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-at-4.42.12-PM.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia’s stock price has wiped out the entire market rally that followed Jensen Huang’s return as CEO on November 23. Closing at $125.57, the stock dropped 5.5% to sit just four cents above its pre-reinstatement level as investor enthusiasm rapidly faded.</p><p>The semiconductor company faces mounting headwinds, including recent regulatory risk disclosures regarding potential export-rule fines and financing setbacks for neocloud infrastructure partners. Nscale recently paused construction on a major West Virginia data center as broader market anxiety surrounding artificial intelligence intensifies.</p>
-<p>Dec 11 · <a href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Runlayer Raises $90 Million Series B Funding Led by Iconiq</h2>
-<a name="story-29951"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F622611a2b23d0e6b270fba81%2F69d8cfc52b1bda9a18a8fc2c_g%C3%B6rsel_2026-04-10_132405431.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Enterprise AI agent monitoring and governance startup Runlayer has raised a $90 million Series B funding round led by Iconiq. The investment values the company at $850 million post-money, pushing its total capital raised past $132 million as demand for agent controls accelerates.</p><p>The funding round reportedly includes backing from Microsoft CEO Satya Nadella, positioning the startup as a notable competitor to Microsoft's own enterprise agent control initiatives. Runlayer provides software tools for organizations to manage, secure, and monitor autonomous AI agents deployed across corporate networks.</p>
-<p>Dec 10 · <a href="https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls">theinformation.com</a> | <a href="https://www.runlayer.com/blog/series-b">runlayer.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-13T03:11:00+00:00</updated>
+  <updated>2026-12-13T10:32:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Autonomous Laboratories Transform Materials Science Through Artificial Intelligence and Robotics</title>
+    <link href="https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science" rel="alternate" />
+    <id>https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science::v242</id>
+    <published>2026-12-13T10:32:00+00:00</published>
+    <updated>2026-12-13T10:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Finsideunmannedsystems.com%2Fwp-content%2Fuploads%2F2022%2F01%2F2_Ada_self_driving_laboratory.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science">knowablemagazine.org</a></small></p><hr/><p>Autonomous laboratories combine artificial intelligence and robotics to conduct continuous cycles of scientific experiments without human intervention. These automated setups handle everything from experimental design and execution to analysis and the planning of subsequent research rounds.</p><p>Academic facilities and private companies are increasingly adopting these self-driving systems to accelerate materials discovery and chemical development. By operating around the clock, autonomous labs significantly increase experimental throughput and help researchers identify promising new materials more efficiently than traditional methods allow.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Finsideunmannedsystems.com%2Fwp-content%2Fuploads%2F2022%2F01%2F2_Ada_self_driving_laboratory.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 17:06 UTC | #30121</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Global Survey Examines Public Perceptions and Desires Regarding AI</title>
     <link href="https://institute.anthropic.com/your-thoughts-on-ai/" rel="alternate" />
