@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>TableTop Beamer Atmospheric Projection Mapping Software for Board Games</h2>
+<a name="story-30111"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2F3vTLO.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TableTop Beamer is an open-source atmospheric projection mapping tool that uses a ceiling-mounted short-throw projector to overlay dynamic animations onto tabletop board games. Users can define custom rooms, group areas into clusters, and trigger real-time visual effects like alarms, snowstorms, and space backdrops using a mobile phone.</p><p>Designed with built-in support for games like Nemesis and Frostpunk, the software features automated projection calibration and local object detection via a USB camera. It also includes an optional AI-powered Xeno Player module that tracks physical board states, handles game events, and projects interactive tactical overlays directly onto the table.</p>
+<p>Dec 12 · <a href="https://github.com/McFredward/TableTop-Beamer">github.com</a> | <a href="https://news.ycombinator.com/item?id=50867196">hacker news</a></p>
+<br clear="all" />
+
 <h2>Netflix Secures US Broadcast Rights for 2030 and 2034 FIFA World Cups</h2>
 <a name="story-30021"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.designrush.com%2Farticles%2F954847%2Fconversions%2Fnetflix-fifa-world-cup-details.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Netflix has reportedly secured the US broadcast rights for the 2030 and 2034 FIFA World Cup tournaments in a deal valued between $3.75 billion and $4 billion. The streaming platform outbid competitors by roughly $700 million, shifting major tournament coverage away from traditional television networks.</p><p>Rival broadcaster Fox Sports criticized the agreement, warning that placing the tournament behind an exclusive streaming paywall threatens soccer momentum in the United States and reduces accessibility for fans. Netflix has increasingly pursued major sports rights, despite facing past technical criticisms and subscriber backlash over live broadcasts.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29815"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ocregister.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fadbase_0011801850-01_722d0c72-7712-4f64-8695-a5bf217d45f5_e0e7f1c8-8cf5-4a84-a877-51da1f7fb47c-image000001-3-edited-1783401044290.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Screenwriter and game developer Hal Barwood has passed away at the age of 86. Best known for his extensive contributions to LucasArts, Barwood directed and designed acclaimed narrative-driven titles including Indiana Jones and the Fate of Atlantis, leaving a lasting mark on the adventure game genre.</p><p>Before transitioning to video games in his forties, Barwood collaborated with Matthew Robbins on screenplays for films like The Sugarland Express and Close Encounters of the Third Kind. Industry peers and colleagues have shared tributes celebrating his creative legacy and his enduring passion for storytelling.</p>
 <p>Dec 9 · <a href="https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86">gamedeveloper.com</a></p>
-<br clear="all" />
-
-<h2>OnlyFans Creators Sell Intimacy and Parasocial Relationships Alongside Adult Content</h2>
-<a name="story-29762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fviralmango.com%2Fblog%2Fwp-content%2Fuploads%2F2024%2F09%2Ftop_onlyfans-_earners-692x1024.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An in-depth examination of how top OnlyFans creators monetize parasocial relationships and personal intimacy rather than just explicit adult content, detailing the intense daily labor, targeted social media marketing, and complex management structures required to sustain exceptionally high earnings on the platform.</p><p>Focusing on creator Siri Dahl and the broader structural shift in the contemporary pornography industry, the feature highlights the increasingly blurred boundaries between private lives and digital products, alongside the controversial rise of management agencies employing third-party chatters to scale fan interactions.</p>
-<p>Dec 9 · <a href="https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yftds1/what_are_onlyfans_creators_really_selling/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50814242">hacker news</a></p>
 <br clear="all" />
 
 ---

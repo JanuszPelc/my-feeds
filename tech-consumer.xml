@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-11T21:07:00+00:00</updated>
+  <updated>2026-12-12T21:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>TableTop Beamer Atmospheric Projection Mapping Software for Board Games</title>
+    <link href="https://github.com/McFredward/TableTop-Beamer" rel="alternate" />
+    <id>https://github.com/McFredward/TableTop-Beamer::v242</id>
+    <published>2026-12-12T21:08:00+00:00</published>
+    <updated>2026-12-12T21:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2F3vTLO.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/McFredward/TableTop-Beamer">github.com</a> | <a href="https://news.ycombinator.com/item?id=50867196">hacker news</a></small></p><hr/><p>TableTop Beamer is an open-source atmospheric projection mapping tool that uses a ceiling-mounted short-throw projector to overlay dynamic animations onto tabletop board games. Users can define custom rooms, group areas into clusters, and trigger real-time visual effects like alarms, snowstorms, and space backdrops using a mobile phone.</p><p>Designed with built-in support for games like Nemesis and Frostpunk, the software features automated projection calibration and local object detection via a USB camera. It also includes an optional AI-powered Xeno Player module that tracks physical board states, handles game events, and projects interactive tactical overlays directly onto the table.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2F3vTLO.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 05:50 UTC | #30111</small>]]></content>
+  </entry>
   <entry>
     <title>Netflix Secures US Broadcast Rights for 2030 and 2034 FIFA World Cups</title>
     <link href="https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/" rel="alternate" />
