@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Nasdaq Cybersecurity Index Up 50% Year-to-Date Amid Rising AI Threat Concerns</h2>
+<a name="story-30126"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fai-boosts-cybersecurity-stocks-like-crowdstrike.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A Nasdaq cybersecurity index has risen 50% year-to-date, driven by escalating market concerns over artificial intelligence-driven threats. Major industry players including Palo Alto Networks, CrowdStrike, and Fortinet now rank among the S&amp;P 500's top performers, with each individual stock surging by more than 100%.</p><p>Investors are heavily channeling capital into the cybersecurity sector as rapid advancements in artificial intelligence threaten to intensify digital risks. This robust market growth reflects heightened corporate demand for sophisticated protective measures, positioning security software providers as key beneficiaries of shifting enterprise technology budgets.</p>
+<p>Dec 13 · <a href="https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7">ft.com</a></p>
+<br clear="all" />
+
 <h2>Kairos Materials Raises Nearly $100 Million in Pre-A Funding</h2>
 <a name="story-30122"><img src="https://wsrv.nl/?url=https%3A%2F%2Fallaboutenglishmastery.com%2Fwp-content%2Fuploads%2F2026%2F01%2FAI-materials-discovery-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI materials startup Kairos Materials has secured nearly $100 million in a Pre-A funding round co-led by the Beijing Artificial Intelligence Fund and Beijing New Materials Industry Fund. The financing drew participation from multiple institutional investors, including CICC-affiliated funds, Sinovation Ventures, and Baidu Ventures.</p><p>The company develops artificial intelligence tools like its Prophet and Creator models to predict atomic properties and design new crystal structures. Kairos is expanding from computational discovery into experimental validation, operating a Shanghai laboratory while constructing a new facility in Beijing.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29957"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.marketsmedia.com%2Fwp-content%2Fuploads%2F2025%2F09%2FTAM-equities-tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nasdaq and Cboe have announced distinct initiatives to bring traditional equities and exchange-traded funds onto blockchain-based infrastructure. Nasdaq plans to launch Latitude ATS, an issuer-sponsored trading venue for tokenized stocks, by the second quarter of 2027, while Cboe is collaborating with Ondo Finance to explore on-chain ETFs.</p><p>Both exchanges are emphasizing issuer-led models that require explicit corporate consent, contrasting with alternative platforms that encountered pushback over corporate control. This push toward tokenization aims to support 24/7 trading, fractional ownership, faster settlements, and expanded international investor access as traditional financial markets transition toward blockchain systems.</p>
 <p>Dec 11 · <a href="https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html">cnbc.com</a> | <a href="https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities">ir.nasdaq.com</a></p>
-<br clear="all" />
-
-<h2>ZaiNar Raises $190 Million Series A2 Funding at $3.5 Billion Valuation</h2>
-<p>ZaiNar has raised $190 million in a Series A2 funding round, bringing its post-money valuation to $3.5 billion. The financing was co-led by investor Steve Jurvetson and IfMagic Ventures to support the company's ongoing expansion of spatial intelligence infrastructure designed specifically for physical artificial intelligence applications.</p><p>The startup's technology transforms standard wireless networks into high-precision 3D spatial sensors without requiring additional satellites, cameras, or device-side computing power. This network-side approach enables robots and autonomous systems to navigate complex environments efficiently, supporting growing commercial deployments across multiple industrial sectors.</p>
-<p>Dec 11 · <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/10/zainar-physical-ai-funding">axios.com</a> | <a href="https://zainartech.com/news/series-a2">zainartech.com</a></p>
 <br clear="all" />
 
 ---
