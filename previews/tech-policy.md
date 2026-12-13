@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>South Korea Redesigns National Exams Following AI Cheating Scandals</h2>
+<a name="story-30132"><img src="https://wsrv.nl/?url=https%3A%2F%2Flcci.pk%2Fcore%2Fuploads%2F2026%2F06%2FAI-Smart-Glasses-Are-Forcing-Schools-to-Rethink-Exam-Cheating-Rules.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>South Korea is redesigning its national university entrance exam, known as Suneung, following an unprecedented crackdown on artificial intelligence and electronic device cheating. Authorities detected numerous violations involving smart glasses and miniature cameras, prompting calls for a comprehensive overhaul of the country's high-stakes testing system.</p><p>The cheating crisis highlights growing tensions between South Korea's aggressive promotion of artificial intelligence in education and traditional assessment methods. As students increasingly leverage wearable technology and generative tools, educators face difficult choices regarding how to accurately evaluate independent human reasoning and knowledge without relying strictly on secure testing environments.</p>
+<p>Dec 13 · <a href="https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Shanghai Party Chief Chen Jining Ousted Amid Dissatisfaction Over AI Policy</h2>
 <a name="story-30116"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image_scmp_generic%2Fpublic%2F2015%2F03%2F07%2Ftpbje201503071f5_48779353.jpg%3Fitok%3DLi_qR3Ah&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese President Xi Jinping's dissatisfaction with Shanghai's artificial intelligence industry progress contributed to the ouster of former party chief Chen Jining. Investigators probing Chen have questioned executives from local AI companies, reflecting heightened scrutiny over the region's technology sector development and policy execution under his leadership.</p><p>The investigation into Chen, a prominent Politburo member, highlights Beijing's intense focus on aligning local industrial output with national strategic goals. While analysts expect China's broader tech ambitions to persist, the crackdown has already caused disruptions, including halted initial public offerings for several prominent regional artificial intelligence startups.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30012"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNvidia-CEO-Jensen-Huang-Senate-hearings.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia CEO Jensen Huang recently appeared before the House Intelligence Committee for a classified hearing concerning chip diversion and export controls. Several lawmakers expressed deep concern following the session, questioning the adequacy of the company's anti-smuggling safeguards and citing potential regulatory negligence.</p><p>The tense Capitol Hill session has prompted lawmakers to launch a broader investigation into how the Commerce Department manages semiconductor export controls. Despite Nvidia presenting detailed anti-diversion plans ahead of the meeting, lawmakers remain unsatisfied with the technology executive's explanations.</p>
 <p>Dec 11 · <a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Independent Music Labels Navigate Generative AI Licensing Challenges</h2>
-<a name="story-30010"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F08%2FSuno%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Independent record labels are confronting the rapid rise of generative artificial intelligence as major music companies establish multi-million-dollar licensing deals with firms like Suno and ElevenLabs. Organizations such as the American Association of Independent Music and Secretly Publishing are working to establish protective guardrails, advocating for transparency, artist consent, and collective bargaining rights.</p><p>While some independent artists and labels remain open to commercial partnerships, many creators express deep skepticism and resistance toward generative technology. Industry leaders emphasize that despite streaming platforms flooding with AI-generated audio, human-created music continues to resonate strongly with audiences seeking authentic and lasting cultural connection.</p>
-<p>Dec 11 · <a href="https://musictech.com/features/interviews/indie-labels-ai-music-licensing/">musictech.com</a></p>
 <br clear="all" />
 
 ---
