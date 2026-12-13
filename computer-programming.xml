@@ -7,6 +7,24 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Advent of NT 4: Solving Advent of Code 2026 in Java 1.3.1 on Windows NT 4</title>
+    <link href="https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html" rel="alternate" />
+    <id>https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html::v242</id>
+    <published>2026-12-13T10:20:00+00:00</published>
+    <updated>2026-12-13T10:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmovq.de%2Fblog%2Fpostings%2F2026-12-12%2F0%2Fdesk.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html">movq.de</a> | <a href="https://lobste.rs/s/rqretg/advent_nt_4">lobsters</a></small></p><hr/><p>A developer solved the 2026 Advent of Code programming puzzles using Java 1.3.1 running on a vintage 1997 Pentium 133 computer with 64 megabytes of RAM. The project continues a personal retro-themed tradition of completing the December challenges on historical operating systems and period-appropriate hardware configurations.</p><p>Setting up the environment involved configuring Windows NT 4 with Service Pack 2, using a local Samba share for data exchange with a modern Linux laptop, and employing text editors like Proton and gVim 5.0. A custom Python proxy handled fetching puzzle inputs, allowing the retro setup to successfully process all twelve days.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmovq.de%2Fblog%2Fpostings%2F2026-12-12%2F0%2Fdesk.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 16:01 UTC | #30135</small>]]></content>
+  </entry>
+  <entry>
+    <title>bcachefs Now 100% Rust Following C Conversion</title>
+    <link href="https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089" rel="alternate" />
+    <id>https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089::v242</id>
+    <published>2026-12-13T10:19:00+00:00</published>
+    <updated>2026-12-13T10:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F6945d6bebfe916c6e1b299367dd4e1421d5cfb29151c530b2cc40b3abbcf40d8%2Fkoverstreet%2Fbcachefs-tools%2Fissues%2F202&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089">patreon.com</a> | <a href="https://lobste.rs/s/fo3c2p/now_we_are_rust">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50873950">hacker news</a></small></p><hr/><p>Kent Overstreet reports that bcachefs is now fully converted to Rust, with no C left except in vendored shims, and post-conversion cleanup substantially done ahead of bcachefs-tools v1.40.0. He credits the type system for eliminating logic bugs, says no live memory safety bugs surfaced, and expects no immediate user-visible change beyond fewer bugs. Rust's modules, crates, and nostd ecosystem make ports to UEFI, RedoxOS, and Asterinas straightforward, with shared code between the in-kernel and FUSE layers.</p><p>The unsafe block count in core code has dropped from over 2,000 to about 430; Overstreet plans to split out crates including safe RCU, a Cuckoo-hashing lockless hash table, a completion-based async runtime that mixes sync and async code, and a GF(2^n) library replacing kernel RAID code to allow more than two-drive redundancy. Longer term: formal verification (Verus, Aeneas, Anneal, ideally Idris-style dependent types), send/recv next year, full online fsck, failure domains for 60+ device arrays, and safer userspace APIs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F6945d6bebfe916c6e1b299367dd4e1421d5cfb29151c530b2cc40b3abbcf40d8%2Fkoverstreet%2Fbcachefs-tools%2Fissues%2F202&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 16:00 UTC | #30134</small>]]></content>
+  </entry>
+  <entry>
     <title>Elia Scotto Publishes Common Lisp Data Structures Reference Guide</title>
     <link href="https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/" rel="alternate" />
     <id>https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/::v242</id>
