@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-12T20:58:00+00:00</updated>
+  <updated>2026-12-12T21:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Character.AI Privacy Ombudsman Reports Over 100 Million Users May Be Minors</title>
+    <link href="https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/" rel="alternate" />
+    <id>https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/::v242</id>
+    <published>2026-12-12T21:06:00+00:00</published>
+    <updated>2026-12-12T21:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.tech.co%2Fwp-content%2Fuploads%2F2023%2F06%2F27122201%2Fprivayc-policy-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/">reuters.com</a></small></p><hr/><p>A privacy watchdog appointed in Character.AI's bankruptcy proceedings reported that more than 100 million of the platform's 190 million users since 2021 may be under the age of 18. The ombudsman raised concerns that self-reported ages are unreliable and urged delays on asset sales until proper age verifications and consent measures are established.</p><p>The findings follow intense scrutiny over Character.AI's handling of user data and its ambiguous privacy policies during Chapter 11 bankruptcy. State attorneys general and privacy advocates have also intervened to demand strict safeguards or opt-in requirements before any user chat logs or personal information are transferred to third parties.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.tech.co%2Fwp-content%2Fuploads%2F2023%2F06%2F27122201%2Fprivayc-policy-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 05:05 UTC | #30091</small>]]></content>
+  </entry>
   <entry>
     <title>Bushel Report Shows 14% of Farmers Use AI Amid Financial Crisis</title>
     <link href="https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&amp;smid=url-share" rel="alternate" />

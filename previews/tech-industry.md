@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Character.AI Privacy Ombudsman Reports Over 100 Million Users May Be Minors</h2>
+<a name="story-30091"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.tech.co%2Fwp-content%2Fuploads%2F2023%2F06%2F27122201%2Fprivayc-policy-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A privacy watchdog appointed in Character.AI's bankruptcy proceedings reported that more than 100 million of the platform's 190 million users since 2021 may be under the age of 18. The ombudsman raised concerns that self-reported ages are unreliable and urged delays on asset sales until proper age verifications and consent measures are established.</p><p>The findings follow intense scrutiny over Character.AI's handling of user data and its ambiguous privacy policies during Chapter 11 bankruptcy. State attorneys general and privacy advocates have also intervened to demand strict safeguards or opt-in requirements before any user chat logs or personal information are transferred to third parties.</p>
+<p>Dec 12 · <a href="https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Bushel Report Shows 14% of Farmers Use AI Amid Financial Crisis</h2>
 <a name="story-30084"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rrfn.com%2Fwp-content%2Fuploads%2F2026%2F03%2FBushel-Eberhart.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>As American agriculture navigates a debt-fueled economic crisis, a growing number of farmers are turning to artificial intelligence tools and automated robotics in search of financial relief. Despite this rising interest, agriculture software company Bushel reports that only fourteen percent of farmers currently incorporate artificial intelligence into their daily operations.</p><p>Data from the company's recent study indicates that early technology adoption is primarily focused on business and financial analysis rather than direct fieldwork or crop yield prediction. While some producers view high-tech automation as a vital lifeline, others face significant cost barriers and questions regarding actual financial returns.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30007"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.motortrend.com%2Fuploads%2F2023%2F04%2F2025-VW-ID7-EV-sedan-21.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Volkswagen AG announced plans to develop custom microchips with technology partners for its upcoming vehicle generations. The automaker aims to gain greater control over the specialized semiconductors that power increasingly sophisticated artificial intelligence, advanced driver-assistance systems, and software-defined applications, moving away from off-the-shelf components.</p><p>The initiative builds on previous regional development efforts, including semiconductor research hubs in Europe and joint ventures targeting specific markets like China. By designing processors tailored directly to its proprietary software architectures, the company seeks to enhance performance and secure its supply chain amid intense global competition in automotive computing.</p>
 <p>Dec 11 · <a href="https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Establishes First Mainland China Subsidiary in Shanghai</h2>
-<a name="story-29990"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftickernews.co%2Fwp-content%2Fuploads%2F2026%2F01%2Fmaxresdefault-153-1000x600.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has established its first mainland China subsidiary, a Shanghai-based supply chain management company named Aolian. Wholly owned through OAI International, the new corporate entity is designed to support the artificial intelligence developer's broader expansion into consumer electronics and hardware manufacturing operations.</p><p>The move underscores the company's deepening ties with Asian hardware manufacturing networks as it works on proprietary consumer devices. By establishing a local operational footprint, OpenAI aims to streamline component sourcing and production logistics for its upcoming hardware products in the highly competitive tech market.</p>
-<p>Dec 11 · <a href="https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yivxor/openai_sets_up_first_mainland_china_subsidiary/">r/technology</a></p>
 <br clear="all" />
 
 ---
