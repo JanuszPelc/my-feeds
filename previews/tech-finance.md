@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Kaon Launches With $265M to Decode Brain Activity</h2>
+<a name="story-30080"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgproxy.divecdn.com%2FD84p5WaI7cfvAKE1k4ohhaHqrSDcPSAffP6hlsdKY8U%2Fg%3Ace%2Frs%3Afill%3A1200%3A675%3A1%2FZ3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eV8xOTgwMzU3OTQ2XzEyODB4NzIwXzEuanBn.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Brain technology startup Kaon has launched out of stealth mode with $265 million in funding. Founded by Eddie Chang and Peng Cong, the company aims to develop artificial intelligence models that decode human neural activity, initially focusing on helping paralyzed patients regain their ability to speak.</p><p>The financing round was led by institutional backers including Andreessen Horowitz and UC Investments, with additional participation from Cerberus, Radical Ventures, and Blue Owl Healthcare Opportunities. Beyond speech restoration, the startup's brain-computer interface technology intends to address various neurological and psychiatric conditions by mapping complex brain signals.</p>
+<p>Dec 12 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping">axios.com</a></p>
+<br clear="all" />
+
 <h2>Zeta Global Closes $525 Million Acquisition of Tealium</h2>
 <a name="story-30072"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwpmedia.tealium.com%2Fwp-content%2Fuploads%2F2023%2F10%2Ftealiums-customer-data-hub-tealium-iq-video-screenshot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Zeta Global has completed its $525 million acquisition of enterprise customer data platform Tealium. The transaction includes an additional $200 million in potential earnouts tied to financial performance targets through fiscal 2029, expanding Zeta's capabilities in customer data collection, consent management, and enterprise marketing solutions.</p><p>The deal reflects ongoing consolidation within the independent customer data platform market as major enterprise software providers absorb specialized data vendors. Tealium brings significant recurring revenue streams to Zeta, enhancing its positioning in the competitive customer experience and digital marketing technology sector.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Oolka Raises $45 Million in Series B Funding Round Led by Bessemer Venture Partners</h2>
 <p>Bengaluru-based personal finance AI startup Oolka has raised $45 million in a Series B funding round led by Bessemer Venture Partners, with participation from Prosus Ventures and existing investors Accel, Lightspeed, and Z47. The capital will be used to scale model development, expand compute infrastructure, and hire AI research talent.</p><p>Founded in 2024, Oolka develops an AI-powered personal finance agent named Dhruva that assists users with credit management, savings, and loan applications. The company reports over 15 million registered users and partnerships with more than 30 banks and non-banking financial companies across India.</p>
 <p>Dec 10 · <a href="https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364">entrackr.com</a></p>
-<br clear="all" />
-
-<h2>Auterion Raises $150 Million Series C Funding Led by Valor Equity Partners</h2>
-<p>Auterion has raised $150 million in a Series C equity funding round led by Valor Equity Partners, bringing its corporate valuation to $1.75 billion. The defense technology company develops software and avionics for autonomous systems, including coordinated drone swarms deployed by allied military forces.</p><p>The company plans to use the new capital to significantly scale its manufacturing production capacity and expand its international geographic footprint. This latest financing round roughly triples the company's previous valuation and highlights surging commercial and investor demand for scalable military robotics and autonomous defense technology.</p>
-<p>Dec 10 · <a href="https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4">ft.com</a> | <a href="https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/">auterion.com</a></p>
 <br clear="all" />
 
 ---

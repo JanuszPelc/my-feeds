@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-12T12:05:00+00:00</updated>
+  <updated>2026-12-12T18:10:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Kaon Launches With $265M to Decode Brain Activity</title>
+    <link href="https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping" rel="alternate" />
+    <id>https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping::v242</id>
+    <published>2026-12-12T18:10:00+00:00</published>
+    <updated>2026-12-12T18:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgproxy.divecdn.com%2FD84p5WaI7cfvAKE1k4ohhaHqrSDcPSAffP6hlsdKY8U%2Fg%3Ace%2Frs%3Afill%3A1200%3A675%3A1%2FZ3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eV8xOTgwMzU3OTQ2XzEyODB4NzIwXzEuanBn.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping">axios.com</a></small></p><hr/><p>Brain technology startup Kaon has launched out of stealth mode with $265 million in funding. Founded by Eddie Chang and Peng Cong, the company aims to develop artificial intelligence models that decode human neural activity, initially focusing on helping paralyzed patients regain their ability to speak.</p><p>The financing round was led by institutional backers including Andreessen Horowitz and UC Investments, with additional participation from Cerberus, Radical Ventures, and Blue Owl Healthcare Opportunities. Beyond speech restoration, the startup's brain-computer interface technology intends to address various neurological and psychiatric conditions by mapping complex brain signals.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgproxy.divecdn.com%2FD84p5WaI7cfvAKE1k4ohhaHqrSDcPSAffP6hlsdKY8U%2Fg%3Ace%2Frs%3Afill%3A1200%3A675%3A1%2FZ3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eV8xOTgwMzU3OTQ2XzEyODB4NzIwXzEuanBn.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 01:08 UTC | #30080</small>]]></content>
+  </entry>
   <entry>
     <title>Zeta Global Closes $525 Million Acquisition of Tealium</title>
     <link href="https://www.hpcwire.com/bigdatawire/2026/12/10/zeta-closes-525m-tealium-deal-as-independent-cdps-keep-disappearing/" rel="alternate" />
