@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Jynn Nelson Argues the Rust Project Should Encourage Toolchain Forks</h2>
+<a name="story-30161"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjyn.dev%2Fproposal-timing%2F2025-one-year-outcomes.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In the fourth installment of a series on LLMs and open-source funding, Jynn Nelson argues the Rust Project is too centralized and monolithic — like GCC in 2000 — with governance bottlenecked through a handful of T-lang members, stalling features such as build-std, specialization, async drop and a stable ABI. The proposed remedy is a librarified, forkable toolchain rather than a forked language.</p><p>Nelson's own analysis of proposal timing shows Rust slower than Python, Go and Swift at deciding RFCs, with nearly half of lang RFCs opened in 2023 still undecided after three years. The post catalogs missing pieces for custom rustc drivers — stable custom annotations, a non-monolithic rustc_private, custom MIR transforms, librarified name resolution — plus extensible lints via Trustfall.</p>
+<p>Dec 13 · <a href="https://jyn.dev/rust-needs-to-decentralize/">jyn.dev</a> | <a href="https://lobste.rs/s/y0zb5t/rust_needs_decentralize">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50877748">hacker news</a></p>
+<br clear="all" />
+
 <h2>PainterEngine Cross-Platform Graphics Application Framework Overview</h2>
 <a name="story-30156"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgithub.com%2Fmatrixcascade%2FPainterEngine%2Fraw%2Fmaster%2Fimages%2Fl2d.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PainterEngine is an open-source, cross-platform graphics application framework and game engine written entirely in C. It provides developers with a versatile software renderer capable of running on any platform with C compilation support, facilitating the creation of custom graphical applications and independent games.</p><p>Distributed under the BSD-3-Clause license, the project hosts its source code on GitHub alongside a dedicated component market. Developers can access comprehensive documentation, manuals, and community tutorials designed to assist with multi-platform software development, tool creation, and engine integration.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30090"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2025%2F09%2F22%2Fruby-centrals-attack-on-rubygems%2Fimg-snap0587_m.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ruby Central and former maintainer André Arko have signed a mutual release, officially ending their long-running dispute regarding the governance and stewardship of RubyGems and Bundler. Board President Ran Craycraft announced the settlement following direct conversations held during the SF Ruby conference in San Francisco.</p><p>The resolution follows a turbulent period of community friction surrounding repository ownership and transitions involving Ruby core. Craycraft expressed optimism about Ruby Central's future, highlighting ongoing engineering support through the Ruby Alliance and preparations for the upcoming RubyConf event following the closure of the dispute.</p>
 <p>Dec 12 · <a href="https://rubycentral.org/news/an-agreement-and-whats-next/">rubycentral.org</a> | <a href="https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50872758">hacker news</a></p>
-<br clear="all" />
-
-<h2>Thomas Ptacek Examines L4 Microkernel Architecture and Toy Implementation</h2>
-<a name="story-30087"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fl4-microkernel-121128012134-phpapp01%2F85%2FL4-Microkernel-Design-Overview-30-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In a recent blog post, Thomas Ptacek argues that Jochen Liedtke’s minimalist L4 microkernel serves as an ideal, lightweight foundation for modern operating system development. He demonstrates this by walking through the construction of a toy RISC-V kernel, covering basic boot procedures, address-space context switching, and system calls.</p><p>Ptacek highlights how L4 strips out non-essential kernel objects, shifting memory management, virtual memory handling, and device drivers into userland via inter-process communication. This architecture allows developers to design flexible, highly customized operating systems without the massive complexity and overhead traditionally associated with monolithic designs like Unix.</p>
-<p>Dec 12 · <a href="https://tk.inc/blog/l4-in-small-pieces/">tk.inc</a> | <a href="https://lobste.rs/s/nfy9ny/l4_small_pieces">lobsters</a></p>
 <br clear="all" />
 
 ---

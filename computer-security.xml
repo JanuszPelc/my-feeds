@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>David Álvarez Rosa Outlines Initial Linux Server Setup Checklist</title>
+    <link href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/" rel="alternate" />
+    <id>https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/::v242</id>
+    <published>2026-12-13T19:39:00+00:00</published>
+    <updated>2026-12-13T19:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F7a%2F9d%2F62%2F7a9d62ac78f582dd2864f75daecd2002.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">david.alvarezrosa.com</a> | <a href="https://news.ycombinator.com/item?id=50876802">hacker news</a></small></p><hr/><p>Developer and systems administrator David Álvarez Rosa shares a comprehensive personal checklist for initializing a fresh Linux server. Focused primarily on stable Debian distributions, the guide covers fundamental administrative tasks including initial root access, user account configuration, domain resolution via DNS records, and secure shell key management.</p><p>Subsequent steps detail environment personalization through dotfiles synchronization and shell customization, alongside essential security hardening measures. These procedures include configuring a firewall with UFW, enabling automated security updates, deploying Fail2ban for intrusion prevention, and establishing an Nginx web server secured with Let's Encrypt TLS certificates.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F7a%2F9d%2F62%2F7a9d62ac78f582dd2864f75daecd2002.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 02:42 UTC | #30160</small>]]></content>
+  </entry>
+  <entry>
     <title>Joshua Rogers Details Method to Configure DHCP DNS Server on Funbox SoftAtHome Routers</title>
     <link href="https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router" rel="alternate" />
     <id>https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router::v242</id>

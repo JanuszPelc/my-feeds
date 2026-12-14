@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>David Álvarez Rosa Outlines Initial Linux Server Setup Checklist</h2>
+<a name="story-30160"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F7a%2F9d%2F62%2F7a9d62ac78f582dd2864f75daecd2002.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer and systems administrator David Álvarez Rosa shares a comprehensive personal checklist for initializing a fresh Linux server. Focused primarily on stable Debian distributions, the guide covers fundamental administrative tasks including initial root access, user account configuration, domain resolution via DNS records, and secure shell key management.</p><p>Subsequent steps detail environment personalization through dotfiles synchronization and shell customization, alongside essential security hardening measures. These procedures include configuring a firewall with UFW, enabling automated security updates, deploying Fail2ban for intrusion prevention, and establishing an Nginx web server secured with Let's Encrypt TLS certificates.</p>
+<p>Dec 13 · <a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">david.alvarezrosa.com</a> | <a href="https://news.ycombinator.com/item?id=50876802">hacker news</a></p>
+<br clear="all" />
+
 <h2>Joshua Rogers Details Method to Configure DHCP DNS Server on Funbox SoftAtHome Routers</h2>
 <p>Joshua Rogers outlines a workaround for Orange Funbox routers powered by SoftAtHome firmware, which lack a web interface option to change the DHCP DNS server. By exploiting a hidden capability in the router's JSON-RPC API, users can inject custom DNS servers into the LAN configuration parameters.</p><p>The process involves authenticating to the router, retrieving current LAN settings via the getIPv4 method, and submitting an updated configuration containing the DNSServers field using setIPv4. Rogers provides a Bash script utilizing curl and jq to automate this configuration, though persistence across firmware updates remains uncertain.</p>
 <p>Dec 13 · <a href="https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router">joshua.hu</a> | <a href="https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30035"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnews.gandi.net%2Fwp-content%2Fuploads%2F2017%2F06%2F2017_06_promo_xyz-1-1024x512.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gowtham Gopalakrishnan explores using the 1.111B Class of all-numeric .xyz domains for homelab services, highlighting their exceptionally low registration and renewal costs. Seeking an affordable option amid rising registrar prices across other top-level domains, he registered a numeric domain for less than a dollar through Namecheap.</p><p>The 1.111B tier encompasses six- through nine-digit numeric combinations designed to maintain low long-term pricing. While this affordability benefits personal infrastructure projects, the minimal barrier to entry has also attracted malicious actors, posing potential reputation risks for email use that require careful operational mitigation.</p>
 <p>Dec 11 · <a href="https://gowtham.dev/blog/1-111-class.html">gowtham.dev</a> | <a href="https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains">lobsters</a></p>
-<br clear="all" />
-
-<h2>Artex and the Proliferation of AI-Powered Cyberattacks</h2>
-<a name="story-30002"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2Fautonomous-AI-cyberattack.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The rapid acceleration of artificial intelligence-led cyberattacks has transformed the digital security landscape, with automated agentic frameworks enabling malicious groups to execute complex breaches at unprecedented speeds. Recent incidents involve high-profile compromises across government, financial, and shipping sectors globally.</p><p>Platforms like Artex, originally designed for defensive penetration testing, have been repurposed by threat actors to automate attacks with minimal technical expertise required. Experts emphasize that robust government investment in computer science research and skilled technical talent remain essential countermeasures against escalating autonomous threats.</p>
-<p>Dec 11 · <a href="https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585">theconversation.com</a></p>
 <br clear="all" />
 
 ---
