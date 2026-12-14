@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-14T06:26:00+00:00</updated>
+  <updated>2026-12-14T06:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Ascertain Secures $24M in Strategic Financing to Expand Agentic AI Platform</title>
+    <link href="https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work" rel="alternate" />
+    <id>https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work::v242</id>
+    <published>2026-12-14T06:27:00+00:00</published>
+    <updated>2026-12-14T06:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnirmitee.io%2F_next%2Fimage%2F%3Furl%3Dhttps%3A%2F%2Fres.cloudinary.com%2Fdahyfknrf%2Fimage%2Fupload%2Fv1778750518%2Fagentic_ai_prior_authorization_hero_f521f3338f_222159cb57.webp%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work">fiercehealthcare.com</a> | <a href="https://hitconsultant.net/2026/12/10/ascertain-announces-24-million-strategic-financing-agentic-ai-specialty-care/">hitconsultant.net</a></small></p><hr/><p>Health tech startup Ascertain has secured $24 million in a strategic financing round co-led by Deerfield Management and Alive VC, with participation from Atlas Health Venture. The funding will support the expansion of the company's agentic AI platform, which automates complex healthcare administrative workflows including prior authorizations, referrals, and eligibility verifications.</p><p>Launched by Northwell Health's investment arm and Aegis Ventures, Ascertain embeds its technology and operational personnel directly into specialty practices and health systems rather than selling standalone software. The company targets labor-intensive medical specialties like cardiology and oncology, aiming to reduce administrative burdens and lower claim denial rates.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnirmitee.io%2F_next%2Fimage%2F%3Furl%3Dhttps%3A%2F%2Fres.cloudinary.com%2Fdahyfknrf%2Fimage%2Fupload%2Fv1778750518%2Fagentic_ai_prior_authorization_hero_f521f3338f_222159cb57.webp%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 15:38 UTC | #30175</small>]]></content>
+  </entry>
   <entry>
     <title>Perimeter Compute Raises $41M to Deploy AI Inference Hubs</title>
     <link href="https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/" rel="alternate" />
