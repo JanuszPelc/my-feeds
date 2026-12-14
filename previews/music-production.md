@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>AdHd Audio Tools Releases Vorlan Free Multi-Engine Synthesizer Plugin</h2>
+<a name="story-30213"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F01-interface-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audio Tools has released Vorlan, a free multi-engine software synthesizer plugin featuring six-operator FM, wavetable, and granular sound engines. Following the developer's Leveling Tool compressor, Vorlan marks AdHd's first venture into synthesizer development with a flexible hybrid architecture.</p><p>The plugin includes 256 factory presets and utilizes a name-your-price distribution model for free download. It is compatible with major digital audio workstations, offering producers a diverse set of synthesis methods in a single interface.</p>
+<p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/">bedroomproducersblog.com</a> | <a href="https://audiotools.se/downloads/vorlan/">audiotools.se</a></p>
+<br clear="all" />
+
 <h2>Bogren Digital Releases Free Edition of Eloy Drums Plugin</h2>
 <a name="story-30214"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdtm-sale.com%2Fwp-content%2Fuploads%2F2026%2F12%2Feloydrums_free_ui3-1024x538.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bogren Digital has released a free edition of its Eloy Drums virtual instrument, featuring acoustic drum kits played by Slipknot drummer Eloy Casagrande and recorded at Fascination Street Studios. The plugin operates without Kontakt and includes playable selections from the CasaGrande and CasaGroove kits.</p><p>The software provides over 25 performance grooves that users can audition and drag into a digital audio workstation, alongside features like Anti-Machinegun and Auto Double Kick to handle rapid metal patterns. While basic channel mixing is available, built-in effects and expanded piece selections require a paid upgrade.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>The Crow Hill Company Releases Bell Drifts Free Vaults Instrument</h2>
 <p>The Crow Hill Company has released Bell Drifts, a new free software addition to its ongoing Vaults series of virtual instruments. The plugin features aleatoric bell tremolandi recorded live from glockenspiels, vibraphones, and celestas, offering atmospheric and shifting mallet textures designed specifically for seasonal and cinematic music productions.</p><p>Like other releases in the collection, Bell Drifts is available as a free download for a limited introductory period before shifting into donationware. The instrument provides producers with lightweight, expressive controls designed to shape the organic movement, natural resonance, and chaotic character of the sampled bell performances.</p>
 <p>Dec 11 · <a href="https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/">bedroomproducersblog.com</a> | <a href="https://thecrowhillcompany.com/bell-drifts/">thecrowhillcompany.com</a></p>
-<br clear="all" />
-
-<h2>Audiomodern Releases Free Filterstep 2 for iPad</h2>
-<a name="story-30000"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2020%2F05%2FFilterstep-copy%401400x1050.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Audiomodern has released Filterstep 2 for iPad, a free creative motion filter and rhythmic multi-effect application designed for mobile music production. The software features five distinct sequencing modes, independent stereo sequencing, and custom filter curves to generate evolving audio patterns and complex rhythmic variations.</p><p>Operating as both a standalone app and an AUv3 plug-in, the release incorporates five effect engines including Density, Drive, Crush, Comb, and Lo-Fi. It ships with 65 factory presets, 100 editable filter shapes, and MIDI control support, requiring iPadOS 13 or later for installation.</p>
-<p>Dec 11 · <a href="https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70516">kvraudio.com</a> | <a href="https://apps.apple.com/us/app/filterstep-2/id6793899152">apps.apple.com</a></p>
 <br clear="all" />
 
 ---

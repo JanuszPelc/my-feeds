@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-14T12:28:00+00:00</updated>
+  <updated>2026-12-14T13:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Police Adoption of Revelen AI Ballistics Technology Raises Questions Among Critics</title>
+    <link href="https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html?unlocked_article_code=1.XlE.Vqv3.HL14al_THGHW&amp;smid=url-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html?unlocked_article_code=1.XlE.Vqv3.HL14al_THGHW&amp;smid=url-share::v242</id>
+    <published>2026-12-14T13:59:00+00:00</published>
+    <updated>2026-12-14T13:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.apmcdn.org%2F60d8eec692255e4e05b2deb17bd704b462bf2e40%2Funcropped%2F119666-20141007-bulletmachine01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html?unlocked_article_code=1.XlE.Vqv3.HL14al_THGHW&smid=url-share">nytimes.com</a></small></p><hr/><p>Local police agencies are increasingly utilizing an artificial intelligence program developed by Revelen to rapidly trace bullet shell casings from crime scenes in minutes. While the company maintains that human experts verify all generated matches, critics and skeptics warn that the technology risks leading to premature validation and rubber-stamping of results.</p><p>The adoption highlights the growing integration of AI tools into law enforcement and investigative work, as departments look for faster ways to process ballistic evidence. However, the reliance on automated systems for high-stakes criminal investigations continues to spark debate over accuracy, oversight, and the potential risks of algorithmic errors in forensic science.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.apmcdn.org%2F60d8eec692255e4e05b2deb17bd704b462bf2e40%2Funcropped%2F119666-20141007-bulletmachine01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 19:31 UTC | #30186</small>]]></content>
+  </entry>
   <entry>
     <title>AI Models Accelerate Proofs for Major Mathematical Open Problems</title>
     <link href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/" rel="alternate" />

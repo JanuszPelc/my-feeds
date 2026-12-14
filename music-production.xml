@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-14T13:54:00+00:00</updated>
+  <updated>2026-12-14T14:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>AdHd Audio Tools Releases Vorlan Free Multi-Engine Synthesizer Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/::v242</id>
+    <published>2026-12-14T14:21:00+00:00</published>
+    <updated>2026-12-14T14:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F01-interface-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/">bedroomproducersblog.com</a> | <a href="https://audiotools.se/downloads/vorlan/">audiotools.se</a></small></p><hr/><p>Audio Tools has released Vorlan, a free multi-engine software synthesizer plugin featuring six-operator FM, wavetable, and granular sound engines. Following the developer's Leveling Tool compressor, Vorlan marks AdHd's first venture into synthesizer development with a flexible hybrid architecture.</p><p>The plugin includes 256 factory presets and utilizes a name-your-price distribution model for free download. It is compatible with major digital audio workstations, offering producers a diverse set of synthesis methods in a single interface.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F01-interface-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 19:33 UTC | #30213</small>]]></content>
+  </entry>
   <entry>
     <title>Bogren Digital Releases Free Edition of Eloy Drums Plugin</title>
     <link href="https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/" rel="alternate" />
