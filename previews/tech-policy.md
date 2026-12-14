@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Global Security Nonprofit C4ADS Details Pathways Behind Megaspeed Chip Diversion</h2>
+<a name="story-30145"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCovert-Compute-C4ADS.png%3Fw%3D668&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Washington-based global security nonprofit C4ADS has outlined the complex corporate plumbing and illicit trade pathways that enabled restricted Nvidia artificial intelligence chips to reach China. While high-profile reporting brought the Singapore-based firm Megaspeed into the spotlight, C4ADS analysts mapped multiple smuggling routes, including direct university purchases, regional transshipment, and obscured ownership structures.</p><p>The organization's September report identified billions in chip imports tied to murky intermediaries, though officials note these figures likely understate the true volume of diverted hardware. C4ADS executive director Varun Vira warns that Megaspeed represents only a fraction of broader evasion tactics, with cutouts expected to proliferate into new jurisdictions despite mounting international scrutiny.</p>
+<p>Dec 13 · <a href="https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/">techcrunch.com</a> | <a href="https://c4ads.org/reports/covert-compute/">c4ads.org</a></p>
+<br clear="all" />
+
 <h2>China Warns of AI Investment Risks Amid US Spending Concerns</h2>
 <a name="story-30143"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffsi-live.s3.us-west-1.amazonaws.com%2Fs3fs-public%2Fstyles%2Fepsa_crop%2Fpublic%2Fai_fig_1_0.png%3Fitok%3DQBub4X_c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese leadership has issued a series of warnings regarding potential risks in the artificial intelligence sector, reflecting growing anxiety that the massive global investment boom could collapse. Beijing is concerned that a sharp reversal in American AI spending could undermine China's export-driven manufacturing sector, disrupt financial markets, and constrain funding.</p><p>Although China's domestic artificial intelligence industry maintains a relatively sounder financial footing compared to its United States rival, rapid expansion is creating economic disruptions. The divergence highlights contrasting approaches between Beijing's cautious stance on speculative financing and Washington's continued aggressive backing of infrastructure and data center projects despite market volatility.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30023"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.implicator.ai%2Fcontent%2Fimages%2F2026%2F03%2F2026-03-30-23.44.54-xl2_newsom_ai_safety%402x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>California Governor Gavin Newsom is advancing a new executive order in his final weeks in office to direct state agencies to prepare for pending artificial intelligence safety legislation. The directive focuses on implementing emergency shutdown protocols and restrictions on recursive self-improvement for advanced models.</p><p>This late-term measure highlights the growing political and regulatory urgency surrounding artificial intelligence safety. As state lawmakers continue debating comprehensive oversight laws, the outgoing governor's actions establish foundational frameworks for incoming administration policies, reflecting broader debates over emerging technological risks and government oversight.</p>
 <p>Dec 11 · <a href="https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254">politico.com</a></p>
-<br clear="all" />
-
-<h2>Brazil Congress Approves 5 Percent Digital Services Tax on Large Technology Companies</h2>
-<a name="story-30019"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.adrenaline.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcide-digital-governo-propoe-taxar-big-techs-5-receita-bruta-pl-6155-2026-2-640x427.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Brazil's Congress has approved a 5 percent digital services tax targeting multinational technology companies with global turnovers exceeding €750 million. The measure, which awaits presidential sanction, is projected to affect major firms such as Meta and Google as part of a broader fiscal adjustment package.</p><p>The legislative action moves forward despite potential trade tensions and tariff threats from the United States. Alongside the digital tax, the approved fiscal package includes an increase in the bank profit levy from 20 percent to 25 percent to help boost government revenues.</p>
-<p>Dec 11 · <a href="https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6">ft.com</a></p>
 <br clear="all" />
 
 ---
