@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic CEO Says No Company Model Is Too Dangerous to Release</h2>
+<a name="story-30165"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiFnDix8G5VlM%2Fv1%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In an interview aired Sunday on CBS's 60 Minutes, Anthropic CEO Dario Amodei said the company has no artificial intelligence models it considers too dangerous or unpredictable to release. Asked directly whether Anthropic had developed such models, he answered "No," underscoring the company's continued public position on assessing the risks of increasingly powerful AI systems.</p><p>The comments arrive amid intensifying scrutiny of frontier-lab risk assessments. Anthropic's December 2026 risk report update describes an internal "Model 7" substantially more capable than the models covered in its August 2026 report, rates catastrophic misalignment risk as "low" but shifts automated AI R&amp;D risk from "low" to "uncertain." Independent reviewer METR has questioned whether Anthropic's evaluation methods would reliably detect higher-risk capability.</p>
+<p>Dec 14 · <a href="https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release">bloomberg.com</a> | <a href="https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-ai-risks/">cbsnews.com</a></p>
+<br clear="all" />
+
 <h2>SID Research Reports LLM Output Volume Matches Public Web Every 15 Days</h2>
 <a name="story-30170"><img src="https://wsrv.nl/?url=https%3A%2F%2Fknowledge.dataiku.com%2Flatest%2F_images%2Fllm-concept-tokenization.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SID Research estimates that large language models generated an equivalent volume of text tokens to the entire indexed public web every fifteen days in 2026. Global token production for the year is projected to reach between 200 and 230 quadrillion tokens, with output tokens accounting for roughly 6.5 percent.</p><p>The study calculates that the cumulative stock of human-generated digital text totals approximately 8.7 quadrillion tokens across public and private sources. The rapid acceleration of model output suggests that annual AI-generated token volume has already surpassed both the public web and private human digital text inventories combined.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29960"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-fastly.ce-sphere.com%2Fmedia%2F2026%2F12%2F10%2F12161%2Finstinct-adds-its-ai-agent-to-google-messages-with-rcs.jpg%3Fsize%3D1200x628&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Personal AI assistant Instinct is launching a standalone mobile application alongside support for Google's Android messaging platform, Signal, and Telegram. Previously operating primarily within Apple's iMessage, the startup now serves millions of active users while remaining free to the public.</p><p>The San Francisco-based company is funding its operations through revenue-sharing agreements with integrated commerce partners like DoorDash and Fandango. According to Chief Executive Officer Noah Shinn, falling service delivery costs have allowed the firm to broaden its distribution and introduce transaction-based monetization models.</p>
 <p>Dec 11 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Apple Releases HomeView 27.3 with Third-Party AI Chatbot Support</h2>
-<a name="story-29958"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5mac.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2026%2F11%2Fhomeview-hand-touch.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Apple has released the HomeView 27.3 software update, introducing support for third-party conversational AI apps. Users can now access services like ChatGPT, Claude, and Gemini directly on their HomeView devices, provided the corresponding applications are installed on a paired iPhone running iOS 27.3.</p><p>The integration leverages Apple's framework for automatically porting eligible CarPlay apps to the smart home interface. Because these programs are essentially resized CarPlay applications rather than native integrations, their functionality remains basic, offering users a simple way to interact with AI models on the smart home screen.</p>
-<p>Dec 11 · <a href="https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/">9to5mac.com</a> | <a href="https://support.apple.com/127196">support.apple.com</a></p>
 <br clear="all" />
 
 ---

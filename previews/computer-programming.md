@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Canonical Head of Documentation to Step Down After Five Years</h2>
+<a name="story-30205"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shortpixel.ai%2Fspai%2Fq_lossy%2Bret_img%2Bto_auto%2Flinuxiac.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fcanonical-thanks-dev-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The director of engineering and head of documentation at Canonical has announced they are leaving the company after five and a half years. During their tenure, the documentation team expanded significantly and embedded technical authors directly within engineering teams to establish high industry standards.</p><p>Following their departure, the author plans to dedicate 2027 to advancing open-source software initiatives in Namibia, collaborating closely with local schools, universities, startups, and businesses. They intend to apply open-source principles to create measurable, repeatable value before potentially returning to Canonical in the future.</p>
+<p>Dec 14 · <a href="https://vurt.org/articles/leaving-canonical/">vurt.org</a> | <a href="https://news.ycombinator.com/item?id=50882876">hacker news</a></p>
+<br clear="all" />
+
 <h2>Scott Lowe Details Starting WireGuard Interfaces Automatically with Launchd on macOS</h2>
 <a name="story-30183"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.makeuseofimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2021%2F07%2FScreenshot-2021-07-20-at-20.29.22.png%3Fq%3D50%26fit%3Dcrop%26w%3D825%26dpr%3D1.5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Scott Lowe explains how to configure macOS's `launchd` service manager to automatically start WireGuard VPN interfaces at boot. The tutorial provides a sample global daemon plist file and command-line instructions to enable and bootstrap the job so that connections activate whenever an active network is present.</p><p>Written with an M1-based MacBook Pro in mind, the guide notes necessary adjustments for Homebrew path prefixes compared to Intel-based Macs. It builds on previous work covering command-line WireGuard configuration and addresses specific path and shell environment requirements needed for reliable execution on Apple Silicon hardware.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30106"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.labri.fr%2Fperso%2Fbetrema%2Fwinnt%2Fimages%2Fheapmm_1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jordan Rose argues that the C realloc function's mandatory memcpy semantics and memory movement are fundamentally flawed, wasting performance during resizes like hash table expansions and invalidating existing memory pointers. While convenient for simple vectors, this approach forces unnecessary copying and breaks references for self-referential or non-trivial data types.</p><p>Although alternative in-place resize functions exist in Windows, mimalloc, jemalloc, and Zig, standard C, POSIX, and Rust's allocator APIs lack native support. Overcoming this requires breaking ecosystem inertia and securing proper code generation support from compilers like LLVM to preserve pointer validity during expansion.</p>
 <p>Dec 12 · <a href="https://belkadan.com/blog/2026/12/realloc/">belkadan.com</a> | <a href="https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc">lobsters</a></p>
-<br clear="all" />
-
-<h2>Solène Builds Webcam Data Diode for Offline Computer</h2>
-<a name="story-30104"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.markertek.com%2FproductImage%2Falternate-2%2Fhi-res%2FSFX-SC24DR-0031B.JPG&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Solène has constructed a physical data diode using a webcam and a screen to transfer data in only one direction to an air-gapped Ubuntu desktop. Utilizing libcimbar software to flash animated color codes, the setup achieves practical transfer speeds of approximately thirty kilobytes per second without network connectivity.</p><p>The experiment involved deploying container images and managing packages using Bivouac while maintaining strict security rules that forbid network cards and external storage media. Although the project required custom scripting and meticulous calibration to automate transfers, it demonstrates a functional method for securely updating isolated systems.</p>
-<p>Dec 12 · <a href="https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html">dataswamp.org</a> | <a href="https://lobste.rs/s/3uabp6/offline_computer_fed_through_webcam_data">lobsters</a></p>
 <br clear="all" />
 
 ---
