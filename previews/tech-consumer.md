@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Bungie Radically Changes Marathon with Symbiosis Update</h2>
+<a name="story-30215"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarathon.bungie.org%2Fstory%2F_images%2FJorge_Formigos_Marathon_Reveal_Cinematic_Short1_Apr25.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Following a troubled launch and dwindling player counts, developer Bungie dramatically overhauled its extraction shooter Marathon with the Symbiosis update. The patch replaced the game's high-stakes, player-versus-player tension and rare loot extraction loops with a pacified player-versus-environment mode and traditional team deathmatch options, removing the core risk-and-reward formula.</p><p>The pivot follows intense community backlash over Marathon's difficulty and frustration from Destiny 2 fans following studio layoffs and the end of major content updates. While critics of the original design welcomed the accessibility, players who enjoyed the high-risk extraction mechanics argued the game lost its unique identity.</p>
+<p>Dec 14 · <a href="https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Bartosz Kotrys Builds 3D Open-World Game of Hometown Using Echo Dot and AI</h2>
 <a name="story-30196"><img src="https://wsrv.nl/?url=https%3A%2F%2Fquesma.com%2F_astro%2Fkudowa-in-play-poster.CXQd94OF.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Bartosz Kotrys built a 144-square-kilometre 3D open-world video game of his hometown, Kudowa-Zdrój in Poland, largely through voice commands. Utilizing a refurbished 10-year-old Echo Dot connected to a Mac Studio running Codex and OpenClaw, he created a detailed virtual environment featuring local streets, landmarks, and physics-based vehicles.</p><p>The project cost under one hundred dollars for a Codex Pro subscription and took three weeks of spare time. After sharing the link locally, roughly one thousand residents played within the first week. The experiment highlights how modern generative artificial intelligence tools enable individuals to build complex virtual worlds efficiently.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29927"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fmerch.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>404 Media has restocked several of its popular merchandise items, including its DOOM Code t-shirts in both short- and long-sleeved variants, alongside its heavyweight black fleece hoodies. The garments are manufactured and printed in the United States using heavy-duty Los Angeles Apparel blanks.</p><p>The publication stated that new designs, cuts, and sizes are planned for release early next year in response to reader feedback. While the store is processing holiday orders as quickly as possible, Christmas delivery cannot be guaranteed, particularly for international shipments.</p>
 <p>Dec 10 · <a href="https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Amazon Plans Mobile Devices for Alexa Agent Starting in 2027</h2>
-<a name="story-29900"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FkoY72eAk6TrPTmCzZ75HZK-1920-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon is developing a new lineup of mobile hardware designed to house an advanced, agent-like version of its Alexa voice assistant. Senior Vice President Panos Panay confirmed that the company plans to roll out these mobile artificial intelligence gadgets starting in 2027, expanding its ecosystem beyond traditional smart speakers.</p><p>The upcoming devices represent a strategic push to position Alexa as an ambient assistant capable of handling complex tasks outside the home. This hardware expansion follows previous efforts in e-readers and smart displays, marking a significant step into the competitive mobile AI device market.</p>
-<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjkxMTE3MywiZXhwIjoxNzk3NTE1OTczLCJhcnRpY2xlSWQiOiJUUFJJVDhOM04wQkwwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.VVfd_U4eHSYvfBCRJX6YfIIJRy33Ceoih8NbDKBtTWo">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

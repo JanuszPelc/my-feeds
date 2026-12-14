@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>fedDSP Releases loadNgo, a Free Dual-Cabinet IR Loader</h2>
+<p>fedDSP has released loadNgo, a free cabinet impulse response processor for guitar and bass that loads two IRs simultaneously and lets users blend them. Each slot offers level, polarity and delay controls, alongside utilities such as ALIGN, RANDO, UNMUD and ROOM, plus an eight-band EQ for tone shaping after the cabinet stage.</p><p>The plugin ships with 25 bundled cabinet IRs and accepts users' own WAV or AIFF impulse responses. It runs on Windows and macOS in VST3, AU and AAX formats, making it usable in both DAW and Pro Tools rigs. A YouTube promotional video describes the offer as free for a limited time, so check the fedDSP product page for current pricing before downloading.</p>
+<p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/">bedroomproducersblog.com</a> | <a href="https://feddsp.com/products/loadngo/">feddsp.com</a></p>
+<br clear="all" />
+
 <h2>AdHd Audio Tools Releases Vorlan Free Multi-Engine Synthesizer Plugin</h2>
 <a name="story-30213"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F01-interface-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio Tools has released Vorlan, a free multi-engine software synthesizer plugin featuring six-operator FM, wavetable, and granular sound engines. Following the developer's Leveling Tool compressor, Vorlan marks AdHd's first venture into synthesizer development with a flexible hybrid architecture.</p><p>The plugin includes 256 factory presets and utilizes a name-your-price distribution model for free download. It is compatible with major digital audio workstations, offering producers a diverse set of synthesis methods in a single interface.</p>
@@ -90,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30031"><img src="https://wsrv.nl/?url=https%3A%2F%2Famnerhunter.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fweebb-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bedroom Producers Blog has opened its annual reader poll to determine the best free audio plugins released throughout the year. Publisher Tomislav Zlatic narrowed down an exceptionally busy year of software releases—heavily influenced by AI development—to a curated list of top fifty virtual instruments and effect plugins.</p><p>Participants can select up to ten favorite plugins across multiple categories before voting closes on January seventh. To encourage participation, IK Multimedia is sponsoring a worldwide giveaway, offering an iLoud Micro Monitor 2 system to one randomly selected voter whose winner will be announced on January eighth.</p>
 <p>Dec 11 · <a href="https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>The Crow Hill Company Releases Bell Drifts Free Vaults Instrument</h2>
-<p>The Crow Hill Company has released Bell Drifts, a new free software addition to its ongoing Vaults series of virtual instruments. The plugin features aleatoric bell tremolandi recorded live from glockenspiels, vibraphones, and celestas, offering atmospheric and shifting mallet textures designed specifically for seasonal and cinematic music productions.</p><p>Like other releases in the collection, Bell Drifts is available as a free download for a limited introductory period before shifting into donationware. The instrument provides producers with lightweight, expressive controls designed to shape the organic movement, natural resonance, and chaotic character of the sampled bell performances.</p>
-<p>Dec 11 · <a href="https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/">bedroomproducersblog.com</a> | <a href="https://thecrowhillcompany.com/bell-drifts/">thecrowhillcompany.com</a></p>
 <br clear="all" />
 
 ---

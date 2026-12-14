@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>South Korea Launches Free Homegrown AI Service With Domestic Tech Firms</h2>
+<p>South Korea is launching a free, government-backed artificial intelligence service developed in partnership with major domestic telecommunications and technology firms, including SK Telecom, KT, and Kakao. The initiative utilizes homegrown models like Kakao’s Kanana and LG’s EXAONE to provide accessible AI tools directly to citizens.</p><p>The platform aims to challenge foreign tech giants in a heavily paid domestic market by offering public services such as tax filing assistance and certificate applications. Major telecommunications consortiums were selected earlier to build the nationwide infrastructure, with beta trials leading up to the official rollout.</p>
+<p>Dec 14 · <a href="https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Police Adoption of Revelen AI Ballistics Technology Raises Questions Among Critics</h2>
 <a name="story-30186"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.apmcdn.org%2F60d8eec692255e4e05b2deb17bd704b462bf2e40%2Funcropped%2F119666-20141007-bulletmachine01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Local police agencies are increasingly utilizing an artificial intelligence program developed by Revelen to rapidly trace bullet shell casings from crime scenes in minutes. While the company maintains that human experts verify all generated matches, critics and skeptics warn that the technology risks leading to premature validation and rubber-stamping of results.</p><p>The adoption highlights the growing integration of AI tools into law enforcement and investigative work, as departments look for faster ways to process ballistic evidence. However, the reliance on automated systems for high-stakes criminal investigations continues to spark debate over accuracy, oversight, and the potential risks of algorithmic errors in forensic science.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30006"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHGHkI_ybkAAq9E_.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Unsloth has released a new update featuring live performance monitoring and support for training Qwen4 GGUF models on free GPUs like Kaggle and Colab T4s. The update also brings accelerated QLoRA performance on hardware such as the RTX 5090 and L4, along with improved 4-bit quantization accuracy.</p><p>Additional enhancements include faster inference speeds across NVIDIA, AMD, and Apple Silicon hardware, alongside expanded capabilities for character group chats, remote tools, and image generation. The release aims to optimize resource utilization and streamline local and cloud-based machine learning workflows.</p>
 <p>Dec 11 · <a href="https://unsloth.ai/docs/new/changelog#train-on-ggufs--monitor">unsloth.ai</a></p>
-<br clear="all" />
-
-<h2>Franz Bruckhoff Reports Rumors of Government and Lab Push Against Open-Weight AI Models</h2>
-<a name="story-29995"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFzMDgoDgnEPg%2Ffeedshare-shrink_800%2Ffeedshare-shrink_800%2F0%2F1728930363256%3Fe%3D2147483647%26v%3Dbeta%26t%3DiCIcErQWMrvUBnKN9VOsPQqXJrjw9uQyuJsbGDhC78c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI researcher Franz Bruckhoff shared unconfirmed rumors on social media claiming that the United States government and frontier artificial intelligence laboratories are allegedly plotting to restrict or phase out open-weight AI models. The post suggests this potential crackdown is driven by the rapid mainstream adoption of powerful open alternatives.</p><p>The claims have sparked industry debate concerning the future governance of artificial intelligence development. Observers note that while open-weight models foster broader accessibility and innovation, policymakers and major lab developers increasingly voice security and misuse concerns regarding unfettered distribution of advanced weights, fueling ongoing policy discussions around potential restrictions.</p>
-<p>Dec 11 · <a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">x.com</a> | <a href="https://news.ycombinator.com/item?id=50847856">hacker news</a></p>
 <br clear="all" />
 
 ---
