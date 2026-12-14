@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Squint and Industrial AI Startups Deploy Tools to Capture Manufacturing Tribal Knowledge</h2>
+<a name="story-30194"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F650d89844a661d79c18d6d47%2F67091429cf7144e161eff919_capture-ipad-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Industrial AI startups, such as Squint, are deploying video and sensor-driven tools to capture undocumented manufacturing knowledge from aging workforces. As experienced factory operators approach retirement, industrial facilities face a critical loss of specialized operational expertise that has historically remained unwritten and vulnerable.</p><p>These emerging technologies combine floor video, informal documentation, and maintenance logs to build intuitive operational guides. By translating veteran workers' habits into digital assets, manufacturers aim to streamline training, mitigate acute labor shortages, and preserve decades of crucial floor experience before it disappears.</p>
+<p>Dec 14 · <a href="https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?st=MRjYN9">wsj.com</a></p>
+<br clear="all" />
+
 <h2>South Korea Launches Free Homegrown AI Service With Domestic Tech Firms</h2>
 <p>South Korea is launching a free, government-backed artificial intelligence service developed in partnership with major domestic telecommunications and technology firms, including SK Telecom, KT, and Kakao. The initiative utilizes homegrown models like Kakao’s Kanana and LG’s EXAONE to provide accessible AI tools directly to citizens.</p><p>The platform aims to challenge foreign tech giants in a heavily paid domestic market by offering public services such as tax filing assistance and certificate applications. Major telecommunications consortiums were selected earlier to build the nationwide infrastructure, with beta trials leading up to the official rollout.</p>
 <p>Dec 14 · <a href="https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/">reuters.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30042"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Ff_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F506c9229-1834-4c0b-866f-3f907f04db2e_1806x1190.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Representatives Josh Gottheimer and John Moolenaar introduced the TRACE Act to address cybercriminals using open-source AI tools, requiring platforms like Hugging Face and GitHub to register users of covered models. The legislation targets foreign entities of concern, capturing widely used Chinese model families such as Qwen and DeepSeek and their numerous derivatives.</p><p>The bill's introduction follows extensive political engagement and financial backing involving Anthropic, which has previously advocated for model weight export controls and funded advocacy groups promoting the sponsoring lawmakers. Critics argue the broad geographic and derivative definitions could heavily restrict local inference and open-source development, potentially benefiting commercial proprietary providers.</p>
 <p>Dec 11 · <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">impidev.substack.com</a> | <a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools">gottheimer.house.gov</a> | <a href="https://news.ycombinator.com/item?id=50852005">hacker news</a></p>
-<br clear="all" />
-
-<h2>Unsloth Updates Changelog With GGUF Training and Live Monitoring</h2>
-<a name="story-30006"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHGHkI_ybkAAq9E_.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Unsloth has released a new update featuring live performance monitoring and support for training Qwen4 GGUF models on free GPUs like Kaggle and Colab T4s. The update also brings accelerated QLoRA performance on hardware such as the RTX 5090 and L4, along with improved 4-bit quantization accuracy.</p><p>Additional enhancements include faster inference speeds across NVIDIA, AMD, and Apple Silicon hardware, alongside expanded capabilities for character group chats, remote tools, and image generation. The release aims to optimize resource utilization and streamline local and cloud-based machine learning workflows.</p>
-<p>Dec 11 · <a href="https://unsloth.ai/docs/new/changelog#train-on-ggufs--monitor">unsloth.ai</a></p>
 <br clear="all" />
 
 ---
