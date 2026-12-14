@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-14T02:44:00+00:00</updated>
+  <updated>2026-12-14T03:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Opmed Raises $30 Million Series B Funding for Hospital Operations AI</title>
+    <link href="https://www.calcalistech.com/ctechnews/article/hkjjotsxxl" rel="alternate" />
+    <id>https://www.calcalistech.com/ctechnews/article/hkjjotsxxl::v242</id>
+    <published>2026-12-14T03:06:00+00:00</published>
+    <updated>2026-12-14T03:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F08%2FHyFTKKBlQx%2FHyFTKKBlQx_0_0_3000_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.calcalistech.com/ctechnews/article/hkjjotsxxl">calcalistech.com</a></small></p><hr/><p>Israeli startup Opmed has raised $30 million in a Series B funding round led by Viola Growth, bringing its total funding to $45 million. The company provides an agentic AI platform designed to help healthcare providers optimize hospital operations, including workforce planning, demand forecasting, and resource allocation.</p><p>Operating alongside existing electronic health record and scheduling systems, Opmed's technology translates data into actionable operational plans and updates schedules dynamically. Used by major healthcare providers like Mayo Clinic, the company plans to use the new capital to accelerate adoption, expand care areas, and recruit staff.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F08%2FHyFTKKBlQx%2FHyFTKKBlQx_0_0_3000_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 13:14 UTC | #30164</small>]]></content>
+  </entry>
   <entry>
     <title>Beacon Photonics Raises $20 Million in Seed Funding for Chip-Scale Lasers</title>
     <link href="https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/" rel="alternate" />

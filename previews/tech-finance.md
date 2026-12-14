@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Opmed Raises $30 Million Series B Funding for Hospital Operations AI</h2>
+<a name="story-30164"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F08%2FHyFTKKBlQx%2FHyFTKKBlQx_0_0_3000_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Israeli startup Opmed has raised $30 million in a Series B funding round led by Viola Growth, bringing its total funding to $45 million. The company provides an agentic AI platform designed to help healthcare providers optimize hospital operations, including workforce planning, demand forecasting, and resource allocation.</p><p>Operating alongside existing electronic health record and scheduling systems, Opmed's technology translates data into actionable operational plans and updates schedules dynamically. Used by major healthcare providers like Mayo Clinic, the company plans to use the new capital to accelerate adoption, expand care areas, and recruit staff.</p>
+<p>Dec 14 · <a href="https://www.calcalistech.com/ctechnews/article/hkjjotsxxl">calcalistech.com</a></p>
+<br clear="all" />
+
 <h2>Beacon Photonics Raises $20 Million in Seed Funding for Chip-Scale Lasers</h2>
 <a name="story-30163"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.laserfocusworld.com%2Ffiles%2Fbase%2Febm%2Flfw%2Fimage%2F2016%2F01%2Fth_194993.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Beacon Photonics Inc. has raised $20 million in a seed funding round led by Playground Global to commercialize chip-scale laser systems. The startup aims to miniaturize bulky benchtop lasers and integrate rare-earth optical gain materials directly into silicon photonic circuits manufactured in standard foundries.</p><p>Emerging technologies like quantum computing, artificial intelligence, and defense systems require scalable, high-precision lasers that traditional hand-assembled manufacturing methods cannot supply. Beacon's solid-state modules seek to replace discrete optical components to meet surging demand, overcome production bottlenecks, and significantly reduce per-channel costs.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29992"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2025%2F07%2F31%2FB1m6raOwge%2FB1m6raOwge_0_0_2800_1866_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>American software company Salesforce is reportedly negotiating to acquire Noma Security, an Israeli cybersecurity startup, for $1.6 billion to $1.7 billion. Founded in 2023 by Unit 8200 veterans, Noma develops platforms designed to secure enterprise artificial intelligence systems and autonomous agents throughout their operational lifecycles.</p><p>The potential acquisition aligns with Salesforce's history of expanding its research and development presence through Israeli technology investments, following multiple recent purchases in cloud data protection and enterprise search. Noma has experienced rapid business growth recently, significantly increasing its annual recurring revenue and securing major enterprise clients.</p>
 <p>Dec 11 · <a href="https://www.calcalistech.com/ctechnews/article/ankmtuatz">calcalistech.com</a></p>
-<br clear="all" />
-
-<h2>Plaid Hires Bankers for Initial Public Offering Planned for 2027</h2>
-<a name="story-29972"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.bizj.us%2Fview%2Fimg%2F11578816%2Fplaid010820tj-1%2A1200xx6209-3493-0-326.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Fintech company Plaid has reportedly hired investment bankers to prepare for an initial public offering that could occur as early as the first quarter of 2027. The financial technology firm is aiming for a valuation of approximately $15 billion or more during the upcoming market debut.</p><p>This potential public offering follows an earlier valuation of about $8 billion earlier this year. The planned IPO marks a significant milestone for the company following abandoned acquisition plans and shifts in private market valuations across the broader financial technology sector in recent years.</p>
-<p>Dec 11 · <a href="https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e">wsj.com</a></p>
 <br clear="all" />
 
 ---
