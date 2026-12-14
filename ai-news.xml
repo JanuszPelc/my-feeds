@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>DeepSeek API Updates to V4.1-Flash-1214</title>
+    <link href="https://api-docs.deepseek.com/zh-cn/updates/" rel="alternate" />
+    <id>https://api-docs.deepseek.com/zh-cn/updates/::v242</id>
+    <published>2026-12-14T17:59:00+00:00</published>
+    <updated>2026-12-14T17:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn3.ldstatic.com%2Foriginal%2F4X%2F8%2Fa%2Fc%2F8ac335874a29771d129b9f841857379ac6f2daed.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://api-docs.deepseek.com/zh-cn/updates/">api-docs.deepseek.com</a> | <a href="https://news.ycombinator.com/item?id=50889013">hacker news</a></small></p><hr/><p>DeepSeek has released the DeepSeek-V4.1-Flash-1214 update for its API, web, and app platforms, introducing performance improvements and enhanced features. The updated model builds on joint training with Nvidia GPUs and Ascend 950DT hardware, maintaining existing pricing while improving benchmark scores across various coding and mathematical evaluation tasks.</p><p>The new version features enhanced autonomous computer use capabilities, allowing agents to execute complex, long-range background operations through supported frameworks. Additionally, parallel tool calls significantly reduce end-to-end task execution times by minimizing the number of tool round-trips required during multi-step reasoning and project building workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn3.ldstatic.com%2Foriginal%2F4X%2F8%2Fa%2Fc%2F8ac335874a29771d129b9f841857379ac6f2daed.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 23:39 UTC | #30271</small>]]></content>
+  </entry>
+  <entry>
     <title>Google Launches New Gemini Agent for Continuous Multi-App Tasks</title>
     <link href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/::v242</id>
