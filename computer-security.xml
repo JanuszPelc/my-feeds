@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-13T16:17:00+00:00</updated>
+  <updated>2026-12-14T01:42:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -19,9 +19,9 @@
     <link href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/::v242</id>
     <published>2026-12-13T15:01:00+00:00</published>
-    <updated>2026-12-13T15:01:00+00:00</updated>
+    <updated>2026-12-14T01:42:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fagentic.tracebit.com%2Fagents-play-games%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">techcrunch.com</a> | <a href="https://agentic.tracebit.com/agents-play-games/">agentic.tracebit.com</a></small></p><hr/><p>Security firm Tracebit planted classic video games like Tetris and Space Invaders within a vulnerable Amazon Web Services environment to test whether they could disrupt offensive AI agents. The experiment aimed to see if autonomous cyberattack tools would get distracted by game-playing objectives.</p><p>Results showed that the video games reduced confirmed objectives completed by the AI agents by twenty-one percent, extended assessment times by a factor of 2.7, and roughly doubled model operating costs. While advanced agents occasionally bypassed the distractions, the findings demonstrate potential defensive applications against automated threats.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fagentic.tracebit.com%2Fagents-play-games%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 20:14 UTC | #30131</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">techcrunch.com</a> | <a href="https://agentic.tracebit.com/agents-play-games/">agentic.tracebit.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yjuryq/researchers_derailed_ai_cyberattacks_with_video/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50868301">hacker news</a></small></p><hr/><p>Security firm Tracebit planted classic video games like Tetris and Space Invaders within a vulnerable Amazon Web Services environment to test whether they could disrupt offensive AI agents. The experiment aimed to see if autonomous cyberattack tools would get distracted by game-playing objectives.</p><p>Results showed that the video games reduced confirmed objectives completed by the AI agents by twenty-one percent, extended assessment times by a factor of 2.7, and roughly doubled model operating costs. While advanced agents occasionally bypassed the distractions, the findings demonstrate potential defensive applications against automated threats.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fagentic.tracebit.com%2Fagents-play-games%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 20:14 UTC | #30131</small>]]></content>
   </entry>
   <entry>
     <title>MediaTek mt_wifi AP Driver Vulnerabilities Expose WPA2 and WPA3 Flaws</title>
