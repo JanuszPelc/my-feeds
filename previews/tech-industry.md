@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Black Box Announces $500 Million US Data Center Contract</h2>
+<a name="story-30182"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftheopenpress.in%2Fassets%2Fuploads%2Fup_a7639c5cd571deec.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Indian technology solutions provider Black Box Ltd. has secured a contract exceeding $500 million from an unnamed global company for a large-scale US data center infrastructure project, representing the single largest contract in the firm's corporate history to date.</p><p>The agreement converts approximately $200 million in previously booked interim orders into a definitive contract and adds over $300 million in new business. Following the disclosure, company shares rose as much as 7.6% in early Mumbai trading, extending their annual gains to more than 100%.</p>
+<p>Dec 14 · <a href="https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal">bloomberg.com</a> | <a href="https://www.blackbox.com/insights/news/detail/2026/12/14/black-box-500-million-hyperscaler-data-center-order">blackbox.com</a></p>
+<br clear="all" />
+
 <h2>Slip Robotics Raises $60 Million Series C for Truck-Loading Robots</h2>
 <a name="story-30177"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets-global.website-files.com%2F65ce2b2368ce869f7e6817c0%2F65d5b8118e37b2b3a4821bc3_Subtract%2B%281%29%2B%281%29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Slip Robotics has secured $60 million in a Series C funding round to expand the deployment of its automated truck-loading and unloading technology. The Atlanta-area startup aims to accelerate shipment timelines, reduce operational expenses, and transform traditional freight handling within industrial supply chains.</p><p>The company builds autonomous robotic systems designed to load and unload heavy freight trailers rapidly, potentially bypassing conventional forklift constraints. This capital infusion reflects growing investor interest in warehouse and dock automation as logistics providers seek efficiency gains amid ongoing labor shortages.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30100"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F945416016%2Foriginal%2F49ad5c9c80%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Former Foreign Service officer Abi Olvera argues that at its best the national security apparatus functions as a "distributed fact-checking machine," distinct from journalism and advocacy. Drawing on her posting as an economic officer in Egypt, she describes how diplomats build small, boring, continuously updated models of the world through private practitioner sources and terse two-to-five-page diplomatic cables.</p><p>She contrasts journalists' and advocates' incentives with the diplomat's obligation to write accounts that survive review by multiple embassy sections and agencies, using coverage of Sama's Kenya data-labeling wages as an example. She also explains the exam-based, rotation-heavy hiring and promotion culture that keeps the roughly 14,000-person Foreign Service less partisan than Washington, while acknowledging failures like the 2002 Iraq WMD consensus.</p>
 <p>Dec 12 · <a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world">asteriskmag.com</a> | <a href="https://news.ycombinator.com/item?id=50861500">hacker news</a></p>
-<br clear="all" />
-
-<h2>Anthropic Co-Founder Jared Kaplan Discusses AI&#x27;s Future in Science</h2>
-<a name="story-30079"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2F54570800231_8b80a7a0e3_o.jpg%3Fresize%3D1200%2C800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nature spoke with Anthropic co-founder and chief science officer Jared Kaplan about the company's focus on biology and biomedical research. Kaplan highlighted that integrating artificial intelligence into scientific workflows is a top priority, noting that thousands of researchers are already utilizing discounted access programmes to apply Claude to their work.</p><p>Looking ahead, Kaplan predicted that by 2027 nearly all major scientific discoveries will involve artificial intelligence in some capacity, fundamentally transforming research. He also addressed data privacy concerns, emphasizing that Anthropic does not train its models on user data or confidential health records without explicit permission.</p>
-<p>Dec 12 · <a href="https://www.nature.com/articles/d41586-026-04061-4">nature.com</a></p>
 <br clear="all" />
 
 ---

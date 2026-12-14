@@ -3,9 +3,27 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-14T11:10:00+00:00</updated>
+  <updated>2026-12-14T11:13:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>China Rare Earth Export Restrictions Raise Overseas Prices and Threaten AI Chip Supply</title>
+    <link href="https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html?unlocked_article_code=1.X1E.8-cY.QXJBCdB1ksJ8&amp;smid=tw-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html?unlocked_article_code=1.X1E.8-cY.QXJBCdB1ksJ8&amp;smid=tw-share::v242</id>
+    <published>2026-12-14T11:13:00+00:00</published>
+    <updated>2026-12-14T11:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftheoregongroup.com%2Fwp-content%2Fuploads%2F2026%2F06%2FChina-exports-since-export-controls-were-imposed-relative-to-the-prior-12-months.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html?unlocked_article_code=1.X1E.8-cY.QXJBCdB1ksJ8&smid=tw-share">nytimes.com</a></small></p><hr/><p>China's export restrictions on rare earth elements have caused overseas prices to surge, with certain materials costing more than one hundred times their price inside China. These severe regional price disparities and supply disruptions threaten to restrict production of advanced artificial intelligence chips.</p><p>The widening price gap highlights vulnerabilities in global technology supply chains as nations navigate trade friction. As major technology companies rely heavily on these specialized metals for high-performance processors, escalating restrictions could impede ongoing advancements in artificial intelligence infrastructure worldwide.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftheoregongroup.com%2Fwp-content%2Fuploads%2F2026%2F06%2FChina-exports-since-export-controls-were-imposed-relative-to-the-prior-12-months.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 16:58 UTC | #30181</small>]]></content>
+  </entry>
+  <entry>
+    <title>SMIC Co-Founder Says China Is Five to Six Years Behind TSMC Due to U.S. Restrictions</title>
+    <link href="https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment" rel="alternate" />
+    <id>https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment::v242</id>
+    <published>2026-12-14T11:12:00+00:00</published>
+    <updated>2026-12-14T11:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.yicaiglobal.com%2Fsrc%2Fimage%2F2020%2F10%2F8386944125370368.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment">tomshardware.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yjvmjq/cofounder_of_chinas_leading_chipmaker_says/">r/technology</a></small></p><hr/><p>Xie Zhifeng, co-founder of Chinese chipmaker SMIC, stated in a recent interview that China's advanced semiconductor industry is now lagging five to six years behind TSMC. He noted that this technological gap has significantly widened from an estimated one-year lag at its narrowest point during earlier competition.</p><p>Xie attributed this widening disparity primarily to aggressive United States-led export restrictions on critical semiconductor manufacturing equipment. He emphasized that multiple critical bottlenecks, including limitations on extreme ultraviolet lithography systems, defect inspection tools, electronic design automation software, and essential production materials, continue to hinder domestic progress.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.yicaiglobal.com%2Fsrc%2Fimage%2F2020%2F10%2F8386944125370368.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 16:54 UTC | #30180</small>]]></content>
+  </entry>
   <entry>
     <title>LANDR Opens Fair Trade AI Access Programme to Artists on Any Distributor</title>
     <link href="https://musictech.com/news/industry/landr-fair-trade-ai/" rel="alternate" />
@@ -378,14 +396,5 @@
     <updated>2026-12-09T17:51:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdmxvlyap9srmn.cloudfront.net%2Farticle%2Fpictures%2Ff3ece7b1-1648-4472-af80-035155ada879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.culpium.com/p/us-examining-aws-microsoft-role-in">culpium.com</a></small></p><hr/><p>US officials are investigating whether major American cloud service providers Amazon Web Services and Microsoft are facilitating access for Chinese entities to restricted Nvidia servers and advanced artificial intelligence models. The scrutiny focuses on how foreign users leverage cloud infrastructure to bypass existing export controls.</p><p>This inquiry highlights ongoing policy challenges regarding remote access to advanced computing power through overseas data centers. Policymakers are increasingly targeting cloud loopholes that potentially undermine national security restrictions on American semiconductor technology and generative artificial intelligence capabilities deployed by adversarial entities globally.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdmxvlyap9srmn.cloudfront.net%2Farticle%2Fpictures%2Ff3ece7b1-1648-4472-af80-035155ada879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 23:32 UTC | #29791</small>]]></content>
-  </entry>
-  <entry>
-    <title>Apple Challenges EU's €1.84 Billion Antitrust Fine at General Court</title>
-    <link href="https://www.wsj.com/tech/apple-challenges-eus-2-billion-antitrust-fine-7fb20883?st=Yjzs9h&amp;reflink=desktopwebshare_permalink" rel="alternate" />
-    <id>https://www.wsj.com/tech/apple-challenges-eus-2-billion-antitrust-fine-7fb20883?st=Yjzs9h&amp;reflink=desktopwebshare_permalink::v241</id>
-    <published>2026-12-09T16:48:00+00:00</published>
-    <updated>2026-12-09T16:48:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffdn.gsmarena.com%2Fimgroot%2Fnews%2F24%2F05%2Fapple-challenges-1-8b-eur-fine%2Finline%2F-1200%2Fgsmarena_001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/apple-challenges-eus-2-billion-antitrust-fine-7fb20883?st=Yjzs9h&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>Apple has formally appealed the European Union's €1.84 billion antitrust fine issued over App Store anti-steering rules for music streaming services. The tech giant contested the penalty at the EU's General Court, arguing that regulatory officials failed to establish credible evidence of consumer or market harm.</p><p>The penalty stems from a long-standing antitrust complaint initiated by Spotify regarding restrictions on alternative payment options. Apple characterized the unprecedented financial sanction as legally unjustified, intensifying broader regulatory battles between major global technology platforms and European competition authorities concerning digital marketplace compliance rules.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffdn.gsmarena.com%2Fimgroot%2Fnews%2F24%2F05%2Fapple-challenges-1-8b-eur-fine%2Finline%2F-1200%2Fgsmarena_001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>9 Dec 2026, 22:33 UTC | #29781</small>]]></content>
   </entry>
 </feed>
