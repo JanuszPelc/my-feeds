@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-14T10:46:00+00:00</updated>
+  <updated>2026-12-14T16:34:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Monzo Raises $500 Million at $9.4 Billion Valuation</title>
+    <link href="https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/" rel="alternate" />
+    <id>https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/::v242</id>
+    <published>2026-12-14T16:34:00+00:00</published>
+    <updated>2026-12-14T16:34:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2024%2F12%2FMonzo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/">reuters.com</a></small></p><hr/><p>UK neobank Monzo has raised $500 million in a new funding round led by D.E. Shaw, bringing its total valuation to $9.4 billion. The digital lender announced that it plans to use the fresh capital to support its ongoing expansion into broader European markets.</p><p>This latest financing builds on a $5.9 billion valuation achieved in October 2024. The company reports that its total customer base has now expanded to 17 million users, including one million business accounts, reflecting rapid growth across the competitive digital banking sector.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2024%2F12%2FMonzo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 21:55 UTC | #30199</small>]]></content>
+  </entry>
   <entry>
     <title>LatentWorlds Raises $31M Seed Led by Northzone for Physical AI Data Infrastructure</title>
     <link href="https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/" rel="alternate" />
@@ -296,13 +305,5 @@
     <updated>2026-12-10T02:35:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.quartr.com%2Fimages%2Fconference-calls%2Fadobe-inc-q4-2025-a5fef3535ba473ad%2F1.png%3Fref%3DTWFya2V0QmVhdCBNZWRpYSBMTEM%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm">sec.gov</a></small></p><hr/><p>Adobe projected full-year revenue for fiscal 2027 below analyst expectations, pointing to ongoing pressure from emerging artificial intelligence competitors in the creative software market. The company anticipates revenue of approximately $28 billion for the period ending November 2027, trailing the average analyst estimate of $29 billion.</p><p>The lower-than-expected guidance highlights the challenges legacy software providers face as generative AI startups and tech giants roll out competing design and media tools. Despite delivering strong historical performance, Adobe continues to navigate fierce market competition that threatens its traditional dominance in digital media and creative applications.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.quartr.com%2Fimages%2Fconference-calls%2Fadobe-inc-q4-2025-a5fef3535ba473ad%2F1.png%3Fref%3DTWFya2V0QmVhdCBNZWRpYSBMTEM%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 09:32 UTC | #29847</small>]]></content>
-  </entry>
-  <entry>
-    <title>Odoo Valued at €10 Billion Following Secondary Share Sale</title>
-    <link href="https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/" rel="alternate" />
-    <id>https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/::v241</id>
-    <published>2026-12-09T21:51:00+00:00</published>
-    <updated>2026-12-09T21:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/">tech.eu</a> | <a href="https://www.odoo.com/blog/odoo-news-5/odoo-becomes-the-first-belgian-decacorn-2588">odoo.com</a></small></p><hr/><p>Belgian software scaleup Odoo has reached a €10 billion valuation following a €300 million secondary share sale backed by existing investors General Atlantic and Summit Partners. Expected to close in the first quarter of next year, the transaction elevates the company's worth from its previous €7 billion valuation earlier this year.</p><p>Secondary sales provide liquidity options for employees and investors amid constrained public markets. Founded in 2002, Odoo employs 7,000 people and offers an open-source enterprise resource planning platform. The company continues to expand its feature set, including native artificial intelligence agents designed for small and medium-sized business operations.</p><hr/><small>10 Dec 2026, 03:33 UTC | #29821</small>]]></content>
   </entry>
 </feed>

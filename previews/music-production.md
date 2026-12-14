@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Aiode Launches Open Platform for Developers to Integrate AI Music Tools</h2>
+<a name="story-30229"><img src="https://wsrv.nl/?url=https%3A%2F%2Faiode.com%2Fmedia%2F2025%2F09%2Fcreate-beats-scaled-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI music tool developer Aiode has launched its Open Platform in public beta, allowing developers and musicians to access its proprietary AI models through a single API. The platform provides core capabilities including stem generation, natural language-driven stem separation, and precise beat mapping for various software applications.</p><p>The system is designed for integration into fields such as DJ software, video games, and synchronized lighting systems. Aiode emphasizes that its models are trained on fully licensed, traceable audio. Developers can manage API access and usage, while a free Playground is available for testing audio processing features.</p>
+<p>Dec 14 · <a href="https://musictech.com/news/industry/aiode-open-platform/">musictech.com</a> | <a href="https://build.aiode.com/">build.aiode.com</a></p>
+<br clear="all" />
+
 <h2>James Blake-Backed Direct-to-Fan Music Platform Vault to Shut Down</h2>
 <a name="story-30224"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FJames-Blake-new-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Vault, the direct-to-fan music platform co-launched by artist James Blake in 2024, is shutting down at the end of 2026. The company announced the closure after nearly three years of operation, stating it failed to establish a sustainable business model through monthly paid subscriptions, music sales, and merchandise.</p><p>Initially designed to provide musicians with direct fan connections and unreleased tracks, Vault struggled against dominant streaming ecosystems like Spotify. Despite pivoting to a free model with messaging features in late 2025, the platform could not monetize its community focus, highlighting the marketing hurdles direct-to-fan services face.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30062"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdemo-sync-720p.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>APU Software has updated its entire Loudness Series—including Loudness Sync, Leveler, TrueGain, Contour, Spectrum Analyzer, Meter, Compressor, Dynamics Optimizer, and Limiter—to version 6.1.7. The update introduces numerous improvements, particularly focusing on ARA stability, memory usage optimization, and bug fixes across multiple Digital Audio Workstations.</p><p>Key changes involve significantly faster analysis times, per-panel sidechain configurations replacing previous companion display options, and crash fixes related to mixed sample rates and multi-channel audio in hosts like Nuendo and REAPER. Additionally, the developers have reset the trial period for all users across the entire plugin suite.</p>
 <p>Dec 12 · <a href="https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v6-1-7-70519?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70519">kvraudio.com</a> | <a href="https://apu.software/release-notes/">apu.software</a></p>
-<br clear="all" />
-
-<h2>Kazrog Releases KComp British VCA Bus Compressor Plugin</h2>
-<a name="story-30063"><img src="https://wsrv.nl/?url=https%3A%2F%2Frvb-img.reverb.com%2Fi%2Fs--jweOrfMv--%2Fquality%3Dmedium-low%2Cheight%3D800%2Cwidth%3D800%2Cfit%3Dcontain%2Fsswewflsnc7qibhn8nkh.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Audio software developer Kazrog has released KComp, a stereo bus compressor plugin modeled after classic British VCA hardware. Designed for professional mixing and mastering applications, the processor aims to combine traditional analog characteristics with modern digital workflows while providing granular control over compression behavior.</p><p>The plugin features variable attack and release times, program-dependent auto-release, sidechain filtering, mid/side processing, and a CRUSH mode that adds a FET gain stage boost. It also includes parallel compression controls, component tolerance modeling, and oversampling up to 256x offline across multiple plugin formats.</p>
-<p>Dec 12 · <a href="https://www.kvraudio.com/news/kazrog-releases-kcomp---classic-british-vca-bus-compressor-70532?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70532">kvraudio.com</a> | <a href="https://kazrog.com/products/kcomp">kazrog.com</a></p>
 <br clear="all" />
 
 ---
