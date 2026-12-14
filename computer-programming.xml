@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-13T23:11:00+00:00</updated>
+  <updated>2026-12-13T23:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Scott Lowe Details Starting WireGuard Interfaces Automatically with Launchd on macOS</title>
+    <link href="https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/" rel="alternate" />
+    <id>https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/::v242</id>
+    <published>2026-12-13T23:26:00+00:00</published>
+    <updated>2026-12-13T23:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.makeuseofimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2021%2F07%2FScreenshot-2021-07-20-at-20.29.22.png%3Fq%3D50%26fit%3Dcrop%26w%3D825%26dpr%3D1.5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/">blog.scottlowe.org</a> | <a href="https://lobste.rs/s/33opn4/starting_wireguard_interfaces">lobsters</a></small></p><hr/><p>Scott Lowe explains how to configure macOS's `launchd` service manager to automatically start WireGuard VPN interfaces at boot. The tutorial provides a sample global daemon plist file and command-line instructions to enable and bootstrap the job so that connections activate whenever an active network is present.</p><p>Written with an M1-based MacBook Pro in mind, the guide notes necessary adjustments for Homebrew path prefixes compared to Intel-based Macs. It builds on previous work covering command-line WireGuard configuration and addresses specific path and shell environment requirements needed for reliable execution on Apple Silicon hardware.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.makeuseofimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2021%2F07%2FScreenshot-2021-07-20-at-20.29.22.png%3Fq%3D50%26fit%3Dcrop%26w%3D825%26dpr%3D1.5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 07:38 UTC | #30183</small>]]></content>
+  </entry>
   <entry>
     <title>Safe C and Safe C++ Project Introduces Compile-Time Memory Safety Checking</title>
     <link href="https://safe-c-project.github.io/" rel="alternate" />
