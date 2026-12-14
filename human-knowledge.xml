@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-13T22:23:00+00:00</updated>
+  <updated>2026-12-13T23:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Evolutionary Map of the Universe Survey Reveals Seven Key Findings</title>
+    <link href="https://theconversation.com/7-findings-from-a-cosmic-atlas-open-a-new-window-to-the-mysteries-of-the-universe-297656" rel="alternate" />
+    <id>https://theconversation.com/7-findings-from-a-cosmic-atlas-open-a-new-window-to-the-mysteries-of-the-universe-297656::v242</id>
+    <published>2026-12-13T23:02:00+00:00</published>
+    <updated>2026-12-13T23:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776132%2Foriginal%2Ffile-20261204-62-pmb90p.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/7-findings-from-a-cosmic-atlas-open-a-new-window-to-the-mysteries-of-the-universe-297656">theconversation.com</a> | <a href="https://www.emu-survey.org/">emu-survey.org</a></small></p><hr/><p>The Evolutionary Map of the Universe survey, which maps the southern hemisphere sky at radio wavelengths using the ASKAP telescope, has reached a milestone with over a hundred research publications. These observations provide unprecedented clarity on how galaxies form, evolve, and interact across the cosmos.</p><p>Among the survey's key discoveries are mysterious stingray-shaped radio emissions, thousands of double-lobed active galactic nuclei, an unusual galactic volcano eruption, a high-speed pulsar with a seventy-light-year tail, and potential new odd radio circles that continue to challenge existing astronomical theories.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776132%2Foriginal%2Ffile-20261204-62-pmb90p.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 04:04 UTC | #30153</small>]]></content>
+  </entry>
   <entry>
     <title>New Zealand Fossil Rewrites Evolutionary History of Toothed Whales and Dolphins</title>
     <link href="https://theconversation.com/nz-fossil-rewrites-the-evolutionary-history-of-toothed-whales-and-dolphins-new-research-298463" rel="alternate" />
