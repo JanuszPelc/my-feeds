@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Tapstitch Secures $42 Million in Series A Funding for AI Fashion Platform</h2>
+<a name="story-30166"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.globalstartupsinsights.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTapstitch-Raises-42-Million-Series-A-to-Expand-AI-Powered-Fashion-on-Demand-Platform.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Fashion technology startup Tapstitch has secured $42 million in Series A funding to expand its AI-powered fashion-on-demand platform. The round included participation from investors such as Forerunner, HighPost Capital, and Alpaca Ventures, though no lead investor was officially named in the announcement.</p><p>Founded in 2024, the company reports surpassing $150 million in annualized revenue while working with over 50,000 brands and producing six million garments. The capital will support global infrastructure development, enterprise partnerships, and enhanced automated workflows integrating major e-commerce marketplaces with global manufacturing networks.</p>
+<p>Dec 14 · <a href="https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/">ventureburn.com</a></p>
+<br clear="all" />
+
 <h2>Opmed Raises $30 Million Series B Funding for Hospital Operations AI</h2>
 <a name="story-30164"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F08%2FHyFTKKBlQx%2FHyFTKKBlQx_0_0_3000_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Israeli startup Opmed has raised $30 million in a Series B funding round led by Viola Growth, bringing its total funding to $45 million. The company provides an agentic AI platform designed to help healthcare providers optimize hospital operations, including workforce planning, demand forecasting, and resource allocation.</p><p>Operating alongside existing electronic health record and scheduling systems, Opmed's technology translates data into actionable operational plans and updates schedules dynamically. Used by major healthcare providers like Mayo Clinic, the company plans to use the new capital to accelerate adoption, expand care areas, and recruit staff.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30014"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.risingtrends.co%2Fblog-screens%2Fkarman-industries-hpu-page-1791001798329.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Karman Industries raised $320 million in a Series B funding round at a $1.6 billion valuation, led by Interlagos and Riot Ventures. The company shifted its focus from industrial heat pumps to data center cooling, developing a high-powered thermal system called a heat processing unit (HPU).</p><p>Utilizing carbon dioxide as a working fluid and rocket-inspired turbomachinery, Karman's HPU moves 10 megawatts of heat while taking up significantly less space than conventional chillers. The capital will fund a new factory near Los Angeles to meet over 3 gigawatts of reported customer demand by summer 2027.</p>
 <p>Dec 11 · <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">techcrunch.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html">globenewswire.com</a></p>
-<br clear="all" />
-
-<h2>Salesforce in Talks to Acquire Noma Security for Up to $1.7 Billion</h2>
-<a name="story-29992"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2025%2F07%2F31%2FB1m6raOwge%2FB1m6raOwge_0_0_2800_1866_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>American software company Salesforce is reportedly negotiating to acquire Noma Security, an Israeli cybersecurity startup, for $1.6 billion to $1.7 billion. Founded in 2023 by Unit 8200 veterans, Noma develops platforms designed to secure enterprise artificial intelligence systems and autonomous agents throughout their operational lifecycles.</p><p>The potential acquisition aligns with Salesforce's history of expanding its research and development presence through Israeli technology investments, following multiple recent purchases in cloud data protection and enterprise search. Noma has experienced rapid business growth recently, significantly increasing its annual recurring revenue and securing major enterprise clients.</p>
-<p>Dec 11 · <a href="https://www.calcalistech.com/ctechnews/article/ankmtuatz">calcalistech.com</a></p>
 <br clear="all" />
 
 ---

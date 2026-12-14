@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-14T03:06:00+00:00</updated>
+  <updated>2026-12-14T04:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Tapstitch Secures $42 Million in Series A Funding for AI Fashion Platform</title>
+    <link href="https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/" rel="alternate" />
+    <id>https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/::v242</id>
+    <published>2026-12-14T04:01:00+00:00</published>
+    <updated>2026-12-14T04:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.globalstartupsinsights.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTapstitch-Raises-42-Million-Series-A-to-Expand-AI-Powered-Fashion-on-Demand-Platform.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/">ventureburn.com</a></small></p><hr/><p>Fashion technology startup Tapstitch has secured $42 million in Series A funding to expand its AI-powered fashion-on-demand platform. The round included participation from investors such as Forerunner, HighPost Capital, and Alpaca Ventures, though no lead investor was officially named in the announcement.</p><p>Founded in 2024, the company reports surpassing $150 million in annualized revenue while working with over 50,000 brands and producing six million garments. The capital will support global infrastructure development, enterprise partnerships, and enhanced automated workflows integrating major e-commerce marketplaces with global manufacturing networks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.globalstartupsinsights.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTapstitch-Raises-42-Million-Series-A-to-Expand-AI-Powered-Fashion-on-Demand-Platform.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 14:11 UTC | #30166</small>]]></content>
+  </entry>
   <entry>
     <title>Opmed Raises $30 Million Series B Funding for Hospital Operations AI</title>
     <link href="https://www.calcalistech.com/ctechnews/article/hkjjotsxxl" rel="alternate" />
