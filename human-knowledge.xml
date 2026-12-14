@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-13T16:04:00+00:00</updated>
+  <updated>2026-12-13T16:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Adrian Krebs Analyzes Historical Trends in White Christmases Since 1951</title>
+    <link href="https://www.adriankrebs.ch/blog/white-christmas/" rel="alternate" />
+    <id>https://www.adriankrebs.ch/blog/white-christmas/::v242</id>
+    <published>2026-12-13T16:11:00+00:00</published>
+    <updated>2026-12-13T16:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F5d66ac33bcb9230001fbd5da%2F1576113481473-0U4ISEJ7VWDBB6TONVJL%2FWhite%2BChristmas%2B-%2BHistorical%2BChance.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.adriankrebs.ch/blog/white-christmas/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=50874752">hacker news</a></small></p><hr/><p>Adrian Krebs examines historical weather data from 1951 onward to track the changing frequency of white Christmases across the United States, Central Europe, and parts of Eastern Europe. The detailed analysis charts the percentage of monitored cities experiencing snow cover on Christmas morning over multiple decades.</p><p>Findings indicate a general decline in snow cover, with United States averages dropping significantly from peaks recorded in the early 1960s. The post also explores how modern cultural expectations of a snowy holiday were heavily influenced by the unusually cold childhood winters experienced by author Charles Dickens.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F5d66ac33bcb9230001fbd5da%2F1576113481473-0U4ISEJ7VWDBB6TONVJL%2FWhite%2BChristmas%2B-%2BHistorical%2BChance.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 00:15 UTC | #30154</small>]]></content>
+  </entry>
   <entry>
     <title>Stat Report Shows Healthcare CEOs Made $17 Million on Average Last Year</title>
     <link href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/" rel="alternate" />

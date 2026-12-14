@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Adrian Krebs Analyzes Historical Trends in White Christmases Since 1951</h2>
+<a name="story-30154"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F5d66ac33bcb9230001fbd5da%2F1576113481473-0U4ISEJ7VWDBB6TONVJL%2FWhite%2BChristmas%2B-%2BHistorical%2BChance.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Adrian Krebs examines historical weather data from 1951 onward to track the changing frequency of white Christmases across the United States, Central Europe, and parts of Eastern Europe. The detailed analysis charts the percentage of monitored cities experiencing snow cover on Christmas morning over multiple decades.</p><p>Findings indicate a general decline in snow cover, with United States averages dropping significantly from peaks recorded in the early 1960s. The post also explores how modern cultural expectations of a snowy holiday were heavily influenced by the unusually cold childhood winters experienced by author Charles Dickens.</p>
+<p>Dec 13 · <a href="https://www.adriankrebs.ch/blog/white-christmas/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=50874752">hacker news</a></p>
+<br clear="all" />
+
 <h2>Stat Report Shows Healthcare CEOs Made $17 Million on Average Last Year</h2>
 <a name="story-30146"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2u3dcdbebyaiu.cloudfront.net%2Fuploads%2Fatch_img%2F874%2F67faa81084f587e6b206f1323d4648ac_res.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent analysis by Stat reveals that top healthcare company executives earned a collective $4.3 billion last year, with average CEO compensation reaching $17 million. This marked a 19 percent increase from the previous year, calculated using actual realized gains from exercised stock rather than standard proxy tables.</p><p>The study examined publicly traded firms valued at $1 billion or more across sectors like pharmaceuticals, health insurance, and biotech. Prominent figures, including Hims &amp; Hers CEO Andrew Dudum, ranked among the highest-paid leaders, highlighting stark disparities amid broader concerns over healthcare affordability and rising consumer medical costs.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-29999"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnickalexander.org%2Fassets%2Fimages%2Fmedia%2Fattention-messages-per-day.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nick Alexander's essay explores how human attention has declined to historic lows due to the constant presence of smartphones and digital distractions. Contrasting modern productivity metrics with historical examples of deep contemplation, the author argues that true creative and intellectual work requires sustained, uninterrupted focus.</p><p>Drawing parallels to George Orwell's telescreens and Aldous Huxley's soma, the piece suggests that modern pocket devices combine both surveillance and voluntary distraction. The author contends that an economy valuing deep attention over rapid output would foster higher-quality craftsmanship and a more deliberate, fulfilling approach to labor.</p>
 <p>Dec 11 · <a href="https://nickalexander.org/attention-really-is-all-you-need.html">nickalexander.org</a> | <a href="https://news.ycombinator.com/item?id=50843521">hacker news</a></p>
-<br clear="all" />
-
-<h2>Why Meteor Showers Occur at Predictable Times Every Year</h2>
-<a name="story-29949"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776546%2Foriginal%2Ffile-20261207-62-f468u.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meteor showers occur annually at predictable times because Earth regularly intersects vast trails of space debris left behind by comets and asteroids along their orbits. As these parent bodies swing close to the Sun, they eject dust that forms continuous elliptical tubes of particulate matter spanning across space.</p><p>While most debris trails miss our planet entirely, specific streams like the Geminids and Taurids intersect Earth's path at exact points during our planet's annual revolution. When Earth ploughs through this concentrated cosmic material, the dust particles burn up in the atmosphere to create visible annual displays.</p>
-<p>Dec 10 · <a href="https://theconversation.com/why-do-meteor-showers-happen-at-the-same-time-every-year-297500">theconversation.com</a></p>
 <br clear="all" />
 
 ---
