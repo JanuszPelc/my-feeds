@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-13T22:24:00+00:00</updated>
+  <updated>2026-12-13T23:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>China Warns of AI Investment Risks Amid US Spending Concerns</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us::v242</id>
+    <published>2026-12-13T23:07:00+00:00</published>
+    <updated>2026-12-13T23:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffsi-live.s3.us-west-1.amazonaws.com%2Fs3fs-public%2Fstyles%2Fepsa_crop%2Fpublic%2Fai_fig_1_0.png%3Fitok%3DQBub4X_c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us">bloomberg.com</a></small></p><hr/><p>Chinese leadership has issued a series of warnings regarding potential risks in the artificial intelligence sector, reflecting growing anxiety that the massive global investment boom could collapse. Beijing is concerned that a sharp reversal in American AI spending could undermine China's export-driven manufacturing sector, disrupt financial markets, and constrain funding.</p><p>Although China's domestic artificial intelligence industry maintains a relatively sounder financial footing compared to its United States rival, rapid expansion is creating economic disruptions. The divergence highlights contrasting approaches between Beijing's cautious stance on speculative financing and Washington's continued aggressive backing of infrastructure and data center projects despite market volatility.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffsi-live.s3.us-west-1.amazonaws.com%2Fs3fs-public%2Fstyles%2Fepsa_crop%2Fpublic%2Fai_fig_1_0.png%3Fitok%3DQBub4X_c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 05:07 UTC | #30143</small>]]></content>
+  </entry>
   <entry>
     <title>US-China AI Talks Stall Ahead of G20 Meeting Following New Washington Chip Rules</title>
     <link href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06" rel="alternate" />
