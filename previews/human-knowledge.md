@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Researchers Discover Evidence of Explosive Volcanic Eruptions in Mariana Trench</h2>
+<a name="story-30241"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb2%2F36%2Fb3%2Fb236b336b25c3d27396ad9cf5b489383.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researchers exploring the Challenger Deep in the Mariana Trench at depths of 6.5 kilometers recovered rocks containing pyroclastic deposits and welded tuffs. These findings provide evidence of explosive volcanic activity deep in the ocean, where extreme water pressure typically prevents gases from expanding and driving such eruptions.</p><p>The team hypothesizes that supercritical fluids separating from magma at high pressures helped fragment the lava despite immense water column weight. Understanding these mechanisms helps geologists interpret ancient seafloor rocks and provides insights into supercritical fluid behavior across various geological and engineering applications.</p>
+<p>Dec 14 · <a href="https://theconversation.com/researchers-find-evidence-of-explosive-volcanic-eruptions-deep-in-the-pacific-297717">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>UN Scientific Panel Publishes Report Detailing Ten Artificial Intelligence Risks to Children</h2>
 <a name="story-30197"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F976%2Fcpsprodpb%2F1210D%2Fproduction%2F_130179937_top_child_abuse_ai_2x_976x549-nc.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An independent United Nations scientific panel has published a report outlining ten major artificial intelligence risk areas affecting children, including privacy violations and sexual exploitation. The brief aims to inform international safety regulations and address hazards emerging throughout the entire lifecycle of artificial intelligence technologies.</p><p>The comprehensive assessment highlights how rapidly advancing technological capabilities are outpacing existing global safeguards. Experts warn that children face heightened vulnerabilities from automated tools, requiring targeted international governance measures and stronger oversight to protect their rights and safety across digital environments worldwide.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30112"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbigthink.com%2Fwp-content%2Fuploads%2F2026%2F04%2FCasey-Handmar-profile-01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researcher Casey Handmer used an AI-assisted image-matching engine to audit open-access papers from the top 200 most-cited Alzheimer's research groups. The analysis identified apparent image recycling and data duplication across multiple prominent publications, building on a field already plagued by high-profile scandals and retractions.</p><p>While the audit highlights widespread potential errors rather than definitively proving deliberate fraud, it underscores persistent vulnerabilities in a heavily funded research area that has struggled with slow progress and unreliable data. Handmer notes that automated tools make such large-scale literature screenings exponentially faster and cheaper.</p>
 <p>Dec 12 · <a href="https://science.caseyhandmer.com/alzheimers/">science.caseyhandmer.com</a> | <a href="https://news.ycombinator.com/item?id=50870018">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ruhr University Bochum Researchers Propose Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm</h2>
-<a name="story-30098"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Feccprimer-160519135904%2F75%2FElliptic-Curves-and-Elliptic-Curve-Cryptography-36-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers from Ruhr University Bochum and the Max Planck Institute have introduced a classical subexponential-time algorithm for computing discrete logarithms on elliptic curves over prime fields. The method achieves an expected running time of two to the power of O(b / (log b)^(1/4)), surpassing the traditional Pollard's rho square-root bound asymptotically.</p><p>The conceptual core utilizes Boolean tensor networks to encode the relation-finding step of index calculus, leveraging external tensor contraction techniques. While theoretically significant, the authors estimate that the crossover point with Pollard's rho lies far beyond the key sizes of widely deployed cryptographic curves like NIST P-256 and Ed25519.</p>
-<p>Dec 12 · <a href="https://eprint.iacr.org/2026/3187">eprint.iacr.org</a> | <a href="https://lobste.rs/s/yatl0h/subexponential_time_algorithm_for">lobsters</a></p>
 <br clear="all" />
 
 ---

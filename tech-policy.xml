@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-14T16:52:00+00:00</updated>
+  <updated>2026-12-14T22:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>GitHub Sponsors Facing Criticism Over Delayed and Withheld Developer Payouts</title>
+    <link href="https://tadhglewis.dev/github-sponsors-not-paid/" rel="alternate" />
+    <id>https://tadhglewis.dev/github-sponsors-not-paid/::v242</id>
+    <published>2026-12-14T17:11:00+00:00</published>
+    <updated>2026-12-14T17:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftadhglewis.dev%2Fgithub-sponsors-not-paid%2FAttachments%2F69689637-1E26-4F75-B3C6-05EA0BFE4489.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://tadhglewis.dev/github-sponsors-not-paid/">tadhglewis.dev</a> | <a href="https://news.ycombinator.com/item?id=50888574">hacker news</a></small></p><hr/><p>Developer Tadhg Lewis reports that GitHub Sponsors continues to withhold thousands of dollars from open-source contributors due to persistent payout bugs and ignored support tickets. Lewis highlights multiple instances where accounts were incorrectly locked in manual payout mode past the platform's stated terms of service.</p><p>Despite recent attention on separate billing errors, affected maintainers report prolonged payment delays lasting months without adequate staff communication. Lewis calls on GitHub to proactively resolve the root bug, release all withheld funds, and publish a postmortem addressing these ongoing financial transparency failures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftadhglewis.dev%2Fgithub-sponsors-not-paid%2FAttachments%2F69689637-1E26-4F75-B3C6-05EA0BFE4489.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 22:37 UTC | #30264</small>]]></content>
+  </entry>
   <entry>
     <title>US States Enact Over 180 AI Laws in 2026 Amid Federal Pressure and Lobbying</title>
     <link href="https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e" rel="alternate" />
@@ -20,9 +29,9 @@
     <link href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/" rel="alternate" />
     <id>https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/::v242</id>
     <published>2026-12-14T15:52:00+00:00</published>
-    <updated>2026-12-14T15:52:00+00:00</updated>
+    <updated>2026-12-14T22:35:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FCleanShot-2026-12-14-at-7.43.07-AM%402x-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/">404media.co</a></small></p><hr/><p>Newly unsealed court documents reveal that Meta planned to buy and destroy at least three million physical books to train its artificial intelligence models. Facing legal risks from using pirated datasets, Meta considered acquiring bookstores and hiring contractor armies to scale in-house book scanning after exhausting commercial capacity.</p><p>The internal presentations show that discarding pirated book collections caused significant performance regressions across reasoning and STEM benchmarks. To maintain competitiveness without piracy, Meta mapped out a massive supply chain of purchasable inventory, highlighting an industry-wide scramble by major tech firms to acquire legal training data.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FCleanShot-2026-12-14-at-7.43.07-AM%402x-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 21:04 UTC | #30221</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/">404media.co</a> | <a href="https://www.reddit.com/r/technology/comments/1ykpsqi/project_vellum_inside_metas_effort_to_train_ai_on/">r/technology</a></small></p><hr/><p>Newly unsealed court documents reveal that Meta planned to buy and destroy at least three million physical books to train its artificial intelligence models. Facing legal risks from using pirated datasets, Meta considered acquiring bookstores and hiring contractor armies to scale in-house book scanning after exhausting commercial capacity.</p><p>The internal presentations show that discarding pirated book collections caused significant performance regressions across reasoning and STEM benchmarks. To maintain competitiveness without piracy, Meta mapped out a massive supply chain of purchasable inventory, highlighting an industry-wide scramble by major tech firms to acquire legal training data.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FCleanShot-2026-12-14-at-7.43.07-AM%402x-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 21:04 UTC | #30221</small>]]></content>
   </entry>
   <entry>
     <title>Google Nest Protect and Consumer Electronics Repairability Challenges</title>
@@ -387,14 +396,5 @@
     <published>2026-12-09T23:21:00+00:00</published>
     <updated>2026-12-09T23:21:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6">ft.com</a></small></p><hr/><p>Anduril Industries has reportedly been chosen to develop autonomous loyal wingman drones for the British Army's AH-64E Apache attack helicopters. The US-based defense technology firm successfully outcompeted established European rivals, including BAE Systems, securing a prominent position in the UK's next-generation military aviation program.</p><p>The selection of an American start-up for a sensitive defense project is expected to attract political and industry scrutiny. This decision intersects with recent government commitments to prioritize domestic suppliers for critical military capabilities, raising questions about procurement balance and international competition within the UK defense sector.</p><hr/><small>10 Dec 2026, 05:12 UTC | #29830</small>]]></content>
-  </entry>
-  <entry>
-    <title>Polymarket Sues Utah Over Prediction Market Ban, Citing First Amendment</title>
-    <link href="https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/" rel="alternate" />
-    <id>https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/::v241</id>
-    <published>2026-12-09T22:22:00+00:00</published>
-    <updated>2026-12-10T20:49:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fmsid-130835030%2Cwidth-1200%2Cheight-900%2Coverlay-economictimes%2Fnews%2Finternational%2Fworld-news%2Fcompletely-insane-senate-drops-hammer-on-prediction-markets-passes-betting-ban-for-lawmakers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/">wired.com</a> | <a href="https://news.ycombinator.com/item?id=50837925">hacker news</a></small></p><hr/><p>Polymarket US filed a federal lawsuit against the state of Utah to challenge its ban on prediction markets. The company argues that the platform functions as a publisher and that its event probabilities constitute protected speech under the First Amendment rather than illegal gambling.</p><p>The legal challenge targets Utah's strict enforcement against event wagering, which previously forced competitor Kalshi to suspend operations. While critics dismiss the lawsuit as a strategic maneuver to resume business, legal experts suggest political forecasting markets could receive robust constitutional protections.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fmsid-130835030%2Cwidth-1200%2Cheight-900%2Coverlay-economictimes%2Fnews%2Finternational%2Fworld-news%2Fcompletely-insane-senate-drops-hammer-on-prediction-markets-passes-betting-ban-for-lawmakers.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 04:12 UTC | #29818</small>]]></content>
   </entry>
 </feed>
