@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-13T16:11:00+00:00</updated>
+  <updated>2026-12-13T22:23:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>New Zealand Fossil Rewrites Evolutionary History of Toothed Whales and Dolphins</title>
+    <link href="https://theconversation.com/nz-fossil-rewrites-the-evolutionary-history-of-toothed-whales-and-dolphins-new-research-298463" rel="alternate" />
+    <id>https://theconversation.com/nz-fossil-rewrites-the-evolutionary-history-of-toothed-whales-and-dolphins-new-research-298463::v242</id>
+    <published>2026-12-13T22:23:00+00:00</published>
+    <updated>2026-12-13T22:23:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fanimals%2Fanimals-12-02235%2Farticle_deploy%2Fhtml%2Fimages%2Fanimals-12-02235-g008.png%3F1661861865&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/nz-fossil-rewrites-the-evolutionary-history-of-toothed-whales-and-dolphins-new-research-298463">theconversation.com</a> | <a href="https://www.cell.com/current-biology/fulltext/S0960-9822(26)01605-2">cell.com</a></small></p><hr/><p>Researchers discovered a 26-to-30-million-year-old toothed whale fossil on New Zealand's coastline, representing a previously unknown species named Olympicetus kahurangi. This archaic specimen features a primitive skull shape and a cochlea likely incapable of hearing high-frequency sounds, challenging assumptions about early echolocation.</p><p>Previously, the evolutionary origins of odontocetes were thought to be rooted entirely in the northern hemisphere. This finding suggests the diversification of toothed whales occurred globally following mass extinctions triggered by falling sea levels, indicating that early odontocetes may be more widespread in the southern hemisphere than currently documented.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fanimals%2Fanimals-12-02235%2Farticle_deploy%2Fhtml%2Fimages%2Fanimals-12-02235-g008.png%3F1661861865&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 03:27 UTC | #30150</small>]]></content>
+  </entry>
   <entry>
     <title>Adrian Krebs Analyzes Historical Trends in White Christmases Since 1951</title>
     <link href="https://www.adriankrebs.ch/blog/white-christmas/" rel="alternate" />
