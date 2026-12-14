@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-14T02:38:00+00:00</updated>
+  <updated>2026-12-14T06:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>LiteLLM Raises $24.7 Million in Series A Funding for AI Routing</title>
+    <link href="https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing" rel="alternate" />
+    <id>https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing::v242</id>
+    <published>2026-12-14T06:25:00+00:00</published>
+    <updated>2026-12-14T06:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Fw_520%2Ch_272%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91ae0405-f881-458b-8e78-9b465e11637c_1920x1080.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing">axios.com</a> | <a href="https://docs.litellm.ai/blog/series-a-and-platform-teams">docs.litellm.ai</a></small></p><hr/><p>LiteLLM has secured $24.7 million in combined seed and Series A funding led by Kleiner Perkins to expand its open-source AI routing and gateway platform. The service helps enterprise organizations manage model access, control operational spending, and seamlessly switch between various commercial and open-source large language models.</p><p>Investor interest in model-switching infrastructure has surged following major market activity, notably Stripe's acquisition of OpenRouter. LiteLLM reports that its annual recurring revenue has grown past $25 million, driven by widespread adoption among more than half of the Fortune 500 companies utilizing its backend tools.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Fw_520%2Ch_272%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91ae0405-f881-458b-8e78-9b465e11637c_1920x1080.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 14:56 UTC | #30171</small>]]></content>
+  </entry>
   <entry>
     <title>Will DePue Releases Checkpoint Forensics 2 Report on NVIDIA Blackwell GPUs in China</title>
     <link href="https://unemploymentlabs.com/checkpoint-forensics-2" rel="alternate" />

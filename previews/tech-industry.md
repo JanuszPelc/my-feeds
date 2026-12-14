@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>LiteLLM Raises $24.7 Million in Series A Funding for AI Routing</h2>
+<a name="story-30171"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Fw_520%2Ch_272%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91ae0405-f881-458b-8e78-9b465e11637c_1920x1080.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>LiteLLM has secured $24.7 million in combined seed and Series A funding led by Kleiner Perkins to expand its open-source AI routing and gateway platform. The service helps enterprise organizations manage model access, control operational spending, and seamlessly switch between various commercial and open-source large language models.</p><p>Investor interest in model-switching infrastructure has surged following major market activity, notably Stripe's acquisition of OpenRouter. LiteLLM reports that its annual recurring revenue has grown past $25 million, driven by widespread adoption among more than half of the Fortune 500 companies utilizing its backend tools.</p>
+<p>Dec 14 · <a href="https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing">axios.com</a> | <a href="https://docs.litellm.ai/blog/series-a-and-platform-teams">docs.litellm.ai</a></p>
+<br clear="all" />
+
 <h2>Will DePue Releases Checkpoint Forensics 2 Report on NVIDIA Blackwell GPUs in China</h2>
 <a name="story-30155"><img src="https://wsrv.nl/?url=https%3A%2F%2Funemploymentlabs.com%2Fcheckpoint-forensics-2%2Fimg%2Fpost1_map_v3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Will DePue's forensic analysis identifies the fingerprint of NVIDIA export-controlled Blackwell GPUs in new models from Tencent and Alibaba, raising the total number of Chinese AI labs exhibiting the pattern to six. Performance logs from Alibaba tie 48 Blackwell identifiers to machine names referencing Ulanqab and Shanghai.</p><p>The findings rely on published model weights, GitHub logs, and stock exchange filings, estimating that Chinese operators can access roughly 126,000 datacenter Blackwell GPUs worldwide with up to 40,000 situated on the mainland. While the analysis reveals hardware traces in starting weights and performance logs, it cannot verify the physical location or acquisition method of the chips.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30071"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F07%2FHkvUQGVlXg%2FHkvUQGVlXg_0_0_2000_1334_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Blockchain intelligence firm Chainalysis has acquired Israeli startup Gen Labs, which operated in stealth mode while developing blockchain payment infrastructure for autonomous AI agents. The transaction is estimated at approximately $100 million in stock, following Gen Labs' $34 million fundraising round backed by a16z crypto.</p><p>Gen Labs co-founders Itay Malinger, Dan Yadlin, and Shemer Schwartz have joined Chainalysis's global leadership team, alongside over 30 engineering professionals who will operate primarily from Tel Aviv. The acquisition strengthens Chainalysis's platform capabilities to detect financial crime and secure automated transactions initiated by machines.</p>
 <p>Dec 12 · <a href="https://www.calcalistech.com/ctechnews/article/rjul11eegxx">calcalistech.com</a></p>
-<br clear="all" />
-
-<h2>Huawei Chip Unit HiSilicon Doubles Smartphone Market Share in Third Quarter</h2>
-<a name="story-30069"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.chinasmartbuy.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Fchip-smartphone-q3-2026-84d1b905-aa2d-45fd-9a0b-b5ba-savag29dvc.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Huawei Technologies' chip design subsidiary HiSilicon doubled its global smartphone chipset market share to 6 per cent in the third quarter of 2026, rising from 3 per cent a year earlier, according to data published by market intelligence firm Counterpoint Research during a wider industry downturn.</p><p>The growth was driven by increased shipments of flagship Huawei handsets, such as the Mate 90 series and foldable Mate X8, utilizing the advanced Kirin 9050 Pro processor. This progress demonstrates the company's advancing semiconductor capabilities despite facing ongoing strict United States sanctions restricting access to foreign manufacturing tools.</p>
-<p>Dec 12 · <a href="https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip">scmp.com</a> | <a href="https://www.counterpointresearch.com/en/insights/global-smartphone-apsoc-market-share-quarterly">counterpointresearch.com</a></p>
 <br clear="all" />
 
 ---
