@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>ivoschi Updates MidiBro 2 to v2.3, Adding MCP Control for AI Assistants</h2>
+<a name="story-30189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmidibro2_ai-settings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MidiBro 2, the MIDI file browser and manager from ivoschi, has been updated to version 2.3, adding an MCP interface that lets Claude or ChatGPT/Codex control the software through plain-language requests. A new "AI Assistants" tab connects either assistant with one click.</p><p>Through MCP, the assistants can find hooks, create chords, transform rhythms, split files, set drum mappings and transpose files to a key, plus batch rename and suggest genres — all requiring confirmation and reversible via undo. Other additions include a "Chord Generator" variation method that fits a chord track to a melody, improved hook detection, folder drag and drop, and bug fixes.</p>
+<p>Dec 14 · <a href="https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504">kvraudio.com</a> | <a href="https://ivoschi.com/midibro/">ivoschi.com</a></p>
+<br clear="all" />
+
+<h2>SampleScience Releases Kaleodoscopic Sounds, a Free Analog Ambient Instrument</h2>
+<a name="story-30188"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsamplescience_kaleodoscopic_sounds_screenshot_plugin_vst_vst3_au.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Kaleodoscopic Sounds contains 10 multi-sampled analog synthesizer and vintage guitar pedal sounds, offered as a free VST, VST3 and AU plug-in for Windows and macOS via registration or donation. Built-in processing includes distortion, delay, chorus, reverb, multi-LFO, preamp, hi/lo-pass filters, ADSR, glide and poly, legato and mono modes.</p><p>Dedicated versions target third-party samplers, including Decent Sampler, AudioModern Soundbox, Kontakt 5+ (full version required), Sforzando and Serum 2, with custom interfaces extending support to Linux, iOS/iPadOS and Pro Tools users. The library cites Boards of Canada, Tycho and Tangerine Dream as aesthetic references.</p>
+<p>Dec 14 · <a href="https://www.kvraudio.com/news/samplescience-releases-kaleodoscopic-sounds---free-analog-ambient-instrument-70545?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70545">kvraudio.com</a> | <a href="https://www.samplescience.info/2026/12/kaleodoscopic-sounds.html">samplescience.info</a></p>
+<br clear="all" />
+
 <h2>Force56 Audio Software Releases RebornX11 Drums VST</h2>
 <a name="story-30142"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frebornx11-hero.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Force56 Audio Software has launched RebornX11 Drums VST, a sample-based virtual drum instrument emulating the 1984 Yamaha RX-11 hardware drum machine. Aimed at retro producers and beatmakers, the plugin features all 29 original factory sounds packaged within a modern software interface designed for digital audio workstations.</p><p>The instrument provides 16 playable pads equipped with independent volume, pan, and tuning controls, expanding on the original hardware's capabilities. It also includes multi-output routing, 10 factory presets, MIDI velocity sensitivity, and preset management, available for Windows and macOS in VST3, AU, and standalone formats for $39.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29945"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstudio-sessions-3-icon-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Overloud has released Studio Sessions III, a new impulse response library designed for its REmatrix convolution reverb plugin. The collection features classic studio reverb units, expanding the total Studio Sessions series to over 500 impulse responses and hundreds of presets for Windows and macOS music producers.</p><p>Available for a discounted introductory price through January 7, 2027, the library is compatible with both the full REmatrix processor and the free REmatrix Player. Additionally, a limited free sampler containing selected vintage hardware impulse responses is available for download through the end of December 2026.</p>
 <p>Dec 10 · <a href="https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70495">kvraudio.com</a> | <a href="https://www.ilio.com/studio-sessions-3">ilio.com</a></p>
-<br clear="all" />
-
-<h2>Orchestral Tools Launches Eclectic DAW for Media Composers</h2>
-<a name="story-29944"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Feclectic-daw-cover-release-december-2026.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Orchestral Tools has released Eclectic, a digital audio workstation built specifically for film and media composers, in public beta for macOS and Windows. The software aims to streamline the workflow from initial musical sketches to full orchestration, supporting third-party VST3 instruments and effects alongside native features.</p><p>Key capabilities include local AI-assisted voice splitting and neural quantization, template building supporting over 1,000 tracks, and Berlin Contextual Orchestra integration for rendering realistic performances. The public beta runs free through March 2027, with early-adopter pricing available ahead of its commercial release.</p>
-<p>Dec 10 · <a href="https://www.kvraudio.com/news/orchestral-tools-launches-eclectic---daw-for-media-composers-70500?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70500">kvraudio.com</a> | <a href="https://www.orchestraltools.com/eclectic">orchestraltools.com</a></p>
-<br clear="all" />
-
-<h2>UJAM Releases Virtual Pianist Nocturne Upright Piano Plugin</h2>
-<a name="story-29947"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpianist20nocturne20ui20screenshot20final.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>UJAM has released Virtual Pianist Nocturne, the sixth instrument in its software piano series. Sampled from a customized 1970s Grotrian-Steinweg 110 upright piano with felt-muted hammers and exposed mechanical noises, the instrument delivers a dark, intimate tone designed for sparse arrangements, ambient soundscapes, and cinematic scores.</p><p>The plugin features a built-in player engine that generates arpeggios, textures, and melodies from single notes or chords, alongside an Instrument mode for direct playing. It includes Finisher and Ambience effects, 50 presets, and is available for Windows and macOS in major plugin formats.</p>
-<p>Dec 10 · <a href="https://www.kvraudio.com/news/ujam-releases-virtual-pianist-nocturne-70494?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70494">kvraudio.com</a> | <a href="https://www.ujam.com/pianist/nocturne/">ujam.com</a></p>
 <br clear="all" />
 
 ---
