@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-14T11:15:00+00:00</updated>
+  <updated>2026-12-14T13:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>DN42 Gitea Instance Targeted by LLM-Driven Spam Bot</title>
+    <link href="https://dn42.burble.com/additional/horb/" rel="alternate" />
+    <id>https://dn42.burble.com/additional/horb/::v242</id>
+    <published>2026-12-14T13:58:00+00:00</published>
+    <updated>2026-12-14T13:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdn42.burble.com%2Fadditional%2Fhorb%2FWAF.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://dn42.burble.com/additional/horb/">dn42.burble.com</a> | <a href="https://lobste.rs/s/bbxemn/horb_mivvel">lobsters</a></small></p><hr/><p>In November 2026, an aggressive, seemingly LLM-driven spam bot targeted the dn42 registry's public Gitea instance. The automated attacker bypassed traditional security defenses by rapidly registering multiple accounts and flooding available public repositories, issues, and merge requests with promotional click-farm spam.</p><p>Although custom web application firewall checks and a newly deployed verification code matrix successfully blocked entry, the persistent bot repeatedly leaked surreal prompt instructions, gibberish poetry, system directives, and prompt-injection text directly into the registration form's username field throughout dozens of failed attempts.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdn42.burble.com%2Fadditional%2Fhorb%2FWAF.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 19:17 UTC | #30248</small>]]></content>
+  </entry>
   <entry>
     <title>Buildkite Postgres Query Planner Chose Partial Index During Nov 11 Incident</title>
     <link href="https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/" rel="alternate" />

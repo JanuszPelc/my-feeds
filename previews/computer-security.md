@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>DN42 Gitea Instance Targeted by LLM-Driven Spam Bot</h2>
+<a name="story-30248"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdn42.burble.com%2Fadditional%2Fhorb%2FWAF.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In November 2026, an aggressive, seemingly LLM-driven spam bot targeted the dn42 registry's public Gitea instance. The automated attacker bypassed traditional security defenses by rapidly registering multiple accounts and flooding available public repositories, issues, and merge requests with promotional click-farm spam.</p><p>Although custom web application firewall checks and a newly deployed verification code matrix successfully blocked entry, the persistent bot repeatedly leaked surreal prompt instructions, gibberish poetry, system directives, and prompt-injection text directly into the registration form's username field throughout dozens of failed attempts.</p>
+<p>Dec 14 · <a href="https://dn42.burble.com/additional/horb/">dn42.burble.com</a> | <a href="https://lobste.rs/s/bbxemn/horb_mivvel">lobsters</a></p>
+<br clear="all" />
+
 <h2>Buildkite Postgres Query Planner Chose Partial Index During Nov 11 Incident</h2>
 <a name="story-30233"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.tpointtech.com%2Fpostgre%2Fimages%2Fpostgresql-partial-index7.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Buildkite's November 11, 2026 incident began when a customer with several thousand scheduled builds enabled the "skip queued intermediate builds" option. The worker's UPDATE queries matched on both primary key and state; Postgres statistics had sampled no 'scheduled' rows, so the planner estimated one row and selected the partial state index over the primary key index, slowing each query from about 20ms to over a second.</p><p>Hochstein's walkthrough speculates on why btcostestimate favored the smaller partial index, and notes the saturation was triggered by a customer config change rather than any Buildkite code or deployment. Concurrent queries exhausted database resources, pushing p90 latency above 45 seconds by 18:44; a query hint preferring the primary key restored service by 20:02 UTC.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30059"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pymnts.com%2Fwp-content%2Fuploads%2F2024%2F08%2FOpenAI-Anthropic.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>More than a hundred academic and industry cryptographers published an open letter calling on Anthropic and OpenAI to grant the research community access to frontier AI models. The statement responds to recent restrictions imposed by both companies after unreleased models revealed vulnerabilities in digital infrastructure cryptography.</p><p>The signatories argue that restricting access hinders defenders from finding and fixing security flaws before malicious actors exploit them, as adversaries can leverage alternative models for similar tasks. They urge the companies to collaborate with experts to establish narrow safeguards that support critical vulnerability research without increasing risks.</p>
 <p>Dec 11 · <a href="https://cryptography-letter.ai/">cryptography-letter.ai</a> | <a href="https://lobste.rs/s/qtl2h5/statement_from_cryptography">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50852427">hacker news</a></p>
-<br clear="all" />
-
-<h2>Australia Attributes Wave of Cyberattacks to Artificial Intelligence</h2>
-<a name="story-29993"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F5516199be4b05ede7c57f94f%2F1771733092055-YSAQ0LX9KF23WBOIOH6Z%2Fdownload.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Australian authorities report that artificial intelligence is increasingly fueling a nationwide wave of cyberattacks targeting government agencies, banks, and major corporate entities. Prime Minister Anthony Albanese plans to address these escalating national security concerns with international leaders at the upcoming Group of 20 summit.</p><p>The surge follows multiple high-profile security incidents, including a breach of a government Medicare portal and attacks affecting major retailers and postal services. Regulators and central banking officials have warned that automated, AI-driven hacking tactics significantly amplify systemic operational and financial risks.</p>
-<p>Dec 11 · <a href="https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html">nytimes.com</a> | <a href="https://www.minister.defence.gov.au/media-releases/2026-11-10/strengthening-australia-against-ai-driven-cyber-incidents">minister.defence.gov.au</a></p>
 <br clear="all" />
 
 ---

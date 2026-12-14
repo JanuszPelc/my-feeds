@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SemiAnalysis Examines US Datacenter Construction Labor Constraints</h2>
+<a name="story-30185"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.azuraconsultancy.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fmodular-data-center.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SemiAnalysis analyzes the acute labor constraints facing the unprecedented United States datacenter and artificial intelligence infrastructure buildout through 2030. The firm's research models craft labor demand by trade and region, evaluating whether there are enough skilled workers to meet soaring capacity requirements across key regional markets.</p><p>The analysis concludes that while aggregate labor exists, geographical mismatches and tight construction schedules drive up costs significantly. Increased modularization, optimized worker logistics, and expanded union apprentice ratios can alleviate shortages and reduce reliance on massive wage premiums required to fill critical electrical and mechanical seats.</p>
+<p>Dec 14 · <a href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to">newsletter.semianalysis.com</a></p>
+<br clear="all" />
+
 <h2>Black Box Announces $500 Million US Data Center Contract</h2>
 <a name="story-30182"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftheopenpress.in%2Fassets%2Fuploads%2Fup_a7639c5cd571deec.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Indian technology solutions provider Black Box Ltd. has secured a contract exceeding $500 million from an unnamed global company for a large-scale US data center infrastructure project, representing the single largest contract in the firm's corporate history to date.</p><p>The agreement converts approximately $200 million in previously booked interim orders into a definitive contract and adds over $300 million in new business. Following the disclosure, company shares rose as much as 7.6% in early Mumbai trading, extending their annual gains to more than 100%.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30084"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rrfn.com%2Fwp-content%2Fuploads%2F2026%2F03%2FBushel-Eberhart.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>As American agriculture navigates a debt-fueled economic crisis, a growing number of farmers are turning to artificial intelligence tools and automated robotics in search of financial relief. Despite this rising interest, agriculture software company Bushel reports that only fourteen percent of farmers currently incorporate artificial intelligence into their daily operations.</p><p>Data from the company's recent study indicates that early technology adoption is primarily focused on business and financial analysis rather than direct fieldwork or crop yield prediction. While some producers view high-tech automation as a vital lifeline, others face significant cost barriers and questions regarding actual financial returns.</p>
 <p>Dec 12 · <a href="https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>How Diplomats See the World</h2>
-<a name="story-30100"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F945416016%2Foriginal%2F49ad5c9c80%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Former Foreign Service officer Abi Olvera argues that at its best the national security apparatus functions as a "distributed fact-checking machine," distinct from journalism and advocacy. Drawing on her posting as an economic officer in Egypt, she describes how diplomats build small, boring, continuously updated models of the world through private practitioner sources and terse two-to-five-page diplomatic cables.</p><p>She contrasts journalists' and advocates' incentives with the diplomat's obligation to write accounts that survive review by multiple embassy sections and agencies, using coverage of Sama's Kenya data-labeling wages as an example. She also explains the exam-based, rotation-heavy hiring and promotion culture that keeps the roughly 14,000-person Foreign Service less partisan than Washington, while acknowledging failures like the 2002 Iraq WMD consensus.</p>
-<p>Dec 12 · <a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world">asteriskmag.com</a> | <a href="https://news.ycombinator.com/item?id=50861500">hacker news</a></p>
 <br clear="all" />
 
 ---
