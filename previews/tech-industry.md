@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Meta Platforms Restores Instagram, Facebook, and WhatsApp After Global Outage</h2>
+<a name="story-30176"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ookla.com%2Fs%2Fmedia%2F2024%2F10%2FMeta-Global-Reports-720x405.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta Platforms services including Instagram, Facebook, WhatsApp, Threads, Messenger, and Muse experienced a widespread outage affecting thousands of users across the United States, Europe, and Asia. The service disruption began late Sunday night around 11:35 PM Eastern Time, prompting a surge in user complaints tracked by Downdetector.</p><p>Normal operations for the impacted social media platforms and messaging applications were gradually restored early Monday morning. Meta has not yet released a detailed technical explanation regarding the root cause behind the multi-platform service disruption, which temporarily cut off connectivity for users globally across multiple regions.</p>
+<p>Dec 14 · <a href="https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>LiteLLM Raises $24.7 Million in Series A Funding for AI Routing</h2>
 <a name="story-30171"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Fw_520%2Ch_272%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91ae0405-f881-458b-8e78-9b465e11637c_1920x1080.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>LiteLLM has secured $24.7 million in combined seed and Series A funding led by Kleiner Perkins to expand its open-source AI routing and gateway platform. The service helps enterprise organizations manage model access, control operational spending, and seamlessly switch between various commercial and open-source large language models.</p><p>Investor interest in model-switching infrastructure has surged following major market activity, notably Stripe's acquisition of OpenRouter. LiteLLM reports that its annual recurring revenue has grown past $25 million, driven by widespread adoption among more than half of the Fortune 500 companies utilizing its backend tools.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>ERCOT Report Shows Two-Thirds of Planned Texas Data Centers Lack Customers</h2>
 <p>Two-thirds of the data center projects seeking connections to the Texas power grid do not yet have customers lined up, according to a report from the Electric Reliability Council of Texas. Out of 429 facilities applying for grid access, 286 lack confirmed clients.</p><p>This lack of committed customers highlights potential speculation or uncertainty surrounding the rapid expansion of artificial intelligence infrastructure in the state. Grid operators face growing pressure to manage massive power demand requests while ensuring that proposed projects are commercially viable and capable of moving forward.</p>
 <p>Dec 12 · <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">bloomberg.com</a> | <a href="https://interchange.puc.texas.gov/search/filings/?ControlNumber=59142">interchange.puc.texas.gov</a></p>
-<br clear="all" />
-
-<h2>Chainalysis Acquires Gen Labs in Estimated $100 Million Deal</h2>
-<a name="story-30071"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F07%2FHkvUQGVlXg%2FHkvUQGVlXg_0_0_2000_1334_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Blockchain intelligence firm Chainalysis has acquired Israeli startup Gen Labs, which operated in stealth mode while developing blockchain payment infrastructure for autonomous AI agents. The transaction is estimated at approximately $100 million in stock, following Gen Labs' $34 million fundraising round backed by a16z crypto.</p><p>Gen Labs co-founders Itay Malinger, Dan Yadlin, and Shemer Schwartz have joined Chainalysis's global leadership team, alongside over 30 engineering professionals who will operate primarily from Tel Aviv. The acquisition strengthens Chainalysis's platform capabilities to detect financial crime and secure automated transactions initiated by machines.</p>
-<p>Dec 12 · <a href="https://www.calcalistech.com/ctechnews/article/rjul11eegxx">calcalistech.com</a></p>
 <br clear="all" />
 
 ---

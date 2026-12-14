@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>University of Warwick Researchers Highlight Need for Climate-Resilient Christmas Vegetable Varieties</h2>
+<a name="story-30198"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FBW44H7%2Fdecorated-christmas-tree-BW44H7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Extreme summer weather patterns and rising global temperatures pose significant challenges for British vegetable production, threatening traditional Christmas dinner crops like sprouts and carrots. Researchers warn that future growing conditions will increasingly require crops capable of withstanding severe droughts, waterlogging, and heightened pest pressures.</p><p>Scientists at the University of Warwick and Harper Adams University are screening thousands of plant varieties and wild relatives to identify stress-resistant genes. By combining traditional performance data with modern DNA markers, researchers aim to provide commercial seed companies with genetic tools to develop climate-adapted vegetables.</p>
+<p>Dec 14 · <a href="https://theconversation.com/why-christmas-veg-needs-new-genes-297702">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Evolutionary Map of the Universe Survey Reveals Seven Key Findings</h2>
 <a name="story-30153"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776132%2Foriginal%2Ffile-20261204-62-pmb90p.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Evolutionary Map of the Universe survey, which maps the southern hemisphere sky at radio wavelengths using the ASKAP telescope, has reached a milestone with over a hundred research publications. These observations provide unprecedented clarity on how galaxies form, evolve, and interact across the cosmos.</p><p>Among the survey's key discoveries are mysterious stingray-shaped radio emissions, thousands of double-lobed active galactic nuclei, an unusual galactic volcano eruption, a high-speed pulsar with a seventy-light-year tail, and potential new odd radio circles that continue to challenge existing astronomical theories.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30001"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbaremarriage.com%2Fwp-content%2Fuploads%2F2023%2F11%2F10-Christmas-Memories-with-Extended-Family-480x720.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Human memory does not record events like a camera, but reconstructs them anew during each recall. Psychologist Gabrielle Principe explains that telling stories, verbal overshadowing, and social interactions constantly reshape how people remember past holidays and shared family experiences.</p><p>While these shape-shifting memories can distort facts or create false source memories, they serve a vital purpose by bonding groups together and reducing psychological pain. Rather than striving for rigid factual accuracy, shared reminiscence helps families build a collective history and protect emotional well-being.</p>
 <p>Dec 11 · <a href="https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Psychologists Assess Jordan Peterson&#x27;s Claims Linking Casual Sex to Dark Personality Traits</h2>
-<a name="story-29994"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPgjmNndVzm4%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Psychologists evaluate claims made by conservative psychologist Jordan Peterson during a 2023 podcast interview, where he asserted that individuals who prefer one-night stands exhibit or develop dark tetrad traits like psychopathy and narcissism. Researchers examine whether existing scientific evidence supports this sweeping assertion about casual sexual behavior.</p><p>Studies show a statistical correlation between psychopathic traits and openness to uncommitted sex, but researchers emphasize that personality traits are stable and correlation does not equal causation. Experts warn against self-diagnosis from viral online clips, noting that motivations and relationship expectations play a larger role in post-sex well-being.</p>
-<p>Dec 11 · <a href="https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544">theconversation.com</a></p>
 <br clear="all" />
 
 ---
