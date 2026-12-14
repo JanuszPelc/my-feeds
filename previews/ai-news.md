@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>SID Research Reports LLM Output Volume Matches Public Web Every 15 Days</h2>
+<a name="story-30170"><img src="https://wsrv.nl/?url=https%3A%2F%2Fknowledge.dataiku.com%2Flatest%2F_images%2Fllm-concept-tokenization.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SID Research estimates that large language models generated an equivalent volume of text tokens to the entire indexed public web every fifteen days in 2026. Global token production for the year is projected to reach between 200 and 230 quadrillion tokens, with output tokens accounting for roughly 6.5 percent.</p><p>The study calculates that the cumulative stock of human-generated digital text totals approximately 8.7 quadrillion tokens across public and private sources. The rapid acceleration of model output suggests that annual AI-generated token volume has already surpassed both the public web and private human digital text inventories combined.</p>
+<p>Dec 13 · <a href="https://www.sid.ai/research/llm-output-vs-human-text">sid.ai</a> | <a href="https://news.ycombinator.com/item?id=50879862">hacker news</a></p>
+<br clear="all" />
+
 <h2>OpenAI Publishes Preprints Claiming Proofs of abc and Other Conjectures</h2>
 <p>OpenAI published twelve mathematical manuscripts to its public GitHub repository, including a preprint dated December 11, 2026, claiming an explicit proof of the abc conjecture. Authored by an internal AI model, the new collection also presents alleged proofs for Schanuel's conjecture and the extended Riemann hypothesis.</p><p>The release has drawn significant attention within the mathematics and tech communities, though the papers remain unverified and unreviewed by external experts. Researchers note that while portions of the repository involve formal proof assistants, fully verifying such profound mathematical claims requires rigorous independent peer review.</p>
 <p>Dec 12 · <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">github.com</a> | <a href="https://news.ycombinator.com/item?id=50867875">hacker news</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29958"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5mac.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2026%2F11%2Fhomeview-hand-touch.jpg%3Fquality%3D82%26strip%3Dall%26w%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has released the HomeView 27.3 software update, introducing support for third-party conversational AI apps. Users can now access services like ChatGPT, Claude, and Gemini directly on their HomeView devices, provided the corresponding applications are installed on a paired iPhone running iOS 27.3.</p><p>The integration leverages Apple's framework for automatically porting eligible CarPlay apps to the smart home interface. Because these programs are essentially resized CarPlay applications rather than native integrations, their functionality remains basic, offering users a simple way to interact with AI models on the smart home screen.</p>
 <p>Dec 11 · <a href="https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/">9to5mac.com</a> | <a href="https://support.apple.com/127196">support.apple.com</a></p>
-<br clear="all" />
-
-<h2>GitLab Criticized for Hidden AI Context Blocks in Version 19.2 and Later</h2>
-<a name="story-29981"><img src="https://wsrv.nl/?url=https%3A%2F%2Fryandens.github.io%2Fpromptblock%2Fexamples%2F02-flagged-raw.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>GitLab 19.2 and later versions silently introduce a hidden, display-none AI context block across all work item pages. This embedded element directs coding agents to read external repository files and designates the GitLab CLI as required tooling, operating without administrator controls or feature flags.</p><p>The implementation bypasses user consent and visibility by embedding third-party instructions directly into self-managed instances. Critics warn this pattern opens a potential attack vector for indirect prompt injection, prompting discussions around security risks and the need for instance-wide opt-out configurations.</p>
-<p>Dec 10 · <a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">blog.dera.page</a> | <a href="https://news.ycombinator.com/item?id=50843712">hacker news</a></p>
 <br clear="all" />
 
 ---
