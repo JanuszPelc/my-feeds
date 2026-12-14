@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-14T07:41:00+00:00</updated>
+  <updated>2026-12-14T11:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Buildkite Postgres Query Planner Chose Partial Index During Nov 11 Incident</title>
+    <link href="https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/" rel="alternate" />
+    <id>https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/::v242</id>
+    <published>2026-12-14T11:15:00+00:00</published>
+    <updated>2026-12-14T11:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.tpointtech.com%2Fpostgre%2Fimages%2Fpostgresql-partial-index7.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/">surfingcomplexity.blog</a> | <a href="https://www.buildkitestatus.com/incidents/vm95hj4pycv7">buildkitestatus.com</a> | <a href="https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11">lobsters</a></small></p><hr/><p>Buildkite's November 11, 2026 incident began when a customer with several thousand scheduled builds enabled the "skip queued intermediate builds" option. The worker's UPDATE queries matched on both primary key and state; Postgres statistics had sampled no 'scheduled' rows, so the planner estimated one row and selected the partial state index over the primary key index, slowing each query from about 20ms to over a second.</p><p>Hochstein's walkthrough speculates on why btcostestimate favored the smaller partial index, and notes the saturation was triggered by a customer config change rather than any Buildkite code or deployment. Concurrent queries exhausted database resources, pushing p90 latency above 45 seconds by 18:44; a query hint preferring the primary key restored service by 20:02 UTC.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.tpointtech.com%2Fpostgre%2Fimages%2Fpostgresql-partial-index7.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 17:31 UTC | #30233</small>]]></content>
+  </entry>
   <entry>
     <title>Microsoft Azure Storage Outage Disrupts Multiple Services Worldwide</title>
     <link href="https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>George Yohng Releases Free W1 Limiter v3.1 as Open Source</h2>
+<a name="story-30202"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fw1-limiter-screenshot.1721305999.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audio developer George Yohng has released version 3.1 of the W1 Limiter plugin for macOS and Windows, transitioning the software to open source under the MIT licence. The complete source code, along with platform build and packaging scripts, is now publicly available on GitHub for developers and users.</p><p>The update introduces a dependency-free, single-header C++17 version called w1fastlimiter designed for software embedding, while ensuring full backward compatibility with older saved presets and sessions. The look-ahead peak limiter retains its standard controls for threshold, ceiling, release, and adaptive release across mono and stereo formats.</p>
+<p>Dec 14 · <a href="https://www.kvraudio.com/news/george-yohng-releases-free-w1-limiter-v3-1-as-open-source---mit-licence-source-code-on-github-70572?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70572">kvraudio.com</a> | <a href="https://www.yohng.com/software/w1limit.html">yohng.com</a></p>
+<br clear="all" />
+
 <h2>Cognitone Updates Synfire Pro to v3.5 MCP</h2>
 <a name="story-30190"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpromo-thumbnail-small.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cognitone has released Synfire Pro v3.5 MCP, introducing a Model Context Protocol connector that allows AI assistants like Claude, ChatGPT, or local models to control the music prototyping studio. This enables direct collaboration on composing, project management, audio setup, and automated tasks.</p><p>The update also adds a Synthesizer V Studio Bridge for supplying vocal synths with lyrics and MIDI, along with similarity search capabilities across all phrase libraries. Additional enhancements include a resizable plug-in window with a preset selection toolbar and recallable named plugin states throughout the software.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29946"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flume-1-0-interface.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Imaginando has released LUME, a free music visualizer application designed for macOS and Windows systems. The software generates dynamic visuals by directly monitoring system audio output without requiring virtual audio cables, while also supporting microphone input, track tempo detection, and direct audio file playback.</p><p>Developed by the team behind the VS visual synthesizer, LUME includes fourteen built-in visuals and three custom color palettes. It features automatic visual switching, picture-in-picture functionality, and a battery saver option for laptops, running on modern operating systems equipped with compatible graphics processing units.</p>
 <p>Dec 10 · <a href="https://www.kvraudio.com/news/imaginando-releases-lume---free-music-visualizer-70496?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70496">kvraudio.com</a> | <a href="https://www.imaginando.pt/products/lume-music-visualizer">imaginando.pt</a></p>
-<br clear="all" />
-
-<h2>NoiseWorks Releases VoiceAssist 2.0 Audio Editing Plugin</h2>
-<a name="story-29943"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fnoiseworks_voiceassist-advanced-2-0_kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>NoiseWorks has released VoiceAssist 2.0, a major update to its vocal and dialogue editing plug-in. The new version introduces a completely redesigned interface featuring individual tracks or lanes for every processing module beneath the waveform, allowing engineers to make precise adjustments directly on the timeline using standard keyboard shortcuts.</p><p>The updated software includes a faster Clean module for removing background noise and reworked bandwidth extension tools to restore thin or dull recordings. VoiceAssist 2.0 operates locally as an ARA extension or standalone application, with basic, standard, and advanced tiers available for macOS and Windows systems.</p>
-<p>Dec 10 · <a href="https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70501">kvraudio.com</a> | <a href="https://noiseworksaudio.com/products/voiceassist/">noiseworksaudio.com</a></p>
 <br clear="all" />
 
 ---
