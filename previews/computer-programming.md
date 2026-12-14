@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Approximating Dynamic Derivations in Nix with Deterministic Execution</h2>
+<a name="story-30223"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffzakaria.com%2Fassets%2Fimages%2Fpmdd_wallet_meme.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Farid Zakaria demonstrates how to approximate dynamic derivations in the Nix build system without triggering import-from-derivation restrictions. By combining Nix's builtins.exec function with the deterministic Rewind virtual machine, developers can safely run ordinary programs during evaluation while maintaining reproducibility.</p><p>This approach fetches required tool store paths directly from binary caches like the Nixpkgs multiverse, bypassing standard build bottlenecks. Although it still pauses the evaluator and requires native code execution permissions, it provides a practical workaround for generating dynamic build graphs until official features mature.</p>
+<p>Dec 14 · <a href="https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations">fzakaria.com</a> | <a href="https://lobste.rs/s/6enx6f/poor_man_s_dynamic_derivations">lobsters</a></p>
+<br clear="all" />
+
 <h2>Goboscript Documentation Details Basic Syntax and Code Examples</h2>
 <a name="story-30208"><img src="https://wsrv.nl/?url=https%3A%2F%2Fu.cubeupload.com%2Faspizu%2FUntitled202412111914.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Goboscript documentation provides a set of introductory code examples illustrating core language syntax, variables, operators, and control flow structures. The guide covers foundational elements such as data types, loops, procedures, functions, and structured data types like lists and enums.</p><p>Designed for users writing Scratch projects as text, the reference demonstrates how to implement conditional logic, handle lists, and define custom procedures within sprite files. These examples offer practical demonstrations of compiling text-based code into Scratch-compatible formats using the tool.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30124"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.speakerdeck.com%2Fpresentations%2F670a75100f8d0130db53123138154b94%2Fslide_6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Elia Scotto has published a comprehensive quick reference guide detailing the primary data structures available in Common Lisp. The guide covers lists, association lists, property lists, vectors, multi-dimensional arrays, hash tables, and custom structures, providing practical code examples for each type.</p><p>The reference also includes a comparative time complexity analysis for common operations like access, search, and insertion across different collection types. Additionally, it highlights best practices for choosing the most efficient structure based on memory overhead, mutation requirements, and specific use cases such as stack operations or key-value storage.</p>
 <p>Dec 12 · <a href="https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/">scotto.me</a> | <a href="https://lobste.rs/s/3pawso/common_lisp_data_structures">lobsters</a></p>
-<br clear="all" />
-
-<h2>JPEG XL Art Gallery and Procedural Image Generation Overview</h2>
-<p>JXL art is a form of procedural image generation that leverages the meta-adaptive context model and entropy coding tools of the JPEG XL format to create tiny, expressive image files. The movement originated in early 2021 shortly after the bitstream was finalized, following experiments with cellular automata representation.</p><p>Over the years, community members have developed online tools for editing and sharing these procedural pieces, along with introducing support for animations and splines. The community has also hosted several competitions, showcasing complex and abstract winning works created within extremely small file size constraints.</p>
-<p>Dec 12 · <a href="https://jpegxl.info/art/">jpegxl.info</a> | <a href="https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl">lobsters</a></p>
 <br clear="all" />
 
 ---
