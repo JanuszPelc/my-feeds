@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Perimeter Compute Raises $41M to Deploy AI Inference Hubs</h2>
+<a name="story-30172"><img src="https://wsrv.nl/?url=https%3A%2F%2Fventureburn.com%2Fwp-content%2Fuploads%2F2026%2F12%2FPerimeter-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Perimeter Compute has raised $41 million in an oversubscribed seed funding round led by Prelude Ventures, with participation from Jane Street, Castle Island Ventures, and Lambda co-founder Stephen Balaban. The company deploys graphics processing units inside existing commercial buildings to create distributed inference hubs.</p><p>The startup utilizes underutilized electrical, floor, and cooling capacity within existing commercial real estate to completely bypass traditional data center grid connection delays. These urban inference hubs are designed to provide low-latency computing networks for localized artificial intelligence applications including robotics, transportation, and video surveillance.</p>
+<p>Dec 14 · <a href="https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/">ventureburn.com</a></p>
+<br clear="all" />
+
 <h2>Tapstitch Secures $42 Million in Series A Funding for AI Fashion Platform</h2>
 <a name="story-30166"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.globalstartupsinsights.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTapstitch-Raises-42-Million-Series-A-to-Expand-AI-Powered-Fashion-on-Demand-Platform.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fashion technology startup Tapstitch has secured $42 million in Series A funding to expand its AI-powered fashion-on-demand platform. The round included participation from investors such as Forerunner, HighPost Capital, and Alpaca Ventures, though no lead investor was officially named in the announcement.</p><p>Founded in 2024, the company reports surpassing $150 million in annualized revenue while working with over 50,000 brands and producing six million garments. The capital will support global infrastructure development, enterprise partnerships, and enhanced automated workflows integrating major e-commerce marketplaces with global manufacturing networks.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30003"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Fcontent%2F019d6aa3-b1f7-782f-8c17-67e9de37de72.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Federal Deposit Insurance Corporation Board of Directors approved a final rule implementing the GENIUS Act, establishing a regulatory framework for FDIC-supervised banks to issue payment stablecoins through subsidiaries. The rules outline application procedures, capital minimums, and strict reserve-backing standards to govern bank involvement in the digital asset sector.</p><p>Taking effect on January 18, 2027, the framework mandates 1:1 reserve backing with strict counterparty limits, details redemption requirements, and clarifies that stablecoin reserves held as bank deposits do not receive pass-through deposit insurance. Industry groups welcomed the principles-based approach to reserve management and the exclusion of stablecoin interest restrictions.</p>
 <p>Dec 11 · <a href="https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693">theblock.co</a> | <a href="https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act">fdic.gov</a></p>
-<br clear="all" />
-
-<h2>Karman Industries Raises $320 Million to Expand Data Center Cooling Technology</h2>
-<a name="story-30014"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.risingtrends.co%2Fblog-screens%2Fkarman-industries-hpu-page-1791001798329.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Karman Industries raised $320 million in a Series B funding round at a $1.6 billion valuation, led by Interlagos and Riot Ventures. The company shifted its focus from industrial heat pumps to data center cooling, developing a high-powered thermal system called a heat processing unit (HPU).</p><p>Utilizing carbon dioxide as a working fluid and rocket-inspired turbomachinery, Karman's HPU moves 10 megawatts of heat while taking up significantly less space than conventional chillers. The capital will fund a new factory near Los Angeles to meet over 3 gigawatts of reported customer demand by summer 2027.</p>
-<p>Dec 11 · <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">techcrunch.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html">globenewswire.com</a></p>
 <br clear="all" />
 
 ---
