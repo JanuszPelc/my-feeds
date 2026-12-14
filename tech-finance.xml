@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-14T02:43:00+00:00</updated>
+  <updated>2026-12-14T02:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Beacon Photonics Raises $20 Million in Seed Funding for Chip-Scale Lasers</title>
+    <link href="https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/" rel="alternate" />
+    <id>https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/::v242</id>
+    <published>2026-12-14T02:44:00+00:00</published>
+    <updated>2026-12-14T02:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.laserfocusworld.com%2Ffiles%2Fbase%2Febm%2Flfw%2Fimage%2F2016%2F01%2Fth_194993.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/">siliconangle.com</a></small></p><hr/><p>Beacon Photonics Inc. has raised $20 million in a seed funding round led by Playground Global to commercialize chip-scale laser systems. The startup aims to miniaturize bulky benchtop lasers and integrate rare-earth optical gain materials directly into silicon photonic circuits manufactured in standard foundries.</p><p>Emerging technologies like quantum computing, artificial intelligence, and defense systems require scalable, high-precision lasers that traditional hand-assembled manufacturing methods cannot supply. Beacon's solid-state modules seek to replace discrete optical components to meet surging demand, overcome production bottlenecks, and significantly reduce per-channel costs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.laserfocusworld.com%2Ffiles%2Fbase%2Febm%2Flfw%2Fimage%2F2016%2F01%2Fth_194993.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 12:41 UTC | #30163</small>]]></content>
+  </entry>
   <entry>
     <title>CSOP SK Hynix 2x Leveraged Product Plunges Following Rapid Expansion</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning" rel="alternate" />

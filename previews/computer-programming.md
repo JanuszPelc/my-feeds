@@ -59,7 +59,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Advent of NT 4: Solving Advent of Code 2026 in Java 1.3.1 on Windows NT 4</h2>
 <a name="story-30135"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmovq.de%2Fblog%2Fpostings%2F2026-12-12%2F0%2Fdesk.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A developer solved the 2026 Advent of Code programming puzzles using Java 1.3.1 running on a vintage 1997 Pentium 133 computer with 64 megabytes of RAM. The project continues a personal retro-themed tradition of completing the December challenges on historical operating systems and period-appropriate hardware configurations.</p><p>Setting up the environment involved configuring Windows NT 4 with Service Pack 2, using a local Samba share for data exchange with a modern Linux laptop, and employing text editors like Proton and gVim 5.0. A custom Python proxy handled fetching puzzle inputs, allowing the retro setup to successfully process all twelve days.</p>
-<p>Dec 13 · <a href="https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html">movq.de</a> | <a href="https://lobste.rs/s/rqretg/advent_nt_4">lobsters</a></p>
+<p>Dec 13 · <a href="https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html">movq.de</a> | <a href="https://lobste.rs/s/rqretg/advent_nt_4">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50888384">hacker news</a></p>
 <br clear="all" />
 
 <h2>bcachefs Now 100% Rust Following C Conversion</h2>
