@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <h2>US and Eurozone PC Prices Rise Faster Than Overall Inflation</h2>
 <a name="story-30130"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgamesbeat.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fmemory.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US personal computer prices rose 10.5 percent in the year leading to November, while Eurozone prices increased by over 13 percent in the year to October. These figures represent increases at more than twice the rate of overall inflation across the United States, Eurozone, Canada, and the United Kingdom.</p><p>The upward price pressures are driven by growing component shortages and heightened demand for memory chips, particularly fueled by artificial intelligence developments. Analysts warn that rising costs for vital hardware like CPUs and RAM are straining supply chains and threatening further price hikes for consumer electronics.</p>
-<p>Dec 13 · <a href="https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06">ft.com</a></p>
+<p>Dec 13 · <a href="https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06">ft.com</a> | <a href="https://news.ycombinator.com/item?id=50883720">hacker news</a></p>
 <br clear="all" />
 
 <h2>Derek Thompson Examines the Rise of the Regret Economy in Leisure Technology</h2>
