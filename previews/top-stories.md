@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Character.AI Privacy Ombudsman Reports Over 100 Million Users May Be Minors</h2>
+<a name="story-30091"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.tech.co%2Fwp-content%2Fuploads%2F2023%2F06%2F27122201%2Fprivayc-policy-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A privacy watchdog appointed in Character.AI's bankruptcy proceedings reported that more than 100 million of the platform's 190 million users since 2021 may be under the age of 18. The ombudsman raised concerns that self-reported ages are unreliable and urged delays on asset sales until proper age verifications and consent measures are established.</p><p>The findings follow intense scrutiny over Character.AI's handling of user data and its ambiguous privacy policies during Chapter 11 bankruptcy. State attorneys general and privacy advocates have also intervened to demand strict safeguards or opt-in requirements before any user chat logs or personal information are transferred to third parties.</p>
+<p>Dec 14 · <a href="https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/">reuters.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/computer-programming.png" width="28" align="texttop" /> &nbsp;Critique of realloc Memory Management and the Case for In-Place Expansion</h2>
 <a name="story-30106"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.labri.fr%2Fperso%2Fbetrema%2Fwinnt%2Fimages%2Fheapmm_1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jordan Rose argues that the C realloc function's mandatory memcpy semantics and memory movement are fundamentally flawed, wasting performance during resizes like hash table expansions and invalidating existing memory pointers. While convenient for simple vectors, this approach forces unnecessary copying and breaks references for self-referential or non-trivial data types.</p><p>Although alternative in-place resize functions exist in Windows, mimalloc, jemalloc, and Zig, standard C, POSIX, and Rust's allocator APIs lack native support. Overcoming this requires breaking ecosystem inertia and securing proper code generation support from compilers like LLVM to preserve pointer validity during expansion.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;OpenFace Launches Decentralized Archive for Open-Source AI Models</h2>
 <p>OpenFace is a decentralized, MIT-licensed platform designed to permanently preserve open-source AI models and datasets without central storage. It distributes verified archives using BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors to maintain reliable long-term access for the artificial intelligence community.</p><p>The system offers command-line tools that allow users to pull verified model weights, seed their Hugging Face cache, or operate independent mirrors on virtual private servers. It also incorporates automated stream-hashing to process public repositories and prioritize endangered archives based on active network copies.</p>
 <p>Dec 12 · <a href="https://openface.co/">openface.co</a> | <a href="https://news.ycombinator.com/item?id=50850418">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/computer-programming.png" width="28" align="texttop" /> &nbsp;Evangelion UI: 41 React Components for Alarms, Telemetry and Control Rooms</h2>
-<a name="story-29989"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.ably.io%2Fghost%2Fprod%2F2023%2F11%2Fbest-react-component-libraries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Evangelion UI is a React component library of 41 accessible components for building alarm, telemetry and control-room interfaces, styled after the NERV/MAGI screens of Neon Genesis Evangelion. The components ship in three themes — ORIGINAL, MODERN and MONO — are MIT licensed, and are intended to be copied directly into a project and modified rather than installed as a dependency.</p><p>The showcase page demonstrates the aesthetic in detail: bilingual English/Japanese labels, synchro-ratio and A.T. field gauges, phase monitors with drift and offset readouts, power-draw and core-output charts, sector telemetry tables with temperature and status codes, and combat-style checklists. It is distinct from NERV-UI, a separate Evangelion-inspired React library.</p>
-<p>Dec 12 · <a href="https://www.ff.bio/ui/evangelion">ff.bio</a> | <a href="https://news.ycombinator.com/item?id=50842081">hacker news</a></p>
 <br clear="all" />
 
 ---

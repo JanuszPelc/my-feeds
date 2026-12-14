@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Slip Robotics Raises $60 Million Series C for Truck-Loading Robots</h2>
+<a name="story-30177"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets-global.website-files.com%2F65ce2b2368ce869f7e6817c0%2F65d5b8118e37b2b3a4821bc3_Subtract%2B%281%29%2B%281%29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Slip Robotics has secured $60 million in a Series C funding round to expand the deployment of its automated truck-loading and unloading technology. The Atlanta-area startup aims to accelerate shipment timelines, reduce operational expenses, and transform traditional freight handling within industrial supply chains.</p><p>The company builds autonomous robotic systems designed to load and unload heavy freight trailers rapidly, potentially bypassing conventional forklift constraints. This capital infusion reflects growing investor interest in warehouse and dock automation as logistics providers seek efficiency gains amid ongoing labor shortages.</p>
+<p>Dec 14 · <a href="https://www.axios.com/pro/supply-chain-deals/2026/12/09/slip-robotics-60m-fundraise-truck-loading-robots">axios.com</a></p>
+<br clear="all" />
+
 <h2>Meta Platforms Restores Instagram, Facebook, and WhatsApp After Global Outage</h2>
 <a name="story-30176"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ookla.com%2Fs%2Fmedia%2F2024%2F10%2FMeta-Global-Reports-720x405.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta Platforms services including Instagram, Facebook, WhatsApp, Threads, Messenger, and Muse experienced a widespread outage affecting thousands of users across the United States, Europe, and Asia. The service disruption began late Sunday night around 11:35 PM Eastern Time, prompting a surge in user complaints tracked by Downdetector.</p><p>Normal operations for the impacted social media platforms and messaging applications were gradually restored early Monday morning. Meta has not yet released a detailed technical explanation regarding the root cause behind the multi-platform service disruption, which temporarily cut off connectivity for users globally across multiple regions.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30079"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2F54570800231_8b80a7a0e3_o.jpg%3Fresize%3D1200%2C800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nature spoke with Anthropic co-founder and chief science officer Jared Kaplan about the company's focus on biology and biomedical research. Kaplan highlighted that integrating artificial intelligence into scientific workflows is a top priority, noting that thousands of researchers are already utilizing discounted access programmes to apply Claude to their work.</p><p>Looking ahead, Kaplan predicted that by 2027 nearly all major scientific discoveries will involve artificial intelligence in some capacity, fundamentally transforming research. He also addressed data privacy concerns, emphasizing that Anthropic does not train its models on user data or confidential health records without explicit permission.</p>
 <p>Dec 12 · <a href="https://www.nature.com/articles/d41586-026-04061-4">nature.com</a></p>
-<br clear="all" />
-
-<h2>ERCOT Report Shows Two-Thirds of Planned Texas Data Centers Lack Customers</h2>
-<p>Two-thirds of the data center projects seeking connections to the Texas power grid do not yet have customers lined up, according to a report from the Electric Reliability Council of Texas. Out of 429 facilities applying for grid access, 286 lack confirmed clients.</p><p>This lack of committed customers highlights potential speculation or uncertainty surrounding the rapid expansion of artificial intelligence infrastructure in the state. Grid operators face growing pressure to manage massive power demand requests while ensuring that proposed projects are commercially viable and capable of moving forward.</p>
-<p>Dec 12 · <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">bloomberg.com</a> | <a href="https://interchange.puc.texas.gov/search/filings/?ControlNumber=59142">interchange.puc.texas.gov</a></p>
 <br clear="all" />
 
 ---

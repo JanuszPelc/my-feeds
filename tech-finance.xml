@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-14T06:27:00+00:00</updated>
+  <updated>2026-12-14T10:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>LatentWorlds Raises $31M Seed Led by Northzone for Physical AI Data Infrastructure</title>
+    <link href="https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/" rel="alternate" />
+    <id>https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/::v242</id>
+    <published>2026-12-14T10:46:00+00:00</published>
+    <updated>2026-12-14T10:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLatentWorld-team-600x314.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/">forbes.com</a></small></p><hr/><p>Zurich-based LatentWorlds has raised a $31 million seed round led by Northzone to build data infrastructure for physical AI. The platform lets robotics and related companies collect, annotate, store, and query training data. Northzone partner Sam Endacott joins the board, per reporting on the round.</p><p>Other participants include Forward One, Graduate Ventures, Inception Fund, Creator Fund, ZeroPrime, DCG and Illusian. CEO and co-founder Cristian Meo positions the company as a Databricks-style stack for physical AI; the firm operates from Zurich and Delft and plans a San Francisco office in 2027, with founders also reported as Alejandro Daniel Noel.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLatentWorld-team-600x314.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 16:15 UTC | #30178</small>]]></content>
+  </entry>
   <entry>
     <title>Ascertain Secures $24M in Strategic Financing to Expand Agentic AI Platform</title>
     <link href="https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work" rel="alternate" />
