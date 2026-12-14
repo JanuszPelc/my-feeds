@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-14T16:34:00+00:00</updated>
+  <updated>2026-12-14T17:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Kara Raises $8.2M Seed Round to Cool AI Chips With Lab-Grown Diamonds</title>
+    <link href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/::v242</id>
+    <published>2026-12-14T17:19:00+00:00</published>
+    <updated>2026-12-14T17:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20260619%2Fv2_7ddc186862c6453da169c68916e366de%40000000_oswg735818oswg765oswg732_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/">techcrunch.com</a></small></p><hr/><p>Y Combinator-backed startup Kara has secured an $8.2 million seed round led by Initialized Capital to develop lab-grown diamond technology designed to cool high-performance AI computing chips. The startup uses chemical vapor deposition to manufacture thin diamond layers that efficiently dissipate heat from densely packed semiconductor hardware.</p><p>Managing thermal bottlenecks represents a critical engineering challenge for modern data centers. By replacing traditional copper components with custom diamond heat spreaders, Kara aims to prevent hardware overheating while enabling significantly higher power density across AI, aerospace, defense, and quantum computing applications.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20260619%2Fv2_7ddc186862c6453da169c68916e366de%40000000_oswg735818oswg765oswg732_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 23:00 UTC | #30268</small>]]></content>
+  </entry>
   <entry>
     <title>Monzo Raises $500 Million at $9.4 Billion Valuation</title>
     <link href="https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/" rel="alternate" />

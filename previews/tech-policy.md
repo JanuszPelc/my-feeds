@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Labor Unions Warn 2028 Democratic Candidates Against Banning Data Centers</h2>
+<a name="story-30203"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6a2dac60a462940611898edf%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Labor union leaders are warning potential 2028 Democratic presidential candidates that supporting moratoriums or bans on data center development will jeopardize working-class support. The debate over artificial intelligence infrastructure has created sharp divisions within the Democratic Party between progressives pushing for environmental restrictions and trade unions seeking construction jobs.</p><p>Several unions have partnered with major technology firms through the American Infrastructure Alliance to advocate for responsible development instead of outright bans. Meanwhile, potential 2028 contenders hold varied stances, balancing economic investments with calls for increased regulations, as high-profile critics like Representative Alexandria Ocasio-Cortez pivot to Senate bids.</p>
+<p>Dec 14 · <a href="https://www.axios.com/2026/12/13/unions-democrats-data-centers">axios.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ykq00b/unions_warn_dems_weighing_2028_campaigns_dont_ban/">r/technology</a></p>
+<br clear="all" />
+
 <h2>GitHub Sponsors Facing Criticism Over Delayed and Withheld Developer Payouts</h2>
 <a name="story-30264"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftadhglewis.dev%2Fgithub-sponsors-not-paid%2FAttachments%2F69689637-1E26-4F75-B3C6-05EA0BFE4489.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Tadhg Lewis reports that GitHub Sponsors continues to withhold thousands of dollars from open-source contributors due to persistent payout bugs and ignored support tickets. Lewis highlights multiple instances where accounts were incorrectly locked in manual payout mode past the platform's stated terms of service.</p><p>Despite recent attention on separate billing errors, affected maintainers report prolonged payment delays lasting months without adequate staff communication. Lewis calls on GitHub to proactively resolve the root bug, release all withheld funds, and publish a postmortem addressing these ongoing financial transparency failures.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30099"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pcmag.com%2Fimagery%2Farticles%2F06TLc9n5swL3Fjagph1jksJ-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following allegations raised by consumer advocate Louis Rossmann and detailed in a MacRumors report in late 2026, some Apple Store employees allegedly signed device-buying customers up for auto-renewing subscription trials without informed consent, sometimes tapping the approval prompt themselves to meet internal retail metrics.</p><p>In response to the controversy, Apple reportedly removed a 40% services attach rate target from at least some U.S. stores and issued an internal memo reminding staff to obtain explicit customer consent, though the company attributed the metric's temporary suspension to standard holiday season adjustments.</p>
 <p>Dec 12 · <a href="https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups">consumerrights.wiki</a> | <a href="https://macrumors.com/2026/11/08/apple-store-subscription-controversy">macrumors.com</a> | <a href="https://news.ycombinator.com/item?id=50864336">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ex-OpenAI and Anthropic Safety Researchers Join Encode to Push for AI Regulation</h2>
-<a name="story-30088"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.executiveacademy.at%2Ff%2F311994%2F1440x758%2F0e1210a941%2Fai-act-gehirn.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Former safety employees from OpenAI and Anthropic have joined the nonprofit Encode to advocate for government-enforced artificial intelligence regulations. These insiders argue that leading AI labs prioritize commercial competition over safety and cannot be trusted to self-regulate, particularly regarding the escalating risks of recursive self-improvement.</p><p>The researchers are advising on policy measures like California's proposed Senate Bill 27, which would grant the state authority to limit computing power and pace frontier AI development. While major labs support some oversight, critics contend voluntary commitments remain insufficient without mandatory legal frameworks.</p>
-<p>Dec 12 · <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

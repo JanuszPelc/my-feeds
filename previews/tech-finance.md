@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Kara Raises $8.2M Seed Round to Cool AI Chips With Lab-Grown Diamonds</h2>
+<a name="story-30268"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20260619%2Fv2_7ddc186862c6453da169c68916e366de%40000000_oswg735818oswg765oswg732_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Y Combinator-backed startup Kara has secured an $8.2 million seed round led by Initialized Capital to develop lab-grown diamond technology designed to cool high-performance AI computing chips. The startup uses chemical vapor deposition to manufacture thin diamond layers that efficiently dissipate heat from densely packed semiconductor hardware.</p><p>Managing thermal bottlenecks represents a critical engineering challenge for modern data centers. By replacing traditional copper components with custom diamond heat spreaders, Kara aims to prevent hardware overheating while enabling significantly higher power density across AI, aerospace, defense, and quantum computing applications.</p>
+<p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Monzo Raises $500 Million at $9.4 Billion Valuation</h2>
 <a name="story-30199"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2024%2F12%2FMonzo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK neobank Monzo has raised $500 million in a new funding round led by D.E. Shaw, bringing its total valuation to $9.4 billion. The digital lender announced that it plans to use the fresh capital to support its ongoing expansion into broader European markets.</p><p>This latest financing builds on a $5.9 billion valuation achieved in October 2024. The company reports that its total customer base has now expanded to 17 million users, including one million business accounts, reflecting rapid growth across the competitive digital banking sector.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30113"><img src="https://wsrv.nl/?url=https%3A%2F%2Felliptic-assets.ryze.uk%2Fcdn-cgi%2Fimage%2Fq%3D80%2Cw%3D800%2Ch%3D556%2Fhttps%3A%2F%2Fd13k95gd4bp92z.cloudfront.net%2Fimages%2Farticle-images%2Fundefined-Sep-26-2025-09-37-32-7392-AM_2026-07-14-163742_dxiv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Leaked documents indicate that Moscow-based fintech A7 operated a Kremlin-backed network that transferred over $10 billion worth of the stablecoin USDT in the six months leading up to August 2025. The operation heavily utilized cryptocurrency to help Russian businesses finance imports and bypass Western economic sanctions.</p><p>The findings highlight the growing role of digital assets in facilitating large-scale sanctions evasion and international financial flows. Western intelligence officials and blockchain analytics firms have increasingly scrutinized these networks, noting their use of stablecoins to obscure illicit transactions and maintain access to global markets.</p>
 <p>Dec 13 · <a href="https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328">ft.com</a></p>
-<br clear="all" />
-
-<h2>Zoomlogi Raises $28 Million to Scale Biopharma Logistics Platform</h2>
-<a name="story-30089"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FjfOAXczF2Xxj8zdItDwwYhzNMs.png%3Fscale-down-to%3D1024%26width%3D2027%26height%3D1500&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Zoomlogi secured $28 million in combined seed and Series A funding to expand its artificial intelligence-powered logistics platform. Co-founders Olivier Causse and Saad Shahzad announced the financing exclusively, highlighting the company's focus on managing increasingly sensitive, expensive, and complex pharmaceutical shipments across global supply chains.</p><p>As modern therapeutics require strict temperature control and precise timing, shipping delays or failures carry severe clinical consequences. The newly acquired capital will help the startup scale its operations to meet rising industry demand for reliable, specialized healthcare logistics solutions that prevent costly supply chain disruptions.</p>
-<p>Dec 12 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m">axios.com</a></p>
 <br clear="all" />
 
 ---
