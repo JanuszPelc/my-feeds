@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-14T15:49:00+00:00</updated>
+  <updated>2026-12-14T16:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>James Blake-Backed Direct-to-Fan Music Platform Vault to Shut Down</title>
+    <link href="https://musictech.com/news/industry/james-blake-vault-shutting-down/" rel="alternate" />
+    <id>https://musictech.com/news/industry/james-blake-vault-shutting-down/::v242</id>
+    <published>2026-12-14T16:22:00+00:00</published>
+    <updated>2026-12-14T16:22:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FJames-Blake-new-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/industry/james-blake-vault-shutting-down/">musictech.com</a> | <a href="https://vault.fm/vault-is-closing">vault.fm</a></small></p><hr/><p>Vault, the direct-to-fan music platform co-launched by artist James Blake in 2024, is shutting down at the end of 2026. The company announced the closure after nearly three years of operation, stating it failed to establish a sustainable business model through monthly paid subscriptions, music sales, and merchandise.</p><p>Initially designed to provide musicians with direct fan connections and unreleased tracks, Vault struggled against dominant streaming ecosystems like Spotify. Despite pivoting to a free model with messaging features in late 2025, the platform could not monetize its community focus, highlighting the marketing hurdles direct-to-fan services face.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FJames-Blake-new-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 21:37 UTC | #30224</small>]]></content>
+  </entry>
   <entry>
     <title>Recorded Music NZ Implements Rule Requiring AI-Assisted Tracks to Be Substantially Human-Made to Chart</title>
     <link href="https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/" rel="alternate" />

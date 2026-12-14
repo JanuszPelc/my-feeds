@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>James Blake-Backed Direct-to-Fan Music Platform Vault to Shut Down</h2>
+<a name="story-30224"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FJames-Blake-new-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Vault, the direct-to-fan music platform co-launched by artist James Blake in 2024, is shutting down at the end of 2026. The company announced the closure after nearly three years of operation, stating it failed to establish a sustainable business model through monthly paid subscriptions, music sales, and merchandise.</p><p>Initially designed to provide musicians with direct fan connections and unreleased tracks, Vault struggled against dominant streaming ecosystems like Spotify. Despite pivoting to a free model with messaging features in late 2025, the platform could not monetize its community focus, highlighting the marketing hurdles direct-to-fan services face.</p>
+<p>Dec 14 · <a href="https://musictech.com/news/industry/james-blake-vault-shutting-down/">musictech.com</a> | <a href="https://vault.fm/vault-is-closing">vault.fm</a></p>
+<br clear="all" />
+
 <h2>Recorded Music NZ Implements Rule Requiring AI-Assisted Tracks to Be Substantially Human-Made to Chart</h2>
 <a name="story-30220"><img src="https://wsrv.nl/?url=https%3A%2F%2Faotearoamusiccharts.co.nz%2Fimages%2Fmedia%2Fwzaxcxxxuqzk%3Fw%3D1920&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recorded Music NZ has officially introduced Rule 4.4, requiring any recordings developed using generative artificial intelligence to be substantially human-made, comply with applicable copyright laws, and avoid data-manipulation issues in order to qualify for placement on the Official Aotearoa Music Charts.</p><p>The policy follows similar restrictions implemented by the Australian Recording Industry Association. Ineligible tracks face removal from charts, loss of accreditations, and disqualification from the Aotearoa Music Awards, while producers can still utilize authorized AI tools creatively within the production process.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30063"><img src="https://wsrv.nl/?url=https%3A%2F%2Frvb-img.reverb.com%2Fi%2Fs--jweOrfMv--%2Fquality%3Dmedium-low%2Cheight%3D800%2Cwidth%3D800%2Cfit%3Dcontain%2Fsswewflsnc7qibhn8nkh.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio software developer Kazrog has released KComp, a stereo bus compressor plugin modeled after classic British VCA hardware. Designed for professional mixing and mastering applications, the processor aims to combine traditional analog characteristics with modern digital workflows while providing granular control over compression behavior.</p><p>The plugin features variable attack and release times, program-dependent auto-release, sidechain filtering, mid/side processing, and a CRUSH mode that adds a FET gain stage boost. It also includes parallel compression controls, component tolerance modeling, and oversampling up to 256x offline across multiple plugin formats.</p>
 <p>Dec 12 · <a href="https://www.kvraudio.com/news/kazrog-releases-kcomp---classic-british-vca-bus-compressor-70532?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70532">kvraudio.com</a> | <a href="https://kazrog.com/products/kcomp">kazrog.com</a></p>
-<br clear="all" />
-
-<h2>Psylus Audio Releases Hard Kick 1.3 with New Layering View and Undo Support</h2>
-<a name="story-30065"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhardkick-front-1-3-edit.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Psylus Audio has released version 1.3 of Hard Kick, its kick builder plugin designed for hardstyle and related electronic music genres. The update introduces a Layering View that displays every layer of a single note on a shared time axis, complete with phase alignment controls and effect processing visibility.</p><p>Additional enhancements include full undo and redo support spanning manual edits and random generator rolls, favorite sound starring with filtered dice selection, and a sound bank information panel. The update also features a larger default window size, improved sample browser filtering, and several workflow and bug fixes.</p>
-<p>Dec 12 · <a href="https://www.kvraudio.com/news/psylus-audio-updates-hard-kick-to-v1-3-70524?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70524">kvraudio.com</a> | <a href="https://hardkickplugin.com/hard-kick-builder-update-version-1-3/">hardkickplugin.com</a></p>
 <br clear="all" />
 
 ---
