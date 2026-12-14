@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>CSOP SK Hynix 2x Leveraged Product Plunges Following Rapid Expansion</h2>
+<a name="story-30159"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJLg6lvWEAAWnCD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The CSOP SK Hynix Daily Max 2x Leveraged Product surged more than 1,300% over six months, accumulating nearly $17 billion in assets to become the world’s largest single-stock leveraged fund. However, the artificial intelligence-focused investment subsequently plummeted by over 80 percent, inflicting heavy losses on retail investors.</p><p>The dramatic boom and bust has prompted heightened regulatory scrutiny across Asian markets and triggered rule changes for high-risk financial products. Regulators are implementing tighter deposit requirements, stricter prior-learning mandates, and flexible leverage structures to mitigate extreme volatility and manage systemic risks associated with single-stock funds.</p>
+<p>Dec 14 · <a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Nasdaq Cybersecurity Index Up 50% Year-to-Date Amid Rising AI Threat Concerns</h2>
 <a name="story-30126"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fai-boosts-cybersecurity-stocks-like-crowdstrike.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Nasdaq cybersecurity index has risen 50% year-to-date, driven by escalating market concerns over artificial intelligence-driven threats. Major industry players including Palo Alto Networks, CrowdStrike, and Fortinet now rank among the S&amp;P 500's top performers, with each individual stock surging by more than 100%.</p><p>Investors are heavily channeling capital into the cybersecurity sector as rapid advancements in artificial intelligence threaten to intensify digital risks. This robust market growth reflects heightened corporate demand for sophisticated protective measures, positioning security software providers as key beneficiaries of shifting enterprise technology budgets.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-29964"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2FRaising-money.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Financial analysis artificial intelligence startup Rogo has raised a $400 million Series E funding round, bringing its valuation to $3.75 billion. The financing was co-led by Bessemer Venture Partners and General Catalyst, following a previous funding round earlier in the year that valued the company at $2 billion.</p><p>Rogo reports that its annual recurring revenue has surpassed $100 million, marking a sixfold increase since January. The company serves over 500 institutional clients, including most of the world's major investment banks, with backing from numerous prominent venture capital and private equity firms.</p>
 <p>Dec 11 · <a href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/">techcrunch.com</a> | <a href="https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance">rogo.com</a></p>
-<br clear="all" />
-
-<h2>Nasdaq and Cboe Announce Initiatives to Bring Tokenized Securities On-Chain</h2>
-<a name="story-29957"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.marketsmedia.com%2Fwp-content%2Fuploads%2F2025%2F09%2FTAM-equities-tokens.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nasdaq and Cboe have announced distinct initiatives to bring traditional equities and exchange-traded funds onto blockchain-based infrastructure. Nasdaq plans to launch Latitude ATS, an issuer-sponsored trading venue for tokenized stocks, by the second quarter of 2027, while Cboe is collaborating with Ondo Finance to explore on-chain ETFs.</p><p>Both exchanges are emphasizing issuer-led models that require explicit corporate consent, contrasting with alternative platforms that encountered pushback over corporate control. This push toward tokenization aims to support 24/7 trading, fractional ownership, faster settlements, and expanded international investor access as traditional financial markets transition toward blockchain systems.</p>
-<p>Dec 11 · <a href="https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html">cnbc.com</a> | <a href="https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities">ir.nasdaq.com</a></p>
 <br clear="all" />
 
 ---
