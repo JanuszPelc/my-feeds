@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Nintendo Updates eShop Guidelines to Restrict Low-Effort and Copycat Games</h2>
+<a name="story-30218"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt540724e911d274c4%2F6a74a04c5335bd66218dbfb3%2FNintendo-Switch-2-rebajada.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nintendo has reportedly updated its eShop content guidelines to crack down on low-effort titles, asset flips, and copycat games across the Nintendo Switch and upcoming hardware platforms. The newly clarified rules explicitly prohibit content featuring substantial asset repetition, misleading store pages, and a clear lack of quality control.</p><p>The policy shift arrives as digital storefronts like Steam and the Nintendo eShop grapple with a mounting wave of low-quality software and automated spam. Under the updated terms, Nintendo reserves the right to restrict or remove offending titles and penalize repeat publishers, even if products previously passed review.</p>
+<p>Dec 14 · <a href="https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>Bungie Radically Changes Marathon with Symbiosis Update</h2>
 <a name="story-30215"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarathon.bungie.org%2Fstory%2F_images%2FJorge_Formigos_Marathon_Reveal_Cinematic_Short1_Apr25.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following a troubled launch and dwindling player counts, developer Bungie dramatically overhauled its extraction shooter Marathon with the Symbiosis update. The patch replaced the game's high-stakes, player-versus-player tension and rare loot extraction loops with a pacified player-versus-environment mode and traditional team deathmatch options, removing the core risk-and-reward formula.</p><p>The pivot follows intense community backlash over Marathon's difficulty and frustration from Destiny 2 fans following studio layoffs and the end of major content updates. While critics of the original design welcomed the accessibility, players who enjoyed the high-risk extraction mechanics argued the game lost its unique identity.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-29913"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engadget.com%2Fimg%2Fgallery%2Fgoogle-intelligent-eyewear-review-the-best-vessel-for-gemini-yet%2Fintro-1796857546.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google’s new Intelligent Eyewear line, powered by Android XR and developed with hardware from Samsung and designs from Warby Parker and Gentle Monster, offers a display-free smartglasses experience. Featuring a 12-megapixel camera and Qualcomm Snapdragon processors, the glasses integrate Gemini to enable hands-free voice control and real-time translation.</p><p>Reviewers note that while the lightweight frames excel in design, camera quality, and everyday usability, certain limitations remain. Audio volume can struggle in loud environments, app integrations are restricted, and the artificial intelligence assistant occasionally requires manual intervention to stop listening, though software updates are planned.</p>
 <p>Dec 10 · <a href="https://www.engadget.com/2341637/google-intelligent-eyewear-review/">engadget.com</a></p>
-<br clear="all" />
-
-<h2>404 Media Restocks DOOM Code Shirts and Heavy Hoodies</h2>
-<a name="story-29927"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fmerch.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>404 Media has restocked several of its popular merchandise items, including its DOOM Code t-shirts in both short- and long-sleeved variants, alongside its heavyweight black fleece hoodies. The garments are manufactured and printed in the United States using heavy-duty Los Angeles Apparel blanks.</p><p>The publication stated that new designs, cuts, and sizes are planned for release early next year in response to reader feedback. While the store is processing holiday orders as quickly as possible, Christmas delivery cannot be guaranteed, particularly for international shipments.</p>
-<p>Dec 10 · <a href="https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/">404media.co</a></p>
 <br clear="all" />
 
 ---
