@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Microsoft Azure Storage Outage Disrupts Multiple Services Worldwide</title>
+    <link href="https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267" rel="alternate" />
+    <id>https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267::v242</id>
+    <published>2026-12-14T02:40:00+00:00</published>
+    <updated>2026-12-14T02:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpaidfreedroid.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fmicrosoft-azure-storage-outage-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267">theregister.com</a> | <a href="https://azure.status.microsoft/en-us/status/">azure.status.microsoft</a> | <a href="https://news.ycombinator.com/item?id=50880412">hacker news</a></small></p><hr/><p>Microsoft experienced a major Azure storage outage affecting multiple regions and taking down at least a dozen downstream services, including Azure SQL Database, Cosmos DB, and Virtual Machines. The disruption, which began on December 13, 2026, stemmed from memory corruption within the host agent managing server storage resources.</p><p>Microsoft halted updates to stabilize the failure rate and validated a recovery procedure to fix the host agent without requiring server reboots. While the company noted no evidence of a cybersecurity event and has restored operations in some regions, full recovery across all impacted infrastructure requires several hours.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpaidfreedroid.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fmicrosoft-azure-storage-outage-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 11:15 UTC | #30158</small>]]></content>
+  </entry>
+  <entry>
     <title>David Álvarez Rosa Outlines Initial Linux Server Setup Checklist</title>
     <link href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/" rel="alternate" />
     <id>https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/::v242</id>
