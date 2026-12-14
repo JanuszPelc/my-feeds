@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-14T16:17:00+00:00</updated>
+  <updated>2026-12-14T23:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>GitHub Sponsors Facing Criticism Over Delayed and Withheld Developer Payouts</title>
+    <link href="https://tadhglewis.dev/github-sponsors-not-paid/" rel="alternate" />
+    <id>https://tadhglewis.dev/github-sponsors-not-paid/::v242</id>
+    <published>2026-12-14T23:25:00+00:00</published>
+    <updated>2026-12-14T23:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftadhglewis.dev%2Fgithub-sponsors-not-paid%2FAttachments%2F69689637-1E26-4F75-B3C6-05EA0BFE4489.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://tadhglewis.dev/github-sponsors-not-paid/">tadhglewis.dev</a> | <a href="https://news.ycombinator.com/item?id=50888574">hacker news</a></small></p><hr/><p>Developer Tadhg Lewis reports that GitHub Sponsors continues to withhold thousands of dollars from open-source contributors due to persistent payout bugs and ignored support tickets. Lewis highlights multiple instances where accounts were incorrectly locked in manual payout mode past the platform's stated terms of service.</p><p>Despite recent attention on separate billing errors, affected maintainers report prolonged payment delays lasting months without adequate staff communication. Lewis calls on GitHub to proactively resolve the root bug, release all withheld funds, and publish a postmortem addressing these ongoing financial transparency failures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftadhglewis.dev%2Fgithub-sponsors-not-paid%2FAttachments%2F69689637-1E26-4F75-B3C6-05EA0BFE4489.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 22:37 UTC | #30264 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Character.AI Privacy Ombudsman Reports Over 100 Million Users May Be Minors</title>
     <link href="https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/" rel="alternate" />

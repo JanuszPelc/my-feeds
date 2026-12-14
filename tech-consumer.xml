@@ -3,9 +3,27 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-14T16:32:00+00:00</updated>
+  <updated>2026-12-14T17:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Microsoft Fixes Xbox Suspension Bug Triggered by Profane GTA VI Achievement</title>
+    <link href="https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/" rel="alternate" />
+    <id>https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/::v242</id>
+    <published>2026-12-14T17:57:00+00:00</published>
+    <updated>2026-12-14T17:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fi-have-been-given-this-notice-of-enforcement-but-i-dont-v0-4k2bqe0o2xcc1.jpeg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D06a58eb04d2658aa970e8526fe553c28fe92b0ae&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/">arstechnica.com</a> | <a href="https://x.com/XBOXSupport/status/2132340890689585367">x.com</a></small></p><hr/><p>Many Xbox users received two-day enforcement actions after their activity feed automatically posted a mildly profane Grand Theft Auto VI achievement, "T**s Ass Drug Money," awarded on completing Chapter 2. Microsoft's filters treated reports of the post as violations; the company has issued a fix and is removing suspensions.</p><p>Xbox Support said accounts were "incorrectly suspended by our systems after achievements containing profanity." As word spread, trolls mass-reported achievement posts, with Tom Warren, ResetEra, and Reddit users among those suspended. Preventing this requires disabling activity-feed sharing in Xbox privacy settings.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fi-have-been-given-this-notice-of-enforcement-but-i-dont-v0-4k2bqe0o2xcc1.jpeg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D06a58eb04d2658aa970e8526fe553c28fe92b0ae&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 23:24 UTC | #30240</small>]]></content>
+  </entry>
+  <entry>
+    <title>Ampere Analysis Reports Global Streaming Subscription Revenue Overtakes Pay TV</title>
+    <link href="https://www.hollywoodreporter.com/business/business-news/global-streaming-subscription-revenue-overtakes-pay-tv-1236775827/" rel="alternate" />
+    <id>https://www.hollywoodreporter.com/business/business-news/global-streaming-subscription-revenue-overtakes-pay-tv-1236775827/::v242</id>
+    <published>2026-12-14T17:21:00+00:00</published>
+    <updated>2026-12-14T17:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.c21media.net%2Fwp-content%2Fuploads%2F2026%2F03%2Fbig-ampere-analysis-global-streaming-subscription-revenue-gfcd1-chart.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.hollywoodreporter.com/business/business-news/global-streaming-subscription-revenue-overtakes-pay-tv-1236775827/">hollywoodreporter.com</a></small></p><hr/><p>Global streaming subscription revenue is forecast to reach a record $175 billion, surpassing traditional pay-TV revenue of $164 billion for the first time. According to a report by Ampere Analysis, total streaming revenue will hit $198 billion when including advertising. Ad-supported plans have driven significant growth, accounting for nearly 80 percent of recent subscription gains.</p><p>Netflix maintains its lead with 336 million global subscribers, while the Asia-Pacific region represents 41 percent of the market. Although new households continue entering the market, the average number of household subscriptions remains steady at 2.5, indicating future growth relies on standing out through localized content and competitive offerings.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.c21media.net%2Fwp-content%2Fuploads%2F2026%2F03%2Fbig-ampere-analysis-global-streaming-subscription-revenue-gfcd1-chart.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 23:17 UTC | #30204</small>]]></content>
+  </entry>
   <entry>
     <title>Power Rangers: Battle for the Grid Developer nWay Shuts Down</title>
     <link href="https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down" rel="alternate" />
@@ -175,13 +193,5 @@
     <updated>2026-12-10T02:24:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.windowslatest.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWindows-11-Solitaire-and-Casual-Games.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/">windowslatest.com</a> | <a href="https://news.ycombinator.com/item?id=50825765">hacker news</a></small></p><hr/><p>The Microsoft Solitaire Collection on Windows 11 now includes banner advertisements, such as mattress promotions, during gameplay. To remove these ads and access features like double daily challenge points, users can purchase a Premium subscription priced at $2.99 per month or $19.99 per year for a single PC.</p><p>Originally bundled as a free, built-in application from Windows 3.0 through Windows 7, Solitaire was transitioned into an ad-supported Microsoft Store app starting with Windows 8. Additionally, some paying subscribers have recently reported issues where advertisements unexpectedly reappeared despite having active Premium accounts.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.windowslatest.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWindows-11-Solitaire-and-Casual-Games.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 07:57 UTC | #29877</small>]]></content>
-  </entry>
-  <entry>
-    <title>Tencent Invests €448 Million in Ubisoft Unit for Debt Repayments</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments" rel="alternate" />
-    <id>https://www.bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments::v241</id>
-    <published>2026-12-09T23:24:00+00:00</published>
-    <updated>2026-12-09T23:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments">bloomberg.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/09/3418564/0/en/ubisoft-announces-a-c-450-million-investment-from-tencent-supporting-ubisoft-s-strategic-roadmap.html">globenewswire.com</a> | <a href="https://www.reddit.com/r/Games/comments/1yh8xs2/chinas_tencent_to_invest_nearly_500_million_more/">r/Games</a></small></p><hr/><p>Chinese gaming giant Tencent Holdings Ltd. is investing €448 million into Ubisoft Entertainment SA to help the French game publisher address looming debt repayment deadlines. The funding agreement targets Vantage Studios, a dedicated Ubisoft unit housing major franchises like Assassin’s Creed and Far Cry.</p><p>This latest transaction builds upon a previous multi-billion-dollar partnership established when Tencent acquired a stake in Vantage Studios. By securing this fresh capital injection, Ubisoft maintains exclusive control over the subsidiary while strengthening its financial position ahead of upcoming debt maturities.</p><hr/><small>10 Dec 2026, 05:35 UTC | #29828</small>]]></content>
   </entry>
 </feed>

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;GitHub Sponsors Facing Criticism Over Delayed and Withheld Developer Payouts</h2>
+<a name="story-30264"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftadhglewis.dev%2Fgithub-sponsors-not-paid%2FAttachments%2F69689637-1E26-4F75-B3C6-05EA0BFE4489.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Tadhg Lewis reports that GitHub Sponsors continues to withhold thousands of dollars from open-source contributors due to persistent payout bugs and ignored support tickets. Lewis highlights multiple instances where accounts were incorrectly locked in manual payout mode past the platform's stated terms of service.</p><p>Despite recent attention on separate billing errors, affected maintainers report prolonged payment delays lasting months without adequate staff communication. Lewis calls on GitHub to proactively resolve the root bug, release all withheld funds, and publish a postmortem addressing these ongoing financial transparency failures.</p>
+<p>Dec 14 · <a href="https://tadhglewis.dev/github-sponsors-not-paid/">tadhglewis.dev</a> | <a href="https://news.ycombinator.com/item?id=50888574">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Character.AI Privacy Ombudsman Reports Over 100 Million Users May Be Minors</h2>
 <a name="story-30091"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.tech.co%2Fwp-content%2Fuploads%2F2023%2F06%2F27122201%2Fprivayc-policy-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A privacy watchdog appointed in Character.AI's bankruptcy proceedings reported that more than 100 million of the platform's 190 million users since 2021 may be under the age of 18. The ombudsman raised concerns that self-reported ages are unreliable and urged delays on asset sales until proper age verifications and consent measures are established.</p><p>The findings follow intense scrutiny over Character.AI's handling of user data and its ambiguous privacy policies during Chapter 11 bankruptcy. State attorneys general and privacy advocates have also intervened to demand strict safeguards or opt-in requirements before any user chat logs or personal information are transferred to third parties.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;ERCOT Report Shows Two-Thirds of Planned Texas Data Centers Lack Customers</h2>
 <p>Two-thirds of the data center projects seeking connections to the Texas power grid do not yet have customers lined up, according to a report from the Electric Reliability Council of Texas. Out of 429 facilities applying for grid access, 286 lack confirmed clients.</p><p>This lack of committed customers highlights potential speculation or uncertainty surrounding the rapid expansion of artificial intelligence infrastructure in the state. Grid operators face growing pressure to manage massive power demand requests while ensuring that proposed projects are commercially viable and capable of moving forward.</p>
 <p>Dec 13 · <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">bloomberg.com</a> | <a href="https://interchange.puc.texas.gov/search/filings/?ControlNumber=59142">interchange.puc.texas.gov</a></p>
-<br clear="all" />
-
-<h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;OpenFace Launches Decentralized Archive for Open-Source AI Models</h2>
-<p>OpenFace is a decentralized, MIT-licensed platform designed to permanently preserve open-source AI models and datasets without central storage. It distributes verified archives using BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors to maintain reliable long-term access for the artificial intelligence community.</p><p>The system offers command-line tools that allow users to pull verified model weights, seed their Hugging Face cache, or operate independent mirrors on virtual private servers. It also incorporates automated stream-hashing to process public repositories and prioritize endangered archives based on active network copies.</p>
-<p>Dec 12 · <a href="https://openface.co/">openface.co</a> | <a href="https://news.ycombinator.com/item?id=50850418">hacker news</a></p>
 <br clear="all" />
 
 ---

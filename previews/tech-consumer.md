@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Microsoft Fixes Xbox Suspension Bug Triggered by Profane GTA VI Achievement</h2>
+<a name="story-30240"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fi-have-been-given-this-notice-of-enforcement-but-i-dont-v0-4k2bqe0o2xcc1.jpeg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D06a58eb04d2658aa970e8526fe553c28fe92b0ae&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Many Xbox users received two-day enforcement actions after their activity feed automatically posted a mildly profane Grand Theft Auto VI achievement, "T**s Ass Drug Money," awarded on completing Chapter 2. Microsoft's filters treated reports of the post as violations; the company has issued a fix and is removing suspensions.</p><p>Xbox Support said accounts were "incorrectly suspended by our systems after achievements containing profanity." As word spread, trolls mass-reported achievement posts, with Tom Warren, ResetEra, and Reddit users among those suspended. Preventing this requires disabling activity-feed sharing in Xbox privacy settings.</p>
+<p>Dec 14 · <a href="https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/">arstechnica.com</a> | <a href="https://x.com/XBOXSupport/status/2132340890689585367">x.com</a></p>
+<br clear="all" />
+
+<h2>Ampere Analysis Reports Global Streaming Subscription Revenue Overtakes Pay TV</h2>
+<a name="story-30204"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.c21media.net%2Fwp-content%2Fuploads%2F2026%2F03%2Fbig-ampere-analysis-global-streaming-subscription-revenue-gfcd1-chart.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Global streaming subscription revenue is forecast to reach a record $175 billion, surpassing traditional pay-TV revenue of $164 billion for the first time. According to a report by Ampere Analysis, total streaming revenue will hit $198 billion when including advertising. Ad-supported plans have driven significant growth, accounting for nearly 80 percent of recent subscription gains.</p><p>Netflix maintains its lead with 336 million global subscribers, while the Asia-Pacific region represents 41 percent of the market. Although new households continue entering the market, the average number of household subscriptions remains steady at 2.5, indicating future growth relies on standing out through localized content and competitive offerings.</p>
+<p>Dec 14 · <a href="https://www.hollywoodreporter.com/business/business-news/global-streaming-subscription-revenue-overtakes-pay-tv-1236775827/">hollywoodreporter.com</a></p>
+<br clear="all" />
+
 <h2>Power Rangers: Battle for the Grid Developer nWay Shuts Down</h2>
 <a name="story-30225"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt83be029a0729a6ca%2F6b200cd385f62c2ff579bb53%2Fpowerrangersbattle.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Video game developer nWay, known for titles like Power Rangers: Battle for the Grid and Power Rangers: Legacy Wars, has shut down abruptly after 15 years in operation. The San Francisco-based studio had recently delisted several of its games before its chief creative officer officially announced the closure on LinkedIn.</p><p>Founded in 2002, the studio primarily operated as an outsourced developer before releasing its own licensed mobile and console projects, along with the mech-fighting game Wreck League. This sudden closure leaves online multiplayer features for its remaining titles facing imminent termination by the end of the month.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <h2>Apple Introduces Managed Financing Program Allowing Lenders to Restrict iPhone Apps for Missed Payments</h2>
 <p>Apple introduced a Managed Financing program for iPhone 15 models and later running iOS 27.2 or newer, launching initially in South Africa. Under this system, participating resellers and approved lenders can place a device into Restricted Mode if the customer misses an installment payment.</p><p>While in Restricted Mode, user access is limited to essential apps like Phone, Messages, and Settings, while other applications appear dimmed. Factory resets require a special one-time passcode from the lender. This enforcement mechanism helps Apple expand device financing in markets where upfront costs limit sales.</p>
 <p>Dec 10 · <a href="https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay">appleinsider.com</a> | <a href="https://support.apple.com/en-us/127036">support.apple.com</a></p>
-<br clear="all" />
-
-<h2>YouTube Launches Dedicated Books Landing Page Featuring Free Audiobooks</h2>
-<a name="story-29929"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.minitool.com%2Fyoutubedownload.minitool.com%2Fimages%2Fuploads%2F2023%2F08%2Fbest-audiobooks-on-youtube-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Alphabet Inc.'s YouTube has launched a dedicated books landing page featuring complete free audiobooks, community reviews, and user-generated creator videos. The new feature also integrates with YouTube Shopping to enable authors and creators to link directly to books for direct consumer sales, expanding the platform's media offerings.</p><p>This move positions the video streaming giant to compete more directly with established audiobook market leaders such as Spotify and Amazon's Audible. By combining community-driven content with free listening options and direct-purchase tools, YouTube aims to capture a larger share of the growing digital audio market.</p>
-<p>Dec 10 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>ESA Requests U.S. Federal Tax Credit for Video Game Development</h2>
-<a name="story-29954"><img src="https://wsrv.nl/?url=https%3A%2F%2Frespawnfirst.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fvideo-game-preservation.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Electronic Software Association has petitioned the United States House of Representatives to include video games in federal production tax credits. In an open letter to the Ways and Means Committee, ESA president Stanley Pierre-Louis argued that nationwide incentives are necessary to retain development jobs and maintain national competitiveness.</p><p>The push coincides with congressional hearings on the bipartisan Motion Picture, Television, and Entertainment Revitalization Act, which proposes federal subsidies for film and television production. Pierre-Louis noted that unlike countries like Canada and the United Kingdom, the United States currently lacks a dedicated nationwide tax credit for video game developers.</p>
-<p>Dec 10 · <a href="https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit">gamedeveloper.com</a> | <a href="https://www.theesa.com/tax-policy-and-the-american-film-and-television-industries/">theesa.com</a></p>
 <br clear="all" />
 
 ---
