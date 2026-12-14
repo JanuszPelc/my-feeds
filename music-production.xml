@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-14T02:35:00+00:00</updated>
+  <updated>2026-12-14T02:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Cognitone Updates Synfire Pro to v3.5 MCP</title>
+    <link href="https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70562" rel="alternate" />
+    <id>https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70562::v242</id>
+    <published>2026-12-14T02:37:00+00:00</published>
+    <updated>2026-12-14T02:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpromo-thumbnail-small.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70562">kvraudio.com</a> | <a href="https://users.cognitone.com/topic/synfire-pro-35">users.cognitone.com</a></small></p><hr/><p>Cognitone has released Synfire Pro v3.5 MCP, introducing a Model Context Protocol connector that allows AI assistants like Claude, ChatGPT, or local models to control the music prototyping studio. This enables direct collaboration on composing, project management, audio setup, and automated tasks.</p><p>The update also adds a Synthesizer V Studio Bridge for supplying vocal synths with lyrics and MIDI, along with similarity search capabilities across all phrase libraries. Additional enhancements include a resizable plug-in window with a preset selection toolbar and recallable named plugin states throughout the software.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpromo-thumbnail-small.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 10:05 UTC | #30190</small>]]></content>
+  </entry>
   <entry>
     <title>ivoschi Updates MidiBro 2 to v2.3, Adding MCP Control for AI Assistants</title>
     <link href="https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70504" rel="alternate" />

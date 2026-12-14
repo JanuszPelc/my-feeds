@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Cognitone Updates Synfire Pro to v3.5 MCP</h2>
+<a name="story-30190"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpromo-thumbnail-small.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cognitone has released Synfire Pro v3.5 MCP, introducing a Model Context Protocol connector that allows AI assistants like Claude, ChatGPT, or local models to control the music prototyping studio. This enables direct collaboration on composing, project management, audio setup, and automated tasks.</p><p>The update also adds a Synthesizer V Studio Bridge for supplying vocal synths with lyrics and MIDI, along with similarity search capabilities across all phrase libraries. Additional enhancements include a resizable plug-in window with a preset selection toolbar and recallable named plugin states throughout the software.</p>
+<p>Dec 14 · <a href="https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70562">kvraudio.com</a> | <a href="https://users.cognitone.com/topic/synfire-pro-35">users.cognitone.com</a></p>
+<br clear="all" />
+
 <h2>ivoschi Updates MidiBro 2 to v2.3, Adding MCP Control for AI Assistants</h2>
 <a name="story-30189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmidibro2_ai-settings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MidiBro 2, the MIDI file browser and manager from ivoschi, has been updated to version 2.3, adding an MCP interface that lets Claude or ChatGPT/Codex control the software through plain-language requests. A new "AI Assistants" tab connects either assistant with one click.</p><p>Through MCP, the assistants can find hooks, create chords, transform rhythms, split files, set drum mappings and transpose files to a key, plus batch rename and suggest genres — all requiring confirmation and reversible via undo. Other additions include a "Chord Generator" variation method that fits a chord track to a melody, improved hook detection, folder drag and drop, and bug fixes.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-29943"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fnoiseworks_voiceassist-advanced-2-0_kvr.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>NoiseWorks has released VoiceAssist 2.0, a major update to its vocal and dialogue editing plug-in. The new version introduces a completely redesigned interface featuring individual tracks or lanes for every processing module beneath the waveform, allowing engineers to make precise adjustments directly on the timeline using standard keyboard shortcuts.</p><p>The updated software includes a faster Clean module for removing background noise and reworked bandwidth extension tools to restore thin or dull recordings. VoiceAssist 2.0 operates locally as an ARA extension or standalone application, with basic, standard, and advanced tiers available for macOS and Windows systems.</p>
 <p>Dec 10 · <a href="https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70501">kvraudio.com</a> | <a href="https://noiseworksaudio.com/products/voiceassist/">noiseworksaudio.com</a></p>
-<br clear="all" />
-
-<h2>Overloud Releases Studio Sessions III Impulse Response Library for REmatrix</h2>
-<a name="story-29945"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fstudio-sessions-3-icon-web.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Overloud has released Studio Sessions III, a new impulse response library designed for its REmatrix convolution reverb plugin. The collection features classic studio reverb units, expanding the total Studio Sessions series to over 500 impulse responses and hundreds of presets for Windows and macOS music producers.</p><p>Available for a discounted introductory price through January 7, 2027, the library is compatible with both the full REmatrix processor and the free REmatrix Player. Additionally, a limited free sampler containing selected vintage hardware impulse responses is available for download through the end of December 2026.</p>
-<p>Dec 10 · <a href="https://www.kvraudio.com/news/overloud-releases-studio-sessions-iii-for-rematrix-70495?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70495">kvraudio.com</a> | <a href="https://www.ilio.com/studio-sessions-3">ilio.com</a></p>
 <br clear="all" />
 
 ---
