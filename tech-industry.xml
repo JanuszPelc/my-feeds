@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-14T02:29:00+00:00</updated>
+  <updated>2026-12-14T02:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Will DePue Releases Checkpoint Forensics 2 Report on NVIDIA Blackwell GPUs in China</title>
+    <link href="https://unemploymentlabs.com/checkpoint-forensics-2" rel="alternate" />
+    <id>https://unemploymentlabs.com/checkpoint-forensics-2::v242</id>
+    <published>2026-12-14T02:38:00+00:00</published>
+    <updated>2026-12-14T02:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Funemploymentlabs.com%2Fcheckpoint-forensics-2%2Fimg%2Fpost1_map_v3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://unemploymentlabs.com/checkpoint-forensics-2">unemploymentlabs.com</a></small></p><hr/><p>Will DePue's forensic analysis identifies the fingerprint of NVIDIA export-controlled Blackwell GPUs in new models from Tencent and Alibaba, raising the total number of Chinese AI labs exhibiting the pattern to six. Performance logs from Alibaba tie 48 Blackwell identifiers to machine names referencing Ulanqab and Shanghai.</p><p>The findings rely on published model weights, GitHub logs, and stock exchange filings, estimating that Chinese operators can access roughly 126,000 datacenter Blackwell GPUs worldwide with up to 40,000 situated on the mainland. While the analysis reveals hardware traces in starting weights and performance logs, it cannot verify the physical location or acquisition method of the chips.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Funemploymentlabs.com%2Fcheckpoint-forensics-2%2Fimg%2Fpost1_map_v3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 10:17 UTC | #30155</small>]]></content>
+  </entry>
   <entry>
     <title>Samsung Electronics Considers 300 Billion Won Investment in Rebellions</title>
     <link href="https://en.yna.co.kr/view/AEN20261213001800320" rel="alternate" />
