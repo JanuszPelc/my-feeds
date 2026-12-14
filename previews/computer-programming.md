@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Safe C and Safe C++ Project Introduces Compile-Time Memory Safety Checking</h2>
+<a name="story-30174"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mdpi.com%2Fjcp%2Fjcp-04-00001%2Farticle_deploy%2Fhtml%2Fimages%2Fjcp-04-00001-g009.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Safe C project provides tools to enforce compile-time memory safety for a checkable subset of ISO C and C++. The analysis compiler automatically rejects unsafe constructs such as pointer arithmetic, raw memory management, and dangling references while guiding developers toward correct, verified language replacements.</p><p>Created by LLVM contributor Chad Smith, the system supports incremental file-by-file adoption and can optionally insert runtime bounds checks with minimal performance overhead. Its core logic features formal Lean proofs, successful test coverage against historical CVEs, and seamless integration with existing developer toolchains.</p>
+<p>Dec 13 · <a href="https://safe-c-project.github.io/">safe-c-project.github.io</a> | <a href="https://news.ycombinator.com/item?id=50873078">hacker news</a></p>
+<br clear="all" />
+
 <h2>Gravity Linux Releases Alpha Support for M4 Macs and MacBook Neo with Vulkan 1.4</h2>
 <a name="story-30173"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgravitylinux.org%2Fimages%2Felden-ring.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gravity Linux has announced an alpha release supporting all M4-class Macs and the MacBook Neo, featuring options for KDE, GNOME, and Sway desktop environments. The update introduces Vulkan 1.4 and D3D12 support, successfully enabling playable AAA gaming performance like Elden Ring and Skyrim on Apple Silicon hardware.</p><p>Additional improvements include a custom userspace audio daemon called beatdropd, a redesigned Swift-based graphical installer, and initial reverse-engineering progress for upcoming M5 chips. Known limitations for the current M4 release involve non-working fingerprint readers, unreliable HDR, and minor Wi-Fi stability issues on the MacBook Neo device.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30103"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd3f1iyfxxz8i1e.cloudfront.net%2Fcourses%2Fcourse_image%2Fe44045030ce5.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>EmacsConf 2026 is scheduled to take place online on December 12 and 13, 2026. The annual community conference focuses on GNU Emacs and Emacs Lisp, bringing together users and developers to discuss various aspects of the extensible text editor and its ecosystem through presentations and collaborative sessions.</p><p>Organizers are preparing the event schedule and welcoming community participation, volunteers, and discussion proposals. Maintaining its commitment to digital freedom, the conference will utilize an infrastructure powered entirely by free software for its streaming setup. Attendees can coordinate via mailing lists and the dedicated IRC channel.</p>
 <p>Dec 12 · <a href="https://www.emacsconf.org/2026/">emacsconf.org</a> | <a href="https://lobste.rs/s/ocmtxq/emacsconf_2026">lobsters</a></p>
-<br clear="all" />
-
-<h2>Robert Smith Releases Miser Common Lisp Implementation</h2>
-<a name="story-30101"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.stylewarning.com%2Fposts%2Fmiser%2Fmemory.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Robert Smith has introduced Miser, a new cross-platform ANSI Common Lisp implementation designed to reduce executable sizes and memory consumption. Featuring built-in tree shaking, a 'Hello, World' binary weighs around 1 megabyte, while the runtime avoids fixed heap limits by employing a dynamic, conservative heap growth strategy.</p><p>Built using portable bytecode, Miser runs on Windows, macOS, and Linux across x64 and ARM architectures. Although performance is slower than specialized compilers like SBCL on number-crunching tasks, it matches or outperforms alternatives like ECL and CLISP while maintaining full ANSI compliance and supporting complex projects like Coalton.</p>
-<p>Dec 12 · <a href="https://www.stylewarning.com/posts/miser/">stylewarning.com</a> | <a href="https://lobste.rs/s/ya5mq2/miser_economical_common_lisp">lobsters</a></p>
 <br clear="all" />
 
 ---

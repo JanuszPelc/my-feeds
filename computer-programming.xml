@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-13T23:09:00+00:00</updated>
+  <updated>2026-12-13T23:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Safe C and Safe C++ Project Introduces Compile-Time Memory Safety Checking</title>
+    <link href="https://safe-c-project.github.io/" rel="alternate" />
+    <id>https://safe-c-project.github.io/::v242</id>
+    <published>2026-12-13T23:11:00+00:00</published>
+    <updated>2026-12-13T23:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.mdpi.com%2Fjcp%2Fjcp-04-00001%2Farticle_deploy%2Fhtml%2Fimages%2Fjcp-04-00001-g009.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://safe-c-project.github.io/">safe-c-project.github.io</a> | <a href="https://news.ycombinator.com/item?id=50873078">hacker news</a></small></p><hr/><p>The Safe C project provides tools to enforce compile-time memory safety for a checkable subset of ISO C and C++. The analysis compiler automatically rejects unsafe constructs such as pointer arithmetic, raw memory management, and dangling references while guiding developers toward correct, verified language replacements.</p><p>Created by LLVM contributor Chad Smith, the system supports incremental file-by-file adoption and can optionally insert runtime bounds checks with minimal performance overhead. Its core logic features formal Lean proofs, successful test coverage against historical CVEs, and seamless integration with existing developer toolchains.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mdpi.com%2Fjcp%2Fjcp-04-00001%2Farticle_deploy%2Fhtml%2Fimages%2Fjcp-04-00001-g009.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 05:34 UTC | #30174</small>]]></content>
+  </entry>
   <entry>
     <title>Gravity Linux Releases Alpha Support for M4 Macs and MacBook Neo with Vulkan 1.4</title>
     <link href="https://gravitylinux.org/blog/m4-release/" rel="alternate" />
