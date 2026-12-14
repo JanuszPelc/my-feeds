@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-13T23:04:00+00:00</updated>
+  <updated>2026-12-13T23:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Gravity Linux Releases Alpha Support for M4 Macs and MacBook Neo with Vulkan 1.4</title>
+    <link href="https://gravitylinux.org/blog/m4-release/" rel="alternate" />
+    <id>https://gravitylinux.org/blog/m4-release/::v242</id>
+    <published>2026-12-13T23:09:00+00:00</published>
+    <updated>2026-12-13T23:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgravitylinux.org%2Fimages%2Felden-ring.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://gravitylinux.org/blog/m4-release/">gravitylinux.org</a> | <a href="https://news.ycombinator.com/item?id=50880229">hacker news</a></small></p><hr/><p>Gravity Linux has announced an alpha release supporting all M4-class Macs and the MacBook Neo, featuring options for KDE, GNOME, and Sway desktop environments. The update introduces Vulkan 1.4 and D3D12 support, successfully enabling playable AAA gaming performance like Elden Ring and Skyrim on Apple Silicon hardware.</p><p>Additional improvements include a custom userspace audio daemon called beatdropd, a redesigned Swift-based graphical installer, and initial reverse-engineering progress for upcoming M5 chips. Known limitations for the current M4 release involve non-working fingerprint readers, unreliable HDR, and minor Wi-Fi stability issues on the MacBook Neo device.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgravitylinux.org%2Fimages%2Felden-ring.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 05:19 UTC | #30173</small>]]></content>
+  </entry>
   <entry>
     <title>Performance Analysis of xsync.Map Versus Go's Rewritten sync.Map</title>
     <link href="https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite" rel="alternate" />

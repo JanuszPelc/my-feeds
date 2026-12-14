@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Gravity Linux Releases Alpha Support for M4 Macs and MacBook Neo with Vulkan 1.4</h2>
+<a name="story-30173"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgravitylinux.org%2Fimages%2Felden-ring.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Gravity Linux has announced an alpha release supporting all M4-class Macs and the MacBook Neo, featuring options for KDE, GNOME, and Sway desktop environments. The update introduces Vulkan 1.4 and D3D12 support, successfully enabling playable AAA gaming performance like Elden Ring and Skyrim on Apple Silicon hardware.</p><p>Additional improvements include a custom userspace audio daemon called beatdropd, a redesigned Swift-based graphical installer, and initial reverse-engineering progress for upcoming M5 chips. Known limitations for the current M4 release involve non-working fingerprint readers, unreliable HDR, and minor Wi-Fi stability issues on the MacBook Neo device.</p>
+<p>Dec 13 · <a href="https://gravitylinux.org/blog/m4-release/">gravitylinux.org</a> | <a href="https://news.ycombinator.com/item?id=50880229">hacker news</a></p>
+<br clear="all" />
+
 <h2>Performance Analysis of xsync.Map Versus Go&#x27;s Rewritten sync.Map</h2>
 <a name="story-30168"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.hashnode.com%2Fuploads%2Fcovers%2F61c72cae1de80a7fb227e235%2F5439482f-f855-4dc8-b28d-8fcf2eee50c4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Andrei Pechkurov evaluates whether xsync.Map remains faster than Go's standard library sync.Map following its rewrite in Go 1.24 using HashTrieMap. Benchmarks show that while the updated standard library performs significantly better than before, xsync.Map still achieves higher throughput across various key types and map sizes.</p><p>The analysis reveals that xsync.Map benefits from flat cache-line buckets and compile-time generics, resulting in lower allocation pressure and reduced live heap usage on populated maps. However, sync.Map retains advantages such as a zero value, lower memory usage when empty, and superior parallel iteration performance.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30101"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.stylewarning.com%2Fposts%2Fmiser%2Fmemory.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Robert Smith has introduced Miser, a new cross-platform ANSI Common Lisp implementation designed to reduce executable sizes and memory consumption. Featuring built-in tree shaking, a 'Hello, World' binary weighs around 1 megabyte, while the runtime avoids fixed heap limits by employing a dynamic, conservative heap growth strategy.</p><p>Built using portable bytecode, Miser runs on Windows, macOS, and Linux across x64 and ARM architectures. Although performance is slower than specialized compilers like SBCL on number-crunching tasks, it matches or outperforms alternatives like ECL and CLISP while maintaining full ANSI compliance and supporting complex projects like Coalton.</p>
 <p>Dec 12 · <a href="https://www.stylewarning.com/posts/miser/">stylewarning.com</a> | <a href="https://lobste.rs/s/ya5mq2/miser_economical_common_lisp">lobsters</a></p>
-<br clear="all" />
-
-<h2>Portable Markdown Format Introduces Fixed Page Layouts for Documents</h2>
-<a name="story-30094"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F1908863%2F28227953-eb6eefa4-68a1-11e7-8769-96ea83facf3b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Portable Markdown is a document format combining standard Markdown syntax with fixed page layouts, embedded fonts, and precise styling rules. It uses UTF-8 text files ending with dedicated metadata, body, layout, and form sections to ensure consistent rendering across different devices without requiring pre-installed system typefaces.</p><p>The project provides a Rust reference implementation and an interactive web viewer for compiling, checking, and exporting documents to tagged PDF, SVG, or JSON. By recording precise word positions, the format enables software to preserve reading order, verify structural integrity, and maintain exact pagination for professional printing.</p>
-<p>Dec 12 · <a href="https://portablemarkdown.com">portablemarkdown.com</a> | <a href="https://news.ycombinator.com/item?id=50859578">hacker news</a></p>
 <br clear="all" />
 
 ---
