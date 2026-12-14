@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Goboscript Documentation Details Basic Syntax and Code Examples</h2>
+<a name="story-30208"><img src="https://wsrv.nl/?url=https%3A%2F%2Fu.cubeupload.com%2Faspizu%2FUntitled202412111914.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Goboscript documentation provides a set of introductory code examples illustrating core language syntax, variables, operators, and control flow structures. The guide covers foundational elements such as data types, loops, procedures, functions, and structured data types like lists and enums.</p><p>Designed for users writing Scratch projects as text, the reference demonstrates how to implement conditional logic, handle lists, and define custom procedures within sprite files. These examples offer practical demonstrations of compiling text-based code into Scratch-compatible formats using the tool.</p>
+<p>Dec 14 · <a href="https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html">aspiz.uk</a> | <a href="https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming">lobsters</a></p>
+<br clear="all" />
+
+<h2>Armin Ronacher Argues Agents Are Now Building Programming Languages for Agents</h2>
+<a name="story-30207"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IUCt%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffce33e89-d31a-4377-acf2-76d9175b1d85_2048x1130.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Armin Ronacher argues that language design has shifted from humans designing languages for agents to agents building languages for agents. Anthropic moved its Python API server stack to Rust, largely via automated migration, and Rust's type system and borrow checker suit agent-written code — but slow compile times and disk usage now frustrate high-concurrency agentic workflows.</p><p>He catalogs an explosion of "slopforks" of the Rust compiler (Relax, rustd, blaze, and Astral's Ohm, which reportedly compiles twice as fast on half the disk) and Anomaly's agent-written Blood language, built initially in under 12 hours and now supposedly 35k commits, replacing fd, du, jq and awk. He argues this works because reference implementations like ripgrep act as oracles for hillclimbing, and closes with concerns about what agent-made languages mean for human language communities, citing Zig's LLM ban and Bun's Rust port.</p>
+<p>Dec 14 · <a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/">lucumr.pocoo.org</a> | <a href="https://lobste.rs/s/byrvks/language_for_nobody">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50878383">hacker news</a></p>
+<br clear="all" />
+
 <h2>Canonical Head of Documentation to Step Down After Five Years</h2>
 <a name="story-30205"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shortpixel.ai%2Fspai%2Fq_lossy%2Bret_img%2Bto_auto%2Flinuxiac.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fcanonical-thanks-dev-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The director of engineering and head of documentation at Canonical has announced they are leaving the company after five and a half years. During their tenure, the documentation team expanded significantly and embedded technical authors directly within engineering teams to establish high industry standards.</p><p>Following their departure, the author plans to dedicate 2027 to advancing open-source software initiatives in Namibia, collaborating closely with local schools, universities, startups, and businesses. They intend to apply open-source principles to create measurable, repeatable value before potentially returning to Canonical in the future.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>JPEG XL Art Gallery and Procedural Image Generation Overview</h2>
 <p>JXL art is a form of procedural image generation that leverages the meta-adaptive context model and entropy coding tools of the JPEG XL format to create tiny, expressive image files. The movement originated in early 2021 shortly after the bitstream was finalized, following experiments with cellular automata representation.</p><p>Over the years, community members have developed online tools for editing and sharing these procedural pieces, along with introducing support for animations and splines. The community has also hosted several competitions, showcasing complex and abstract winning works created within extremely small file size constraints.</p>
 <p>Dec 12 · <a href="https://jpegxl.info/art/">jpegxl.info</a> | <a href="https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl">lobsters</a></p>
-<br clear="all" />
-
-<h2>Analysis of the Hard-Coded HyperTerminal Check in Windows WinExec</h2>
-<a name="story-30107"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjoxeankoret.com%2Fimages%2Fclaris-works.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security researcher Joxean Koret examines a historical hard-coded string check for HyperTerminal within the WinExec function of Windows kernel32.dll, spanning from Windows 2000 through Windows Vista. By analyzing disassembled code and Windows source code leaks, Koret traces the workaround back to a bug in Claris Works 5.0, which incorrectly appended a quotation mark when launching hypertrm.exe.</p><p>The investigation details how Claris Works 5.0 stored resource strings and executed external programs, prompting Microsoft to implement a special fallback routine in the operating system kernel to strip trailing quotation marks. Koret uses tools such as IDA Pro and LIEF to locate the specific resource identifiers and code references within the vintage office suite binary.</p>
-<p>Dec 12 · <a href="https://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/">joxeankoret.com</a> | <a href="https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check">lobsters</a></p>
-<br clear="all" />
-
-<h2>Critique of realloc Memory Management and the Case for In-Place Expansion</h2>
-<a name="story-30106"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.labri.fr%2Fperso%2Fbetrema%2Fwinnt%2Fimages%2Fheapmm_1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Jordan Rose argues that the C realloc function's mandatory memcpy semantics and memory movement are fundamentally flawed, wasting performance during resizes like hash table expansions and invalidating existing memory pointers. While convenient for simple vectors, this approach forces unnecessary copying and breaks references for self-referential or non-trivial data types.</p><p>Although alternative in-place resize functions exist in Windows, mimalloc, jemalloc, and Zig, standard C, POSIX, and Rust's allocator APIs lack native support. Overcoming this requires breaking ecosystem inertia and securing proper code generation support from compilers like LLVM to preserve pointer validity during expansion.</p>
-<p>Dec 12 · <a href="https://belkadan.com/blog/2026/12/realloc/">belkadan.com</a> | <a href="https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc">lobsters</a></p>
 <br clear="all" />
 
 ---
