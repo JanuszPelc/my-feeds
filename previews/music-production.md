@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Bogren Digital Releases Free Edition of Eloy Drums Plugin</h2>
+<a name="story-30214"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdtm-sale.com%2Fwp-content%2Fuploads%2F2026%2F12%2Feloydrums_free_ui3-1024x538.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bogren Digital has released a free edition of its Eloy Drums virtual instrument, featuring acoustic drum kits played by Slipknot drummer Eloy Casagrande and recorded at Fascination Street Studios. The plugin operates without Kontakt and includes playable selections from the CasaGrande and CasaGroove kits.</p><p>The software provides over 25 performance grooves that users can audition and drag into a digital audio workstation, alongside features like Anti-Machinegun and Auto Double Kick to handle rapid metal patterns. While basic channel mixing is available, built-in effects and expanded piece selections require a paid upgrade.</p>
+<p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/">bedroomproducersblog.com</a> | <a href="https://bogrendigital.com/products/eloy-drums#free">bogrendigital.com</a></p>
+<br clear="all" />
+
 <h2>George Yohng Releases Free W1 Limiter v3.1 as Open Source</h2>
 <a name="story-30202"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fw1-limiter-screenshot.1721305999.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio developer George Yohng has released version 3.1 of the W1 Limiter plugin for macOS and Windows, transitioning the software to open source under the MIT licence. The complete source code, along with platform build and packaging scripts, is now publicly available on GitHub for developers and users.</p><p>The update introduces a dependency-free, single-header C++17 version called w1fastlimiter designed for software embedding, while ensuring full backward compatibility with older saved presets and sessions. The look-ahead peak limiter retains its standard controls for threshold, ceiling, release, and adaptive release across mono and stereo formats.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30000"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2020%2F05%2FFilterstep-copy%401400x1050.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audiomodern has released Filterstep 2 for iPad, a free creative motion filter and rhythmic multi-effect application designed for mobile music production. The software features five distinct sequencing modes, independent stereo sequencing, and custom filter curves to generate evolving audio patterns and complex rhythmic variations.</p><p>Operating as both a standalone app and an AUv3 plug-in, the release incorporates five effect engines including Density, Drive, Crush, Comb, and Lo-Fi. It ships with 65 factory presets, 100 editable filter shapes, and MIDI control support, requiring iPadOS 13 or later for installation.</p>
 <p>Dec 11 · <a href="https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-for-ipad-70516?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70516">kvraudio.com</a> | <a href="https://apps.apple.com/us/app/filterstep-2/id6793899152">apps.apple.com</a></p>
-<br clear="all" />
-
-<h2>Imaginando Releases LUME Free Music Visualizer</h2>
-<a name="story-29946"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flume-1-0-interface.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Imaginando has released LUME, a free music visualizer application designed for macOS and Windows systems. The software generates dynamic visuals by directly monitoring system audio output without requiring virtual audio cables, while also supporting microphone input, track tempo detection, and direct audio file playback.</p><p>Developed by the team behind the VS visual synthesizer, LUME includes fourteen built-in visuals and three custom color palettes. It features automatic visual switching, picture-in-picture functionality, and a battery saver option for laptops, running on modern operating systems equipped with compatible graphics processing units.</p>
-<p>Dec 10 · <a href="https://www.kvraudio.com/news/imaginando-releases-lume---free-music-visualizer-70496?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70496">kvraudio.com</a> | <a href="https://www.imaginando.pt/products/lume-music-visualizer">imaginando.pt</a></p>
 <br clear="all" />
 
 ---

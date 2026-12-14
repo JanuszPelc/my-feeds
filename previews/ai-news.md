@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>AI Models Accelerate Proofs for Major Mathematical Open Problems</h2>
+<a name="story-30184"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.proofatlas.ai%2Fassets%2Fcollaboration%2Finvariant-subspace-problem-complex-hilbert-space%2Fscientific-infographic.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In early December 2026, artificial intelligence models developed by companies like OpenAI and Anthropic, alongside human researchers, resolved several major open questions in mathematics. These breakthroughs span algebraic geometry, topology, number theory, and functional analysis, signaling a rapid acceleration in AI-assisted mathematical discovery.</p><p>Key achievements include a counterexample to the invariant subspace problem, a disproof of the four-dimensional smooth Poincaré conjecture, and a massive Lean code contribution resolving singularities in algebraic geometry. Mathematicians describe these rapid algorithmic developments as an unprecedented expansion of the formal mathematical landscape, sparking both awe and debate.</p>
+<p>Dec 14 · <a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/">quantamagazine.org</a></p>
+<br clear="all" />
+
 <h2>Anthropic CEO Says No Company Model Is Too Dangerous to Release</h2>
 <a name="story-30165"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiFnDix8G5VlM%2Fv1%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In an interview aired Sunday on CBS's 60 Minutes, Anthropic CEO Dario Amodei said the company has no artificial intelligence models it considers too dangerous or unpredictable to release. Asked directly whether Anthropic had developed such models, he answered "No," underscoring the company's continued public position on assessing the risks of increasingly powerful AI systems.</p><p>The comments arrive amid intensifying scrutiny of frontier-lab risk assessments. Anthropic's December 2026 risk report update describes an internal "Model 7" substantially more capable than the models covered in its August 2026 report, rates catastrophic misalignment risk as "low" but shifts automated AI R&amp;D risk from "low" to "uncertain." Independent reviewer METR has questioned whether Anthropic's evaluation methods would reliably detect higher-risk capability.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-29987"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrafana.com%2Fmw%2F_next%2Fimage%2F%3Furl%3Dhttps%3A%2F%2Fs3.amazonaws.com%2Fa-us.storyblok.com%2Ff%2F1022730%2Fb52189e732%2Fgrafana-otel-lgtm-diagram.png%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Grafana Labs has released Grafana O11y-1 Flash, a 27-billion-parameter open-weight model fine-tuned from Qwen3.8-27B using LoRA. Licensed under Apache 2.0, the model is purpose-built to help AI agents construct dashboards, write telemetry queries, and investigate infrastructure incidents across open-source observability stacks.</p><p>Available in BF16 and FP8 formats on Hugging Face, the model integrates with the Grafana Model Context Protocol server for self-hosted deployments. In evaluations using o11y-bench, it reliably completed 81.3 percent of tasks across three attempts, offering performance comparable to much larger open models.</p>
 <p>Dec 11 · <a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/">grafana.com</a></p>
-<br clear="all" />
-
-<h2>AI Agent Instinct Expands to Standalone App and Android Messaging</h2>
-<a name="story-29960"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-fastly.ce-sphere.com%2Fmedia%2F2026%2F12%2F10%2F12161%2Finstinct-adds-its-ai-agent-to-google-messages-with-rcs.jpg%3Fsize%3D1200x628&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Personal AI assistant Instinct is launching a standalone mobile application alongside support for Google's Android messaging platform, Signal, and Telegram. Previously operating primarily within Apple's iMessage, the startup now serves millions of active users while remaining free to the public.</p><p>The San Francisco-based company is funding its operations through revenue-sharing agreements with integrated commerce partners like DoorDash and Fandango. According to Chief Executive Officer Noah Shinn, falling service delivery costs have allowed the firm to broaden its distribution and introduce transaction-based monetization models.</p>
-<p>Dec 11 · <a href="https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

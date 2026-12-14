@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-14T10:43:00+00:00</updated>
+  <updated>2026-12-14T13:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Evaluating Responsibility and Patient Autonomy in Medical Treatment Risks</title>
+    <link href="https://theconversation.com/when-drugs-hurt-patients-whose-responsibility-is-it-why-going-over-risks-and-benefits-is-only-one-step-in-preventing-harm-296399" rel="alternate" />
+    <id>https://theconversation.com/when-drugs-hurt-patients-whose-responsibility-is-it-why-going-over-risks-and-benefits-is-only-one-step-in-preventing-harm-296399::v242</id>
+    <published>2026-12-14T13:44:00+00:00</published>
+    <updated>2026-12-14T13:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777112%2Foriginal%2Ffile-20261209-62-ndc9fk.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/when-drugs-hurt-patients-whose-responsibility-is-it-why-going-over-risks-and-benefits-is-only-one-step-in-preventing-harm-296399">theconversation.com</a></small></p><hr/><p>Modern healthcare relies heavily on patient autonomy and informed consent, but these traditional frameworks often struggle to address the complexities of modern pharmaceuticals and experimental therapies. When patients accept severe risks for potential benefits, determining where responsibility lies becomes increasingly difficult for clinicians, researchers, and regulators alike.</p><p>Recent controversies involving labeling changes for GLP-1 weight-loss drugs due to vision loss risks and safety investigations into experimental gene therapies highlight these challenges. Ensuring patient safety requires continuous postmarketing surveillance and rigorous oversight rather than relying solely on initial risk-benefit discussions during consent.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777112%2Foriginal%2Ffile-20261209-62-ndc9fk.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 18:57 UTC | #30210</small>]]></content>
+  </entry>
   <entry>
     <title>University of Warwick Researchers Highlight Need for Climate-Resilient Christmas Vegetable Varieties</title>
     <link href="https://theconversation.com/why-christmas-veg-needs-new-genes-297702" rel="alternate" />

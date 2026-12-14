@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Evaluating Responsibility and Patient Autonomy in Medical Treatment Risks</h2>
+<a name="story-30210"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777112%2Foriginal%2Ffile-20261209-62-ndc9fk.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Modern healthcare relies heavily on patient autonomy and informed consent, but these traditional frameworks often struggle to address the complexities of modern pharmaceuticals and experimental therapies. When patients accept severe risks for potential benefits, determining where responsibility lies becomes increasingly difficult for clinicians, researchers, and regulators alike.</p><p>Recent controversies involving labeling changes for GLP-1 weight-loss drugs due to vision loss risks and safety investigations into experimental gene therapies highlight these challenges. Ensuring patient safety requires continuous postmarketing surveillance and rigorous oversight rather than relying solely on initial risk-benefit discussions during consent.</p>
+<p>Dec 14 · <a href="https://theconversation.com/when-drugs-hurt-patients-whose-responsibility-is-it-why-going-over-risks-and-benefits-is-only-one-step-in-preventing-harm-296399">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>University of Warwick Researchers Highlight Need for Climate-Resilient Christmas Vegetable Varieties</h2>
 <a name="story-30198"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FBW44H7%2Fdecorated-christmas-tree-BW44H7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Extreme summer weather patterns and rising global temperatures pose significant challenges for British vegetable production, threatening traditional Christmas dinner crops like sprouts and carrots. Researchers warn that future growing conditions will increasingly require crops capable of withstanding severe droughts, waterlogging, and heightened pest pressures.</p><p>Scientists at the University of Warwick and Harper Adams University are screening thousands of plant varieties and wild relatives to identify stress-resistant genes. By combining traditional performance data with modern DNA markers, researchers aim to provide commercial seed companies with genetic tools to develop climate-adapted vegetables.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30075"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fpseudo-131027090818-phpapp02%2F75%2FPseudo-Random-Number-Generators-A-New-Approach-1-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Blacklight scanned the source data of over one million scientific papers and identified 500 published studies where numbers presented as measured data match the outputs of common random number generators run with specific seeds. The affected papers lack statements indicating the data was simulated and feature no retractions or editorial notices.</p><p>The organization estimates that more than one percent of empirical papers may contain similar issues, with the proportion doubling over the past year. While some instances may involve unreplaced placeholders or omitted simulation descriptions, the findings suggest that the conclusions of these studies require careful re-examination.</p>
 <p>Dec 12 · <a href="https://blacklight.science/posts/papers-report-rng-data">blacklight.science</a> | <a href="https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50846518">hacker news</a></p>
-<br clear="all" />
-
-<h2>Gabrielle Principe: Why Holiday Memories Keep Changing and How Misremembering Bonds Families</h2>
-<a name="story-30001"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbaremarriage.com%2Fwp-content%2Fuploads%2F2023%2F11%2F10-Christmas-Memories-with-Extended-Family-480x720.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Human memory does not record events like a camera, but reconstructs them anew during each recall. Psychologist Gabrielle Principe explains that telling stories, verbal overshadowing, and social interactions constantly reshape how people remember past holidays and shared family experiences.</p><p>While these shape-shifting memories can distort facts or create false source memories, they serve a vital purpose by bonding groups together and reducing psychological pain. Rather than striving for rigid factual accuracy, shared reminiscence helps families build a collective history and protect emotional well-being.</p>
-<p>Dec 11 · <a href="https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119">theconversation.com</a></p>
 <br clear="all" />
 
 ---
