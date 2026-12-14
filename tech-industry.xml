@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-13T16:01:00+00:00</updated>
+  <updated>2026-12-14T02:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Samsung Electronics Considers 300 Billion Won Investment in Rebellions</title>
+    <link href="https://en.yna.co.kr/view/AEN20261213001800320" rel="alternate" />
+    <id>https://en.yna.co.kr/view/AEN20261213001800320::v242</id>
+    <published>2026-12-14T02:29:00+00:00</published>
+    <updated>2026-12-14T02:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.global.news.samsung.com%2Fpl%2Fwp-content%2Fuploads%2F2026%2F12%2F02164906%2FSamsung.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://en.yna.co.kr/view/AEN20261213001800320">en.yna.co.kr</a></small></p><hr/><p>Samsung Electronics is considering an equity investment of approximately 300 billion won in South Korean artificial intelligence chip designer Rebellions. The proposed transaction would be executed through a U.S.-based subsidiary of Samsung and is projected to value the fabless startup at around 5 trillion won.</p><p>Rebellions currently produces AI inference chips for data centers utilizing Samsung's foundry manufacturing services. Founded in 2020, the firm specializes in neural processing units designed as alternatives to traditional graphics processing units, though final terms and investment structures remain unfinalized.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.global.news.samsung.com%2Fpl%2Fwp-content%2Fuploads%2F2026%2F12%2F02164906%2FSamsung.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 07:56 UTC | #30149</small>]]></content>
+  </entry>
   <entry>
     <title>Rise of AI-Generated Viking Slop and Historical Misinformation Online</title>
     <link href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/" rel="alternate" />
