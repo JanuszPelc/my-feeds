@@ -3,9 +3,17 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-13T15:01:00+00:00</updated>
+  <updated>2026-12-13T16:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Joshua Rogers Details Method to Configure DHCP DNS Server on Funbox SoftAtHome Routers</title>
+    <link href="https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router" rel="alternate" />
+    <id>https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router::v242</id>
+    <published>2026-12-13T16:17:00+00:00</published>
+    <updated>2026-12-13T16:17:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router">joshua.hu</a> | <a href="https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox">lobsters</a></small></p><hr/><p>Joshua Rogers outlines a workaround for Orange Funbox routers powered by SoftAtHome firmware, which lack a web interface option to change the DHCP DNS server. By exploiting a hidden capability in the router's JSON-RPC API, users can inject custom DNS servers into the LAN configuration parameters.</p><p>The process involves authenticating to the router, retrieving current LAN settings via the getIPv4 method, and submitting an updated configuration containing the DNSServers field using setIPv4. Rogers provides a Bash script utilizing curl and jq to automate this configuration, though persistence across firmware updates remains uncertain.</p><hr/><small>14 Dec 2026, 00:32 UTC | #30157</small>]]></content>
+  </entry>
   <entry>
     <title>Tracebit Research Shows Classic Video Games Can Distract and Slow AI Cyberattacks</title>
     <link href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" rel="alternate" />

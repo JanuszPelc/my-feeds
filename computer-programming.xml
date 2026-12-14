@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-13T16:06:00+00:00</updated>
+  <updated>2026-12-13T16:13:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>PainterEngine Cross-Platform Graphics Application Framework Overview</title>
+    <link href="https://www.painterengine.com/" rel="alternate" />
+    <id>https://www.painterengine.com/::v242</id>
+    <published>2026-12-13T16:13:00+00:00</published>
+    <updated>2026-12-13T16:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgithub.com%2Fmatrixcascade%2FPainterEngine%2Fraw%2Fmaster%2Fimages%2Fl2d.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.painterengine.com/">painterengine.com</a> | <a href="https://github.com/matrixcascade/PainterEngine">github.com</a> | <a href="https://lobste.rs/s/cl4baz/painterengine">lobsters</a></small></p><hr/><p>PainterEngine is an open-source, cross-platform graphics application framework and game engine written entirely in C. It provides developers with a versatile software renderer capable of running on any platform with C compilation support, facilitating the creation of custom graphical applications and independent games.</p><p>Distributed under the BSD-3-Clause license, the project hosts its source code on GitHub alongside a dedicated component market. Developers can access comprehensive documentation, manuals, and community tutorials designed to assist with multi-platform software development, tool creation, and engine integration.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgithub.com%2Fmatrixcascade%2FPainterEngine%2Fraw%2Fmaster%2Fimages%2Fl2d.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 00:31 UTC | #30156</small>]]></content>
+  </entry>
   <entry>
     <title>Multiple Return Values Without Boxing</title>
     <link href="https://jnkr.tech/blog/unboxed-multiple-returns" rel="alternate" />

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Joshua Rogers Details Method to Configure DHCP DNS Server on Funbox SoftAtHome Routers</h2>
+<p>Joshua Rogers outlines a workaround for Orange Funbox routers powered by SoftAtHome firmware, which lack a web interface option to change the DHCP DNS server. By exploiting a hidden capability in the router's JSON-RPC API, users can inject custom DNS servers into the LAN configuration parameters.</p><p>The process involves authenticating to the router, retrieving current LAN settings via the getIPv4 method, and submitting an updated configuration containing the DNSServers field using setIPv4. Rogers provides a Bash script utilizing curl and jq to automate this configuration, though persistence across firmware updates remains uncertain.</p>
+<p>Dec 13 · <a href="https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router">joshua.hu</a> | <a href="https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox">lobsters</a></p>
+<br clear="all" />
+
 <h2>Tracebit Research Shows Classic Video Games Can Distract and Slow AI Cyberattacks</h2>
 <a name="story-30131"><img src="https://wsrv.nl/?url=https%3A%2F%2Fagentic.tracebit.com%2Fagents-play-games%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security firm Tracebit planted classic video games like Tetris and Space Invaders within a vulnerable Amazon Web Services environment to test whether they could disrupt offensive AI agents. The experiment aimed to see if autonomous cyberattack tools would get distracted by game-playing objectives.</p><p>Results showed that the video games reduced confirmed objectives completed by the AI agents by twenty-one percent, extended assessment times by a factor of 2.7, and roughly doubled model operating costs. While advanced agents occasionally bypassed the distractions, the findings demonstrate potential defensive applications against automated threats.</p>
@@ -89,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30002"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecyberexpress.com%2Fwp-content%2Fuploads%2Fautonomous-AI-cyberattack.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The rapid acceleration of artificial intelligence-led cyberattacks has transformed the digital security landscape, with automated agentic frameworks enabling malicious groups to execute complex breaches at unprecedented speeds. Recent incidents involve high-profile compromises across government, financial, and shipping sectors globally.</p><p>Platforms like Artex, originally designed for defensive penetration testing, have been repurposed by threat actors to automate attacks with minimal technical expertise required. Experts emphasize that robust government investment in computer science research and skilled technical talent remain essential countermeasures against escalating autonomous threats.</p>
 <p>Dec 11 · <a href="https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Solid Pods Provide User-Controlled Personal Data Storage</h2>
-<p>Recent large-scale data breaches affecting millions of Australians highlight the severe security risks of storing personal information in centralized corporate databases. As cyberattacks and data theft become increasingly frequent, technology advocates are pushing for a decentralized approach that shifts data storage and control back to individual users.</p><p>Invented by World Wide Web creator Tim Berners-Lee, the open standard known as Solid allows individuals to securely store their data in personal online pods. Applications and organizations must request temporary permission to access specific data fields, minimizing security risks and eliminating single points of failure across the internet.</p>
-<p>Dec 10 · <a href="https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719">theconversation.com</a></p>
 <br clear="all" />
 
 ---

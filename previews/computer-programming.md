@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>PainterEngine Cross-Platform Graphics Application Framework Overview</h2>
+<a name="story-30156"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgithub.com%2Fmatrixcascade%2FPainterEngine%2Fraw%2Fmaster%2Fimages%2Fl2d.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>PainterEngine is an open-source, cross-platform graphics application framework and game engine written entirely in C. It provides developers with a versatile software renderer capable of running on any platform with C compilation support, facilitating the creation of custom graphical applications and independent games.</p><p>Distributed under the BSD-3-Clause license, the project hosts its source code on GitHub alongside a dedicated component market. Developers can access comprehensive documentation, manuals, and community tutorials designed to assist with multi-platform software development, tool creation, and engine integration.</p>
+<p>Dec 13 · <a href="https://www.painterengine.com/">painterengine.com</a> | <a href="https://github.com/matrixcascade/PainterEngine">github.com</a> | <a href="https://lobste.rs/s/cl4baz/painterengine">lobsters</a></p>
+<br clear="all" />
+
 <h2>Multiple Return Values Without Boxing</h2>
 <a name="story-30147"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsmlhelp.github.io%2Fbook%2Fassets%2Fimages%2Fstack-fc9b47abba6f98a6684f330fd0453c55.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Joseph Junker proposes a continuation-passing style technique to return multiple values from a function without boxing objects. Applied to an unfold function in TypeScript, the method avoids object allocation on every function invocation by reusing closure-based callback functions instead of creating temporary structures.</p><p>Benchmarks indicate that this unboxed approach runs approximately 1.29 times faster and yields more predictable execution times by reducing garbage collection pressure. The optimization pattern requires higher-rank polymorphism and provides a situational performance improvement for specific higher-order functions across compatible languages.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30087"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fl4-microkernel-121128012134-phpapp01%2F85%2FL4-Microkernel-Design-Overview-30-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a recent blog post, Thomas Ptacek argues that Jochen Liedtke’s minimalist L4 microkernel serves as an ideal, lightweight foundation for modern operating system development. He demonstrates this by walking through the construction of a toy RISC-V kernel, covering basic boot procedures, address-space context switching, and system calls.</p><p>Ptacek highlights how L4 strips out non-essential kernel objects, shifting memory management, virtual memory handling, and device drivers into userland via inter-process communication. This architecture allows developers to design flexible, highly customized operating systems without the massive complexity and overhead traditionally associated with monolithic designs like Unix.</p>
 <p>Dec 12 · <a href="https://tk.inc/blog/l4-in-small-pieces/">tk.inc</a> | <a href="https://lobste.rs/s/nfy9ny/l4_small_pieces">lobsters</a></p>
-<br clear="all" />
-
-<h2>Zellij Publishes Official Position on Rex and Superlogical</h2>
-<a name="story-30077"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvictorhckinthefreeworld.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fzellij.png%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Zellij creator Aram Drevekenin has published an official statement regarding Rex, a closed-source terminal and multiplexer developed by the venture-capital-backed company Superlogical. The post examines Rex's technical capabilities and addresses comparisons made by its founders regarding open-source terminal tools.</p><p>The statement argues that while Rex introduces interesting features like the OSC 7501 protocol and a polished mobile client, its architecture does not represent a fundamental breakthrough over existing tools like Zellij and WezTerm. It also critiques the business model of venture-backed, closed-source software compared to community-funded alternatives.</p>
-<p>Dec 12 · <a href="https://zellij.dev/news/rex-closed-source">zellij.dev</a> | <a href="https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical">lobsters</a></p>
 <br clear="all" />
 
 ---
