@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-13T14:30:00+00:00</updated>
+  <updated>2026-12-13T22:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>US-China AI Talks Stall Ahead of G20 Meeting Following New Washington Chip Rules</title>
+    <link href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06" rel="alternate" />
+    <id>https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06::v242</id>
+    <published>2026-12-13T22:24:00+00:00</published>
+    <updated>2026-12-13T22:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Finterestingengineering.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F05%2FUntitled-design-2026-05-15T022057.456.jpg%26w%3D1200%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06">ft.com</a></small></p><hr/><p>Planned bilateral talks between the United States and China regarding artificial intelligence have stalled ahead of the G20 meeting in Miami. Beijing questioned the value of the discussions after Washington unexpectedly implemented new restrictions on remote access to advanced American AI chips without prior notice.</p><p>The diplomatic friction stems from recent Commerce Department regulations designed to close loopholes involving overseas data centers and Nvidia technology. These tightening export controls have complicated broader technological engagement, leaving bilateral efforts in a wait-and-watch posture as both nations navigate intensifying strategic competition.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Finterestingengineering.com%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F05%2FUntitled-design-2026-05-15T022057.456.jpg%26w%3D1200%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 03:41 UTC | #30139</small>]]></content>
+  </entry>
   <entry>
     <title>South Korea Redesigns National Exams Following AI Cheating Scandals</title>
     <link href="https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036" rel="alternate" />
