@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Performance Analysis of xsync.Map Versus Go&#x27;s Rewritten sync.Map</h2>
+<a name="story-30168"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.hashnode.com%2Fuploads%2Fcovers%2F61c72cae1de80a7fb227e235%2F5439482f-f855-4dc8-b28d-8fcf2eee50c4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Andrei Pechkurov evaluates whether xsync.Map remains faster than Go's standard library sync.Map following its rewrite in Go 1.24 using HashTrieMap. Benchmarks show that while the updated standard library performs significantly better than before, xsync.Map still achieves higher throughput across various key types and map sizes.</p><p>The analysis reveals that xsync.Map benefits from flat cache-line buckets and compile-time generics, resulting in lower allocation pressure and reduced live heap usage on populated maps. However, sync.Map retains advantages such as a zero value, lower memory usage when empty, and superior parallel iteration performance.</p>
+<p>Dec 13 · <a href="https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite">puzpuzpuz.dev</a> | <a href="https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync">lobsters</a></p>
+<br clear="all" />
+
 <h2>Jynn Nelson Argues the Rust Project Should Encourage Toolchain Forks</h2>
 <a name="story-30161"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjyn.dev%2Fproposal-timing%2F2025-one-year-outcomes.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In the fourth installment of a series on LLMs and open-source funding, Jynn Nelson argues the Rust Project is too centralized and monolithic — like GCC in 2000 — with governance bottlenecked through a handful of T-lang members, stalling features such as build-std, specialization, async drop and a stable ABI. The proposed remedy is a librarified, forkable toolchain rather than a forked language.</p><p>Nelson's own analysis of proposal timing shows Rust slower than Python, Go and Swift at deciding RFCs, with nearly half of lang RFCs opened in 2023 still undecided after three years. The post catalogs missing pieces for custom rustc drivers — stable custom annotations, a non-monolithic rustc_private, custom MIR transforms, librarified name resolution — plus extensible lints via Trustfall.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30094"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F1908863%2F28227953-eb6eefa4-68a1-11e7-8769-96ea83facf3b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Portable Markdown is a document format combining standard Markdown syntax with fixed page layouts, embedded fonts, and precise styling rules. It uses UTF-8 text files ending with dedicated metadata, body, layout, and form sections to ensure consistent rendering across different devices without requiring pre-installed system typefaces.</p><p>The project provides a Rust reference implementation and an interactive web viewer for compiling, checking, and exporting documents to tagged PDF, SVG, or JSON. By recording precise word positions, the format enables software to preserve reading order, verify structural integrity, and maintain exact pagination for professional printing.</p>
 <p>Dec 12 · <a href="https://portablemarkdown.com">portablemarkdown.com</a> | <a href="https://news.ycombinator.com/item?id=50859578">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ruby Central and André Arko Reach Agreement to End Dispute</h2>
-<a name="story-30090"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2025%2F09%2F22%2Fruby-centrals-attack-on-rubygems%2Fimg-snap0587_m.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ruby Central and former maintainer André Arko have signed a mutual release, officially ending their long-running dispute regarding the governance and stewardship of RubyGems and Bundler. Board President Ran Craycraft announced the settlement following direct conversations held during the SF Ruby conference in San Francisco.</p><p>The resolution follows a turbulent period of community friction surrounding repository ownership and transitions involving Ruby core. Craycraft expressed optimism about Ruby Central's future, highlighting ongoing engineering support through the Ruby Alliance and preparations for the upcoming RubyConf event following the closure of the dispute.</p>
-<p>Dec 12 · <a href="https://rubycentral.org/news/an-agreement-and-whats-next/">rubycentral.org</a> | <a href="https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50872758">hacker news</a></p>
 <br clear="all" />
 
 ---
