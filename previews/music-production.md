@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Recorded Music NZ Implements Rule Requiring AI-Assisted Tracks to Be Substantially Human-Made to Chart</h2>
+<a name="story-30220"><img src="https://wsrv.nl/?url=https%3A%2F%2Faotearoamusiccharts.co.nz%2Fimages%2Fmedia%2Fwzaxcxxxuqzk%3Fw%3D1920&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Recorded Music NZ has officially introduced Rule 4.4, requiring any recordings developed using generative artificial intelligence to be substantially human-made, comply with applicable copyright laws, and avoid data-manipulation issues in order to qualify for placement on the Official Aotearoa Music Charts.</p><p>The policy follows similar restrictions implemented by the Australian Recording Industry Association. Ineligible tracks face removal from charts, loss of accreditations, and disqualification from the Aotearoa Music Awards, while producers can still utilize authorized AI tools creatively within the production process.</p>
+<p>Dec 14 · <a href="https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/">musictech.com</a> | <a href="https://recordedmusic.co.nz/news/official-aotearoa-music-charts-adopts-principles-for-the-eligibility-of-recordings-developed-using-ai">recordedmusic.co.nz</a></p>
+<br clear="all" />
+
 <h2>fedDSP Releases loadNgo, a Free Dual-Cabinet IR Loader</h2>
 <p>fedDSP has released loadNgo, a free cabinet impulse response processor for guitar and bass that loads two IRs simultaneously and lets users blend them. Each slot offers level, polarity and delay controls, alongside utilities such as ALIGN, RANDO, UNMUD and ROOM, plus an eight-band EQ for tone shaping after the cabinet stage.</p><p>The plugin ships with 25 bundled cabinet IRs and accepts users' own WAV or AIFF impulse responses. It runs on Windows and macOS in VST3, AU and AAX formats, making it usable in both DAW and Pro Tools rigs. A YouTube promotional video describes the offer as free for a limited time, so check the fedDSP product page for current pricing before downloading.</p>
 <p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/">bedroomproducersblog.com</a> | <a href="https://feddsp.com/products/loadngo/">feddsp.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30065"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhardkick-front-1-3-edit.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Psylus Audio has released version 1.3 of Hard Kick, its kick builder plugin designed for hardstyle and related electronic music genres. The update introduces a Layering View that displays every layer of a single note on a shared time axis, complete with phase alignment controls and effect processing visibility.</p><p>Additional enhancements include full undo and redo support spanning manual edits and random generator rolls, favorite sound starring with filtered dice selection, and a sound bank information panel. The update also features a larger default window size, improved sample browser filtering, and several workflow and bug fixes.</p>
 <p>Dec 12 · <a href="https://www.kvraudio.com/news/psylus-audio-updates-hard-kick-to-v1-3-70524?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70524">kvraudio.com</a> | <a href="https://hardkickplugin.com/hard-kick-builder-update-version-1-3/">hardkickplugin.com</a></p>
-<br clear="all" />
-
-<h2>Bedroom Producers Blog Opens Voting for Best Free Plugins of 2026</h2>
-<a name="story-30031"><img src="https://wsrv.nl/?url=https%3A%2F%2Famnerhunter.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fweebb-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bedroom Producers Blog has opened its annual reader poll to determine the best free audio plugins released throughout the year. Publisher Tomislav Zlatic narrowed down an exceptionally busy year of software releases—heavily influenced by AI development—to a curated list of top fifty virtual instruments and effect plugins.</p><p>Participants can select up to ten favorite plugins across multiple categories before voting closes on January seventh. To encourage participation, IK Multimedia is sponsoring a worldwide giveaway, offering an iLoud Micro Monitor 2 system to one randomly selected voter whose winner will be announced on January eighth.</p>
-<p>Dec 11 · <a href="https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/">bedroomproducersblog.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-14T14:38:00+00:00</updated>
+  <updated>2026-12-14T15:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Recorded Music NZ Implements Rule Requiring AI-Assisted Tracks to Be Substantially Human-Made to Chart</title>
+    <link href="https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/" rel="alternate" />
+    <id>https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/::v242</id>
+    <published>2026-12-14T15:49:00+00:00</published>
+    <updated>2026-12-14T15:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Faotearoamusiccharts.co.nz%2Fimages%2Fmedia%2Fwzaxcxxxuqzk%3Fw%3D1920&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/">musictech.com</a> | <a href="https://recordedmusic.co.nz/news/official-aotearoa-music-charts-adopts-principles-for-the-eligibility-of-recordings-developed-using-ai">recordedmusic.co.nz</a></small></p><hr/><p>Recorded Music NZ has officially introduced Rule 4.4, requiring any recordings developed using generative artificial intelligence to be substantially human-made, comply with applicable copyright laws, and avoid data-manipulation issues in order to qualify for placement on the Official Aotearoa Music Charts.</p><p>The policy follows similar restrictions implemented by the Australian Recording Industry Association. Ineligible tracks face removal from charts, loss of accreditations, and disqualification from the Aotearoa Music Awards, while producers can still utilize authorized AI tools creatively within the production process.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Faotearoamusiccharts.co.nz%2Fimages%2Fmedia%2Fwzaxcxxxuqzk%3Fw%3D1920&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 21:04 UTC | #30220</small>]]></content>
+  </entry>
   <entry>
     <title>fedDSP Releases loadNgo, a Free Dual-Cabinet IR Loader</title>
     <link href="https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/" rel="alternate" />

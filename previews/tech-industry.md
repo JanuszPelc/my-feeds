@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>H3C Halves Nvidia Chip Credit Guarantee to $1 Billion</h2>
+<a name="story-30191"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent-media.investing.com%2Fnews%2Fmoved_LYNXNPEL4S0LH_L.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese state-backed server supplier H3C plans to reduce its credit guarantee for subsidiaries purchasing Nvidia chips from $2 billion to $1 billion. The proposed joint-liability guarantee, covering the period from April 2027 to May 2029, was disclosed in a recent filing by its parent company, Unisplendour.</p><p>The reduction arrives as technology companies anticipate stricter United States export controls on advanced artificial intelligence semiconductors. The financial backing enables units H3C Information and H3C Technologies to secure hardware components on credit before payment is finalized, though tightening regulatory constraints continue clouding regional supply chains.</p>
+<p>Dec 14 · <a href="https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0">ft.com</a></p>
+<br clear="all" />
+
 <h2>SemiAnalysis Examines US Datacenter Construction Labor Constraints</h2>
 <a name="story-30185"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.azuraconsultancy.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fmodular-data-center.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SemiAnalysis analyzes the acute labor constraints facing the unprecedented United States datacenter and artificial intelligence infrastructure buildout through 2030. The firm's research models craft labor demand by trade and region, evaluating whether there are enough skilled workers to meet soaring capacity requirements across key regional markets.</p><p>The analysis concludes that while aggregate labor exists, geographical mismatches and tight construction schedules drive up costs significantly. Increased modularization, optimized worker logistics, and expanded union apprentice ratios can alleviate shortages and reduce reliance on massive wage premiums required to fill critical electrical and mechanical seats.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30091"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.tech.co%2Fwp-content%2Fuploads%2F2023%2F06%2F27122201%2Fprivayc-policy-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A privacy watchdog appointed in Character.AI's bankruptcy proceedings reported that more than 100 million of the platform's 190 million users since 2021 may be under the age of 18. The ombudsman raised concerns that self-reported ages are unreliable and urged delays on asset sales until proper age verifications and consent measures are established.</p><p>The findings follow intense scrutiny over Character.AI's handling of user data and its ambiguous privacy policies during Chapter 11 bankruptcy. State attorneys general and privacy advocates have also intervened to demand strict safeguards or opt-in requirements before any user chat logs or personal information are transferred to third parties.</p>
 <p>Dec 12 · <a href="https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Bushel Report Shows 14% of Farmers Use AI Amid Financial Crisis</h2>
-<a name="story-30084"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rrfn.com%2Fwp-content%2Fuploads%2F2026%2F03%2FBushel-Eberhart.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>As American agriculture navigates a debt-fueled economic crisis, a growing number of farmers are turning to artificial intelligence tools and automated robotics in search of financial relief. Despite this rising interest, agriculture software company Bushel reports that only fourteen percent of farmers currently incorporate artificial intelligence into their daily operations.</p><p>Data from the company's recent study indicates that early technology adoption is primarily focused on business and financial analysis rather than direct fieldwork or crop yield prediction. While some producers view high-tech automation as a vital lifeline, others face significant cost barriers and questions regarding actual financial returns.</p>
-<p>Dec 12 · <a href="https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---

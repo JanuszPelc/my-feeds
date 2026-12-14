@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-14T13:57:00+00:00</updated>
+  <updated>2026-12-14T14:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>H3C Halves Nvidia Chip Credit Guarantee to $1 Billion</title>
+    <link href="https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0" rel="alternate" />
+    <id>https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0::v242</id>
+    <published>2026-12-14T14:59:00+00:00</published>
+    <updated>2026-12-14T14:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcontent-media.investing.com%2Fnews%2Fmoved_LYNXNPEL4S0LH_L.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0">ft.com</a></small></p><hr/><p>Chinese state-backed server supplier H3C plans to reduce its credit guarantee for subsidiaries purchasing Nvidia chips from $2 billion to $1 billion. The proposed joint-liability guarantee, covering the period from April 2027 to May 2029, was disclosed in a recent filing by its parent company, Unisplendour.</p><p>The reduction arrives as technology companies anticipate stricter United States export controls on advanced artificial intelligence semiconductors. The financial backing enables units H3C Information and H3C Technologies to secure hardware components on credit before payment is finalized, though tightening regulatory constraints continue clouding regional supply chains.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent-media.investing.com%2Fnews%2Fmoved_LYNXNPEL4S0LH_L.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 20:58 UTC | #30191</small>]]></content>
+  </entry>
   <entry>
     <title>SemiAnalysis Examines US Datacenter Construction Labor Constraints</title>
     <link href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to" rel="alternate" />
