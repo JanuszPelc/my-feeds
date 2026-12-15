@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-15T05:30:00+00:00</updated>
+  <updated>2026-12-15T15:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Stefano Marinelli Details Ten Non-Interactive Uses for OpenSSH</title>
+    <link href="https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/" rel="alternate" />
+    <id>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/::v242</id>
+    <published>2026-12-15T15:25:00+00:00</published>
+    <updated>2026-12-15T15:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F13532436%2F71359656-fc217180-256b-11ea-8841-dd286d6ada3a.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/">it-notes.dragas.net</a> | <a href="https://lobste.rs/s/ag8brs/i_already_had_openssh">lobsters</a></small></p><hr/><p>System administrator Stefano Marinelli outlines ten practical ways to utilize OpenSSH without opening an interactive shell session. The guide demonstrates advanced networking and administrative tasks, including local port and Unix socket forwarding, multi-hop proxy jumps, connection multiplexing, and piping ZFS streams directly across secure connections.</p><p>Several examples leverage features introduced in OpenSSH 10.6, such as hybrid post-quantum key exchange and post-quantum signature types. Additional scenarios cover least-privilege backups using restricted keys, automated SFTP configurations, temporary certificate-based access windows, and local file signing without establishing network connections or requiring an active server daemon.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F13532436%2F71359656-fc217180-256b-11ea-8841-dd286d6ada3a.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 21:17 UTC | #30366</small>]]></content>
+  </entry>
   <entry>
     <title>SOCRadar and Infrawatch Report Hackers Targeted US Government Agencies via Microsoft NemesIIS Vulnerability</title>
     <link href="https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254" rel="alternate" />

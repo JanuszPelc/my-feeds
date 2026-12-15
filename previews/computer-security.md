@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Stefano Marinelli Details Ten Non-Interactive Uses for OpenSSH</h2>
+<a name="story-30366"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F13532436%2F71359656-fc217180-256b-11ea-8841-dd286d6ada3a.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>System administrator Stefano Marinelli outlines ten practical ways to utilize OpenSSH without opening an interactive shell session. The guide demonstrates advanced networking and administrative tasks, including local port and Unix socket forwarding, multi-hop proxy jumps, connection multiplexing, and piping ZFS streams directly across secure connections.</p><p>Several examples leverage features introduced in OpenSSH 10.6, such as hybrid post-quantum key exchange and post-quantum signature types. Additional scenarios cover least-privilege backups using restricted keys, automated SFTP configurations, temporary certificate-based access windows, and local file signing without establishing network connections or requiring an active server daemon.</p>
+<p>Dec 15 · <a href="https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/">it-notes.dragas.net</a> | <a href="https://lobste.rs/s/ag8brs/i_already_had_openssh">lobsters</a></p>
+<br clear="all" />
+
 <h2>SOCRadar and Infrawatch Report Hackers Targeted US Government Agencies via Microsoft NemesIIS Vulnerability</h2>
 <a name="story-30282"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.safebreach.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNemesIIS-screenshot-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cyber intelligence firms SOCRadar and Infrawatch reported that hackers exploited a severe vulnerability in the Microsoft .NET software framework, known as NemesIIS, to target more than 80 federal, state, and local government agencies. The flaws allowed malicious actors to breach or compromise numerous high-level networks.</p><p>According to the researchers' findings, Chinese-speaking hackers and other actors used the security gap to infiltrate websites belonging to multiple federal agencies, courts, and municipal organizations. The targeted infrastructure spanned critical sectors including national security, judiciary, energy, research, emergency services, and public health.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30083"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F2chiqpnroeav%2F38F9WrR9u55DkWQl07vr5z%2F95242d808e32fd1b40235866becdd118%2Farticle9402-apexx-global-partners-with-ryanair-to-transform-payments-as-travel-levels-soar.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Virgin Atlantic, Ryanair, and Jet2 have confirmed that customer data was compromised following a security incident at third-party aviation payment processor Apexx. Ryanair reported that approximately 500,000 passenger details, including names and booking references, were accessed during the unauthorized breach.</p><p>Apexx stated that the security incident was quickly contained, though the breach has impacted multiple major carriers relying on its platform for transaction processing. The attack highlights ongoing vulnerabilities in digital supply chains and third-party vendor integrations within the commercial aviation sector.</p>
 <p>Dec 12 · <a href="https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674">ft.com</a></p>
-<br clear="all" />
-
-<h2>UK Atomic Energy Authority Reports Containment of Cyber Incident</h2>
-<a name="story-30082"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.gradcracker.com%2FeyJrZXkiOiJ2aWRlb190aHVtYm5haWxzXC83NTg5XC8zZmM4MWE0Yy00NGEwLTQ0MzQtOTM4OS1hMzA1ZjU1NThmMjNfMDAwNS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjkyOCwiaGVpZ2h0Ijo1MjJ9LCJqcGVnIjp7InF1YWxpdHkiOjYwfX19%3Fsignature%3Dfcc749d4d61973402ac9c7c058fe54bafedd1e88936eae784c691505843a76f6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The UK Atomic Energy Authority reported that it was struck by a cyber incident that disrupted specific IT operations and forced the shutdown of certain Microsoft services. The organization, which leads the nation's nuclear fusion research programs, confirmed that the breach has since been contained.</p><p>Operational research sites and physical facilities remain safe and secure despite the disruption to ongoing scientific activities. Technical teams are continuing to investigate the intrusion and assess its full impact while working to safely restore normal digital infrastructure across affected networks.</p>
-<p>Dec 12 · <a href="https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc">ft.com</a></p>
 <br clear="all" />
 
 ---
