@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Patreon Reaches $13 Billion in Creator Payouts and Reports Cash-Flow Positive Status</h2>
+<a name="story-30239"><img src="https://wsrv.nl/?url=https%3A%2F%2Fapi.backlinko.com%2Fapp%2Fuploads%2F2021%2F04%2Fpatreon-monthly-creators-earnings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Monetization platform Patreon has surpassed $13 billion in total payouts to creators since its 2013 launch, up from $10 billion a year prior. CEO Jack Conte stated that the company remains cash-flow positive following a workforce restructuring earlier this year that cut 20% of its staff.</p><p>Conte attributed the company's momentum to creators seeking reliable income amid challenges from social media algorithms and artificial intelligence. Patreon currently hosts over 300,000 active creators and 25 million paid memberships, while introducing discovery network features to help drive new subscriber growth across the platform.</p>
+<p>Dec 14 · <a href="https://variety.com/2026/digital/news/patreon-13-billion-paid-creators-jack-conte-1236972751/">variety.com</a></p>
+<br clear="all" />
+
 <h2>US Supreme Court Declines to Hear Apple Appeal on Watch Import Ban</h2>
 <a name="story-30217"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.the-sun.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2023%2F12%2FENT_1878229362jpg-JS868435554.jpg%3Fstrip%3Dall%26w%3D960&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The US Supreme Court has declined to hear Apple's appeal challenging a trade tribunal's decision that led to an import ban on certain Apple Watch models. The dispute stems from a long-running patent infringement case involving medical technology company Masimo.</p><p>The refusal lets stand lower court rulings that upheld the International Trade Commission's import restrictions related to blood oxygen sensor technology. The ongoing legal battle highlights high-stakes intellectual property disputes in the consumer electronics and health technology sectors.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30021"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.designrush.com%2Farticles%2F954847%2Fconversions%2Fnetflix-fifa-world-cup-details.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Netflix has reportedly secured the US broadcast rights for the 2030 and 2034 FIFA World Cup tournaments in a deal valued between $3.75 billion and $4 billion. The streaming platform outbid competitors by roughly $700 million, shifting major tournament coverage away from traditional television networks.</p><p>Rival broadcaster Fox Sports criticized the agreement, warning that placing the tournament behind an exclusive streaming paywall threatens soccer momentum in the United States and reduces accessibility for fans. Netflix has increasingly pursued major sports rights, despite facing past technical criticisms and subscriber backlash over live broadcasts.</p>
 <p>Dec 11 · <a href="https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/">nypost.com</a></p>
-<br clear="all" />
-
-<h2>Game Developers Call for Free Palestine and Xbox Boycott at The Game Awards</h2>
-<a name="story-30036"><img src="https://wsrv.nl/?url=https%3A%2F%2Foutputlag.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fbig-walk-the-game-awards-2026-1-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>During The Game Awards ceremony, multiple game developers used their acceptance speeches to voice support for Palestine, breaking a multiyear industry trend. House House co-designer Jake Strasser and Yacht Club Games developers concluded their remarks by calling to free Palestine and urging an active boycott against Xbox.</p><p>Strasser's call highlighted Microsoft's ties to the Israeli Ministry of Defense, drawing a public response from Xbox noting its human rights commitments and recent service restrictions. The event follows prior controversies regarding political neutrality at the ceremony and the dissolution of its advisory Future Class program.</p>
-<p>Dec 11 · <a href="https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend">gamedeveloper.com</a> | <a href="https://www.youtube.com/watch?v=A5RCZHIkXuM">youtube.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Trump Media Shareholders Approve Merger With TAE Technologies</h2>
+<a name="story-30242"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.heraldtimes.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251219_091843_Trump_Media_to_merge_with_fusion_energy_firm_in_6b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Trump Media shareholders approved the all-stock merger with privately held nuclear fusion company TAE Technologies on December 14, 2026. The transaction combines the parent company of Truth Social and Truth+ with the clean-energy firm, with the formal closure expected to occur by the end of the week.</p><p>The merger arrives as Trump Media experiences ongoing financial strain within its legacy social media and digital services business. By integrating with TAE Technologies, the combined entity aims to pivot into advanced energy markets, positioning fusion technology as a core component of its future corporate strategy.</p>
+<p>Dec 14 · <a href="https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html?unlocked_article_code=1.X1E.m5Ze.QWvfUoNVsQTz&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Perplexity Raises Funding at $35 Billion Valuation with Nvidia Backing</h2>
 <a name="story-30259"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F01%2FGettyImages-2181313521.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI search startup Perplexity has closed a new funding round at a $35 billion valuation, featuring substantial participation from Nvidia. Chief Executive Officer Aravind Srinivas disclosed the milestone in a year-end update, though he did not disclose the total capital raised during the financing round.</p><p>The fresh capital follows a previous $200 million raise at a $20 billion valuation in late 2025. Srinivas noted that enterprise services now account for nearly half of the company's revenue, driven by heavy usage of agent tasks and automated computer workflows across numerous major corporate clients.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30109"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.amny.com%2Fwp-content%2Fuploads%2F2024%2F03%2F20240320_112913.jpg%3Fresize%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Peru's central bank is piloting TAPP, an open, UPI-inspired instant payments platform that lets users pay directly from any participating wallet, opening a digital payments market long dominated by Yape, which is used by roughly half the population. Banks and fintechs must be certified to join the network.</p><p>The BCRP scheduled the controlled pilot for late December 2026, following a closed test with a small group of participants and about a dozen firms preparing to join, including BBVA Perú. TAPP is the next phase of Peru's payments interoperability push, which linked Yape and Plin in 2023 under the central bank's interoperability strategy.</p>
 <p>Dec 13 · <a href="https://www.bloomberg.com/news/features/2026-12-11/peru-fintechs-digital-wallet-yape-is-about-to-get-more-competition">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Japan&#x27;s Elderly Companion Robot Market Projected to Reach $16.7 Billion by 2034</h2>
-<a name="story-30092"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gov-online.go.jp%2Feng%2Fpublicity%2Fbook%2Fhlj%2Fhtml%2F202106%2Fimg%2Fimg_10_01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Older adults in Japan are increasingly turning to companion robots such as Groove X’s Lovot and Sharp’s Poketomo for emotional comfort and care. This trend highlights a growing reliance on artificial intelligence and robotics to address social isolation and caregiving shortages among aging populations.</p><p>The global market for robotic elderly companions is expanding rapidly, with projections estimating it will triple to $16.7 billion by 2034. These devices offer interactive features designed to simulate affection, providing a glimpse into how humans may increasingly live and form emotional bonds alongside machines.</p>
-<p>Dec 12 · <a href="https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

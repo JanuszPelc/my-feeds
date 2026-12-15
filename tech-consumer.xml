@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-14T20:02:00+00:00</updated>
+  <updated>2026-12-14T22:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Patreon Reaches $13 Billion in Creator Payouts and Reports Cash-Flow Positive Status</title>
+    <link href="https://variety.com/2026/digital/news/patreon-13-billion-paid-creators-jack-conte-1236972751/" rel="alternate" />
+    <id>https://variety.com/2026/digital/news/patreon-13-billion-paid-creators-jack-conte-1236972751/::v242</id>
+    <published>2026-12-14T22:33:00+00:00</published>
+    <updated>2026-12-14T22:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fapi.backlinko.com%2Fapp%2Fuploads%2F2021%2F04%2Fpatreon-monthly-creators-earnings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://variety.com/2026/digital/news/patreon-13-billion-paid-creators-jack-conte-1236972751/">variety.com</a></small></p><hr/><p>Monetization platform Patreon has surpassed $13 billion in total payouts to creators since its 2013 launch, up from $10 billion a year prior. CEO Jack Conte stated that the company remains cash-flow positive following a workforce restructuring earlier this year that cut 20% of its staff.</p><p>Conte attributed the company's momentum to creators seeking reliable income amid challenges from social media algorithms and artificial intelligence. Patreon currently hosts over 300,000 active creators and 25 million paid memberships, while introducing discovery network features to help drive new subscriber growth across the platform.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fapi.backlinko.com%2Fapp%2Fuploads%2F2021%2F04%2Fpatreon-monthly-creators-earnings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 04:03 UTC | #30239</small>]]></content>
+  </entry>
   <entry>
     <title>US Supreme Court Declines to Hear Apple Appeal on Watch Import Ban</title>
     <link href="https://www.reuters.com/world/us-supreme-court-turns-down-apple-watch-import-ban-case-2026-12-14/" rel="alternate" />
