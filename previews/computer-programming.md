@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Go Team Outlines New Contributor Expectations for LLM-Assisted Code</h2>
+<a name="story-30322"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd3f1iyfxxz8i1e.cloudfront.net%2Fcourses%2Fcourse_image%2Fb119575f268f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Go team has published new contributor guidelines addressing the surge in LLM-generated code. Citing a doubling of change lists and a drop in the success rate of casual contributions, the project now requires all contributors to fully self-review, understand, and stand behind their code submissions without listing AI tools as co-authors.</p><p>While acknowledging that large language models are valuable development tools, maintainers emphasize that foundational software requires strict human review, architectural consistency, and long-term maintainability. Under the new policy, unreviewed or poorly explained contributions may be closed without feedback, and repeat violators face potential bans from the open-source project.</p>
+<p>Dec 15 · <a href="https://go.dev/blog/llm-era">go.dev</a> | <a href="https://lobste.rs/s/3dxee8/go_contributions_llm_era">lobsters</a></p>
+<br clear="all" />
+
 <h2>Divyá Ranjan Pattanaik and Daniel Mendler Introduce Canvas Image Type for Emacs 32</h2>
 <p>Divyá Ranjan Pattanaik and Daniel Mendler introduced a new canvas image type for Emacs 32, which provides a writable pixel buffer accessible from both Emacs Lisp and C via dynamic modules. This feature enables efficient, real-time graphics rendering without the memory overhead and garbage collection bottlenecks typical of previous approaches.</p><p>Developed to overcome performance limitations encountered while building image-based applications, the canvas feature exposes raw ARGB32 pixel data for direct manipulation and smooth graphical rendering. Demonstrations include interactive visual simulations and graphical buffer navigators, highlighting new possibilities for composable graphical user interfaces within the text editor.</p>
 <p>Dec 15 · <a href="https://emacsconf.org/2026/talks/canvas/">emacsconf.org</a> | <a href="https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30173"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgravitylinux.org%2Fimages%2Felden-ring.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gravity Linux has announced an alpha release supporting all M4-class Macs and the MacBook Neo, featuring options for KDE, GNOME, and Sway desktop environments. The update introduces Vulkan 1.4 and D3D12 support, successfully enabling playable AAA gaming performance like Elden Ring and Skyrim on Apple Silicon hardware.</p><p>Additional improvements include a custom userspace audio daemon called beatdropd, a redesigned Swift-based graphical installer, and initial reverse-engineering progress for upcoming M5 chips. Known limitations for the current M4 release involve non-working fingerprint readers, unreliable HDR, and minor Wi-Fi stability issues on the MacBook Neo device.</p>
 <p>Dec 13 · <a href="https://gravitylinux.org/blog/m4-release/">gravitylinux.org</a> | <a href="https://news.ycombinator.com/item?id=50880229">hacker news</a></p>
-<br clear="all" />
-
-<h2>Performance Analysis of xsync.Map Versus Go&#x27;s Rewritten sync.Map</h2>
-<a name="story-30168"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.hashnode.com%2Fuploads%2Fcovers%2F61c72cae1de80a7fb227e235%2F5439482f-f855-4dc8-b28d-8fcf2eee50c4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Andrei Pechkurov evaluates whether xsync.Map remains faster than Go's standard library sync.Map following its rewrite in Go 1.24 using HashTrieMap. Benchmarks show that while the updated standard library performs significantly better than before, xsync.Map still achieves higher throughput across various key types and map sizes.</p><p>The analysis reveals that xsync.Map benefits from flat cache-line buckets and compile-time generics, resulting in lower allocation pressure and reduced live heap usage on populated maps. However, sync.Map retains advantages such as a zero value, lower memory usage when empty, and superior parallel iteration performance.</p>
-<p>Dec 13 · <a href="https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite">puzpuzpuz.dev</a> | <a href="https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync">lobsters</a></p>
 <br clear="all" />
 
 ---
