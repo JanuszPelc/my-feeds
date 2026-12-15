@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Baby Audio Releases BA-Connect Beta Music Lab Plugin</h2>
+<a name="story-30299"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbaby-audio-ba-connect-3d-promo-shot-02-3-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Baby Audio has released a public beta of BA-Connect, a modular music creation tool functioning as both a plugin instrument and a standalone application. The software allows users to design custom synthesizers and construct multitrack arrangements within a fluid environment where tracks share sound generators, effects, and modulators across the entire project.</p><p>The open-world lab includes 51 micro-plugins developed by the company, featuring sound generators, audio processors, modulation tools, and MIDI utilities. The public beta is free to use ahead of the official release scheduled for February 23, 2027, at which point the software will retail for $129 with early-adopter discounts.</p>
+<p>Dec 15 · <a href="https://www.kvraudio.com/news/baby-audio-releases-ba-connect-beta---open-world-music-lab-70590?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70590">kvraudio.com</a> | <a href="https://babyaud.io/ba-connect">babyaud.io</a></p>
+<br clear="all" />
+
 <h2>MusicDevelopments Updates Syne Modular Additive Synthesizer to Version 1.6</h2>
 <a name="story-30265"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffilters.1576523984.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MusicDevelopments has released version 1.6 of Syne, its advanced modular additive synthesizer. The software instrument is specifically engineered to render between 50,000 and 70,000 partials simultaneously while offering complete individual control over each partial, enabling the creation of intricate sonic textures unattainable through conventional synthesis methods.</p><p>The latest update incorporates a comprehensive internal rework and a new user interface engine, restores online preset capabilities, introduces a dedicated Windows installer, and discontinues the VST2 plugin format. Simultaneously, the company has initiated its annual holiday sale, providing a forty percent discount across its entire software catalog.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30140"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fso-xmas-800px.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Authentic Soundware has released the Christmas Toolkit, a sample library designed for the full version of Native Instruments Kontakt. Recorded at Sear Sound Studios using both vintage and modern microphones, the library features chimes, a glockenspiel, and five unique sets of sleigh bells intended for holiday-themed music production.</p><p>Created to blend seamlessly with the developer's existing Space Age Orchestra collection, the instrument library draws stylistic inspiration from classic 1950s and 1960s Christmas music. It is available at an introductory price of $29 through December 25, 2026, prior to returning to its regular price of $39.</p>
 <p>Dec 13 · <a href="https://www.kvraudio.com/news/authentic-soundware-releases-christmas-toolkit-for-kontakt-70534?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70534">kvraudio.com</a> | <a href="https://authentic-soundware.com/products/christmas-toolkit">authentic-soundware.com</a></p>
-<br clear="all" />
-
-<h2>RiverFlux Audio Updates Relic Free Effect Bundle to 22 Plugins</h2>
-<a name="story-30127"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F10%2Frelic-riverflux-1536x439.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>RiverFlux Audio has updated its free Relic effect collection to version 0.5.5, adding the RF-37 tape machine and the RF-3A optical leveling amplifier. These additions expand the total bundle size to 22 plugins, incorporating valve recorder emulation and automatic attack and release compression features.</p><p>The update also introduces a unified Relic Hub window for managing skins and settings, a compressor analysis view, and improved parameter smoothness. Compatible with major plugin formats across Windows, macOS, and Linux, the entire bundle remains available as a free download through the developer's store page.</p>
-<p>Dec 13 · <a href="https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/">bedroomproducersblog.com</a> | <a href="https://shop.riverfluxaudio.com/l/Relic">shop.riverfluxaudio.com</a></p>
 <br clear="all" />
 
 ---
