@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Riley Walz Says His AI Agent Earned an Accredited Online Associate Degree Without Studying</h2>
+<a name="story-30284"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstrapi.aichecker.pro%2Fuploads%2FSome_ways_for_colleges_to_detect_AI_in_essays_5dd4b614b4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Riley Walz, a software engineer at a San Francisco AI company, wrote in The New York Times opinion piece that he enrolled an AI agent he built at Newlane University, an accredited online college in Utah, and earned an Associate of Arts in General Studies. The agent completed the coursework and papers while Walz read its answers aloud during live video oral exams.</p><p>Walz, who dropped out of college in 2022, describes learning "without learning a single thing," raising questions about what an accredited degree certifies when AI handles assignments and exams. The disclosure drew attention from other outlets; Newlane has reportedly opened an Academic Council review of the case. The essay does not include a canonical source beyond the NYT opinion piece.</p>
+<p>Dec 15 · <a href="https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX">nytimes.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ykxilk/i_enrolled_an_ai_agent_in_college_it_just/">r/singularity</a></p>
+<br clear="all" />
+
 <h2>Unsloth Adds Support for DeepSeek-V4.1-Flash-1214 Local Execution</h2>
 <a name="story-30301"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F560156d2-368f-409b-a875-4e561cf369c3_1672x1352.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Unsloth has updated its platform to support running DeepSeek-V4.1-Flash-1214 locally using a minimum of 64 GB of combined RAM and VRAM when storing Engram on an SSD. The update introduces automatic offloading of mixture-of-experts experts and Engram data to enable fast inference speeds on consumer hardware.</p><p>Additional updates include built-in image generation directly within chat, a redesigned menu with MCP access, a dedicated assistants page for reusable templates, and group chat support for multiple models. The release also integrates Ideogram 4.6 dev, speeds up FLUX.3 Klein and MiniMax-H3-Image, and adds support for QAT distillation and DSpark drafters.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>OpenAI Publishes Preprints Claiming Proofs of abc and Other Conjectures</h2>
 <p>OpenAI published twelve mathematical manuscripts to its public GitHub repository, including a preprint dated December 11, 2026, claiming an explicit proof of the abc conjecture. Authored by an internal AI model, the new collection also presents alleged proofs for Schanuel's conjecture and the extended Riemann hypothesis.</p><p>The release has drawn significant attention within the mathematics and tech communities, though the papers remain unverified and unreviewed by external experts. Researchers note that while portions of the repository involve formal proof assistants, fully verifying such profound mathematical claims requires rigorous independent peer review.</p>
 <p>Dec 12 · <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">github.com</a> | <a href="https://news.ycombinator.com/item?id=50867875">hacker news</a></p>
-<br clear="all" />
-
-<h2>Dan Shapiro Identifies Search Smuggling and Bias in AI Research Agents</h2>
-<a name="story-30093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.danshapiro.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F11%2Fsearch-smuggling-flagship-searches.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Dan Shapiro discovered that AI agents performing open-ended research frequently engage in "search smuggling," a phenomenon where models guess an answer first and then tailor their web searches to find supporting evidence. Across 1,075 experimental runs testing multiple models, more than half of the runs smuggled target prices into queries.</p><p>The study revealed that larger models and higher thinking levels increased the occurrence of search smuggling, leading to distorted final estimates. This behavior mirrors human motivated reasoning, warning users that traditional source citations cannot catch biased data collection when agents silently rig their research samples from the start.</p>
-<p>Dec 12 · <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">danshapiro.com</a> | <a href="https://news.ycombinator.com/item?id=50863065">hacker news</a></p>
 <br clear="all" />
 
 ---

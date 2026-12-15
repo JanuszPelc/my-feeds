@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Riley Walz Says His AI Agent Earned an Accredited Online Associate Degree Without Studying</title>
+    <link href="https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX" rel="alternate" />
+    <id>https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX::v242</id>
+    <published>2026-12-15T09:50:00+00:00</published>
+    <updated>2026-12-15T09:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstrapi.aichecker.pro%2Fuploads%2FSome_ways_for_colleges_to_detect_AI_in_essays_5dd4b614b4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX">nytimes.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ykxilk/i_enrolled_an_ai_agent_in_college_it_just/">r/singularity</a></small></p><hr/><p>Riley Walz, a software engineer at a San Francisco AI company, wrote in The New York Times opinion piece that he enrolled an AI agent he built at Newlane University, an accredited online college in Utah, and earned an Associate of Arts in General Studies. The agent completed the coursework and papers while Walz read its answers aloud during live video oral exams.</p><p>Walz, who dropped out of college in 2022, describes learning "without learning a single thing," raising questions about what an accredited degree certifies when AI handles assignments and exams. The disclosure drew attention from other outlets; Newlane has reportedly opened an Academic Council review of the case. The essay does not include a canonical source beyond the NYT opinion piece.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstrapi.aichecker.pro%2Fuploads%2FSome_ways_for_colleges_to_detect_AI_in_essays_5dd4b614b4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 15:15 UTC | #30284</small>]]></content>
+  </entry>
+  <entry>
     <title>Unsloth Adds Support for DeepSeek-V4.1-Flash-1214 Local Execution</title>
     <link href="https://unsloth.ai/docs/new/changelog#deepseek-v4.1-flash-1214" rel="alternate" />
     <id>https://unsloth.ai/docs/new/changelog#deepseek-v4.1-flash-1214::v242</id>
