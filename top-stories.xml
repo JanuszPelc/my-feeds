@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-15T11:53:00+00:00</updated>
+  <updated>2026-12-15T13:50:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>CSOP SK Hynix 2x Leveraged Product Plunges Following Rapid Expansion</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning::v242</id>
+    <published>2026-12-15T13:50:00+00:00</published>
+    <updated>2026-12-15T13:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJLg6lvWEAAWnCD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning">bloomberg.com</a></small></p><hr/><p>The CSOP SK Hynix Daily Max 2x Leveraged Product surged more than 1,300% over six months, accumulating nearly $17 billion in assets to become the world’s largest single-stock leveraged fund. However, the artificial intelligence-focused investment subsequently plummeted by over 80 percent, inflicting heavy losses on retail investors.</p><p>The dramatic boom and bust has prompted heightened regulatory scrutiny across Asian markets and triggered rule changes for high-risk financial products. Regulators are implementing tighter deposit requirements, stricter prior-learning mandates, and flexible leverage structures to mitigate extreme volatility and manage systemic risks associated with single-stock funds.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJLg6lvWEAAWnCD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 12:05 UTC | #30159 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Gravity Linux Releases Alpha Support for M4 Macs and MacBook Neo with Vulkan 1.4</title>
     <link href="https://gravitylinux.org/blog/m4-release/" rel="alternate" />
