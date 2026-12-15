@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-14T14:59:00+00:00</updated>
+  <updated>2026-12-14T20:42:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Perplexity Raises Funding at $35 Billion Valuation with Nvidia Backing</title>
+    <link href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/::v242</id>
+    <published>2026-12-14T20:42:00+00:00</published>
+    <updated>2026-12-14T20:42:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F01%2FGettyImages-2181313521.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">techcrunch.com</a> | <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/">linkedin.com</a></small></p><hr/><p>AI search startup Perplexity has closed a new funding round at a $35 billion valuation, featuring substantial participation from Nvidia. Chief Executive Officer Aravind Srinivas disclosed the milestone in a year-end update, though he did not disclose the total capital raised during the financing round.</p><p>The fresh capital follows a previous $200 million raise at a $20 billion valuation in late 2025. Srinivas noted that enterprise services now account for nearly half of the company's revenue, driven by heavy usage of agent tasks and automated computer workflows across numerous major corporate clients.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F01%2FGettyImages-2181313521.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 01:46 UTC | #30259</small>]]></content>
+  </entry>
   <entry>
     <title>H3C Halves Nvidia Chip Credit Guarantee to $1 Billion</title>
     <link href="https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0" rel="alternate" />

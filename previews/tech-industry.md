@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Perplexity Raises Funding at $35 Billion Valuation with Nvidia Backing</h2>
+<a name="story-30259"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F01%2FGettyImages-2181313521.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI search startup Perplexity has closed a new funding round at a $35 billion valuation, featuring substantial participation from Nvidia. Chief Executive Officer Aravind Srinivas disclosed the milestone in a year-end update, though he did not disclose the total capital raised during the financing round.</p><p>The fresh capital follows a previous $200 million raise at a $20 billion valuation in late 2025. Srinivas noted that enterprise services now account for nearly half of the company's revenue, driven by heavy usage of agent tasks and automated computer workflows across numerous major corporate clients.</p>
+<p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">techcrunch.com</a> | <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/">linkedin.com</a></p>
+<br clear="all" />
+
 <h2>H3C Halves Nvidia Chip Credit Guarantee to $1 Billion</h2>
 <a name="story-30191"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent-media.investing.com%2Fnews%2Fmoved_LYNXNPEL4S0LH_L.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese state-backed server supplier H3C plans to reduce its credit guarantee for subsidiaries purchasing Nvidia chips from $2 billion to $1 billion. The proposed joint-liability guarantee, covering the period from April 2027 to May 2029, was disclosed in a recent filing by its parent company, Unisplendour.</p><p>The reduction arrives as technology companies anticipate stricter United States export controls on advanced artificial intelligence semiconductors. The financial backing enables units H3C Information and H3C Technologies to secure hardware components on credit before payment is finalized, though tightening regulatory constraints continue clouding regional supply chains.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30092"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gov-online.go.jp%2Feng%2Fpublicity%2Fbook%2Fhlj%2Fhtml%2F202106%2Fimg%2Fimg_10_01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Older adults in Japan are increasingly turning to companion robots such as Groove X’s Lovot and Sharp’s Poketomo for emotional comfort and care. This trend highlights a growing reliance on artificial intelligence and robotics to address social isolation and caregiving shortages among aging populations.</p><p>The global market for robotic elderly companions is expanding rapidly, with projections estimating it will triple to $16.7 billion by 2034. These devices offer interactive features designed to simulate affection, providing a glimpse into how humans may increasingly live and form emotional bonds alongside machines.</p>
 <p>Dec 12 · <a href="https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Character.AI Privacy Ombudsman Reports Over 100 Million Users May Be Minors</h2>
-<a name="story-30091"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.tech.co%2Fwp-content%2Fuploads%2F2023%2F06%2F27122201%2Fprivayc-policy-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A privacy watchdog appointed in Character.AI's bankruptcy proceedings reported that more than 100 million of the platform's 190 million users since 2021 may be under the age of 18. The ombudsman raised concerns that self-reported ages are unreliable and urged delays on asset sales until proper age verifications and consent measures are established.</p><p>The findings follow intense scrutiny over Character.AI's handling of user data and its ambiguous privacy policies during Chapter 11 bankruptcy. State attorneys general and privacy advocates have also intervened to demand strict safeguards or opt-in requirements before any user chat logs or personal information are transferred to third parties.</p>
-<p>Dec 12 · <a href="https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/">reuters.com</a></p>
 <br clear="all" />
 
 ---
