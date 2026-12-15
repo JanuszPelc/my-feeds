@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>US Supreme Court Declines to Hear Apple Appeal on Watch Import Ban</h2>
+<a name="story-30217"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.the-sun.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2023%2F12%2FENT_1878229362jpg-JS868435554.jpg%3Fstrip%3Dall%26w%3D960&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The US Supreme Court has declined to hear Apple's appeal challenging a trade tribunal's decision that led to an import ban on certain Apple Watch models. The dispute stems from a long-running patent infringement case involving medical technology company Masimo.</p><p>The refusal lets stand lower court rulings that upheld the International Trade Commission's import restrictions related to blood oxygen sensor technology. The ongoing legal battle highlights high-stakes intellectual property disputes in the consumer electronics and health technology sectors.</p>
+<p>Dec 14 · <a href="https://www.reuters.com/world/us-supreme-court-turns-down-apple-watch-import-ban-case-2026-12-14/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>2002 Independent Games Festival and Game Developers Choice Awards Winners Announced</h2>
 <a name="story-30257"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi1.ytimg.com%2Fvi%2Fd9OP7vnhbMM%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The 2002 Independent Games Festival and Game Developers Choice Awards ceremonies celebrated achievements across the video game industry, honoring standout independent and mainstream titles like Bad Milk, Grand Theft Auto III, and Ico during a joint event held at the San Jose Civic Auditorium in California.</p><p>Organized by the International Game Developers Association and Gamasutra, the event highlighted the expanding independent development community alongside peer-voted accolades for major studio releases, recognizing exceptional creative and technical contributions spanning game design, audio innovation, level design, and rookie studio achievements from the previous year.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30036"><img src="https://wsrv.nl/?url=https%3A%2F%2Foutputlag.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fbig-walk-the-game-awards-2026-1-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>During The Game Awards ceremony, multiple game developers used their acceptance speeches to voice support for Palestine, breaking a multiyear industry trend. House House co-designer Jake Strasser and Yacht Club Games developers concluded their remarks by calling to free Palestine and urging an active boycott against Xbox.</p><p>Strasser's call highlighted Microsoft's ties to the Israeli Ministry of Defense, drawing a public response from Xbox noting its human rights commitments and recent service restrictions. The event follows prior controversies regarding political neutrality at the ceremony and the dissolution of its advisory Future Class program.</p>
 <p>Dec 11 · <a href="https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend">gamedeveloper.com</a> | <a href="https://www.youtube.com/watch?v=A5RCZHIkXuM">youtube.com</a></p>
-<br clear="all" />
-
-<h2>Grand Theft Auto VI Wins Eight Awards at The Game Awards 2026</h2>
-<a name="story-30017"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt3ee3fae644ddfd7b%2F6a43b5a9327edd6b0d6abe0e%2FGTA_VI.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Grand Theft Auto VI dominated The Game Awards 2026, securing eight wins out of nine total nominations, including the highly anticipated award for Game of the Year. The Rockstar Games title claimed multiple major categories during the ceremony, reflecting its widespread critical acclaim and massive commercial success.</p><p>Other notable winners at the annual event included indie title Big Walk alongside Pokémon Pokopia, which each took home two awards. The evening's ceremony highlighted a highly competitive slate of nominees across various categories, including game direction, narrative, art direction, and performance recognition.</p>
-<p>Dec 11 · <a href="https://www.gamedeveloper.com/console/untitled">gamedeveloper.com</a> | <a href="https://thegameawards.com/categories">thegameawards.com</a></p>
 <br clear="all" />
 
 ---
