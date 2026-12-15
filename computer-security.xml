@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-14T13:58:00+00:00</updated>
+  <updated>2026-12-14T19:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>UK Prime Minister Says Russia's FSB Behind Summer Energy Infrastructure Cyberattack</title>
+    <link href="https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31" rel="alternate" />
+    <id>https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31::v242</id>
+    <published>2026-12-14T19:01:00+00:00</published>
+    <updated>2026-12-14T19:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.inkorr.com%2Fuploads%2Fnai_1776294774_69e01b76b7242.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31">ft.com</a></small></p><hr/><p>UK Prime Minister Andy Burnham stated that the government is almost certain Russia's FSB security service was behind a cyberattack on British energy infrastructure over the summer. He characterized the operation as a first, highlighting an escalation in Moscow's hybrid warfare campaign against the United Kingdom.</p><p>The attribution follows growing international concerns regarding state-sponsored digital espionage and cyber operations targeting critical national infrastructure across Europe. Officials continue to urge energy sector operators and allied nations to bolster cyber defenses against evolving intelligence-linked threats.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.inkorr.com%2Fuploads%2Fnai_1776294774_69e01b76b7242.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 00:41 UTC | #30216</small>]]></content>
+  </entry>
   <entry>
     <title>DN42 Gitea Instance Targeted by LLM-Driven Spam Bot</title>
     <link href="https://dn42.burble.com/additional/horb/" rel="alternate" />

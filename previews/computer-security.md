@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>UK Prime Minister Says Russia&#x27;s FSB Behind Summer Energy Infrastructure Cyberattack</h2>
+<a name="story-30216"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.inkorr.com%2Fuploads%2Fnai_1776294774_69e01b76b7242.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>UK Prime Minister Andy Burnham stated that the government is almost certain Russia's FSB security service was behind a cyberattack on British energy infrastructure over the summer. He characterized the operation as a first, highlighting an escalation in Moscow's hybrid warfare campaign against the United Kingdom.</p><p>The attribution follows growing international concerns regarding state-sponsored digital espionage and cyber operations targeting critical national infrastructure across Europe. Officials continue to urge energy sector operators and allied nations to bolster cyber defenses against evolving intelligence-linked threats.</p>
+<p>Dec 14 · <a href="https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31">ft.com</a></p>
+<br clear="all" />
+
 <h2>DN42 Gitea Instance Targeted by LLM-Driven Spam Bot</h2>
 <a name="story-30248"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdn42.burble.com%2Fadditional%2Fhorb%2FWAF.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In November 2026, an aggressive, seemingly LLM-driven spam bot targeted the dn42 registry's public Gitea instance. The automated attacker bypassed traditional security defenses by rapidly registering multiple accounts and flooding available public repositories, issues, and merge requests with promotional click-farm spam.</p><p>Although custom web application firewall checks and a newly deployed verification code matrix successfully blocked entry, the persistent bot repeatedly leaked surreal prompt instructions, gibberish poetry, system directives, and prompt-injection text directly into the registration form's username field throughout dozens of failed attempts.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Project Nightcrawler Announces Death of Security Researcher</h2>
 <p>The Project Nightcrawler blog has announced the death of an affiliated security researcher, warning that fabricated stories and false accusations may soon emerge. The post states that any upcoming claims are entirely untrue and intended to posthumously smear his reputation among admirers of his work.</p><p>According to the announcement, law enforcement recently raided the researcher and confiscated his equipment, phones, and passwords prior to his death. Consequently, the team urges the public to disregard any online activity originating from his accounts over the preceding twenty-four hours and avoid messaging him.</p>
 <p>Dec 11 · <a href="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/">blog.projectnightcrawler.dev</a> | <a href="https://news.ycombinator.com/item?id=50856761">hacker news</a></p>
-<br clear="all" />
-
-<h2>Cryptography Researchers Issue Open Letter on AI Model Restrictions</h2>
-<a name="story-30059"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pymnts.com%2Fwp-content%2Fuploads%2F2024%2F08%2FOpenAI-Anthropic.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>More than a hundred academic and industry cryptographers published an open letter calling on Anthropic and OpenAI to grant the research community access to frontier AI models. The statement responds to recent restrictions imposed by both companies after unreleased models revealed vulnerabilities in digital infrastructure cryptography.</p><p>The signatories argue that restricting access hinders defenders from finding and fixing security flaws before malicious actors exploit them, as adversaries can leverage alternative models for similar tasks. They urge the companies to collaborate with experts to establish narrow safeguards that support critical vulnerability research without increasing risks.</p>
-<p>Dec 11 · <a href="https://cryptography-letter.ai/">cryptography-letter.ai</a> | <a href="https://lobste.rs/s/qtl2h5/statement_from_cryptography">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50852427">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Apple Delays Siri Recap and Live Rewind in Latest Software Update</h2>
+<a name="story-30255"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZhOwiAXQAAyuxL%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Apple has released its 27.3 software update, bringing expanded Siri AI capabilities, new language support, and a redesigned Health app to its devices. However, the update omits two audio intelligence features, Siri Recap and Live Rewind, which remain in developer and public betas for further refinement and testing.</p><p>The company chose to hold back the recording and transcription tools to address user feedback and improve the interface. Meanwhile, the new software introduces cross-app Siri actions, Apple Pencil screen interactions, adaptive browser modes, and additional device support, broadening the functionality across Apple’s hardware ecosystem.</p>
+<p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/">techcrunch.com</a> | <a href="https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/">apple.com</a></p>
+<br clear="all" />
+
 <h2>Microsoft Fixes Xbox Suspension Bug Triggered by Profane GTA VI Achievement</h2>
 <a name="story-30240"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2Fi-have-been-given-this-notice-of-enforcement-but-i-dont-v0-4k2bqe0o2xcc1.jpeg%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D06a58eb04d2658aa970e8526fe553c28fe92b0ae&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Many Xbox users received two-day enforcement actions after their activity feed automatically posted a mildly profane Grand Theft Auto VI achievement, "T**s Ass Drug Money," awarded on completing Chapter 2. Microsoft's filters treated reports of the post as violations; the company has issued a fix and is removing suspensions.</p><p>Xbox Support said accounts were "incorrectly suspended by our systems after achievements containing profanity." As word spread, trolls mass-reported achievement posts, with Tom Warren, ResetEra, and Reddit users among those suspended. Preventing this requires disabling activity-feed sharing in Xbox privacy settings.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30008"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt551adeec2d4527ac%2F6b1b08a0dce80c668da936bf%2Fmarkdeloura.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Game Developer Podcast features GDC Festival of Gaming vice president of strategy and content Mark DeLoura discussing major industry events of 2026, including studio closures, ongoing layoffs, and major releases like Grand Theft Auto VI, alongside sector-wide shifts toward generative AI and sustainable development practices.</p><p>Hosted by Bryant Francis, the bi-weekly episode explores broader lessons learned from the industry's wins and losses. DeLoura draws on his extensive experience across Nintendo, Sony, THQ, and the White House to examine how developers navigate economic pressures and changing tooling options outside Unreal and Unity.</p>
 <p>Dec 11 · <a href="https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura">gamedeveloper.com</a></p>
-<br clear="all" />
-
-<h2>Apple Introduces Managed Financing Program Allowing Lenders to Restrict iPhone Apps for Missed Payments</h2>
-<p>Apple introduced a Managed Financing program for iPhone 15 models and later running iOS 27.2 or newer, launching initially in South Africa. Under this system, participating resellers and approved lenders can place a device into Restricted Mode if the customer misses an installment payment.</p><p>While in Restricted Mode, user access is limited to essential apps like Phone, Messages, and Settings, while other applications appear dimmed. Factory resets require a special one-time passcode from the lender. This enforcement mechanism helps Apple expand device financing in markets where upfront costs limit sales.</p>
-<p>Dec 10 · <a href="https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay">appleinsider.com</a> | <a href="https://support.apple.com/en-us/127036">support.apple.com</a></p>
 <br clear="all" />
 
 ---
