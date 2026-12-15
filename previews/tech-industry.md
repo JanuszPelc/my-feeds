@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Meta Fined €275 Million by French Competition Authority Over Ad Verification Practices</h2>
+<a name="story-30306"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sudouest.fr%2F25189856%2F1000x625%2F3a01e220-d8bd-49d0-8c2f-80ae0dc219eb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>France's Autorité de la concurrence has fined Meta Platforms €275 million ($295 million) for abusing its dominant position in the social media advertising market. In a statement Tuesday, the watchdog said Meta imposed unfair conditions on companies seeking ad verification services on its platforms and unfairly blocked the third-party service Adloox, conduct it deemed particularly serious given its duration and deliberate nature.</p><p>The decision closes proceedings on the merits opened in 2022 after Adloox — now known as P39 France — filed a complaint. It follows interim measures the regulator imposed on Meta in May 2023 over the same ad-verification practices, making it one of the more significant EU antitrust actions against the company over its advertising business.</p>
+<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification">bloomberg.com</a> | <a href="https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent">autoritedelaconcurrence.fr</a></p>
+<br clear="all" />
+
 <h2>OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO</h2>
 <a name="story-30293"><img src="https://wsrv.nl/?url=https%3A%2F%2Faigyani.com%2Fwp-content%2Fuploads%2F2026%2F01%2FAds-in-ChatGPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has begun working with Chinese advertising agencies to grow revenue ahead of a widely watched stock market debut next year. In recent months the San Francisco company has partnered with firms including BlueMedia, Meetsocial Group and Tec-Do, which place ads for Chinese companies outside mainland China, a market where ChatGPT is not offered.</p><p>The approach mirrors Meta Platforms and Alphabet's Google, both of which have long used Chinese advertising partners despite not serving ads in China. BlueMedia announced a November partnership to run conversational ChatGPT ad campaigns for Chinese brands targeting overseas customers, while Tec-Do, a technology partner running invitation-only pilots since June, routes advertisers to ChatGPT Ads via its Navos system.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30177"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets-global.website-files.com%2F65ce2b2368ce869f7e6817c0%2F65d5b8118e37b2b3a4821bc3_Subtract%2B%281%29%2B%281%29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Slip Robotics has secured $60 million in a Series C funding round to expand the deployment of its automated truck-loading and unloading technology. The Atlanta-area startup aims to accelerate shipment timelines, reduce operational expenses, and transform traditional freight handling within industrial supply chains.</p><p>The company builds autonomous robotic systems designed to load and unload heavy freight trailers rapidly, potentially bypassing conventional forklift constraints. This capital infusion reflects growing investor interest in warehouse and dock automation as logistics providers seek efficiency gains amid ongoing labor shortages.</p>
 <p>Dec 14 · <a href="https://www.axios.com/pro/supply-chain-deals/2026/12/09/slip-robotics-60m-fundraise-truck-loading-robots">axios.com</a></p>
-<br clear="all" />
-
-<h2>Meta Platforms Restores Instagram, Facebook, and WhatsApp After Global Outage</h2>
-<a name="story-30176"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ookla.com%2Fs%2Fmedia%2F2024%2F10%2FMeta-Global-Reports-720x405.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta Platforms services including Instagram, Facebook, WhatsApp, Threads, Messenger, and Muse experienced a widespread outage affecting thousands of users across the United States, Europe, and Asia. The service disruption began late Sunday night around 11:35 PM Eastern Time, prompting a surge in user complaints tracked by Downdetector.</p><p>Normal operations for the impacted social media platforms and messaging applications were gradually restored early Monday morning. Meta has not yet released a detailed technical explanation regarding the root cause behind the multi-platform service disruption, which temporarily cut off connectivity for users globally across multiple regions.</p>
-<p>Dec 14 · <a href="https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/">reuters.com</a></p>
 <br clear="all" />
 
 ---
