@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>OpenAI Pitches New Federal and Global AI Agencies to Regulate Powerful Models</h2>
+<a name="story-30316"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2023%2F07%2FOpenA_21July-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI executives Sam Altman and Greg Brockman are pitching Congress and the Trump administration on establishing a new federal AI agency paired with an international body. Unveiled initially at the G20 summit, the proposed organizations would set capability limits, conduct direct safety inspections, and mandate risk mitigation before advanced systems deploy.</p><p>The initiative follows mounting warnings from industry leaders regarding severe AI-enabled security risks to critical infrastructure. Because federal legislation remains difficult to secure quickly, OpenAI is simultaneously collaborating with state lawmakers, supporting measures like California's proposed computational power caps and emergency shutdown guidelines.</p>
+<p>Dec 15 · <a href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies">axios.com</a></p>
+<br clear="all" />
+
+<h2>Tesla Secures EU Approval for Assisted Driving Rollout</h2>
+<a name="story-30317"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbithub.pl%2Fwp-content%2Fuploads%2F2026%2F07%2Ftesla-wyprzedaz-750x430.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>European Union member states backed a proposal allowing Tesla to deploy its assisted-driving technology across the 27-nation bloc. The Technical Committee on Motor Vehicles voted to enable the Netherlands to grant EU-wide authorization for the system, clearing a significant regulatory hurdle for the automaker.</p><p>The formal rollout will begin once the European Commission publishes the official approval. Chief Executive Officer Elon Musk has previously identified the software as a primary driver of future vehicle demand, though the company must navigate varying local deployment timelines following the broad authorization.</p>
+<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Jiangsu Lettall Electronic Chairman Shuwei Shao Resigns Following US Indictment</h2>
 <a name="story-30308"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdivvydiary.com%2Fen%2Fog%2Fsymbols%2FCNE100003J98.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Shuwei “Sam” Shao has resigned as chairman of Jiangsu Lettall Electronic Co. following a US Department of Justice indictment accusing him of conspiring to smuggle restricted Nvidia chips into China via Singapore-based Megaspeed International. The resignation follows three consecutive sessions of falling share prices.</p><p>The Shanghai Stock Exchange filing noted that Shao stepped down from all positions citing personal reasons. Initially, the electronics firm indicated he would retain his role despite the federal charges. The ongoing legal proceedings highlight increasing international scrutiny over illicit technology transfers and export controls targeting advanced semiconductors.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30203"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6a2dac60a462940611898edf%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Labor union leaders are warning potential 2028 Democratic presidential candidates that supporting moratoriums or bans on data center development will jeopardize working-class support. The debate over artificial intelligence infrastructure has created sharp divisions within the Democratic Party between progressives pushing for environmental restrictions and trade unions seeking construction jobs.</p><p>Several unions have partnered with major technology firms through the American Infrastructure Alliance to advocate for responsible development instead of outright bans. Meanwhile, potential 2028 contenders hold varied stances, balancing economic investments with calls for increased regulations, as high-profile critics like Representative Alexandria Ocasio-Cortez pivot to Senate bids.</p>
 <p>Dec 14 · <a href="https://www.axios.com/2026/12/13/unions-democrats-data-centers">axios.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ykq00b/unions_warn_dems_weighing_2028_campaigns_dont_ban/">r/technology</a></p>
-<br clear="all" />
-
-<h2>GitHub Sponsors Facing Criticism Over Delayed and Withheld Developer Payouts</h2>
-<a name="story-30264"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftadhglewis.dev%2Fgithub-sponsors-not-paid%2FAttachments%2F69689637-1E26-4F75-B3C6-05EA0BFE4489.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Tadhg Lewis reports that GitHub Sponsors continues to withhold thousands of dollars from open-source contributors due to persistent payout bugs and ignored support tickets. Lewis highlights multiple instances where accounts were incorrectly locked in manual payout mode past the platform's stated terms of service.</p><p>Despite recent attention on separate billing errors, affected maintainers report prolonged payment delays lasting months without adequate staff communication. Lewis calls on GitHub to proactively resolve the root bug, release all withheld funds, and publish a postmortem addressing these ongoing financial transparency failures.</p>
-<p>Dec 14 · <a href="https://tadhglewis.dev/github-sponsors-not-paid/">tadhglewis.dev</a> | <a href="https://news.ycombinator.com/item?id=50888574">hacker news</a></p>
-<br clear="all" />
-
-<h2>US States Enact Over 180 AI Laws in 2026 Amid Federal Pressure and Lobbying</h2>
-<a name="story-30201"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2025%2F02%2F1200%2F675%2Ftrump_ai.png%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Driven by federal inaction and opposition from the Trump administration, lawmakers across 40 US states enacted 181 artificial intelligence laws in 2026. These legislative measures emerged despite intense lobbying efforts by major technology companies seeking to prevent a fragmented regulatory landscape.</p><p>The surge in state-level policymaking highlights mounting friction between local governments and federal authorities over AI oversight. Legislators pursued independent rules to address emerging technological risks, creating a complex patchwork of compliance requirements across the country as federal standards remained stalled.</p>
-<p>Dec 14 · <a href="https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e">ft.com</a></p>
 <br clear="all" />
 
 ---

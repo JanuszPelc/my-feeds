@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-15T15:29:00+00:00</updated>
+  <updated>2026-12-15T22:32:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Supreme Court Applies 1988 Video Privacy Protection Act to Online Tracking in Salazar v. Paramount Global</title>
+    <link href="https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980" rel="alternate" />
+    <id>https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980::v242</id>
+    <published>2026-12-15T22:32:00+00:00</published>
+    <updated>2026-12-15T22:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fepic.org%2Fwp-content%2Fuploads%2Fbis-images%2F24276%2FSupreme-Court-scaled-1824x1026-f50_50.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980">theconversation.com</a></small></p><hr/><p>The U.S. Supreme Court unanimously ruled that a 1988 videocassette rental law applies to websites that host videos and use tracking technology. In Salazar v. Paramount Global, the court found that signing up for a free newsletter constitutes a transaction, broadening who qualifies as a protected consumer under the statute.</p><p>The case involved allegations that a Paramount sports site used Meta tracking pixels to share user viewing histories without consent. While the ruling does not determine if the tracking was illegal or turn the statute into a general privacy law, it allows the lawsuit to proceed and highlights ongoing regulatory gaps regarding digital tracking.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fepic.org%2Fwp-content%2Fuploads%2Fbis-images%2F24276%2FSupreme-Court-scaled-1824x1026-f50_50.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 02:05 UTC | #30261 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Daniel J. Bernstein and Tanja Lange Address Rumors on NIST P-256 Cube-Root Attacks</title>
     <link href="https://projectbullrun.org/statements/20261214-cuberoot.html" rel="alternate" />

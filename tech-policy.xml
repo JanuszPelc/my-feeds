@@ -3,9 +3,27 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-15T15:27:00+00:00</updated>
+  <updated>2026-12-15T16:36:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>OpenAI Pitches New Federal and Global AI Agencies to Regulate Powerful Models</title>
+    <link href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies" rel="alternate" />
+    <id>https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies::v242</id>
+    <published>2026-12-15T16:36:00+00:00</published>
+    <updated>2026-12-15T16:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2023%2F07%2FOpenA_21July-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies">axios.com</a></small></p><hr/><p>OpenAI executives Sam Altman and Greg Brockman are pitching Congress and the Trump administration on establishing a new federal AI agency paired with an international body. Unveiled initially at the G20 summit, the proposed organizations would set capability limits, conduct direct safety inspections, and mandate risk mitigation before advanced systems deploy.</p><p>The initiative follows mounting warnings from industry leaders regarding severe AI-enabled security risks to critical infrastructure. Because federal legislation remains difficult to secure quickly, OpenAI is simultaneously collaborating with state lawmakers, supporting measures like California's proposed computational power caps and emergency shutdown guidelines.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2023%2F07%2FOpenA_21July-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 22:31 UTC | #30316</small>]]></content>
+  </entry>
+  <entry>
+    <title>Tesla Secures EU Approval for Assisted Driving Rollout</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu::v242</id>
+    <published>2026-12-15T16:35:00+00:00</published>
+    <updated>2026-12-15T16:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbithub.pl%2Fwp-content%2Fuploads%2F2026%2F07%2Ftesla-wyprzedaz-750x430.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu">bloomberg.com</a></small></p><hr/><p>European Union member states backed a proposal allowing Tesla to deploy its assisted-driving technology across the 27-nation bloc. The Technical Committee on Motor Vehicles voted to enable the Netherlands to grant EU-wide authorization for the system, clearing a significant regulatory hurdle for the automaker.</p><p>The formal rollout will begin once the European Commission publishes the official approval. Chief Executive Officer Elon Musk has previously identified the software as a primary driver of future vehicle demand, though the company must navigate varying local deployment timelines following the broad authorization.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbithub.pl%2Fwp-content%2Fuploads%2F2026%2F07%2Ftesla-wyprzedaz-750x430.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 22:28 UTC | #30317</small>]]></content>
+  </entry>
   <entry>
     <title>Jiangsu Lettall Electronic Chairman Shuwei Shao Resigns Following US Indictment</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling" rel="alternate" />

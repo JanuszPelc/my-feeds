@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Supreme Court Applies 1988 Video Privacy Protection Act to Online Tracking in Salazar v. Paramount Global</h2>
+<a name="story-30261"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepic.org%2Fwp-content%2Fuploads%2Fbis-images%2F24276%2FSupreme-Court-scaled-1824x1026-f50_50.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The U.S. Supreme Court unanimously ruled that a 1988 videocassette rental law applies to websites that host videos and use tracking technology. In Salazar v. Paramount Global, the court found that signing up for a free newsletter constitutes a transaction, broadening who qualifies as a protected consumer under the statute.</p><p>The case involved allegations that a Paramount sports site used Meta tracking pixels to share user viewing histories without consent. While the ruling does not determine if the tracking was illegal or turn the statute into a general privacy law, it allows the lawsuit to proceed and highlights ongoing regulatory gaps regarding digital tracking.</p>
+<p>Dec 15 · <a href="https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980">theconversation.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/computer-security.png" width="28" align="texttop" /> &nbsp;Daniel J. Bernstein and Tanja Lange Address Rumors on NIST P-256 Cube-Root Attacks</h2>
 <a name="story-30281"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbnaskrecki.faculty.wmi.amu.edu.pl%2Fcrypto%2Fbook%2F_images%2F3b6220e520cf6beee2ac0e8e3357061de4b5cd6044d25600f7b5ed055b74aa2f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cryptographers Daniel J. Bernstein and Tanja Lange have published a statement addressing recent rumors that artificial intelligence has enabled a practical attack on NIST P-256 encryption keys. Speculation arose regarding a machine using 286 elliptic-curve computations to break targeted keys, causing widespread panic across the cryptographic community.</p><p>The authors note that their own 2012 research paper already outlined a similar non-uniform attack machine, but proved it remains entirely infeasible due to extreme requirements in computation, storage, and latency. They emphasize that developers should have long ago integrated post-quantum cryptography as an additional security layer.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;OpenAI Publishes Preprints Claiming Proofs of abc and Other Conjectures</h2>
 <p>OpenAI published twelve mathematical manuscripts to its public GitHub repository, including a preprint dated December 11, 2026, claiming an explicit proof of the abc conjecture. Authored by an internal AI model, the new collection also presents alleged proofs for Schanuel's conjecture and the extended Riemann hypothesis.</p><p>The release has drawn significant attention within the mathematics and tech communities, though the papers remain unverified and unreviewed by external experts. Researchers note that while portions of the repository involve formal proof assistants, fully verifying such profound mathematical claims requires rigorous independent peer review.</p>
 <p>Dec 14 · <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">github.com</a> | <a href="https://news.ycombinator.com/item?id=50867875">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/human-knowledge.png" width="28" align="texttop" /> &nbsp;Casey Handmer Finds Reused Images in Alzheimer&#x27;s Research Papers</h2>
-<a name="story-30112"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbigthink.com%2Fwp-content%2Fuploads%2F2026%2F04%2FCasey-Handmar-profile-01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researcher Casey Handmer used an AI-assisted image-matching engine to audit open-access papers from the top 200 most-cited Alzheimer's research groups. The analysis identified apparent image recycling and data duplication across multiple prominent publications, building on a field already plagued by high-profile scandals and retractions.</p><p>While the audit highlights widespread potential errors rather than definitively proving deliberate fraud, it underscores persistent vulnerabilities in a heavily funded research area that has struggled with slow progress and unreliable data. Handmer notes that automated tools make such large-scale literature screenings exponentially faster and cheaper.</p>
-<p>Dec 14 · <a href="https://science.caseyhandmer.com/alzheimers/">science.caseyhandmer.com</a> | <a href="https://news.ycombinator.com/item?id=50870018">hacker news</a></p>
 <br clear="all" />
 
 ---
