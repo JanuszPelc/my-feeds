@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Jon Williams Publishes Principles of Loop Engineering</title>
+    <link href="https://jonathannen.com/principles-of-loop-engineering/" rel="alternate" />
+    <id>https://jonathannen.com/principles-of-loop-engineering/::v242</id>
+    <published>2026-12-15T17:49:00+00:00</published>
+    <updated>2026-12-15T17:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmyifew.com%2Fwp-content%2Fuploads%2F2026%2F07%2Floop-engineering-3-product-development-loops.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://jonathannen.com/principles-of-loop-engineering/">jonathannen.com</a> | <a href="https://news.ycombinator.com/item?id=50903585">hacker news</a></small></p><hr/><p>Loop engineering designs structured workflows that enable autonomous artificial intelligence systems to execute coding tasks, evaluate results, and deliver corrections repeatedly. To achieve sustainable meta-stability in complex software development rather than pursuing absolute perfection, systems must incorporate clear measurable goals and maintain a tolerance for controlled regressions.</p><p>Building resilient autonomous loops requires applying specific operational practices, including managing queue backpressure, preventing cyclic conflicts between agents, closing feedback loops with production data, and maintaining codebases as self-improving harnesses. Additional safeguards such as strict sub-tasks, subtractive refactoring capabilities, and automated kill switches ensure operational stability.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmyifew.com%2Fwp-content%2Fuploads%2F2026%2F07%2Floop-engineering-3-product-development-loops.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 23:30 UTC | #30375</small>]]></content>
+  </entry>
+  <entry>
     <title>Oracle VirtualBox Activity Slows as Key Developers Leave Oracle</title>
     <link href="https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End" rel="alternate" />
     <id>https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End::v242</id>

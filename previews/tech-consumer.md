@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Counterpoint: Recycled Memory to Reach Over 50 Million Smartphones in 2027</h2>
+<a name="story-30325"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.counterpointresearch.com%2F_next%2Fimage%3Furl%3Dhttps%253A%252F%252Fstatic.counterpointresearch.com%252Fstatics%252Fimages%252Fadmin%252Fa5324410-f7a7-11f1-9d70-5f2b93998742.png%26w%3D1200%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Counterpoint Research estimates smartphones shipping with recycled memory ICs will rise from about 20 million units in 2026 to over 50 million in 2027, lifting their share of global shipments from 1.9% to 4.9% even as overall smartphone shipments fall 6%. Recycled DRAM carries a 40%-60% cost advantage versus new memory at contract prices, as allocation shifts toward AI and server demand.</p><p>Chips harvested from used mainboards ($10-$60 per board) concentrate in entry-level LPDDR4, eMMC, UFS and MCP parts, with demand strong in 4GB+64GB and 6GB+128GB configs. Analysts cite batch-to-batch quality variation, grey-market supply opacity, two-to-three-month supply interruptions and a narrowing discount as constraints, with the economics weakening if LPDDR prices fall.</p>
+<p>Dec 15 · <a href="https://www.counterpointresearch.com/en/insights/refurbished-memory-to-power-over-50-million-smartphones-in-2027">counterpointresearch.com</a></p>
+<br clear="all" />
+
 <h2>Apple Begins Shipping First U.S.-Made Mac Minis From Houston</h2>
 <a name="story-30324"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.tomshw.it%2Fstorage%2Fmedia%2F2026%2F02%2F84737%2Fmac-mini-made-in-usa-apple-apre-la-produzione-a-houston-2026-02hhbeiptqgikea4qRtja.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has begun shipping Mac mini computers assembled at its Houston, Texas facility to U.S. customers. Powered by M6 and M5 Pro chips, the desktops represent a major step in the company's domestic manufacturing efforts following a facility expansion announced earlier in the year.</p><p>The Houston site also houses an Advanced Manufacturing Center and follows Apple's $600 billion U.S. investment pledge. While domestic production expands for computers and AI servers, the company continues to navigate international supply chains and trade discussions regarding its overseas manufacturing operations.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30215"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarathon.bungie.org%2Fstory%2F_images%2FJorge_Formigos_Marathon_Reveal_Cinematic_Short1_Apr25.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following a troubled launch and dwindling player counts, developer Bungie dramatically overhauled its extraction shooter Marathon with the Symbiosis update. The patch replaced the game's high-stakes, player-versus-player tension and rare loot extraction loops with a pacified player-versus-environment mode and traditional team deathmatch options, removing the core risk-and-reward formula.</p><p>The pivot follows intense community backlash over Marathon's difficulty and frustration from Destiny 2 fans following studio layoffs and the end of major content updates. While critics of the original design welcomed the accessibility, players who enjoyed the high-risk extraction mechanics argued the game lost its unique identity.</p>
 <p>Dec 14 · <a href="https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Bartosz Kotrys Builds 3D Open-World Game of Hometown Using Echo Dot and AI</h2>
-<a name="story-30196"><img src="https://wsrv.nl/?url=https%3A%2F%2Fquesma.com%2F_astro%2Fkudowa-in-play-poster.CXQd94OF.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Bartosz Kotrys built a 144-square-kilometre 3D open-world video game of his hometown, Kudowa-Zdrój in Poland, largely through voice commands. Utilizing a refurbished 10-year-old Echo Dot connected to a Mac Studio running Codex and OpenClaw, he created a detailed virtual environment featuring local streets, landmarks, and physics-based vehicles.</p><p>The project cost under one hundred dollars for a Codex Pro subscription and took three weeks of spare time. After sharing the link locally, roughly one thousand residents played within the first week. The experiment highlights how modern generative artificial intelligence tools enable individuals to build complex virtual worlds efficiently.</p>
-<p>Dec 14 · <a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/">quesma.com</a> | <a href="https://news.ycombinator.com/item?id=50876644">hacker news</a></p>
 <br clear="all" />
 
 ---

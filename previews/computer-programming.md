@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Jon Williams Publishes Principles of Loop Engineering</h2>
+<a name="story-30375"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmyifew.com%2Fwp-content%2Fuploads%2F2026%2F07%2Floop-engineering-3-product-development-loops.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Loop engineering designs structured workflows that enable autonomous artificial intelligence systems to execute coding tasks, evaluate results, and deliver corrections repeatedly. To achieve sustainable meta-stability in complex software development rather than pursuing absolute perfection, systems must incorporate clear measurable goals and maintain a tolerance for controlled regressions.</p><p>Building resilient autonomous loops requires applying specific operational practices, including managing queue backpressure, preventing cyclic conflicts between agents, closing feedback loops with production data, and maintaining codebases as self-improving harnesses. Additional safeguards such as strict sub-tasks, subtractive refactoring capabilities, and automated kill switches ensure operational stability.</p>
+<p>Dec 15 · <a href="https://jonathannen.com/principles-of-loop-engineering/">jonathannen.com</a> | <a href="https://news.ycombinator.com/item?id=50903585">hacker news</a></p>
+<br clear="all" />
+
 <h2>Oracle VirtualBox Activity Slows as Key Developers Leave Oracle</h2>
 <a name="story-30335"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdoc.yunohost.org%2Fen%2Fassets%2Fimages%2Fvirtualbox_packaging4-en-d7ee728feaba66c548073dbe6c8a1853.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Development of Oracle's VirtualBox appears to have stalled, with Git activity dropping sharply since late September and only bundled-library maintenance commits since, mostly from one contributor. Two comments on a Flathub pull request adding a VirtualBox package suggest the official repository can no longer be updated and that Oracle has laid off the development team.</p><p>No formal deprecation or end-of-life announcement exists from Oracle; the latest release is 7.2.22. Longtime architect Knut St. Osmundsen, who worked on the project since the InnoTek days starting in 2002, left Oracle in October for a security firm, and a Linux kernel module engineer left in November. The article speculates on outright discontinuation versus Solaris-style long-term maintenance.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30183"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.makeuseofimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2021%2F07%2FScreenshot-2021-07-20-at-20.29.22.png%3Fq%3D50%26fit%3Dcrop%26w%3D825%26dpr%3D1.5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Scott Lowe explains how to configure macOS's `launchd` service manager to automatically start WireGuard VPN interfaces at boot. The tutorial provides a sample global daemon plist file and command-line instructions to enable and bootstrap the job so that connections activate whenever an active network is present.</p><p>Written with an M1-based MacBook Pro in mind, the guide notes necessary adjustments for Homebrew path prefixes compared to Intel-based Macs. It builds on previous work covering command-line WireGuard configuration and addresses specific path and shell environment requirements needed for reliable execution on Apple Silicon hardware.</p>
 <p>Dec 13 · <a href="https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/">blog.scottlowe.org</a> | <a href="https://lobste.rs/s/33opn4/starting_wireguard_interfaces">lobsters</a></p>
-<br clear="all" />
-
-<h2>Safe C and Safe C++ Project Introduces Compile-Time Memory Safety Checking</h2>
-<a name="story-30174"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mdpi.com%2Fjcp%2Fjcp-04-00001%2Farticle_deploy%2Fhtml%2Fimages%2Fjcp-04-00001-g009.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Safe C project provides tools to enforce compile-time memory safety for a checkable subset of ISO C and C++. The analysis compiler automatically rejects unsafe constructs such as pointer arithmetic, raw memory management, and dangling references while guiding developers toward correct, verified language replacements.</p><p>Created by LLVM contributor Chad Smith, the system supports incremental file-by-file adoption and can optionally insert runtime bounds checks with minimal performance overhead. Its core logic features formal Lean proofs, successful test coverage against historical CVEs, and seamless integration with existing developer toolchains.</p>
-<p>Dec 13 · <a href="https://safe-c-project.github.io/">safe-c-project.github.io</a> | <a href="https://news.ycombinator.com/item?id=50873078">hacker news</a></p>
 <br clear="all" />
 
 ---
