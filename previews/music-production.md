@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Bedroom Producers Blog Publishes Roundup of Unusual Free VST Plugins for 2026</h2>
+<a name="story-30342"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog-api.landr.com%2Fwp-content%2Fuploads%2F2024%2F05%2FBest-Free-Delay-VST-Plugins2024Featured.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bedroom Producers Blog has released a curated list detailing eleven of the most unusual free VST plugins introduced throughout 2026. The selection highlights innovative software instruments and audio effects that break away from traditional production tools to offer unique sound design capabilities.</p><p>The roundup covers experimental releases such as physical modeling synthesizers, chaotic modulation plugins utilizing non-repeating mathematical patterns, and unconventional distortion processors. Each featured entry provides producers with distinctive sonic textures and creative routing options without requiring financial investment.</p>
+<p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
 <h2>Nefoxya&#x27;s Free Physically Modelled Grand Piano Resonant Grand Reviewed</h2>
 <a name="story-30328"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.synthtopia.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fresonant-grand-studio.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Resonant Grand is a free, physically modelled concert grand piano for macOS and Windows, offering 18 presets, blendable close/far/underboard microphone positions, mechanical controls, and a built-in WAV/MIDI recorder. It runs standalone or as AU, VST3, and CLAP, with Action, Acoustic, and Setup tabs plus a Workshop page for hammer and damper-style tweaks.</p><p>Reviewer James Nugent reports mixed results: the default preset sounded abrasively bell-like above the midrange, the Eco quality setting produced a synth-like low end, and Detail added a twang, while HD gave the best tone but dropped out on a capable MacBook Pro. The 88-to-92-key extension hints at a Bösendorfer 225 model, though the source instrument is undocumented.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30214"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdtm-sale.com%2Fwp-content%2Fuploads%2F2026%2F12%2Feloydrums_free_ui3-1024x538.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bogren Digital has released a free edition of its Eloy Drums virtual instrument, featuring acoustic drum kits played by Slipknot drummer Eloy Casagrande and recorded at Fascination Street Studios. The plugin operates without Kontakt and includes playable selections from the CasaGrande and CasaGroove kits.</p><p>The software provides over 25 performance grooves that users can audition and drag into a digital audio workstation, alongside features like Anti-Machinegun and Auto Double Kick to handle rapid metal patterns. While basic channel mixing is available, built-in effects and expanded piece selections require a paid upgrade.</p>
 <p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/">bedroomproducersblog.com</a> | <a href="https://bogrendigital.com/products/eloy-drums#free">bogrendigital.com</a></p>
-<br clear="all" />
-
-<h2>George Yohng Releases Free W1 Limiter v3.1 as Open Source</h2>
-<a name="story-30202"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fw1-limiter-screenshot.1721305999.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Audio developer George Yohng has released version 3.1 of the W1 Limiter plugin for macOS and Windows, transitioning the software to open source under the MIT licence. The complete source code, along with platform build and packaging scripts, is now publicly available on GitHub for developers and users.</p><p>The update introduces a dependency-free, single-header C++17 version called w1fastlimiter designed for software embedding, while ensuring full backward compatibility with older saved presets and sessions. The look-ahead peak limiter retains its standard controls for threshold, ceiling, release, and adaptive release across mono and stereo formats.</p>
-<p>Dec 14 · <a href="https://www.kvraudio.com/news/george-yohng-releases-free-w1-limiter-v3-1-as-open-source---mit-licence-source-code-on-github-70572?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70572">kvraudio.com</a> | <a href="https://www.yohng.com/software/w1limit.html">yohng.com</a></p>
 <br clear="all" />
 
 ---

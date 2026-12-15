@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-15T13:12:00+00:00</updated>
+  <updated>2026-12-15T14:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Bedroom Producers Blog Publishes Roundup of Unusual Free VST Plugins for 2026</title>
+    <link href="https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/::v242</id>
+    <published>2026-12-15T14:14:00+00:00</published>
+    <updated>2026-12-15T14:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog-api.landr.com%2Fwp-content%2Fuploads%2F2024%2F05%2FBest-Free-Delay-VST-Plugins2024Featured.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/">bedroomproducersblog.com</a></small></p><hr/><p>Bedroom Producers Blog has released a curated list detailing eleven of the most unusual free VST plugins introduced throughout 2026. The selection highlights innovative software instruments and audio effects that break away from traditional production tools to offer unique sound design capabilities.</p><p>The roundup covers experimental releases such as physical modeling synthesizers, chaotic modulation plugins utilizing non-repeating mathematical patterns, and unconventional distortion processors. Each featured entry provides producers with distinctive sonic textures and creative routing options without requiring financial investment.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog-api.landr.com%2Fwp-content%2Fuploads%2F2024%2F05%2FBest-Free-Delay-VST-Plugins2024Featured.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 19:25 UTC | #30342</small>]]></content>
+  </entry>
   <entry>
     <title>Nefoxya's Free Physically Modelled Grand Piano Resonant Grand Reviewed</title>
     <link href="https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/" rel="alternate" />
