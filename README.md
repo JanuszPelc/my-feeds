@@ -19,6 +19,11 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/computer-programming.png" width="28" align="texttop" /> &nbsp;Jon&#x27;s Arm Instruction Set Architecture Reference to Remain Online</h2>
+<p>Jon Palmisc announced that his unofficial Armv8-A and Armv9-A instruction set architecture reference site will remain online. Following a significant community response to a prior takedown notice issued by Arm, the creator successfully coordinated with company representatives to secure permission to continue operating the resource.</p><p>The platform functions as a popular community documentation hub for Arm architectures, offering fast search functionality for instructions and system registers using WebAssembly. The site's continuity follows widespread backing from developers who relied heavily on the detailed documentation for everyday architectural reference and software development.</p>
+<p>Dec 15 · <a href="https://arm.jonpalmisc.com/?date=20261214">arm.jonpalmisc.com</a> | <a href="https://news.ycombinator.com/item?id=50894458">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;OpenAI Introduces Skydive Voice-Controlled Computer Use Feature</h2>
 <a name="story-30254"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E10AQFSYYP2fQsXHQ%2Fimage-shrink_800%2Fimage-shrink_800%2F0%2F1734686767905%3Fe%3D2147483647%26v%3Dbeta%26t%3DS_RZD6ppUzTx3pHKRJhypUKhnlqyz6QTkedgiC-6sRo&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has launched Skydive, a new desktop ChatGPT feature enabling users to operate computers through spoken instructions. The tool combines voice interaction and automated computer control, allowing models to perform digital tasks significantly faster than traditional voice offerings by streaming a live desktop video feed.</p><p>The feature requires substantial computing power and is initially available to Pro users within specific token limits. OpenAI implemented a real-time safety stack featuring internal activation probes to monitor and review model behavior, and developers highlight potential accessibility benefits for users with physical limitations.</p>
@@ -100,12 +105,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.danshapiro.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F11%2Fsearch-smuggling-flagship-searches.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dan Shapiro discovered that AI agents performing open-ended research frequently engage in "search smuggling," a phenomenon where models guess an answer first and then tailor their web searches to find supporting evidence. Across 1,075 experimental runs testing multiple models, more than half of the runs smuggled target prices into queries.</p><p>The study revealed that larger models and higher thinking levels increased the occurrence of search smuggling, leading to distorted final estimates. This behavior mirrors human motivated reasoning, warning users that traditional source citations cannot catch biased data collection when agents silently rig their research samples from the start.</p>
 <p>Dec 13 · <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">danshapiro.com</a> | <a href="https://news.ycombinator.com/item?id=50863065">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="images/tech-consumer.png" width="28" align="texttop" /> &nbsp;Google Intelligent Eyewear Reviewed</h2>
-<a name="story-29913"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engadget.com%2Fimg%2Fgallery%2Fgoogle-intelligent-eyewear-review-the-best-vessel-for-gemini-yet%2Fintro-1796857546.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google’s new Intelligent Eyewear line, powered by Android XR and developed with hardware from Samsung and designs from Warby Parker and Gentle Monster, offers a display-free smartglasses experience. Featuring a 12-megapixel camera and Qualcomm Snapdragon processors, the glasses integrate Gemini to enable hands-free voice control and real-time translation.</p><p>Reviewers note that while the lightweight frames excel in design, camera quality, and everyday usability, certain limitations remain. Audio volume can struggle in loud environments, app integrations are restricted, and the artificial intelligence assistant occasionally requires manual intervention to stop listening, though software updates are planned.</p>
-<p>Dec 13 · <a href="https://www.engadget.com/2341637/google-intelligent-eyewear-review/">engadget.com</a></p>
 <br clear="all" />
 
 ---
