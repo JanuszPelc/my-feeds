@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Apple Begins Shipping First U.S.-Made Mac Minis From Houston</h2>
+<a name="story-30324"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.tomshw.it%2Fstorage%2Fmedia%2F2026%2F02%2F84737%2Fmac-mini-made-in-usa-apple-apre-la-produzione-a-houston-2026-02hhbeiptqgikea4qRtja.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Apple has begun shipping Mac mini computers assembled at its Houston, Texas facility to U.S. customers. Powered by M6 and M5 Pro chips, the desktops represent a major step in the company's domestic manufacturing efforts following a facility expansion announced earlier in the year.</p><p>The Houston site also houses an Advanced Manufacturing Center and follows Apple's $600 billion U.S. investment pledge. While domestic production expands for computers and AI servers, the company continues to navigate international supply chains and trade discussions regarding its overseas manufacturing operations.</p>
+<p>Dec 15 · <a href="https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html">cnbc.com</a> | <a href="https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/">apple.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ylfsdc/apple_begins_mac_mini_final_assembly_in_houston/">r/apple</a></p>
+<br clear="all" />
+
 <h2>007 First Light Exceeds 5 Million Copies Sold</h2>
 <a name="story-30347"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt29dd4b5d48c1fd8d%2F6a197e638bc1ea7b224df755%2FBond_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer IO Interactive announced that its 2026 action-adventure game 007 First Light has surpassed five million copies sold globally across all platforms since launching in May. The studio also revealed plans for upcoming downloadable content.</p><p>The initial expansion, titled Crown of Aleph, is scheduled to launch in February 2027. It will introduce a new mission featuring musician Doja Cat alongside returning actor Lenny Kravitz reprising his role as Bawma.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30196"><img src="https://wsrv.nl/?url=https%3A%2F%2Fquesma.com%2F_astro%2Fkudowa-in-play-poster.CXQd94OF.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Bartosz Kotrys built a 144-square-kilometre 3D open-world video game of his hometown, Kudowa-Zdrój in Poland, largely through voice commands. Utilizing a refurbished 10-year-old Echo Dot connected to a Mac Studio running Codex and OpenClaw, he created a detailed virtual environment featuring local streets, landmarks, and physics-based vehicles.</p><p>The project cost under one hundred dollars for a Codex Pro subscription and took three weeks of spare time. After sharing the link locally, roughly one thousand residents played within the first week. The experiment highlights how modern generative artificial intelligence tools enable individuals to build complex virtual worlds efficiently.</p>
 <p>Dec 14 · <a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/">quesma.com</a> | <a href="https://news.ycombinator.com/item?id=50876644">hacker news</a></p>
-<br clear="all" />
-
-<h2>Apple Outlines 2027 Product Roadmap Including New iPhone and Devices</h2>
-<a name="story-30136"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmemeburn.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fapple-product-roadmap-for-five-iphone-models-through-spring-2027.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Apple is reportedly planning its largest-ever new product cycle for next year, coinciding with the 20th anniversary of the iPhone. The upcoming lineup is expected to feature new hardware additions, alongside a major multitasking overhaul planned for the company's "28" operating systems across its device ecosystem.</p><p>The anticipated product rollout highlights Apple's broader strategic efforts to refresh its hardware offerings and adapt core software architectures for emerging technologies. Meanwhile, competing major technology firms are also preparing substantial hardware and artificial intelligence agent deployments targeting the evolving mobile device market.</p>
-<p>Dec 13 · <a href="https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

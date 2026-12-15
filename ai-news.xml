@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-15T16:37:00+00:00</updated>
+  <updated>2026-12-15T17:45:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>MNT Research Implements Ban on Generative AI in Code Contributions and Community Spaces</title>
+    <link href="https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html" rel="alternate" />
+    <id>https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html::v242</id>
+    <published>2026-12-15T17:45:00+00:00</published>
+    <updated>2026-12-15T17:45:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fredmonk.com%2Fkholterhoff%2Ffiles%2F2026%2F02%2Fgenaipolicylandscape6-8-26.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html">mntre.com</a> | <a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy">lobsters</a></small></p><hr/><p>MNT Research has announced a strict policy prohibiting the use of generative artificial intelligence and large language models for any software or hardware contributions to its open-source repositories. CEO Lucie Hartmann stated that the company's systems and community spaces are intended to serve as a sanctuary from extractivist tech practices.</p><p>The policy also bans generative AI for text or image communication across MNT websites and community channels, with repeat offenders facing bans. While acknowledging that upstream dependencies like the Linux kernel already contain generated code, MNT will actively reject suspicious pull requests to maintain human-driven development and community trust.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fredmonk.com%2Fkholterhoff%2Ffiles%2F2026%2F02%2Fgenaipolicylandscape6-8-26.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 23:01 UTC | #30372</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Reports on Scaling Multi-Agent Teams and Performance Growth</title>
     <link href="https://www.anthropic.com/institute/scaling-agents" rel="alternate" />

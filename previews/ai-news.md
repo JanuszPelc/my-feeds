@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>MNT Research Implements Ban on Generative AI in Code Contributions and Community Spaces</h2>
+<a name="story-30372"><img src="https://wsrv.nl/?url=https%3A%2F%2Fredmonk.com%2Fkholterhoff%2Ffiles%2F2026%2F02%2Fgenaipolicylandscape6-8-26.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MNT Research has announced a strict policy prohibiting the use of generative artificial intelligence and large language models for any software or hardware contributions to its open-source repositories. CEO Lucie Hartmann stated that the company's systems and community spaces are intended to serve as a sanctuary from extractivist tech practices.</p><p>The policy also bans generative AI for text or image communication across MNT websites and community channels, with repeat offenders facing bans. While acknowledging that upstream dependencies like the Linux kernel already contain generated code, MNT will actively reject suspicious pull requests to maintain human-driven development and community trust.</p>
+<p>Dec 15 · <a href="https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html">mntre.com</a> | <a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy">lobsters</a></p>
+<br clear="all" />
+
 <h2>Anthropic Reports on Scaling Multi-Agent Teams and Performance Growth</h2>
 <a name="story-30320"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-research2023-media%2Fimages%2FAgentScaling2_Comparison.width-1250.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic reports that AI software agents significantly outnumber human employees at the company, with tens of thousands of instances collaborating in long-running, open-ended teams. These autonomous agent teams accelerate internal research and development by operating in parallel and coordinating complex workflows without constant human intervention.</p><p>The company introduces a team scaling factor to measure how larger groups of agents accelerate task completion, observing diminishing marginal returns as teams grow. Controlled tests across AI R&amp;D and life sciences indicate that expanding agent teams provides a predictable pathway for scaling overall system capabilities.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30186"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.apmcdn.org%2F60d8eec692255e4e05b2deb17bd704b462bf2e40%2Funcropped%2F119666-20141007-bulletmachine01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Local police agencies are increasingly utilizing an artificial intelligence program developed by Revelen to rapidly trace bullet shell casings from crime scenes in minutes. While the company maintains that human experts verify all generated matches, critics and skeptics warn that the technology risks leading to premature validation and rubber-stamping of results.</p><p>The adoption highlights the growing integration of AI tools into law enforcement and investigative work, as departments look for faster ways to process ballistic evidence. However, the reliance on automated systems for high-stakes criminal investigations continues to spark debate over accuracy, oversight, and the potential risks of algorithmic errors in forensic science.</p>
 <p>Dec 14 · <a href="https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html?unlocked_article_code=1.XlE.Vqv3.HL14al_THGHW&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>AI Models Accelerate Proofs for Major Mathematical Open Problems</h2>
-<a name="story-30184"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.proofatlas.ai%2Fassets%2Fcollaboration%2Finvariant-subspace-problem-complex-hilbert-space%2Fscientific-infographic.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In early December 2026, artificial intelligence models developed by companies like OpenAI and Anthropic, alongside human researchers, resolved several major open questions in mathematics. These breakthroughs span algebraic geometry, topology, number theory, and functional analysis, signaling a rapid acceleration in AI-assisted mathematical discovery.</p><p>Key achievements include a counterexample to the invariant subspace problem, a disproof of the four-dimensional smooth Poincaré conjecture, and a massive Lean code contribution resolving singularities in algebraic geometry. Mathematicians describe these rapid algorithmic developments as an unprecedented expansion of the formal mathematical landscape, sparking both awe and debate.</p>
-<p>Dec 14 · <a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/">quantamagazine.org</a></p>
 <br clear="all" />
 
 ---
