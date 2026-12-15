@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;Interconnects Newsletter Details DeepSeek-V4.1-Flash-1214 and Recent Open AI Releases</h2>
+<a name="story-30206"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F09%2F11%2Fdeepseek-v4-1-flash%2F02.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Issue 26 of the Interconnects newsletter examines the latest open-source AI artifacts, headlined by the release of DeepSeek-V4.1-Flash-1214 under an MIT license, alongside new models from Thinking Machines, Qwen, and Moonshot AI. The roundup details technical specifications, benchmark results, and architecture shifts across the evolving ecosystem.</p><p>The report also addresses mounting regulatory pressures facing open-weight models, detailing proposed federal legislation like the SAFE AI Act and the TRACE Act. These bills introduce strict liability shifts, compliance obligations, and potential restrictions for model developers, hosting platforms, and users distributing open weights.</p>
+<p>Dec 15 · <a href="https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek">interconnects.ai</a></p>
+<br clear="all" />
+
 <h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;GitHub Sponsors Facing Criticism Over Delayed and Withheld Developer Payouts</h2>
 <a name="story-30264"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftadhglewis.dev%2Fgithub-sponsors-not-paid%2FAttachments%2F69689637-1E26-4F75-B3C6-05EA0BFE4489.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Tadhg Lewis reports that GitHub Sponsors continues to withhold thousands of dollars from open-source contributors due to persistent payout bugs and ignored support tickets. Lewis highlights multiple instances where accounts were incorrectly locked in manual payout mode past the platform's stated terms of service.</p><p>Despite recent attention on separate billing errors, affected maintainers report prolonged payment delays lasting months without adequate staff communication. Lewis calls on GitHub to proactively resolve the root bug, release all withheld funds, and publish a postmortem addressing these ongoing financial transparency failures.</p>
@@ -100,11 +106,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30003"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Fcontent%2F019d6aa3-b1f7-782f-8c17-67e9de37de72.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Federal Deposit Insurance Corporation Board of Directors approved a final rule implementing the GENIUS Act, establishing a regulatory framework for FDIC-supervised banks to issue payment stablecoins through subsidiaries. The rules outline application procedures, capital minimums, and strict reserve-backing standards to govern bank involvement in the digital asset sector.</p><p>Taking effect on January 18, 2027, the framework mandates 1:1 reserve backing with strict counterparty limits, details redemption requirements, and clarifies that stablecoin reserves held as bank deposits do not receive pass-through deposit insurance. Industry groups welcomed the principles-based approach to reserve management and the exclusion of stablecoin interest restrictions.</p>
 <p>Dec 13 · <a href="https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693">theblock.co</a> | <a href="https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act">fdic.gov</a></p>
-<br clear="all" />
-
-<h2><img src="images/tech-industry.png" width="28" align="texttop" /> &nbsp;ERCOT Report Shows Two-Thirds of Planned Texas Data Centers Lack Customers</h2>
-<p>Two-thirds of the data center projects seeking connections to the Texas power grid do not yet have customers lined up, according to a report from the Electric Reliability Council of Texas. Out of 429 facilities applying for grid access, 286 lack confirmed clients.</p><p>This lack of committed customers highlights potential speculation or uncertainty surrounding the rapid expansion of artificial intelligence infrastructure in the state. Grid operators face growing pressure to manage massive power demand requests while ensuring that proposed projects are commercially viable and capable of moving forward.</p>
-<p>Dec 13 · <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">bloomberg.com</a> | <a href="https://interchange.puc.texas.gov/search/filings/?ControlNumber=59142">interchange.puc.texas.gov</a></p>
 <br clear="all" />
 
 ---

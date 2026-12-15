@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Interconnects Newsletter Details DeepSeek-V4.1-Flash-1214 and Recent Open AI Releases</title>
+    <link href="https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek" rel="alternate" />
+    <id>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek::v242</id>
+    <published>2026-12-14T18:02:00+00:00</published>
+    <updated>2026-12-14T18:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F09%2F11%2Fdeepseek-v4-1-flash%2F02.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek">interconnects.ai</a></small></p><hr/><p>Issue 26 of the Interconnects newsletter examines the latest open-source AI artifacts, headlined by the release of DeepSeek-V4.1-Flash-1214 under an MIT license, alongside new models from Thinking Machines, Qwen, and Moonshot AI. The roundup details technical specifications, benchmark results, and architecture shifts across the evolving ecosystem.</p><p>The report also addresses mounting regulatory pressures facing open-weight models, detailing proposed federal legislation like the SAFE AI Act and the TRACE Act. These bills introduce strict liability shifts, compliance obligations, and potential restrictions for model developers, hosting platforms, and users distributing open weights.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F09%2F11%2Fdeepseek-v4-1-flash%2F02.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 00:05 UTC | #30206</small>]]></content>
+  </entry>
+  <entry>
     <title>DeepSeek API Updates to V4.1-Flash-1214</title>
     <link href="https://api-docs.deepseek.com/zh-cn/updates/" rel="alternate" />
     <id>https://api-docs.deepseek.com/zh-cn/updates/::v242</id>

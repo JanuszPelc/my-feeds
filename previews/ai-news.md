@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Interconnects Newsletter Details DeepSeek-V4.1-Flash-1214 and Recent Open AI Releases</h2>
+<a name="story-30206"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F09%2F11%2Fdeepseek-v4-1-flash%2F02.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Issue 26 of the Interconnects newsletter examines the latest open-source AI artifacts, headlined by the release of DeepSeek-V4.1-Flash-1214 under an MIT license, alongside new models from Thinking Machines, Qwen, and Moonshot AI. The roundup details technical specifications, benchmark results, and architecture shifts across the evolving ecosystem.</p><p>The report also addresses mounting regulatory pressures facing open-weight models, detailing proposed federal legislation like the SAFE AI Act and the TRACE Act. These bills introduce strict liability shifts, compliance obligations, and potential restrictions for model developers, hosting platforms, and users distributing open weights.</p>
+<p>Dec 14 · <a href="https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek">interconnects.ai</a></p>
+<br clear="all" />
+
 <h2>DeepSeek API Updates to V4.1-Flash-1214</h2>
 <a name="story-30271"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn3.ldstatic.com%2Foriginal%2F4X%2F8%2Fa%2Fc%2F8ac335874a29771d129b9f841857379ac6f2daed.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>DeepSeek has released the DeepSeek-V4.1-Flash-1214 update for its API, web, and app platforms, introducing performance improvements and enhanced features. The updated model builds on joint training with Nvidia GPUs and Ascend 950DT hardware, maintaining existing pricing while improving benchmark scores across various coding and mathematical evaluation tasks.</p><p>The new version features enhanced autonomous computer use capabilities, allowing agents to execute complex, long-range background operations through supported frameworks. Additionally, parallel tool calls significantly reduce end-to-end task execution times by minimizing the number of tool round-trips required during multi-step reasoning and project building workflows.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30013"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscottmax.com%2Fwp-content%2Fuploads%2F2023%2F08%2Fimage-36.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has released TensorFlow 2.22 with the announcement that future development will focus exclusively on critical bug fixes and dependency updates rather than new features. The update introduces support for Python 3.14 and updated CUDA toolkits, signaling a shift in the long-standing machine learning library's lifecycle.</p><p>The decision marks a major milestone in the decade-long competition between machine learning frameworks, with PyTorch largely capturing the preference of AI researchers and developers. Google recommends transitioning generative AI workloads to alternatives like Keras, JAX, or PyTorch on its Tensor Processing Units.</p>
 <p>Dec 11 · <a href="https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937">theregister.com</a> | <a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/">developers.googleblog.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yhxysn/pour_one_out_for_tensorflow_as_google_stops/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50860741">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenFace Launches Decentralized Archive for Open-Source AI Models</h2>
-<p>OpenFace is a decentralized, MIT-licensed platform designed to permanently preserve open-source AI models and datasets without central storage. It distributes verified archives using BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors to maintain reliable long-term access for the artificial intelligence community.</p><p>The system offers command-line tools that allow users to pull verified model weights, seed their Hugging Face cache, or operate independent mirrors on virtual private servers. It also incorporates automated stream-hashing to process public repositories and prioritize endangered archives based on active network copies.</p>
-<p>Dec 11 · <a href="https://openface.co/">openface.co</a> | <a href="https://news.ycombinator.com/item?id=50850418">hacker news</a></p>
 <br clear="all" />
 
 ---

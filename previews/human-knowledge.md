@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>New Zealand Science System Reforms Lack Adequate Impact Evaluation Data</h2>
+<a name="story-30252"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fsync%2Fv2%2FD4E27AQHr0kEMCOjp6g%2Farticleshare-shrink_800%2Farticleshare-shrink_800%2F0%2F1719646277941%3Fe%3D2147483647%26v%3Dbeta%26t%3D6Kay4CrJ78y9HDpFRjvCI5uKyvB4pLIP_0hdr34BUoI&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>New Zealand is undergoing a sweeping overhaul of its science and research funding system, replacing long-standing programs like the Endeavour and Marsden funds with priorities more closely aligned with government goals. However, a recent analysis suggests the reforms rely on limited data and lack robust evidence regarding past research returns.</p><p>While evaluations of previous funding pools point to positive economic and workforce impacts, they largely rely on overseas estimates rather than direct domestic measurements. Without rigorous tracking of research outcomes, critics argue the government risks increasing central direction without knowing whether the new system will outperform its predecessor.</p>
+<p>Dec 14 · <a href="https://theconversation.com/nz-is-transforming-its-science-system-but-how-will-we-know-if-the-reforms-work-297974">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Researchers Discover Evidence of Explosive Volcanic Eruptions in Mariana Trench</h2>
 <a name="story-30241"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb2%2F36%2Fb3%2Fb236b336b25c3d27396ad9cf5b489383.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers exploring the Challenger Deep in the Mariana Trench at depths of 6.5 kilometers recovered rocks containing pyroclastic deposits and welded tuffs. These findings provide evidence of explosive volcanic activity deep in the ocean, where extreme water pressure typically prevents gases from expanding and driving such eruptions.</p><p>The team hypothesizes that supercritical fluids separating from magma at high pressures helped fragment the lava despite immense water column weight. Understanding these mechanisms helps geologists interpret ancient seafloor rocks and provides insights into supercritical fluid behavior across various geological and engineering applications.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30096"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia-cldnry.s-nbcnews.com%2Fimage%2Fupload%2Ft_fit-760w%2Cf_avif%2Cq_auto%3Abest%2Frockcms%2F2026-12%2F261203-online-gambling-addiction-main-v2-cs-c3eefc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An NBC News investigation reveals that New Jersey's eight-year online gambling boom has driven many residents into severe debt, compulsive addiction, and financial ruin. Utilizing exclusive data, the report highlights how accessible digital sports betting and casino apps have led individuals to drain savings and compromise their personal lives.</p><p>The findings underscore growing concerns over the societal costs of legalized digital wagering as states across the country increasingly embrace online betting. While proponents point to tax revenue and economic growth, public health advocates warn that ubiquitous smartphone access accelerates compulsive behaviors and deepens financial vulnerabilities among players.</p>
 <p>Dec 12 · <a href="https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631">nbcnews.com</a></p>
-<br clear="all" />
-
-<h2>Casey Handmer Finds Reused Images in Alzheimer&#x27;s Research Papers</h2>
-<a name="story-30112"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbigthink.com%2Fwp-content%2Fuploads%2F2026%2F04%2FCasey-Handmar-profile-01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researcher Casey Handmer used an AI-assisted image-matching engine to audit open-access papers from the top 200 most-cited Alzheimer's research groups. The analysis identified apparent image recycling and data duplication across multiple prominent publications, building on a field already plagued by high-profile scandals and retractions.</p><p>While the audit highlights widespread potential errors rather than definitively proving deliberate fraud, it underscores persistent vulnerabilities in a heavily funded research area that has struggled with slow progress and unreliable data. Handmer notes that automated tools make such large-scale literature screenings exponentially faster and cheaper.</p>
-<p>Dec 12 · <a href="https://science.caseyhandmer.com/alzheimers/">science.caseyhandmer.com</a> | <a href="https://news.ycombinator.com/item?id=50870018">hacker news</a></p>
 <br clear="all" />
 
 ---

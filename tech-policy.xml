@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
+    <title>Ethan Marcotte Examines Privacy Fatigue and Surveillance in Design Software</title>
+    <link href="https://ethanmarcotte.com/wrote/no-home/" rel="alternate" />
+    <id>https://ethanmarcotte.com/wrote/no-home/::v242</id>
+    <published>2026-12-14T18:03:00+00:00</published>
+    <updated>2026-12-14T18:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.k2bindia.com%2Fwp-content%2Fuploads%2F2017%2F06%2Fethan-marcotte-v1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ethanmarcotte.com/wrote/no-home/">ethanmarcotte.com</a> | <a href="https://lobste.rs/s/ov9kqg/no_home">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50894248">hacker news</a></small></p><hr/><p>Designer and author Ethan Marcotte reflects on encountering a microphone icon in a design application interface, which triggered immediate concerns about audio surveillance, data harvesting, and model training. Although the prompt did not represent active recording, the experience highlighted growing anxiety around built-in surveillance features in everyday professional software.</p><p>Marcotte argues that product features reveal organizational priorities and corporate ethics regarding user privacy. He expresses widespread exhaustion with the constant navigation of end-user agreements, permission requests, and artificial intelligence opt-outs, describing modern computing environments as increasingly intrusive spaces where basic digital safety requires exhausting vigilance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.k2bindia.com%2Fwp-content%2Fuploads%2F2017%2F06%2Fethan-marcotte-v1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 00:08 UTC | #30272</small>]]></content>
+  </entry>
+  <entry>
     <title>Labor Unions Warn 2028 Democratic Candidates Against Banning Data Centers</title>
     <link href="https://www.axios.com/2026/12/13/unions-democrats-data-centers" rel="alternate" />
     <id>https://www.axios.com/2026/12/13/unions-democrats-data-centers::v242</id>
