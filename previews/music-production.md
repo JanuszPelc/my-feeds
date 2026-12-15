@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>GForce&#x27;s Oberheim OB-EZ Synthesizer Plugin Free Until January 12</h2>
+<a name="story-30330"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPJI24uOEsak%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>GForce Software's Oberheim OB-EZ, a simplified version of its OB-E eight-voice emulation normally priced at $79.99, is available at no cost through January 12, 2027. Released in February 2024, OB-EZ uses the same synth engine as OB-E but exposes a single set of controls for all eight voices rather than individual module programming.</p><p>It ships with over 260 of OB-E's 700-plus presets and omits keyboard splits, the eight-step sequencer and drum mode, while retaining filter and envelope controls, stereo delay and reverb, and a Vintage knob that models inter-module calibration drift. Patches transfer to OB-E on upgrade; it runs VST2, VST3, AAX and AU, and buyers of OB-E already hold an OB-EZ license.</p>
+<p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/gforces-oberheim-ob-ez-free/">bedroomproducersblog.com</a> | <a href="https://www.gforcesoftware.com/product/ob-ez/">gforcesoftware.com</a></p>
+<br clear="all" />
+
 <h2>Sinevibes Releases Drift 4.0, a Free Lorenz-Based Modulation Effect for AU, VST3 and AAX</h2>
 <a name="story-30312"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsinevibesdrift-v4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sinevibes has released version 4.0 of Drift, its wind turbulence simulator, for macOS, Windows and Linux in VST3, AU and AAX formats at no cost. The plugin is built on a digital model of the Lorenz system, a three-dimensional fractal oscillator used to model gas and liquid flow, including weather prediction.</p><p>Drift generates three correlated, endlessly evolving X, Y and Z signals, each with its own routing selector and bipolar depth control, feeding five processing parameters: pitch, filter, flanger, level and pan. Lag filters on all continuous parameters keep adjustments smooth, and mono-to-mono, mono-to-stereo and stereo-to-stereo configurations are supported.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmidibro2_ai-settings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MidiBro 2, the MIDI file browser and manager from ivoschi, has been updated to version 2.3, adding an MCP interface that lets Claude or ChatGPT/Codex control the software through plain-language requests. A new "AI Assistants" tab connects either assistant with one click.</p><p>Through MCP, the assistants can find hooks, create chords, transform rhythms, split files, set drum mappings and transpose files to a key, plus batch rename and suggest genres — all requiring confirmation and reversible via undo. Other additions include a "Chord Generator" variation method that fits a chord track to a melody, improved hook detection, folder drag and drop, and bug fixes.</p>
 <p>Dec 14 · <a href="https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504">kvraudio.com</a> | <a href="https://ivoschi.com/midibro/">ivoschi.com</a></p>
-<br clear="all" />
-
-<h2>SampleScience Releases Kaleodoscopic Sounds, a Free Analog Ambient Instrument</h2>
-<a name="story-30188"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsamplescience_kaleodoscopic_sounds_screenshot_plugin_vst_vst3_au.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Kaleodoscopic Sounds contains 10 multi-sampled analog synthesizer and vintage guitar pedal sounds, offered as a free VST, VST3 and AU plug-in for Windows and macOS via registration or donation. Built-in processing includes distortion, delay, chorus, reverb, multi-LFO, preamp, hi/lo-pass filters, ADSR, glide and poly, legato and mono modes.</p><p>Dedicated versions target third-party samplers, including Decent Sampler, AudioModern Soundbox, Kontakt 5+ (full version required), Sforzando and Serum 2, with custom interfaces extending support to Linux, iOS/iPadOS and Pro Tools users. The library cites Boards of Canada, Tycho and Tangerine Dream as aesthetic references.</p>
-<p>Dec 14 · <a href="https://www.kvraudio.com/news/samplescience-releases-kaleodoscopic-sounds---free-analog-ambient-instrument-70545?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70545">kvraudio.com</a> | <a href="https://www.samplescience.info/2026/12/kaleodoscopic-sounds.html">samplescience.info</a></p>
 <br clear="all" />
 
 ---
