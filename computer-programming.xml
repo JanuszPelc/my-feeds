@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Antigravity CLI Background Task Logging Causes Severe Write Amplification</title>
+    <link href="https://github.com/google-antigravity/antigravity-cli/issues/1641" rel="alternate" />
+    <id>https://github.com/google-antigravity/antigravity-cli/issues/1641::v242</id>
+    <published>2026-12-14T22:13:00+00:00</published>
+    <updated>2026-12-14T22:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F20959584%2F42944138-885a5d8c-8b6d-11e8-9d5a-904a611fe8e6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/google-antigravity/antigravity-cli/issues/1641">github.com</a> | <a href="https://news.ycombinator.com/item?id=50888073">hacker news</a></small></p><hr/><p>Antigravity CLI and its underlying language server rewrite background task log files in full on every progress update, typically once per second. This behavior results in massive write amplification, accumulating hundreds of gigabytes of disk writes over extended sessions and accelerating solid-state drive wear across Linux, Windows, and macOS systems.</p><p>Users and contributors documented the issue across multiple versions, noting that incremental append-only writes using O_APPEND could eliminate full-file rewrites. The problem is exacerbated by related database SQLite write behaviors, prompting calls for immediate implementation of append-only logging and configurable file size caps to protect hardware storage.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F20959584%2F42944138-885a5d8c-8b6d-11e8-9d5a-904a611fe8e6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 03:32 UTC | #30283</small>]]></content>
+  </entry>
+  <entry>
     <title>Kate Bolin Advocates Hand-Coded Plain HTML Websites in HTMHell Essay</title>
     <link href="https://www.htmhell.dev/adventcalendar/2026/11/" rel="alternate" />
     <id>https://www.htmhell.dev/adventcalendar/2026/11/::v242</id>

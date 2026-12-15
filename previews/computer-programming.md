@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Antigravity CLI Background Task Logging Causes Severe Write Amplification</h2>
+<a name="story-30283"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F20959584%2F42944138-885a5d8c-8b6d-11e8-9d5a-904a611fe8e6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Antigravity CLI and its underlying language server rewrite background task log files in full on every progress update, typically once per second. This behavior results in massive write amplification, accumulating hundreds of gigabytes of disk writes over extended sessions and accelerating solid-state drive wear across Linux, Windows, and macOS systems.</p><p>Users and contributors documented the issue across multiple versions, noting that incremental append-only writes using O_APPEND could eliminate full-file rewrites. The problem is exacerbated by related database SQLite write behaviors, prompting calls for immediate implementation of append-only logging and configurable file size caps to protect hardware storage.</p>
+<p>Dec 14 · <a href="https://github.com/google-antigravity/antigravity-cli/issues/1641">github.com</a> | <a href="https://news.ycombinator.com/item?id=50888073">hacker news</a></p>
+<br clear="all" />
+
 <h2>Kate Bolin Advocates Hand-Coded Plain HTML Websites in HTMHell Essay</h2>
 <a name="story-30273"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fs3.timetoast.com%2Fpublic%2Fuploads%2Fphoto%2F12139350%2Fimage%2Fcf8fbd604618e5f5fdb31d9be8c32a3c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In an HTMHell advent calendar essay, web writer Kate Bolin advocates returning to hand-coded, plain HTML websites reminiscent of the mid-1990s web. She argues that modern web development has become overly complicated with heavy frameworks, acronyms, and unnecessary tooling that bloat web pages.</p><p>Bolin highlights the practical benefits of simple text-based websites, emphasizing vastly reduced file sizes, enhanced security due to a lack of server-side data collection, foolproof accessibility, and effortless portability across hosting providers. She contends that lightweight markup provides a faster and more reliable user experience.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30137"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdl.memuplay.com%2Fnew_market%2Fimg%2Fcom.tt.my.pets.cat.simulator.catsim.kitties.wildcraft.life.escape.sc0.2024-07-24-23-45-36.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cat Petting Simulator is a free browser-based game that allows users to virtually stroke a cat's head and back or drag its tail to stretch it. Designed as a simple and relaxing interactive experience, the title provides straightforward controls for players seeking a casual digital diversion.</p><p>Players can also use keyboard shortcuts, pressing the spacebar to pet the cat's back and the T key to interact with its tail. Created by developer @zubububu, the project has since inspired similar animal-themed spin-off versions featuring alternative creatures like horses and rabbits for web browsers.</p>
 <p>Dec 13 · <a href="https://pet-the-cat.pages.dev/">pet-the-cat.pages.dev</a> | <a href="https://news.ycombinator.com/item?id=50869171">hacker news</a></p>
-<br clear="all" />
-
-<h2>Advent of NT 4: Solving Advent of Code 2026 in Java 1.3.1 on Windows NT 4</h2>
-<a name="story-30135"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmovq.de%2Fblog%2Fpostings%2F2026-12-12%2F0%2Fdesk.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A developer solved the 2026 Advent of Code programming puzzles using Java 1.3.1 running on a vintage 1997 Pentium 133 computer with 64 megabytes of RAM. The project continues a personal retro-themed tradition of completing the December challenges on historical operating systems and period-appropriate hardware configurations.</p><p>Setting up the environment involved configuring Windows NT 4 with Service Pack 2, using a local Samba share for data exchange with a modern Linux laptop, and employing text editors like Proton and gVim 5.0. A custom Python proxy handled fetching puzzle inputs, allowing the retro setup to successfully process all twelve days.</p>
-<p>Dec 13 · <a href="https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html">movq.de</a> | <a href="https://lobste.rs/s/rqretg/advent_nt_4">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50888384">hacker news</a></p>
 <br clear="all" />
 
 ---
