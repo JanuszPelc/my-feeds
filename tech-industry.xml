@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-15T10:19:00+00:00</updated>
+  <updated>2026-12-15T12:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo::v242</id>
+    <published>2026-12-15T12:06:00+00:00</published>
+    <updated>2026-12-15T12:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Faigyani.com%2Fwp-content%2Fuploads%2F2026%2F01%2FAds-in-ChatGPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo">bloomberg.com</a></small></p><hr/><p>OpenAI has begun working with Chinese advertising agencies to grow revenue ahead of a widely watched stock market debut next year. In recent months the San Francisco company has partnered with firms including BlueMedia, Meetsocial Group and Tec-Do, which place ads for Chinese companies outside mainland China, a market where ChatGPT is not offered.</p><p>The approach mirrors Meta Platforms and Alphabet's Google, both of which have long used Chinese advertising partners despite not serving ads in China. BlueMedia announced a November partnership to run conversational ChatGPT ad campaigns for Chinese brands targeting overseas customers, while Tec-Do, a technology partner running invitation-only pilots since June, routes advertisers to ChatGPT Ads via its Navos system.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Faigyani.com%2Fwp-content%2Fuploads%2F2026%2F01%2FAds-in-ChatGPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 17:34 UTC | #30293</small>]]></content>
+  </entry>
   <entry>
     <title>Oracle Says It Resold Microsoft's Abandoned GPU Cluster at a 12% Premium</title>
     <link href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/" rel="alternate" />

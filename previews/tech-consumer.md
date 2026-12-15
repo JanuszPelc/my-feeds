@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Producer Desmo Reimagines Lamb of God’s Laid to Rest in 8-Bit</h2>
+<a name="story-30319"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flamb-of-god-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Producer Desmo has shared an 8-bit electronic reimagining of Lamb of God's classic metal track Laid to Rest. Utilizing an Arturia MiniFreak and bitcrushed instrumentation, the viral video blends retro chiptune aesthetics with the aggressive drop-D riffing of the original 2004 recording from Ashes of the Wake.</p><p>The ambitious cover quickly amassed over one million views on Instagram, earning praise from fans who dubbed the style Nintendocore alongside a supportive nod from Lamb of God drummer Art Cruz. Desmo has since teased the possibility of completing the full track following overwhelming online demand.</p>
+<p>Dec 15 · <a href="https://musictech.com/news/music/you-need-to-hear-this-8-bit-reimagining-of-lamb-of-gods-laid-to-rest/">musictech.com</a> | <a href="https://www.instagram.com/reel/DgSk4sEhc61/">instagram.com</a></p>
+<br clear="all" />
+
 <h2>Patreon Reaches $13 Billion in Creator Payouts and Reports Cash-Flow Positive Status</h2>
 <a name="story-30239"><img src="https://wsrv.nl/?url=https%3A%2F%2Fapi.backlinko.com%2Fapp%2Fuploads%2F2021%2F04%2Fpatreon-monthly-creators-earnings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Monetization platform Patreon has surpassed $13 billion in total payouts to creators since its 2013 launch, up from $10 billion a year prior. CEO Jack Conte stated that the company remains cash-flow positive following a workforce restructuring earlier this year that cut 20% of its staff.</p><p>Conte attributed the company's momentum to creators seeking reliable income amid challenges from social media algorithms and artificial intelligence. Patreon currently hosts over 300,000 active creators and 25 million paid memberships, while introducing discovery network features to help drive new subscriber growth across the platform.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30111"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2F3vTLO.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TableTop Beamer is an open-source atmospheric projection mapping tool that uses a ceiling-mounted short-throw projector to overlay dynamic animations onto tabletop board games. Users can define custom rooms, group areas into clusters, and trigger real-time visual effects like alarms, snowstorms, and space backdrops using a mobile phone.</p><p>Designed with built-in support for games like Nemesis and Frostpunk, the software features automated projection calibration and local object detection via a USB camera. It also includes an optional AI-powered Xeno Player module that tracks physical board states, handles game events, and projects interactive tactical overlays directly onto the table.</p>
 <p>Dec 12 · <a href="https://github.com/McFredward/TableTop-Beamer">github.com</a> | <a href="https://news.ycombinator.com/item?id=50867196">hacker news</a></p>
-<br clear="all" />
-
-<h2>Netflix Secures US Broadcast Rights for 2030 and 2034 FIFA World Cups</h2>
-<a name="story-30021"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.designrush.com%2Farticles%2F954847%2Fconversions%2Fnetflix-fifa-world-cup-details.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Netflix has reportedly secured the US broadcast rights for the 2030 and 2034 FIFA World Cup tournaments in a deal valued between $3.75 billion and $4 billion. The streaming platform outbid competitors by roughly $700 million, shifting major tournament coverage away from traditional television networks.</p><p>Rival broadcaster Fox Sports criticized the agreement, warning that placing the tournament behind an exclusive streaming paywall threatens soccer momentum in the United States and reduces accessibility for fans. Netflix has increasingly pursued major sports rights, despite facing past technical criticisms and subscriber backlash over live broadcasts.</p>
-<p>Dec 11 · <a href="https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/">nypost.com</a></p>
 <br clear="all" />
 
 ---

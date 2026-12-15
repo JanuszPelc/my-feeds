@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO</h2>
+<a name="story-30293"><img src="https://wsrv.nl/?url=https%3A%2F%2Faigyani.com%2Fwp-content%2Fuploads%2F2026%2F01%2FAds-in-ChatGPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI has begun working with Chinese advertising agencies to grow revenue ahead of a widely watched stock market debut next year. In recent months the San Francisco company has partnered with firms including BlueMedia, Meetsocial Group and Tec-Do, which place ads for Chinese companies outside mainland China, a market where ChatGPT is not offered.</p><p>The approach mirrors Meta Platforms and Alphabet's Google, both of which have long used Chinese advertising partners despite not serving ads in China. BlueMedia announced a November partnership to run conversational ChatGPT ad campaigns for Chinese brands targeting overseas customers, while Tec-Do, a technology partner running invitation-only pilots since June, routes advertisers to ChatGPT Ads via its Navos system.</p>
+<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Oracle Says It Resold Microsoft&#x27;s Abandoned GPU Cluster at a 12% Premium</h2>
 <a name="story-30290"><img src="https://wsrv.nl/?url=https%3A%2F%2F247wallst.com%2Fwp-content%2Fuploads%2F2025%2F12%2Foracle-orcl-q2-earnings-live-coverage-and-analysis-1765398849384.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>On its Q2 FY27 earnings call, Oracle confirmed that Microsoft had declined to renew a large GPU cluster contract, and co-CEO Clay Magouyrk said Oracle resold the capacity before the machines were returned — at a 12% premium to what Microsoft had paid. A new unnamed customer received the re-provisioned cluster in 6.5 hours.</p><p>Magouyrk framed the episode as evidence Oracle's data center buildout will pay off, a message aimed at analysts worried about OpenAI's ability to fund its hundreds of billions of dollars of Oracle commitments. Oracle also said it signed another $42 billion in customer contracts during the quarter, including deals involving Google and Meta. Microsoft's wind-down was first reported by Bloomberg in November.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30176"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ookla.com%2Fs%2Fmedia%2F2024%2F10%2FMeta-Global-Reports-720x405.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta Platforms services including Instagram, Facebook, WhatsApp, Threads, Messenger, and Muse experienced a widespread outage affecting thousands of users across the United States, Europe, and Asia. The service disruption began late Sunday night around 11:35 PM Eastern Time, prompting a surge in user complaints tracked by Downdetector.</p><p>Normal operations for the impacted social media platforms and messaging applications were gradually restored early Monday morning. Meta has not yet released a detailed technical explanation regarding the root cause behind the multi-platform service disruption, which temporarily cut off connectivity for users globally across multiple regions.</p>
 <p>Dec 14 · <a href="https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>LiteLLM Raises $24.7 Million in Series A Funding for AI Routing</h2>
-<a name="story-30171"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Fw_520%2Ch_272%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91ae0405-f881-458b-8e78-9b465e11637c_1920x1080.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>LiteLLM has secured $24.7 million in combined seed and Series A funding led by Kleiner Perkins to expand its open-source AI routing and gateway platform. The service helps enterprise organizations manage model access, control operational spending, and seamlessly switch between various commercial and open-source large language models.</p><p>Investor interest in model-switching infrastructure has surged following major market activity, notably Stripe's acquisition of OpenRouter. LiteLLM reports that its annual recurring revenue has grown past $25 million, driven by widespread adoption among more than half of the Fortune 500 companies utilizing its backend tools.</p>
-<p>Dec 14 · <a href="https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing">axios.com</a> | <a href="https://docs.litellm.ai/blog/series-a-and-platform-teams">docs.litellm.ai</a></p>
 <br clear="all" />
 
 ---
