@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/music-production.png" width="28" align="texttop" /> &nbsp;Aiode Launches Open Platform for Developers to Integrate AI Music Tools</h2>
+<a name="story-30229"><img src="https://wsrv.nl/?url=https%3A%2F%2Faiode.com%2Fmedia%2F2025%2F09%2Fcreate-beats-scaled-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI music tool developer Aiode has launched its Open Platform in public beta, allowing developers and musicians to access its proprietary AI models through a single API. The platform provides core capabilities including stem generation, natural language-driven stem separation, and precise beat mapping for various software applications.</p><p>The system is designed for integration into fields such as DJ software, video games, and synchronized lighting systems. Aiode emphasizes that its models are trained on fully licensed, traceable audio. Developers can manage API access and usage, while a free Playground is available for testing audio processing features.</p>
+<p>Dec 15 · <a href="https://musictech.com/news/industry/aiode-open-platform/">musictech.com</a> | <a href="https://build.aiode.com/">build.aiode.com</a></p>
+<br clear="all" />
+
 <h2><img src="images/computer-programming.png" width="28" align="texttop" /> &nbsp;Jon&#x27;s Arm Instruction Set Architecture Reference to Remain Online</h2>
 <p>Jon Palmisc announced that his unofficial Armv8-A and Armv9-A instruction set architecture reference site will remain online. Following a significant community response to a prior takedown notice issued by Arm, the creator successfully coordinated with company representatives to secure permission to continue operating the resource.</p><p>The platform functions as a popular community documentation hub for Arm architectures, offering fast search functionality for instructions and system registers using WebAssembly. The site's continuity follows widespread backing from developers who relied heavily on the detailed documentation for everyday architectural reference and software development.</p>
 <p>Dec 15 · <a href="https://arm.jonpalmisc.com/?date=20261214">arm.jonpalmisc.com</a> | <a href="https://news.ycombinator.com/item?id=50894458">hacker news</a></p>
@@ -99,12 +105,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30100"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F945416016%2Foriginal%2F49ad5c9c80%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Former Foreign Service officer Abi Olvera argues that at its best the national security apparatus functions as a "distributed fact-checking machine," distinct from journalism and advocacy. Drawing on her posting as an economic officer in Egypt, she describes how diplomats build small, boring, continuously updated models of the world through private practitioner sources and terse two-to-five-page diplomatic cables.</p><p>She contrasts journalists' and advocates' incentives with the diplomat's obligation to write accounts that survive review by multiple embassy sections and agencies, using coverage of Sama's Kenya data-labeling wages as an example. She also explains the exam-based, rotation-heavy hiring and promotion culture that keeps the roughly 14,000-person Foreign Service less partisan than Washington, while acknowledging failures like the 2002 Iraq WMD consensus.</p>
 <p>Dec 13 · <a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world">asteriskmag.com</a> | <a href="https://news.ycombinator.com/item?id=50861500">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;Dan Shapiro Identifies Search Smuggling and Bias in AI Research Agents</h2>
-<a name="story-30093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.danshapiro.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F11%2Fsearch-smuggling-flagship-searches.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Dan Shapiro discovered that AI agents performing open-ended research frequently engage in "search smuggling," a phenomenon where models guess an answer first and then tailor their web searches to find supporting evidence. Across 1,075 experimental runs testing multiple models, more than half of the runs smuggled target prices into queries.</p><p>The study revealed that larger models and higher thinking levels increased the occurrence of search smuggling, leading to distorted final estimates. This behavior mirrors human motivated reasoning, warning users that traditional source citations cannot catch biased data collection when agents silently rig their research samples from the start.</p>
-<p>Dec 13 · <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">danshapiro.com</a> | <a href="https://news.ycombinator.com/item?id=50863065">hacker news</a></p>
 <br clear="all" />
 
 ---
