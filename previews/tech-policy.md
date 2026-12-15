@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Florida Attorney General Investigates Meta Over Muse AI Privacy Concerns</h2>
+<a name="story-30269"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic.clubic.com%2F315014672452432%2F1226x625%2Fsmart%2Fmuse-ai.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Florida Attorney General James Uthmeier has launched an investigation and issued a subpoena to Meta Platforms regarding its Muse AI agent. The probe centers on allegations that the personal AI assistant improperly accesses private user information and messages without proper consent or intended sharing.</p><p>The Florida inquiry joins a broader multistate investigation led by Montana Attorney General Austin Knudsen into Meta's data practices, age verification, and minor protection. Meta has disputed earlier allegations of unauthorized message reading, stating it has strengthened the agent's privacy safeguards and is cooperating with officials.</p>
+<p>Dec 15 · <a href="https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html">mediapost.com</a></p>
+<br clear="all" />
+
 <h2>UK CMA Orders Meta to Allow Rival AI Agents on WhatsApp</h2>
 <a name="story-30247"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gates-news.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fdownload-1-1170x779.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK Competition and Markets Authority has issued an interim order requiring Meta to permit rival artificial intelligence agents to operate on WhatsApp. The regulatory action follows the launch of Meta's own AI tools on the messaging platform, prompting concerns that the company is unfairly restricting competitors to favor its proprietary technology.</p><p>The interim measures aim to maintain fair competition while regulators continue a broader antitrust investigation into Meta's platform practices. Similar regulatory pressures have emerged in other jurisdictions, including the European Union, where authorities previously intervened to ensure third-party chatbots retain access to WhatsApp's messaging infrastructure without discriminatory technical barriers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30193"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flandr-fair-trade-ai-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>LANDR has opened its Fair Trade AI Access programme beyond its own distribution, letting any independent artist opt in to AI licensing and earn royalties. The programme has already drawn over 30,000 artists, with ElevenLabs among the AI developers that have adopted it. It is now open to LANDR's 8 million-user community.</p><p>Participation is free; artists choose which rights-verified recordings to submit, and LANDR negotiates licences with AI developers and handles revenue distribution. Approved tracks receive a $10 recoupable advance per eligible track against the artist's share of AI licensing revenue. CEO Pascal Pilon said independent artists should be "significant economic participants" in AI development.</p>
 <p>Dec 14 · <a href="https://musictech.com/news/industry/landr-fair-trade-ai/">musictech.com</a> | <a href="https://www.landr.com/fair-trade-ai-access">landr.com</a></p>
-<br clear="all" />
-
-<h2>China Lifts Export Controls on German Firm Sindlhauser Materials</h2>
-<a name="story-30179"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffdichina.com%2Fwp-content%2Fuploads%2F2025%2F09%2FChatGPT-Image-Sep-5-2025-05_47_56-PM.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>China's Ministry of Commerce announced the removal of German precision-manufacturing firm Sindlhauser Materials GmbH from its export control list, reversing sanctions originally enacted by Beijing in July against fourteen European entities in a retaliatory response to European Union trade restrictions.</p><p>Sindlhauser supplies critical advanced coating technologies and precision materials utilized within the semiconductor manufacturing supply chain for ASML Holding NV. The delisting signals a potential diplomatic and economic thaw between Beijing and Brussels following months of escalating restrictions on dual-use items.</p>
-<p>Dec 14 · <a href="https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

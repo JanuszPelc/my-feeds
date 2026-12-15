@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-15T00:55:00+00:00</updated>
+  <updated>2026-12-15T00:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Cloudflare Signs Seven-Year, $8.6 Billion AI Computing Infrastructure Deal</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab::v242</id>
+    <published>2026-12-15T00:57:00+00:00</published>
+    <updated>2026-12-15T00:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstartupfortune.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-agents-cloudflare-cpu-compute-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">sec.gov</a></small></p><hr/><p>Cloudflare Inc. announced a seven-year agreement valued at more than $8.6 billion with an unnamed US-based artificial intelligence company to provide dedicated computing infrastructure. The deal represents Cloudflare's first major agreement to allocate hardware capacity specifically to a single enterprise customer.</p><p>The agreement includes a $7.9 billion contract for central processing unit infrastructure designed to support high-volume AI-powered workflows. It also features a prepaid credit expansion exceeding $750 million in cloud services, utilizing flexible commercial structures intended to help scale next-generation autonomous artificial intelligence agents.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstartupfortune.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-agents-cloudflare-cpu-compute-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 09:13 UTC | #30270</small>]]></content>
+  </entry>
   <entry>
     <title>Nscale Explored Merger With Ionic Digital Amid Financial Pressures</title>
     <link href="https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/" rel="alternate" />

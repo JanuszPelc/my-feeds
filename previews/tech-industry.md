@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Cloudflare Signs Seven-Year, $8.6 Billion AI Computing Infrastructure Deal</h2>
+<a name="story-30270"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstartupfortune.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-agents-cloudflare-cpu-compute-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cloudflare Inc. announced a seven-year agreement valued at more than $8.6 billion with an unnamed US-based artificial intelligence company to provide dedicated computing infrastructure. The deal represents Cloudflare's first major agreement to allocate hardware capacity specifically to a single enterprise customer.</p><p>The agreement includes a $7.9 billion contract for central processing unit infrastructure designed to support high-volume AI-powered workflows. It also features a prepaid credit expansion exceeding $750 million in cloud services, utilizing flexible commercial structures intended to help scale next-generation autonomous artificial intelligence agents.</p>
+<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab">bloomberg.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>Nscale Explored Merger With Ionic Digital Amid Financial Pressures</h2>
 <a name="story-30266"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.biggo.com%2F3Zg3zk0mfbHWUbBRtR9ncckIQxFjMVlbaZ64dIQjn5s%2Ffit%2F1720%2F0%2Fsm%2F0%2FaHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTA2LzBlZWVjY2YxLTA0ZTAtNGE0MS1hMTc5LTU3MzQzZjY3YzI4MF8xNzgyODEzOTk0X2RlZmF1bHQuanBn.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>British artificial intelligence cloud provider Nscale recently explored a merger with its data-center partner Ionic Digital to secure a public stock market listing and access substantial cash reserves. However, the discussions recently concluded without an agreement as financial and funding pressures mounted on the firm.</p><p>The contemplated reverse merger highlights the intensive capital demands facing emerging artificial intelligence infrastructure companies. Nscale and Ionic Digital share an existing lease relationship in Texas, though transaction talks ultimately faltered amid broader industry financing challenges and rising scaling costs.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30138"><img src="https://wsrv.nl/?url=https%3A%2F%2Fviking.style%2Fwp-content%2Fuploads%2F2023%2F04%2FVikings-Origin.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI-generated videos and songs featuring Viking themes, colloquially known as Viking slop, are circulating widely on social media platforms like TikTok. These synthetic tracks and clips often depict emotional scenes of fathers and sons preparing for battle, pulling millions of views and blending catchy audio with fabricated historical narratives.</p><p>Historians and medieval scholars note that this imagery mirrors far-right and white supremacist co-optation of Norse symbolism, emphasizing a toxic masculine archetype protecting an idealized West against perceived threats. Critics warn that such polished generative AI content accelerates the passive adoption of historical misinformation among unsuspecting internet audiences.</p>
 <p>Dec 13 · <a href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Sonera Raises $126 Million in Growth Investment from Silversmith</h2>
-<a name="story-30117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fventureburn.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSonera-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Communications technology firm Sonera has secured $126 million in growth capital from Silversmith to expand its compliance and outbound call deliverability platform. The company also announced the appointment of Chris Hecht, a former executive at Databricks and Salesforce, as its new chief executive officer.</p><p>The funding will support the rollout of OneSonera, a unified platform combining compliance, deliverability, and customer engagement tools designed for enterprise communications and emerging AI agents. Formed through the merger of Contact Center Compliance and Pure CallerID, Sonera screens billions of phone numbers monthly to help businesses manage regulatory risks.</p>
-<p>Dec 13 · <a href="https://ventureburn.com/sonera-raises-126m-growth-investment-silversmith/">ventureburn.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-14T22:38:00+00:00</updated>
+  <updated>2026-12-15T00:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Florida Attorney General Investigates Meta Over Muse AI Privacy Concerns</title>
+    <link href="https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html" rel="alternate" />
+    <id>https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html::v242</id>
+    <published>2026-12-15T00:56:00+00:00</published>
+    <updated>2026-12-15T00:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpic.clubic.com%2F315014672452432%2F1226x625%2Fsmart%2Fmuse-ai.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html">mediapost.com</a></small></p><hr/><p>Florida Attorney General James Uthmeier has launched an investigation and issued a subpoena to Meta Platforms regarding its Muse AI agent. The probe centers on allegations that the personal AI assistant improperly accesses private user information and messages without proper consent or intended sharing.</p><p>The Florida inquiry joins a broader multistate investigation led by Montana Attorney General Austin Knudsen into Meta's data practices, age verification, and minor protection. Meta has disputed earlier allegations of unauthorized message reading, stating it has strengthened the agent's privacy safeguards and is cooperating with officials.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic.clubic.com%2F315014672452432%2F1226x625%2Fsmart%2Fmuse-ai.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 09:10 UTC | #30269</small>]]></content>
+  </entry>
   <entry>
     <title>UK CMA Orders Meta to Allow Rival AI Agents on WhatsApp</title>
     <link href="https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/" rel="alternate" />
