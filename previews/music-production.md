@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>MusicDevelopments Updates Syne Modular Additive Synthesizer to Version 1.6</h2>
+<a name="story-30265"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffilters.1576523984.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MusicDevelopments has released version 1.6 of Syne, its advanced modular additive synthesizer. The software instrument is specifically engineered to render between 50,000 and 70,000 partials simultaneously while offering complete individual control over each partial, enabling the creation of intricate sonic textures unattainable through conventional synthesis methods.</p><p>The latest update incorporates a comprehensive internal rework and a new user interface engine, restores online preset capabilities, introduces a dedicated Windows installer, and discontinues the VST2 plugin format. Simultaneously, the company has initiated its annual holiday sale, providing a forty percent discount across its entire software catalog.</p>
+<p>Dec 14 · <a href="https://www.kvraudio.com/news/musicdevelopments-updates-syne-modular-additive-synthesizer-to-v1-6-and-announces-holiday-sale-70575?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70575">kvraudio.com</a> | <a href="https://www.musicdevelopments.com/syne.html">musicdevelopments.com</a></p>
+<br clear="all" />
+
 <h2>Aiode Launches Open Platform for Developers to Integrate AI Music Tools</h2>
 <a name="story-30229"><img src="https://wsrv.nl/?url=https%3A%2F%2Faiode.com%2Fmedia%2F2025%2F09%2Fcreate-beats-scaled-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI music tool developer Aiode has launched its Open Platform in public beta, allowing developers and musicians to access its proprietary AI models through a single API. The platform provides core capabilities including stem generation, natural language-driven stem separation, and precise beat mapping for various software applications.</p><p>The system is designed for integration into fields such as DJ software, video games, and synchronized lighting systems. Aiode emphasizes that its models are trained on fully licensed, traceable audio. Developers can manage API access and usage, while a free Playground is available for testing audio processing features.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30127"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F10%2Frelic-riverflux-1536x439.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>RiverFlux Audio has updated its free Relic effect collection to version 0.5.5, adding the RF-37 tape machine and the RF-3A optical leveling amplifier. These additions expand the total bundle size to 22 plugins, incorporating valve recorder emulation and automatic attack and release compression features.</p><p>The update also introduces a unified Relic Hub window for managing skins and settings, a compressor analysis view, and improved parameter smoothness. Compatible with major plugin formats across Windows, macOS, and Linux, the entire bundle remains available as a free download through the developer's store page.</p>
 <p>Dec 13 · <a href="https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/">bedroomproducersblog.com</a> | <a href="https://shop.riverfluxaudio.com/l/Relic">shop.riverfluxaudio.com</a></p>
-<br clear="all" />
-
-<h2>APU Software Updates Loudness Series to v6.1.7</h2>
-<a name="story-30062"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdemo-sync-720p.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>APU Software has updated its entire Loudness Series—including Loudness Sync, Leveler, TrueGain, Contour, Spectrum Analyzer, Meter, Compressor, Dynamics Optimizer, and Limiter—to version 6.1.7. The update introduces numerous improvements, particularly focusing on ARA stability, memory usage optimization, and bug fixes across multiple Digital Audio Workstations.</p><p>Key changes involve significantly faster analysis times, per-panel sidechain configurations replacing previous companion display options, and crash fixes related to mixed sample rates and multi-channel audio in hosts like Nuendo and REAPER. Additionally, the developers have reset the trial period for all users across the entire plugin suite.</p>
-<p>Dec 12 · <a href="https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v6-1-7-70519?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70519">kvraudio.com</a> | <a href="https://apu.software/release-notes/">apu.software</a></p>
 <br clear="all" />
 
 ---
