@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Oxide Details Technical Review Standards in RFD 801</title>
+    <link href="https://rfd.shared.oxide.computer/rfd/0801" rel="alternate" />
+    <id>https://rfd.shared.oxide.computer/rfd/0801::v242</id>
+    <published>2026-12-15T00:52:00+00:00</published>
+    <updated>2026-12-15T00:52:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Frfd.shared.oxide.computer%2Frfd%2Fimage%2F58%2Fsidecar-functional-diagram.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://rfd.shared.oxide.computer/rfd/0801">rfd.shared.oxide.computer</a> | <a href="https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50895419">hacker news</a></small></p><hr/><p>Oxide's Request for Discussion (RFD) 801 outlines the company's philosophy, values, and practical guidelines for conducting technical reviews. The document emphasizes the primacy of human-reviewed artifacts and grounds the review process in core organizational values such as responsibility, teamwork, rigor, empathy, and versatility.</p><p>The text details multiple review mechanisms, ranging from thorough self-review and asynchronous feedback to pair reviews and targeted synchronous walkthroughs. Additionally, it identifies common review anti-patterns, explicitly cautioning engineers against relying on large language models to generate code comments, review feedback, or responses without adequate human oversight.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Frfd.shared.oxide.computer%2Frfd%2Fimage%2F58%2Fsidecar-functional-diagram.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 07:07 UTC | #30292</small>]]></content>
+  </entry>
+  <entry>
     <title>Jon's Arm Instruction Set Architecture Reference to Remain Online</title>
     <link href="https://arm.jonpalmisc.com/?date=20261214" rel="alternate" />
     <id>https://arm.jonpalmisc.com/?date=20261214::v242</id>

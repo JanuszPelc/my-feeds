@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Oxide Details Technical Review Standards in RFD 801</h2>
+<a name="story-30292"><img src="https://wsrv.nl/?url=https%3A%2F%2Frfd.shared.oxide.computer%2Frfd%2Fimage%2F58%2Fsidecar-functional-diagram.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Oxide's Request for Discussion (RFD) 801 outlines the company's philosophy, values, and practical guidelines for conducting technical reviews. The document emphasizes the primacy of human-reviewed artifacts and grounds the review process in core organizational values such as responsibility, teamwork, rigor, empathy, and versatility.</p><p>The text details multiple review mechanisms, ranging from thorough self-review and asynchronous feedback to pair reviews and targeted synchronous walkthroughs. Additionally, it identifies common review anti-patterns, explicitly cautioning engineers against relying on large language models to generate code comments, review feedback, or responses without adequate human oversight.</p>
+<p>Dec 15 · <a href="https://rfd.shared.oxide.computer/rfd/0801">rfd.shared.oxide.computer</a> | <a href="https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50895419">hacker news</a></p>
+<br clear="all" />
+
 <h2>Jon&#x27;s Arm Instruction Set Architecture Reference to Remain Online</h2>
 <p>Jon Palmisc announced that his unofficial Armv8-A and Armv9-A instruction set architecture reference site will remain online. Following a significant community response to a prior takedown notice issued by Arm, the creator successfully coordinated with company representatives to secure permission to continue operating the resource.</p><p>The platform functions as a popular community documentation hub for Arm architectures, offering fast search functionality for instructions and system registers using WebAssembly. The site's continuity follows widespread backing from developers who relied heavily on the detailed documentation for everyday architectural reference and software development.</p>
 <p>Dec 14 · <a href="https://arm.jonpalmisc.com/?date=20261214">arm.jonpalmisc.com</a> | <a href="https://news.ycombinator.com/item?id=50894458">hacker news</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30156"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgithub.com%2Fmatrixcascade%2FPainterEngine%2Fraw%2Fmaster%2Fimages%2Fl2d.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PainterEngine is an open-source, cross-platform graphics application framework and game engine written entirely in C. It provides developers with a versatile software renderer capable of running on any platform with C compilation support, facilitating the creation of custom graphical applications and independent games.</p><p>Distributed under the BSD-3-Clause license, the project hosts its source code on GitHub alongside a dedicated component market. Developers can access comprehensive documentation, manuals, and community tutorials designed to assist with multi-platform software development, tool creation, and engine integration.</p>
 <p>Dec 13 · <a href="https://www.painterengine.com/">painterengine.com</a> | <a href="https://github.com/matrixcascade/PainterEngine">github.com</a> | <a href="https://lobste.rs/s/cl4baz/painterengine">lobsters</a></p>
-<br clear="all" />
-
-<h2>Multiple Return Values Without Boxing</h2>
-<a name="story-30147"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsmlhelp.github.io%2Fbook%2Fassets%2Fimages%2Fstack-fc9b47abba6f98a6684f330fd0453c55.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Joseph Junker proposes a continuation-passing style technique to return multiple values from a function without boxing objects. Applied to an unfold function in TypeScript, the method avoids object allocation on every function invocation by reusing closure-based callback functions instead of creating temporary structures.</p><p>Benchmarks indicate that this unboxed approach runs approximately 1.29 times faster and yields more predictable execution times by reducing garbage collection pressure. The optimization pattern requires higher-rank polymorphism and provides a situational performance improvement for specific higher-order functions across compatible languages.</p>
-<p>Dec 13 · <a href="https://jnkr.tech/blog/unboxed-multiple-returns">jnkr.tech</a> | <a href="https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50884634">hacker news</a></p>
 <br clear="all" />
 
 ---
