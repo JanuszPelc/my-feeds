@@ -8,10 +8,16 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>NetBox Labs Raises $85 Million in Series C Funding</h2>
+<a name="story-30286"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedevel.com%2Fcontent%2Fimages%2Fsize%2Fw960%2F2024%2F02%2FScreenshot-2024-02-23-at-10.21.28.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>NetBox Labs Inc., a provider of open-source software for network and data center management, has raised $85 million in a Series C funding round. The investment was led by Lead Edge Capital with participation from corporate venture arms including Cisco, IBM, Grafana Labs, and Schneider Electric.</p><p>The company reports significant growth since its previous funding round 18 months ago, driven largely by adoption across artificial intelligence neoclouds. NetBox provides tools for mapping enterprise networks, tracking hardware components, and automating network management tasks through paid cloud and on-premises editions.</p>
+<p>Dec 15 · <a href="https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/">siliconangle.com</a> | <a href="https://netboxlabs.com/news/netbox-labs-85-million-series-c-funding/">netboxlabs.com</a></p>
+<br clear="all" />
+
 <h2>Oracle Says Its AI Build-Out Is Fully Funded Through Fiscal 2030</h2>
 <a name="story-30276"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D12AQFdsd50YDnErg%2Farticle-cover_image-shrink_720_1280%2FB4DZzZjZ0CJsAI-%2F0%2F1773176465558%3Fe%3D2147483647%26v%3Dbeta%26t%3D7kVWO4yvNE_Bzi8qyrhahCnEl_axt-GO3eDJXmWfPzY&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In its fiscal 2027 Q2 report, Oracle said it is fully funded for its fiscal 2027 through 2030 investment cycle, excluding refinancing of existing debt, and announced early completion of its gigawatt-scale Abilene, Texas data center campus. Revenue rose 38% to $22.1 billion, beating estimates, though net income fell 19% to just under $5 billion.</p><p>Remaining performance obligations reached $638 billion, up $115 billion year over year but below the ~$689 billion some analysts expected, and free cash flow was negative $24.4 billion. Oracle is leaning on customers and suppliers, citing $40 billion in customer prepayments, $45 billion in customer-supplied hardware, $25 billion in vendor financing—including an unnamed $15.7 billion committed facility—and a prior $20 billion raise. The stock still trades near its 52-week low.</p>
-<p>Dec 15 · <a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/">techcrunch.com</a> | <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx">investor.oracle.com</a></p>
+<p>Dec 15 · <a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/">techcrunch.com</a> | <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx">investor.oracle.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yl7m2k/oracle_thumbs_its_nose_at_ai_bears_says_its_fully/">r/technology</a></p>
 <br clear="all" />
 
 <h2>ClickHouse Raises $500 Million in Series E Funding and Targets 2028 IPO</h2>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30123"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.globalstartupsinsights.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSetpoint-raises-approximately-330-million-in-growth-equity-from-Hg-to-expand-its-AI-powered-asset-backed-finance-platform-and-enter-European-markets.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Asset-backed finance platform Setpoint has secured approximately $330 million in growth equity from Hg. The funding aims to fuel the company's expansion into the European market and accelerate the development of artificial intelligence products designed to automate manual tasks in private credit markets.</p><p>Operating as an independent layer between capital providers and borrowers, Setpoint utilizes products like Data OS and Capital OS to standardise collateral data and streamline funding workflows. The platform currently supports over $550 billion in annual transaction volume across more than 16 asset classes for over 230 lenders.</p>
 <p>Dec 13 · <a href="https://fintech.global/2026/12/10/setpoint-lands-330m-to-take-abf-verification-to-europe/">fintech.global</a></p>
-<br clear="all" />
-
-<h2>Rematiq Raises $23M Series A to Expand AI Compliance Platform for Life Sciences</h2>
-<a name="story-30120"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FuaI45GbAsuNgmVHNli79ZspNhQ.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Berlin-based compliance software provider Rematiq has secured $23 million in a Series A funding round co-led by Acton Capital and Karma Ventures. The company develops artificial intelligence agents designed to automate regulatory processes and product compliance for medical device and life sciences organizations.</p><p>Additional participation in the financing round came from Project A, Amino Collective, and HelloWorld. Rematiq plans to use the new capital to accelerate its expansion into the United States market and extend its platform capabilities into manufacturing, quality management, and post-market activities.</p>
-<p>Dec 13 · <a href="https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/">techfundingnews.com</a> | <a href="https://rematiq.com/articles/rematiq-raises-23m-series-a">rematiq.com</a></p>
 <br clear="all" />
 
 ---

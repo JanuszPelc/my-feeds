@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>XLN Audio Updates Addictive Drums 2 with New Core Kit and Presets</h2>
+<a name="story-30302"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffeatured-news.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>XLN Audio has released a major update for its Addictive Drums 2 virtual instrument, introducing a new Core kit built around a Sonor Vintage Series drum kit recorded at Powerplay Studios. The update also delivers over 250 production presets and a redesigned preset browser featuring an advanced tag filtering system.</p><p>Additional workflow and sound-shaping enhancements include a Master Bus section incorporating compression and saturation from the DB-30 plugin, Heat and Air output controls, studio-grade reverbs, and live spectrum analyzers. The updated software is available now with introductory pricing offered through February 2027 across multiple upgrade and bundle tiers.</p>
+<p>Dec 15 · <a href="https://www.kvraudio.com/news/xln-audio-updates-addictive-drums-2-with-new-core-kit-and-250-and-presets-70570?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70570">kvraudio.com</a> | <a href="https://www.xlnaudio.com/products/addictive_drums_2">xlnaudio.com</a></p>
+<br clear="all" />
+
 <h2>Loot Audio Releases Free Plugin Suite Featuring Loot Loops, Drums, Atmos, and Sampler</h2>
 <a name="story-30300"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Floot-drums.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Loot Audio has released a free VST3 and AU plugin suite consisting of four virtual instruments: Loot Loops, Loot Drums, Loot Atmos, and Loot Sampler. The suite connects directly to the platform's catalog of over 500,000 royalty-free samples, enabling users to preview, synchronize, and drag audio straight into their digital audio workstations.</p><p>Each instrument offers specialized tools, such as a 4-track loop arranger with time-stretching, an 8-lane drum sequencer with step parameter locks, an XY morphing soundscape pad, and an 88-key sampler. While the software is free to download and audition, full export capabilities require sample credits, with initial sign-ins offering promotional credits.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30142"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frebornx11-hero.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Force56 Audio Software has launched RebornX11 Drums VST, a sample-based virtual drum instrument emulating the 1984 Yamaha RX-11 hardware drum machine. Aimed at retro producers and beatmakers, the plugin features all 29 original factory sounds packaged within a modern software interface designed for digital audio workstations.</p><p>The instrument provides 16 playable pads equipped with independent volume, pan, and tuning controls, expanding on the original hardware's capabilities. It also includes multi-output routing, 10 factory presets, MIDI velocity sensitivity, and preset management, available for Windows and macOS in VST3, AU, and standalone formats for $39.</p>
 <p>Dec 13 · <a href="https://www.kvraudio.com/news/force56-audio-software-releases-rebornx11-drums-vst---yamaha-rx-11-inspired-drum-machine-70540?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70540">kvraudio.com</a> | <a href="https://www.force56audio.com/en/products/rebornx11/">force56audio.com</a></p>
-<br clear="all" />
-
-<h2>Six String Audio Releases Ultimate Rock Guitar 2.0 for Kontakt</h2>
-<a name="story-30141"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fa%2Fa1b2n3%2F20241224%2F20241224143930.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Six String Audio has released version 2.0 of Ultimate Rock Guitar for Native Instruments Kontakt. The major update introduces a completely redesigned graphical user interface along with new creative performance features and expanded sound-shaping tools for music producers.</p><p>The update adds tremolo pick tapping as a new articulation, replicating the sharp, overtone-rich solo technique popularized by Joe Satriani. Furthermore, users can load custom cabinet impulse responses and save entire effect racks within the completely redesigned effects section.</p>
-<p>Dec 13 · <a href="https://www.kvraudio.com/news/six-string-audio-updates-ultimate-rock-guitar-to-v2-0-for-kontakt-70535?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70535">kvraudio.com</a> | <a href="https://sixstringaudio.com/home/urg6-2/">sixstringaudio.com</a></p>
 <br clear="all" />
 
 ---

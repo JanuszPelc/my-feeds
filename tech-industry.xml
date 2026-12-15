@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-15T10:17:00+00:00</updated>
+  <updated>2026-12-15T10:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Oracle Says It Resold Microsoft's Abandoned GPU Cluster at a 12% Premium</title>
+    <link href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/::v242</id>
+    <published>2026-12-15T10:19:00+00:00</published>
+    <updated>2026-12-15T10:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2F247wallst.com%2Fwp-content%2Fuploads%2F2025%2F12%2Foracle-orcl-q2-earnings-live-coverage-and-analysis-1765398849384.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/">techcrunch.com</a> | <a href="https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/">oracle.com</a></small></p><hr/><p>On its Q2 FY27 earnings call, Oracle confirmed that Microsoft had declined to renew a large GPU cluster contract, and co-CEO Clay Magouyrk said Oracle resold the capacity before the machines were returned — at a 12% premium to what Microsoft had paid. A new unnamed customer received the re-provisioned cluster in 6.5 hours.</p><p>Magouyrk framed the episode as evidence Oracle's data center buildout will pay off, a message aimed at analysts worried about OpenAI's ability to fund its hundreds of billions of dollars of Oracle commitments. Oracle also said it signed another $42 billion in customer contracts during the quarter, including deals involving Google and Meta. Microsoft's wind-down was first reported by Bloomberg in November.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2F247wallst.com%2Fwp-content%2Fuploads%2F2025%2F12%2Foracle-orcl-q2-earnings-live-coverage-and-analysis-1765398849384.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 16:22 UTC | #30290</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia Gave Amazon 364 Days to Pay for AI Chips, Meta 90 Days</title>
     <link href="https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d" rel="alternate" />
@@ -426,14 +435,5 @@
     <updated>2026-12-10T16:53:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fepe.brightspotcdn.com%2Fdims4%2Fdefault%2F5ce5a36%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1320x896%2B0%2B0%2Fresize%2F840x570%21%2Fquality%2F90%2F%3Furl%3Dhttps%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F4c%2F5e%2F19d3769349f2b209810d6978ae0f%2F2025-tech-counts-math-ai-survey.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/why-industry-still-needs-the-skills-of-human-mathematicians-despite-ai-295863">theconversation.com</a></small></p><hr/><p>Despite rapid artificial intelligence advancements tackling complex theoretical math problems, human mathematicians remain vital for industry applications. Drawing on insights from work-integrated learning programs, human expertise is essential for applying proper mathematical judgment, reframing practical challenges, and successfully navigating real-world constraints.</p><p>As early-career researchers express growing career unease due to expanding artificial intelligence capabilities, industry demand for quantitative problem-solving continues to grow. Effective collaboration requires professionals who can select appropriate mathematical models, communicate technical solutions clearly across diverse organizations, and adapt existing technologies creatively.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fepe.brightspotcdn.com%2Fdims4%2Fdefault%2F5ce5a36%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F1320x896%2B0%2B0%2Fresize%2F840x570%21%2Fquality%2F90%2F%3Furl%3Dhttps%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F4c%2F5e%2F19d3769349f2b209810d6978ae0f%2F2025-tech-counts-math-ai-survey.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 21:57 UTC | #29933</small>]]></content>
-  </entry>
-  <entry>
-    <title>SpaceX Clears Zoning Hurdle for Arizona Data Center</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center" rel="alternate" />
-    <id>https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center::v241</id>
-    <published>2026-12-10T16:02:00+00:00</published>
-    <updated>2026-12-10T16:02:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fclickpetroleoegas.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2Fgoogle-spacex-data-center-orbital-starship-suncatcher-2030-orbital_inline2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center">bloomberg.com</a> | <a href="https://www.cochise.az.gov/1014/Data-Centers">cochise.az.gov</a></small></p><hr/><p>SpaceX cleared a major hurdle in its plans to build a $50 billion data center in Arizona after a local commission voted to allow the use of land. A zoning commission in Cochise County passed a motion permitting SpaceX to use the site for its planned Colossus 3 facility.</p><p>The project still requires final approval from the Cochise County Board of Supervisors before construction can begin. The proposed campus is designed to be a massive 6-gigawatt site, following Elon Musk's broader expansion of infrastructure supporting artificial intelligence initiatives.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fclickpetroleoegas.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2Fgoogle-spacex-data-center-orbital-starship-suncatcher-2030-orbital_inline2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>10 Dec 2026, 21:13 UTC | #29897</small>]]></content>
   </entry>
 </feed>
