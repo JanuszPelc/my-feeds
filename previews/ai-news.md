@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Details Gemini AI Assistant Features and Pricing Tiers</h2>
+<a name="story-30295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fharmonious-treasure-e59e28e500.media.strapiapp.com%2Fgemini_4_neon_features_specifications_infographic_ed0714ae8d.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google has updated its Gemini AI overview, detailing the capabilities and pricing tiers for its latest models, including Gemini 4 Neon and Nano Banana 3. The platform introduces advanced agentic features designed to handle multi-step tasks across productivity apps, cloud storage, and enterprise environments.</p><p>Subscription options range from free tiers to advanced plans like Google AI Pro and Ultra, offering higher usage limits, expanded cloud storage, and specialized developer tools. These updates reflect Google's broader strategy to integrate proactive artificial intelligence directly into workspace applications, consumer tools, and enterprise developer platforms.</p>
+<p>Dec 15 · <a href="https://gemini.google/overview/agent/">gemini.google</a> | <a href="https://news.ycombinator.com/item?id=50893169">hacker news</a></p>
+<br clear="all" />
+
 <h2>Anthropic Launches Custom Home Screen Widgets Feature for Claude</h2>
 <a name="story-30243"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmOThV1sceRI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has launched a beta feature allowing users to create custom Home Screen widgets for iOS and Android using Claude. By describing what they want to see, users can build personalized widgets that pull data from connected applications, update periodically in the background, and provide quick access to tailored information.</p><p>The widgets require iOS 26.4 or later, or Android 12 or later, and are available for Pro, Max, and Ultra subscribers. Background updates occur every 15 to 60 minutes, though updates pause if the Claude app remains unopened for a week. Widget creation and requests count toward account usage limits.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30029"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpicx.zhimg.com%2Fv2-5bb293fc20d4db4ec84290cf6c76a1c3_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers affiliated with Anthropic have published a working paper modeling the potential acceleration of artificial intelligence capabilities through recursive self-improvement. The study examines how automation feedback loops, diminishing returns, and research bottlenecks influence the speed at which AI systems might autonomously enhance their own successors.</p><p>Using the Anthropic Epoch Capabilities Index across various scenarios, the authors estimate a significant probability that AI capabilities could surpass the best human experts in most cognitive tasks by late 2028, barring major interventions. However, the researchers note uncertainties regarding real-world translation and the impact of pacing efforts.</p>
 <p>Dec 12 · <a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yhvi69/understanding_the_acceleration_in_ai_capabilities/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>OpenAI Releases GPT-6.3 Astra Model with Audio and Video Perception</h2>
-<a name="story-30025"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3b.cashify.in%2Fgpro%2Fuploads%2F2026%2F09%2F08125646%2FHow-To-Use-ChatGPT-GPT-6-Astra-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has released GPT-6.3 Astra, its new flagship model designed for advanced coding, visual design, and professional workflows. The model introduces native perception of motion and sound, enabling it to interpret speech, audio, and action details simultaneously to enhance performance across complex tasks.</p><p>GPT-6.3 Astra features a persistent mode enabling independent task execution for hours or days, alongside improved coding and test-fixing capabilities. OpenAI is rolling out the model to ChatGPT and API users with a threefold usage increase for subscribers and faster API serving speeds.</p>
-<p>Dec 11 · <a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5mac.com</a> | <a href="https://openai.com/index/introducing-gpt-6-3-astra/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yijga1/gpt_63_astra_is_out/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></p>
 <br clear="all" />
 
 ---

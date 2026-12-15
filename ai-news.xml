@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Google Details Gemini AI Assistant Features and Pricing Tiers</title>
+    <link href="https://gemini.google/overview/agent/" rel="alternate" />
+    <id>https://gemini.google/overview/agent/::v242</id>
+    <published>2026-12-15T00:59:00+00:00</published>
+    <updated>2026-12-15T00:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fharmonious-treasure-e59e28e500.media.strapiapp.com%2Fgemini_4_neon_features_specifications_infographic_ed0714ae8d.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://gemini.google/overview/agent/">gemini.google</a> | <a href="https://news.ycombinator.com/item?id=50893169">hacker news</a></small></p><hr/><p>Google has updated its Gemini AI overview, detailing the capabilities and pricing tiers for its latest models, including Gemini 4 Neon and Nano Banana 3. The platform introduces advanced agentic features designed to handle multi-step tasks across productivity apps, cloud storage, and enterprise environments.</p><p>Subscription options range from free tiers to advanced plans like Google AI Pro and Ultra, offering higher usage limits, expanded cloud storage, and specialized developer tools. These updates reflect Google's broader strategy to integrate proactive artificial intelligence directly into workspace applications, consumer tools, and enterprise developer platforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fharmonious-treasure-e59e28e500.media.strapiapp.com%2Fgemini_4_neon_features_specifications_infographic_ed0714ae8d.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 09:29 UTC | #30295</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Launches Custom Home Screen Widgets Feature for Claude</title>
     <link href="https://claude.com/resources/articles/make-widgets" rel="alternate" />
     <id>https://claude.com/resources/articles/make-widgets::v242</id>
