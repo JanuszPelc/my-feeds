@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Launches Custom Home Screen Widgets Feature for Claude</h2>
+<a name="story-30243"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmOThV1sceRI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has launched a beta feature allowing users to create custom Home Screen widgets for iOS and Android using Claude. By describing what they want to see, users can build personalized widgets that pull data from connected applications, update periodically in the background, and provide quick access to tailored information.</p><p>The widgets require iOS 26.4 or later, or Android 12 or later, and are available for Pro, Max, and Ultra subscribers. Background updates occur every 15 to 60 minutes, though updates pause if the Claude app remains unopened for a week. Widget creation and requests count toward account usage limits.</p>
+<p>Dec 14 · <a href="https://claude.com/resources/articles/make-widgets">claude.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ykyg80/make_your_own_iphone_and_ipad_widgets_with_claude/">r/apple</a></p>
+<br clear="all" />
+
 <h2>OpenAI Introduces Skydive Voice-Controlled Computer Use Feature</h2>
 <a name="story-30254"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E10AQFSYYP2fQsXHQ%2Fimage-shrink_800%2Fimage-shrink_800%2F0%2F1734686767905%3Fe%3D2147483647%26v%3Dbeta%26t%3DS_RZD6ppUzTx3pHKRJhypUKhnlqyz6QTkedgiC-6sRo&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has launched Skydive, a new desktop ChatGPT feature enabling users to operate computers through spoken instructions. The tool combines voice interaction and automated computer control, allowing models to perform digital tasks significantly faster than traditional voice offerings by streaming a live desktop video feed.</p><p>The feature requires substantial computing power and is initially available to Pro users within specific token limits. OpenAI implemented a real-time safety stack featuring internal activation probes to monitor and review model behavior, and developers highlight potential accessibility benefits for users with physical limitations.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30025"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3b.cashify.in%2Fgpro%2Fuploads%2F2026%2F09%2F08125646%2FHow-To-Use-ChatGPT-GPT-6-Astra-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has released GPT-6.3 Astra, its new flagship model designed for advanced coding, visual design, and professional workflows. The model introduces native perception of motion and sound, enabling it to interpret speech, audio, and action details simultaneously to enhance performance across complex tasks.</p><p>GPT-6.3 Astra features a persistent mode enabling independent task execution for hours or days, alongside improved coding and test-fixing capabilities. OpenAI is rolling out the model to ChatGPT and API users with a threefold usage increase for subscribers and faster API serving speeds.</p>
 <p>Dec 11 · <a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5mac.com</a> | <a href="https://openai.com/index/introducing-gpt-6-3-astra/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yijga1/gpt_63_astra_is_out/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI Publishes GPT-6.3 Astra System Card Detailing Safety and Capabilities</h2>
-<a name="story-30024"><img src="https://wsrv.nl/?url=https%3A%2F%2Finews.zoombangla.com%2Fwp-content%2Fuploads%2F2026%2F09%2FGPT-6-Astra-safety.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI released the system card for GPT-6.3 Astra, outlining its training methods, reasoning capabilities, and safety evaluations. The model uses reinforcement learning to produce a long internal chain of thought before responding, improving its adherence to safety guidelines and ability to resist bypass attempts compared to previous versions.</p><p>The assessment indicates that GPT-6.3 Astra meets the high threshold for biological and chemical capabilities while remaining below the critical threshold. Additionally, the document covers cybersecurity evaluations, audio and video perception testing, alignment monitorability, and measures to mitigate evaluation awareness and oversight gaming during model testing.</p>
-<p>Dec 11 · <a href="https://deploymentsafety.openai.com/gpt-6-3-astra">deploymentsafety.openai.com</a> | <a href="https://news.ycombinator.com/item?id=50857431">hacker news</a></p>
 <br clear="all" />
 
 ---

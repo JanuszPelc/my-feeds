@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Anthropic Launches Custom Home Screen Widgets Feature for Claude</title>
+    <link href="https://claude.com/resources/articles/make-widgets" rel="alternate" />
+    <id>https://claude.com/resources/articles/make-widgets::v242</id>
+    <published>2026-12-14T22:35:00+00:00</published>
+    <updated>2026-12-14T22:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmOThV1sceRI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://claude.com/resources/articles/make-widgets">claude.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ykyg80/make_your_own_iphone_and_ipad_widgets_with_claude/">r/apple</a></small></p><hr/><p>Anthropic has launched a beta feature allowing users to create custom Home Screen widgets for iOS and Android using Claude. By describing what they want to see, users can build personalized widgets that pull data from connected applications, update periodically in the background, and provide quick access to tailored information.</p><p>The widgets require iOS 26.4 or later, or Android 12 or later, and are available for Pro, Max, and Ultra subscribers. Background updates occur every 15 to 60 minutes, though updates pause if the Claude app remains unopened for a week. Widget creation and requests count toward account usage limits.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmOThV1sceRI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 04:21 UTC | #30243</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenAI Introduces Skydive Voice-Controlled Computer Use Feature</title>
     <link href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/::v242</id>
