@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Gave Amazon 364 Days to Pay for AI Chips, Meta 90 Days</h2>
+<a name="story-30287"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.highradius.com%2Fwp-content%2Fuploads%2F2024%2F04%2FNV-4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia extended unusually generous payment terms to its largest customers, giving Amazon up to 364 days to settle tens of billions of dollars of GPU deliveries under a contract signed earlier in 2026, while Meta received 90 days in a separate agreement, both far above Nvidia's standard terms. The FT sourced the arrangements to unnamed people familiar with the deals.</p><p>The concessions show Nvidia effectively financing customers to defend market dominance against rivals and custom silicon. Nvidia's latest 10-Q discloses payment terms of 90 days to a year for investment-grade customers on large data-center builds, without naming Amazon or Meta; overall receivables days have also been rising. Reuters said it could not immediately verify the reported terms.</p>
+<p>Dec 15 · <a href="https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d">ft.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic to Subsidize Part of TeraWulf&#x27;s $5.25 Billion Data Center Bond Interest</h2>
 <a name="story-30274"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Fcontent%2Fpasted-image-1975.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic PBC has agreed to cover part of the interest expense on a $5.25 billion junk-bond financing for the Kentucky data center it will lease from TeraWulf Inc., the first known case of an AI computing customer helping shoulder its landlord's borrowing costs. TeraWulf has told investors it will pay a yield of no more than about 8.6%, with Anthropic paying anything above that, per people familiar with the matter.</p><p>The notes, due 2031, are being issued by TeraWulf subsidiary Raylan Finance LLC in a private offering to fund three data center buildings at the Justified Data Campus in Hawesville, Kentucky, under a 20-year Anthropic lease announced in July with roughly 401 MW of capacity and an estimated $19 billion of revenue. The offering remains subject to market conditions.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30155"><img src="https://wsrv.nl/?url=https%3A%2F%2Funemploymentlabs.com%2Fcheckpoint-forensics-2%2Fimg%2Fpost1_map_v3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Will DePue's forensic analysis identifies the fingerprint of NVIDIA export-controlled Blackwell GPUs in new models from Tencent and Alibaba, raising the total number of Chinese AI labs exhibiting the pattern to six. Performance logs from Alibaba tie 48 Blackwell identifiers to machine names referencing Ulanqab and Shanghai.</p><p>The findings rely on published model weights, GitHub logs, and stock exchange filings, estimating that Chinese operators can access roughly 126,000 datacenter Blackwell GPUs worldwide with up to 40,000 situated on the mainland. While the analysis reveals hardware traces in starting weights and performance logs, it cannot verify the physical location or acquisition method of the chips.</p>
 <p>Dec 14 · <a href="https://unemploymentlabs.com/checkpoint-forensics-2">unemploymentlabs.com</a></p>
-<br clear="all" />
-
-<h2>Samsung Electronics Considers 300 Billion Won Investment in Rebellions</h2>
-<a name="story-30149"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.global.news.samsung.com%2Fpl%2Fwp-content%2Fuploads%2F2026%2F12%2F02164906%2FSamsung.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Samsung Electronics is considering an equity investment of approximately 300 billion won in South Korean artificial intelligence chip designer Rebellions. The proposed transaction would be executed through a U.S.-based subsidiary of Samsung and is projected to value the fabless startup at around 5 trillion won.</p><p>Rebellions currently produces AI inference chips for data centers utilizing Samsung's foundry manufacturing services. Founded in 2020, the firm specializes in neural processing units designed as alternatives to traditional graphics processing units, though final terms and investment structures remain unfinalized.</p>
-<p>Dec 14 · <a href="https://en.yna.co.kr/view/AEN20261213001800320">en.yna.co.kr</a></p>
 <br clear="all" />
 
 ---
