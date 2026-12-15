@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>ClickHouse Raises $500 Million in Series E Funding and Targets 2028 IPO</h2>
+<a name="story-30211"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F05%2FScreenshot-2026-05-27-at-5.53.09-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Database management startup ClickHouse Inc. has secured $500 million in a Series E funding round led by Goldman Sachs alternatives, pushing its valuation to $25.5 billion. The capital injection comes as the company experiences rapid enterprise adoption for its real-time analytics platform and AI data workloads.</p><p>Chief Executive Officer Aaron Katz noted that the company expects to exceed $500 million in annualized recurring revenue by the end of 2026, doubling from $250 million in May. Buoyed by this growth, ClickHouse is preparing for an initial public offering that could occur as early as 2028.</p>
+<p>Dec 14 · <a href="https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo">bloomberg.com</a> | <a href="https://clickhouse.com/blog/clickhouse-raises-500-million-series-e">clickhouse.com</a></p>
+<br clear="all" />
+
 <h2>Kara Raises $8.2M Seed Round to Cool AI Chips With Lab-Grown Diamonds</h2>
 <a name="story-30268"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20260619%2Fv2_7ddc186862c6453da169c68916e366de%40000000_oswg735818oswg765oswg732_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Y Combinator-backed startup Kara has secured an $8.2 million seed round led by Initialized Capital to develop lab-grown diamond technology designed to cool high-performance AI computing chips. The startup uses chemical vapor deposition to manufacture thin diamond layers that efficiently dissipate heat from densely packed semiconductor hardware.</p><p>Managing thermal bottlenecks represents a critical engineering challenge for modern data centers. By replacing traditional copper components with custom diamond heat spreaders, Kara aims to prevent hardware overheating while enabling significantly higher power density across AI, aerospace, defense, and quantum computing applications.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30115"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.betakit.com%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-05-26-Nord-Quantique-mater-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sherbrooke-based quantum computing firm Nord Quantique has finalized the second close of its Series A equity round at $64 million USD, maintaining a valuation of $1.4 billion USD. The expanded financing includes backing from Canadian telecom giant Bell Ventures, BDC Capital, and Fidelity Investments.</p><p>The company plans to use the new capital to scale its workforce to 100 employees and accelerate research into superconducting qubits featuring qubit-level error correction. Nord Quantique aims to deliver a system with 256 logical qubits by 2030 while competing in major government quantum initiatives.</p>
 <p>Dec 13 · <a href="https://betakit.com/quantum-unicorn-nord-quantique-closes-series-a-round-at-64-million-usd/">betakit.com</a> | <a href="https://www.businesswire.com/news/home/20261207379632/en/Nord-Quantique-More-Than-Doubles-Series-A-to-US$64M-as-Additional-Investors-Join">businesswire.com</a></p>
-<br clear="all" />
-
-<h2>Moscow-Based Fintech A7 Moved $10 Billion in USDT to Evade Sanctions, Leaks Show</h2>
-<a name="story-30113"><img src="https://wsrv.nl/?url=https%3A%2F%2Felliptic-assets.ryze.uk%2Fcdn-cgi%2Fimage%2Fq%3D80%2Cw%3D800%2Ch%3D556%2Fhttps%3A%2F%2Fd13k95gd4bp92z.cloudfront.net%2Fimages%2Farticle-images%2Fundefined-Sep-26-2025-09-37-32-7392-AM_2026-07-14-163742_dxiv.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Leaked documents indicate that Moscow-based fintech A7 operated a Kremlin-backed network that transferred over $10 billion worth of the stablecoin USDT in the six months leading up to August 2025. The operation heavily utilized cryptocurrency to help Russian businesses finance imports and bypass Western economic sanctions.</p><p>The findings highlight the growing role of digital assets in facilitating large-scale sanctions evasion and international financial flows. Western intelligence officials and blockchain analytics firms have increasingly scrutinized these networks, noting their use of stablecoins to obscure illicit transactions and maintain access to global markets.</p>
-<p>Dec 13 · <a href="https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328">ft.com</a></p>
 <br clear="all" />
 
 ---

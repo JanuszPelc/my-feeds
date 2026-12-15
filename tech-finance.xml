@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-14T17:19:00+00:00</updated>
+  <updated>2026-12-14T18:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>ClickHouse Raises $500 Million in Series E Funding and Targets 2028 IPO</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo::v242</id>
+    <published>2026-12-14T18:59:00+00:00</published>
+    <updated>2026-12-14T18:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F05%2FScreenshot-2026-05-27-at-5.53.09-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo">bloomberg.com</a> | <a href="https://clickhouse.com/blog/clickhouse-raises-500-million-series-e">clickhouse.com</a></small></p><hr/><p>Database management startup ClickHouse Inc. has secured $500 million in a Series E funding round led by Goldman Sachs alternatives, pushing its valuation to $25.5 billion. The capital injection comes as the company experiences rapid enterprise adoption for its real-time analytics platform and AI data workloads.</p><p>Chief Executive Officer Aaron Katz noted that the company expects to exceed $500 million in annualized recurring revenue by the end of 2026, doubling from $250 million in May. Buoyed by this growth, ClickHouse is preparing for an initial public offering that could occur as early as 2028.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F05%2FScreenshot-2026-05-27-at-5.53.09-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 00:28 UTC | #30211</small>]]></content>
+  </entry>
   <entry>
     <title>Kara Raises $8.2M Seed Round to Cool AI Chips With Lab-Grown Diamonds</title>
     <link href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" rel="alternate" />
