@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Jon&#x27;s Arm Instruction Set Architecture Reference to Remain Online</h2>
+<p>Jon Palmisc announced that his unofficial Armv8-A and Armv9-A instruction set architecture reference site will remain online. Following a significant community response to a prior takedown notice issued by Arm, the creator successfully coordinated with company representatives to secure permission to continue operating the resource.</p><p>The platform functions as a popular community documentation hub for Arm architectures, offering fast search functionality for instructions and system registers using WebAssembly. The site's continuity follows widespread backing from developers who relied heavily on the detailed documentation for everyday architectural reference and software development.</p>
+<p>Dec 14 · <a href="https://arm.jonpalmisc.com/?date=20261214">arm.jonpalmisc.com</a> | <a href="https://news.ycombinator.com/item?id=50894458">hacker news</a></p>
+<br clear="all" />
+
 <h2>Antigravity CLI Background Task Logging Causes Severe Write Amplification</h2>
 <a name="story-30283"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F20959584%2F42944138-885a5d8c-8b6d-11e8-9d5a-904a611fe8e6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Antigravity CLI and its underlying language server rewrite background task log files in full on every progress update, typically once per second. This behavior results in massive write amplification, accumulating hundreds of gigabytes of disk writes over extended sessions and accelerating solid-state drive wear across Linux, Windows, and macOS systems.</p><p>Users and contributors documented the issue across multiple versions, noting that incremental append-only writes using O_APPEND could eliminate full-file rewrites. The problem is exacerbated by related database SQLite write behaviors, prompting calls for immediate implementation of append-only logging and configurable file size caps to protect hardware storage.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30147"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsmlhelp.github.io%2Fbook%2Fassets%2Fimages%2Fstack-fc9b47abba6f98a6684f330fd0453c55.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Joseph Junker proposes a continuation-passing style technique to return multiple values from a function without boxing objects. Applied to an unfold function in TypeScript, the method avoids object allocation on every function invocation by reusing closure-based callback functions instead of creating temporary structures.</p><p>Benchmarks indicate that this unboxed approach runs approximately 1.29 times faster and yields more predictable execution times by reducing garbage collection pressure. The optimization pattern requires higher-rank polymorphism and provides a situational performance improvement for specific higher-order functions across compatible languages.</p>
 <p>Dec 13 · <a href="https://jnkr.tech/blog/unboxed-multiple-returns">jnkr.tech</a> | <a href="https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50884634">hacker news</a></p>
-<br clear="all" />
-
-<h2>Cat Petting Simulator Browser Game</h2>
-<a name="story-30137"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdl.memuplay.com%2Fnew_market%2Fimg%2Fcom.tt.my.pets.cat.simulator.catsim.kitties.wildcraft.life.escape.sc0.2024-07-24-23-45-36.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cat Petting Simulator is a free browser-based game that allows users to virtually stroke a cat's head and back or drag its tail to stretch it. Designed as a simple and relaxing interactive experience, the title provides straightforward controls for players seeking a casual digital diversion.</p><p>Players can also use keyboard shortcuts, pressing the spacebar to pet the cat's back and the T key to interact with its tail. Created by developer @zubububu, the project has since inspired similar animal-themed spin-off versions featuring alternative creatures like horses and rabbits for web browsers.</p>
-<p>Dec 13 · <a href="https://pet-the-cat.pages.dev/">pet-the-cat.pages.dev</a> | <a href="https://news.ycombinator.com/item?id=50869171">hacker news</a></p>
 <br clear="all" />
 
 ---

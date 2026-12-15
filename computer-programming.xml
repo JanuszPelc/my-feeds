@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Jon's Arm Instruction Set Architecture Reference to Remain Online</title>
+    <link href="https://arm.jonpalmisc.com/?date=20261214" rel="alternate" />
+    <id>https://arm.jonpalmisc.com/?date=20261214::v242</id>
+    <published>2026-12-14T22:45:00+00:00</published>
+    <updated>2026-12-14T22:45:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://arm.jonpalmisc.com/?date=20261214">arm.jonpalmisc.com</a> | <a href="https://news.ycombinator.com/item?id=50894458">hacker news</a></small></p><hr/><p>Jon Palmisc announced that his unofficial Armv8-A and Armv9-A instruction set architecture reference site will remain online. Following a significant community response to a prior takedown notice issued by Arm, the creator successfully coordinated with company representatives to secure permission to continue operating the resource.</p><p>The platform functions as a popular community documentation hub for Arm architectures, offering fast search functionality for instructions and system registers using WebAssembly. The site's continuity follows widespread backing from developers who relied heavily on the detailed documentation for everyday architectural reference and software development.</p><hr/><small>15 Dec 2026, 05:51 UTC | #30285</small>]]></content>
+  </entry>
+  <entry>
     <title>Antigravity CLI Background Task Logging Causes Severe Write Amplification</title>
     <link href="https://github.com/google-antigravity/antigravity-cli/issues/1641" rel="alternate" />
     <id>https://github.com/google-antigravity/antigravity-cli/issues/1641::v242</id>
