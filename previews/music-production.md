@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Nefoxya&#x27;s Free Physically Modelled Grand Piano Resonant Grand Reviewed</h2>
+<a name="story-30328"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.synthtopia.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fresonant-grand-studio.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Resonant Grand is a free, physically modelled concert grand piano for macOS and Windows, offering 18 presets, blendable close/far/underboard microphone positions, mechanical controls, and a built-in WAV/MIDI recorder. It runs standalone or as AU, VST3, and CLAP, with Action, Acoustic, and Setup tabs plus a Workshop page for hammer and damper-style tweaks.</p><p>Reviewer James Nugent reports mixed results: the default preset sounded abrasively bell-like above the midrange, the Eco quality setting produced a synth-like low end, and Detail added a twang, while HD gave the best tone but dropped out on a capable MacBook Pro. The 88-to-92-key extension hints at a Bösendorfer 225 model, though the source instrument is undocumented.</p>
+<p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/">bedroomproducersblog.com</a> | <a href="https://github.com/cyrcule/ResonantGand">github.com</a></p>
+<br clear="all" />
+
 <h2>Soniccouture Re-releases Hammersmith Free Steinway Model D Library</h2>
 <a name="story-30329"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.soniccdn.com%2Ffiles%2F2021%2F03%2F16%2FSoniccoutureHammersmithFree-680x530.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Soniccouture has brought back its Hammersmith Free virtual instrument library, offering a sampled Steinway Model D grand piano compatible with the free Kontakt Player. New users can download the library by creating a Soniccouture account and activating the serial number through Native Access.</p><p>The instrument was originally recorded at British Grove Studios using a MIDI playback system to capture 21 velocity layers per note. The 4.8 GB free version includes a single stereo microphone pair, whereas the Pro edition features multiple microphone setups and additional sampled sustain pedal layers.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30202"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fw1-limiter-screenshot.1721305999.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio developer George Yohng has released version 3.1 of the W1 Limiter plugin for macOS and Windows, transitioning the software to open source under the MIT licence. The complete source code, along with platform build and packaging scripts, is now publicly available on GitHub for developers and users.</p><p>The update introduces a dependency-free, single-header C++17 version called w1fastlimiter designed for software embedding, while ensuring full backward compatibility with older saved presets and sessions. The look-ahead peak limiter retains its standard controls for threshold, ceiling, release, and adaptive release across mono and stereo formats.</p>
 <p>Dec 14 · <a href="https://www.kvraudio.com/news/george-yohng-releases-free-w1-limiter-v3-1-as-open-source---mit-licence-source-code-on-github-70572?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70572">kvraudio.com</a> | <a href="https://www.yohng.com/software/w1limit.html">yohng.com</a></p>
-<br clear="all" />
-
-<h2>Cognitone Updates Synfire Pro to v3.5 MCP</h2>
-<a name="story-30190"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpromo-thumbnail-small.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cognitone has released Synfire Pro v3.5 MCP, introducing a Model Context Protocol connector that allows AI assistants like Claude, ChatGPT, or local models to control the music prototyping studio. This enables direct collaboration on composing, project management, audio setup, and automated tasks.</p><p>The update also adds a Synthesizer V Studio Bridge for supplying vocal synths with lyrics and MIDI, along with similarity search capabilities across all phrase libraries. Additional enhancements include a resizable plug-in window with a preset selection toolbar and recallable named plugin states throughout the software.</p>
-<p>Dec 14 · <a href="https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70562">kvraudio.com</a> | <a href="https://users.cognitone.com/topic/synfire-pro-35">users.cognitone.com</a></p>
 <br clear="all" />
 
 ---
