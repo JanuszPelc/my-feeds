@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Loot Audio Releases Free Plugin Suite Featuring Loot Loops, Drums, Atmos, and Sampler</h2>
+<a name="story-30300"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Floot-drums.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Loot Audio has released a free VST3 and AU plugin suite consisting of four virtual instruments: Loot Loops, Loot Drums, Loot Atmos, and Loot Sampler. The suite connects directly to the platform's catalog of over 500,000 royalty-free samples, enabling users to preview, synchronize, and drag audio straight into their digital audio workstations.</p><p>Each instrument offers specialized tools, such as a 4-track loop arranger with time-stretching, an 8-lane drum sequencer with step parameter locks, an XY morphing soundscape pad, and an 88-key sampler. While the software is free to download and audition, full export capabilities require sample credits, with initial sign-ins offering promotional credits.</p>
+<p>Dec 15 · <a href="https://www.kvraudio.com/news/loot-audio-releases-free-plugin-suite---loot-loops-loot-drums-loot-atmos-and-loot-sampler-70577?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70577">kvraudio.com</a> | <a href="https://www.lootaudio.com/loot-bridge">lootaudio.com</a></p>
+<br clear="all" />
+
 <h2>Baby Audio Releases BA-Connect Beta Music Lab Plugin</h2>
 <a name="story-30299"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbaby-audio-ba-connect-3d-promo-shot-02-3-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Baby Audio has released a public beta of BA-Connect, a modular music creation tool functioning as both a plugin instrument and a standalone application. The software allows users to design custom synthesizers and construct multitrack arrangements within a fluid environment where tracks share sound generators, effects, and modulators across the entire project.</p><p>The open-world lab includes 51 micro-plugins developed by the company, featuring sound generators, audio processors, modulation tools, and MIDI utilities. The public beta is free to use ahead of the official release scheduled for February 23, 2027, at which point the software will retail for $129 with early-adopter discounts.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30141"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fa%2Fa1b2n3%2F20241224%2F20241224143930.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Six String Audio has released version 2.0 of Ultimate Rock Guitar for Native Instruments Kontakt. The major update introduces a completely redesigned graphical user interface along with new creative performance features and expanded sound-shaping tools for music producers.</p><p>The update adds tremolo pick tapping as a new articulation, replicating the sharp, overtone-rich solo technique popularized by Joe Satriani. Furthermore, users can load custom cabinet impulse responses and save entire effect racks within the completely redesigned effects section.</p>
 <p>Dec 13 · <a href="https://www.kvraudio.com/news/six-string-audio-updates-ultimate-rock-guitar-to-v2-0-for-kontakt-70535?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70535">kvraudio.com</a> | <a href="https://sixstringaudio.com/home/urg6-2/">sixstringaudio.com</a></p>
-<br clear="all" />
-
-<h2>Authentic Soundware Releases Christmas Toolkit for Kontakt</h2>
-<a name="story-30140"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fso-xmas-800px.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Authentic Soundware has released the Christmas Toolkit, a sample library designed for the full version of Native Instruments Kontakt. Recorded at Sear Sound Studios using both vintage and modern microphones, the library features chimes, a glockenspiel, and five unique sets of sleigh bells intended for holiday-themed music production.</p><p>Created to blend seamlessly with the developer's existing Space Age Orchestra collection, the instrument library draws stylistic inspiration from classic 1950s and 1960s Christmas music. It is available at an introductory price of $29 through December 25, 2026, prior to returning to its regular price of $39.</p>
-<p>Dec 13 · <a href="https://www.kvraudio.com/news/authentic-soundware-releases-christmas-toolkit-for-kontakt-70534?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70534">kvraudio.com</a> | <a href="https://authentic-soundware.com/products/christmas-toolkit">authentic-soundware.com</a></p>
 <br clear="all" />
 
 ---

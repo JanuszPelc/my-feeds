@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-15T13:50:00+00:00</updated>
+  <updated>2026-12-15T15:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Daniel J. Bernstein and Tanja Lange Address Rumors on NIST P-256 Cube-Root Attacks</title>
+    <link href="https://projectbullrun.org/statements/20261214-cuberoot.html" rel="alternate" />
+    <id>https://projectbullrun.org/statements/20261214-cuberoot.html::v242</id>
+    <published>2026-12-15T15:29:00+00:00</published>
+    <updated>2026-12-15T15:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbnaskrecki.faculty.wmi.amu.edu.pl%2Fcrypto%2Fbook%2F_images%2F3b6220e520cf6beee2ac0e8e3357061de4b5cd6044d25600f7b5ed055b74aa2f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://projectbullrun.org/statements/20261214-cuberoot.html">projectbullrun.org</a> | <a href="https://lobste.rs/s/ur8sep/cube_root_attacks">lobsters</a></small></p><hr/><p>Cryptographers Daniel J. Bernstein and Tanja Lange have published a statement addressing recent rumors that artificial intelligence has enabled a practical attack on NIST P-256 encryption keys. Speculation arose regarding a machine using 286 elliptic-curve computations to break targeted keys, causing widespread panic across the cryptographic community.</p><p>The authors note that their own 2012 research paper already outlined a similar non-uniform attack machine, but proved it remains entirely infeasible due to extreme requirements in computation, storage, and latency. They emphasize that developers should have long ago integrated post-quantum cryptography as an additional security layer.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbnaskrecki.faculty.wmi.amu.edu.pl%2Fcrypto%2Fbook%2F_images%2F3b6220e520cf6beee2ac0e8e3357061de4b5cd6044d25600f7b5ed055b74aa2f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 02:55 UTC | #30281 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>CSOP SK Hynix 2x Leveraged Product Plunges Following Rapid Expansion</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning" rel="alternate" />
