@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Oracle VirtualBox Activity Slows as Key Developers Leave Oracle</h2>
+<a name="story-30335"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdoc.yunohost.org%2Fen%2Fassets%2Fimages%2Fvirtualbox_packaging4-en-d7ee728feaba66c548073dbe6c8a1853.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Development of Oracle's VirtualBox appears to have stalled, with Git activity dropping sharply since late September and only bundled-library maintenance commits since, mostly from one contributor. Two comments on a Flathub pull request adding a VirtualBox package suggest the official repository can no longer be updated and that Oracle has laid off the development team.</p><p>No formal deprecation or end-of-life announcement exists from Oracle; the latest release is 7.2.22. Longtime architect Knut St. Osmundsen, who worked on the project since the InnoTek days starting in 2002, left Oracle in October for a security firm, and a Linux kernel module engineer left in November. The article speculates on outright discontinuation versus Solaris-style long-term maintenance.</p>
+<p>Dec 15 · <a href="https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End">phoronix.com</a> | <a href="https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50900215">hacker news</a></p>
+<br clear="all" />
+
 <h2>Go Team Outlines New Contributor Expectations for LLM-Assisted Code</h2>
 <a name="story-30322"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd3f1iyfxxz8i1e.cloudfront.net%2Fcourses%2Fcourse_image%2Fb119575f268f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Go team has published new contributor guidelines addressing the surge in LLM-generated code. Citing a doubling of change lists and a drop in the success rate of casual contributions, the project now requires all contributors to fully self-review, understand, and stand behind their code submissions without listing AI tools as co-authors.</p><p>While acknowledging that large language models are valuable development tools, maintainers emphasize that foundational software requires strict human review, architectural consistency, and long-term maintainability. Under the new policy, unreviewed or poorly explained contributions may be closed without feedback, and repeat violators face potential bans from the open-source project.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30174"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mdpi.com%2Fjcp%2Fjcp-04-00001%2Farticle_deploy%2Fhtml%2Fimages%2Fjcp-04-00001-g009.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Safe C project provides tools to enforce compile-time memory safety for a checkable subset of ISO C and C++. The analysis compiler automatically rejects unsafe constructs such as pointer arithmetic, raw memory management, and dangling references while guiding developers toward correct, verified language replacements.</p><p>Created by LLVM contributor Chad Smith, the system supports incremental file-by-file adoption and can optionally insert runtime bounds checks with minimal performance overhead. Its core logic features formal Lean proofs, successful test coverage against historical CVEs, and seamless integration with existing developer toolchains.</p>
 <p>Dec 13 · <a href="https://safe-c-project.github.io/">safe-c-project.github.io</a> | <a href="https://news.ycombinator.com/item?id=50873078">hacker news</a></p>
-<br clear="all" />
-
-<h2>Gravity Linux Releases Alpha Support for M4 Macs and MacBook Neo with Vulkan 1.4</h2>
-<a name="story-30173"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgravitylinux.org%2Fimages%2Felden-ring.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Gravity Linux has announced an alpha release supporting all M4-class Macs and the MacBook Neo, featuring options for KDE, GNOME, and Sway desktop environments. The update introduces Vulkan 1.4 and D3D12 support, successfully enabling playable AAA gaming performance like Elden Ring and Skyrim on Apple Silicon hardware.</p><p>Additional improvements include a custom userspace audio daemon called beatdropd, a redesigned Swift-based graphical installer, and initial reverse-engineering progress for upcoming M5 chips. Known limitations for the current M4 release involve non-working fingerprint readers, unreliable HDR, and minor Wi-Fi stability issues on the MacBook Neo device.</p>
-<p>Dec 13 · <a href="https://gravitylinux.org/blog/m4-release/">gravitylinux.org</a> | <a href="https://news.ycombinator.com/item?id=50880229">hacker news</a></p>
 <br clear="all" />
 
 ---
