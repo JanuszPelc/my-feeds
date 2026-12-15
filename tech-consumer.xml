@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-14T19:33:00+00:00</updated>
+  <updated>2026-12-14T20:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>2002 Independent Games Festival and Game Developers Choice Awards Winners Announced</title>
+    <link href="https://www.youtube.com/watch?v=d9OP7vnhbMM" rel="alternate" />
+    <id>https://www.youtube.com/watch?v=d9OP7vnhbMM::v242</id>
+    <published>2026-12-14T20:01:00+00:00</published>
+    <updated>2026-12-14T20:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi1.ytimg.com%2Fvi%2Fd9OP7vnhbMM%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.youtube.com/watch?v=d9OP7vnhbMM">youtube.com</a> | <a href="https://gamedeveloper.com/game-platforms/2002-game-developers-choice-awards-recipients-named">gamedeveloper.com</a></small></p><hr/><p>The 2002 Independent Games Festival and Game Developers Choice Awards ceremonies celebrated achievements across the video game industry, honoring standout independent and mainstream titles like Bad Milk, Grand Theft Auto III, and Ico during a joint event held at the San Jose Civic Auditorium in California.</p><p>Organized by the International Game Developers Association and Gamasutra, the event highlighted the expanding independent development community alongside peer-voted accolades for major studio releases, recognizing exceptional creative and technical contributions spanning game design, audio innovation, level design, and rookie studio achievements from the previous year.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi1.ytimg.com%2Fvi%2Fd9OP7vnhbMM%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 01:02 UTC | #30257</small>]]></content>
+  </entry>
   <entry>
     <title>Apple Delays Siri Recap and Live Rewind in Latest Software Update</title>
     <link href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/" rel="alternate" />

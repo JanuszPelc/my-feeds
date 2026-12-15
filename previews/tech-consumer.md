@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>2002 Independent Games Festival and Game Developers Choice Awards Winners Announced</h2>
+<a name="story-30257"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi1.ytimg.com%2Fvi%2Fd9OP7vnhbMM%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The 2002 Independent Games Festival and Game Developers Choice Awards ceremonies celebrated achievements across the video game industry, honoring standout independent and mainstream titles like Bad Milk, Grand Theft Auto III, and Ico during a joint event held at the San Jose Civic Auditorium in California.</p><p>Organized by the International Game Developers Association and Gamasutra, the event highlighted the expanding independent development community alongside peer-voted accolades for major studio releases, recognizing exceptional creative and technical contributions spanning game design, audio innovation, level design, and rookie studio achievements from the previous year.</p>
+<p>Dec 14 · <a href="https://www.youtube.com/watch?v=d9OP7vnhbMM">youtube.com</a> | <a href="https://gamedeveloper.com/game-platforms/2002-game-developers-choice-awards-recipients-named">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>Apple Delays Siri Recap and Live Rewind in Latest Software Update</h2>
 <a name="story-30255"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZhOwiAXQAAyuxL%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has released its 27.3 software update, bringing expanded Siri AI capabilities, new language support, and a redesigned Health app to its devices. However, the update omits two audio intelligence features, Siri Recap and Live Rewind, which remain in developer and public betas for further refinement and testing.</p><p>The company chose to hold back the recording and transcription tools to address user feedback and improve the interface. Meanwhile, the new software introduces cross-app Siri actions, Apple Pencil screen interactions, adaptive browser modes, and additional device support, broadening the functionality across Apple’s hardware ecosystem.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30017"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt3ee3fae644ddfd7b%2F6a43b5a9327edd6b0d6abe0e%2FGTA_VI.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Grand Theft Auto VI dominated The Game Awards 2026, securing eight wins out of nine total nominations, including the highly anticipated award for Game of the Year. The Rockstar Games title claimed multiple major categories during the ceremony, reflecting its widespread critical acclaim and massive commercial success.</p><p>Other notable winners at the annual event included indie title Big Walk alongside Pokémon Pokopia, which each took home two awards. The evening's ceremony highlighted a highly competitive slate of nominees across various categories, including game direction, narrative, art direction, and performance recognition.</p>
 <p>Dec 11 · <a href="https://www.gamedeveloper.com/console/untitled">gamedeveloper.com</a> | <a href="https://thegameawards.com/categories">thegameawards.com</a></p>
-<br clear="all" />
-
-<h2>Mark DeLoura Discusses 2026 Game Industry Trends on Game Developer Podcast</h2>
-<a name="story-30008"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt551adeec2d4527ac%2F6b1b08a0dce80c668da936bf%2Fmarkdeloura.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Game Developer Podcast features GDC Festival of Gaming vice president of strategy and content Mark DeLoura discussing major industry events of 2026, including studio closures, ongoing layoffs, and major releases like Grand Theft Auto VI, alongside sector-wide shifts toward generative AI and sustainable development practices.</p><p>Hosted by Bryant Francis, the bi-weekly episode explores broader lessons learned from the industry's wins and losses. DeLoura draws on his extensive experience across Nintendo, Sony, THQ, and the White House to examine how developers navigate economic pressures and changing tooling options outside Unreal and Unity.</p>
-<p>Dec 11 · <a href="https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura">gamedeveloper.com</a></p>
 <br clear="all" />
 
 ---
