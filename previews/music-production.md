@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Sinevibes Releases Drift 4.0, a Free Lorenz-Based Modulation Effect for AU, VST3 and AAX</h2>
+<a name="story-30312"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsinevibesdrift-v4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sinevibes has released version 4.0 of Drift, its wind turbulence simulator, for macOS, Windows and Linux in VST3, AU and AAX formats at no cost. The plugin is built on a digital model of the Lorenz system, a three-dimensional fractal oscillator used to model gas and liquid flow, including weather prediction.</p><p>Drift generates three correlated, endlessly evolving X, Y and Z signals, each with its own routing selector and bipolar depth control, feeding five processing parameters: pitch, filter, flanger, level and pan. Lag filters on all continuous parameters keep adjustments smooth, and mono-to-mono, mono-to-stereo and stereo-to-stereo configurations are supported.</p>
+<p>Dec 15 · <a href="https://www.kvraudio.com/news/sinevibes-releases-drift-v4-0---free-wind-turbulence-simulator-au-vst3-and-aax-70597?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70597">kvraudio.com</a> | <a href="https://www.sinevibes.com/drift/">sinevibes.com</a></p>
+<br clear="all" />
+
 <h2>XLN Audio Updates Addictive Drums 2 with New Core Kit and Presets</h2>
 <a name="story-30302"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffeatured-news.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>XLN Audio has released a major update for its Addictive Drums 2 virtual instrument, introducing a new Core kit built around a Sonor Vintage Series drum kit recorded at Powerplay Studios. The update also delivers over 250 production presets and a redesigned preset browser featuring an advanced tag filtering system.</p><p>Additional workflow and sound-shaping enhancements include a Master Bus section incorporating compression and saturation from the DB-30 plugin, Heat and Air output controls, studio-grade reverbs, and live spectrum analyzers. The updated software is available now with introductory pricing offered through February 2027 across multiple upgrade and bundle tiers.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30188"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsamplescience_kaleodoscopic_sounds_screenshot_plugin_vst_vst3_au.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Kaleodoscopic Sounds contains 10 multi-sampled analog synthesizer and vintage guitar pedal sounds, offered as a free VST, VST3 and AU plug-in for Windows and macOS via registration or donation. Built-in processing includes distortion, delay, chorus, reverb, multi-LFO, preamp, hi/lo-pass filters, ADSR, glide and poly, legato and mono modes.</p><p>Dedicated versions target third-party samplers, including Decent Sampler, AudioModern Soundbox, Kontakt 5+ (full version required), Sforzando and Serum 2, with custom interfaces extending support to Linux, iOS/iPadOS and Pro Tools users. The library cites Boards of Canada, Tycho and Tangerine Dream as aesthetic references.</p>
 <p>Dec 14 · <a href="https://www.kvraudio.com/news/samplescience-releases-kaleodoscopic-sounds---free-analog-ambient-instrument-70545?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70545">kvraudio.com</a> | <a href="https://www.samplescience.info/2026/12/kaleodoscopic-sounds.html">samplescience.info</a></p>
-<br clear="all" />
-
-<h2>Force56 Audio Software Releases RebornX11 Drums VST</h2>
-<a name="story-30142"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frebornx11-hero.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Force56 Audio Software has launched RebornX11 Drums VST, a sample-based virtual drum instrument emulating the 1984 Yamaha RX-11 hardware drum machine. Aimed at retro producers and beatmakers, the plugin features all 29 original factory sounds packaged within a modern software interface designed for digital audio workstations.</p><p>The instrument provides 16 playable pads equipped with independent volume, pan, and tuning controls, expanding on the original hardware's capabilities. It also includes multi-output routing, 10 factory presets, MIDI velocity sensitivity, and preset management, available for Windows and macOS in VST3, AU, and standalone formats for $39.</p>
-<p>Dec 13 · <a href="https://www.kvraudio.com/news/force56-audio-software-releases-rebornx11-drums-vst---yamaha-rx-11-inspired-drum-machine-70540?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70540">kvraudio.com</a> | <a href="https://www.force56audio.com/en/products/rebornx11/">force56audio.com</a></p>
 <br clear="all" />
 
 ---
