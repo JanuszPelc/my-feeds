@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Audio Hertz Releases Mo.pre Ladder Filter and Distortion Plugin</h2>
+<a name="story-30343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FAudio-Hertz-Launches-Mk.pre-Preamplifier-and-Drive-Module-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audio Hertz has released Mo.pre, a new audio plugin that combines neural-modeled overdrive with a classic analog synthesizer-inspired resonant ladder filter. Designed to shape both the character and amount of distortion, the software features a dedicated Tone control and flexible processing options for modern music producers.</p><p>Additional features include a Peak switch for boosting resonance at the filter cutoff and an Auto Gain function to maintain consistent output levels. Users can also bypass the neural distortion models to use the filter section independently. The plugin supports major formats on Windows and macOS.</p>
+<p>Dec 15 · <a href="https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599">kvraudio.com</a> | <a href="https://audiohertz.com/product/mopre/">audiohertz.com</a></p>
+<br clear="all" />
+
 <h2>Bedroom Producers Blog Publishes Roundup of Unusual Free VST Plugins for 2026</h2>
 <a name="story-30342"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog-api.landr.com%2Fwp-content%2Fuploads%2F2024%2F05%2FBest-Free-Delay-VST-Plugins2024Featured.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bedroom Producers Blog has released a curated list detailing eleven of the most unusual free VST plugins introduced throughout 2026. The selection highlights innovative software instruments and audio effects that break away from traditional production tools to offer unique sound design capabilities.</p><p>The roundup covers experimental releases such as physical modeling synthesizers, chaotic modulation plugins utilizing non-repeating mathematical patterns, and unconventional distortion processors. Each featured entry provides producers with distinctive sonic textures and creative routing options without requiring financial investment.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30213"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F01-interface-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio Tools has released Vorlan, a free multi-engine software synthesizer plugin featuring six-operator FM, wavetable, and granular sound engines. Following the developer's Leveling Tool compressor, Vorlan marks AdHd's first venture into synthesizer development with a flexible hybrid architecture.</p><p>The plugin includes 256 factory presets and utilizes a name-your-price distribution model for free download. It is compatible with major digital audio workstations, offering producers a diverse set of synthesis methods in a single interface.</p>
 <p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/">bedroomproducersblog.com</a> | <a href="https://audiotools.se/downloads/vorlan/">audiotools.se</a></p>
-<br clear="all" />
-
-<h2>Bogren Digital Releases Free Edition of Eloy Drums Plugin</h2>
-<a name="story-30214"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdtm-sale.com%2Fwp-content%2Fuploads%2F2026%2F12%2Feloydrums_free_ui3-1024x538.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bogren Digital has released a free edition of its Eloy Drums virtual instrument, featuring acoustic drum kits played by Slipknot drummer Eloy Casagrande and recorded at Fascination Street Studios. The plugin operates without Kontakt and includes playable selections from the CasaGrande and CasaGroove kits.</p><p>The software provides over 25 performance grooves that users can audition and drag into a digital audio workstation, alongside features like Anti-Machinegun and Auto Double Kick to handle rapid metal patterns. While basic channel mixing is available, built-in effects and expanded piece selections require a paid upgrade.</p>
-<p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/">bedroomproducersblog.com</a> | <a href="https://bogrendigital.com/products/eloy-drums#free">bogrendigital.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Grand Theft Auto VI Budget Estimates Complicated by Publisher Financial Reporting Structure</h2>
+<a name="story-30344"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt12863efe007e1513%2F6b1c5d5fdce80c6191a93bb1%2Fvicecitygtabudgetfeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Estimating the true development and marketing budget of Grand Theft Auto VI remains difficult due to Take-Two Interactive’s public financial reporting structure. Triple-A publishers typically do not break down profit and loss statements by individual projects, leaving analysts and investors to rely on speculation rather than verified figures.</p><p>While rumors have placed development costs between one and two billion dollars, Rockstar Games has refuted specific extreme figures. Public financial filings indicate rising marketing and advertising expenditures alongside unique flat-fee music licensing structures, yet total project expenditures remain obscured to protect corporate narratives and manage investor expectations.</p>
+<p>Dec 15 · <a href="https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>Roblox to Begin Testing Pre-Roll Ads on Mobile Devices</h2>
 <a name="story-30294"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZZI7DBWAAAzb3u%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Roblox is launching a test of pre-roll video advertisements for a small percentage of mobile users in free-to-play experiences. The skippable five-second ads will play during game loading screens, excluding Paid Access experiences and Roblox Plus subscribers, while offering creators a 70 percent revenue share.</p><p>Creators cannot opt out of the platform-wide rollout, which aims to create a consistent player experience. Roblox has provided testing tools in Roblox Studio so developers can adjust their game flows, as experiences load in the background while ads play and require neutral positioning upon entry.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30130"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgamesbeat.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fmemory.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US personal computer prices rose 10.5 percent in the year leading to November, while Eurozone prices increased by over 13 percent in the year to October. These figures represent increases at more than twice the rate of overall inflation across the United States, Eurozone, Canada, and the United Kingdom.</p><p>The upward price pressures are driven by growing component shortages and heightened demand for memory chips, particularly fueled by artificial intelligence developments. Analysts warn that rising costs for vital hardware like CPUs and RAM are straining supply chains and threatening further price hikes for consumer electronics.</p>
 <p>Dec 13 · <a href="https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06">ft.com</a> | <a href="https://news.ycombinator.com/item?id=50883720">hacker news</a></p>
-<br clear="all" />
-
-<h2>Derek Thompson Examines the Rise of the Regret Economy in Leisure Technology</h2>
-<a name="story-30097"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YlYU%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b505b5c-07f8-40dd-b6a4-5f78b10acd4c_1421x1200.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Derek Thompson's essay examines how modern digital leisure technologies, particularly 21st-century smartphone apps like social media platforms and online gambling, generate widespread consumer regret. Citing exclusive poll data, the article notes that younger adults feel significantly more remorse about their free time than older generations.</p><p>The piece argues that unlike passive or older pastimes like reading or listening to music, modern infinite-scroll media fails to provide genuine momentary enjoyment while leaving users with persistent feelings of compulsion. This dynamic underpins a multi-trillion-dollar industry that monetizes self-control problems and daily behavioral loops.</p>
-<p>Dec 12 · <a href="https://www.derekthompson.org/p/the-regret-economy">derekthompson.org</a></p>
 <br clear="all" />
 
 ---

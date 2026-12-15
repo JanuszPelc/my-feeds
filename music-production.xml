@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-15T14:14:00+00:00</updated>
+  <updated>2026-12-15T15:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Audio Hertz Releases Mo.pre Ladder Filter and Distortion Plugin</title>
+    <link href="https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70599" rel="alternate" />
+    <id>https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70599::v242</id>
+    <published>2026-12-15T15:20:00+00:00</published>
+    <updated>2026-12-15T15:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FAudio-Hertz-Launches-Mk.pre-Preamplifier-and-Drive-Module-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599">kvraudio.com</a> | <a href="https://audiohertz.com/product/mopre/">audiohertz.com</a></small></p><hr/><p>Audio Hertz has released Mo.pre, a new audio plugin that combines neural-modeled overdrive with a classic analog synthesizer-inspired resonant ladder filter. Designed to shape both the character and amount of distortion, the software features a dedicated Tone control and flexible processing options for modern music producers.</p><p>Additional features include a Peak switch for boosting resonance at the filter cutoff and an Auto Gain function to maintain consistent output levels. Users can also bypass the neural distortion models to use the filter section independently. The plugin supports major formats on Windows and macOS.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FAudio-Hertz-Launches-Mk.pre-Preamplifier-and-Drive-Module-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 20:29 UTC | #30343</small>]]></content>
+  </entry>
   <entry>
     <title>Bedroom Producers Blog Publishes Roundup of Unusual Free VST Plugins for 2026</title>
     <link href="https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/" rel="alternate" />
