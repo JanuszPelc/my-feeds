@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Multiple Return Values Without Boxing</h2>
 <a name="story-30147"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsmlhelp.github.io%2Fbook%2Fassets%2Fimages%2Fstack-fc9b47abba6f98a6684f330fd0453c55.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Joseph Junker proposes a continuation-passing style technique to return multiple values from a function without boxing objects. Applied to an unfold function in TypeScript, the method avoids object allocation on every function invocation by reusing closure-based callback functions instead of creating temporary structures.</p><p>Benchmarks indicate that this unboxed approach runs approximately 1.29 times faster and yields more predictable execution times by reducing garbage collection pressure. The optimization pattern requires higher-rank polymorphism and provides a situational performance improvement for specific higher-order functions across compatible languages.</p>
-<p>Dec 13 · <a href="https://jnkr.tech/blog/unboxed-multiple-returns">jnkr.tech</a> | <a href="https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing">lobsters</a></p>
+<p>Dec 13 · <a href="https://jnkr.tech/blog/unboxed-multiple-returns">jnkr.tech</a> | <a href="https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50884634">hacker news</a></p>
 <br clear="all" />
 
 <h2>Cat Petting Simulator Browser Game</h2>
