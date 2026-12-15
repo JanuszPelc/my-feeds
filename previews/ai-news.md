@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Anthropic Launches Custom Home Screen Widgets Feature for Claude</h2>
 <a name="story-30243"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmOThV1sceRI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has launched a beta feature allowing users to create custom Home Screen widgets for iOS and Android using Claude. By describing what they want to see, users can build personalized widgets that pull data from connected applications, update periodically in the background, and provide quick access to tailored information.</p><p>The widgets require iOS 26.4 or later, or Android 12 or later, and are available for Pro, Max, and Ultra subscribers. Background updates occur every 15 to 60 minutes, though updates pause if the Claude app remains unopened for a week. Widget creation and requests count toward account usage limits.</p>
-<p>Dec 14 · <a href="https://claude.com/resources/articles/make-widgets">claude.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ykyg80/make_your_own_iphone_and_ipad_widgets_with_claude/">r/apple</a></p>
+<p>Dec 14 · <a href="https://claude.com/resources/articles/make-widgets">claude.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ykyg80/make_your_own_iphone_and_ipad_widgets_with_claude/">r/apple</a> | <a href="https://news.ycombinator.com/item?id=50900415">hacker news</a></p>
 <br clear="all" />
 
 <h2>OpenAI Introduces Skydive Voice-Controlled Computer Use Feature</h2>
