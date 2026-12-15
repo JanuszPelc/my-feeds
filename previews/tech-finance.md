@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>All Purpose Raises $180 Million at Billion-Dollar Valuation for AI Agent Orchestration</h2>
+<a name="story-30327"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnexalab.io%2Fblog%2Fwp-content%2Fuploads%2F2026%2F03%2Fhow-multi-agent-ai-system-work.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>All Purpose, a multi-agent AI orchestration startup founded in August by NEA partner Andrew Schoen, has raised $180 million in a new financing round. According to sources familiar with the transaction, the Series A funding values the early-stage enterprise at over $1 billion.</p><p>The substantial investment highlights surging venture capital interest in technologies designed to manage and coordinate multiple autonomous artificial intelligence agents working together. The company's rapid ascent to a unicorn valuation underscores intense market demand for advanced multi-agent coordination frameworks.</p>
+<p>Dec 15 · <a href="https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?st=1PNr7t&reflink=article_copyURL_share">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Freebuff Raises $15 Million in Series A Funding Round</h2>
 <a name="story-30338"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCode-editorial-dark.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Freebuff has raised $15 million in a Series A funding round to support its ad-supported AI assistant and coding agent. The startup relies on text ads and open-source models rather than user subscriptions, providing free AI tools to students and developers.</p><p>The company has grown past one million users, reporting 300,000 monthly active users and an annual run rate of $7.5 million. Freebuff plans to introduce agentic ads that allow its AI agent to perform tasks like integrating advertiser APIs directly into codebases.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30159"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJLg6lvWEAAWnCD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The CSOP SK Hynix Daily Max 2x Leveraged Product surged more than 1,300% over six months, accumulating nearly $17 billion in assets to become the world’s largest single-stock leveraged fund. However, the artificial intelligence-focused investment subsequently plummeted by over 80 percent, inflicting heavy losses on retail investors.</p><p>The dramatic boom and bust has prompted heightened regulatory scrutiny across Asian markets and triggered rule changes for high-risk financial products. Regulators are implementing tighter deposit requirements, stricter prior-learning mandates, and flexible leverage structures to mitigate extreme volatility and manage systemic risks associated with single-stock funds.</p>
 <p>Dec 14 · <a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Nasdaq Cybersecurity Index Up 50% Year-to-Date Amid Rising AI Threat Concerns</h2>
-<a name="story-30126"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fai-boosts-cybersecurity-stocks-like-crowdstrike.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A Nasdaq cybersecurity index has risen 50% year-to-date, driven by escalating market concerns over artificial intelligence-driven threats. Major industry players including Palo Alto Networks, CrowdStrike, and Fortinet now rank among the S&amp;P 500's top performers, with each individual stock surging by more than 100%.</p><p>Investors are heavily channeling capital into the cybersecurity sector as rapid advancements in artificial intelligence threaten to intensify digital risks. This robust market growth reflects heightened corporate demand for sophisticated protective measures, positioning security software providers as key beneficiaries of shifting enterprise technology budgets.</p>
-<p>Dec 13 · <a href="https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7">ft.com</a></p>
 <br clear="all" />
 
 ---
