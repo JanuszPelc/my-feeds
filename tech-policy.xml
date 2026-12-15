@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-15T05:31:00+00:00</updated>
+  <updated>2026-12-15T11:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Halts China Shipments of Four US-Compliant AI Chips</title>
+    <link href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/" rel="alternate" />
+    <id>https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/::v242</id>
+    <published>2026-12-15T11:03:00+00:00</published>
+    <updated>2026-12-15T11:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.pcgameshardware.de%2Fscreenshots%2F1020x%2F2026%2F02%2FNVIDIA-RTX-6000D-84GB-CARD-1536x802-pcgh.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/">reuters.com</a></small></p><hr/><p>Nvidia has reportedly informed its Chinese customers that it is suspending shipments of four artificial intelligence chips—specifically the L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D—that were designed to fully comply with existing United States export regulations governing hardware capabilities.</p><p>The move comes amid a complex landscape of tightening technological restrictions from Washington and shifting directives from Beijing. These particular processors were created to navigate previous trade limitations, highlighting the ongoing commercial and geopolitical pressures faced by semiconductor manufacturers operating in the Chinese market.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pcgameshardware.de%2Fscreenshots%2F1020x%2F2026%2F02%2FNVIDIA-RTX-6000D-84GB-CARD-1536x802-pcgh.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 16:38 UTC | #30289</small>]]></content>
+  </entry>
   <entry>
     <title>OSAI Defense Campaign Urges Opposition to TRACE Act Identity Requirements for Open AI Models</title>
     <link href="https://osaidefense.org/campaigns/stop-the-trace-act/" rel="alternate" />
