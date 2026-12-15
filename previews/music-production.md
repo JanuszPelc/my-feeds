@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>UVI Releases Toy Suite 2 Musical Toy Collection</h2>
+<a name="story-30352"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fts2_bannerkvr-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>UVI has released Toy Suite 2, an updated musical toy collection featuring over 500 hand-recorded acoustic and electronic toys. The software includes 127 new items, modernized engines for each instrument, and a multi-instrument feature that allows users to combine multiple toys and a drum machine into a cohesive band setup.</p><p>The library spans traditional acoustic items like toy pianos and music boxes, electronic gear such as home organs and drum machines, and specialized 8-bit and 16-bit vintage game console synths. Available at an introductory price through December 2026, the collection runs within the free UVI Player and Falcon environments.</p>
+<p>Dec 15 · <a href="https://www.kvraudio.com/news/uvi-releases-toy-suite-2---musical-toy-collection-70605?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70605">kvraudio.com</a> | <a href="https://www.uvi.net/toy-suite-2">uvi.net</a></p>
+<br clear="all" />
+
 <h2>Audio Hertz Releases Mo.pre Ladder Filter and Distortion Plugin</h2>
 <a name="story-30343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FAudio-Hertz-Launches-Mk.pre-Preamplifier-and-Drive-Module-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio Hertz has released Mo.pre, a new audio plugin that combines neural-modeled overdrive with a classic analog synthesizer-inspired resonant ladder filter. Designed to shape both the character and amount of distortion, the software features a dedicated Tone control and flexible processing options for modern music producers.</p><p>Additional features include a Peak switch for boosting resonance at the filter cutoff and an Auto Gain function to maintain consistent output levels. Users can also bypass the neural distortion models to use the filter section independently. The plugin supports major formats on Windows and macOS.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>fedDSP Releases loadNgo, a Free Dual-Cabinet IR Loader</h2>
 <p>fedDSP has released loadNgo, a free cabinet impulse response processor for guitar and bass that loads two IRs simultaneously and lets users blend them. Each slot offers level, polarity and delay controls, alongside utilities such as ALIGN, RANDO, UNMUD and ROOM, plus an eight-band EQ for tone shaping after the cabinet stage.</p><p>The plugin ships with 25 bundled cabinet IRs and accepts users' own WAV or AIFF impulse responses. It runs on Windows and macOS in VST3, AU and AAX formats, making it usable in both DAW and Pro Tools rigs. A YouTube promotional video describes the offer as free for a limited time, so check the fedDSP product page for current pricing before downloading.</p>
 <p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/">bedroomproducersblog.com</a> | <a href="https://feddsp.com/products/loadngo/">feddsp.com</a></p>
-<br clear="all" />
-
-<h2>AdHd Audio Tools Releases Vorlan Free Multi-Engine Synthesizer Plugin</h2>
-<a name="story-30213"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F01-interface-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Audio Tools has released Vorlan, a free multi-engine software synthesizer plugin featuring six-operator FM, wavetable, and granular sound engines. Following the developer's Leveling Tool compressor, Vorlan marks AdHd's first venture into synthesizer development with a flexible hybrid architecture.</p><p>The plugin includes 256 factory presets and utilizes a name-your-price distribution model for free download. It is compatible with major digital audio workstations, offering producers a diverse set of synthesis methods in a single interface.</p>
-<p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/">bedroomproducersblog.com</a> | <a href="https://audiotools.se/downloads/vorlan/">audiotools.se</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-15T15:28:00+00:00</updated>
+  <updated>2026-12-15T16:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Anthropic Reports on Scaling Multi-Agent Teams and Performance Growth</title>
+    <link href="https://www.anthropic.com/institute/scaling-agents" rel="alternate" />
+    <id>https://www.anthropic.com/institute/scaling-agents::v242</id>
+    <published>2026-12-15T16:37:00+00:00</published>
+    <updated>2026-12-15T16:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-research2023-media%2Fimages%2FAgentScaling2_Comparison.width-1250.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/institute/scaling-agents">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50902486">hacker news</a></small></p><hr/><p>Anthropic reports that AI software agents significantly outnumber human employees at the company, with tens of thousands of instances collaborating in long-running, open-ended teams. These autonomous agent teams accelerate internal research and development by operating in parallel and coordinating complex workflows without constant human intervention.</p><p>The company introduces a team scaling factor to measure how larger groups of agents accelerate task completion, observing diminishing marginal returns as teams grow. Controlled tests across AI R&amp;D and life sciences indicate that expanding agent teams provides a predictable pathway for scaling overall system capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-research2023-media%2Fimages%2FAgentScaling2_Comparison.width-1250.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 22:44 UTC | #30320</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Outlines Strategy for Preserving Human Understanding in Age of Superintelligence</title>
     <link href="https://openai.com/index/preserving-human-understanding" rel="alternate" />
