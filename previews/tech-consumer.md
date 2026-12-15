@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>007 First Light Exceeds 5 Million Copies Sold</h2>
+<a name="story-30347"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt29dd4b5d48c1fd8d%2F6a197e638bc1ea7b224df755%2FBond_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer IO Interactive announced that its 2026 action-adventure game 007 First Light has surpassed five million copies sold globally across all platforms since launching in May. The studio also revealed plans for upcoming downloadable content.</p><p>The initial expansion, titled Crown of Aleph, is scheduled to launch in February 2027. It will introduce a new mission featuring musician Doja Cat alongside returning actor Lenny Kravitz reprising his role as Bawma.</p>
+<p>Dec 15 · <a href="https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold">gamedeveloper.com</a> | <a href="https://ioi.dk/007firstlightgame/news/2026/crown-of-aleph-is-launching-in-february-2027">ioi.dk</a></p>
+<br clear="all" />
+
 <h2>Grand Theft Auto VI Budget Estimates Complicated by Publisher Financial Reporting Structure</h2>
 <a name="story-30344"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt12863efe007e1513%2F6b1c5d5fdce80c6191a93bb1%2Fvicecitygtabudgetfeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Estimating the true development and marketing budget of Grand Theft Auto VI remains difficult due to Take-Two Interactive’s public financial reporting structure. Triple-A publishers typically do not break down profit and loss statements by individual projects, leaving analysts and investors to rely on speculation rather than verified figures.</p><p>While rumors have placed development costs between one and two billion dollars, Rockstar Games has refuted specific extreme figures. Public financial filings indicate rising marketing and advertising expenditures alongside unique flat-fee music licensing structures, yet total project expenditures remain obscured to protect corporate narratives and manage investor expectations.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30136"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmemeburn.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fapple-product-roadmap-for-five-iphone-models-through-spring-2027.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple is reportedly planning its largest-ever new product cycle for next year, coinciding with the 20th anniversary of the iPhone. The upcoming lineup is expected to feature new hardware additions, alongside a major multitasking overhaul planned for the company's "28" operating systems across its device ecosystem.</p><p>The anticipated product rollout highlights Apple's broader strategic efforts to refresh its hardware offerings and adapt core software architectures for emerging technologies. Meanwhile, competing major technology firms are also preparing substantial hardware and artificial intelligence agent deployments targeting the evolving mobile device market.</p>
 <p>Dec 13 · <a href="https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>US and Eurozone PC Prices Rise Faster Than Overall Inflation</h2>
-<a name="story-30130"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgamesbeat.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fmemory.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>US personal computer prices rose 10.5 percent in the year leading to November, while Eurozone prices increased by over 13 percent in the year to October. These figures represent increases at more than twice the rate of overall inflation across the United States, Eurozone, Canada, and the United Kingdom.</p><p>The upward price pressures are driven by growing component shortages and heightened demand for memory chips, particularly fueled by artificial intelligence developments. Analysts warn that rising costs for vital hardware like CPUs and RAM are straining supply chains and threatening further price hikes for consumer electronics.</p>
-<p>Dec 13 · <a href="https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06">ft.com</a> | <a href="https://news.ycombinator.com/item?id=50883720">hacker news</a></p>
 <br clear="all" />
 
 ---
