@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Roblox to Begin Testing Pre-Roll Ads on Mobile Devices</h2>
+<a name="story-30294"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZZI7DBWAAAzb3u%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Roblox is launching a test of pre-roll video advertisements for a small percentage of mobile users in free-to-play experiences. The skippable five-second ads will play during game loading screens, excluding Paid Access experiences and Roblox Plus subscribers, while offering creators a 70 percent revenue share.</p><p>Creators cannot opt out of the platform-wide rollout, which aims to create a consistent player experience. Roblox has provided testing tools in Roblox Studio so developers can adjust their game flows, as experiences load in the background while ads play and require neutral positioning upon entry.</p>
+<p>Dec 15 · <a href="https://gamesbeat.com/roblox-to-begin-serving-pre-roll-ads-to-players-on-december-15/">gamesbeat.com</a> | <a href="https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249">devforum.roblox.com</a></p>
+<br clear="all" />
+
 <h2>Producer Desmo Reimagines Lamb of God’s Laid to Rest in 8-Bit</h2>
 <a name="story-30319"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flamb-of-god-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Producer Desmo has shared an 8-bit electronic reimagining of Lamb of God's classic metal track Laid to Rest. Utilizing an Arturia MiniFreak and bitcrushed instrumentation, the viral video blends retro chiptune aesthetics with the aggressive drop-D riffing of the original 2004 recording from Ashes of the Wake.</p><p>The ambitious cover quickly amassed over one million views on Instagram, earning praise from fans who dubbed the style Nintendocore alongside a supportive nod from Lamb of God drummer Art Cruz. Desmo has since teased the possibility of completing the full track following overwhelming online demand.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30097"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YlYU%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b505b5c-07f8-40dd-b6a4-5f78b10acd4c_1421x1200.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Derek Thompson's essay examines how modern digital leisure technologies, particularly 21st-century smartphone apps like social media platforms and online gambling, generate widespread consumer regret. Citing exclusive poll data, the article notes that younger adults feel significantly more remorse about their free time than older generations.</p><p>The piece argues that unlike passive or older pastimes like reading or listening to music, modern infinite-scroll media fails to provide genuine momentary enjoyment while leaving users with persistent feelings of compulsion. This dynamic underpins a multi-trillion-dollar industry that monetizes self-control problems and daily behavioral loops.</p>
 <p>Dec 12 · <a href="https://www.derekthompson.org/p/the-regret-economy">derekthompson.org</a></p>
-<br clear="all" />
-
-<h2>TableTop Beamer Atmospheric Projection Mapping Software for Board Games</h2>
-<a name="story-30111"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.stack.imgur.com%2F3vTLO.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TableTop Beamer is an open-source atmospheric projection mapping tool that uses a ceiling-mounted short-throw projector to overlay dynamic animations onto tabletop board games. Users can define custom rooms, group areas into clusters, and trigger real-time visual effects like alarms, snowstorms, and space backdrops using a mobile phone.</p><p>Designed with built-in support for games like Nemesis and Frostpunk, the software features automated projection calibration and local object detection via a USB camera. It also includes an optional AI-powered Xeno Player module that tracks physical board states, handles game events, and projects interactive tactical overlays directly onto the table.</p>
-<p>Dec 12 · <a href="https://github.com/McFredward/TableTop-Beamer">github.com</a> | <a href="https://news.ycombinator.com/item?id=50867196">hacker news</a></p>
 <br clear="all" />
 
 ---
