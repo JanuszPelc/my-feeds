@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic to Subsidize Part of TeraWulf&#x27;s $5.25 Billion Data Center Bond Interest</h2>
+<a name="story-30274"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Fcontent%2Fpasted-image-1975.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic PBC has agreed to cover part of the interest expense on a $5.25 billion junk-bond financing for the Kentucky data center it will lease from TeraWulf Inc., the first known case of an AI computing customer helping shoulder its landlord's borrowing costs. TeraWulf has told investors it will pay a yield of no more than about 8.6%, with Anthropic paying anything above that, per people familiar with the matter.</p><p>The notes, due 2031, are being issued by TeraWulf subsidiary Raylan Finance LLC in a private offering to fund three data center buildings at the Justified Data Campus in Hawesville, Kentucky, under a 20-year Anthropic lease announced in July with roughly 401 MW of capacity and an estimated $19 billion of revenue. The offering remains subject to market conditions.</p>
+<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project">bloomberg.com</a> | <a href="https://investors.terawulf.com/news-events/press-releases/detail/150/terawulf-inc-announces-proposed-offering-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus">investors.terawulf.com</a></p>
+<br clear="all" />
+
 <h2>Cloudflare Signs Seven-Year, $8.6 Billion AI Computing Infrastructure Deal</h2>
 <a name="story-30270"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstartupfortune.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-agents-cloudflare-cpu-compute-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cloudflare Inc. announced a seven-year agreement valued at more than $8.6 billion with an unnamed US-based artificial intelligence company to provide dedicated computing infrastructure. The deal represents Cloudflare's first major agreement to allocate hardware capacity specifically to a single enterprise customer.</p><p>The agreement includes a $7.9 billion contract for central processing unit infrastructure designed to support high-volume AI-powered workflows. It also features a prepaid credit expansion exceeding $750 million in cloud services, utilizing flexible commercial structures intended to help scale next-generation autonomous artificial intelligence agents.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30149"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.global.news.samsung.com%2Fpl%2Fwp-content%2Fuploads%2F2026%2F12%2F02164906%2FSamsung.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Samsung Electronics is considering an equity investment of approximately 300 billion won in South Korean artificial intelligence chip designer Rebellions. The proposed transaction would be executed through a U.S.-based subsidiary of Samsung and is projected to value the fabless startup at around 5 trillion won.</p><p>Rebellions currently produces AI inference chips for data centers utilizing Samsung's foundry manufacturing services. Founded in 2020, the firm specializes in neural processing units designed as alternatives to traditional graphics processing units, though final terms and investment structures remain unfinalized.</p>
 <p>Dec 14 · <a href="https://en.yna.co.kr/view/AEN20261213001800320">en.yna.co.kr</a></p>
-<br clear="all" />
-
-<h2>Rise of AI-Generated Viking Slop and Historical Misinformation Online</h2>
-<a name="story-30138"><img src="https://wsrv.nl/?url=https%3A%2F%2Fviking.style%2Fwp-content%2Fuploads%2F2023%2F04%2FVikings-Origin.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI-generated videos and songs featuring Viking themes, colloquially known as Viking slop, are circulating widely on social media platforms like TikTok. These synthetic tracks and clips often depict emotional scenes of fathers and sons preparing for battle, pulling millions of views and blending catchy audio with fabricated historical narratives.</p><p>Historians and medieval scholars note that this imagery mirrors far-right and white supremacist co-optation of Norse symbolism, emphasizing a toxic masculine archetype protecting an idealized West against perceived threats. Critics warn that such polished generative AI content accelerates the passive adoption of historical misinformation among unsuspecting internet audiences.</p>
-<p>Dec 13 · <a href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
