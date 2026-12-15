@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Disney+ to Feature Fan-Created TikTok Videos in Verts Feed</h2>
+<a name="story-30250"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F03%2FVerts-Hero-2048x1152-1.png%3Fresize%3D1097&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Disney+ is integrating curated, fan-created TikTok videos into its short-form video content feed, known as "Verts," as part of a formal partnership with TikTok. The feature launches with promotional content highlighting the upcoming theatrical release of the Marvel film "Avengers: Doomsday."</p><p>Participating creators receive increased visibility within the Disney mobile application and gain eligibility for the joint Disney Creator Ambassador Program. This integration supports a broader corporate strategy to transform Disney+ into an interactive hub featuring podcasts, digital perks, and direct movie ticket sales.</p>
+<p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/">techcrunch.com</a> | <a href="https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/">thewaltdisneycompany.com</a></p>
+<br clear="all" />
+
 <h2>Trump Media Shareholders Approve Merger With TAE Technologies</h2>
 <a name="story-30242"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.heraldtimes.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251219_091843_Trump_Media_to_merge_with_fusion_energy_firm_in_6b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Trump Media shareholders approved the all-stock merger with privately held nuclear fusion company TAE Technologies on December 14, 2026. The transaction combines the parent company of Truth Social and Truth+ with the clean-energy firm, with the formal closure expected to occur by the end of the week.</p><p>The merger arrives as Trump Media experiences ongoing financial strain within its legacy social media and digital services business. By integrating with TAE Technologies, the combined entity aims to pivot into advanced energy markets, positioning fusion technology as a core component of its future corporate strategy.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30110"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.diskpart.com%2Fscreenshot%2Fen%2Fothers%2Fothers%2Fhdd-ssd-price-trend.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Seagate has reportedly sold out its entire hard disk drive production volume for the coming year, locking in delivery schedules and pricing amid a prolonged industry-wide shortage. Executive vice president and CFO Gianluca Romano stated that customer demand remains exceptionally high, with no price ceiling yet encountered.</p><p>Speaking at a recent technology conference, Romano noted that pre-committed purchase orders now cover multiple quarters. Any remaining supply is auctioned off at elevated rates to gauge ongoing market demand. This sustained pricing power has driven significant margin expansion for the manufacturer during the ongoing shortage.</p>
 <p>Dec 13 · <a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage">tomshardware.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yjlgas/seagate_has_sold_out_all_of_2027s_hdd_supply/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50871734">hacker news</a></p>
-<br clear="all" />
-
-<h2>Peru&#x27;s Central Bank Pilots TAPP, an Open Payments Platform Aimed at Yape&#x27;s Dominance</h2>
-<a name="story-30109"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.amny.com%2Fwp-content%2Fuploads%2F2024%2F03%2F20240320_112913.jpg%3Fresize%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Peru's central bank is piloting TAPP, an open, UPI-inspired instant payments platform that lets users pay directly from any participating wallet, opening a digital payments market long dominated by Yape, which is used by roughly half the population. Banks and fintechs must be certified to join the network.</p><p>The BCRP scheduled the controlled pilot for late December 2026, following a closed test with a small group of participants and about a dozen firms preparing to join, including BBVA Perú. TAPP is the next phase of Peru's payments interoperability push, which linked Yape and Plin in 2023 under the central bank's interoperability strategy.</p>
-<p>Dec 13 · <a href="https://www.bloomberg.com/news/features/2026-12-11/peru-fintechs-digital-wallet-yape-is-about-to-get-more-competition">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
