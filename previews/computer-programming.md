@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Go Team Outlines New Contributor Expectations for LLM-Assisted Code</h2>
 <a name="story-30322"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd3f1iyfxxz8i1e.cloudfront.net%2Fcourses%2Fcourse_image%2Fb119575f268f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Go team has published new contributor guidelines addressing the surge in LLM-generated code. Citing a doubling of change lists and a drop in the success rate of casual contributions, the project now requires all contributors to fully self-review, understand, and stand behind their code submissions without listing AI tools as co-authors.</p><p>While acknowledging that large language models are valuable development tools, maintainers emphasize that foundational software requires strict human review, architectural consistency, and long-term maintainability. Under the new policy, unreviewed or poorly explained contributions may be closed without feedback, and repeat violators face potential bans from the open-source project.</p>
-<p>Dec 15 · <a href="https://go.dev/blog/llm-era">go.dev</a> | <a href="https://lobste.rs/s/3dxee8/go_contributions_llm_era">lobsters</a></p>
+<p>Dec 15 · <a href="https://go.dev/blog/llm-era">go.dev</a> | <a href="https://lobste.rs/s/3dxee8/go_contributions_llm_era">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50905666">hacker news</a></p>
 <br clear="all" />
 
 <h2>Divyá Ranjan Pattanaik and Daniel Mendler Introduce Canvas Image Type for Emacs 32</h2>
