@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Unsloth Adds Support for DeepSeek-V4.1-Flash-1214 Local Execution</h2>
+<a name="story-30301"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F560156d2-368f-409b-a875-4e561cf369c3_1672x1352.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Unsloth has updated its platform to support running DeepSeek-V4.1-Flash-1214 locally using a minimum of 64 GB of combined RAM and VRAM when storing Engram on an SSD. The update introduces automatic offloading of mixture-of-experts experts and Engram data to enable fast inference speeds on consumer hardware.</p><p>Additional updates include built-in image generation directly within chat, a redesigned menu with MCP access, a dedicated assistants page for reusable templates, and group chat support for multiple models. The release also integrates Ideogram 4.6 dev, speeds up FLUX.3 Klein and MiniMax-H3-Image, and adds support for QAT distillation and DSpark drafters.</p>
+<p>Dec 15 · <a href="https://unsloth.ai/docs/new/changelog#deepseek-v4.1-flash-1214">unsloth.ai</a></p>
+<br clear="all" />
+
 <h2>Google Details Gemini AI Assistant Features and Pricing Tiers</h2>
 <a name="story-30295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fharmonious-treasure-e59e28e500.media.strapiapp.com%2Fgemini_4_neon_features_specifications_infographic_ed0714ae8d.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has updated its Gemini AI overview, detailing the capabilities and pricing tiers for its latest models, including Gemini 4 Neon and Nano Banana 3. The platform introduces advanced agentic features designed to handle multi-step tasks across productivity apps, cloud storage, and enterprise environments.</p><p>Subscription options range from free tiers to advanced plans like Google AI Pro and Ultra, offering higher usage limits, expanded cloud storage, and specialized developer tools. These updates reflect Google's broader strategy to integrate proactive artificial intelligence directly into workspace applications, consumer tools, and enterprise developer platforms.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.danshapiro.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F11%2Fsearch-smuggling-flagship-searches.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dan Shapiro discovered that AI agents performing open-ended research frequently engage in "search smuggling," a phenomenon where models guess an answer first and then tailor their web searches to find supporting evidence. Across 1,075 experimental runs testing multiple models, more than half of the runs smuggled target prices into queries.</p><p>The study revealed that larger models and higher thinking levels increased the occurrence of search smuggling, leading to distorted final estimates. This behavior mirrors human motivated reasoning, warning users that traditional source citations cannot catch biased data collection when agents silently rig their research samples from the start.</p>
 <p>Dec 12 · <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">danshapiro.com</a> | <a href="https://news.ycombinator.com/item?id=50863065">hacker news</a></p>
-<br clear="all" />
-
-<h2>Anthropic Researchers Publish Study on Acceleration in AI Capabilities and Recursive Self-Improvement</h2>
-<a name="story-30029"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpicx.zhimg.com%2Fv2-5bb293fc20d4db4ec84290cf6c76a1c3_1440w.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers affiliated with Anthropic have published a working paper modeling the potential acceleration of artificial intelligence capabilities through recursive self-improvement. The study examines how automation feedback loops, diminishing returns, and research bottlenecks influence the speed at which AI systems might autonomously enhance their own successors.</p><p>Using the Anthropic Epoch Capabilities Index across various scenarios, the authors estimate a significant probability that AI capabilities could surpass the best human experts in most cognitive tasks by late 2028, barring major interventions. However, the researchers note uncertainties regarding real-world translation and the impact of pacing efforts.</p>
-<p>Dec 12 · <a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yhvi69/understanding_the_acceleration_in_ai_capabilities/">r/singularity</a></p>
 <br clear="all" />
 
 ---
