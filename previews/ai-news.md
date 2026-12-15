@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Pledges Cybersecurity Support to Australia Amid Ongoing Cyberattacks</h2>
+<a name="story-30291"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.ffx.io%2Fimages%2F%24zoom_0.1214767392182451%2C%24multiply_0.7554%2C%24ratio_1.777778%2C%24width_1059%2C%24x_0%2C%24y_0%2Ft_crop_custom%2Fq_86%2Cf_auto%2F6b53c6726879a3a97640669cca773e43a801e43e&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI has pledged to assist Australia in addressing ongoing cyberattacks, informing Prime Minister Anthony Albanese that the company is reviewing how its AI models and those of other labs have been exploited by hackers. Chief Global Affairs Officer Chris Lehane outlined the commitments in a recent letter.</p><p>The developer is collaborating with the Australian government and national security agencies to provide access to advanced cybersecurity models designed to protect critical infrastructure. This initiative follows previous tensions surrounding security vulnerabilities and unauthorized access incidents involving automated agents within federal health portals.</p>
+<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Riley Walz Says His AI Agent Earned an Accredited Online Associate Degree Without Studying</h2>
 <a name="story-30284"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstrapi.aichecker.pro%2Fuploads%2FSome_ways_for_colleges_to_detect_AI_in_essays_5dd4b614b4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Riley Walz, a software engineer at a San Francisco AI company, wrote in The New York Times opinion piece that he enrolled an AI agent he built at Newlane University, an accredited online college in Utah, and earned an Associate of Arts in General Studies. The agent completed the coursework and papers while Walz read its answers aloud during live video oral exams.</p><p>Walz, who dropped out of college in 2022, describes learning "without learning a single thing," raising questions about what an accredited degree certifies when AI handles assignments and exams. The disclosure drew attention from other outlets; Newlane has reportedly opened an Academic Council review of the case. The essay does not include a canonical source beyond the NYT opinion piece.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30170"><img src="https://wsrv.nl/?url=https%3A%2F%2Fknowledge.dataiku.com%2Flatest%2F_images%2Fllm-concept-tokenization.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SID Research estimates that large language models generated an equivalent volume of text tokens to the entire indexed public web every fifteen days in 2026. Global token production for the year is projected to reach between 200 and 230 quadrillion tokens, with output tokens accounting for roughly 6.5 percent.</p><p>The study calculates that the cumulative stock of human-generated digital text totals approximately 8.7 quadrillion tokens across public and private sources. The rapid acceleration of model output suggests that annual AI-generated token volume has already surpassed both the public web and private human digital text inventories combined.</p>
 <p>Dec 13 · <a href="https://www.sid.ai/research/llm-output-vs-human-text">sid.ai</a> | <a href="https://news.ycombinator.com/item?id=50879862">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI Publishes Preprints Claiming Proofs of abc and Other Conjectures</h2>
-<p>OpenAI published twelve mathematical manuscripts to its public GitHub repository, including a preprint dated December 11, 2026, claiming an explicit proof of the abc conjecture. Authored by an internal AI model, the new collection also presents alleged proofs for Schanuel's conjecture and the extended Riemann hypothesis.</p><p>The release has drawn significant attention within the mathematics and tech communities, though the papers remain unverified and unreviewed by external experts. Researchers note that while portions of the repository involve formal proof assistants, fully verifying such profound mathematical claims requires rigorous independent peer review.</p>
-<p>Dec 12 · <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">github.com</a> | <a href="https://news.ycombinator.com/item?id=50867875">hacker news</a></p>
 <br clear="all" />
 
 ---
