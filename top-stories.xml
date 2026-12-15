@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-15T08:18:00+00:00</updated>
+  <updated>2026-12-15T11:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>SemiAnalysis Examines US Datacenter Construction Labor Constraints</title>
+    <link href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to" rel="alternate" />
+    <id>https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to::v242</id>
+    <published>2026-12-15T11:19:00+00:00</published>
+    <updated>2026-12-15T11:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.azuraconsultancy.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fmodular-data-center.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to">newsletter.semianalysis.com</a></small></p><hr/><p>SemiAnalysis analyzes the acute labor constraints facing the unprecedented United States datacenter and artificial intelligence infrastructure buildout through 2030. The firm's research models craft labor demand by trade and region, evaluating whether there are enough skilled workers to meet soaring capacity requirements across key regional markets.</p><p>The analysis concludes that while aggregate labor exists, geographical mismatches and tight construction schedules drive up costs significantly. Increased modularization, optimized worker logistics, and expanded union apprentice ratios can alleviate shortages and reduce reliance on massive wage premiums required to fill critical electrical and mechanical seats.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.azuraconsultancy.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fmodular-data-center.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 19:16 UTC | #30185 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Aiode Launches Open Platform for Developers to Integrate AI Music Tools</title>
     <link href="https://musictech.com/news/industry/aiode-open-platform/" rel="alternate" />
