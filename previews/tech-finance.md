@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Freebuff Raises $15 Million in Series A Funding Round</h2>
+<a name="story-30338"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCode-editorial-dark.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Freebuff has raised $15 million in a Series A funding round to support its ad-supported AI assistant and coding agent. The startup relies on text ads and open-source models rather than user subscriptions, providing free AI tools to students and developers.</p><p>The company has grown past one million users, reporting 300,000 monthly active users and an annual run rate of $7.5 million. Freebuff plans to introduce agentic ads that allow its AI agent to perform tasks like integrating advertiser APIs directly into codebases.</p>
+<p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Neuralwatt Raises $7M Seed, Says Its Software Can Double Inference Capacity Without More Power</h2>
 <a name="story-30315"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69451759a4952bcf865fbb2d%2F6a3153bae7e93c72ec5ca8df_image%2B%283%29.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Neuralwatt, a two-year-old startup building software that helps data centers extract more AI inference from existing hardware, has raised $7 million in seed funding led by Blue Bear Capital, with participation from Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital, and Banyan Ventures. The company estimates its tools could double available compute capacity industry-wide without added power draw.</p><p>Its core product, Optimize, deploys custom power governors that adjust GPU energy draw every 100 milliseconds, exploiting the fact that chips are often more efficient below full capacity; uneven request volumes and non-urgent tasks allow slowdowns within response-time limits. In a trial with Mercury Computing and a large U.S. utility, servers cut power 23.3% with no service degradation. Co-founders Chad Gibson and Scott Chamberlain met at Microsoft; two further products, Deploy and Cloud, are in development.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30126"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcapwolf.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fai-boosts-cybersecurity-stocks-like-crowdstrike.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Nasdaq cybersecurity index has risen 50% year-to-date, driven by escalating market concerns over artificial intelligence-driven threats. Major industry players including Palo Alto Networks, CrowdStrike, and Fortinet now rank among the S&amp;P 500's top performers, with each individual stock surging by more than 100%.</p><p>Investors are heavily channeling capital into the cybersecurity sector as rapid advancements in artificial intelligence threaten to intensify digital risks. This robust market growth reflects heightened corporate demand for sophisticated protective measures, positioning security software providers as key beneficiaries of shifting enterprise technology budgets.</p>
 <p>Dec 13 · <a href="https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7">ft.com</a></p>
-<br clear="all" />
-
-<h2>Kairos Materials Raises Nearly $100 Million in Pre-A Funding</h2>
-<a name="story-30122"><img src="https://wsrv.nl/?url=https%3A%2F%2Fallaboutenglishmastery.com%2Fwp-content%2Fuploads%2F2026%2F01%2FAI-materials-discovery-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI materials startup Kairos Materials has secured nearly $100 million in a Pre-A funding round co-led by the Beijing Artificial Intelligence Fund and Beijing New Materials Industry Fund. The financing drew participation from multiple institutional investors, including CICC-affiliated funds, Sinovation Ventures, and Baidu Ventures.</p><p>The company develops artificial intelligence tools like its Prophet and Creator models to predict atomic properties and design new crystal structures. Kairos is expanding from computational discovery into experimental validation, operating a Shanghai laboratory while constructing a new facility in Beijing.</p>
-<p>Dec 13 · <a href="https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/">technode.com</a></p>
 <br clear="all" />
 
 ---
