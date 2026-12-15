@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Soniccouture Re-releases Hammersmith Free Steinway Model D Library</h2>
+<a name="story-30329"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.soniccdn.com%2Ffiles%2F2021%2F03%2F16%2FSoniccoutureHammersmithFree-680x530.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Soniccouture has brought back its Hammersmith Free virtual instrument library, offering a sampled Steinway Model D grand piano compatible with the free Kontakt Player. New users can download the library by creating a Soniccouture account and activating the serial number through Native Access.</p><p>The instrument was originally recorded at British Grove Studios using a MIDI playback system to capture 21 velocity layers per note. The 4.8 GB free version includes a single stereo microphone pair, whereas the Pro edition features multiple microphone setups and additional sampled sustain pedal layers.</p>
+<p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/soniccouture-hammersmith-free/">bedroomproducersblog.com</a> | <a href="https://www.soniccouture.com/en/products/p322-hammersmith-free/">soniccouture.com</a></p>
+<br clear="all" />
+
 <h2>GForce&#x27;s Oberheim OB-EZ Synthesizer Plugin Free Until January 12</h2>
 <a name="story-30330"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPJI24uOEsak%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GForce Software's Oberheim OB-EZ, a simplified version of its OB-E eight-voice emulation normally priced at $79.99, is available at no cost through January 12, 2027. Released in February 2024, OB-EZ uses the same synth engine as OB-E but exposes a single set of controls for all eight voices rather than individual module programming.</p><p>It ships with over 260 of OB-E's 700-plus presets and omits keyboard splits, the eight-step sequencer and drum mode, while retaining filter and envelope controls, stereo delay and reverb, and a Vintage knob that models inter-module calibration drift. Patches transfer to OB-E on upgrade; it runs VST2, VST3, AAX and AU, and buyers of OB-E already hold an OB-EZ license.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30190"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpromo-thumbnail-small.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cognitone has released Synfire Pro v3.5 MCP, introducing a Model Context Protocol connector that allows AI assistants like Claude, ChatGPT, or local models to control the music prototyping studio. This enables direct collaboration on composing, project management, audio setup, and automated tasks.</p><p>The update also adds a Synthesizer V Studio Bridge for supplying vocal synths with lyrics and MIDI, along with similarity search capabilities across all phrase libraries. Additional enhancements include a resizable plug-in window with a preset selection toolbar and recallable named plugin states throughout the software.</p>
 <p>Dec 14 · <a href="https://www.kvraudio.com/news/cognitone-updates-synfire-pro-to-v3-5-mcp-70562?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70562">kvraudio.com</a> | <a href="https://users.cognitone.com/topic/synfire-pro-35">users.cognitone.com</a></p>
-<br clear="all" />
-
-<h2>ivoschi Updates MidiBro 2 to v2.3, Adding MCP Control for AI Assistants</h2>
-<a name="story-30189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmidibro2_ai-settings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>MidiBro 2, the MIDI file browser and manager from ivoschi, has been updated to version 2.3, adding an MCP interface that lets Claude or ChatGPT/Codex control the software through plain-language requests. A new "AI Assistants" tab connects either assistant with one click.</p><p>Through MCP, the assistants can find hooks, create chords, transform rhythms, split files, set drum mappings and transpose files to a key, plus batch rename and suggest genres — all requiring confirmation and reversible via undo. Other additions include a "Chord Generator" variation method that fits a chord track to a melody, improved hook detection, folder drag and drop, and bug fixes.</p>
-<p>Dec 14 · <a href="https://www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70504">kvraudio.com</a> | <a href="https://ivoschi.com/midibro/">ivoschi.com</a></p>
 <br clear="all" />
 
 ---
