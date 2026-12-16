@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-16T03:58:00+00:00</updated>
+  <updated>2026-12-16T04:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Boston Dynamics CEO Rohit Prasad Discusses Commercialization of Atlas Humanoid Robot</title>
+    <link href="https://www.bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM0NTAyMSwiZXhwIjoxNzk3OTQ5ODIxLCJhcnRpY2xlSWQiOiJUUTNBV1dSMjRVOEcwMCIsImJjb25uZWN0SWQiOiI4NjIwOUMzOUNCREE0NTA4QUIyNjAyMkFDM0ZCNTkyNCJ9.QypJDwmSMaw1ceXoSBjxR9BM1eWM40GfLwfMx6datTI" rel="alternate" />
+    <id>https://www.bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM0NTAyMSwiZXhwIjoxNzk3OTQ5ODIxLCJhcnRpY2xlSWQiOiJUUTNBV1dSMjRVOEcwMCIsImJjb25uZWN0SWQiOiI4NjIwOUMzOUNCREE0NTA4QUIyNjAyMkFDM0ZCNTkyNCJ9.QypJDwmSMaw1ceXoSBjxR9BM1eWM40GfLwfMx6datTI::v242</id>
+    <published>2026-12-16T04:02:00+00:00</published>
+    <updated>2026-12-16T04:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeWQ4Wh0AIvI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM0NTAyMSwiZXhwIjoxNzk3OTQ5ODIxLCJhcnRpY2xlSWQiOiJUUTNBV1dSMjRVOEcwMCIsImJjb25uZWN0SWQiOiI4NjIwOUMzOUNCREE0NTA4QUIyNjAyMkFDM0ZCNTkyNCJ9.QypJDwmSMaw1ceXoSBjxR9BM1eWM40GfLwfMx6datTI">bloomberg.com</a></small></p><hr/><p>Boston Dynamics Chief Executive Officer Rohit Prasad discusses the company's strategic push to commercialize its Atlas humanoid robot. In a recent interview, Prasad outlined plans to scale production and deploy human-like robotic workers into mainstream industrial environments amid mounting competition from domestic and international rivals.</p><p>Prasad, the former Amazon executive who took the helm of Boston Dynamics, faces the significant challenge of transitioning advanced robotics from research laboratories to practical commercial viability. The company is racing to establish market dominance as both US startups and Chinese manufacturers accelerate their own humanoid platform developments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeWQ4Wh0AIvI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 12:38 UTC | #30390</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Publishes December 2026 Economic Index Report on AI Labor Impacts</title>
     <link href="https://www.anthropic.com/research/economic-index-december-2026-report" rel="alternate" />

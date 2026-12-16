@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Boston Dynamics CEO Rohit Prasad Discusses Commercialization of Atlas Humanoid Robot</h2>
+<a name="story-30390"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeWQ4Wh0AIvI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Boston Dynamics Chief Executive Officer Rohit Prasad discusses the company's strategic push to commercialize its Atlas humanoid robot. In a recent interview, Prasad outlined plans to scale production and deploy human-like robotic workers into mainstream industrial environments amid mounting competition from domestic and international rivals.</p><p>Prasad, the former Amazon executive who took the helm of Boston Dynamics, faces the significant challenge of transitioning advanced robotics from research laboratories to practical commercial viability. The company is racing to establish market dominance as both US startups and Chinese manufacturers accelerate their own humanoid platform developments.</p>
+<p>Dec 16 · <a href="https://www.bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM0NTAyMSwiZXhwIjoxNzk3OTQ5ODIxLCJhcnRpY2xlSWQiOiJUUTNBV1dSMjRVOEcwMCIsImJjb25uZWN0SWQiOiI4NjIwOUMzOUNCREE0NTA4QUIyNjAyMkFDM0ZCNTkyNCJ9.QypJDwmSMaw1ceXoSBjxR9BM1eWM40GfLwfMx6datTI">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Publishes December 2026 Economic Index Report on AI Labor Impacts</h2>
 <a name="story-30387"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhigherlogicdownload.s3.amazonaws.com%2FCFAUK%2FUploadedImages%2FCKeJdkT3QQaD0g0CgJyO_6-M.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic released its December 2026 Economic Index report, estimating that artificial intelligence has contributed an estimated 0.3 to 1 percentage point per year to United States labor productivity growth since 2025. The report analyzes employment trends, productivity metrics, and survey data from Claude users regarding workplace impacts.</p><p>Researchers found no visible effects on overall unemployment or wage rates for workers in AI-exposed occupations. However, survey data shows that growing shares of users report significant productivity boosts, and college enrollments in computing majors have dropped nearly twenty percent since 2024 amid shifting career plans.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30258"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.bittime.com%2Fcms-static%2Fupload%2Fimage_0d3d522fd2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Corp. Chief Executive Officer Jensen Huang is expected to attend a dinner with President Donald Trump and other Group of 20 leaders during the summit in South Florida, according to a person familiar with the matter. The dinner is set for Monday at Trump's Mar-a-Lago residence, about 60 miles from the summit venue at his Doral golf resort. Other corporate executives are also expected to attend.</p><p>The source spoke anonymously because the guest list had not yet been made public. The gathering follows Trump's decision to host the 2026 G20 summit at his Trump National Doral Miami resort, and comes as the White House said no major announcements were expected from a Trump-Xi meeting on the sidelines. Subsequent reporting indicated Huang ultimately did not attend.</p>
 <p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-14/nvidia-s-huang-plans-to-attend-dinner-with-trump-at-g20-summit">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Disney+ to Feature Fan-Created TikTok Videos in Verts Feed</h2>
-<a name="story-30250"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F03%2FVerts-Hero-2048x1152-1.png%3Fresize%3D1097&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Disney+ is integrating curated, fan-created TikTok videos into its short-form video content feed, known as "Verts," as part of a formal partnership with TikTok. The feature launches with promotional content highlighting the upcoming theatrical release of the Marvel film "Avengers: Doomsday."</p><p>Participating creators receive increased visibility within the Disney mobile application and gain eligibility for the joint Disney Creator Ambassador Program. This integration supports a broader corporate strategy to transform Disney+ into an interactive hub featuring podcasts, digital perks, and direct movie ticket sales.</p>
-<p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/">techcrunch.com</a> | <a href="https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/">thewaltdisneycompany.com</a></p>
 <br clear="all" />
 
 ---
