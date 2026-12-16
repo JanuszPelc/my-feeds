@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Arya Dradjica Details Capillary Query System for Krabby Rust Compiler</h2>
+<a name="story-30391"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkobzol.github.io%2Fassets%2Fposts%2Fcompile-sections%2Fbinaries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Arya Dradjica details the design and implementation of Capillary, a new query system integrated into Krabby, an experimental Rust compiler built from scratch. Capillary provides incremental computation and memoization to optimize compilation workflows dynamically, supporting parallel execution and finer-grained performance controls across the codebase.</p><p>Developed over six months, Capillary departs from traditional build systems like make by discovering dependencies dynamically during execution rather than requiring them upfront. This integration marks a significant milestone for Krabby, which aims to sandbox high-level architectural ideas for faster Rust compilation.</p>
+<p>Dec 15 · <a href="https://bal-e.org/speed/krabby/2026/building-a-query-system/">bal-e.org</a> | <a href="https://lobste.rs/s/yoxodf/building_query_system">lobsters</a></p>
+<br clear="all" />
+
 <h2>Apfmt Experimental Rust Formatter Released</h2>
 <a name="story-30388"><img src="https://wsrv.nl/?url=https%3A%2F%2Fencode64.com%2Fimages%2Fog%2Frust-formatter.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer spirali has released apfmt, an experimental Rust code formatter designed to explore advanced non-greedy pretty-printing algorithms. Built completely from scratch in Rust, the tool evaluates entire code layouts simultaneously using a Pareto frontier rather than making rigid local formatting decisions from left to right.</p><p>The formatter successfully preserves helpful comments that standard formatters like rustfmt frequently discard and maintains correct relative alignments for complex multi-line block comments. It supports multithreaded processing for significantly faster execution, though it remains experimental and reports unsupported nightly language features as explicit warnings.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30208"><img src="https://wsrv.nl/?url=https%3A%2F%2Fu.cubeupload.com%2Faspizu%2FUntitled202412111914.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Goboscript documentation provides a set of introductory code examples illustrating core language syntax, variables, operators, and control flow structures. The guide covers foundational elements such as data types, loops, procedures, functions, and structured data types like lists and enums.</p><p>Designed for users writing Scratch projects as text, the reference demonstrates how to implement conditional logic, handle lists, and define custom procedures within sprite files. These examples offer practical demonstrations of compiling text-based code into Scratch-compatible formats using the tool.</p>
 <p>Dec 14 · <a href="https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html">aspiz.uk</a> | <a href="https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming">lobsters</a></p>
-<br clear="all" />
-
-<h2>Armin Ronacher Argues Agents Are Now Building Programming Languages for Agents</h2>
-<a name="story-30207"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IUCt%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffce33e89-d31a-4377-acf2-76d9175b1d85_2048x1130.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Armin Ronacher argues that language design has shifted from humans designing languages for agents to agents building languages for agents. Anthropic moved its Python API server stack to Rust, largely via automated migration, and Rust's type system and borrow checker suit agent-written code — but slow compile times and disk usage now frustrate high-concurrency agentic workflows.</p><p>He catalogs an explosion of "slopforks" of the Rust compiler (Relax, rustd, blaze, and Astral's Ohm, which reportedly compiles twice as fast on half the disk) and Anomaly's agent-written Blood language, built initially in under 12 hours and now supposedly 35k commits, replacing fd, du, jq and awk. He argues this works because reference implementations like ripgrep act as oracles for hillclimbing, and closes with concerns about what agent-made languages mean for human language communities, citing Zig's LLM ban and Bun's Rust port.</p>
-<p>Dec 14 · <a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/">lucumr.pocoo.org</a> | <a href="https://lobste.rs/s/byrvks/language_for_nobody">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50878383">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Nvidia Releases Open-Weight Nemotron 3.5 Decision Model</h2>
+<a name="story-30368"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNVIDIA-Nemotron-3.5-Decision-model.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia has released Nemotron 3.5 Decision, an open-weight, customizable 8-billion-parameter decision model designed for AI agents. Decision models offer fast, cost-effective alternatives to traditional large language models for simple, repeatable tasks, such as assessing probabilities for specific options without generating full text responses.</p><p>Following the category's popularization by TypeSafe AI's Jev model, major tech firms are increasingly adopting decision models. Nvidia's open-weight release is tuned for its hardware and has already been adopted by companies like CrowdStrike, Docusign, and ServiceNow across multiple major cloud platforms and neoclouds.</p>
+<p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/">techcrunch.com</a> | <a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">developer.nvidia.com</a></p>
+<br clear="all" />
+
 <h2>MNT Research Implements Ban on Generative AI in Code Contributions and Community Spaces</h2>
 <a name="story-30372"><img src="https://wsrv.nl/?url=https%3A%2F%2Fredmonk.com%2Fkholterhoff%2Ffiles%2F2026%2F02%2Fgenaipolicylandscape6-8-26.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MNT Research has announced a strict policy prohibiting the use of generative artificial intelligence and large language models for any software or hardware contributions to its open-source repositories. CEO Lucie Hartmann stated that the company's systems and community spaces are intended to serve as a sanctuary from extractivist tech practices.</p><p>The policy also bans generative AI for text or image communication across MNT websites and community channels, with repeat offenders facing bans. While acknowledging that upstream dependencies like the Linux kernel already contain generated code, MNT will actively reject suspicious pull requests to maintain human-driven development and community trust.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>South Korea Launches Free Homegrown AI Service With Domestic Tech Firms</h2>
 <p>South Korea is launching a free, government-backed artificial intelligence service developed in partnership with major domestic telecommunications and technology firms, including SK Telecom, KT, and Kakao. The initiative utilizes homegrown models like Kakao’s Kanana and LG’s EXAONE to provide accessible AI tools directly to citizens.</p><p>The platform aims to challenge foreign tech giants in a heavily paid domestic market by offering public services such as tax filing assistance and certificate applications. Major telecommunications consortiums were selected earlier to build the nationwide infrastructure, with beta trials leading up to the official rollout.</p>
 <p>Dec 14 · <a href="https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Police Adoption of Revelen AI Ballistics Technology Raises Questions Among Critics</h2>
-<a name="story-30186"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.apmcdn.org%2F60d8eec692255e4e05b2deb17bd704b462bf2e40%2Funcropped%2F119666-20141007-bulletmachine01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Local police agencies are increasingly utilizing an artificial intelligence program developed by Revelen to rapidly trace bullet shell casings from crime scenes in minutes. While the company maintains that human experts verify all generated matches, critics and skeptics warn that the technology risks leading to premature validation and rubber-stamping of results.</p><p>The adoption highlights the growing integration of AI tools into law enforcement and investigative work, as departments look for faster ways to process ballistic evidence. However, the reliance on automated systems for high-stakes criminal investigations continues to spark debate over accuracy, oversight, and the potential risks of algorithmic errors in forensic science.</p>
-<p>Dec 14 · <a href="https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html?unlocked_article_code=1.XlE.Vqv3.HL14al_THGHW&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
