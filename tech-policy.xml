@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-16T04:04:00+00:00</updated>
+  <updated>2026-12-16T04:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>China's Military Sought Restricted Nvidia Chips for Over 300 Projects, Procurement Records Show</title>
+    <link href="https://www.cbsnews.com/news/nvidia-ai-chips-china-military/" rel="alternate" />
+    <id>https://www.cbsnews.com/news/nvidia-ai-chips-china-military/::v242</id>
+    <published>2026-12-16T04:05:00+00:00</published>
+    <updated>2026-12-16T04:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.visiontimes.com%2F2024%2F06%2Fnvidia-ceo-jensen-huang_2023_GettyImages-1808364763-1920x1373.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cbsnews.com/news/nvidia-ai-chips-china-military/">cbsnews.com</a> | <a href="https://striderintel.com/resources/the-alice-huang-network-report">striderintel.com</a></small></p><hr/><p>Chinese government procurement records reviewed by CBS News show the People's Liberation Army and related institutions sought Nvidia hardware in 304 projects between June 2023 and September 2026, 64 of them requesting chips already banned under U.S. export controls. The data comes from a report by risk consultancy Strider Technologies.</p><p>Recorded projects include an AI system to extract targets from satellite imagery around the northern Philippines using two restricted A100 80G GPUs, and a $374,000 surveillance-image geolocation project. Some transactions trace to Nanjing Jinning Microwave, tied to Alice Huang's network, and to supplier China Academy of Engineering Physics, which designs nuclear weapons.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.visiontimes.com%2F2024%2F06%2Fnvidia-ceo-jensen-huang_2023_GettyImages-1808364763-1920x1373.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 14:09 UTC | #30395</small>]]></content>
+  </entry>
   <entry>
     <title>Pentagon Requests $50 Billion in AI and Computing Power Funding</title>
     <link href="https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/" rel="alternate" />

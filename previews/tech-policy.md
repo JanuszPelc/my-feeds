@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>China&#x27;s Military Sought Restricted Nvidia Chips for Over 300 Projects, Procurement Records Show</h2>
+<a name="story-30395"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.visiontimes.com%2F2024%2F06%2Fnvidia-ceo-jensen-huang_2023_GettyImages-1808364763-1920x1373.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese government procurement records reviewed by CBS News show the People's Liberation Army and related institutions sought Nvidia hardware in 304 projects between June 2023 and September 2026, 64 of them requesting chips already banned under U.S. export controls. The data comes from a report by risk consultancy Strider Technologies.</p><p>Recorded projects include an AI system to extract targets from satellite imagery around the northern Philippines using two restricted A100 80G GPUs, and a $374,000 surveillance-image geolocation project. Some transactions trace to Nanjing Jinning Microwave, tied to Alice Huang's network, and to supplier China Academy of Engineering Physics, which designs nuclear weapons.</p>
+<p>Dec 16 · <a href="https://www.cbsnews.com/news/nvidia-ai-chips-china-military/">cbsnews.com</a> | <a href="https://striderintel.com/resources/the-alice-huang-network-report">striderintel.com</a></p>
+<br clear="all" />
+
 <h2>Pentagon Requests $50 Billion in AI and Computing Power Funding</h2>
 <p>The Trump administration is asking Congress to allocate $50 billion for artificial intelligence and computing infrastructure within the Department of Defense. Pentagon officials emphasize that these investments are critical for modernizing war-fighting capabilities and maintaining technological superiority against global competitors, highlighting massive infrastructure needs.</p><p>While the proposed figures represent a major push into autonomous warfare and sovereign AI infrastructure, defense officials note the amount remains a fraction of what private-tech companies spend annually. The request forms part of a broader budgetary push facing complex legislative hurdles in Congress.</p>
 <p>Dec 16 · <a href="https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/">washingtonpost.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30280"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.beincrypto.com%2Fimg%2FBow8w6E5j5mnKgiVOqUM6_z4Uow%3D%2Fsmart%2F759d6e7d15514850874af48643bd9391&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A coalition of 24 states, including 12 Republican-run states, filed a lawsuit against the Trump administration and the Commodity Futures Trading Commission. The suit challenges new federal regulations that permit sports betting on prediction market platforms like Kalshi and Polymarket, arguing it constitutes unlawful unlicensed gambling.</p><p>The Trump administration has strongly backed the prediction industry by classifying platforms as financial exchanges rather than gambling sites to shield them from state laws. This legal battle intensifies a broader bipartisan pushback, as state officials and lawmakers contest federal authority over the burgeoning market.</p>
 <p>Dec 15 · <a href="https://www.cnn.com/2026/12/14/politics/trump-prediction-markets-republicans">cnn.com</a> | <a href="https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Coalition-of-States-Sue-CFTC-Over-Sports">ohioattorneygeneral.gov</a></p>
-<br clear="all" />
-
-<h2>Florida Attorney General Investigates Meta Over Muse AI Privacy Concerns</h2>
-<a name="story-30269"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic.clubic.com%2F315014672452432%2F1226x625%2Fsmart%2Fmuse-ai.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Florida Attorney General James Uthmeier has launched an investigation and issued a subpoena to Meta Platforms regarding its Muse AI agent. The probe centers on allegations that the personal AI assistant improperly accesses private user information and messages without proper consent or intended sharing.</p><p>The Florida inquiry joins a broader multistate investigation led by Montana Attorney General Austin Knudsen into Meta's data practices, age verification, and minor protection. Meta has disputed earlier allegations of unauthorized message reading, stating it has strengthened the agent's privacy safeguards and is cooperating with officials.</p>
-<p>Dec 15 · <a href="https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html">mediapost.com</a></p>
 <br clear="all" />
 
 ---
