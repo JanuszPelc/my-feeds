@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-16T05:11:00+00:00</updated>
+  <updated>2026-12-16T10:40:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Oracle to Refund $13.3 Billion in Customer Prepayments After US Chip Access Rule</title>
+    <link href="https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01" rel="alternate" />
+    <id>https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01::v242</id>
+    <published>2026-12-16T10:40:00+00:00</published>
+    <updated>2026-12-16T10:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.jonesday.com%2F-%2Fmedia%2Fimages%2Fpublications%2F2023%2F04%2Fcommerce-publishes-proposed-rule-setting-conditions-for-use-of-chips-funding%2Farticleimage%2Fcommercereleaseschipsactstrategyalert_social.jpeg%3Frev%3D642223dabff14f73afe5aaee59ed5c7e%26la%3Den%26h%3D800%26w%3D1600%26hash%3D566EF562D0DAA5FFA2176C428AB89079&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01">ft.com</a> | <a href="https://investor.oracle.com/sec-filings/default.aspx">investor.oracle.com</a></small></p><hr/><p>Oracle's quarterly 10-Q, filed December 15, discloses that the company will return about $13.3 billion of customer prepayments tied to cloud contracts it abandoned after the US Commerce Department's November rule restricted Chinese companies' access to advanced chips hosted overseas. The total splits into $6.5 billion refundable within a year and $6.8 billion beyond.</p><p>The refunds follow cancellation of large AI deals, including a roughly $7 billion Tencent chip lease, and contributed to remaining performance obligations falling $26 billion to $638 billion despite $42 billion in new cloud contracts. New financing prepayments dropped sharply and free cash flow was negative $24.4 billion, testing the prepayment model underpinning Oracle's AI buildout.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jonesday.com%2F-%2Fmedia%2Fimages%2Fpublications%2F2023%2F04%2Fcommerce-publishes-proposed-rule-setting-conditions-for-use-of-chips-funding%2Farticleimage%2Fcommercereleaseschipsactstrategyalert_social.jpeg%3Frev%3D642223dabff14f73afe5aaee59ed5c7e%26la%3Den%26h%3D800%26w%3D1600%26hash%3D566EF562D0DAA5FFA2176C428AB89079&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 17:00 UTC | #30406</small>]]></content>
+  </entry>
   <entry>
     <title>Fireworks AI Nears $32 Billion Valuation in Funding Round</title>
     <link href="https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor" rel="alternate" />

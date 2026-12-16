@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Rast Sound Releases Rare Instruments Plugin</h2>
+<a name="story-30422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frare-instruments-engine-thumbnail.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Rast Sound has released Rare Instruments, a virtual instrument plug-in built from a decade of worldwide recordings. The software features fifty distinct acoustic world instruments, encompassing bowed and plucked strings, winds, mallets, percussion, and ethnic vocal elements designed for contemporary musical production environments.</p><p>The dual-layer engine includes ninety-one layer sounds, one hundred twenty-nine presets, spectral morphing controls, playable solos, and synchronized phrase playback capabilities. It operates in VST3, AU, and AAX formats across macOS and Windows systems, currently offered at an introductory promotional price until late December.</p>
+<p>Dec 16 · <a href="https://www.kvraudio.com/news/rast-sound-releases-rare-instruments-plug-in-with-50-world-instruments-70000?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70000">kvraudio.com</a> | <a href="https://rastsound.com/downloads/rare-instruments/">rastsound.com</a></p>
+<br clear="all" />
+
 <h2>Quiet Music Releases Serenity 3 Ambient Instrument with Free Lite Edition</h2>
 <a name="story-30467"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fserenity-3-main.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Serenity 3 is a generative ambient instrument for Windows and macOS in VST3, AU and Standalone formats. It offers two modes: Generate, which plays evolving chords and melodies autonomously, and Perform, which follows chords played via MIDI keyboard, piano roll or eight chord pads. Output can be recorded as MIDI or exported to WAV, FLAC, OGG or multitrack MIDI.</p><p>Nine layers — drone, synth pad, choir, shimmer, texture, air, bass, Dreams and a bank of 67 sampled pads blended in pairs — combine with six nature sounds across 11 moods and 384 chord progressions. Tuning ranges from 20 to 2000 Hz, including 432 Hz, Solfeggio and chakra frequencies. Audio exports run from 1 minute to 3 hours; 134 presets ship. It follows Serenity SE and Serenity 2.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30265"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffilters.1576523984.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MusicDevelopments has released version 1.6 of Syne, its advanced modular additive synthesizer. The software instrument is specifically engineered to render between 50,000 and 70,000 partials simultaneously while offering complete individual control over each partial, enabling the creation of intricate sonic textures unattainable through conventional synthesis methods.</p><p>The latest update incorporates a comprehensive internal rework and a new user interface engine, restores online preset capabilities, introduces a dedicated Windows installer, and discontinues the VST2 plugin format. Simultaneously, the company has initiated its annual holiday sale, providing a forty percent discount across its entire software catalog.</p>
 <p>Dec 14 · <a href="https://www.kvraudio.com/news/musicdevelopments-updates-syne-modular-additive-synthesizer-to-v1-6-and-announces-holiday-sale-70575?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70575">kvraudio.com</a> | <a href="https://www.musicdevelopments.com/syne.html">musicdevelopments.com</a></p>
-<br clear="all" />
-
-<h2>Aiode Launches Open Platform for Developers to Integrate AI Music Tools</h2>
-<a name="story-30229"><img src="https://wsrv.nl/?url=https%3A%2F%2Faiode.com%2Fmedia%2F2025%2F09%2Fcreate-beats-scaled-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI music tool developer Aiode has launched its Open Platform in public beta, allowing developers and musicians to access its proprietary AI models through a single API. The platform provides core capabilities including stem generation, natural language-driven stem separation, and precise beat mapping for various software applications.</p><p>The system is designed for integration into fields such as DJ software, video games, and synchronized lighting systems. Aiode emphasizes that its models are trained on fully licensed, traceable audio. Developers can manage API access and usage, while a free Playground is available for testing audio processing features.</p>
-<p>Dec 14 · <a href="https://musictech.com/news/industry/aiode-open-platform/">musictech.com</a> | <a href="https://build.aiode.com/">build.aiode.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Chinese State Media Say Trump Told Xi US Willing to Export More Chips to China</h2>
+<a name="story-30403"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.galleries.smcloud.net%2Fthumbs%2Fgf-UEuk-X19a-Neap_donald-trump-14-j.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>After a private dinner at Trump's Doral resort on the closing day of the G20 Miami summit, Xinhua reported that President Trump told President Xi the US is willing to export more semiconductors to China and that the two sides agreed to cooperate in the chip sector for "mutual benefit and win-win outcomes." The readout also referenced cooperation on AI and exchanges on AI chips.</p>
+<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner">bloomberg.com</a> | <a href="https://english.news.cn/20261216/daceeba11e3d4781bdc561aca0cce7e9/c.html">english.news.cn</a></p>
+<br clear="all" />
+
 <h2>Lawmakers Question TikTok US Chief Security Officer at House Committee Hearing</h2>
 <a name="story-30402"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-749844%2Fsocial&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Congressional lawmakers sharply questioned a TikTok US executive during a House China committee hearing regarding the company's ongoing relationship with ByteDance. Members pressed the chief security officer on whether the platform operates independently of its Chinese parent company amid persistent data privacy concerns and regulatory scrutiny.</p><p>The hearing highlights ongoing legislative tensions in Washington surrounding foreign ownership and data governance in popular social media applications. Lawmakers continue to scrutinize corporate structures and algorithmic controls, demanding concrete assurances that American user data remains entirely shielded from foreign influence and oversight.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30308"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdivvydiary.com%2Fen%2Fog%2Fsymbols%2FCNE100003J98.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Shuwei “Sam” Shao has resigned as chairman of Jiangsu Lettall Electronic Co. following a US Department of Justice indictment accusing him of conspiring to smuggle restricted Nvidia chips into China via Singapore-based Megaspeed International. The resignation follows three consecutive sessions of falling share prices.</p><p>The Shanghai Stock Exchange filing noted that Shao stepped down from all positions citing personal reasons. Initially, the electronics firm indicated he would retain his role despite the federal charges. The ongoing legal proceedings highlight increasing international scrutiny over illicit technology transfers and export controls targeting advanced semiconductors.</p>
 <p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling">bloomberg.com</a> | <a href="https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-16/603629_20261216_N12D.pdf">static.sse.com.cn</a></p>
-<br clear="all" />
-
-<h2>Proposed MATCH Act Puts Allied Chipmakers in Dilemma Over China Export Controls</h2>
-<a name="story-30307"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmrkt30.com%2Fwp-content%2Fuploads%2F2026%2F04%2FScreenshot-2026-04-08-at-09.28.39-1024x629.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The proposed Multilateral Alignment of Technology Controls on Hardware Act would force allies like the Netherlands and Japan to match new US export restrictions on China or face financial penalties. The legislation targets major semiconductor equipment makers such as ASML and Tokyo Electron, creating a difficult dilemma over revenue losses and potential Chinese retaliation.</p><p>While advocates argue the bill is crucial for curbing China's artificial intelligence advancements, European officials warn it forces allies to sacrifice vital economic leverage to satisfy Washington. Facing potential Chinese countermeasures under Beijing's regulations, European leaders are pursuing a joint diplomatic response to block the legislation and protect their strategic interests.</p>
-<p>Dec 15 · <a href="https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/">cepa.org</a></p>
 <br clear="all" />
 
 ---

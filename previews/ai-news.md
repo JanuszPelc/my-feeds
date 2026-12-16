@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>OpenAI Details Dynamic Weird Machine Programming for NGINX Exploits</h2>
 <a name="story-30392"><img src="https://wsrv.nl/?url=https%3A%2F%2Frocket-boys.co.jp%2Fwp-content%2Fuploads%2F2026%2F05%2Fginx-rift-cve-2026-42945-active-exploitation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI introduced dynamic weird machine programming, a technique where an AI model reasons about a target system at runtime during an exploit. Using GPT-6 Cyber and source code access, the model adapts an NGINX HTTP/2 vulnerability exploit on the fly to achieve reliable remote code execution.</p><p>Traditional hardcoded exploits often fail under real-world server load variations, requiring manual adjustments for different environments. By allowing models to dynamically inspect live memory and choose subsequent actions, security teams can better evaluate actual system vulnerability, highlighting the need for defenders to test exploitability with similar capabilities.</p>
-<p>Dec 16 · <a href="https://openai.com/index/dynamic-weird-machine-programming">openai.com</a></p>
+<p>Dec 16 · <a href="https://openai.com/index/dynamic-weird-machine-programming">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50919046">hacker news</a></p>
 <br clear="all" />
 
 <h2>OpenAI Submits Jalapeño AI Chip to AgentX Benchmark</h2>
