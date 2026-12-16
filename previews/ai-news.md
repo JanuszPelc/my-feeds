@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Report Shows Widening Gap in Enterprise AI Adoption</h2>
+<a name="story-30425"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFwp3hveOjHJw%2Ffeedshare-shrink_800%2FB56ZsxeCYYKEAg-%2F0%2F1766061517385%3Fe%3D2147483647%26v%3Dbeta%26t%3DjPNobz3pGQH44gg7R_krN2ILOelVHmdR4aBjhSxTlpA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI’s latest Enterprise Signals report reveals that the adoption gap between top-performing enterprise AI users and typical firms widened to 8.1x over the past six months. The data shows a significant operational shift, with agentic products growing to account for 76 percent of enterprise output tokens by November.</p><p>The report highlights that leading organizations increasingly utilize advanced capabilities like computer use, plugins, and custom skills to automate complex workflows. OpenAI outlines strategic recommendations for businesses preparing for agentic operations, emphasizing targeted workforce training, tightly integrated business tools, and robust governance frameworks to support autonomous systems.</p>
+<p>Dec 16 · <a href="https://openai.com/signals/enterprise-data/">openai.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Details Dynamic Weird Machine Programming for NGINX Exploits</h2>
 <a name="story-30392"><img src="https://wsrv.nl/?url=https%3A%2F%2Frocket-boys.co.jp%2Fwp-content%2Fuploads%2F2026%2F05%2Fginx-rift-cve-2026-42945-active-exploitation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI introduced dynamic weird machine programming, a technique where an AI model reasons about a target system at runtime during an exploit. Using GPT-6 Cyber and source code access, the model adapts an NGINX HTTP/2 vulnerability exploit on the fly to achieve reliable remote code execution.</p><p>Traditional hardcoded exploits often fail under real-world server load variations, requiring manual adjustments for different environments. By allowing models to dynamically inspect live memory and choose subsequent actions, security teams can better evaluate actual system vulnerability, highlighting the need for defenders to test exploitability with similar capabilities.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30320"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-research2023-media%2Fimages%2FAgentScaling2_Comparison.width-1250.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic reports that AI software agents significantly outnumber human employees at the company, with tens of thousands of instances collaborating in long-running, open-ended teams. These autonomous agent teams accelerate internal research and development by operating in parallel and coordinating complex workflows without constant human intervention.</p><p>The company introduces a team scaling factor to measure how larger groups of agents accelerate task completion, observing diminishing marginal returns as teams grow. Controlled tests across AI R&amp;D and life sciences indicate that expanding agent teams provides a predictable pathway for scaling overall system capabilities.</p>
 <p>Dec 15 · <a href="https://www.anthropic.com/institute/scaling-agents">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50902486">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI Outlines Strategy for Preserving Human Understanding in Age of Superintelligence</h2>
-<a name="story-30309"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D12AQEpWYNRz9O57Q%2Farticle-cover_image-shrink_720_1280%2FB4DZn3VZs4H4AI-%2F0%2F1760791218073%3Fe%3D2147483647%26v%3Dbeta%26t%3Dlhs7Mo3KCaP4sZrno399zRGISf7K06cAT_l7v1aWILM&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI published a post arguing that delegating consequential decisions to advanced AI systems risks eroding human judgment and agency. The organization emphasizes that maintaining human comprehension and moral development must be an explicit objective in AI development, even if it requires accepting slower progress or limiting capabilities relative to human understanding.</p><p>To counter dependence, OpenAI outlines strategies including training models with weaker supervision, improving interpretability, maintaining human accountability through safety cases, and avoiding full recursive self-improvement. The company calls for shared industry standards and quantitative metrics to measure the gap between AI capabilities and human comprehension to ensure human control.</p>
-<p>Dec 15 · <a href="https://openai.com/index/preserving-human-understanding">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yl12ja/openai_preserving_human_understanding_in_the_age/">r/singularity</a></p>
 <br clear="all" />
 
 ---
