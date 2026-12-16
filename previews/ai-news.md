@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Announces Gemini Decision 2 Frontier Decision Model</h2>
+<a name="story-30370"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftokens.bd%2Fmedia%2Fcms-assets%2Fuploads%2F1794457785053-73d2bd97-gemini-decision-1-decisions-api-cover-2026.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google has released Gemini Decision 2, a new decision model designed to evaluate text, images, audio, video, and PDF inputs directly into probability scores for fixed questions. Tying for the top spot on the Artificial Analysis Decision Index with a score of 79, the model delivers faster performance and lower latency.</p><p>Available through Google AI Studio and Gemini for business via the Decisions API, the model costs $0.10 per one million input tokens with zero output token fees. Improvements focus on multi-step reasoning, long-context document evaluation, complex knowledge tasks, agentic routing, and in-context ranking for production workflows.</p>
+<p>Dec 16 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50911482">hacker news</a></p>
+<br clear="all" />
+
 <h2>Former Microsoft Executive Joe Belfiore Launches Galileo AI Chat App</h2>
 <a name="story-30369"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FGalileo_01_New-Chat.png%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Former Microsoft executive Joe Belfiore and his son Alexander have launched Galileo, an experimental artificial intelligence chat application currently available in public beta. The software is designed to organize, categorize, and edit chat histories gathered from multiple platforms into a unified, searchable local database.</p><p>Galileo features editable knowledge pages that summarize key conversation facts and operates using several Anthropic models. The creators developed the tool to address perceived usability limitations in existing AI assistants, allowing users to manipulate text directly, though heavy usage requires supplying personal API keys.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fharmonious-treasure-e59e28e500.media.strapiapp.com%2Fgemini_4_neon_features_specifications_infographic_ed0714ae8d.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has updated its Gemini AI overview, detailing the capabilities and pricing tiers for its latest models, including Gemini 4 Neon and Nano Banana 3. The platform introduces advanced agentic features designed to handle multi-step tasks across productivity apps, cloud storage, and enterprise environments.</p><p>Subscription options range from free tiers to advanced plans like Google AI Pro and Ultra, offering higher usage limits, expanded cloud storage, and specialized developer tools. These updates reflect Google's broader strategy to integrate proactive artificial intelligence directly into workspace applications, consumer tools, and enterprise developer platforms.</p>
 <p>Dec 15 · <a href="https://gemini.google/overview/agent/">gemini.google</a> | <a href="https://news.ycombinator.com/item?id=50893169">hacker news</a></p>
-<br clear="all" />
-
-<h2>Anthropic Launches Custom Home Screen Widgets Feature for Claude</h2>
-<a name="story-30243"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmOThV1sceRI%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic has launched a beta feature allowing users to create custom Home Screen widgets for iOS and Android using Claude. By describing what they want to see, users can build personalized widgets that pull data from connected applications, update periodically in the background, and provide quick access to tailored information.</p><p>The widgets require iOS 26.4 or later, or Android 12 or later, and are available for Pro, Max, and Ultra subscribers. Background updates occur every 15 to 60 minutes, though updates pause if the Claude app remains unopened for a week. Widget creation and requests count toward account usage limits.</p>
-<p>Dec 14 · <a href="https://claude.com/resources/articles/make-widgets">claude.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ykyg80/make_your_own_iphone_and_ipad_widgets_with_claude/">r/apple</a> | <a href="https://news.ycombinator.com/item?id=50900415">hacker news</a></p>
 <br clear="all" />
 
 ---
