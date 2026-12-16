@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Lawmakers Question TikTok US Chief Security Officer at House Committee Hearing</h2>
+<a name="story-30402"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-749844%2Fsocial&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Congressional lawmakers sharply questioned a TikTok US executive during a House China committee hearing regarding the company's ongoing relationship with ByteDance. Members pressed the chief security officer on whether the platform operates independently of its Chinese parent company amid persistent data privacy concerns and regulatory scrutiny.</p><p>The hearing highlights ongoing legislative tensions in Washington surrounding foreign ownership and data governance in popular social media applications. Lawmakers continue to scrutinize corporate structures and algorithmic controls, demanding concrete assurances that American user data remains entirely shielded from foreign influence and oversight.</p>
+<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>US Computer Exports to Southeast Asia Surged Prior to Latest Curbs</h2>
 <a name="story-30400"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.bsi.uk.com%2FAI%2Fservers%2FNVIDIA-DGX-A100.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US trade data shows that computer exports to Southeast Asia, particularly digital processing units and Nvidia AI servers, surged significantly during the first ten months of 2026. Malaysia led the region, capturing 16.2% of the global total, just ahead of impending export restrictions.</p><p>The sharp increase highlights a rush to ship advanced hardware before tighter regulatory curbs took effect, amid concerns over unauthorized access and regional transshipment. Industry analysts noted these movements reflect rapidly shifting global technology supply chains and intensifying trade policy enforcement.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30307"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmrkt30.com%2Fwp-content%2Fuploads%2F2026%2F04%2FScreenshot-2026-04-08-at-09.28.39-1024x629.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The proposed Multilateral Alignment of Technology Controls on Hardware Act would force allies like the Netherlands and Japan to match new US export restrictions on China or face financial penalties. The legislation targets major semiconductor equipment makers such as ASML and Tokyo Electron, creating a difficult dilemma over revenue losses and potential Chinese retaliation.</p><p>While advocates argue the bill is crucial for curbing China's artificial intelligence advancements, European officials warn it forces allies to sacrifice vital economic leverage to satisfy Washington. Facing potential Chinese countermeasures under Beijing's regulations, European leaders are pursuing a joint diplomatic response to block the legislation and protect their strategic interests.</p>
 <p>Dec 15 · <a href="https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/">cepa.org</a></p>
-<br clear="all" />
-
-<h2>Nvidia Halts China Shipments of Four US-Compliant AI Chips</h2>
-<a name="story-30289"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pcgameshardware.de%2Fscreenshots%2F1020x%2F2026%2F02%2FNVIDIA-RTX-6000D-84GB-CARD-1536x802-pcgh.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia has reportedly informed its Chinese customers that it is suspending shipments of four artificial intelligence chips—specifically the L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D—that were designed to fully comply with existing United States export regulations governing hardware capabilities.</p><p>The move comes amid a complex landscape of tightening technological restrictions from Washington and shifting directives from Beijing. These particular processors were created to navigate previous trade limitations, highlighting the ongoing commercial and geopolitical pressures faced by semiconductor manufacturers operating in the Chinese market.</p>
-<p>Dec 15 · <a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/">reuters.com</a></p>
 <br clear="all" />
 
 ---
