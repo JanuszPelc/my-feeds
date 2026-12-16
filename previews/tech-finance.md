@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Cyera Raises $1 Billion at $20 Billion Valuation</h2>
+<a name="story-30433"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.businessdesk.co.nz%2Ffile%2Fc_fill%2Cw_700%2Cq_100%2FCyera-GETTY.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cloud security startup Cyera has raised $1 billion in a funding round that values the company at $20 billion. The financing cycle was led by Cyberstarts and included participation from several major financial institutions and existing investors.</p><p>The capital infusion supports the five-year-old firm's data security platform designed to help enterprises secure corporate assets amid growing adoption of artificial intelligence technologies. The round pushes Cyera's total fundraising to date significantly higher as demand for specialized enterprise security solutions accelerates.</p>
+<p>Dec 16 · <a href="https://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/">forbes.com</a> | <a href="https://finance.yahoo.com/technology/ai/articles/cyera-raises-1-billion-deliver-120000382.html">finance.yahoo.com</a></p>
+<br clear="all" />
+
 <h2>Ramp Raises $3 Billion at $78 Billion Valuation</h2>
 <a name="story-30470"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F1f1aa6_011b1876de3143f59fb675c2a08e31f2~mv2.png%2Fv1%2Ffill%2Fw_980%2Ch_642%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F1f1aa6_011b1876de3143f59fb675c2a08e31f2~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Expense management platform Ramp is raising a $3 billion primary funding round at a $78 billion valuation, led by Coatue Management. This marks the company's third fundraise of the year, following previous rounds in June and October as its valuation nearly doubles in six months.</p><p>The New York-based startup expects to reach $2.5 billion in annualized revenue by the end of 2026 while handling over $350 billion in annualized payment volume. Funds will be directed toward expanding its financial platform and proprietary AI tools, including Router, Glass, and Inspect coding agents.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30268"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20260619%2Fv2_7ddc186862c6453da169c68916e366de%40000000_oswg735818oswg765oswg732_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Y Combinator-backed startup Kara has secured an $8.2 million seed round led by Initialized Capital to develop lab-grown diamond technology designed to cool high-performance AI computing chips. The startup uses chemical vapor deposition to manufacture thin diamond layers that efficiently dissipate heat from densely packed semiconductor hardware.</p><p>Managing thermal bottlenecks represents a critical engineering challenge for modern data centers. By replacing traditional copper components with custom diamond heat spreaders, Kara aims to prevent hardware overheating while enabling significantly higher power density across AI, aerospace, defense, and quantum computing applications.</p>
 <p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Monzo Raises $500 Million at $9.4 Billion Valuation</h2>
-<a name="story-30199"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2024%2F12%2FMonzo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>UK neobank Monzo has raised $500 million in a new funding round led by D.E. Shaw, bringing its total valuation to $9.4 billion. The digital lender announced that it plans to use the fresh capital to support its ongoing expansion into broader European markets.</p><p>This latest financing builds on a $5.9 billion valuation achieved in October 2024. The company reports that its total customer base has now expanded to 17 million users, including one million business accounts, reflecting rapid growth across the competitive digital banking sector.</p>
-<p>Dec 14 · <a href="https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/">reuters.com</a></p>
 <br clear="all" />
 
 ---

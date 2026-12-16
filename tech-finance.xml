@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-16T15:55:00+00:00</updated>
+  <updated>2026-12-16T17:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Cyera Raises $1 Billion at $20 Billion Valuation</title>
+    <link href="https://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/" rel="alternate" />
+    <id>https://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/::v242</id>
+    <published>2026-12-16T17:41:00+00:00</published>
+    <updated>2026-12-16T17:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.businessdesk.co.nz%2Ffile%2Fc_fill%2Cw_700%2Cq_100%2FCyera-GETTY.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/">forbes.com</a> | <a href="https://finance.yahoo.com/technology/ai/articles/cyera-raises-1-billion-deliver-120000382.html">finance.yahoo.com</a></small></p><hr/><p>Cloud security startup Cyera has raised $1 billion in a funding round that values the company at $20 billion. The financing cycle was led by Cyberstarts and included participation from several major financial institutions and existing investors.</p><p>The capital infusion supports the five-year-old firm's data security platform designed to help enterprises secure corporate assets amid growing adoption of artificial intelligence technologies. The round pushes Cyera's total fundraising to date significantly higher as demand for specialized enterprise security solutions accelerates.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.businessdesk.co.nz%2Ffile%2Fc_fill%2Cw_700%2Cq_100%2FCyera-GETTY.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 22:59 UTC | #30433</small>]]></content>
+  </entry>
   <entry>
     <title>Ramp Raises $3 Billion at $78 Billion Valuation</title>
     <link href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/" rel="alternate" />
