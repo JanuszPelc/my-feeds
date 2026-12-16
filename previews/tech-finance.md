@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Databricks Raises $4 Billion at $236 Billion Valuation</h2>
+<a name="story-30440"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcio.eletsonline.com%2Fwp-content%2Fuploads%2F2025%2F12%2FDatabricks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Databricks is raising $4 billion in a new funding round led by TPG, Clearlake, JPMorgan, and T. Rowe Price, bringing the company's valuation to $236 billion. The startup also reported that it crossed an annual revenue run rate of $8 billion during the third quarter.</p><p>The massive investment highlights continued strong financial momentum for the data and AI company as it scales operations. The latest round follows previous funding milestones that have rapidly elevated the company's private market valuation amid growing demand for enterprise data tools.</p>
+<p>Dec 16 · <a href="https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?st=kR2HXs&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Cyera Raises $1 Billion at $20 Billion Valuation</h2>
 <a name="story-30433"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.businessdesk.co.nz%2Ffile%2Fc_fill%2Cw_700%2Cq_100%2FCyera-GETTY.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cloud security startup Cyera has raised $1 billion in a funding round that values the company at $20 billion. The financing cycle was led by Cyberstarts and included participation from several major financial institutions and existing investors.</p><p>The capital infusion supports the five-year-old firm's data security platform designed to help enterprises secure corporate assets amid growing adoption of artificial intelligence technologies. The round pushes Cyera's total fundraising to date significantly higher as demand for specialized enterprise security solutions accelerates.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30211"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F05%2FScreenshot-2026-05-27-at-5.53.09-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Database management startup ClickHouse Inc. has secured $500 million in a Series E funding round led by Goldman Sachs alternatives, pushing its valuation to $25.5 billion. The capital injection comes as the company experiences rapid enterprise adoption for its real-time analytics platform and AI data workloads.</p><p>Chief Executive Officer Aaron Katz noted that the company expects to exceed $500 million in annualized recurring revenue by the end of 2026, doubling from $250 million in May. Buoyed by this growth, ClickHouse is preparing for an initial public offering that could occur as early as 2028.</p>
 <p>Dec 14 · <a href="https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo">bloomberg.com</a> | <a href="https://clickhouse.com/blog/clickhouse-raises-500-million-series-e">clickhouse.com</a></p>
-<br clear="all" />
-
-<h2>Kara Raises $8.2M Seed Round to Cool AI Chips With Lab-Grown Diamonds</h2>
-<a name="story-30268"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20260619%2Fv2_7ddc186862c6453da169c68916e366de%40000000_oswg735818oswg765oswg732_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Y Combinator-backed startup Kara has secured an $8.2 million seed round led by Initialized Capital to develop lab-grown diamond technology designed to cool high-performance AI computing chips. The startup uses chemical vapor deposition to manufacture thin diamond layers that efficiently dissipate heat from densely packed semiconductor hardware.</p><p>Managing thermal bottlenecks represents a critical engineering challenge for modern data centers. By replacing traditional copper components with custom diamond heat spreaders, Kara aims to prevent hardware overheating while enabling significantly higher power density across AI, aerospace, defense, and quantum computing applications.</p>
-<p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
