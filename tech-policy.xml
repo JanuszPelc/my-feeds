@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-16T10:39:00+00:00</updated>
+  <updated>2026-12-16T12:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Trump Says Jensen Huang Is "10 Years Ahead" of Rivals and Warns Mistreating Him Could Push Him to China</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-16/trump-warns-against-pushing-jensen-huang-s-chip-genius-to-china" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-16/trump-warns-against-pushing-jensen-huang-s-chip-genius-to-china::v242</id>
+    <published>2026-12-16T12:07:00+00:00</published>
+    <updated>2026-12-16T12:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fobserver.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2025%2F07%2FGettyImages-2212801537.jpg%3Fquality%3D80%26w%3D970&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-16/trump-warns-against-pushing-jensen-huang-s-chip-genius-to-china">bloomberg.com</a></small></p><hr/><p>Speaking to reporters at a news conference in Florida following the G20 summit, President Trump called Nvidia CEO Jensen Huang "10 years ahead" of any competitor in chip development and warned that mistreating him could push him to work for China instead. Trump also said he raised unresolved allegations surrounding Huang directly with Chinese President Xi Jinping.</p><p>Trump attributed damage to the US economy to the controversy rather than defending Huang. The remarks extend his recent pattern of public endorsements — in late November he credited the reinstated Huang with giving America its AI lead and compared him to Babe Ruth — even as Nvidia's shares have fallen sharply and Huang faces scrutiny from lawmakers over chip exports and technology risk.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fobserver.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2025%2F07%2FGettyImages-2212801537.jpg%3Fquality%3D80%26w%3D970&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 18:04 UTC | #30411</small>]]></content>
+  </entry>
   <entry>
     <title>Chinese State Media Say Trump Told Xi US Willing to Export More Chips to China</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner" rel="alternate" />

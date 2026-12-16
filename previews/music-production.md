@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Arvital Audio Offers Discount on AudioRoute System Audio Capture Plugin</h2>
+<a name="story-30435"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F11-meters-moving.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Arvital Audio is offering a limited-time 15 percent discount on AudioRoute, a utility plugin designed to capture system audio and application output directly into digital audio workstations. The promotional pricing reduces the software cost from €39 to €33.15 and remains active through December 23, 2026, using a designated discount code.</p><p>Compatible with macOS and Windows, AudioRoute offers flexible capture methods including standard VST3, AU, and AAX plugin formats, virtual audio input devices, and a built-in recorder. The software enables producers to record streaming media, browser audio, or individual application tracks without configuring complex multi-client routing setups or aggregate devices.</p>
+<p>Dec 16 · <a href="https://bedroomproducersblog.com/2026/12/16/audioroute-deal/">bedroomproducersblog.com</a> | <a href="https://audio-route.com/">audio-route.com</a></p>
+<br clear="all" />
+
 <h2>Nine Free Guitar Plugins of 2026</h2>
 <a name="story-30436"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fn1pjVTwa6LU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The article highlights nine high-quality free guitar plugins available in 2026, catering to both guitarists and sound designers. Featured tools include TONE3000 for audio-based tone matching, ToneGrid for pedal modeling, and several amp simulators like ML Sound Lab's Amped Omni Free and Two Notes' Genome Intro, providing diverse options for virtual rigs.</p><p>Many of these plugins support Neural Amp Modeler (NAM) technology, allowing for flexible loading of custom captures and impulse responses. The selection also features specialized utilities like Veles Audio's feedback emulator and Bogren's IRDX Studio, offering professional-grade performance and sound design capabilities without the cost of expensive hardware.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30312"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsinevibesdrift-v4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sinevibes has released version 4.0 of Drift, its wind turbulence simulator, for macOS, Windows and Linux in VST3, AU and AAX formats at no cost. The plugin is built on a digital model of the Lorenz system, a three-dimensional fractal oscillator used to model gas and liquid flow, including weather prediction.</p><p>Drift generates three correlated, endlessly evolving X, Y and Z signals, each with its own routing selector and bipolar depth control, feeding five processing parameters: pitch, filter, flanger, level and pan. Lag filters on all continuous parameters keep adjustments smooth, and mono-to-mono, mono-to-stereo and stereo-to-stereo configurations are supported.</p>
 <p>Dec 15 · <a href="https://www.kvraudio.com/news/sinevibes-releases-drift-v4-0---free-wind-turbulence-simulator-au-vst3-and-aax-70597?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70597">kvraudio.com</a> | <a href="https://www.sinevibes.com/drift/">sinevibes.com</a></p>
-<br clear="all" />
-
-<h2>XLN Audio Updates Addictive Drums 2 with New Core Kit and Presets</h2>
-<a name="story-30302"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffeatured-news.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>XLN Audio has released a major update for its Addictive Drums 2 virtual instrument, introducing a new Core kit built around a Sonor Vintage Series drum kit recorded at Powerplay Studios. The update also delivers over 250 production presets and a redesigned preset browser featuring an advanced tag filtering system.</p><p>Additional workflow and sound-shaping enhancements include a Master Bus section incorporating compression and saturation from the DB-30 plugin, Heat and Air output controls, studio-grade reverbs, and live spectrum analyzers. The updated software is available now with introductory pricing offered through February 2027 across multiple upgrade and bundle tiers.</p>
-<p>Dec 15 · <a href="https://www.kvraudio.com/news/xln-audio-updates-addictive-drums-2-with-new-core-kit-and-250-and-presets-70570?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70570">kvraudio.com</a> | <a href="https://www.xlnaudio.com/products/addictive_drums_2">xlnaudio.com</a></p>
 <br clear="all" />
 
 ---

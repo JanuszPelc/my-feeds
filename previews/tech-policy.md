@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Trump Says Jensen Huang Is &quot;10 Years Ahead&quot; of Rivals and Warns Mistreating Him Could Push Him to China</h2>
+<a name="story-30411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fobserver.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2025%2F07%2FGettyImages-2212801537.jpg%3Fquality%3D80%26w%3D970&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Speaking to reporters at a news conference in Florida following the G20 summit, President Trump called Nvidia CEO Jensen Huang "10 years ahead" of any competitor in chip development and warned that mistreating him could push him to work for China instead. Trump also said he raised unresolved allegations surrounding Huang directly with Chinese President Xi Jinping.</p><p>Trump attributed damage to the US economy to the controversy rather than defending Huang. The remarks extend his recent pattern of public endorsements — in late November he credited the reinstated Huang with giving America its AI lead and compared him to Babe Ruth — even as Nvidia's shares have fallen sharply and Huang faces scrutiny from lawmakers over chip exports and technology risk.</p>
+<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/trump-warns-against-pushing-jensen-huang-s-chip-genius-to-china">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Chinese State Media Say Trump Told Xi US Willing to Export More Chips to China</h2>
 <a name="story-30403"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.galleries.smcloud.net%2Fthumbs%2Fgf-UEuk-X19a-Neap_donald-trump-14-j.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>After a private dinner at Trump's Doral resort on the closing day of the G20 Miami summit, Xinhua reported that President Trump told President Xi the US is willing to export more semiconductors to China and that the two sides agreed to cooperate in the chip sector for "mutual benefit and win-win outcomes." The readout also referenced cooperation on AI and exchanges on AI chips.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30317"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbithub.pl%2Fwp-content%2Fuploads%2F2026%2F07%2Ftesla-wyprzedaz-750x430.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>European Union member states backed a proposal allowing Tesla to deploy its assisted-driving technology across the 27-nation bloc. The Technical Committee on Motor Vehicles voted to enable the Netherlands to grant EU-wide authorization for the system, clearing a significant regulatory hurdle for the automaker.</p><p>The formal rollout will begin once the European Commission publishes the official approval. Chief Executive Officer Elon Musk has previously identified the software as a primary driver of future vehicle demand, though the company must navigate varying local deployment timelines following the broad authorization.</p>
 <p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Jiangsu Lettall Electronic Chairman Shuwei Shao Resigns Following US Indictment</h2>
-<a name="story-30308"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdivvydiary.com%2Fen%2Fog%2Fsymbols%2FCNE100003J98.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Shuwei “Sam” Shao has resigned as chairman of Jiangsu Lettall Electronic Co. following a US Department of Justice indictment accusing him of conspiring to smuggle restricted Nvidia chips into China via Singapore-based Megaspeed International. The resignation follows three consecutive sessions of falling share prices.</p><p>The Shanghai Stock Exchange filing noted that Shao stepped down from all positions citing personal reasons. Initially, the electronics firm indicated he would retain his role despite the federal charges. The ongoing legal proceedings highlight increasing international scrutiny over illicit technology transfers and export controls targeting advanced semiconductors.</p>
-<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling">bloomberg.com</a> | <a href="https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-16/603629_20261216_N12D.pdf">static.sse.com.cn</a></p>
 <br clear="all" />
 
 ---
