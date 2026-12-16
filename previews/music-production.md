@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Hidenori Matsuoka Releases Chord NOTE 8.9 with iPhone Duo Support</h2>
+<a name="story-30463"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fiphoneduo-2-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chord NOTE, the iOS chord notation app by Hidenori Matsuoka, has been updated to version 8.9, adding support for Apple's iPhone Duo and a resizable iPhone mode. The developer highlights Split View as particularly useful for users working across two displays.</p><p>The update also brings official iOS 27 and iPadOS 27 support, plus optimization for iOS 26 and iPadOS 26 and later. Remaining changes are maintenance-level: improved stability for the app's Sound Engine and Layout Engine. Chord NOTE has previously added iPad Slide Over and Split View support.</p>
+<p>Dec 16 · <a href="https://www.kvraudio.com/news/hidenori-matsuoka-updates-chord-note-to-v8-9---iphone-duo-support-70619?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70619">kvraudio.com</a> | <a href="https://therootage.com/blog/2026/12/16/chord-note-8-9-has-released/">therootage.com</a></p>
+<br clear="all" />
+
 <h2>IK Multimedia Releases TONEX Tube Screamer Collection</h2>
 <a name="story-30384"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftube_screamer_page_banner.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>IK Multimedia has launched the TONEX Tube Screamer Collection, an officially licensed release developed with Ibanez. The package features five parametric tone models with responsive pedal controls, alongside sixty V2 tone models captured from vintage units like the TS-808, ST9, TS10, and TS9.</p><p>Simultaneously, the company updated its TONEX Double Special Signature Collection with eight new parametric models based on vintage Dumble amplifiers. Additional updates include firmware enhancements for the TONEX Board, support within TONEX 2 Player, and the inclusion of White 2A and Black 76 leveling and limiting algorithms.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30224"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FJames-Blake-new-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Vault, the direct-to-fan music platform co-launched by artist James Blake in 2024, is shutting down at the end of 2026. The company announced the closure after nearly three years of operation, stating it failed to establish a sustainable business model through monthly paid subscriptions, music sales, and merchandise.</p><p>Initially designed to provide musicians with direct fan connections and unreleased tracks, Vault struggled against dominant streaming ecosystems like Spotify. Despite pivoting to a free model with messaging features in late 2025, the platform could not monetize its community focus, highlighting the marketing hurdles direct-to-fan services face.</p>
 <p>Dec 14 · <a href="https://musictech.com/news/industry/james-blake-vault-shutting-down/">musictech.com</a> | <a href="https://vault.fm/vault-is-closing">vault.fm</a></p>
-<br clear="all" />
-
-<h2>Recorded Music NZ Implements Rule Requiring AI-Assisted Tracks to Be Substantially Human-Made to Chart</h2>
-<a name="story-30220"><img src="https://wsrv.nl/?url=https%3A%2F%2Faotearoamusiccharts.co.nz%2Fimages%2Fmedia%2Fwzaxcxxxuqzk%3Fw%3D1920&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Recorded Music NZ has officially introduced Rule 4.4, requiring any recordings developed using generative artificial intelligence to be substantially human-made, comply with applicable copyright laws, and avoid data-manipulation issues in order to qualify for placement on the Official Aotearoa Music Charts.</p><p>The policy follows similar restrictions implemented by the Australian Recording Industry Association. Ineligible tracks face removal from charts, loss of accreditations, and disqualification from the Aotearoa Music Awards, while producers can still utilize authorized AI tools creatively within the production process.</p>
-<p>Dec 14 · <a href="https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/">musictech.com</a> | <a href="https://recordedmusic.co.nz/news/official-aotearoa-music-charts-adopts-principles-for-the-eligibility-of-recordings-developed-using-ai">recordedmusic.co.nz</a></p>
 <br clear="all" />
 
 ---
