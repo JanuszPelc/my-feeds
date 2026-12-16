@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Jeff Dean&#x27;s AI Startup Discovery Loop Targets $22 Billion Valuation</h2>
+<a name="story-30417"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F286%2F07f6d7f0ed8e11ed819979969b4b51e2%2FAINews3-1786005821461.jpg%3Fmode%3Dcrop%26crop%3Dfaces%26ar%3D2%3A1%26format%3Dauto%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Jeff Dean's artificial intelligence startup, Discovery Loop, is targeting a $22 billion pre-money valuation as it seeks to raise billions of dollars in new funding. The emerging research lab, cofounded by prominent former Google scientists, has not yet launched a commercial product or generated revenue.</p><p>The fundraising effort follows a $1.2 billion seed round closed earlier this month with backing from Radical Ventures, Khosla Ventures, and Alphabet. Although venture capital markets for artificial intelligence have recently cooled, the startup continues to command substantial investor interest for its automated research systems.</p>
+<p>Dec 16 · <a href="https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12">businessinsider.com</a></p>
+<br clear="all" />
+
 <h2>Meta Adds Teen Safety Features and Break Reminders Following Settlement</h2>
 <a name="story-30466"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F0a0b0b_8447d01908b74794a3771c846b396e73~mv2.png%2Fv1%2Ffill%2Fw_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F0a0b0b_8447d01908b74794a3771c846b396e73~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta is rolling out new safety features for teenage users on Facebook and Instagram, introducing 15-minute break reminders and default chronological feeds. These changes follow a major legal settlement with U.S. state attorneys general that requires sweeping platform modifications to address ongoing youth safety concerns.</p><p>Upcoming restrictions will block teen access between midnight and 6 AM, mute notifications during school hours, and enable parental controls like a two-hour daily usage limit. Meta is also urging competitors like TikTok and YouTube to adopt similar safeguards as part of the broader regulatory response to online harms.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30293"><img src="https://wsrv.nl/?url=https%3A%2F%2Faigyani.com%2Fwp-content%2Fuploads%2F2026%2F01%2FAds-in-ChatGPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has begun working with Chinese advertising agencies to grow revenue ahead of a widely watched stock market debut next year. In recent months the San Francisco company has partnered with firms including BlueMedia, Meetsocial Group and Tec-Do, which place ads for Chinese companies outside mainland China, a market where ChatGPT is not offered.</p><p>The approach mirrors Meta Platforms and Alphabet's Google, both of which have long used Chinese advertising partners despite not serving ads in China. BlueMedia announced a November partnership to run conversational ChatGPT ad campaigns for Chinese brands targeting overseas customers, while Tec-Do, a technology partner running invitation-only pilots since June, routes advertisers to ChatGPT Ads via its Navos system.</p>
 <p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Oracle Says It Resold Microsoft&#x27;s Abandoned GPU Cluster at a 12% Premium</h2>
-<a name="story-30290"><img src="https://wsrv.nl/?url=https%3A%2F%2F247wallst.com%2Fwp-content%2Fuploads%2F2025%2F12%2Foracle-orcl-q2-earnings-live-coverage-and-analysis-1765398849384.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>On its Q2 FY27 earnings call, Oracle confirmed that Microsoft had declined to renew a large GPU cluster contract, and co-CEO Clay Magouyrk said Oracle resold the capacity before the machines were returned — at a 12% premium to what Microsoft had paid. A new unnamed customer received the re-provisioned cluster in 6.5 hours.</p><p>Magouyrk framed the episode as evidence Oracle's data center buildout will pay off, a message aimed at analysts worried about OpenAI's ability to fund its hundreds of billions of dollars of Oracle commitments. Oracle also said it signed another $42 billion in customer contracts during the quarter, including deals involving Google and Meta. Microsoft's wind-down was first reported by Bloomberg in November.</p>
-<p>Dec 15 · <a href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/">techcrunch.com</a> | <a href="https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/">oracle.com</a></p>
 <br clear="all" />
 
 ---
