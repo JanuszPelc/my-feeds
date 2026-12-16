@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Halter Reaches $5.3 Billion Valuation in Series F Funding Round</h2>
+<a name="story-30337"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.moneycontrol.com%2Fstatic-mcnews%2F2026%2F03%2F20260322035034_Halter.png%3Fimpolicy%3Dwebsite%26width%3D770%26height%3D431&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Halter, a startup that produces artificial intelligence-enabled collars for cattle, has secured a $5.3 billion valuation following a $255 million Series F financing round. The new investment more than doubles the agricultural technology company's previous valuation of $2 billion recorded earlier in the year.</p><p>The financing round was co-led by new investors Iconiq and DST Global, alongside continued participation from existing backers including Blackbird Ventures and Peter Thiel’s Founders Fund. This rapid valuation growth highlights surging demand among ranchers for automated pasture management and virtual fencing technology.</p>
+<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>All Purpose Raises $180 Million at Billion-Dollar Valuation for AI Agent Orchestration</h2>
 <a name="story-30327"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnexalab.io%2Fblog%2Fwp-content%2Fuploads%2F2026%2F03%2Fhow-multi-agent-ai-system-work.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>All Purpose, a multi-agent AI orchestration startup founded in August by NEA partner Andrew Schoen, has raised $180 million in a new financing round. According to sources familiar with the transaction, the Series A funding values the early-stage enterprise at over $1 billion.</p><p>The substantial investment highlights surging venture capital interest in technologies designed to manage and coordinate multiple autonomous artificial intelligence agents working together. The company's rapid ascent to a unicorn valuation underscores intense market demand for advanced multi-agent coordination frameworks.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30163"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.laserfocusworld.com%2Ffiles%2Fbase%2Febm%2Flfw%2Fimage%2F2016%2F01%2Fth_194993.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Beacon Photonics Inc. has raised $20 million in a seed funding round led by Playground Global to commercialize chip-scale laser systems. The startup aims to miniaturize bulky benchtop lasers and integrate rare-earth optical gain materials directly into silicon photonic circuits manufactured in standard foundries.</p><p>Emerging technologies like quantum computing, artificial intelligence, and defense systems require scalable, high-precision lasers that traditional hand-assembled manufacturing methods cannot supply. Beacon's solid-state modules seek to replace discrete optical components to meet surging demand, overcome production bottlenecks, and significantly reduce per-channel costs.</p>
 <p>Dec 14 · <a href="https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/">siliconangle.com</a></p>
-<br clear="all" />
-
-<h2>CSOP SK Hynix 2x Leveraged Product Plunges Following Rapid Expansion</h2>
-<a name="story-30159"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJLg6lvWEAAWnCD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The CSOP SK Hynix Daily Max 2x Leveraged Product surged more than 1,300% over six months, accumulating nearly $17 billion in assets to become the world’s largest single-stock leveraged fund. However, the artificial intelligence-focused investment subsequently plummeted by over 80 percent, inflicting heavy losses on retail investors.</p><p>The dramatic boom and bust has prompted heightened regulatory scrutiny across Asian markets and triggered rule changes for high-risk financial products. Regulators are implementing tighter deposit requirements, stricter prior-learning mandates, and flexible leverage structures to mitigate extreme volatility and manage systemic risks associated with single-stock funds.</p>
-<p>Dec 14 · <a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

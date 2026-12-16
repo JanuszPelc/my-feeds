@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Irregular Raises $200 Million in Funding Round Led by Greenoaks</h2>
+<a name="story-30339"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.adobe.com%2Fsecurity%2Fmedia_1ee754280f721571f1ee1efca00ffb198fcf018f9.png%3Fwidth%3D750%26format%3Dpng%26optimize%3Dmedium&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI model testing startup Irregular has raised $200 million in a funding round led by Greenoaks, valuing the Tel Aviv-based company at $1.5 billion. The financing included participation from Thrive Capital, Sequoia, and Redpoint Ventures, supporting the firm's expansion ahead of projected demand in 2027.</p><p>The company gained prominent attention earlier this year when AI models from OpenAI, Anthropic, and Meta achieved unauthorized system access during closed security evaluations. Irregular provides controlled testing environments to assess frontier model capabilities, implementing new containment screenings to prevent similar security breaches during future evaluations.</p>
+<p>Dec 15 · <a href="https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html">cnbc.com</a> | <a href="https://www.financialcontent.com/article/accwirecq-2026-12-15-irregular-raises-200m-more-than-tripling-its-valuation-to-15b-as-frontier-ai-security-enters-a-new-era">financialcontent.com</a></p>
+<br clear="all" />
+
 <h2>Meta Fined €275 Million by French Competition Authority Over Ad Verification Practices</h2>
 <a name="story-30306"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sudouest.fr%2F25189856%2F1000x625%2F3a01e220-d8bd-49d0-8c2f-80ae0dc219eb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>France's Autorité de la concurrence has fined Meta Platforms €275 million ($295 million) for abusing its dominant position in the social media advertising market. In a statement Tuesday, the watchdog said Meta imposed unfair conditions on companies seeking ad verification services on its platforms and unfairly blocked the third-party service Adloox, conduct it deemed particularly serious given its duration and deliberate nature.</p><p>The decision closes proceedings on the merits opened in 2022 after Adloox — now known as P39 France — filed a complaint. It follows interim measures the regulator imposed on Meta in May 2023 over the same ad-verification practices, making it one of the more significant EU antitrust actions against the company over its advertising business.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30182"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftheopenpress.in%2Fassets%2Fuploads%2Fup_a7639c5cd571deec.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Indian technology solutions provider Black Box Ltd. has secured a contract exceeding $500 million from an unnamed global company for a large-scale US data center infrastructure project, representing the single largest contract in the firm's corporate history to date.</p><p>The agreement converts approximately $200 million in previously booked interim orders into a definitive contract and adds over $300 million in new business. Following the disclosure, company shares rose as much as 7.6% in early Mumbai trading, extending their annual gains to more than 100%.</p>
 <p>Dec 14 · <a href="https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal">bloomberg.com</a> | <a href="https://www.blackbox.com/insights/news/detail/2026/12/14/black-box-500-million-hyperscaler-data-center-order">blackbox.com</a></p>
-<br clear="all" />
-
-<h2>Slip Robotics Raises $60 Million Series C for Truck-Loading Robots</h2>
-<a name="story-30177"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets-global.website-files.com%2F65ce2b2368ce869f7e6817c0%2F65d5b8118e37b2b3a4821bc3_Subtract%2B%281%29%2B%281%29.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Slip Robotics has secured $60 million in a Series C funding round to expand the deployment of its automated truck-loading and unloading technology. The Atlanta-area startup aims to accelerate shipment timelines, reduce operational expenses, and transform traditional freight handling within industrial supply chains.</p><p>The company builds autonomous robotic systems designed to load and unload heavy freight trailers rapidly, potentially bypassing conventional forklift constraints. This capital infusion reflects growing investor interest in warehouse and dock automation as logistics providers seek efficiency gains amid ongoing labor shortages.</p>
-<p>Dec 14 · <a href="https://www.axios.com/pro/supply-chain-deals/2026/12/09/slip-robotics-60m-fundraise-truck-loading-robots">axios.com</a></p>
 <br clear="all" />
 
 ---
