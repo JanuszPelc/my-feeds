@@ -3,9 +3,17 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-16T03:52:00+00:00</updated>
+  <updated>2026-12-16T04:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Pentagon Requests $50 Billion in AI and Computing Power Funding</title>
+    <link href="https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/" rel="alternate" />
+    <id>https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/::v242</id>
+    <published>2026-12-16T04:04:00+00:00</published>
+    <updated>2026-12-16T04:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/">washingtonpost.com</a></small></p><hr/><p>The Trump administration is asking Congress to allocate $50 billion for artificial intelligence and computing infrastructure within the Department of Defense. Pentagon officials emphasize that these investments are critical for modernizing war-fighting capabilities and maintaining technological superiority against global competitors, highlighting massive infrastructure needs.</p><p>While the proposed figures represent a major push into autonomous warfare and sovereign AI infrastructure, defense officials note the amount remains a fraction of what private-tech companies spend annually. The request forms part of a broader budgetary push facing complex legislative hurdles in Congress.</p><hr/><small>16 Dec 2026, 13:31 UTC | #30393</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia Chief Executive Jensen Huang Discloses Additional Relationships in House Testimony</title>
     <link href="https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.zptu.GzFT1d2WHdjK&amp;smid=url-share" rel="alternate" />

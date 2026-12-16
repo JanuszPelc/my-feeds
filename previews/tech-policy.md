@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Pentagon Requests $50 Billion in AI and Computing Power Funding</h2>
+<p>The Trump administration is asking Congress to allocate $50 billion for artificial intelligence and computing infrastructure within the Department of Defense. Pentagon officials emphasize that these investments are critical for modernizing war-fighting capabilities and maintaining technological superiority against global competitors, highlighting massive infrastructure needs.</p><p>While the proposed figures represent a major push into autonomous warfare and sovereign AI infrastructure, defense officials note the amount remains a fraction of what private-tech companies spend annually. The request forms part of a broader budgetary push facing complex legislative hurdles in Congress.</p>
+<p>Dec 16 · <a href="https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/">washingtonpost.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Chief Executive Jensen Huang Discloses Additional Relationships in House Testimony</h2>
 <a name="story-30383"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FcM5r9QtdieT3w5puPjcpie.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Chief Executive Jensen Huang informed the House Intelligence Committee during a classified session that he maintained romantic relationships with more foreign nationals than he had previously acknowledged. The disclosures, which reportedly included a woman in Taiwan, emerged as lawmakers continued examining his background and potential national security implications.</p><p>The latest admissions have intensified congressional scrutiny regarding potential discrepancies under oath. Lawmakers previously questioned Huang's credibility during earlier hearings concerning corporate ties and national security, prompting ongoing investigations and formal demands for additional documentation and memos from executive branch officials regarding his activities.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30269"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic.clubic.com%2F315014672452432%2F1226x625%2Fsmart%2Fmuse-ai.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Florida Attorney General James Uthmeier has launched an investigation and issued a subpoena to Meta Platforms regarding its Muse AI agent. The probe centers on allegations that the personal AI assistant improperly accesses private user information and messages without proper consent or intended sharing.</p><p>The Florida inquiry joins a broader multistate investigation led by Montana Attorney General Austin Knudsen into Meta's data practices, age verification, and minor protection. Meta has disputed earlier allegations of unauthorized message reading, stating it has strengthened the agent's privacy safeguards and is cooperating with officials.</p>
 <p>Dec 15 · <a href="https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html">mediapost.com</a></p>
-<br clear="all" />
-
-<h2>UK CMA Orders Meta to Allow Rival AI Agents on WhatsApp</h2>
-<a name="story-30247"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gates-news.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fdownload-1-1170x779.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The UK Competition and Markets Authority has issued an interim order requiring Meta to permit rival artificial intelligence agents to operate on WhatsApp. The regulatory action follows the launch of Meta's own AI tools on the messaging platform, prompting concerns that the company is unfairly restricting competitors to favor its proprietary technology.</p><p>The interim measures aim to maintain fair competition while regulators continue a broader antitrust investigation into Meta's platform practices. Similar regulatory pressures have emerged in other jurisdictions, including the European Union, where authorities previously intervened to ensure third-party chatbots retain access to WhatsApp's messaging infrastructure without discriminatory technical barriers.</p>
-<p>Dec 14 · <a href="https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/">reuters.com</a> | <a href="https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp">gov.uk</a></p>
 <br clear="all" />
 
 ---
