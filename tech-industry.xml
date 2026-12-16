@@ -3,7 +3,7 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-16T13:45:00+00:00</updated>
+  <updated>2026-12-16T20:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
   <entry>
@@ -56,9 +56,9 @@
     <link href="https://www.anthropic.com/research/economic-index-december-2026-report" rel="alternate" />
     <id>https://www.anthropic.com/research/economic-index-december-2026-report::v242</id>
     <published>2026-12-16T03:58:00+00:00</published>
-    <updated>2026-12-16T03:58:00+00:00</updated>
+    <updated>2026-12-16T20:03:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fhigherlogicdownload.s3.amazonaws.com%2FCFAUK%2FUploadedImages%2FCKeJdkT3QQaD0g0CgJyO_6-M.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/research/economic-index-december-2026-report">anthropic.com</a></small></p><hr/><p>Anthropic released its December 2026 Economic Index report, estimating that artificial intelligence has contributed an estimated 0.3 to 1 percentage point per year to United States labor productivity growth since 2025. The report analyzes employment trends, productivity metrics, and survey data from Claude users regarding workplace impacts.</p><p>Researchers found no visible effects on overall unemployment or wage rates for workers in AI-exposed occupations. However, survey data shows that growing shares of users report significant productivity boosts, and college enrollments in computing majors have dropped nearly twenty percent since 2024 amid shifting career plans.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fhigherlogicdownload.s3.amazonaws.com%2FCFAUK%2FUploadedImages%2FCKeJdkT3QQaD0g0CgJyO_6-M.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 11:35 UTC | #30387</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/research/economic-index-december-2026-report">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50923471">hacker news</a></small></p><hr/><p>Anthropic released its December 2026 Economic Index report, estimating that artificial intelligence has contributed an estimated 0.3 to 1 percentage point per year to United States labor productivity growth since 2025. The report analyzes employment trends, productivity metrics, and survey data from Claude users regarding workplace impacts.</p><p>Researchers found no visible effects on overall unemployment or wage rates for workers in AI-exposed occupations. However, survey data shows that growing shares of users report significant productivity boosts, and college enrollments in computing majors have dropped nearly twenty percent since 2024 amid shifting career plans.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fhigherlogicdownload.s3.amazonaws.com%2FCFAUK%2FUploadedImages%2FCKeJdkT3QQaD0g0CgJyO_6-M.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 11:35 UTC | #30387</small>]]></content>
   </entry>
   <entry>
     <title>TSMC Selects Brazos County for $22.6 Billion Texas Chipmaking Campus</title>

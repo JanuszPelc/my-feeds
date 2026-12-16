@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Anthropic Publishes December 2026 Economic Index Report on AI Labor Impacts</h2>
 <a name="story-30387"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhigherlogicdownload.s3.amazonaws.com%2FCFAUK%2FUploadedImages%2FCKeJdkT3QQaD0g0CgJyO_6-M.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic released its December 2026 Economic Index report, estimating that artificial intelligence has contributed an estimated 0.3 to 1 percentage point per year to United States labor productivity growth since 2025. The report analyzes employment trends, productivity metrics, and survey data from Claude users regarding workplace impacts.</p><p>Researchers found no visible effects on overall unemployment or wage rates for workers in AI-exposed occupations. However, survey data shows that growing shares of users report significant productivity boosts, and college enrollments in computing majors have dropped nearly twenty percent since 2024 amid shifting career plans.</p>
-<p>Dec 16 · <a href="https://www.anthropic.com/research/economic-index-december-2026-report">anthropic.com</a></p>
+<p>Dec 16 · <a href="https://www.anthropic.com/research/economic-index-december-2026-report">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50923471">hacker news</a></p>
 <br clear="all" />
 
 <h2>TSMC Selects Brazos County for $22.6 Billion Texas Chipmaking Campus</h2>
