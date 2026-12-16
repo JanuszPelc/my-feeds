@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Goodfire Raises $200 Million to Expand AI Interpretability Research</h2>
+<a name="story-30349"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAp8YSyUdafM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI safety startup Goodfire has raised $200 million in a new funding round led by NEA, valuing the company at $2.1 billion post-money. The capital will be used to scale up compute resources and expand its workforce to advance mechanistic interpretability research and reverse-engineer large language models.</p><p>Unlike traditional software, frontier large language models function as opaque black boxes built on complex numerical connections. Goodfire plans to allocate at least $10 million to reverse-engineer an open-weight model from Alibaba's Qwen, aiming to map internal neural structures and improve alignment and safety guardrails.</p>
+<p>Dec 15 · <a href="https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai">semafor.com</a></p>
+<br clear="all" />
+
 <h2>New York Times Signs AI Content Licensing Deal With Google</h2>
 <a name="story-30345"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkingy.ai%2Fwp-content%2Fuploads%2F2025%2F07%2Fdownload-5-1-1024x576.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York Times Company has signed a multiyear artificial intelligence content licensing agreement with Google. The expanded commercial partnership allows Google to display real-time summaries and short excerpts of Times content across various AI products while utilizing the publisher's text to train its foundational models.</p><p>This agreement highlights the publisher's selective approach to artificial intelligence, balancing lucrative commercial licensing deals with major tech companies like Amazon against ongoing copyright lawsuits targeting unauthorized content scraping by firms including OpenAI, Microsoft, Perplexity, and Grok. Financial terms of the Google partnership were not publicly disclosed.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30259"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F01%2FGettyImages-2181313521.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI search startup Perplexity has closed a new funding round at a $35 billion valuation, featuring substantial participation from Nvidia. Chief Executive Officer Aravind Srinivas disclosed the milestone in a year-end update, though he did not disclose the total capital raised during the financing round.</p><p>The fresh capital follows a previous $200 million raise at a $20 billion valuation in late 2025. Srinivas noted that enterprise services now account for nearly half of the company's revenue, driven by heavy usage of agent tasks and automated computer workflows across numerous major corporate clients.</p>
 <p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">techcrunch.com</a> | <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/">linkedin.com</a></p>
-<br clear="all" />
-
-<h2>H3C Halves Nvidia Chip Credit Guarantee to $1 Billion</h2>
-<a name="story-30191"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent-media.investing.com%2Fnews%2Fmoved_LYNXNPEL4S0LH_L.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese state-backed server supplier H3C plans to reduce its credit guarantee for subsidiaries purchasing Nvidia chips from $2 billion to $1 billion. The proposed joint-liability guarantee, covering the period from April 2027 to May 2029, was disclosed in a recent filing by its parent company, Unisplendour.</p><p>The reduction arrives as technology companies anticipate stricter United States export controls on advanced artificial intelligence semiconductors. The financial backing enables units H3C Information and H3C Technologies to secure hardware components on credit before payment is finalized, though tightening regulatory constraints continue clouding regional supply chains.</p>
-<p>Dec 14 · <a href="https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0">ft.com</a></p>
 <br clear="all" />
 
 ---
