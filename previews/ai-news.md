@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Meta Launches Muse AI Agent in India</h2>
+<a name="story-30394"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsm.mashable.com%2Ft%2Fmashable_me%2Farticle%2Fm%2Fmetas-muse%2Fmetas-muse-glimmer-wants-to-bring-ai-agents-to-your-laptop_t9az.1248.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta has launched its personal AI agent, Muse, in India on iOS, marking an expansion into WhatsApp's largest market. The rollout follows Meta's decision to restrict rival third-party AI agents like Instinct and Twin from WhatsApp, positioning Muse to capture hundreds of millions of local users.</p><p>Muse offers productivity and assistant features starting with paid Power and Maximum tiers priced similarly to U.S. rates, while competing against rival offerings from OpenAI and Anthropic. The India release comes as Meta pushes global adoption and navigates slowing growth following the agent's North American debut.</p>
+<p>Dec 16 · <a href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Publishes Policy Principles for Embedding Independent AI Evaluators</h2>
 <a name="story-30371"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKLqBPTobRQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has published a set of seven policy principles for embedding independent evaluators, or independent verification organizations (IVOs), inside frontier AI companies. The guidelines outline how governments should mandate outside oversight to assess catastrophic risks, review safety practices, and ensure accountability as AI systems grow more powerful.</p><p>The proposal recommends that IVOs be granted access comparable to internal safety staff, along with the authority to publish unedited findings and empower governments to intervene before critical safety failures occur. Anthropic urges policymakers to enact embedded evaluation legislation in 2027 to address rapid technological advancements across the industry.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30284"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstrapi.aichecker.pro%2Fuploads%2FSome_ways_for_colleges_to_detect_AI_in_essays_5dd4b614b4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Riley Walz, a software engineer at a San Francisco AI company, wrote in The New York Times opinion piece that he enrolled an AI agent he built at Newlane University, an accredited online college in Utah, and earned an Associate of Arts in General Studies. The agent completed the coursework and papers while Walz read its answers aloud during live video oral exams.</p><p>Walz, who dropped out of college in 2022, describes learning "without learning a single thing," raising questions about what an accredited degree certifies when AI handles assignments and exams. The disclosure drew attention from other outlets; Newlane has reportedly opened an Academic Council review of the case. The essay does not include a canonical source beyond the NYT opinion piece.</p>
 <p>Dec 15 · <a href="https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX">nytimes.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ykxilk/i_enrolled_an_ai_agent_in_college_it_just/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>Unsloth Adds Support for DeepSeek-V4.1-Flash-1214 Local Execution</h2>
-<a name="story-30301"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F560156d2-368f-409b-a875-4e561cf369c3_1672x1352.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Unsloth has updated its platform to support running DeepSeek-V4.1-Flash-1214 locally using a minimum of 64 GB of combined RAM and VRAM when storing Engram on an SSD. The update introduces automatic offloading of mixture-of-experts experts and Engram data to enable fast inference speeds on consumer hardware.</p><p>Additional updates include built-in image generation directly within chat, a redesigned menu with MCP access, a dedicated assistants page for reusable templates, and group chat support for multiple models. The release also integrates Ideogram 4.6 dev, speeds up FLUX.3 Klein and MiniMax-H3-Image, and adds support for QAT distillation and DSpark drafters.</p>
-<p>Dec 15 · <a href="https://unsloth.ai/docs/new/changelog#deepseek-v4.1-flash-1214">unsloth.ai</a></p>
 <br clear="all" />
 
 ---

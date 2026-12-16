@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-16T01:09:00+00:00</updated>
+  <updated>2026-12-16T03:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Meta Launches Muse AI Agent in India</title>
+    <link href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/::v242</id>
+    <published>2026-12-16T03:43:00+00:00</published>
+    <updated>2026-12-16T03:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsm.mashable.com%2Ft%2Fmashable_me%2Farticle%2Fm%2Fmetas-muse%2Fmetas-muse-glimmer-wants-to-bring-ai-agents-to-your-laptop_t9az.1248.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/">techcrunch.com</a></small></p><hr/><p>Meta has launched its personal AI agent, Muse, in India on iOS, marking an expansion into WhatsApp's largest market. The rollout follows Meta's decision to restrict rival third-party AI agents like Instinct and Twin from WhatsApp, positioning Muse to capture hundreds of millions of local users.</p><p>Muse offers productivity and assistant features starting with paid Power and Maximum tiers priced similarly to U.S. rates, while competing against rival offerings from OpenAI and Anthropic. The India release comes as Meta pushes global adoption and navigates slowing growth following the agent's North American debut.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsm.mashable.com%2Ft%2Fmashable_me%2Farticle%2Fm%2Fmetas-muse%2Fmetas-muse-glimmer-wants-to-bring-ai-agents-to-your-laptop_t9az.1248.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 08:56 UTC | #30394</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Publishes Policy Principles for Embedding Independent AI Evaluators</title>
     <link href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" rel="alternate" />
