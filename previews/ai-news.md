@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Submits Jalapeño AI Chip to AgentX Benchmark</h2>
+<a name="story-30374"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.iphoneincanada.ca%2Fwp-content%2Fuploads%2F2026%2F08%2FBenchmarks-1536x963.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI has submitted its custom in-house Jalapeño AI chip to the AgentX agentic inference benchmark and Meta’s Muse Spark. According to recent performance data, the specialized inference processor delivers substantially higher performance per watt than competing hardware architectures, marking a key milestone in OpenAI's silicon strategy.</p><p>These benchmark evaluations are designed to test the processor's general-purpose capabilities across demanding enterprise AI workloads. Independent analysts and industry observers are closely monitoring these metrics to assess how custom silicon impacts operating costs and infrastructure scalability for foundational model providers.</p>
+<p>Dec 16 · <a href="https://x.com/semianalysis_/status/2132922319513239687">x.com</a> | <a href="https://openai.com/index/jalapeno-first-results/">openai.com</a></p>
+<br clear="all" />
+
 <h2>Meta Launches Muse AI Agent in India</h2>
 <a name="story-30394"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsm.mashable.com%2Ft%2Fmashable_me%2Farticle%2Fm%2Fmetas-muse%2Fmetas-muse-glimmer-wants-to-bring-ai-agents-to-your-laptop_t9az.1248.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has launched its personal AI agent, Muse, in India on iOS, marking an expansion into WhatsApp's largest market. The rollout follows Meta's decision to restrict rival third-party AI agents like Instinct and Twin from WhatsApp, positioning Muse to capture hundreds of millions of local users.</p><p>Muse offers productivity and assistant features starting with paid Power and Maximum tiers priced similarly to U.S. rates, while competing against rival offerings from OpenAI and Anthropic. The India release comes as Meta pushes global adoption and navigates slowing growth following the agent's North American debut.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30291"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.ffx.io%2Fimages%2F%24zoom_0.1214767392182451%2C%24multiply_0.7554%2C%24ratio_1.777778%2C%24width_1059%2C%24x_0%2C%24y_0%2Ft_crop_custom%2Fq_86%2Cf_auto%2F6b53c6726879a3a97640669cca773e43a801e43e&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has pledged to assist Australia in addressing ongoing cyberattacks, informing Prime Minister Anthony Albanese that the company is reviewing how its AI models and those of other labs have been exploited by hackers. Chief Global Affairs Officer Chris Lehane outlined the commitments in a recent letter.</p><p>The developer is collaborating with the Australian government and national security agencies to provide access to advanced cybersecurity models designed to protect critical infrastructure. This initiative follows previous tensions surrounding security vulnerabilities and unauthorized access incidents involving automated agents within federal health portals.</p>
 <p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Riley Walz Says His AI Agent Earned an Accredited Online Associate Degree Without Studying</h2>
-<a name="story-30284"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstrapi.aichecker.pro%2Fuploads%2FSome_ways_for_colleges_to_detect_AI_in_essays_5dd4b614b4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Riley Walz, a software engineer at a San Francisco AI company, wrote in The New York Times opinion piece that he enrolled an AI agent he built at Newlane University, an accredited online college in Utah, and earned an Associate of Arts in General Studies. The agent completed the coursework and papers while Walz read its answers aloud during live video oral exams.</p><p>Walz, who dropped out of college in 2022, describes learning "without learning a single thing," raising questions about what an accredited degree certifies when AI handles assignments and exams. The disclosure drew attention from other outlets; Newlane has reportedly opened an Academic Council review of the case. The essay does not include a canonical source beyond the NYT opinion piece.</p>
-<p>Dec 15 · <a href="https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX">nytimes.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ykxilk/i_enrolled_an_ai_agent_in_college_it_just/">r/singularity</a></p>
 <br clear="all" />
 
 ---
