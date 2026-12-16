@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Updates Gemini for Mac with Apple App Integrations and Free Computer Use</h2>
+<a name="story-30362"><img src="https://wsrv.nl/?url=https%3A%2F%2Fappletoolbox.com%2Fwp-content%2Fuploads%2F2026%2F05%2FWhat-the-Gemini-Desktop-App-Will-Bring-to-Mac-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google is rolling out a major update for the Gemini desktop app on macOS, introducing direct integrations with Apple Calendar, Mail, Messages, Notes, and Reminders. The update allows Gemini to draft replies, surface information from text threads, and transform connected files into documents, spreadsheets, and interactive web applications.</p><p>Additionally, Gemini's computer use feature on macOS is now available for free in English across the US, India, Japan, and South Korea, removing previous subscription requirements. Simultaneously, the Windows app received a mini chat view via an Alt+G shortcut, window sharing capabilities, and local folder sandbox integration.</p>
+<p>Dec 15 · <a href="https://9to5google.com/2026/12/15/gemini-mac-messages-mail/">9to5google.com</a> | <a href="https://gemini.google/desktop/">gemini.google</a></p>
+<br clear="all" />
+
 <h2>Comma.ai Releases Openpilot 1.0</h2>
 <a name="story-30398"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.comma.ai%2Fimg%2F3e0ba8938c14de00%2Flaunch%2Ffilm-2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Comma.ai has released openpilot 1.0, upgrading its open-source advanced driver assistance system to integrate steering, gas, and braking into a single end-to-end driving model. Trained on ten million minutes of human driving data, the system learns natural driving behaviors entirely from video inputs without hardcoded rules.</p><p>Compatible with 335 vehicle models across 26 brands, the software operates via the comma four hardware device. New features include continuous sleep detection for enhanced driver monitoring, alongside state-of-the-art performance on NVIDIA's driving benchmarks when compared against competing open-source driving models.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30206"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F09%2F11%2Fdeepseek-v4-1-flash%2F02.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Issue 26 of the Interconnects newsletter examines the latest open-source AI artifacts, headlined by the release of DeepSeek-V4.1-Flash-1214 under an MIT license, alongside new models from Thinking Machines, Qwen, and Moonshot AI. The roundup details technical specifications, benchmark results, and architecture shifts across the evolving ecosystem.</p><p>The report also addresses mounting regulatory pressures facing open-weight models, detailing proposed federal legislation like the SAFE AI Act and the TRACE Act. These bills introduce strict liability shifts, compliance obligations, and potential restrictions for model developers, hosting platforms, and users distributing open weights.</p>
 <p>Dec 14 · <a href="https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek">interconnects.ai</a></p>
-<br clear="all" />
-
-<h2>DeepSeek API Updates to V4.1-Flash-1214</h2>
-<a name="story-30271"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn3.ldstatic.com%2Foriginal%2F4X%2F8%2Fa%2Fc%2F8ac335874a29771d129b9f841857379ac6f2daed.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>DeepSeek has released the DeepSeek-V4.1-Flash-1214 update for its API, web, and app platforms, introducing performance improvements and enhanced features. The updated model builds on joint training with Nvidia GPUs and Ascend 950DT hardware, maintaining existing pricing while improving benchmark scores across various coding and mathematical evaluation tasks.</p><p>The new version features enhanced autonomous computer use capabilities, allowing agents to execute complex, long-range background operations through supported frameworks. Additionally, parallel tool calls significantly reduce end-to-end task execution times by minimizing the number of tool round-trips required during multi-step reasoning and project building workflows.</p>
-<p>Dec 14 · <a href="https://api-docs.deepseek.com/zh-cn/updates/">api-docs.deepseek.com</a> | <a href="https://news.ycombinator.com/item?id=50889013">hacker news</a></p>
 <br clear="all" />
 
 ---

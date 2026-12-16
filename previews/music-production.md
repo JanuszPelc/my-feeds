@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>IK Multimedia Releases TONEX Tube Screamer Collection</h2>
+<a name="story-30384"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftube_screamer_page_banner.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>IK Multimedia has launched the TONEX Tube Screamer Collection, an officially licensed release developed with Ibanez. The package features five parametric tone models with responsive pedal controls, alongside sixty V2 tone models captured from vintage units like the TS-808, ST9, TS10, and TS9.</p><p>Simultaneously, the company updated its TONEX Double Special Signature Collection with eight new parametric models based on vintage Dumble amplifiers. Additional updates include firmware enhancements for the TONEX Board, support within TONEX 2 Player, and the inclusion of White 2A and Black 76 leveling and limiting algorithms.</p>
+<p>Dec 16 · <a href="https://www.kvraudio.com/news/ik-multimedia-releases-tonex-tube-screamer-collection---five-ibanez-pedals-with-parametric-controls-70614?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70614">kvraudio.com</a> | <a href="https://ikmultimedia.com/en-us/products/tonex-tube-screamer">ikmultimedia.com</a></p>
+<br clear="all" />
+
 <h2>UVI Releases Toy Suite 2 Musical Toy Collection</h2>
 <a name="story-30352"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fts2_bannerkvr-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UVI has released Toy Suite 2, an updated musical toy collection featuring over 500 hand-recorded acoustic and electronic toys. The software includes 127 new items, modernized engines for each instrument, and a multi-instrument feature that allows users to combine multiple toys and a drum machine into a cohesive band setup.</p><p>The library spans traditional acoustic items like toy pianos and music boxes, electronic gear such as home organs and drum machines, and specialized 8-bit and 16-bit vintage game console synths. Available at an introductory price through December 2026, the collection runs within the free UVI Player and Falcon environments.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30220"><img src="https://wsrv.nl/?url=https%3A%2F%2Faotearoamusiccharts.co.nz%2Fimages%2Fmedia%2Fwzaxcxxxuqzk%3Fw%3D1920&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recorded Music NZ has officially introduced Rule 4.4, requiring any recordings developed using generative artificial intelligence to be substantially human-made, comply with applicable copyright laws, and avoid data-manipulation issues in order to qualify for placement on the Official Aotearoa Music Charts.</p><p>The policy follows similar restrictions implemented by the Australian Recording Industry Association. Ineligible tracks face removal from charts, loss of accreditations, and disqualification from the Aotearoa Music Awards, while producers can still utilize authorized AI tools creatively within the production process.</p>
 <p>Dec 14 · <a href="https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/">musictech.com</a> | <a href="https://recordedmusic.co.nz/news/official-aotearoa-music-charts-adopts-principles-for-the-eligibility-of-recordings-developed-using-ai">recordedmusic.co.nz</a></p>
-<br clear="all" />
-
-<h2>fedDSP Releases loadNgo, a Free Dual-Cabinet IR Loader</h2>
-<p>fedDSP has released loadNgo, a free cabinet impulse response processor for guitar and bass that loads two IRs simultaneously and lets users blend them. Each slot offers level, polarity and delay controls, alongside utilities such as ALIGN, RANDO, UNMUD and ROOM, plus an eight-band EQ for tone shaping after the cabinet stage.</p><p>The plugin ships with 25 bundled cabinet IRs and accepts users' own WAV or AIFF impulse responses. It runs on Windows and macOS in VST3, AU and AAX formats, making it usable in both DAW and Pro Tools rigs. A YouTube promotional video describes the offer as free for a limited time, so check the fedDSP product page for current pricing before downloading.</p>
-<p>Dec 14 · <a href="https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/">bedroomproducersblog.com</a> | <a href="https://feddsp.com/products/loadngo/">feddsp.com</a></p>
 <br clear="all" />
 
 ---
