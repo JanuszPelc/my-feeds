@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Adobe Adds Generative AI Toggle for Photoshop and Lightroom Users</h2>
+<a name="story-30449"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FAdobe-Gen-AI-Preference-inside-setting.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Adobe is introducing a setting across Photoshop and Lightroom to disable all generative AI features, responding to pushback from photographers and publications like The New York Times. Users updating to version 28.1 of Photoshop or the latest Lightroom releases can uncheck the generative AI option in settings.</p><p>The disable toggle greys out tools like Generative Fill and Remove while leaving non-generative AI features like Subject Select active. Adobe plans to expand the setting to Illustrator and InDesign in January, with video apps following in the spring, as the company addresses creative industry concerns.</p>
+<p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/">techcrunch.com</a></p>
+<br clear="all" />
+
+<h2>Benchmarking Cryptography Performance on Older CPUs</h2>
+<a name="story-30490"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcurevpn.com%2Fwp-content%2Fuploads%2F2025%2F12%2FUntitled-design-20-1-1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Benchmarks conducted on a decade-old workstation demonstrate that modern cryptographic algorithms—including AES-256 and post-quantum ML-KEM—execute rapidly on older hardware. A single core of a 2017 Xeon processor achieves gigabytes of encrypted throughput per second, directly challenging long-standing performance assumptions against stronger security measures.</p><p>Tests reveal unexpected behaviors, such as the P-521 elliptic curve outperforming P-384 in specific operations, while post-quantum ML-KEM requires minimal CPU time despite larger public keys. These findings indicate that factors like network latency and storage subsystems often create bottlenecks long before cryptography impacts system performance.</p>
+<p>Dec 16 · <a href="https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/">xpil.eu</a> | <a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming">lobsters</a></p>
+<br clear="all" />
+
 <h2>Tremor: Quake-Like 3D Software Rendering in the Plush Interpreted Language</h2>
 <a name="story-30420"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpointersgonewild.com%2F2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language%2Ftremor_glass_canyon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Maxime Chevalier-Boisvert built Tremor, a Quake-like engine and FPS game written in his register-based interpreted language Plush, with no GPU or graphics API — computing each pixel directly into a frame buffer and reaching 720p 60fps on a MacBook Air M5. The Plush interpreter dispatches about 1040 MIPS, roughly 7-8x a 1998 Pentium 166 on a single core.</p><p>Techniques include native byte arrays as frame buffers, a specialized memset32 host function, Claude-optimized rasterization kernels hitting ~64 megapixels per second (enough for 720p at zero overdraw), new shift+mask bytecode instructions, BSP trees for front-to-back ordering, S-buffers to eliminate overdraw without Z-fighting, and multi-actor parallel rendering for alpha-blended surfaces. Per-vertex colored lighting follows N64 Perfect Dark's constraints.</p>
@@ -82,18 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Jon&#x27;s Arm Instruction Set Architecture Reference to Remain Online</h2>
 <p>Jon Palmisc announced that his unofficial Armv8-A and Armv9-A instruction set architecture reference site will remain online. Following a significant community response to a prior takedown notice issued by Arm, the creator successfully coordinated with company representatives to secure permission to continue operating the resource.</p><p>The platform functions as a popular community documentation hub for Arm architectures, offering fast search functionality for instructions and system registers using WebAssembly. The site's continuity follows widespread backing from developers who relied heavily on the detailed documentation for everyday architectural reference and software development.</p>
 <p>Dec 14 · <a href="https://arm.jonpalmisc.com/?date=20261214">arm.jonpalmisc.com</a> | <a href="https://news.ycombinator.com/item?id=50894458">hacker news</a></p>
-<br clear="all" />
-
-<h2>Antigravity CLI Background Task Logging Causes Severe Write Amplification</h2>
-<a name="story-30283"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F20959584%2F42944138-885a5d8c-8b6d-11e8-9d5a-904a611fe8e6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Antigravity CLI and its underlying language server rewrite background task log files in full on every progress update, typically once per second. This behavior results in massive write amplification, accumulating hundreds of gigabytes of disk writes over extended sessions and accelerating solid-state drive wear across Linux, Windows, and macOS systems.</p><p>Users and contributors documented the issue across multiple versions, noting that incremental append-only writes using O_APPEND could eliminate full-file rewrites. The problem is exacerbated by related database SQLite write behaviors, prompting calls for immediate implementation of append-only logging and configurable file size caps to protect hardware storage.</p>
-<p>Dec 14 · <a href="https://github.com/google-antigravity/antigravity-cli/issues/1641">github.com</a> | <a href="https://news.ycombinator.com/item?id=50888073">hacker news</a></p>
-<br clear="all" />
-
-<h2>Kate Bolin Advocates Hand-Coded Plain HTML Websites in HTMHell Essay</h2>
-<a name="story-30273"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fs3.timetoast.com%2Fpublic%2Fuploads%2Fphoto%2F12139350%2Fimage%2Fcf8fbd604618e5f5fdb31d9be8c32a3c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In an HTMHell advent calendar essay, web writer Kate Bolin advocates returning to hand-coded, plain HTML websites reminiscent of the mid-1990s web. She argues that modern web development has become overly complicated with heavy frameworks, acronyms, and unnecessary tooling that bloat web pages.</p><p>Bolin highlights the practical benefits of simple text-based websites, emphasizing vastly reduced file sizes, enhanced security due to a lack of server-side data collection, foolproof accessibility, and effortless portability across hosting providers. She contends that lightweight markup provides a faster and more reliable user experience.</p>
-<p>Dec 14 · <a href="https://www.htmhell.dev/adventcalendar/2026/11/">htmhell.dev</a> | <a href="https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995">lobsters</a></p>
 <br clear="all" />
 
 ---

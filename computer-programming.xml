@@ -3,9 +3,27 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-16T03:56:00+00:00</updated>
+  <updated>2026-12-16T14:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Adobe Adds Generative AI Toggle for Photoshop and Lightroom Users</title>
+    <link href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/::v242</id>
+    <published>2026-12-16T14:01:00+00:00</published>
+    <updated>2026-12-16T14:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FAdobe-Gen-AI-Preference-inside-setting.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/">techcrunch.com</a></small></p><hr/><p>Adobe is introducing a setting across Photoshop and Lightroom to disable all generative AI features, responding to pushback from photographers and publications like The New York Times. Users updating to version 28.1 of Photoshop or the latest Lightroom releases can uncheck the generative AI option in settings.</p><p>The disable toggle greys out tools like Generative Fill and Remove while leaving non-generative AI features like Subject Select active. Adobe plans to expand the setting to Illustrator and InDesign in January, with video apps following in the spring, as the company addresses creative industry concerns.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FAdobe-Gen-AI-Preference-inside-setting.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 19:16 UTC | #30449</small>]]></content>
+  </entry>
+  <entry>
+    <title>Benchmarking Cryptography Performance on Older CPUs</title>
+    <link href="https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/" rel="alternate" />
+    <id>https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/::v242</id>
+    <published>2026-12-16T13:47:00+00:00</published>
+    <updated>2026-12-16T13:47:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcurevpn.com%2Fwp-content%2Fuploads%2F2025%2F12%2FUntitled-design-20-1-1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/">xpil.eu</a> | <a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming">lobsters</a></small></p><hr/><p>Benchmarks conducted on a decade-old workstation demonstrate that modern cryptographic algorithms—including AES-256 and post-quantum ML-KEM—execute rapidly on older hardware. A single core of a 2017 Xeon processor achieves gigabytes of encrypted throughput per second, directly challenging long-standing performance assumptions against stronger security measures.</p><p>Tests reveal unexpected behaviors, such as the P-521 elliptic curve outperforming P-384 in specific operations, while post-quantum ML-KEM requires minimal CPU time despite larger public keys. These findings indicate that factors like network latency and storage subsystems often create bottlenecks long before cryptography impacts system performance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcurevpn.com%2Fwp-content%2Fuploads%2F2025%2F12%2FUntitled-design-20-1-1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 19:09 UTC | #30490</small>]]></content>
+  </entry>
   <entry>
     <title>Tremor: Quake-Like 3D Software Rendering in the Plush Interpreted Language</title>
     <link href="https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/" rel="alternate" />
