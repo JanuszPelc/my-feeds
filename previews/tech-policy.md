@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>G20 Statement Adopts &#x27;Super Intelligence&#x27; Terminology for AI to Accommodate US Preferences</h2>
+<a name="story-30340"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.digitimes.com%2Fnewsshow%2F20260923vl202_files%2F2_2b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The G20 leaders' summit statement includes a footnote explicitly stating that the term "Super Intelligence" was adopted for artificial intelligence out of respect for the US presidency. The wording aligns with Donald Trump's preferred nomenclature rather than standard international terminology for the technology.</p><p>The inclusion highlights ongoing diplomatic negotiations and compromises regarding global technology governance standards. While the summit faced broader debates and deadlock over international trade and regulatory frameworks, accommodating the American preference on terminology reflects a specific effort to maintain consensus among participating nations.</p>
+<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Pitches New Federal and Global AI Agencies to Regulate Powerful Models</h2>
 <a name="story-30316"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2023%2F07%2FOpenA_21July-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI executives Sam Altman and Greg Brockman are pitching Congress and the Trump administration on establishing a new federal AI agency paired with an international body. Unveiled initially at the G20 summit, the proposed organizations would set capability limits, conduct direct safety inspections, and mandate risk mitigation before advanced systems deploy.</p><p>The initiative follows mounting warnings from industry leaders regarding severe AI-enabled security risks to critical infrastructure. Because federal legislation remains difficult to secure quickly, OpenAI is simultaneously collaborating with state lawmakers, supporting measures like California's proposed computational power caps and emergency shutdown guidelines.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30272"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.k2bindia.com%2Fwp-content%2Fuploads%2F2017%2F06%2Fethan-marcotte-v1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Designer and author Ethan Marcotte reflects on encountering a microphone icon in a design application interface, which triggered immediate concerns about audio surveillance, data harvesting, and model training. Although the prompt did not represent active recording, the experience highlighted growing anxiety around built-in surveillance features in everyday professional software.</p><p>Marcotte argues that product features reveal organizational priorities and corporate ethics regarding user privacy. He expresses widespread exhaustion with the constant navigation of end-user agreements, permission requests, and artificial intelligence opt-outs, describing modern computing environments as increasingly intrusive spaces where basic digital safety requires exhausting vigilance.</p>
 <p>Dec 14 · <a href="https://ethanmarcotte.com/wrote/no-home/">ethanmarcotte.com</a> | <a href="https://lobste.rs/s/ov9kqg/no_home">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50894248">hacker news</a></p>
-<br clear="all" />
-
-<h2>Labor Unions Warn 2028 Democratic Candidates Against Banning Data Centers</h2>
-<a name="story-30203"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6a2dac60a462940611898edf%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Labor union leaders are warning potential 2028 Democratic presidential candidates that supporting moratoriums or bans on data center development will jeopardize working-class support. The debate over artificial intelligence infrastructure has created sharp divisions within the Democratic Party between progressives pushing for environmental restrictions and trade unions seeking construction jobs.</p><p>Several unions have partnered with major technology firms through the American Infrastructure Alliance to advocate for responsible development instead of outright bans. Meanwhile, potential 2028 contenders hold varied stances, balancing economic investments with calls for increased regulations, as high-profile critics like Representative Alexandria Ocasio-Cortez pivot to Senate bids.</p>
-<p>Dec 14 · <a href="https://www.axios.com/2026/12/13/unions-democrats-data-centers">axios.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ykq00b/unions_warn_dems_weighing_2028_campaigns_dont_ban/">r/technology</a></p>
 <br clear="all" />
 
 ---
