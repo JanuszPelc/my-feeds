@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Introduces Lyria 4 Music Generation Model With Co-Production Features</h2>
+<a name="story-30354"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Fimages%2Flyria_blog_song-plan.width-1200.format-webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google has announced Lyria 4, its newest generative music model designed for collaborative studio production. Unlike earlier models that required generating entire clips from text prompts, Lyria 4 constructs a structured song outline—including tempo, instrumentation, and lyrics—before audio generation, allowing musicians to edit specific sections, stems, or genres.</p><p>The model supports audio references like user recordings or hummed melodies as starting points for arrangements up to five minutes long. Lyria 4 is rolling out across Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible subscribers, incorporating SynthID audio watermarking for transparent provenance tracking.</p>
+<p>Dec 15 · <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50908817">hacker news</a></p>
+<br clear="all" />
+
 <h2>Anthropic, OpenAI and Meta Detail Russian AI Recruitment Drive for Ukraine War</h2>
 <a name="story-30353"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2026%2F01%2F1200%2F675%2Fai-military.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic, OpenAI, and Meta jointly disclosed that a Russian network used their AI platforms to deceptively recruit young men in Africa and other regions to fight in Ukraine. The operation utilized fake civilian job offers, false promises of citizenship, and automated tools to target vulnerable individuals.</p><p>The disclosure marks the first time the major technology companies have coordinated publicly to disrupt a foreign military recruitment campaign. Security analysts emphasize that deceptive foreign recruitment has increasingly targeted economically vulnerable populations across developing nations to supply front-line troops.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30228"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs2-techtudo.glbimg.com%2FMEdNaH15x1ehxezZW5O8lu-dclg%3D%2F0x0%3A1920x1080%2F1000x0%2Fsmart%2Ffilters%3Astrip_icc%28%29%2Fi.s3.glbimg.com%2Fv1%2FAUTH_08fbf48bc0524877943fe86e43087e7a%2Finternal_photos%2Fbs%2F2025%2FJ%2Fc%2FYc4LymR76JgnmmepLdZg%2Fgemini-agent.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has launched a new Gemini agent featuring a continuous conversation thread designed to handle multi-step tasks across apps and the web. Operating within a dedicated "Agent" tab, the tool connects with Calendar, Gmail, and Drive to research products, monitor items, place orders, and make phone calls to businesses on behalf of users.</p><p>The rollout includes updates to Gemini Live across more than 70 languages and a new Google Messages connector for Android in the U.S. While expanding Google's growing ecosystem of autonomous agentic features, the crowded lineup of overlapping assistants continues to present a confusing user experience regarding capabilities and availability.</p>
 <p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/">techcrunch.com</a> | <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">blog.google</a></p>
-<br clear="all" />
-
-<h2>Squint and Industrial AI Startups Deploy Tools to Capture Manufacturing Tribal Knowledge</h2>
-<a name="story-30194"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F650d89844a661d79c18d6d47%2F67091429cf7144e161eff919_capture-ipad-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Industrial AI startups, such as Squint, are deploying video and sensor-driven tools to capture undocumented manufacturing knowledge from aging workforces. As experienced factory operators approach retirement, industrial facilities face a critical loss of specialized operational expertise that has historically remained unwritten and vulnerable.</p><p>These emerging technologies combine floor video, informal documentation, and maintenance logs to build intuitive operational guides. By translating veteran workers' habits into digital assets, manufacturers aim to streamline training, mitigate acute labor shortages, and preserve decades of crucial floor experience before it disappears.</p>
-<p>Dec 14 · <a href="https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?st=MRjYN9">wsj.com</a></p>
 <br clear="all" />
 
 ---
