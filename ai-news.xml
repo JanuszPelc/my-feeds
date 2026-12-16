@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-16T01:08:00+00:00</updated>
+  <updated>2026-12-16T01:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Anthropic Publishes Policy Principles for Embedding Independent AI Evaluators</title>
+    <link href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" rel="alternate" />
+    <id>https://www.anthropic.com/news/policy-principles-embedded-evaluators::v242</id>
+    <published>2026-12-16T01:09:00+00:00</published>
+    <updated>2026-12-16T01:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKLqBPTobRQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">anthropic.com</a></small></p><hr/><p>Anthropic has published a set of seven policy principles for embedding independent evaluators, or independent verification organizations (IVOs), inside frontier AI companies. The guidelines outline how governments should mandate outside oversight to assess catastrophic risks, review safety practices, and ensure accountability as AI systems grow more powerful.</p><p>The proposal recommends that IVOs be granted access comparable to internal safety staff, along with the authority to publish unedited findings and empower governments to intervene before critical safety failures occur. Anthropic urges policymakers to enact embedded evaluation legislation in 2027 to address rapid technological advancements across the industry.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKLqBPTobRQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 08:43 UTC | #30371</small>]]></content>
+  </entry>
   <entry>
     <title>Google Announces Gemini Decision 2 Frontier Decision Model</title>
     <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" rel="alternate" />

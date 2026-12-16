@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Publishes Policy Principles for Embedding Independent AI Evaluators</h2>
+<a name="story-30371"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKLqBPTobRQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has published a set of seven policy principles for embedding independent evaluators, or independent verification organizations (IVOs), inside frontier AI companies. The guidelines outline how governments should mandate outside oversight to assess catastrophic risks, review safety practices, and ensure accountability as AI systems grow more powerful.</p><p>The proposal recommends that IVOs be granted access comparable to internal safety staff, along with the authority to publish unedited findings and empower governments to intervene before critical safety failures occur. Anthropic urges policymakers to enact embedded evaluation legislation in 2027 to address rapid technological advancements across the industry.</p>
+<p>Dec 16 · <a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">anthropic.com</a></p>
+<br clear="all" />
+
 <h2>Google Announces Gemini Decision 2 Frontier Decision Model</h2>
 <a name="story-30370"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftokens.bd%2Fmedia%2Fcms-assets%2Fuploads%2F1794457785053-73d2bd97-gemini-decision-1-decisions-api-cover-2026.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has released Gemini Decision 2, a new decision model designed to evaluate text, images, audio, video, and PDF inputs directly into probability scores for fixed questions. Tying for the top spot on the Artificial Analysis Decision Index with a score of 79, the model delivers faster performance and lower latency.</p><p>Available through Google AI Studio and Gemini for business via the Decisions API, the model costs $0.10 per one million input tokens with zero output token fees. Improvements focus on multi-step reasoning, long-context document evaluation, complex knowledge tasks, agentic routing, and in-context ranking for production workflows.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30301"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F560156d2-368f-409b-a875-4e561cf369c3_1672x1352.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Unsloth has updated its platform to support running DeepSeek-V4.1-Flash-1214 locally using a minimum of 64 GB of combined RAM and VRAM when storing Engram on an SSD. The update introduces automatic offloading of mixture-of-experts experts and Engram data to enable fast inference speeds on consumer hardware.</p><p>Additional updates include built-in image generation directly within chat, a redesigned menu with MCP access, a dedicated assistants page for reusable templates, and group chat support for multiple models. The release also integrates Ideogram 4.6 dev, speeds up FLUX.3 Klein and MiniMax-H3-Image, and adds support for QAT distillation and DSpark drafters.</p>
 <p>Dec 15 · <a href="https://unsloth.ai/docs/new/changelog#deepseek-v4.1-flash-1214">unsloth.ai</a></p>
-<br clear="all" />
-
-<h2>Google Details Gemini AI Assistant Features and Pricing Tiers</h2>
-<a name="story-30295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fharmonious-treasure-e59e28e500.media.strapiapp.com%2Fgemini_4_neon_features_specifications_infographic_ed0714ae8d.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has updated its Gemini AI overview, detailing the capabilities and pricing tiers for its latest models, including Gemini 4 Neon and Nano Banana 3. The platform introduces advanced agentic features designed to handle multi-step tasks across productivity apps, cloud storage, and enterprise environments.</p><p>Subscription options range from free tiers to advanced plans like Google AI Pro and Ultra, offering higher usage limits, expanded cloud storage, and specialized developer tools. These updates reflect Google's broader strategy to integrate proactive artificial intelligence directly into workspace applications, consumer tools, and enterprise developer platforms.</p>
-<p>Dec 15 · <a href="https://gemini.google/overview/agent/">gemini.google</a> | <a href="https://news.ycombinator.com/item?id=50893169">hacker news</a></p>
 <br clear="all" />
 
 ---
