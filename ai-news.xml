@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-16T03:44:00+00:00</updated>
+  <updated>2026-12-16T04:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>OpenAI Details Dynamic Weird Machine Programming for NGINX Exploits</title>
+    <link href="https://openai.com/index/dynamic-weird-machine-programming" rel="alternate" />
+    <id>https://openai.com/index/dynamic-weird-machine-programming::v242</id>
+    <published>2026-12-16T04:03:00+00:00</published>
+    <updated>2026-12-16T04:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Frocket-boys.co.jp%2Fwp-content%2Fuploads%2F2026%2F05%2Fginx-rift-cve-2026-42945-active-exploitation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://openai.com/index/dynamic-weird-machine-programming">openai.com</a></small></p><hr/><p>OpenAI introduced dynamic weird machine programming, a technique where an AI model reasons about a target system at runtime during an exploit. Using GPT-6 Cyber and source code access, the model adapts an NGINX HTTP/2 vulnerability exploit on the fly to achieve reliable remote code execution.</p><p>Traditional hardcoded exploits often fail under real-world server load variations, requiring manual adjustments for different environments. By allowing models to dynamically inspect live memory and choose subsequent actions, security teams can better evaluate actual system vulnerability, highlighting the need for defenders to test exploitability with similar capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Frocket-boys.co.jp%2Fwp-content%2Fuploads%2F2026%2F05%2Fginx-rift-cve-2026-42945-active-exploitation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 13:03 UTC | #30392</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Submits Jalapeño AI Chip to AgentX Benchmark</title>
     <link href="https://x.com/semianalysis_/status/2132922319513239687" rel="alternate" />

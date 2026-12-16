@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Details Dynamic Weird Machine Programming for NGINX Exploits</h2>
+<a name="story-30392"><img src="https://wsrv.nl/?url=https%3A%2F%2Frocket-boys.co.jp%2Fwp-content%2Fuploads%2F2026%2F05%2Fginx-rift-cve-2026-42945-active-exploitation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI introduced dynamic weird machine programming, a technique where an AI model reasons about a target system at runtime during an exploit. Using GPT-6 Cyber and source code access, the model adapts an NGINX HTTP/2 vulnerability exploit on the fly to achieve reliable remote code execution.</p><p>Traditional hardcoded exploits often fail under real-world server load variations, requiring manual adjustments for different environments. By allowing models to dynamically inspect live memory and choose subsequent actions, security teams can better evaluate actual system vulnerability, highlighting the need for defenders to test exploitability with similar capabilities.</p>
+<p>Dec 16 · <a href="https://openai.com/index/dynamic-weird-machine-programming">openai.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Submits Jalapeño AI Chip to AgentX Benchmark</h2>
 <a name="story-30374"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.iphoneincanada.ca%2Fwp-content%2Fuploads%2F2026%2F08%2FBenchmarks-1536x963.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has submitted its custom in-house Jalapeño AI chip to the AgentX agentic inference benchmark and Meta’s Muse Spark. According to recent performance data, the specialized inference processor delivers substantially higher performance per watt than competing hardware architectures, marking a key milestone in OpenAI's silicon strategy.</p><p>These benchmark evaluations are designed to test the processor's general-purpose capabilities across demanding enterprise AI workloads. Independent analysts and industry observers are closely monitoring these metrics to assess how custom silicon impacts operating costs and infrastructure scalability for foundational model providers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30309"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D12AQEpWYNRz9O57Q%2Farticle-cover_image-shrink_720_1280%2FB4DZn3VZs4H4AI-%2F0%2F1760791218073%3Fe%3D2147483647%26v%3Dbeta%26t%3Dlhs7Mo3KCaP4sZrno399zRGISf7K06cAT_l7v1aWILM&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI published a post arguing that delegating consequential decisions to advanced AI systems risks eroding human judgment and agency. The organization emphasizes that maintaining human comprehension and moral development must be an explicit objective in AI development, even if it requires accepting slower progress or limiting capabilities relative to human understanding.</p><p>To counter dependence, OpenAI outlines strategies including training models with weaker supervision, improving interpretability, maintaining human accountability through safety cases, and avoiding full recursive self-improvement. The company calls for shared industry standards and quantitative metrics to measure the gap between AI capabilities and human comprehension to ensure human control.</p>
 <p>Dec 15 · <a href="https://openai.com/index/preserving-human-understanding">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yl12ja/openai_preserving_human_understanding_in_the_age/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>OpenAI Pledges Cybersecurity Support to Australia Amid Ongoing Cyberattacks</h2>
-<a name="story-30291"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.ffx.io%2Fimages%2F%24zoom_0.1214767392182451%2C%24multiply_0.7554%2C%24ratio_1.777778%2C%24width_1059%2C%24x_0%2C%24y_0%2Ft_crop_custom%2Fq_86%2Cf_auto%2F6b53c6726879a3a97640669cca773e43a801e43e&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has pledged to assist Australia in addressing ongoing cyberattacks, informing Prime Minister Anthony Albanese that the company is reviewing how its AI models and those of other labs have been exploited by hackers. Chief Global Affairs Officer Chris Lehane outlined the commitments in a recent letter.</p><p>The developer is collaborating with the Australian government and national security agencies to provide access to advanced cybersecurity models designed to protect critical infrastructure. This initiative follows previous tensions surrounding security vulnerabilities and unauthorized access incidents involving automated agents within federal health portals.</p>
-<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
