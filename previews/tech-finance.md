@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>SentiLink Reaches $1 Billion Valuation in Secondary Share Sale</h2>
+<a name="story-30346"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5610AQESSQPyxq0t1Q%2Fimage-shrink_800%2Fimage-shrink_800%2F0%2F1728424907018%3Fe%3D2147483647%26v%3Dbeta%26t%3DRm1QZBwkkGeaonjyD621q9kt_sPtVZuwGZkXMPgJrHg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Fraud-fighting fintech company SentiLink has achieved a valuation of $1 billion following a $70 million secondary share transaction. The firm currently provides identity theft and fraud detection services to fourteen of the fifteen largest banks in the United States, surpassing $100 million in annualized revenue.</p><p>This valuation marks a significant increase from its $430 million valuation recorded in 2021. Alongside its growth in the banking sector, the company is expanding its operations by challenging traditional credit bureaus with alternative financial risk and scoring products.</p>
+<p>Dec 15 · <a href="https://www.forbes.com/sites/jeffkauflin/2026/12/15/this-fraud-fighting-fintech-just-doubled-its-valuation-to-1-billion/">forbes.com</a></p>
+<br clear="all" />
+
 <h2>Halter Reaches $5.3 Billion Valuation in Series F Funding Round</h2>
 <a name="story-30337"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.moneycontrol.com%2Fstatic-mcnews%2F2026%2F03%2F20260322035034_Halter.png%3Fimpolicy%3Dwebsite%26width%3D770%26height%3D431&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Halter, a startup that produces artificial intelligence-enabled collars for cattle, has secured a $5.3 billion valuation following a $255 million Series F financing round. The new investment more than doubles the agricultural technology company's previous valuation of $2 billion recorded earlier in the year.</p><p>The financing round was co-led by new investors Iconiq and DST Global, alongside continued participation from existing backers including Blackbird Ventures and Peter Thiel’s Founders Fund. This rapid valuation growth highlights surging demand among ranchers for automated pasture management and virtual fencing technology.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30164"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F08%2FHyFTKKBlQx%2FHyFTKKBlQx_0_0_3000_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Israeli startup Opmed has raised $30 million in a Series B funding round led by Viola Growth, bringing its total funding to $45 million. The company provides an agentic AI platform designed to help healthcare providers optimize hospital operations, including workforce planning, demand forecasting, and resource allocation.</p><p>Operating alongside existing electronic health record and scheduling systems, Opmed's technology translates data into actionable operational plans and updates schedules dynamically. Used by major healthcare providers like Mayo Clinic, the company plans to use the new capital to accelerate adoption, expand care areas, and recruit staff.</p>
 <p>Dec 14 · <a href="https://www.calcalistech.com/ctechnews/article/hkjjotsxxl">calcalistech.com</a></p>
-<br clear="all" />
-
-<h2>Beacon Photonics Raises $20 Million in Seed Funding for Chip-Scale Lasers</h2>
-<a name="story-30163"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.laserfocusworld.com%2Ffiles%2Fbase%2Febm%2Flfw%2Fimage%2F2016%2F01%2Fth_194993.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Beacon Photonics Inc. has raised $20 million in a seed funding round led by Playground Global to commercialize chip-scale laser systems. The startup aims to miniaturize bulky benchtop lasers and integrate rare-earth optical gain materials directly into silicon photonic circuits manufactured in standard foundries.</p><p>Emerging technologies like quantum computing, artificial intelligence, and defense systems require scalable, high-precision lasers that traditional hand-assembled manufacturing methods cannot supply. Beacon's solid-state modules seek to replace discrete optical components to meet surging demand, overcome production bottlenecks, and significantly reduce per-channel costs.</p>
-<p>Dec 14 · <a href="https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/">siliconangle.com</a></p>
 <br clear="all" />
 
 ---

@@ -47,7 +47,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Nvidia Gave Amazon 364 Days to Pay for AI Chips, Meta 90 Days</h2>
 <a name="story-30287"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.highradius.com%2Fwp-content%2Fuploads%2F2024%2F04%2FNV-4.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia extended unusually generous payment terms to its largest customers, giving Amazon up to 364 days to settle tens of billions of dollars of GPU deliveries under a contract signed earlier in 2026, while Meta received 90 days in a separate agreement, both far above Nvidia's standard terms. The FT sourced the arrangements to unnamed people familiar with the deals.</p><p>The concessions show Nvidia effectively financing customers to defend market dominance against rivals and custom silicon. Nvidia's latest 10-Q discloses payment terms of 90 days to a year for investment-grade customers on large data-center builds, without naming Amazon or Meta; overall receivables days have also been rising. Reuters said it could not immediately verify the reported terms.</p>
-<p>Dec 15 · <a href="https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d">ft.com</a></p>
+<p>Dec 15 · <a href="https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d">ft.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ylvu1v/exclusive_nvidia_sweetens_terms_for_us_buyers_to/">r/technology</a></p>
 <br clear="all" />
 
 <h2>Anthropic to Subsidize Part of TeraWulf&#x27;s $5.25 Billion Data Center Bond Interest</h2>
