@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Coinbase Launches Stock Perpetual Futures for U.S. Customers</h2>
+<a name="story-30367"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bitdegree.org%2Fimages%2Fhow-to-trade-futures-on-coinbase-us-perpetual-style-futures.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Coinbase has launched stock perpetual futures for U.S. customers, listing contracts on 55 major equities and indices like Apple, Nvidia, and the S&amp;P 500 ETF. These expiration-free leveraged contracts trade 24 hours a day, five days a week, enabling traders to react to earnings outside traditional market hours.</p><p>The rollout supports Coinbase's strategy to diversify beyond cryptocurrency trading and establish an all-in-one financial exchange. This expansion follows a recent CFTC greenlight for equity perps on registered exchanges, though the regulatory shift has already drawn a federal lawsuit from traditional market participants challenging jurisdiction.</p>
+<p>Dec 16 · <a href="https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html">cnbc.com</a> | <a href="https://www.coinbase.com/blog/stock-perps-are-now-live-in-the-us">coinbase.com</a></p>
+<br clear="all" />
+
 <h2>Aurascape Raises $55 Million Series B to Secure Enterprise AI Use</h2>
 <a name="story-30356"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fsync%2Fv2%2FD5627AQGvzs7TIov9MA%2Farticleshare-shrink_800%2FB56ZYVfxeCHQAM-%2F0%2F1744117373263%3Fe%3D2147483647%26v%3Dbeta%26t%3DmJ41iKiJvjxZvQhs36cmww47vF2_2B_NjLXPXJCE7iE&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aurascape, a cybersecurity startup founded less than two years ago, raised a $55 million Series B co-led by new investor Seligman Ventures and existing investor Mayfield, with participation from Menlo Ventures, Celesta, and CrossPoint Capital, Fortune has exclusively learned. Total funding now exceeds $100 million.</p><p>The company plans to grow from 61 to 110 employees by end of fiscal 2027 and expand go-to-market in what founder Moinul Khan calls a $40 billion network security market. Aurascape's founders — Khan, Patrick Xu, Viswesh Ananthakrishnan, and Liang Li — met at Palo Alto Networks, where they saw legacy tools struggle to inspect AI prompts, responses, and agent actions.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30172"><img src="https://wsrv.nl/?url=https%3A%2F%2Fventureburn.com%2Fwp-content%2Fuploads%2F2026%2F12%2FPerimeter-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Perimeter Compute has raised $41 million in an oversubscribed seed funding round led by Prelude Ventures, with participation from Jane Street, Castle Island Ventures, and Lambda co-founder Stephen Balaban. The company deploys graphics processing units inside existing commercial buildings to create distributed inference hubs.</p><p>The startup utilizes underutilized electrical, floor, and cooling capacity within existing commercial real estate to completely bypass traditional data center grid connection delays. These urban inference hubs are designed to provide low-latency computing networks for localized artificial intelligence applications including robotics, transportation, and video surveillance.</p>
 <p>Dec 14 · <a href="https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/">ventureburn.com</a></p>
-<br clear="all" />
-
-<h2>Tapstitch Secures $42 Million in Series A Funding for AI Fashion Platform</h2>
-<a name="story-30166"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.globalstartupsinsights.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTapstitch-Raises-42-Million-Series-A-to-Expand-AI-Powered-Fashion-on-Demand-Platform.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Fashion technology startup Tapstitch has secured $42 million in Series A funding to expand its AI-powered fashion-on-demand platform. The round included participation from investors such as Forerunner, HighPost Capital, and Alpaca Ventures, though no lead investor was officially named in the announcement.</p><p>Founded in 2024, the company reports surpassing $150 million in annualized revenue while working with over 50,000 brands and producing six million garments. The capital will support global infrastructure development, enterprise partnerships, and enhanced automated workflows integrating major e-commerce marketplaces with global manufacturing networks.</p>
-<p>Dec 14 · <a href="https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/">ventureburn.com</a></p>
 <br clear="all" />
 
 ---

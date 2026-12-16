@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-15T23:38:00+00:00</updated>
+  <updated>2026-12-16T01:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Coinbase Launches Stock Perpetual Futures for U.S. Customers</title>
+    <link href="https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html::v242</id>
+    <published>2026-12-16T01:04:00+00:00</published>
+    <updated>2026-12-16T01:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.bitdegree.org%2Fimages%2Fhow-to-trade-futures-on-coinbase-us-perpetual-style-futures.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html">cnbc.com</a> | <a href="https://www.coinbase.com/blog/stock-perps-are-now-live-in-the-us">coinbase.com</a></small></p><hr/><p>Coinbase has launched stock perpetual futures for U.S. customers, listing contracts on 55 major equities and indices like Apple, Nvidia, and the S&amp;P 500 ETF. These expiration-free leveraged contracts trade 24 hours a day, five days a week, enabling traders to react to earnings outside traditional market hours.</p><p>The rollout supports Coinbase's strategy to diversify beyond cryptocurrency trading and establish an all-in-one financial exchange. This expansion follows a recent CFTC greenlight for equity perps on registered exchanges, though the regulatory shift has already drawn a federal lawsuit from traditional market participants challenging jurisdiction.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bitdegree.org%2Fimages%2Fhow-to-trade-futures-on-coinbase-us-perpetual-style-futures.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 07:17 UTC | #30367</small>]]></content>
+  </entry>
   <entry>
     <title>Aurascape Raises $55 Million Series B to Secure Enterprise AI Use</title>
     <link href="https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/" rel="alternate" />
