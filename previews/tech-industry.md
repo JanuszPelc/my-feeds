@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>TSMC Selects Brazos County for $22.6 Billion Texas Chipmaking Campus</h2>
+<a name="story-30385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrow.cstx.gov%2Fmedia%2Fvt0jmrol%2Ftsmcmap.png%3Fwidth%3D640%26height%3D360%26format%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Taiwan Semiconductor Manufacturing Co. has chosen Brazos County for a new $22.6 billion semiconductor manufacturing campus in Texas, according to an announcement by Governor Greg Abbott. The initial phase of the major expansion project is expected to create over 2,000 direct jobs.</p><p>To support the development, the state of Texas plans to provide more than $260 million in grants, combining funds from the Texas Enterprise Fund and the Texas Semiconductor Innovation Fund. The project marks another significant investment in domestic chip manufacturing infrastructure within the United States.</p>
+<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM4MTY4NCwiZXhwIjoxNzk3OTg2NDg0LCJhcnRpY2xlSWQiOiJUUTQxVElUOTZPU0gwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.m9hXcRUl3Y3xZld813OQ4nSK_tH0OvjNWxIL-D3itOI">bloomberg.com</a> | <a href="https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county">gov.texas.gov</a></p>
+<br clear="all" />
+
 <h2>Goodfire Raises $200 Million to Expand AI Interpretability Research</h2>
 <a name="story-30349"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAp8YSyUdafM%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI safety startup Goodfire has raised $200 million in a new funding round led by NEA, valuing the company at $2.1 billion post-money. The capital will be used to scale up compute resources and expand its workforce to advance mechanistic interpretability research and reverse-engineer large language models.</p><p>Unlike traditional software, frontier large language models function as opaque black boxes built on complex numerical connections. Goodfire plans to allocate at least $10 million to reverse-engineer an open-weight model from Alibaba's Qwen, aiming to map internal neural structures and improve alignment and safety guardrails.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30242"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.heraldtimes.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251219_091843_Trump_Media_to_merge_with_fusion_energy_firm_in_6b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Trump Media shareholders approved the all-stock merger with privately held nuclear fusion company TAE Technologies on December 14, 2026. The transaction combines the parent company of Truth Social and Truth+ with the clean-energy firm, with the formal closure expected to occur by the end of the week.</p><p>The merger arrives as Trump Media experiences ongoing financial strain within its legacy social media and digital services business. By integrating with TAE Technologies, the combined entity aims to pivot into advanced energy markets, positioning fusion technology as a core component of its future corporate strategy.</p>
 <p>Dec 14 · <a href="https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html?unlocked_article_code=1.X1E.m5Ze.QWvfUoNVsQTz&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Perplexity Raises Funding at $35 Billion Valuation with Nvidia Backing</h2>
-<a name="story-30259"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F01%2FGettyImages-2181313521.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI search startup Perplexity has closed a new funding round at a $35 billion valuation, featuring substantial participation from Nvidia. Chief Executive Officer Aravind Srinivas disclosed the milestone in a year-end update, though he did not disclose the total capital raised during the financing round.</p><p>The fresh capital follows a previous $200 million raise at a $20 billion valuation in late 2025. Srinivas noted that enterprise services now account for nearly half of the company's revenue, driven by heavy usage of agent tasks and automated computer workflows across numerous major corporate clients.</p>
-<p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">techcrunch.com</a> | <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/">linkedin.com</a></p>
 <br clear="all" />
 
 ---
