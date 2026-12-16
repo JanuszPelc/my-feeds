@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>NeonTerm Serial Terminal Emulator Released for DOS with Unicode Support</h2>
+<a name="story-30412"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackaday.com%2Fwp-content%2Fuploads%2F2022%2F03%2Fserial-terminal.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>NeonTerm is a new serial terminal emulator designed for DOS-compatible retro computers equipped with a 286 or newer processor. Operating in 640x480x16 VGA video mode, the software provides an 80x34 character grid with full support for Unicode characters and emojis. It enables vintage machines to function as usable terminals for modern UNIX systems.</p><p>Derived from the suckless st codebase, the program is adapted to be compatible with xterm, eliminating the need for custom terminfo files on target hosts. It uses the Terminus font alongside glyphs from other open-source font projects and requires a null-modem serial cable connected via an RS232-to-USB adapter.</p>
+<p>Dec 16 · <a href="https://luke8086.dev/neonterm/">luke8086.dev</a> | <a href="https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos">lobsters</a></p>
+<br clear="all" />
+
 <h2>Arya Dradjica Details Capillary Query System for Krabby Rust Compiler</h2>
 <a name="story-30391"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkobzol.github.io%2Fassets%2Fposts%2Fcompile-sections%2Fbinaries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Arya Dradjica details the design and implementation of Capillary, a new query system integrated into Krabby, an experimental Rust compiler built from scratch. Capillary provides incremental computation and memoization to optimize compilation workflows dynamically, supporting parallel execution and finer-grained performance controls across the codebase.</p><p>Developed over six months, Capillary departs from traditional build systems like make by discovering dependencies dynamically during execution rather than requiring them upfront. This integration marks a significant milestone for Krabby, which aims to sandbox high-level architectural ideas for faster Rust compilation.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30223"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffzakaria.com%2Fassets%2Fimages%2Fpmdd_wallet_meme.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Farid Zakaria demonstrates how to approximate dynamic derivations in the Nix build system without triggering import-from-derivation restrictions. By combining Nix's builtins.exec function with the deterministic Rewind virtual machine, developers can safely run ordinary programs during evaluation while maintaining reproducibility.</p><p>This approach fetches required tool store paths directly from binary caches like the Nixpkgs multiverse, bypassing standard build bottlenecks. Although it still pauses the evaluator and requires native code execution permissions, it provides a practical workaround for generating dynamic build graphs until official features mature.</p>
 <p>Dec 14 · <a href="https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations">fzakaria.com</a> | <a href="https://lobste.rs/s/6enx6f/poor_man_s_dynamic_derivations">lobsters</a></p>
-<br clear="all" />
-
-<h2>Goboscript Documentation Details Basic Syntax and Code Examples</h2>
-<a name="story-30208"><img src="https://wsrv.nl/?url=https%3A%2F%2Fu.cubeupload.com%2Faspizu%2FUntitled202412111914.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Goboscript documentation provides a set of introductory code examples illustrating core language syntax, variables, operators, and control flow structures. The guide covers foundational elements such as data types, loops, procedures, functions, and structured data types like lists and enums.</p><p>Designed for users writing Scratch projects as text, the reference demonstrates how to implement conditional logic, handle lists, and define custom procedures within sprite files. These examples offer practical demonstrations of compiling text-based code into Scratch-compatible formats using the tool.</p>
-<p>Dec 14 · <a href="https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html">aspiz.uk</a> | <a href="https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming">lobsters</a></p>
 <br clear="all" />
 
 ---
