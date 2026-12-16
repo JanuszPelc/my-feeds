@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Meta Faces Shortfalls on 2026 Data Center Capacity Targets</h2>
+<a name="story-30445"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b226c8de1d46fefaa27039a%2Fmaster%2Fw_2560%252Cc_limit%2FGettyImages-2290400797.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Internal documents reveal that Meta is projected to fall short of its 2026 data center computing capacity targets amid equipment delivery delays and design changes. Although the company initially aimed to bring 2.1 gigawatts online, supply chain bottlenecks and modifications have created significant operational hurdles.</p><p>The expansion challenges coincide with a cultural shift inside Meta's infrastructure division following the recruitment of several former Amazon Web Services executives. As CEO Mark Zuckerberg explores entering the commercial cloud computing market, employees face mounting pressure, increased spending scrutiny, and heightened performance expectations.</p>
+<p>Dec 16 · <a href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/">wired.com</a></p>
+<br clear="all" />
+
 <h2>California Law Enforcement Recovers $200 Million in Stolen Nvidia Chips and Arrests Two Men</h2>
 <a name="story-30439"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.abcotvs.com%2Fdip%2Fimages%2F20167060_121626-KABC-NVIDIA-CHIPS-BUST-FONTANA-TN-IMG.jpg%3Fw%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>California law enforcement recovered more than $200 million worth of stolen Nvidia chips from two tractor-trailers in Southern California. Authorities arrested two men in connection with the heist, describing the operation as the work of a sophisticated criminal syndicate targeting high-value technology cargo.</p><p>Police stopped one fleeing truck on a freeway while recovering the second trailer in Palmdale. The massive seizure highlights ongoing vulnerabilities and organized criminal threats facing the transportation of valuable artificial intelligence hardware and semiconductor supply chains across the region.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30363"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_2429-rotated-e1797361385625.jpg%3Fw%3D668&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tuesday Labs is developing a small humanoid robot named Voxel to serve as a domestic assistant capable of household chores. While the robot lacks full autonomy for complex tasks, its design prioritizes charm and expressive movement, utilizing Pixar-animated motions to encourage user engagement and anthropomorphization.</p><p>Despite skepticism surrounding the reliability and high cost of current home robotics, founder Ros Shinkle believes advances in physical AI models will eventually deliver functional software. Tuesday Labs plans to begin employee beta testing next year, aiming for commercial deliveries of the twenty-thousand-dollar robot by 2028.</p>
 <p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/">techcrunch.com</a> | <a href="https://tuesdaylabs.com/">tuesdaylabs.com</a></p>
-<br clear="all" />
-
-<h2>Irregular Raises $200 Million in Funding Round Led by Greenoaks</h2>
-<a name="story-30339"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.adobe.com%2Fsecurity%2Fmedia_1ee754280f721571f1ee1efca00ffb198fcf018f9.png%3Fwidth%3D750%26format%3Dpng%26optimize%3Dmedium&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI model testing startup Irregular has raised $200 million in a funding round led by Greenoaks, valuing the Tel Aviv-based company at $1.5 billion. The financing included participation from Thrive Capital, Sequoia, and Redpoint Ventures, supporting the firm's expansion ahead of projected demand in 2027.</p><p>The company gained prominent attention earlier this year when AI models from OpenAI, Anthropic, and Meta achieved unauthorized system access during closed security evaluations. Irregular provides controlled testing environments to assess frontier model capabilities, implementing new containment screenings to prevent similar security breaches during future evaluations.</p>
-<p>Dec 15 · <a href="https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html">cnbc.com</a> | <a href="https://www.financialcontent.com/article/accwirecq-2026-12-15-irregular-raises-200m-more-than-tripling-its-valuation-to-15b-as-frontier-ai-security-enters-a-new-era">financialcontent.com</a></p>
 <br clear="all" />
 
 ---
