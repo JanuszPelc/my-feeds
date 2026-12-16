@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>New York Times Signs AI Content Licensing Deal With Google</h2>
+<a name="story-30345"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkingy.ai%2Fwp-content%2Fuploads%2F2025%2F07%2Fdownload-5-1-1024x576.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The New York Times Company has signed a multiyear artificial intelligence content licensing agreement with Google. The expanded commercial partnership allows Google to display real-time summaries and short excerpts of Times content across various AI products while utilizing the publisher's text to train its foundational models.</p><p>This agreement highlights the publisher's selective approach to artificial intelligence, balancing lucrative commercial licensing deals with major tech companies like Amazon against ongoing copyright lawsuits targeting unauthorized content scraping by firms including OpenAI, Microsoft, Perplexity, and Grok. Financial terms of the Google partnership were not publicly disclosed.</p>
+<p>Dec 15 · <a href="https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/">thewrap.com</a> | <a href="https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/">nytco.com</a></p>
+<br clear="all" />
+
 <h2>Tuesday Labs Positions Voxel Robot as Cuter Domestic Assistant</h2>
 <a name="story-30363"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_2429-rotated-e1797361385625.jpg%3Fw%3D668&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tuesday Labs is developing a small humanoid robot named Voxel to serve as a domestic assistant capable of household chores. While the robot lacks full autonomy for complex tasks, its design prioritizes charm and expressive movement, utilizing Pixar-animated motions to encourage user engagement and anthropomorphization.</p><p>Despite skepticism surrounding the reliability and high cost of current home robotics, founder Ros Shinkle believes advances in physical AI models will eventually deliver functional software. Tuesday Labs plans to begin employee beta testing next year, aiming for commercial deliveries of the twenty-thousand-dollar robot by 2028.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30191"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcontent-media.investing.com%2Fnews%2Fmoved_LYNXNPEL4S0LH_L.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese state-backed server supplier H3C plans to reduce its credit guarantee for subsidiaries purchasing Nvidia chips from $2 billion to $1 billion. The proposed joint-liability guarantee, covering the period from April 2027 to May 2029, was disclosed in a recent filing by its parent company, Unisplendour.</p><p>The reduction arrives as technology companies anticipate stricter United States export controls on advanced artificial intelligence semiconductors. The financial backing enables units H3C Information and H3C Technologies to secure hardware components on credit before payment is finalized, though tightening regulatory constraints continue clouding regional supply chains.</p>
 <p>Dec 14 · <a href="https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0">ft.com</a></p>
-<br clear="all" />
-
-<h2>SemiAnalysis Examines US Datacenter Construction Labor Constraints</h2>
-<a name="story-30185"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.azuraconsultancy.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fmodular-data-center.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SemiAnalysis analyzes the acute labor constraints facing the unprecedented United States datacenter and artificial intelligence infrastructure buildout through 2030. The firm's research models craft labor demand by trade and region, evaluating whether there are enough skilled workers to meet soaring capacity requirements across key regional markets.</p><p>The analysis concludes that while aggregate labor exists, geographical mismatches and tight construction schedules drive up costs significantly. Increased modularization, optimized worker logistics, and expanded union apprentice ratios can alleviate shortages and reduce reliance on massive wage premiums required to fill critical electrical and mechanical seats.</p>
-<p>Dec 14 · <a href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to">newsletter.semianalysis.com</a></p>
 <br clear="all" />
 
 ---

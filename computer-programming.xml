@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Apfmt Experimental Rust Formatter Released</title>
+    <link href="https://spirali.github.io/blog/apfmt/" rel="alternate" />
+    <id>https://spirali.github.io/blog/apfmt/::v242</id>
+    <published>2026-12-15T20:32:00+00:00</published>
+    <updated>2026-12-15T20:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fencode64.com%2Fimages%2Fog%2Frust-formatter.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://spirali.github.io/blog/apfmt/">spirali.github.io</a> | <a href="https://github.com/spirali/apfmt">github.com</a> | <a href="https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter">lobsters</a></small></p><hr/><p>Developer spirali has released apfmt, an experimental Rust code formatter designed to explore advanced non-greedy pretty-printing algorithms. Built completely from scratch in Rust, the tool evaluates entire code layouts simultaneously using a Pareto frontier rather than making rigid local formatting decisions from left to right.</p><p>The formatter successfully preserves helpful comments that standard formatters like rustfmt frequently discard and maintains correct relative alignments for complex multi-line block comments. It supports multithreaded processing for significantly faster execution, though it remains experimental and reports unsupported nightly language features as explicit warnings.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fencode64.com%2Fimages%2Fog%2Frust-formatter.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 01:51 UTC | #30388</small>]]></content>
+  </entry>
+  <entry>
     <title>FreeBSD 15.2-RELEASE Release Notes Published</title>
     <link href="https://www.freebsd.org/releases/15.2R/relnotes/" rel="alternate" />
     <id>https://www.freebsd.org/releases/15.2R/relnotes/::v242</id>
