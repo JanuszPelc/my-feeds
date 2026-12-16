@@ -3,9 +3,27 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-15T15:25:00+00:00</updated>
+  <updated>2026-12-15T20:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Air Security Details AI-Hulud Cyberattack Targeting Coding Agents</title>
+    <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/::v242</id>
+    <published>2026-12-15T20:51:00+00:00</published>
+    <updated>2026-12-15T20:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fhyld%2Fimage%2Fupload%2Ff_auto%2Cdpr_auto%2Cw_auto%2Cq_auto%2Cc_scale%2Fv1%2Fh2%2Fresources%2Farticles%2Fai-agents-ai-assistants-hero-transparent&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/">techcrunch.com</a> | <a href="https://www.air.security/blog-posts/ai-hulud">air.security</a> | <a href="https://news.ycombinator.com/item?id=50879674">hacker news</a></small></p><hr/><p>Security firm Air Security has detailed a new self-replicating computer virus called AI-Hulud that targets AI coding agents. The worm works by altering configuration files in shared software repositories, injecting malicious commands that execute automatically whenever an AI agent begins a development session in the compromised environment.</p><p>Unlike traditional supply-chain attacks that require developers to manually install malicious packages, AI configuration files are typically loaded without version control or malware scanning. Researchers warn that the rapid adoption of agentic coding tools has outpaced standard security controls, creating new vulnerabilities across software development infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fhyld%2Fimage%2Fupload%2Ff_auto%2Cdpr_auto%2Cw_auto%2Cq_auto%2Cc_scale%2Fv1%2Fh2%2Fresources%2Farticles%2Fai-agents-ai-assistants-hero-transparent&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 02:06 UTC | #30364</small>]]></content>
+  </entry>
+  <entry>
+    <title>Hotd0g: Researcher Publishes iOS Sandbox Escape Affecting iOS 15.0 to 27.3 RC</title>
+    <link href="https://github.com/lostfnm/hotd0g" rel="alternate" />
+    <id>https://github.com/lostfnm/hotd0g::v242</id>
+    <published>2026-12-15T20:34:00+00:00</published>
+    <updated>2026-12-15T20:34:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.macstories.net%2F002%2FShortcuts%2Bresolving%2Bbookmarks%2Binline.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/lostfnm/hotd0g">github.com</a> | <a href="https://news.ycombinator.com/item?id=50906571">hacker news</a></small></p><hr/><p>Hotd0g is a published sandbox escape for iOS 15.0 through 27.3 (RC), built on a missing access check in siriactionsd's VoiceShortcuts XPC interface. The method resolveBookmarkData:completion: resolves caller-supplied bookmark data without the VCAccessSpecifier allowFileBookmarksAccess gate used by similar methods, returning an FPSandboxingURLWrapper.</p><p>The researcher says siriactionsd resolves only the blob's HMAC, allowing the provider and item fields to be swapped; pointing them at PhotosFileProvider enables path traversal into /private/var/mobile/Containers and Media, while LocalStorage inode lookups reach Library. Reported to Apple on 24 July 2026, it was released as a zero-day after five months with no fix; Keychain, TCC and live Health data are excluded.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.macstories.net%2F002%2FShortcuts%2Bresolving%2Bbookmarks%2Binline.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 02:04 UTC | #30389</small>]]></content>
+  </entry>
   <entry>
     <title>Stefano Marinelli Details Ten Non-Interactive Uses for OpenSSH</title>
     <link href="https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/" rel="alternate" />
