@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-16T04:05:00+00:00</updated>
+  <updated>2026-12-16T04:36:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>New York Attorney General Investigates Nvidia Over CEO Dealings and Relationships</title>
+    <link href="https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?st=qChqiV&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?st=qChqiV&amp;reflink=desktopwebshare_permalink::v242</id>
+    <published>2026-12-16T04:36:00+00:00</published>
+    <updated>2026-12-16T04:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIN-F5GXQAA5QOP.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?st=qChqiV&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>The New York Attorney General's office is investigating Nvidia, examining what the company's board and executives knew regarding CEO Jensen Huang's extramarital relationships and business dealings with Megaspeed. The state inquiry focuses specifically on connections between Huang, a former executive at Megaspeed, and transactions involving the firm.</p><p>Megaspeed has faced separate scrutiny regarding its role in routing Nvidia semiconductors to Chinese buyers amid tightening United States export controls. Legal and regulatory pressures surrounding these supply chain pathways have intensified, drawing federal and state authorities into broader examinations of Nvidia's business operations and executive oversight.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHIN-F5GXQAA5QOP.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 14:50 UTC | #30397</small>]]></content>
+  </entry>
   <entry>
     <title>China's Military Sought Restricted Nvidia Chips for Over 300 Projects, Procurement Records Show</title>
     <link href="https://www.cbsnews.com/news/nvidia-ai-chips-china-military/" rel="alternate" />
