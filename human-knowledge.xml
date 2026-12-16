@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-15T18:43:00+00:00</updated>
+  <updated>2026-12-15T19:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Study Reveals Sex-Specific Genetic Influences on Body Fat and Endometrial Cancer Risk</title>
+    <link href="https://theconversation.com/male-and-female-bodies-store-fat-differently-new-study-reveals-that-matters-for-cancer-risk-298485" rel="alternate" />
+    <id>https://theconversation.com/male-and-female-bodies-store-fat-differently-new-study-reveals-that-matters-for-cancer-risk-298485::v242</id>
+    <published>2026-12-15T19:05:00+00:00</published>
+    <updated>2026-12-15T19:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fscx1.b-cdn.net%2Fcsz%2Fnews%2F800a%2F2023%2Fscientists-tie-obesity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/male-and-female-bodies-store-fat-differently-new-study-reveals-that-matters-for-cancer-risk-298485">theconversation.com</a> | <a href="https://doi.org/10.1038/s41467-026-80900-2">doi.org</a></small></p><hr/><p>Researchers analyzing data from approximately two million people have identified significant sex-specific differences in how genetics influences body fat distribution. Published in Nature Communications, the study found that roughly 11 percent of tested genetic variants had distinct effects between males and females, uncovering over a thousand genes associated with adiposity.</p><p>Focusing on endometrial cancer, the research revealed that female-specific body fat genetics identified 24 DNA regions linked to the disease, compared to 12 in males. These findings highlight how studying sexes separately can clarify biological pathways, such as insulin signaling, that connect fat storage patterns to specific health risks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fscx1.b-cdn.net%2Fcsz%2Fnews%2F800a%2F2023%2Fscientists-tie-obesity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 00:16 UTC | #30360</small>]]></content>
+  </entry>
   <entry>
     <title>FDA Approves GRAIL's Galleri Multi-Cancer Detection Blood Test Amid Effectiveness Questions</title>
     <link href="https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244" rel="alternate" />

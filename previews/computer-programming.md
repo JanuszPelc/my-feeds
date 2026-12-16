@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>FreeBSD 15.2-RELEASE Release Notes Published</h2>
+<a name="story-30380"><img src="https://wsrv.nl/?url=https%3A%2F%2Fostechnix.com%2Fwp-content%2Fuploads%2F2025%2F12%2FFreeBSD-15.0-Released.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The FreeBSD Project has published the official release notes for FreeBSD 15.2-RELEASE, detailing all operating system changes and updates implemented along the 15-STABLE development line since version 15.1. The document compiles extensive updates spanning the kernel, userland components, device drivers, storage subsystems, and networking stacks.</p><p>Additionally, the release notes chronicle numerous security advisories and errata notices issued between May and September 2026, addressing critical vulnerabilities across file systems, memory management, and system calls. Administrators should consult the documentation and upgrade instructions thoroughly before deploying the new release to production environments.</p>
+<p>Dec 15 · <a href="https://www.freebsd.org/releases/15.2R/relnotes/">freebsd.org</a> | <a href="https://lobste.rs/s/1djqez/freebsd_15_2">lobsters</a></p>
+<br clear="all" />
+
 <h2>Jon Williams Publishes Principles of Loop Engineering</h2>
 <a name="story-30375"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmyifew.com%2Fwp-content%2Fuploads%2F2026%2F07%2Floop-engineering-3-product-development-loops.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Loop engineering designs structured workflows that enable autonomous artificial intelligence systems to execute coding tasks, evaluate results, and deliver corrections repeatedly. To achieve sustainable meta-stability in complex software development rather than pursuing absolute perfection, systems must incorporate clear measurable goals and maintain a tolerance for controlled regressions.</p><p>Building resilient autonomous loops requires applying specific operational practices, including managing queue backpressure, preventing cyclic conflicts between agents, closing feedback loops with production data, and maintaining codebases as self-improving harnesses. Additional safeguards such as strict sub-tasks, subtractive refactoring capabilities, and automated kill switches ensure operational stability.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30205"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shortpixel.ai%2Fspai%2Fq_lossy%2Bret_img%2Bto_auto%2Flinuxiac.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fcanonical-thanks-dev-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The director of engineering and head of documentation at Canonical has announced they are leaving the company after five and a half years. During their tenure, the documentation team expanded significantly and embedded technical authors directly within engineering teams to establish high industry standards.</p><p>Following their departure, the author plans to dedicate 2027 to advancing open-source software initiatives in Namibia, collaborating closely with local schools, universities, startups, and businesses. They intend to apply open-source principles to create measurable, repeatable value before potentially returning to Canonical in the future.</p>
 <p>Dec 14 · <a href="https://vurt.org/articles/leaving-canonical/">vurt.org</a> | <a href="https://news.ycombinator.com/item?id=50882876">hacker news</a></p>
-<br clear="all" />
-
-<h2>Scott Lowe Details Starting WireGuard Interfaces Automatically with Launchd on macOS</h2>
-<a name="story-30183"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.makeuseofimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2021%2F07%2FScreenshot-2021-07-20-at-20.29.22.png%3Fq%3D50%26fit%3Dcrop%26w%3D825%26dpr%3D1.5&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Scott Lowe explains how to configure macOS's `launchd` service manager to automatically start WireGuard VPN interfaces at boot. The tutorial provides a sample global daemon plist file and command-line instructions to enable and bootstrap the job so that connections activate whenever an active network is present.</p><p>Written with an M1-based MacBook Pro in mind, the guide notes necessary adjustments for Homebrew path prefixes compared to Intel-based Macs. It builds on previous work covering command-line WireGuard configuration and addresses specific path and shell environment requirements needed for reliable execution on Apple Silicon hardware.</p>
-<p>Dec 13 · <a href="https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/">blog.scottlowe.org</a> | <a href="https://lobste.rs/s/33opn4/starting_wireguard_interfaces">lobsters</a></p>
 <br clear="all" />
 
 ---

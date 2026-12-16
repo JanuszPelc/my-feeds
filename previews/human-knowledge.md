@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Study Reveals Sex-Specific Genetic Influences on Body Fat and Endometrial Cancer Risk</h2>
+<a name="story-30360"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscx1.b-cdn.net%2Fcsz%2Fnews%2F800a%2F2023%2Fscientists-tie-obesity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researchers analyzing data from approximately two million people have identified significant sex-specific differences in how genetics influences body fat distribution. Published in Nature Communications, the study found that roughly 11 percent of tested genetic variants had distinct effects between males and females, uncovering over a thousand genes associated with adiposity.</p><p>Focusing on endometrial cancer, the research revealed that female-specific body fat genetics identified 24 DNA regions linked to the disease, compared to 12 in males. These findings highlight how studying sexes separately can clarify biological pathways, such as insulin signaling, that connect fat storage patterns to specific health risks.</p>
+<p>Dec 15 · <a href="https://theconversation.com/male-and-female-bodies-store-fat-differently-new-study-reveals-that-matters-for-cancer-risk-298485">theconversation.com</a> | <a href="https://doi.org/10.1038/s41467-026-80900-2">doi.org</a></p>
+<br clear="all" />
+
 <h2>FDA Approves GRAIL&#x27;s Galleri Multi-Cancer Detection Blood Test Amid Effectiveness Questions</h2>
 <a name="story-30359"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.barrons.com%2Fim-44414768%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. Food and Drug Administration approved GRAIL’s Galleri test, marking the first clearance for a multicancer blood screening tool designed to detect over 50 types of cancer from a single draw in adults aged 50 and older. While boasting a low false-positive rate, the test faces significant limitations regarding early-stage detection.</p><p>Clinical trial data shows the test missed a substantial portion of cancer cases overall and has not yet demonstrated an ability to lower mortality rates or prevent advanced diagnoses. Despite advisory panel concerns and a lack of proven survival benefits, the agency cleared the device, though questions regarding its overall clinical effectiveness remain.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30150"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fanimals%2Fanimals-12-02235%2Farticle_deploy%2Fhtml%2Fimages%2Fanimals-12-02235-g008.png%3F1661861865&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers discovered a 26-to-30-million-year-old toothed whale fossil on New Zealand's coastline, representing a previously unknown species named Olympicetus kahurangi. This archaic specimen features a primitive skull shape and a cochlea likely incapable of hearing high-frequency sounds, challenging assumptions about early echolocation.</p><p>Previously, the evolutionary origins of odontocetes were thought to be rooted entirely in the northern hemisphere. This finding suggests the diversification of toothed whales occurred globally following mass extinctions triggered by falling sea levels, indicating that early odontocetes may be more widespread in the southern hemisphere than currently documented.</p>
 <p>Dec 13 · <a href="https://theconversation.com/nz-fossil-rewrites-the-evolutionary-history-of-toothed-whales-and-dolphins-new-research-298463">theconversation.com</a> | <a href="https://www.cell.com/current-biology/fulltext/S0960-9822(26)01605-2">cell.com</a></p>
-<br clear="all" />
-
-<h2>Adrian Krebs Analyzes Historical Trends in White Christmases Since 1951</h2>
-<a name="story-30154"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F5d66ac33bcb9230001fbd5da%2F1576113481473-0U4ISEJ7VWDBB6TONVJL%2FWhite%2BChristmas%2B-%2BHistorical%2BChance.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Adrian Krebs examines historical weather data from 1951 onward to track the changing frequency of white Christmases across the United States, Central Europe, and parts of Eastern Europe. The detailed analysis charts the percentage of monitored cities experiencing snow cover on Christmas morning over multiple decades.</p><p>Findings indicate a general decline in snow cover, with United States averages dropping significantly from peaks recorded in the early 1960s. The post also explores how modern cultural expectations of a snowy holiday were heavily influenced by the unusually cold childhood winters experienced by author Charles Dickens.</p>
-<p>Dec 13 · <a href="https://www.adriankrebs.ch/blog/white-christmas/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=50874752">hacker news</a></p>
 <br clear="all" />
 
 ---
