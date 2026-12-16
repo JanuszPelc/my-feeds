@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-16T10:38:00+00:00</updated>
+  <updated>2026-12-16T15:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Ramp Raises $3 Billion at $78 Billion Valuation</title>
+    <link href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/::v242</id>
+    <published>2026-12-16T15:55:00+00:00</published>
+    <updated>2026-12-16T15:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F1f1aa6_011b1876de3143f59fb675c2a08e31f2~mv2.png%2Fv1%2Ffill%2Fw_980%2Ch_642%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F1f1aa6_011b1876de3143f59fb675c2a08e31f2~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/">techcrunch.com</a> | <a href="https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html">prnewswire.com</a></small></p><hr/><p>Expense management platform Ramp is raising a $3 billion primary funding round at a $78 billion valuation, led by Coatue Management. This marks the company's third fundraise of the year, following previous rounds in June and October as its valuation nearly doubles in six months.</p><p>The New York-based startup expects to reach $2.5 billion in annualized revenue by the end of 2026 while handling over $350 billion in annualized payment volume. Funds will be directed toward expanding its financial platform and proprietary AI tools, including Router, Glass, and Inspect coding agents.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F1f1aa6_011b1876de3143f59fb675c2a08e31f2~mv2.png%2Fv1%2Ffill%2Fw_980%2Ch_642%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F1f1aa6_011b1876de3143f59fb675c2a08e31f2~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 21:15 UTC | #30470</small>]]></content>
+  </entry>
   <entry>
     <title>Manifest Raises $60M Seed Co-Led by a16z and Laude Ventures for Harbor AI Agent Evaluation</title>
     <link href="https://x.com/manifesthq/status/2132898323409646062" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>UK Prime Minister Andy Burnham Vows to Pursue Global AI Guardrails During G20 Presidency</h2>
+<a name="story-30418"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.maestronewsroom.com%2Fmedia%2Fsystem%2Fproxies%2F68e375e1-c70e-42de-b4f8-67a563ddf1eb.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>UK Prime Minister Andy Burnham has pledged to use the United Kingdom's newly assumed G20 presidency to develop international guardrails for artificial intelligence. He is targeting a formal agreement at the November 2027 leaders' summit, aiming to secure global consensus on vital safety standards.</p><p>The initiative faces potential diplomatic hurdles as major powers like the United States and China navigate differing approaches to artificial intelligence regulation. Downing Street is promoting specific core principles, including keeping humans in control of advanced systems, to shape the proposed international framework.</p>
+<p>Dec 16 · <a href="https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66">ft.com</a> | <a href="https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai">gov.uk</a></p>
+<br clear="all" />
+
 <h2>Trump Says Jensen Huang Is &quot;10 Years Ahead&quot; of Rivals and Warns Mistreating Him Could Push Him to China</h2>
 <a name="story-30411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fobserver.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2025%2F07%2FGettyImages-2212801537.jpg%3Fquality%3D80%26w%3D970&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Speaking to reporters at a news conference in Florida following the G20 summit, President Trump called Nvidia CEO Jensen Huang "10 years ahead" of any competitor in chip development and warned that mistreating him could push him to work for China instead. Trump also said he raised unresolved allegations surrounding Huang directly with Chinese President Xi Jinping.</p><p>Trump attributed damage to the US economy to the controversy rather than defending Huang. The remarks extend his recent pattern of public endorsements — in late November he credited the reinstated Huang with giving America its AI lead and compared him to Babe Ruth — even as Nvidia's shares have fallen sharply and Huang faces scrutiny from lawmakers over chip exports and technology risk.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30316"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2023%2F07%2FOpenA_21July-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI executives Sam Altman and Greg Brockman are pitching Congress and the Trump administration on establishing a new federal AI agency paired with an international body. Unveiled initially at the G20 summit, the proposed organizations would set capability limits, conduct direct safety inspections, and mandate risk mitigation before advanced systems deploy.</p><p>The initiative follows mounting warnings from industry leaders regarding severe AI-enabled security risks to critical infrastructure. Because federal legislation remains difficult to secure quickly, OpenAI is simultaneously collaborating with state lawmakers, supporting measures like California's proposed computational power caps and emergency shutdown guidelines.</p>
 <p>Dec 15 · <a href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies">axios.com</a></p>
-<br clear="all" />
-
-<h2>Tesla Secures EU Approval for Assisted Driving Rollout</h2>
-<a name="story-30317"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbithub.pl%2Fwp-content%2Fuploads%2F2026%2F07%2Ftesla-wyprzedaz-750x430.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>European Union member states backed a proposal allowing Tesla to deploy its assisted-driving technology across the 27-nation bloc. The Technical Committee on Motor Vehicles voted to enable the Netherlands to grant EU-wide authorization for the system, clearing a significant regulatory hurdle for the automaker.</p><p>The formal rollout will begin once the European Commission publishes the official approval. Chief Executive Officer Elon Musk has previously identified the software as a primary driver of future vehicle demand, though the company must navigate varying local deployment timelines following the broad authorization.</p>
-<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Ramp Raises $3 Billion at $78 Billion Valuation</h2>
+<a name="story-30470"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F1f1aa6_011b1876de3143f59fb675c2a08e31f2~mv2.png%2Fv1%2Ffill%2Fw_980%2Ch_642%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F1f1aa6_011b1876de3143f59fb675c2a08e31f2~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Expense management platform Ramp is raising a $3 billion primary funding round at a $78 billion valuation, led by Coatue Management. This marks the company's third fundraise of the year, following previous rounds in June and October as its valuation nearly doubles in six months.</p><p>The New York-based startup expects to reach $2.5 billion in annualized revenue by the end of 2026 while handling over $350 billion in annualized payment volume. Funds will be directed toward expanding its financial platform and proprietary AI tools, including Router, Glass, and Inspect coding agents.</p>
+<p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/">techcrunch.com</a> | <a href="https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html">prnewswire.com</a></p>
+<br clear="all" />
+
 <h2>Manifest Raises $60M Seed Co-Led by a16z and Laude Ventures for Harbor AI Agent Evaluation</h2>
 <a name="story-30404"><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2F4Dbw8XPtgMALWuEdD7OxCd5gKOY.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Manifest, the startup behind Harbor — an open framework for evaluating and improving AI agents — announced it raised a $60M seed round co-led by Andreessen Horowitz and Laude Ventures, with participation from Amplify Partners and Atomus Ventures. The company positions itself around eval-driven development, using Harbor to measure agent performance at scale.</p><p>Manifest was formed by the team behind Terminal-Bench and Harbor, including Laude Institute's Andy Konwinski, alongside Alex Shaw and Ryan Marten. Alongside the raise, the company launched Harbor Hub, a product for managing evaluation environments, rollouts, and results built on the Harbor format. The Harbor framework itself remains open source via GitHub under the Laude Institute and Terminal-Bench team.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30199"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2024%2F12%2FMonzo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK neobank Monzo has raised $500 million in a new funding round led by D.E. Shaw, bringing its total valuation to $9.4 billion. The digital lender announced that it plans to use the fresh capital to support its ongoing expansion into broader European markets.</p><p>This latest financing builds on a $5.9 billion valuation achieved in October 2024. The company reports that its total customer base has now expanded to 17 million users, including one million business accounts, reflecting rapid growth across the competitive digital banking sector.</p>
 <p>Dec 14 · <a href="https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>LatentWorlds Raises $31M Seed Led by Northzone for Physical AI Data Infrastructure</h2>
-<a name="story-30178"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechfundingnews.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLatentWorld-team-600x314.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Zurich-based LatentWorlds has raised a $31 million seed round led by Northzone to build data infrastructure for physical AI. The platform lets robotics and related companies collect, annotate, store, and query training data. Northzone partner Sam Endacott joins the board, per reporting on the round.</p><p>Other participants include Forward One, Graduate Ventures, Inception Fund, Creator Fund, ZeroPrime, DCG and Illusian. CEO and co-founder Cristian Meo positions the company as a Databricks-style stack for physical AI; the firm operates from Zurich and Delft and plans a San Francisco office in 2027, with founders also reported as Alejandro Daniel Noel.</p>
-<p>Dec 14 · <a href="https://www.forbes.com/sites/johnkoetsier/2026/12/09/physical-ai-needs-its-own-databricks-says-vc-behind-31-million-latentworlds-seed/">forbes.com</a></p>
 <br clear="all" />
 
 ---
