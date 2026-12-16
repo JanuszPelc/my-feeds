@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Audiofile Engineering Updates SoundEdit to Version 1.4.4 for macOS and Expands to iOS and iPadOS</h2>
+<a name="story-30476"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F1---a-band-heard-on-its-own.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audiofile Engineering has released SoundEdit version 1.4.4 for macOS, while also officially expanding the audio editor, sampler, and sample manager application to both the iPhone and iPad. The update introduces new loop-editing capabilities, persistent band listening switches, and enhanced waveform selection controls driven by knobs and controllers.</p><p>Recent previous updates leading up to version 1.4.4 brought expanded file streaming for lengthy recordings, automatic tempo detection, and support for larger WAV files exceeding four gigabytes. SoundEdit is available on the App Store as a free download featuring a fourteen-day trial followed by a one-time unlock purchase.</p>
+<p>Dec 16 · <a href="https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-4-for-macos-and-brings-it-to-iphone-and-ipad-70610?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70610">kvraudio.com</a> | <a href="https://audiofile.engineering/soundedit/">audiofile.engineering</a></p>
+<br clear="all" />
+
 <h2>PhotonDSP Releases 3D GammaDelay and 3D WideEngine Audio Plugins</h2>
 <a name="story-30478"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fphotondsp-%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Kyiv-based audio developer PhotonDSP has released two Windows VST3 plugins, 3D GammaDelay and 3D WideEngine, featuring fully interactive 3D virtual device interfaces inside digital audio workstations. Both plugins allow users to rotate, zoom, and inspect internal components while manipulating complex tape echo and stereo-widening controls during playback.</p><p>The 3D GammaDelay combines twenty tape modelling processes with a spectral unmasking system, whereas 3D WideEngine utilizes eight-order crossovers for multi-band stereo manipulation and spatial decorrelation. Each perpetual license costs forty-nine dollars, accompanied by a fourteen-day trial period, alongside a separate non-3D free tape emulation plugin named TapeEngine.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30342"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog-api.landr.com%2Fwp-content%2Fuploads%2F2024%2F05%2FBest-Free-Delay-VST-Plugins2024Featured.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bedroom Producers Blog has released a curated list detailing eleven of the most unusual free VST plugins introduced throughout 2026. The selection highlights innovative software instruments and audio effects that break away from traditional production tools to offer unique sound design capabilities.</p><p>The roundup covers experimental releases such as physical modeling synthesizers, chaotic modulation plugins utilizing non-repeating mathematical patterns, and unconventional distortion processors. Each featured entry provides producers with distinctive sonic textures and creative routing options without requiring financial investment.</p>
 <p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>Nefoxya&#x27;s Free Physically Modelled Grand Piano Resonant Grand Reviewed</h2>
-<a name="story-30328"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.synthtopia.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fresonant-grand-studio.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Resonant Grand is a free, physically modelled concert grand piano for macOS and Windows, offering 18 presets, blendable close/far/underboard microphone positions, mechanical controls, and a built-in WAV/MIDI recorder. It runs standalone or as AU, VST3, and CLAP, with Action, Acoustic, and Setup tabs plus a Workshop page for hammer and damper-style tweaks.</p><p>Reviewer James Nugent reports mixed results: the default preset sounded abrasively bell-like above the midrange, the Eco quality setting produced a synth-like low end, and Detail added a twang, while HD gave the best tone but dropped out on a capable MacBook Pro. The 88-to-92-key extension hints at a Bösendorfer 225 model, though the source instrument is undocumented.</p>
-<p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/">bedroomproducersblog.com</a> | <a href="https://github.com/cyrcule/ResonantGand">github.com</a></p>
 <br clear="all" />
 
 ---

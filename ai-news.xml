@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>RadAIBench Evaluation Tests Eight AI Models on Clinical CT Reports</title>
+    <link href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/" rel="alternate" />
+    <id>https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/::v242</id>
+    <published>2026-12-16T16:50:00+00:00</published>
+    <updated>2026-12-16T16:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.auntminnie.com%2Fmindful%2Fsmg%2Fworkspaces%2Fdefault%2Fuploads%2F2026%2F09%2Fai-ct-lung-nodules.aqTuUKvofx.jpg%3Fauto%3Dformat%2Ccompress%26dpr%3D2%26fit%3Dmax%26q%3D70%26w%3D400&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/">radaibench.org</a> | <a href="https://news.ycombinator.com/item?id=50917761">hacker news</a></small></p><hr/><p>Dr. Mark Bekhit developed RadAIBench, an independent public benchmark evaluating eight frontier and medical AI models across 356 medical scans and real radiologist dictations. While these models perform well on narrow binary checklists like fracture detection, their accuracy degrades significantly when generating full, unassisted clinical CT reports.</p><p>Testing seventy chest and abdominal CT scans revealed that even the top-performing model produced major clinical errors in over eighty percent of full reports. Similarly, speech-to-text engines experienced dramatic increases in clinical safety errors when transcribing real clinician dictations compared to clean studio-recorded audio samples.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.auntminnie.com%2Fmindful%2Fsmg%2Fworkspaces%2Fdefault%2Fuploads%2F2026%2F09%2Fai-ct-lung-nodules.aqTuUKvofx.jpg%3Fauto%3Dformat%2Ccompress%26dpr%3D2%26fit%3Dmax%26q%3D70%26w%3D400&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 22:27 UTC | #30508</small>]]></content>
+  </entry>
+  <entry>
     <title>Social Media Tests Claim GPT-6.3 Astra Can Guess Phone Passwords From Video</title>
     <link href="https://x.com/intelligence_ai/status/2132995321836052915" rel="alternate" />
     <id>https://x.com/intelligence_ai/status/2132995321836052915::v242</id>

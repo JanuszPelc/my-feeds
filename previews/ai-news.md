@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>RadAIBench Evaluation Tests Eight AI Models on Clinical CT Reports</h2>
+<a name="story-30508"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.auntminnie.com%2Fmindful%2Fsmg%2Fworkspaces%2Fdefault%2Fuploads%2F2026%2F09%2Fai-ct-lung-nodules.aqTuUKvofx.jpg%3Fauto%3Dformat%2Ccompress%26dpr%3D2%26fit%3Dmax%26q%3D70%26w%3D400&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Dr. Mark Bekhit developed RadAIBench, an independent public benchmark evaluating eight frontier and medical AI models across 356 medical scans and real radiologist dictations. While these models perform well on narrow binary checklists like fracture detection, their accuracy degrades significantly when generating full, unassisted clinical CT reports.</p><p>Testing seventy chest and abdominal CT scans revealed that even the top-performing model produced major clinical errors in over eighty percent of full reports. Similarly, speech-to-text engines experienced dramatic increases in clinical safety errors when transcribing real clinician dictations compared to clean studio-recorded audio samples.</p>
+<p>Dec 16 · <a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/">radaibench.org</a> | <a href="https://news.ycombinator.com/item?id=50917761">hacker news</a></p>
+<br clear="all" />
+
 <h2>Social Media Tests Claim GPT-6.3 Astra Can Guess Phone Passwords From Video</h2>
 <a name="story-30424"><img src="https://wsrv.nl/?url=https%3A%2F%2Fares.shiftdelete.net%2F2026%2F09%2Fopenaiin-en-guclu-modeli-gpt-6-astra-kullanima-acildi.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Social media benchmarks claim that the GPT-6.3 Astra AI model can deduce a phone password from video footage. According to the tests, the model successfully guessed the correct passcode within its first ten tries in four out of five trials where the phone screen was completely obscured.</p><p>The results highlight the growing capabilities of multimodal artificial intelligence models in processing visual and audio data. However, security experts and fact-checkers note that such claims require rigorous scrutiny, as real-world password security depends heavily on context, user behavior, and the specific conditions under which video is captured.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30368"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNVIDIA-Nemotron-3.5-Decision-model.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has released Nemotron 3.5 Decision, an open-weight, customizable 8-billion-parameter decision model designed for AI agents. Decision models offer fast, cost-effective alternatives to traditional large language models for simple, repeatable tasks, such as assessing probabilities for specific options without generating full text responses.</p><p>Following the category's popularization by TypeSafe AI's Jev model, major tech firms are increasingly adopting decision models. Nvidia's open-weight release is tuned for its hardware and has already been adopted by companies like CrowdStrike, Docusign, and ServiceNow across multiple major cloud platforms and neoclouds.</p>
 <p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/">techcrunch.com</a> | <a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">developer.nvidia.com</a></p>
-<br clear="all" />
-
-<h2>MNT Research Implements Ban on Generative AI in Code Contributions and Community Spaces</h2>
-<a name="story-30372"><img src="https://wsrv.nl/?url=https%3A%2F%2Fredmonk.com%2Fkholterhoff%2Ffiles%2F2026%2F02%2Fgenaipolicylandscape6-8-26.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>MNT Research has announced a strict policy prohibiting the use of generative artificial intelligence and large language models for any software or hardware contributions to its open-source repositories. CEO Lucie Hartmann stated that the company's systems and community spaces are intended to serve as a sanctuary from extractivist tech practices.</p><p>The policy also bans generative AI for text or image communication across MNT websites and community channels, with repeat offenders facing bans. While acknowledging that upstream dependencies like the Linux kernel already contain generated code, MNT will actively reject suspicious pull requests to maintain human-driven development and community trust.</p>
-<p>Dec 15 · <a href="https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html">mntre.com</a> | <a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy">lobsters</a></p>
 <br clear="all" />
 
 ---
