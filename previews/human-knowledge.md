@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Teacher Jay Wamsted Details Classroom Phone Management Strategy</h2>
+<a name="story-30465"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TsQk%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fde9006ee-aee8-4b13-87f7-2b70307edce2_2316x1853.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Middle school teacher Jay Wamsted shares his strategy for managing cell phones in the classroom after two decades of trial and error. Instead of strictly forcing students to use a storage pocket chart, he combines educational lessons on phone addiction with a personal commitment to store his own device alongside theirs.</p><p>Wamsted discovered that student buy-in increased significantly by modeling behavior rather than merely enforcing rules. By establishing a shared routine of putting devices away together, students foster peer accountability and voluntarily place their phones in the storage unit, resulting in a significantly more focused learning environment.</p>
+<p>Dec 16 · <a href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved">jaywamsted.substack.com</a> | <a href="https://news.ycombinator.com/item?id=50915069">hacker news</a></p>
+<br clear="all" />
+
 <h2>Thermal Drones Survey Threatened Tree Kangaroos in Papua New Guinea&#x27;s Torricelli Mountains</h2>
 <a name="story-30373"><img src="https://wsrv.nl/?url=https%3A%2F%2Fiucn.org%2Fsites%2Fdefault%2Ffiles%2Finline_media%2Fweimang_tree_kangaroo_-_credit_tca.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers utilizing thermal-imaging drones in Papua New Guinea's Torricelli Mountain Range successfully detected 54 individual tree kangaroos across three rare species during a ten-day survey. Operating in early mornings and overcast conditions, the team located elusive canopy-dwelling animals that are exceptionally difficult to spot using traditional ground-based tracking and camera traps.</p><p>Working alongside the Tenkile Conservation Alliance and local communities, the project provides crucial population data to support ongoing conservation agreements. Indigenous villagers who traditionally protected the habitats without seeing the animals were able to view live drone footage, enhancing local engagement in safeguarding these critically endangered marsupials from hunting and habitat loss.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30198"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FBW44H7%2Fdecorated-christmas-tree-BW44H7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Extreme summer weather patterns and rising global temperatures pose significant challenges for British vegetable production, threatening traditional Christmas dinner crops like sprouts and carrots. Researchers warn that future growing conditions will increasingly require crops capable of withstanding severe droughts, waterlogging, and heightened pest pressures.</p><p>Scientists at the University of Warwick and Harper Adams University are screening thousands of plant varieties and wild relatives to identify stress-resistant genes. By combining traditional performance data with modern DNA markers, researchers aim to provide commercial seed companies with genetic tools to develop climate-adapted vegetables.</p>
 <p>Dec 14 · <a href="https://theconversation.com/why-christmas-veg-needs-new-genes-297702">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Evolutionary Map of the Universe Survey Reveals Seven Key Findings</h2>
-<a name="story-30153"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776132%2Foriginal%2Ffile-20261204-62-pmb90p.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Evolutionary Map of the Universe survey, which maps the southern hemisphere sky at radio wavelengths using the ASKAP telescope, has reached a milestone with over a hundred research publications. These observations provide unprecedented clarity on how galaxies form, evolve, and interact across the cosmos.</p><p>Among the survey's key discoveries are mysterious stingray-shaped radio emissions, thousands of double-lobed active galactic nuclei, an unusual galactic volcano eruption, a high-speed pulsar with a seventy-light-year tail, and potential new odd radio circles that continue to challenge existing astronomical theories.</p>
-<p>Dec 13 · <a href="https://theconversation.com/7-findings-from-a-cosmic-atlas-open-a-new-window-to-the-mysteries-of-the-universe-297656">theconversation.com</a> | <a href="https://www.emu-survey.org/">emu-survey.org</a></p>
 <br clear="all" />
 
 ---

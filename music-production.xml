@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-16T09:19:00+00:00</updated>
+  <updated>2026-12-16T10:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Quiet Music Releases Serenity 3 Ambient Instrument with Free Lite Edition</title>
+    <link href="https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70620" rel="alternate" />
+    <id>https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70620::v242</id>
+    <published>2026-12-16T10:24:00+00:00</published>
+    <updated>2026-12-16T10:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fserenity-3-main.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70620">kvraudio.com</a> | <a href="https://quietmusic.eu/plugins/serenity-3/">quietmusic.eu</a></small></p><hr/><p>Serenity 3 is a generative ambient instrument for Windows and macOS in VST3, AU and Standalone formats. It offers two modes: Generate, which plays evolving chords and melodies autonomously, and Perform, which follows chords played via MIDI keyboard, piano roll or eight chord pads. Output can be recorded as MIDI or exported to WAV, FLAC, OGG or multitrack MIDI.</p><p>Nine layers — drone, synth pad, choir, shimmer, texture, air, bass, Dreams and a bank of 67 sampled pads blended in pairs — combine with six nature sounds across 11 moods and 384 chord progressions. Tuning ranges from 20 to 2000 Hz, including 432 Hz, Solfeggio and chakra frequencies. Audio exports run from 1 minute to 3 hours; 134 presets ship. It follows Serenity SE and Serenity 2.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fserenity-3-main.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 15:44 UTC | #30467</small>]]></content>
+  </entry>
   <entry>
     <title>Hidenori Matsuoka Releases Chord NOTE 8.9 with iPhone Duo Support</title>
     <link href="https://www.kvraudio.com/news/hidenori-matsuoka-updates-chord-note-to-v8-9---iphone-duo-support-70619?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70619" rel="alternate" />

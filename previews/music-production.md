@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Quiet Music Releases Serenity 3 Ambient Instrument with Free Lite Edition</h2>
+<a name="story-30467"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fserenity-3-main.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Serenity 3 is a generative ambient instrument for Windows and macOS in VST3, AU and Standalone formats. It offers two modes: Generate, which plays evolving chords and melodies autonomously, and Perform, which follows chords played via MIDI keyboard, piano roll or eight chord pads. Output can be recorded as MIDI or exported to WAV, FLAC, OGG or multitrack MIDI.</p><p>Nine layers — drone, synth pad, choir, shimmer, texture, air, bass, Dreams and a bank of 67 sampled pads blended in pairs — combine with six nature sounds across 11 moods and 384 chord progressions. Tuning ranges from 20 to 2000 Hz, including 432 Hz, Solfeggio and chakra frequencies. Audio exports run from 1 minute to 3 hours; 134 presets ship. It follows Serenity SE and Serenity 2.</p>
+<p>Dec 16 · <a href="https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70620">kvraudio.com</a> | <a href="https://quietmusic.eu/plugins/serenity-3/">quietmusic.eu</a></p>
+<br clear="all" />
+
 <h2>Hidenori Matsuoka Releases Chord NOTE 8.9 with iPhone Duo Support</h2>
 <a name="story-30463"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fiphoneduo-2-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chord NOTE, the iOS chord notation app by Hidenori Matsuoka, has been updated to version 8.9, adding support for Apple's iPhone Duo and a resizable iPhone mode. The developer highlights Split View as particularly useful for users working across two displays.</p><p>The update also brings official iOS 27 and iPadOS 27 support, plus optimization for iOS 26 and iPadOS 26 and later. Remaining changes are maintenance-level: improved stability for the app's Sound Engine and Layout Engine. Chord NOTE has previously added iPad Slide Over and Split View support.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30229"><img src="https://wsrv.nl/?url=https%3A%2F%2Faiode.com%2Fmedia%2F2025%2F09%2Fcreate-beats-scaled-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI music tool developer Aiode has launched its Open Platform in public beta, allowing developers and musicians to access its proprietary AI models through a single API. The platform provides core capabilities including stem generation, natural language-driven stem separation, and precise beat mapping for various software applications.</p><p>The system is designed for integration into fields such as DJ software, video games, and synchronized lighting systems. Aiode emphasizes that its models are trained on fully licensed, traceable audio. Developers can manage API access and usage, while a free Playground is available for testing audio processing features.</p>
 <p>Dec 14 · <a href="https://musictech.com/news/industry/aiode-open-platform/">musictech.com</a> | <a href="https://build.aiode.com/">build.aiode.com</a></p>
-<br clear="all" />
-
-<h2>James Blake-Backed Direct-to-Fan Music Platform Vault to Shut Down</h2>
-<a name="story-30224"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2FJames-Blake-new-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Vault, the direct-to-fan music platform co-launched by artist James Blake in 2024, is shutting down at the end of 2026. The company announced the closure after nearly three years of operation, stating it failed to establish a sustainable business model through monthly paid subscriptions, music sales, and merchandise.</p><p>Initially designed to provide musicians with direct fan connections and unreleased tracks, Vault struggled against dominant streaming ecosystems like Spotify. Despite pivoting to a free model with messaging features in late 2025, the platform could not monetize its community focus, highlighting the marketing hurdles direct-to-fan services face.</p>
-<p>Dec 14 · <a href="https://musictech.com/news/industry/james-blake-vault-shutting-down/">musictech.com</a> | <a href="https://vault.fm/vault-is-closing">vault.fm</a></p>
 <br clear="all" />
 
 ---
