@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Tremor: Quake-Like 3D Software Rendering in the Plush Interpreted Language</h2>
+<a name="story-30420"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpointersgonewild.com%2F2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language%2Ftremor_glass_canyon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Maxime Chevalier-Boisvert built Tremor, a Quake-like engine and FPS game written in his register-based interpreted language Plush, with no GPU or graphics API — computing each pixel directly into a frame buffer and reaching 720p 60fps on a MacBook Air M5. The Plush interpreter dispatches about 1040 MIPS, roughly 7-8x a 1998 Pentium 166 on a single core.</p><p>Techniques include native byte arrays as frame buffers, a specialized memset32 host function, Claude-optimized rasterization kernels hitting ~64 megapixels per second (enough for 720p at zero overdraw), new shift+mask bytecode instructions, BSP trees for front-to-back ordering, S-buffers to eliminate overdraw without Z-fighting, and multi-actor parallel rendering for alpha-blended surfaces. Per-vertex colored lighting follows N64 Perfect Dark's constraints.</p>
+<p>Dec 16 · <a href="https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/">pointersgonewild.com</a> | <a href="https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics">lobsters</a></p>
+<br clear="all" />
+
 <h2>Qt to Change Default Text Format to PlainText in Version 6.14</h2>
 <a name="story-30415"><img src="https://wsrv.nl/?url=https%3A%2F%2Fqtdocs.narod.ru%2F4.1.0%2Fdoc%2Fhtml%2Fimages%2Ftextedit-demo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Qt plans to change the default text format for components like QLabel and Text from AutoText to PlainText starting in Qt 6.14. This security-focused update aims to prevent applications from inadvertently interpreting untrusted third-party input as rich HTML text, mitigating potential security vulnerabilities across user interfaces.</p><p>Since Qt 2, AutoText has automatically detected formatting based on string contents, which often caused unexpected behaviors and security risks when displaying user data. Qt 6.13 will introduce console warnings for components depending on implicit HTML support, allowing developers time to explicitly set their text formats before the transition.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30273"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fs3.timetoast.com%2Fpublic%2Fuploads%2Fphoto%2F12139350%2Fimage%2Fcf8fbd604618e5f5fdb31d9be8c32a3c&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In an HTMHell advent calendar essay, web writer Kate Bolin advocates returning to hand-coded, plain HTML websites reminiscent of the mid-1990s web. She argues that modern web development has become overly complicated with heavy frameworks, acronyms, and unnecessary tooling that bloat web pages.</p><p>Bolin highlights the practical benefits of simple text-based websites, emphasizing vastly reduced file sizes, enhanced security due to a lack of server-side data collection, foolproof accessibility, and effortless portability across hosting providers. She contends that lightweight markup provides a faster and more reliable user experience.</p>
 <p>Dec 14 · <a href="https://www.htmhell.dev/adventcalendar/2026/11/">htmhell.dev</a> | <a href="https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995">lobsters</a></p>
-<br clear="all" />
-
-<h2>Ares Emulator Adds Pioneer LaserActive Support After 16-Year Development Effort</h2>
-<a name="story-30232"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.retrorgb.com%2Fwp-content%2Fuploads%2F2025%2F09%2F23134631%2FLaserActivePACSupport.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>West Fenlon discussed recent milestones in video game preservation at the Game Developers Conference, highlighting advances in fan-led recompilations, decompilations, and hardware emulation. A major breakthrough featured in his presentation was the successful emulation of the Pioneer LaserActive console after a sixteen-year effort by developer Nemesis.</p><p>The LaserActive presented unique preservation challenges because it combined analog video and digital game data on specialized discs that required custom capture hardware like the Domesday Duplicator. Integration into the multi-system emulator Aries now allows enthusiasts to play rare Mega LD and PC Engine LD-ROM² titles that were previously inaccessible on modern systems.</p>
-<p>Dec 14 · <a href="https://www.youtube.com/watch?v=NREc7dNlUs0">youtube.com</a> | <a href="https://ares-emu.net/news/ares-v146-released">ares-emu.net</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-16T03:50:00+00:00</updated>
+  <updated>2026-12-16T03:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Tremor: Quake-Like 3D Software Rendering in the Plush Interpreted Language</title>
+    <link href="https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/" rel="alternate" />
+    <id>https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/::v242</id>
+    <published>2026-12-16T03:56:00+00:00</published>
+    <updated>2026-12-16T03:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpointersgonewild.com%2F2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language%2Ftremor_glass_canyon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/">pointersgonewild.com</a> | <a href="https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics">lobsters</a></small></p><hr/><p>Maxime Chevalier-Boisvert built Tremor, a Quake-like engine and FPS game written in his register-based interpreted language Plush, with no GPU or graphics API — computing each pixel directly into a frame buffer and reaching 720p 60fps on a MacBook Air M5. The Plush interpreter dispatches about 1040 MIPS, roughly 7-8x a 1998 Pentium 166 on a single core.</p><p>Techniques include native byte arrays as frame buffers, a specialized memset32 host function, Claude-optimized rasterization kernels hitting ~64 megapixels per second (enough for 720p at zero overdraw), new shift+mask bytecode instructions, BSP trees for front-to-back ordering, S-buffers to eliminate overdraw without Z-fighting, and multi-actor parallel rendering for alpha-blended surfaces. Per-vertex colored lighting follows N64 Perfect Dark's constraints.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpointersgonewild.com%2F2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language%2Ftremor_glass_canyon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 11:21 UTC | #30420</small>]]></content>
+  </entry>
   <entry>
     <title>Qt to Change Default Text Format to PlainText in Version 6.14</title>
     <link href="https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Mercor Hit by Late-November Cyberattack That Prompted Google to Suspend Work, Sources Say</h2>
+<a name="story-30386"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ad-lux.com%2Fnewsv2%2Fmeta-suspends-work-with-10-billion-ai-startup-mercor-after-cyberattack-20260406-142359%2Fopengraph-image%3F53e75b26da07afe6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Forbes, citing sources, reports that AI data-labeling startup Mercor suffered a major cyberattack in late November 2026, prompting Google to suspend its work with the company. The nature of the intrusion and the extent of the damage remain unclear, and the attack may have affected Mercor clients including OpenAI.</p><p>Mercor was already known for a separate incident: it confirmed in late March 2026 a breach tied to a supply-chain compromise of the open-source LiteLLM project, after which hackers claimed roughly 4TB of stolen data. Meta also paused work with the startup following that earlier breach. Google has declined to comment on the current suspension.</p>
+<p>Dec 16 · <a href="https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/">forbes.com</a></p>
+<br clear="all" />
+
 <h2>Allstate Discloses Tech Outage Caused by AI-Driven Cyberattacks</h2>
 <a name="story-30377"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2F1024w%2F2025%2F01%2Fallstate-protection.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Allstate has revealed that a massive technology outage in late November, which forced the company to take applications offline, was caused by AI-driven cyberattacks. The insurer disclosed the security incident in a Form 8-K filing with the Securities and Exchange Commission, noting that suspicious activity began on November 18.</p><p>While leadership maintains the incident has no material impact on financial conditions, agents experienced significant business disruptions and customer distrust due to poor communication. Allstate has offered financial assistance to affected agencies ranging from $500 to $15,000, as similar cyberattacks increasingly target major U.S. insurance firms.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30160"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F7a%2F9d%2F62%2F7a9d62ac78f582dd2864f75daecd2002.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer and systems administrator David Álvarez Rosa shares a comprehensive personal checklist for initializing a fresh Linux server. Focused primarily on stable Debian distributions, the guide covers fundamental administrative tasks including initial root access, user account configuration, domain resolution via DNS records, and secure shell key management.</p><p>Subsequent steps detail environment personalization through dotfiles synchronization and shell customization, alongside essential security hardening measures. These procedures include configuring a firewall with UFW, enabling automated security updates, deploying Fail2ban for intrusion prevention, and establishing an Nginx web server secured with Let's Encrypt TLS certificates.</p>
 <p>Dec 13 · <a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">david.alvarezrosa.com</a> | <a href="https://news.ycombinator.com/item?id=50876802">hacker news</a></p>
-<br clear="all" />
-
-<h2>Joshua Rogers Details Method to Configure DHCP DNS Server on Funbox SoftAtHome Routers</h2>
-<p>Joshua Rogers outlines a workaround for Orange Funbox routers powered by SoftAtHome firmware, which lack a web interface option to change the DHCP DNS server. By exploiting a hidden capability in the router's JSON-RPC API, users can inject custom DNS servers into the LAN configuration parameters.</p><p>The process involves authenticating to the router, retrieving current LAN settings via the getIPv4 method, and submitting an updated configuration containing the DNSServers field using setIPv4. Rogers provides a Bash script utilizing curl and jq to automate this configuration, though persistence across firmware updates remains uncertain.</p>
-<p>Dec 13 · <a href="https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router">joshua.hu</a> | <a href="https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox">lobsters</a></p>
 <br clear="all" />
 
 ---
