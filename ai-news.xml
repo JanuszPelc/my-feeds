@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-15T21:35:00+00:00</updated>
+  <updated>2026-12-15T22:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Anthropic, OpenAI and Meta Detail Russian AI Recruitment Drive for Ukraine War</title>
+    <link href="https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&amp;smid=url-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&amp;smid=url-share::v242</id>
+    <published>2026-12-15T22:24:00+00:00</published>
+    <updated>2026-12-15T22:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2026%2F01%2F1200%2F675%2Fai-military.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&smid=url-share">nytimes.com</a></small></p><hr/><p>Anthropic, OpenAI, and Meta jointly disclosed that a Russian network used their AI platforms to deceptively recruit young men in Africa and other regions to fight in Ukraine. The operation utilized fake civilian job offers, false promises of citizenship, and automated tools to target vulnerable individuals.</p><p>The disclosure marks the first time the major technology companies have coordinated publicly to disrupt a foreign military recruitment campaign. Security analysts emphasize that deceptive foreign recruitment has increasingly targeted economically vulnerable populations across developing nations to supply front-line troops.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2026%2F01%2F1200%2F675%2Fai-military.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 03:55 UTC | #30353</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia Releases Open-Weight Nemotron 3.5 Decision Model</title>
     <link href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" rel="alternate" />

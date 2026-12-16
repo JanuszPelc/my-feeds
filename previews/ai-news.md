@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic, OpenAI and Meta Detail Russian AI Recruitment Drive for Ukraine War</h2>
+<a name="story-30353"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2026%2F01%2F1200%2F675%2Fai-military.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic, OpenAI, and Meta jointly disclosed that a Russian network used their AI platforms to deceptively recruit young men in Africa and other regions to fight in Ukraine. The operation utilized fake civilian job offers, false promises of citizenship, and automated tools to target vulnerable individuals.</p><p>The disclosure marks the first time the major technology companies have coordinated publicly to disrupt a foreign military recruitment campaign. Security analysts emphasize that deceptive foreign recruitment has increasingly targeted economically vulnerable populations across developing nations to supply front-line troops.</p>
+<p>Dec 15 · <a href="https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Releases Open-Weight Nemotron 3.5 Decision Model</h2>
 <a name="story-30368"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNVIDIA-Nemotron-3.5-Decision-model.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has released Nemotron 3.5 Decision, an open-weight, customizable 8-billion-parameter decision model designed for AI agents. Decision models offer fast, cost-effective alternatives to traditional large language models for simple, repeatable tasks, such as assessing probabilities for specific options without generating full text responses.</p><p>Following the category's popularization by TypeSafe AI's Jev model, major tech firms are increasingly adopting decision models. Nvidia's open-weight release is tuned for its hardware and has already been adopted by companies like CrowdStrike, Docusign, and ServiceNow across multiple major cloud platforms and neoclouds.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30194"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F650d89844a661d79c18d6d47%2F67091429cf7144e161eff919_capture-ipad-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Industrial AI startups, such as Squint, are deploying video and sensor-driven tools to capture undocumented manufacturing knowledge from aging workforces. As experienced factory operators approach retirement, industrial facilities face a critical loss of specialized operational expertise that has historically remained unwritten and vulnerable.</p><p>These emerging technologies combine floor video, informal documentation, and maintenance logs to build intuitive operational guides. By translating veteran workers' habits into digital assets, manufacturers aim to streamline training, mitigate acute labor shortages, and preserve decades of crucial floor experience before it disappears.</p>
 <p>Dec 14 · <a href="https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?st=MRjYN9">wsj.com</a></p>
-<br clear="all" />
-
-<h2>South Korea Launches Free Homegrown AI Service With Domestic Tech Firms</h2>
-<p>South Korea is launching a free, government-backed artificial intelligence service developed in partnership with major domestic telecommunications and technology firms, including SK Telecom, KT, and Kakao. The initiative utilizes homegrown models like Kakao’s Kanana and LG’s EXAONE to provide accessible AI tools directly to citizens.</p><p>The platform aims to challenge foreign tech giants in a heavily paid domestic market by offering public services such as tax filing assistance and certificate applications. Major telecommunications consortiums were selected earlier to build the nationwide infrastructure, with beta trials leading up to the official rollout.</p>
-<p>Dec 14 · <a href="https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/">reuters.com</a></p>
 <br clear="all" />
 
 ---
