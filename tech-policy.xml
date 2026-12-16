@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-16T15:39:00+00:00</updated>
+  <updated>2026-12-16T17:13:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>US State Attorneys General Sue Major AI Developers Over Safety Concerns</title>
+    <link href="https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8&amp;smid=url-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8&amp;smid=url-share::v242</id>
+    <published>2026-12-16T17:13:00+00:00</published>
+    <updated>2026-12-16T17:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog.aimactgrow.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStudios-Strike-Back-AI-Faces-Lawsuit.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8&smid=url-share">nytimes.com</a> | <a href="https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/">nmdoj.gov</a></small></p><hr/><p>A bipartisan coalition of state attorneys general, led by New Mexico, filed a federal lawsuit against prominent artificial intelligence developers including OpenAI, Anthropic, Google, and Meta. The complaint alleges that the creation and scaling of advanced foundation models constitute an ultrahazardous activity that threatens public safety and critical infrastructure.</p><p>The legal action seeks a preliminary injunction to halt the training and release of new high-risk AI systems unless companies establish independent safety oversight. Officials argue that developers are rushing increasingly powerful technologies to market without adequate safeguards, prompting demands for judicial intervention and stricter regulatory compliance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.aimactgrow.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStudios-Strike-Back-AI-Faces-Lawsuit.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 22:42 UTC | #30431</small>]]></content>
+  </entry>
   <entry>
     <title>UK Prime Minister Andy Burnham Vows to Pursue Global AI Guardrails During G20 Presidency</title>
     <link href="https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66" rel="alternate" />

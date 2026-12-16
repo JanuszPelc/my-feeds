@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US State Attorneys General Sue Major AI Developers Over Safety Concerns</h2>
+<a name="story-30431"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.aimactgrow.com%2Fwp-content%2Fuploads%2F2025%2F06%2FStudios-Strike-Back-AI-Faces-Lawsuit.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A bipartisan coalition of state attorneys general, led by New Mexico, filed a federal lawsuit against prominent artificial intelligence developers including OpenAI, Anthropic, Google, and Meta. The complaint alleges that the creation and scaling of advanced foundation models constitute an ultrahazardous activity that threatens public safety and critical infrastructure.</p><p>The legal action seeks a preliminary injunction to halt the training and release of new high-risk AI systems unless companies establish independent safety oversight. Officials argue that developers are rushing increasingly powerful technologies to market without adequate safeguards, prompting demands for judicial intervention and stricter regulatory compliance.</p>
+<p>Dec 16 · <a href="https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8&smid=url-share">nytimes.com</a> | <a href="https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/">nmdoj.gov</a></p>
+<br clear="all" />
+
 <h2>UK Prime Minister Andy Burnham Vows to Pursue Global AI Guardrails During G20 Presidency</h2>
 <a name="story-30418"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.maestronewsroom.com%2Fmedia%2Fsystem%2Fproxies%2F68e375e1-c70e-42de-b4f8-67a563ddf1eb.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK Prime Minister Andy Burnham has pledged to use the United Kingdom's newly assumed G20 presidency to develop international guardrails for artificial intelligence. He is targeting a formal agreement at the November 2027 leaders' summit, aiming to secure global consensus on vital safety standards.</p><p>The initiative faces potential diplomatic hurdles as major powers like the United States and China navigate differing approaches to artificial intelligence regulation. Downing Street is promoting specific core principles, including keeping humans in control of advanced systems, to shape the proposed international framework.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30340"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.digitimes.com%2Fnewsshow%2F20260923vl202_files%2F2_2b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The G20 leaders' summit statement includes a footnote explicitly stating that the term "Super Intelligence" was adopted for artificial intelligence out of respect for the US presidency. The wording aligns with Donald Trump's preferred nomenclature rather than standard international terminology for the technology.</p><p>The inclusion highlights ongoing diplomatic negotiations and compromises regarding global technology governance standards. While the summit faced broader debates and deadlock over international trade and regulatory frameworks, accommodating the American preference on terminology reflects a specific effort to maintain consensus among participating nations.</p>
 <p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Pitches New Federal and Global AI Agencies to Regulate Powerful Models</h2>
-<a name="story-30316"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2023%2F07%2FOpenA_21July-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI executives Sam Altman and Greg Brockman are pitching Congress and the Trump administration on establishing a new federal AI agency paired with an international body. Unveiled initially at the G20 summit, the proposed organizations would set capability limits, conduct direct safety inspections, and mandate risk mitigation before advanced systems deploy.</p><p>The initiative follows mounting warnings from industry leaders regarding severe AI-enabled security risks to critical infrastructure. Because federal legislation remains difficult to secure quickly, OpenAI is simultaneously collaborating with state lawmakers, supporting measures like California's proposed computational power caps and emergency shutdown guidelines.</p>
-<p>Dec 15 · <a href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies">axios.com</a></p>
 <br clear="all" />
 
 ---

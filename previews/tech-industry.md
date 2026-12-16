@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Mira Murati Discusses Thinking Machines, Open-Weight AI, and Her Portrayal in Artificial</h2>
+<a name="story-30432"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b21d7ad870c429530d98523%2Fmaster%2Fw_2560%252Cc_limit%2FWATT_MiraMurati_2537.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In an interview, Thinking Machines cofounder Mira Murati discusses her startup's mission to build safe open-weight AI models that offer an alternative to centralized industry giants like OpenAI and Anthropic. She outlines the company's progress, including the release of the Inkling models and strong commercial traction.</p><p>Murati also addresses the internal turmoil surrounding her departure from OpenAI and her depiction in the film Artificial. She defends her actions during the leadership crisis, emphasizes the need for distributed decision-making in artificial intelligence development, and reflects on the challenges of maintaining idealistic startup values.</p>
+<p>Dec 16 · <a href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/">wired.com</a></p>
+<br clear="all" />
+
 <h2>Jeff Dean&#x27;s AI Startup Discovery Loop Targets $22 Billion Valuation</h2>
 <a name="story-30417"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F286%2F07f6d7f0ed8e11ed819979969b4b51e2%2FAINews3-1786005821461.jpg%3Fmode%3Dcrop%26crop%3Dfaces%26ar%3D2%3A1%26format%3Dauto%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jeff Dean's artificial intelligence startup, Discovery Loop, is targeting a $22 billion pre-money valuation as it seeks to raise billions of dollars in new funding. The emerging research lab, cofounded by prominent former Google scientists, has not yet launched a commercial product or generated revenue.</p><p>The fundraising effort follows a $1.2 billion seed round closed earlier this month with backing from Radical Ventures, Khosla Ventures, and Alphabet. Although venture capital markets for artificial intelligence have recently cooled, the startup continues to command substantial investor interest for its automated research systems.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30306"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sudouest.fr%2F25189856%2F1000x625%2F3a01e220-d8bd-49d0-8c2f-80ae0dc219eb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>France's Autorité de la concurrence has fined Meta Platforms €275 million ($295 million) for abusing its dominant position in the social media advertising market. In a statement Tuesday, the watchdog said Meta imposed unfair conditions on companies seeking ad verification services on its platforms and unfairly blocked the third-party service Adloox, conduct it deemed particularly serious given its duration and deliberate nature.</p><p>The decision closes proceedings on the merits opened in 2022 after Adloox — now known as P39 France — filed a complaint. It follows interim measures the regulator imposed on Meta in May 2023 over the same ad-verification practices, making it one of the more significant EU antitrust actions against the company over its advertising business.</p>
 <p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification">bloomberg.com</a> | <a href="https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent">autoritedelaconcurrence.fr</a></p>
-<br clear="all" />
-
-<h2>OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO</h2>
-<a name="story-30293"><img src="https://wsrv.nl/?url=https%3A%2F%2Faigyani.com%2Fwp-content%2Fuploads%2F2026%2F01%2FAds-in-ChatGPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has begun working with Chinese advertising agencies to grow revenue ahead of a widely watched stock market debut next year. In recent months the San Francisco company has partnered with firms including BlueMedia, Meetsocial Group and Tec-Do, which place ads for Chinese companies outside mainland China, a market where ChatGPT is not offered.</p><p>The approach mirrors Meta Platforms and Alphabet's Google, both of which have long used Chinese advertising partners despite not serving ads in China. BlueMedia announced a November partnership to run conversational ChatGPT ad campaigns for Chinese brands targeting overseas customers, while Tec-Do, a technology partner running invitation-only pilots since June, routes advertisers to ChatGPT Ads via its Navos system.</p>
-<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

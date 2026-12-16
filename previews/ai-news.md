@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google to Allow Schools to Disable AI in Search After FTC Settlement</h2>
+<a name="story-30483"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmediacopilot.ai%2Fwp-content%2Fuploads%2F2026%2F01%2FAdobeStock_1661135384_Editorial_Use_Only-scaled.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google announced it will allow K-12 school administrators and parents to disable AI features in Google Search, such as AI Overviews and AI Mode. The decision follows a $1 billion settlement with the U.S. Federal Trade Commission over allegations of violating children's privacy regulations.</p><p>The change reverses Google's previous stance that AI and Search were too deeply integrated to separate for schools seeking to restrict artificial intelligence. The new controls, which will roll out in the coming months, mark a major compliance shift regarding children's online privacy and data collection.</p>
+<p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/education/ai-products-controls/">blog.google</a></p>
+<br clear="all" />
+
 <h2>RadAIBench Evaluation Tests Eight AI Models on Clinical CT Reports</h2>
 <a name="story-30508"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.auntminnie.com%2Fmindful%2Fsmg%2Fworkspaces%2Fdefault%2Fuploads%2F2026%2F09%2Fai-ct-lung-nodules.aqTuUKvofx.jpg%3Fauto%3Dformat%2Ccompress%26dpr%3D2%26fit%3Dmax%26q%3D70%26w%3D400&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dr. Mark Bekhit developed RadAIBench, an independent public benchmark evaluating eight frontier and medical AI models across 356 medical scans and real radiologist dictations. While these models perform well on narrow binary checklists like fracture detection, their accuracy degrades significantly when generating full, unassisted clinical CT reports.</p><p>Testing seventy chest and abdominal CT scans revealed that even the top-performing model produced major clinical errors in over eighty percent of full reports. Similarly, speech-to-text engines experienced dramatic increases in clinical safety errors when transcribing real clinician dictations compared to clean studio-recorded audio samples.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30353"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2026%2F01%2F1200%2F675%2Fai-military.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic, OpenAI, and Meta jointly disclosed that a Russian network used their AI platforms to deceptively recruit young men in Africa and other regions to fight in Ukraine. The operation utilized fake civilian job offers, false promises of citizenship, and automated tools to target vulnerable individuals.</p><p>The disclosure marks the first time the major technology companies have coordinated publicly to disrupt a foreign military recruitment campaign. Security analysts emphasize that deceptive foreign recruitment has increasingly targeted economically vulnerable populations across developing nations to supply front-line troops.</p>
 <p>Dec 15 · <a href="https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Releases Open-Weight Nemotron 3.5 Decision Model</h2>
-<a name="story-30368"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNVIDIA-Nemotron-3.5-Decision-model.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia has released Nemotron 3.5 Decision, an open-weight, customizable 8-billion-parameter decision model designed for AI agents. Decision models offer fast, cost-effective alternatives to traditional large language models for simple, repeatable tasks, such as assessing probabilities for specific options without generating full text responses.</p><p>Following the category's popularization by TypeSafe AI's Jev model, major tech firms are increasingly adopting decision models. Nvidia's open-weight release is tuned for its hardware and has already been adopted by companies like CrowdStrike, Docusign, and ServiceNow across multiple major cloud platforms and neoclouds.</p>
-<p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/">techcrunch.com</a> | <a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">developer.nvidia.com</a></p>
 <br clear="all" />
 
 ---
