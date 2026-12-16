@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>FDA Approves GRAIL&#x27;s Galleri Multi-Cancer Detection Blood Test Amid Effectiveness Questions</h2>
+<a name="story-30359"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.barrons.com%2Fim-44414768%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The U.S. Food and Drug Administration approved GRAIL’s Galleri test, marking the first clearance for a multicancer blood screening tool designed to detect over 50 types of cancer from a single draw in adults aged 50 and older. While boasting a low false-positive rate, the test faces significant limitations regarding early-stage detection.</p><p>Clinical trial data shows the test missed a substantial portion of cancer cases overall and has not yet demonstrated an ability to lower mortality rates or prevent advanced diagnoses. Despite advisory panel concerns and a lack of proven survival benefits, the agency cleared the device, though questions regarding its overall clinical effectiveness remain.</p>
+<p>Dec 15 · <a href="https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244">theconversation.com</a> | <a href="https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older">fda.gov</a></p>
+<br clear="all" />
+
 <h2>Neuroscientist Explains the Curious Biochemistry Behind Ketamine&#x27;s Antidepressant Effects</h2>
 <a name="story-30331"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777869%2Foriginal%2Ffile-20261210-62-tup2i6.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Low-dose ketamine can relieve severe depression and suicidal ideation within hours, with effects lasting weeks, but its mechanism remains unresolved. The drug blocks NMDA receptors in the glutamate system, yet paradoxically increases glutamate release in a brain region underactive in treatment-resistant depression. The FDA approved esketamine nasal spray, Spravato, in 2019.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30154"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F5d66ac33bcb9230001fbd5da%2F1576113481473-0U4ISEJ7VWDBB6TONVJL%2FWhite%2BChristmas%2B-%2BHistorical%2BChance.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Adrian Krebs examines historical weather data from 1951 onward to track the changing frequency of white Christmases across the United States, Central Europe, and parts of Eastern Europe. The detailed analysis charts the percentage of monitored cities experiencing snow cover on Christmas morning over multiple decades.</p><p>Findings indicate a general decline in snow cover, with United States averages dropping significantly from peaks recorded in the early 1960s. The post also explores how modern cultural expectations of a snowy holiday were heavily influenced by the unusually cold childhood winters experienced by author Charles Dickens.</p>
 <p>Dec 13 · <a href="https://www.adriankrebs.ch/blog/white-christmas/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=50874752">hacker news</a></p>
-<br clear="all" />
-
-<h2>Stat Report Shows Healthcare CEOs Made $17 Million on Average Last Year</h2>
-<a name="story-30146"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2u3dcdbebyaiu.cloudfront.net%2Fuploads%2Fatch_img%2F874%2F67faa81084f587e6b206f1323d4648ac_res.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A recent analysis by Stat reveals that top healthcare company executives earned a collective $4.3 billion last year, with average CEO compensation reaching $17 million. This marked a 19 percent increase from the previous year, calculated using actual realized gains from exercised stock rather than standard proxy tables.</p><p>The study examined publicly traded firms valued at $1 billion or more across sectors like pharmaceuticals, health insurance, and biotech. Prominent figures, including Hims &amp; Hers CEO Andrew Dudum, ranked among the highest-paid leaders, highlighting stark disparities amid broader concerns over healthcare affordability and rising consumer medical costs.</p>
-<p>Dec 13 · <a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/">arstechnica.com</a> | <a href="https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/">statnews.com</a> | <a href="https://news.ycombinator.com/item?id=50875995">hacker news</a></p>
 <br clear="all" />
 
 ---

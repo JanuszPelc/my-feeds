@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-15T13:45:00+00:00</updated>
+  <updated>2026-12-15T18:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>FDA Approves GRAIL's Galleri Multi-Cancer Detection Blood Test Amid Effectiveness Questions</title>
+    <link href="https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244" rel="alternate" />
+    <id>https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244::v242</id>
+    <published>2026-12-15T18:43:00+00:00</published>
+    <updated>2026-12-15T18:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.barrons.com%2Fim-44414768%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244">theconversation.com</a> | <a href="https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older">fda.gov</a></small></p><hr/><p>The U.S. Food and Drug Administration approved GRAIL’s Galleri test, marking the first clearance for a multicancer blood screening tool designed to detect over 50 types of cancer from a single draw in adults aged 50 and older. While boasting a low false-positive rate, the test faces significant limitations regarding early-stage detection.</p><p>Clinical trial data shows the test missed a substantial portion of cancer cases overall and has not yet demonstrated an ability to lower mortality rates or prevent advanced diagnoses. Despite advisory panel concerns and a lack of proven survival benefits, the agency cleared the device, though questions regarding its overall clinical effectiveness remain.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.barrons.com%2Fim-44414768%3Fwidth%3D700%26height%3D466&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 00:00 UTC | #30359</small>]]></content>
+  </entry>
   <entry>
     <title>Neuroscientist Explains the Curious Biochemistry Behind Ketamine's Antidepressant Effects</title>
     <link href="https://theconversation.com/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry-297395" rel="alternate" />
