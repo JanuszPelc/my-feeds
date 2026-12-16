@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;Comma.ai Releases Openpilot 1.0</h2>
+<a name="story-30398"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.comma.ai%2Fimg%2F3e0ba8938c14de00%2Flaunch%2Ffilm-2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Comma.ai has released openpilot 1.0, upgrading its open-source advanced driver assistance system to integrate steering, gas, and braking into a single end-to-end driving model. Trained on ten million minutes of human driving data, the system learns natural driving behaviors entirely from video inputs without hardcoded rules.</p><p>Compatible with 335 vehicle models across 26 brands, the software operates via the comma four hardware device. New features include continuous sleep detection for enhanced driver monitoring, alongside state-of-the-art performance on NVIDIA's driving benchmarks when compared against competing open-source driving models.</p>
+<p>Dec 16 · <a href="https://blog.comma.ai/openpilot1.0/">blog.comma.ai</a> | <a href="https://news.ycombinator.com/item?id=50909348">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="../images/human-knowledge.png" width="28" align="texttop" /> &nbsp;Andrew Sutherland Reports Successful Verification of Extended Riemann Hypothesis in Lean</h2>
 <a name="story-30125"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F07785326d9f493d323b729166ff7ad8f2b5c59299f6600a539e2a8a241bc9d1a%2Fbridgerlogan9%2Friemann-hypothesis-lean&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Andrew Sutherland at MIT has published verification results confirming that the Lean formalizations for OpenAI's Extended Riemann Hypothesis and Hecke-Artin challenges pass all kernel checks. Running on an AWS machine using Lean 4, the verified proofs span over two thousand modules and thousands of lines of code.</p><p>The verification process utilized independent replay tools including leanchecker and lean4lean to validate the source code and ensure the theorems depend only on standard foundational axioms. While confirming that the code compiles successfully, the checks do not independently verify whether the statements precisely match the underlying mathematical literature.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30206"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.gzn.jp%2Fimg%2F2026%2F09%2F11%2Fdeepseek-v4-1-flash%2F02.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Issue 26 of the Interconnects newsletter examines the latest open-source AI artifacts, headlined by the release of DeepSeek-V4.1-Flash-1214 under an MIT license, alongside new models from Thinking Machines, Qwen, and Moonshot AI. The roundup details technical specifications, benchmark results, and architecture shifts across the evolving ecosystem.</p><p>The report also addresses mounting regulatory pressures facing open-weight models, detailing proposed federal legislation like the SAFE AI Act and the TRACE Act. These bills introduce strict liability shifts, compliance obligations, and potential restrictions for model developers, hosting platforms, and users distributing open weights.</p>
 <p>Dec 15 · <a href="https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek">interconnects.ai</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;GitHub Sponsors Facing Criticism Over Delayed and Withheld Developer Payouts</h2>
-<a name="story-30264"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftadhglewis.dev%2Fgithub-sponsors-not-paid%2FAttachments%2F69689637-1E26-4F75-B3C6-05EA0BFE4489.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Tadhg Lewis reports that GitHub Sponsors continues to withhold thousands of dollars from open-source contributors due to persistent payout bugs and ignored support tickets. Lewis highlights multiple instances where accounts were incorrectly locked in manual payout mode past the platform's stated terms of service.</p><p>Despite recent attention on separate billing errors, affected maintainers report prolonged payment delays lasting months without adequate staff communication. Lewis calls on GitHub to proactively resolve the root bug, release all withheld funds, and publish a postmortem addressing these ongoing financial transparency failures.</p>
-<p>Dec 14 · <a href="https://tadhglewis.dev/github-sponsors-not-paid/">tadhglewis.dev</a> | <a href="https://news.ycombinator.com/item?id=50888574">hacker news</a></p>
 <br clear="all" />
 
 ---
