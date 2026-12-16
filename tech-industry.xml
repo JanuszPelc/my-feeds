@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-16T04:26:00+00:00</updated>
+  <updated>2026-12-16T05:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Fireworks AI Nears $32 Billion Valuation in Funding Round</title>
+    <link href="https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor" rel="alternate" />
+    <id>https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor::v242</id>
+    <published>2026-12-16T05:11:00+00:00</published>
+    <updated>2026-12-16T05:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.cryptobriefing.com%2Fwp-content%2Fuploads%2F2026%2F05%2F26203322%2Ffireworks-ai-has-a-valuation-of-552-million-ukrainians-among-2-1-800x420.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor">theinformation.com</a></small></p><hr/><p>Fireworks AI, a startup that helps developers run and train open-source models, is reportedly in talks to raise a new funding round at a valuation of approximately $32 billion. The potential deal marks a significant increase from its $17.5 billion valuation achieved in July following a major financing round.</p><p>The upcoming financing round is reportedly being led by Atreides Management and Valor Equity Partners. This rapid valuation growth highlights surging enterprise demand for artificial intelligence inference and open-source infrastructure tools as competitive pressures continue to intensify across the broader technology sector.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.cryptobriefing.com%2Fwp-content%2Fuploads%2F2026%2F05%2F26203322%2Ffireworks-ai-has-a-valuation-of-552-million-ukrainians-among-2-1-800x420.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 15:15 UTC | #30399</small>]]></content>
+  </entry>
   <entry>
     <title>Inspur-Linked Companies Shipped $4 Billion in Servers to ByteDance After US Blacklist, Shipping Records Show</title>
     <link href="https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/" rel="alternate" />
