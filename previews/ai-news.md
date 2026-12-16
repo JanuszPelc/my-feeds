@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Social Media Tests Claim GPT-6.3 Astra Can Guess Phone Passwords From Video</h2>
+<a name="story-30424"><img src="https://wsrv.nl/?url=https%3A%2F%2Fares.shiftdelete.net%2F2026%2F09%2Fopenaiin-en-guclu-modeli-gpt-6-astra-kullanima-acildi.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Social media benchmarks claim that the GPT-6.3 Astra AI model can deduce a phone password from video footage. According to the tests, the model successfully guessed the correct passcode within its first ten tries in four out of five trials where the phone screen was completely obscured.</p><p>The results highlight the growing capabilities of multimodal artificial intelligence models in processing visual and audio data. However, security experts and fact-checkers note that such claims require rigorous scrutiny, as real-world password security depends heavily on context, user behavior, and the specific conditions under which video is captured.</p>
+<p>Dec 16 · <a href="https://x.com/intelligence_ai/status/2132995321836052915">x.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ymbp1u/countdown_on_how_long_it_takes_apple_to_implement/">r/apple</a></p>
+<br clear="all" />
+
 <h2>OpenAI Report Shows Widening Gap in Enterprise AI Adoption</h2>
 <a name="story-30425"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFwp3hveOjHJw%2Ffeedshare-shrink_800%2FB56ZsxeCYYKEAg-%2F0%2F1766061517385%3Fe%3D2147483647%26v%3Dbeta%26t%3DjPNobz3pGQH44gg7R_krN2ILOelVHmdR4aBjhSxTlpA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI’s latest Enterprise Signals report reveals that the adoption gap between top-performing enterprise AI users and typical firms widened to 8.1x over the past six months. The data shows a significant operational shift, with agentic products growing to account for 76 percent of enterprise output tokens by November.</p><p>The report highlights that leading organizations increasingly utilize advanced capabilities like computer use, plugins, and custom skills to automate complex workflows. OpenAI outlines strategic recommendations for businesses preparing for agentic operations, emphasizing targeted workforce training, tightly integrated business tools, and robust governance frameworks to support autonomous systems.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30372"><img src="https://wsrv.nl/?url=https%3A%2F%2Fredmonk.com%2Fkholterhoff%2Ffiles%2F2026%2F02%2Fgenaipolicylandscape6-8-26.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MNT Research has announced a strict policy prohibiting the use of generative artificial intelligence and large language models for any software or hardware contributions to its open-source repositories. CEO Lucie Hartmann stated that the company's systems and community spaces are intended to serve as a sanctuary from extractivist tech practices.</p><p>The policy also bans generative AI for text or image communication across MNT websites and community channels, with repeat offenders facing bans. While acknowledging that upstream dependencies like the Linux kernel already contain generated code, MNT will actively reject suspicious pull requests to maintain human-driven development and community trust.</p>
 <p>Dec 15 · <a href="https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html">mntre.com</a> | <a href="https://lobste.rs/s/jtfdpl/mnt_research_ai_policy">lobsters</a></p>
-<br clear="all" />
-
-<h2>Anthropic Reports on Scaling Multi-Agent Teams and Performance Growth</h2>
-<a name="story-30320"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-research2023-media%2Fimages%2FAgentScaling2_Comparison.width-1250.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic reports that AI software agents significantly outnumber human employees at the company, with tens of thousands of instances collaborating in long-running, open-ended teams. These autonomous agent teams accelerate internal research and development by operating in parallel and coordinating complex workflows without constant human intervention.</p><p>The company introduces a team scaling factor to measure how larger groups of agents accelerate task completion, observing diminishing marginal returns as teams grow. Controlled tests across AI R&amp;D and life sciences indicate that expanding agent teams provides a predictable pathway for scaling overall system capabilities.</p>
-<p>Dec 15 · <a href="https://www.anthropic.com/institute/scaling-agents">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50902486">hacker news</a></p>
 <br clear="all" />
 
 ---

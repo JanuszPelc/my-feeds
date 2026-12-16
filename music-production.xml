@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-16T13:23:00+00:00</updated>
+  <updated>2026-12-16T16:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>PhotonDSP Releases 3D GammaDelay and 3D WideEngine Audio Plugins</title>
+    <link href="https://musictech.com/news/gear/these-new-plugins-from-photondsp-are-3d/" rel="alternate" />
+    <id>https://musictech.com/news/gear/these-new-plugins-from-photondsp-are-3d/::v242</id>
+    <published>2026-12-16T16:44:00+00:00</published>
+    <updated>2026-12-16T16:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fphotondsp-%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/gear/these-new-plugins-from-photondsp-are-3d/">musictech.com</a> | <a href="https://photondsp.com/">photondsp.com</a></small></p><hr/><p>Kyiv-based audio developer PhotonDSP has released two Windows VST3 plugins, 3D GammaDelay and 3D WideEngine, featuring fully interactive 3D virtual device interfaces inside digital audio workstations. Both plugins allow users to rotate, zoom, and inspect internal components while manipulating complex tape echo and stereo-widening controls during playback.</p><p>The 3D GammaDelay combines twenty tape modelling processes with a spectral unmasking system, whereas 3D WideEngine utilizes eight-order crossovers for multi-band stereo manipulation and spatial decorrelation. Each perpetual license costs forty-nine dollars, accompanied by a fourteen-day trial period, alongside a separate non-3D free tape emulation plugin named TapeEngine.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fphotondsp-%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 21:49 UTC | #30478</small>]]></content>
+  </entry>
+  <entry>
+    <title>Acon Digital Launches Mix &amp; Mastering Suite 2 and Acoustica 8.1</title>
+    <link href="https://www.kvraudio.com/news/acon-digital-launches-mix-and-mastering-suite-2-with-analogue-precision-and-acoustica-8-1-70628?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70628" rel="alternate" />
+    <id>https://www.kvraudio.com/news/acon-digital-launches-mix-and-mastering-suite-2-with-analogue-precision-and-acoustica-8-1-70628?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70628::v242</id>
+    <published>2026-12-16T16:41:00+00:00</published>
+    <updated>2026-12-16T16:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmms2-banner-16x9-red.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/acon-digital-launches-mix-and-mastering-suite-2-with-analogue-precision-and-acoustica-8-1-70628?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70628">kvraudio.com</a> | <a href="https://acondigital.com/blog/mix-and-mastering-suite-2-analogue-precision-and-acoustica-8-1?utm_source=kvr&utm_medium=news&utm_campaign=mms2-launch">acondigital.com</a></small></p><hr/><p>Acon Digital has released Mix &amp; Mastering Suite 2, introducing its new Analogue Precision technology that processes continuous signals instead of individual samples. The company also announced Equalize 3 and a free Acoustica 8.1 update for existing users, which now includes the new suite and EQ plug-in.</p><p>Analogue Precision replaces traditional oversampling in four processors, reducing aliasing while lowering CPU usage and latency. Acoustica 8.1 adds a dedicated Music Release project type supporting multi-tier delivery checks, DDP 2.00 export, and validation tools. A discounted introductory pricing window runs through January 4.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmms2-banner-16x9-red.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 21:48 UTC | #30477</small>]]></content>
+  </entry>
   <entry>
     <title>GS DSP Updates All Plugins to Version 2026.7</title>
     <link href="https://www.kvraudio.com/news/gs-dsp-updates-all-plugins-to-2026-7-70626?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70626" rel="alternate" />

@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>PhotonDSP Releases 3D GammaDelay and 3D WideEngine Audio Plugins</h2>
+<a name="story-30478"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fphotondsp-%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Kyiv-based audio developer PhotonDSP has released two Windows VST3 plugins, 3D GammaDelay and 3D WideEngine, featuring fully interactive 3D virtual device interfaces inside digital audio workstations. Both plugins allow users to rotate, zoom, and inspect internal components while manipulating complex tape echo and stereo-widening controls during playback.</p><p>The 3D GammaDelay combines twenty tape modelling processes with a spectral unmasking system, whereas 3D WideEngine utilizes eight-order crossovers for multi-band stereo manipulation and spatial decorrelation. Each perpetual license costs forty-nine dollars, accompanied by a fourteen-day trial period, alongside a separate non-3D free tape emulation plugin named TapeEngine.</p>
+<p>Dec 16 · <a href="https://musictech.com/news/gear/these-new-plugins-from-photondsp-are-3d/">musictech.com</a> | <a href="https://photondsp.com/">photondsp.com</a></p>
+<br clear="all" />
+
+<h2>Acon Digital Launches Mix &amp; Mastering Suite 2 and Acoustica 8.1</h2>
+<a name="story-30477"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmms2-banner-16x9-red.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Acon Digital has released Mix &amp; Mastering Suite 2, introducing its new Analogue Precision technology that processes continuous signals instead of individual samples. The company also announced Equalize 3 and a free Acoustica 8.1 update for existing users, which now includes the new suite and EQ plug-in.</p><p>Analogue Precision replaces traditional oversampling in four processors, reducing aliasing while lowering CPU usage and latency. Acoustica 8.1 adds a dedicated Music Release project type supporting multi-tier delivery checks, DDP 2.00 export, and validation tools. A discounted introductory pricing window runs through January 4.</p>
+<p>Dec 16 · <a href="https://www.kvraudio.com/news/acon-digital-launches-mix-and-mastering-suite-2-with-analogue-precision-and-acoustica-8-1-70628?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70628">kvraudio.com</a> | <a href="https://acondigital.com/blog/mix-and-mastering-suite-2-analogue-precision-and-acoustica-8-1?utm_source=kvr&utm_medium=news&utm_campaign=mms2-launch">acondigital.com</a></p>
+<br clear="all" />
+
 <h2>GS DSP Updates All Plugins to Version 2026.7</h2>
 <a name="story-30462"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fgs-dsp-update-2026-7.1797431879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GS DSP has released version 2026.7 across its entire audio plugin suite, introducing a new Step Sequencer Modulator with integrated Performance Mode. The update also delivers stability improvements for the Double Pendulum feature and various user interface enhancements designed for live performance workflows.</p><p>The release addresses a heavily requested addition to the developer's modulation system. These continuous updates reflect ongoing refinement of the software ecosystem. The new package is available as a free download for existing users directly through the official company website without any additional fees.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30328"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.synthtopia.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fresonant-grand-studio.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Resonant Grand is a free, physically modelled concert grand piano for macOS and Windows, offering 18 presets, blendable close/far/underboard microphone positions, mechanical controls, and a built-in WAV/MIDI recorder. It runs standalone or as AU, VST3, and CLAP, with Action, Acoustic, and Setup tabs plus a Workshop page for hammer and damper-style tweaks.</p><p>Reviewer James Nugent reports mixed results: the default preset sounded abrasively bell-like above the midrange, the Eco quality setting produced a synth-like low end, and Detail added a twang, while HD gave the best tone but dropped out on a capable MacBook Pro. The 88-to-92-key extension hints at a Bösendorfer 225 model, though the source instrument is undocumented.</p>
 <p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/">bedroomproducersblog.com</a> | <a href="https://github.com/cyrcule/ResonantGand">github.com</a></p>
-<br clear="all" />
-
-<h2>Soniccouture Re-releases Hammersmith Free Steinway Model D Library</h2>
-<a name="story-30329"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.soniccdn.com%2Ffiles%2F2021%2F03%2F16%2FSoniccoutureHammersmithFree-680x530.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Soniccouture has brought back its Hammersmith Free virtual instrument library, offering a sampled Steinway Model D grand piano compatible with the free Kontakt Player. New users can download the library by creating a Soniccouture account and activating the serial number through Native Access.</p><p>The instrument was originally recorded at British Grove Studios using a MIDI playback system to capture 21 velocity layers per note. The 4.8 GB free version includes a single stereo microphone pair, whereas the Pro edition features multiple microphone setups and additional sampled sustain pedal layers.</p>
-<p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/soniccouture-hammersmith-free/">bedroomproducersblog.com</a> | <a href="https://www.soniccouture.com/en/products/p322-hammersmith-free/">soniccouture.com</a></p>
-<br clear="all" />
-
-<h2>GForce&#x27;s Oberheim OB-EZ Synthesizer Plugin Free Until January 12</h2>
-<a name="story-30330"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPJI24uOEsak%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>GForce Software's Oberheim OB-EZ, a simplified version of its OB-E eight-voice emulation normally priced at $79.99, is available at no cost through January 12, 2027. Released in February 2024, OB-EZ uses the same synth engine as OB-E but exposes a single set of controls for all eight voices rather than individual module programming.</p><p>It ships with over 260 of OB-E's 700-plus presets and omits keyboard splits, the eight-step sequencer and drum mode, while retaining filter and envelope controls, stereo delay and reverb, and a Vintage knob that models inter-module calibration drift. Patches transfer to OB-E on upgrade; it runs VST2, VST3, AAX and AU, and buyers of OB-E already hold an OB-EZ license.</p>
-<p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/gforces-oberheim-ob-ez-free/">bedroomproducersblog.com</a> | <a href="https://www.gforcesoftware.com/product/ob-ez/">gforcesoftware.com</a></p>
 <br clear="all" />
 
 ---
