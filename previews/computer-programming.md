@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Qt to Change Default Text Format to PlainText in Version 6.14</h2>
+<a name="story-30415"><img src="https://wsrv.nl/?url=https%3A%2F%2Fqtdocs.narod.ru%2F4.1.0%2Fdoc%2Fhtml%2Fimages%2Ftextedit-demo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Qt plans to change the default text format for components like QLabel and Text from AutoText to PlainText starting in Qt 6.14. This security-focused update aims to prevent applications from inadvertently interpreting untrusted third-party input as rich HTML text, mitigating potential security vulnerabilities across user interfaces.</p><p>Since Qt 2, AutoText has automatically detected formatting based on string contents, which often caused unexpected behaviors and security risks when displaying user data. Qt 6.13 will introduce console warnings for components depending on implicit HTML support, allowing developers time to explicitly set their text formats before the transition.</p>
+<p>Dec 16 · <a href="https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt">qt.io</a> | <a href="https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format">lobsters</a></p>
+<br clear="all" />
+
 <h2>NeonTerm Serial Terminal Emulator Released for DOS with Unicode Support</h2>
 <a name="story-30412"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackaday.com%2Fwp-content%2Fuploads%2F2022%2F03%2Fserial-terminal.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>NeonTerm is a new serial terminal emulator designed for DOS-compatible retro computers equipped with a 286 or newer processor. Operating in 640x480x16 VGA video mode, the software provides an 80x34 character grid with full support for Unicode characters and emojis. It enables vintage machines to function as usable terminals for modern UNIX systems.</p><p>Derived from the suckless st codebase, the program is adapted to be compatible with xterm, eliminating the need for custom terminfo files on target hosts. It uses the Terminus font alongside glyphs from other open-source font projects and requires a null-modem serial cable connected via an RS232-to-USB adapter.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30232"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.retrorgb.com%2Fwp-content%2Fuploads%2F2025%2F09%2F23134631%2FLaserActivePACSupport.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>West Fenlon discussed recent milestones in video game preservation at the Game Developers Conference, highlighting advances in fan-led recompilations, decompilations, and hardware emulation. A major breakthrough featured in his presentation was the successful emulation of the Pioneer LaserActive console after a sixteen-year effort by developer Nemesis.</p><p>The LaserActive presented unique preservation challenges because it combined analog video and digital game data on specialized discs that required custom capture hardware like the Domesday Duplicator. Integration into the multi-system emulator Aries now allows enthusiasts to play rare Mega LD and PC Engine LD-ROM² titles that were previously inaccessible on modern systems.</p>
 <p>Dec 14 · <a href="https://www.youtube.com/watch?v=NREc7dNlUs0">youtube.com</a> | <a href="https://ares-emu.net/news/ares-v146-released">ares-emu.net</a></p>
-<br clear="all" />
-
-<h2>Approximating Dynamic Derivations in Nix with Deterministic Execution</h2>
-<a name="story-30223"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffzakaria.com%2Fassets%2Fimages%2Fpmdd_wallet_meme.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Farid Zakaria demonstrates how to approximate dynamic derivations in the Nix build system without triggering import-from-derivation restrictions. By combining Nix's builtins.exec function with the deterministic Rewind virtual machine, developers can safely run ordinary programs during evaluation while maintaining reproducibility.</p><p>This approach fetches required tool store paths directly from binary caches like the Nixpkgs multiverse, bypassing standard build bottlenecks. Although it still pauses the evaluator and requires native code execution permissions, it provides a practical workaround for generating dynamic build graphs until official features mature.</p>
-<p>Dec 14 · <a href="https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations">fzakaria.com</a> | <a href="https://lobste.rs/s/6enx6f/poor_man_s_dynamic_derivations">lobsters</a></p>
 <br clear="all" />
 
 ---
