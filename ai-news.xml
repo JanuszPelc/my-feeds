@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-15T23:08:00+00:00</updated>
+  <updated>2026-12-15T23:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Comma.ai Releases Openpilot 1.0</title>
+    <link href="https://blog.comma.ai/openpilot1.0/" rel="alternate" />
+    <id>https://blog.comma.ai/openpilot1.0/::v242</id>
+    <published>2026-12-15T23:39:00+00:00</published>
+    <updated>2026-12-15T23:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog.comma.ai%2Fimg%2F3e0ba8938c14de00%2Flaunch%2Ffilm-2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.comma.ai/openpilot1.0/">blog.comma.ai</a> | <a href="https://news.ycombinator.com/item?id=50909348">hacker news</a></small></p><hr/><p>Comma.ai has released openpilot 1.0, upgrading its open-source advanced driver assistance system to integrate steering, gas, and braking into a single end-to-end driving model. Trained on ten million minutes of human driving data, the system learns natural driving behaviors entirely from video inputs without hardcoded rules.</p><p>Compatible with 335 vehicle models across 26 brands, the software operates via the comma four hardware device. New features include continuous sleep detection for enhanced driver monitoring, alongside state-of-the-art performance on NVIDIA's driving benchmarks when compared against competing open-source driving models.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.comma.ai%2Fimg%2F3e0ba8938c14de00%2Flaunch%2Ffilm-2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 04:58 UTC | #30398</small>]]></content>
+  </entry>
   <entry>
     <title>Google Introduces Lyria 4 Music Generation Model With Co-Production Features</title>
     <link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" rel="alternate" />

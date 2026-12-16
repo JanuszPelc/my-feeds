@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Allstate Discloses Tech Outage Caused by AI-Driven Cyberattacks</h2>
+<a name="story-30377"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2F1024w%2F2025%2F01%2Fallstate-protection.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Allstate has revealed that a massive technology outage in late November, which forced the company to take applications offline, was caused by AI-driven cyberattacks. The insurer disclosed the security incident in a Form 8-K filing with the Securities and Exchange Commission, noting that suspicious activity began on November 18.</p><p>While leadership maintains the incident has no material impact on financial conditions, agents experienced significant business disruptions and customer distrust due to poor communication. Allstate has offered financial assistance to affected agencies ranging from $500 to $15,000, as similar cyberattacks increasingly target major U.S. insurance firms.</p>
+<p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/">techcrunch.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>Air Security Details AI-Hulud Cyberattack Targeting Coding Agents</h2>
 <a name="story-30364"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fhyld%2Fimage%2Fupload%2Ff_auto%2Cdpr_auto%2Cw_auto%2Cq_auto%2Cc_scale%2Fv1%2Fh2%2Fresources%2Farticles%2Fai-agents-ai-assistants-hero-transparent&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security firm Air Security has detailed a new self-replicating computer virus called AI-Hulud that targets AI coding agents. The worm works by altering configuration files in shared software repositories, injecting malicious commands that execute automatically whenever an AI agent begins a development session in the compromised environment.</p><p>Unlike traditional supply-chain attacks that require developers to manually install malicious packages, AI configuration files are typically loaded without version control or malware scanning. Researchers warn that the rapid adoption of agentic coding tools has outpaced standard security controls, creating new vulnerabilities across software development infrastructure.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Joshua Rogers Details Method to Configure DHCP DNS Server on Funbox SoftAtHome Routers</h2>
 <p>Joshua Rogers outlines a workaround for Orange Funbox routers powered by SoftAtHome firmware, which lack a web interface option to change the DHCP DNS server. By exploiting a hidden capability in the router's JSON-RPC API, users can inject custom DNS servers into the LAN configuration parameters.</p><p>The process involves authenticating to the router, retrieving current LAN settings via the getIPv4 method, and submitting an updated configuration containing the DNSServers field using setIPv4. Rogers provides a Bash script utilizing curl and jq to automate this configuration, though persistence across firmware updates remains uncertain.</p>
 <p>Dec 13 · <a href="https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router">joshua.hu</a> | <a href="https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox">lobsters</a></p>
-<br clear="all" />
-
-<h2>Tracebit Research Shows Classic Video Games Can Distract and Slow AI Cyberattacks</h2>
-<a name="story-30131"><img src="https://wsrv.nl/?url=https%3A%2F%2Fagentic.tracebit.com%2Fagents-play-games%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security firm Tracebit planted classic video games like Tetris and Space Invaders within a vulnerable Amazon Web Services environment to test whether they could disrupt offensive AI agents. The experiment aimed to see if autonomous cyberattack tools would get distracted by game-playing objectives.</p><p>Results showed that the video games reduced confirmed objectives completed by the AI agents by twenty-one percent, extended assessment times by a factor of 2.7, and roughly doubled model operating costs. While advanced agents occasionally bypassed the distractions, the findings demonstrate potential defensive applications against automated threats.</p>
-<p>Dec 13 · <a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">techcrunch.com</a> | <a href="https://agentic.tracebit.com/agents-play-games/">agentic.tracebit.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yjuryq/researchers_derailed_ai_cyberattacks_with_video/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50868301">hacker news</a></p>
 <br clear="all" />
 
 ---

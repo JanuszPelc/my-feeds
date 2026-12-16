@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Comma.ai Releases Openpilot 1.0</h2>
+<a name="story-30398"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.comma.ai%2Fimg%2F3e0ba8938c14de00%2Flaunch%2Ffilm-2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Comma.ai has released openpilot 1.0, upgrading its open-source advanced driver assistance system to integrate steering, gas, and braking into a single end-to-end driving model. Trained on ten million minutes of human driving data, the system learns natural driving behaviors entirely from video inputs without hardcoded rules.</p><p>Compatible with 335 vehicle models across 26 brands, the software operates via the comma four hardware device. New features include continuous sleep detection for enhanced driver monitoring, alongside state-of-the-art performance on NVIDIA's driving benchmarks when compared against competing open-source driving models.</p>
+<p>Dec 15 · <a href="https://blog.comma.ai/openpilot1.0/">blog.comma.ai</a> | <a href="https://news.ycombinator.com/item?id=50909348">hacker news</a></p>
+<br clear="all" />
+
 <h2>Google Introduces Lyria 4 Music Generation Model With Co-Production Features</h2>
 <a name="story-30354"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Fimages%2Flyria_blog_song-plan.width-1200.format-webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has announced Lyria 4, its newest generative music model designed for collaborative studio production. Unlike earlier models that required generating entire clips from text prompts, Lyria 4 constructs a structured song outline—including tempo, instrumentation, and lyrics—before audio generation, allowing musicians to edit specific sections, stems, or genres.</p><p>The model supports audio references like user recordings or hummed melodies as starting points for arrangements up to five minutes long. Lyria 4 is rolling out across Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible subscribers, incorporating SynthID audio watermarking for transparent provenance tracking.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30271"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn3.ldstatic.com%2Foriginal%2F4X%2F8%2Fa%2Fc%2F8ac335874a29771d129b9f841857379ac6f2daed.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>DeepSeek has released the DeepSeek-V4.1-Flash-1214 update for its API, web, and app platforms, introducing performance improvements and enhanced features. The updated model builds on joint training with Nvidia GPUs and Ascend 950DT hardware, maintaining existing pricing while improving benchmark scores across various coding and mathematical evaluation tasks.</p><p>The new version features enhanced autonomous computer use capabilities, allowing agents to execute complex, long-range background operations through supported frameworks. Additionally, parallel tool calls significantly reduce end-to-end task execution times by minimizing the number of tool round-trips required during multi-step reasoning and project building workflows.</p>
 <p>Dec 14 · <a href="https://api-docs.deepseek.com/zh-cn/updates/">api-docs.deepseek.com</a> | <a href="https://news.ycombinator.com/item?id=50889013">hacker news</a></p>
-<br clear="all" />
-
-<h2>Google Launches New Gemini Agent for Continuous Multi-App Tasks</h2>
-<a name="story-30228"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs2-techtudo.glbimg.com%2FMEdNaH15x1ehxezZW5O8lu-dclg%3D%2F0x0%3A1920x1080%2F1000x0%2Fsmart%2Ffilters%3Astrip_icc%28%29%2Fi.s3.glbimg.com%2Fv1%2FAUTH_08fbf48bc0524877943fe86e43087e7a%2Finternal_photos%2Fbs%2F2025%2FJ%2Fc%2FYc4LymR76JgnmmepLdZg%2Fgemini-agent.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has launched a new Gemini agent featuring a continuous conversation thread designed to handle multi-step tasks across apps and the web. Operating within a dedicated "Agent" tab, the tool connects with Calendar, Gmail, and Drive to research products, monitor items, place orders, and make phone calls to businesses on behalf of users.</p><p>The rollout includes updates to Gemini Live across more than 70 languages and a new Google Messages connector for Android in the U.S. While expanding Google's growing ecosystem of autonomous agentic features, the crowded lineup of overlapping assistants continues to present a confusing user experience regarding capabilities and availability.</p>
-<p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/">techcrunch.com</a> | <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">blog.google</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-15T20:51:00+00:00</updated>
+  <updated>2026-12-15T23:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Allstate Discloses Tech Outage Caused by AI-Driven Cyberattacks</title>
+    <link href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/::v242</id>
+    <published>2026-12-15T23:49:00+00:00</published>
+    <updated>2026-12-15T23:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2F1024w%2F2025%2F01%2Fallstate-protection.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/">techcrunch.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm">sec.gov</a></small></p><hr/><p>Allstate has revealed that a massive technology outage in late November, which forced the company to take applications offline, was caused by AI-driven cyberattacks. The insurer disclosed the security incident in a Form 8-K filing with the Securities and Exchange Commission, noting that suspicious activity began on November 18.</p><p>While leadership maintains the incident has no material impact on financial conditions, agents experienced significant business disruptions and customer distrust due to poor communication. Allstate has offered financial assistance to affected agencies ranging from $500 to $15,000, as similar cyberattacks increasingly target major U.S. insurance firms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2F1024w%2F2025%2F01%2Fallstate-protection.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 05:01 UTC | #30377</small>]]></content>
+  </entry>
   <entry>
     <title>Air Security Details AI-Hulud Cyberattack Targeting Coding Agents</title>
     <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" rel="alternate" />

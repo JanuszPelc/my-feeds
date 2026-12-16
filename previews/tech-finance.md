@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Aurascape Raises $55 Million Series B to Secure Enterprise AI Use</h2>
+<a name="story-30356"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fsync%2Fv2%2FD5627AQGvzs7TIov9MA%2Farticleshare-shrink_800%2FB56ZYVfxeCHQAM-%2F0%2F1744117373263%3Fe%3D2147483647%26v%3Dbeta%26t%3DmJ41iKiJvjxZvQhs36cmww47vF2_2B_NjLXPXJCE7iE&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Aurascape, a cybersecurity startup founded less than two years ago, raised a $55 million Series B co-led by new investor Seligman Ventures and existing investor Mayfield, with participation from Menlo Ventures, Celesta, and CrossPoint Capital, Fortune has exclusively learned. Total funding now exceeds $100 million.</p><p>The company plans to grow from 61 to 110 employees by end of fiscal 2027 and expand go-to-market in what founder Moinul Khan calls a $40 billion network security market. Aurascape's founders — Khan, Patrick Xu, Viswesh Ananthakrishnan, and Liang Li — met at Palo Alto Networks, where they saw legacy tools struggle to inspect AI prompts, responses, and agent actions.</p>
+<p>Dec 15 · <a href="https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/">fortune.com</a> | <a href="https://www.prnewswire.com/news-releases/aurascape-unveils-industrys-first-zero-bypass-ai-security-platform-and-raises-55-million-series-b-co-led-by-seligman-ventures-and-mayfield-302967461.html">prnewswire.com</a></p>
+<br clear="all" />
+
 <h2>SentiLink Reaches $1 Billion Valuation in Secondary Share Sale</h2>
 <a name="story-30346"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5610AQESSQPyxq0t1Q%2Fimage-shrink_800%2Fimage-shrink_800%2F0%2F1728424907018%3Fe%3D2147483647%26v%3Dbeta%26t%3DRm1QZBwkkGeaonjyD621q9kt_sPtVZuwGZkXMPgJrHg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fraud-fighting fintech company SentiLink has achieved a valuation of $1 billion following a $70 million secondary share transaction. The firm currently provides identity theft and fraud detection services to fourteen of the fifteen largest banks in the United States, surpassing $100 million in annualized revenue.</p><p>This valuation marks a significant increase from its $430 million valuation recorded in 2021. Alongside its growth in the banking sector, the company is expanding its operations by challenging traditional credit bureaus with alternative financial risk and scoring products.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30166"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.globalstartupsinsights.com%2Fwp-content%2Fuploads%2F2026%2F12%2FTapstitch-Raises-42-Million-Series-A-to-Expand-AI-Powered-Fashion-on-Demand-Platform.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fashion technology startup Tapstitch has secured $42 million in Series A funding to expand its AI-powered fashion-on-demand platform. The round included participation from investors such as Forerunner, HighPost Capital, and Alpaca Ventures, though no lead investor was officially named in the announcement.</p><p>Founded in 2024, the company reports surpassing $150 million in annualized revenue while working with over 50,000 brands and producing six million garments. The capital will support global infrastructure development, enterprise partnerships, and enhanced automated workflows integrating major e-commerce marketplaces with global manufacturing networks.</p>
 <p>Dec 14 · <a href="https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/">ventureburn.com</a></p>
-<br clear="all" />
-
-<h2>Opmed Raises $30 Million Series B Funding for Hospital Operations AI</h2>
-<a name="story-30164"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2026%2F12%2F08%2FHyFTKKBlQx%2FHyFTKKBlQx_0_0_3000_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Israeli startup Opmed has raised $30 million in a Series B funding round led by Viola Growth, bringing its total funding to $45 million. The company provides an agentic AI platform designed to help healthcare providers optimize hospital operations, including workforce planning, demand forecasting, and resource allocation.</p><p>Operating alongside existing electronic health record and scheduling systems, Opmed's technology translates data into actionable operational plans and updates schedules dynamically. Used by major healthcare providers like Mayo Clinic, the company plans to use the new capital to accelerate adoption, expand care areas, and recruit staff.</p>
-<p>Dec 14 · <a href="https://www.calcalistech.com/ctechnews/article/hkjjotsxxl">calcalistech.com</a></p>
 <br clear="all" />
 
 ---
