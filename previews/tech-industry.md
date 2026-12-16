@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic Publishes December 2026 Economic Index Report on AI Labor Impacts</h2>
+<a name="story-30387"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhigherlogicdownload.s3.amazonaws.com%2FCFAUK%2FUploadedImages%2FCKeJdkT3QQaD0g0CgJyO_6-M.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic released its December 2026 Economic Index report, estimating that artificial intelligence has contributed an estimated 0.3 to 1 percentage point per year to United States labor productivity growth since 2025. The report analyzes employment trends, productivity metrics, and survey data from Claude users regarding workplace impacts.</p><p>Researchers found no visible effects on overall unemployment or wage rates for workers in AI-exposed occupations. However, survey data shows that growing shares of users report significant productivity boosts, and college enrollments in computing majors have dropped nearly twenty percent since 2024 amid shifting career plans.</p>
+<p>Dec 16 · <a href="https://www.anthropic.com/research/economic-index-december-2026-report">anthropic.com</a></p>
+<br clear="all" />
+
 <h2>TSMC Selects Brazos County for $22.6 Billion Texas Chipmaking Campus</h2>
 <a name="story-30385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrow.cstx.gov%2Fmedia%2Fvt0jmrol%2Ftsmcmap.png%3Fwidth%3D640%26height%3D360%26format%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Taiwan Semiconductor Manufacturing Co. has chosen Brazos County for a new $22.6 billion semiconductor manufacturing campus in Texas, according to an announcement by Governor Greg Abbott. The initial phase of the major expansion project is expected to create over 2,000 direct jobs.</p><p>To support the development, the state of Texas plans to provide more than $260 million in grants, combining funds from the Texas Enterprise Fund and the Texas Semiconductor Innovation Fund. The project marks another significant investment in domestic chip manufacturing infrastructure within the United States.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30250"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F03%2FVerts-Hero-2048x1152-1.png%3Fresize%3D1097&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Disney+ is integrating curated, fan-created TikTok videos into its short-form video content feed, known as "Verts," as part of a formal partnership with TikTok. The feature launches with promotional content highlighting the upcoming theatrical release of the Marvel film "Avengers: Doomsday."</p><p>Participating creators receive increased visibility within the Disney mobile application and gain eligibility for the joint Disney Creator Ambassador Program. This integration supports a broader corporate strategy to transform Disney+ into an interactive hub featuring podcasts, digital perks, and direct movie ticket sales.</p>
 <p>Dec 14 · <a href="https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/">techcrunch.com</a> | <a href="https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/">thewaltdisneycompany.com</a></p>
-<br clear="all" />
-
-<h2>Trump Media Shareholders Approve Merger With TAE Technologies</h2>
-<a name="story-30242"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.heraldtimes.org%2Fwp-content%2Fuploads%2F2025%2F12%2F20251219_091843_Trump_Media_to_merge_with_fusion_energy_firm_in_6b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Trump Media shareholders approved the all-stock merger with privately held nuclear fusion company TAE Technologies on December 14, 2026. The transaction combines the parent company of Truth Social and Truth+ with the clean-energy firm, with the formal closure expected to occur by the end of the week.</p><p>The merger arrives as Trump Media experiences ongoing financial strain within its legacy social media and digital services business. By integrating with TAE Technologies, the combined entity aims to pivot into advanced energy markets, positioning fusion technology as a core component of its future corporate strategy.</p>
-<p>Dec 14 · <a href="https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html?unlocked_article_code=1.X1E.m5Ze.QWvfUoNVsQTz&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
