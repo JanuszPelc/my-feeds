@@ -3,9 +3,36 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-16T11:25:00+00:00</updated>
+  <updated>2026-12-16T12:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Nine Free Guitar Plugins of 2026</title>
+    <link href="https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/::v242</id>
+    <published>2026-12-16T12:05:00+00:00</published>
+    <updated>2026-12-16T12:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fn1pjVTwa6LU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/">bedroomproducersblog.com</a></small></p><hr/><p>The article highlights nine high-quality free guitar plugins available in 2026, catering to both guitarists and sound designers. Featured tools include TONE3000 for audio-based tone matching, ToneGrid for pedal modeling, and several amp simulators like ML Sound Lab's Amped Omni Free and Two Notes' Genome Intro, providing diverse options for virtual rigs.</p><p>Many of these plugins support Neural Amp Modeler (NAM) technology, allowing for flexible loading of custom captures and impulse responses. The selection also features specialized utilities like Veles Audio's feedback emulator and Bogren's IRDX Studio, offering professional-grade performance and sound design capabilities without the cost of expensive hardware.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fn1pjVTwa6LU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 17:39 UTC | #30436</small>]]></content>
+  </entry>
+  <entry>
+    <title>u-he Releases Public Beta of Tyrell Pro Virtual Analog Synth</title>
+    <link href="https://bedroomproducersblog.com/2026/12/16/tyrell-pro-beta-release/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/16/tyrell-pro-beta-release/::v242</id>
+    <published>2026-12-16T12:01:00+00:00</published>
+    <updated>2026-12-16T12:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2020%2F08%2Fu-he-Tyrell-N6%401400x1050.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/16/tyrell-pro-beta-release/">bedroomproducersblog.com</a> | <a href="https://u-he.com/products/plug-ins/tyrellpro/">u-he.com</a></small></p><hr/><p>u-he released the public beta of Tyrell Pro, the paid successor to its freeware TyrellN6 virtual analog synth, on December 15. The beta is free to download with a license card that removes demo restrictions, but expires at some point in 2027. The original TyrellN6 remains free, and existing N6 patches load automatically in the new version.</p><p>Tyrell Pro uses modeling technology rewritten from Diva and Repro, adds tape delay, plate reverb, new oscillators and filters, and an eight-slot modulation matrix, though adapted patches can sound slightly different. It ships in VST3, CLAP, AAX and AU formats at an introductory €49, rising to €79 with version 1.0, expected in Q1 2027.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2020%2F08%2Fu-he-Tyrell-N6%401400x1050.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 17:30 UTC | #30437</small>]]></content>
+  </entry>
+  <entry>
+    <title>Arturia Releases Mix VOCALS Vocal Processing Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/16/arturia-mix-vocals/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/16/arturia-mix-vocals/::v242</id>
+    <published>2026-12-16T11:52:00+00:00</published>
+    <updated>2026-12-16T11:52:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7cIdiQGnnjw%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/16/arturia-mix-vocals/">bedroomproducersblog.com</a> | <a href="https://www.arturia.com/company/press/press-releases/arturia-announces-mix-vocals">arturia.com</a></small></p><hr/><p>Arturia has released Mix VOCALS, an all-in-one vocal processing plugin developed in collaboration with producer and mix engineer Yoad Nevo. Built around Nevo's studio vocal chain, the software combines pitch correction, dynamics processing, EQ, and effects into a single interface with low-latency monitoring options.</p><p>The plugin features dual compressors, dual de-essers, a four-band denoiser, and a resonance suppressor equipped with Delta Listen capabilities for precise frequency monitoring. It includes 70 genre-specific presets, support for Live and Mixing modes, and is available for $99 with introductory offers running through January 5, 2027.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7cIdiQGnnjw%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 17:26 UTC | #30438</small>]]></content>
+  </entry>
   <entry>
     <title>Rast Sound Releases Rare Instruments Plugin</title>
     <link href="https://www.kvraudio.com/news/rast-sound-releases-rare-instruments-plug-in-with-50-world-instruments-70000?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70000" rel="alternate" />

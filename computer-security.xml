@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-16T10:01:00+00:00</updated>
+  <updated>2026-12-16T11:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Woolworths Delays Online Shopping Restart Until 2027 After Cyberattacks</title>
+    <link href="https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/" rel="alternate" />
+    <id>https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/::v242</id>
+    <published>2026-12-16T11:27:00+00:00</published>
+    <updated>2026-12-16T11:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fabnewsinternational.com%2Fwp-content%2Fuploads%2F2026%2F04%2FWoolworths-Faces-Federal-Court-Over-ACCC-Allegations-as-ASX-Slips-After-Early-Gains-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/">reuters.com</a></small></p><hr/><p>Australian supermarket giant Woolworths announced that its online shopping services will remain suspended until 2027. The extended shutdown follows a series of severe December cyberattacks that compromised personal records belonging to approximately half of Australia's population, forcing the company to prioritize system security before resuming operations.</p><p>Physical stores across Australia and New Zealand continue to operate, though facing supply chain gaps. The ongoing digital outage has caused significant financial disruption, with the company reporting substantial sales hits and working alongside government agencies to address the massive data breach fallout.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fabnewsinternational.com%2Fwp-content%2Fuploads%2F2026%2F04%2FWoolworths-Faces-Federal-Court-Over-ACCC-Allegations-as-ASX-Slips-After-Early-Gains-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 17:23 UTC | #30410</small>]]></content>
+  </entry>
   <entry>
     <title>Mercor Hit by Late-November Cyberattack That Prompted Google to Suspend Work, Sources Say</title>
     <link href="https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/" rel="alternate" />
