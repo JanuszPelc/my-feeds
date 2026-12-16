@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>GS DSP Updates All Plugins to Version 2026.7</h2>
+<a name="story-30462"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fgs-dsp-update-2026-7.1797431879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>GS DSP has released version 2026.7 across its entire audio plugin suite, introducing a new Step Sequencer Modulator with integrated Performance Mode. The update also delivers stability improvements for the Double Pendulum feature and various user interface enhancements designed for live performance workflows.</p><p>The release addresses a heavily requested addition to the developer's modulation system. These continuous updates reflect ongoing refinement of the software ecosystem. The new package is available as a free download for existing users directly through the official company website without any additional fees.</p>
+<p>Dec 16 · <a href="https://www.kvraudio.com/news/gs-dsp-updates-all-plugins-to-2026-7-70626?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70626">kvraudio.com</a> | <a href="https://gs-dsp.com/">gs-dsp.com</a></p>
+<br clear="all" />
+
 <h2>Arvital Audio Offers Discount on AudioRoute System Audio Capture Plugin</h2>
 <a name="story-30435"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F11-meters-moving.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Arvital Audio is offering a limited-time 15 percent discount on AudioRoute, a utility plugin designed to capture system audio and application output directly into digital audio workstations. The promotional pricing reduces the software cost from €39 to €33.15 and remains active through December 23, 2026, using a designated discount code.</p><p>Compatible with macOS and Windows, AudioRoute offers flexible capture methods including standard VST3, AU, and AAX plugin formats, virtual audio input devices, and a built-in recorder. The software enables producers to record streaming media, browser audio, or individual application tracks without configuring complex multi-client routing setups or aggregate devices.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30330"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPJI24uOEsak%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GForce Software's Oberheim OB-EZ, a simplified version of its OB-E eight-voice emulation normally priced at $79.99, is available at no cost through January 12, 2027. Released in February 2024, OB-EZ uses the same synth engine as OB-E but exposes a single set of controls for all eight voices rather than individual module programming.</p><p>It ships with over 260 of OB-E's 700-plus presets and omits keyboard splits, the eight-step sequencer and drum mode, while retaining filter and envelope controls, stereo delay and reverb, and a Vintage knob that models inter-module calibration drift. Patches transfer to OB-E on upgrade; it runs VST2, VST3, AAX and AU, and buyers of OB-E already hold an OB-EZ license.</p>
 <p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/gforces-oberheim-ob-ez-free/">bedroomproducersblog.com</a> | <a href="https://www.gforcesoftware.com/product/ob-ez/">gforcesoftware.com</a></p>
-<br clear="all" />
-
-<h2>Sinevibes Releases Drift 4.0, a Free Lorenz-Based Modulation Effect for AU, VST3 and AAX</h2>
-<a name="story-30312"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsinevibesdrift-v4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sinevibes has released version 4.0 of Drift, its wind turbulence simulator, for macOS, Windows and Linux in VST3, AU and AAX formats at no cost. The plugin is built on a digital model of the Lorenz system, a three-dimensional fractal oscillator used to model gas and liquid flow, including weather prediction.</p><p>Drift generates three correlated, endlessly evolving X, Y and Z signals, each with its own routing selector and bipolar depth control, feeding five processing parameters: pitch, filter, flanger, level and pan. Lag filters on all continuous parameters keep adjustments smooth, and mono-to-mono, mono-to-stereo and stereo-to-stereo configurations are supported.</p>
-<p>Dec 15 · <a href="https://www.kvraudio.com/news/sinevibes-releases-drift-v4-0---free-wind-turbulence-simulator-au-vst3-and-aax-70597?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70597">kvraudio.com</a> | <a href="https://www.sinevibes.com/drift/">sinevibes.com</a></p>
 <br clear="all" />
 
 ---
