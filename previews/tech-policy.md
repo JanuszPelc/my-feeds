@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>eSafety Commissioner Report Finds Persistent Gaps in Big Tech Safeguards Against Child Sexual Abuse</h2>
+<a name="story-30378"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F976044511%2Foriginal%2F06b09e41e9%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Australia’s eSafety Commissioner has released the final report in a series of transparency notices issued to major technology companies, revealing persistent gaps in their efforts to detect online child sexual abuse material. The assessments found that platforms like Apple, Google, Meta, and Microsoft still lack adequate tools to identify new abuse.</p><p>While some providers improved response times or expanded matching against known material, others scaled back detection features like language analysis. The findings arrive as Australia transitions to a new digital duty of care framework, prompting calls from safety advocates for enforceable legal minimum requirements to ensure comprehensive platform protection.</p>
+<p>Dec 15 · <a href="https://theconversation.com/big-tech-is-spending-billions-on-ai-but-still-failing-to-tackle-online-child-abuse-new-report-299188">theconversation.com</a> | <a href="https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-gaps-persist-in-how-big-tech-tackles-child-sexual-abuse">esafety.gov.au</a></p>
+<br clear="all" />
+
 <h2>Donald Trump Rejects Global AI Regulation at G20 Summit</h2>
 <a name="story-30350"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia-cldnry.s-nbcnews.com%2Fimage%2Fupload%2Ft_fit-760w%2Cf_auto%2Cq_auto%3Abest%2Frockcms%2F2025-09%2F250905-trump-national-doral-resort-2019-ac-724p-2ff526.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>At the G20 summit, US President Donald Trump declared that the United States officially rejects any attempt to establish a globalist regime intended to restrict or overregulate artificial intelligence. Additionally, he announced plans to discuss potential technological guardrails during talks with Chinese President Xi Jinping.</p><p>This stance reinforces the administration's preference for a light-touch, decentralized regulatory framework for emerging technology, resisting binding international oversight. While Washington has previously engaged with international partners on non-binding technology principles, managing bilateral cooperation and global safety standards remains a complex diplomatic hurdle.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30261"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepic.org%2Fwp-content%2Fuploads%2Fbis-images%2F24276%2FSupreme-Court-scaled-1824x1026-f50_50.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. Supreme Court unanimously ruled that a 1988 videocassette rental law applies to websites that host videos and use tracking technology. In Salazar v. Paramount Global, the court found that signing up for a free newsletter constitutes a transaction, broadening who qualifies as a protected consumer under the statute.</p><p>The case involved allegations that a Paramount sports site used Meta tracking pixels to share user viewing histories without consent. While the ruling does not determine if the tracking was illegal or turn the statute into a general privacy law, it allows the lawsuit to proceed and highlights ongoing regulatory gaps regarding digital tracking.</p>
 <p>Dec 14 · <a href="https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>JPMorgan Estimates ASML Could Lose $8.5 Billion in Revenue Under MATCH Act Scenario</h2>
-<a name="story-30222"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.seekingalpha.com%2Fuploads%2F2025%2F5%2F27%2F49636850-17483516852129416_origin.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>JPMorgan analysts estimate that semiconductor equipment maker ASML could face a worst-case revenue loss of approximately $8.5 billion, representing about 10 percent of its projected 2028 total, if the proposed U.S. MATCH Act becomes law. The legislation aims to restrict sales of advanced chipmaking tools to China.</p><p>The potential policy shift threatens major European and Asian suppliers by targeting Chinese semiconductor manufacturers. ASML reported €9.52 billion in China sales for 2025, and analysts warn the restrictions could severely impact its immersion DUV servicing revenue alongside reduced Chinese demand for less advanced tools.</p>
-<p>Dec 14 · <a href="https://www.wsj.com/tech/the-dutch-are-mad-at-the-u-s-for-policing-their-china-chip-interests-b420e4e3?st=uBCa8V&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---

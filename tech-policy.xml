@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-15T21:36:00+00:00</updated>
+  <updated>2026-12-15T23:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>eSafety Commissioner Report Finds Persistent Gaps in Big Tech Safeguards Against Child Sexual Abuse</title>
+    <link href="https://theconversation.com/big-tech-is-spending-billions-on-ai-but-still-failing-to-tackle-online-child-abuse-new-report-299188" rel="alternate" />
+    <id>https://theconversation.com/big-tech-is-spending-billions-on-ai-but-still-failing-to-tackle-online-child-abuse-new-report-299188::v242</id>
+    <published>2026-12-15T23:07:00+00:00</published>
+    <updated>2026-12-15T23:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F976044511%2Foriginal%2F06b09e41e9%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/big-tech-is-spending-billions-on-ai-but-still-failing-to-tackle-online-child-abuse-new-report-299188">theconversation.com</a> | <a href="https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-gaps-persist-in-how-big-tech-tackles-child-sexual-abuse">esafety.gov.au</a></small></p><hr/><p>Australia’s eSafety Commissioner has released the final report in a series of transparency notices issued to major technology companies, revealing persistent gaps in their efforts to detect online child sexual abuse material. The assessments found that platforms like Apple, Google, Meta, and Microsoft still lack adequate tools to identify new abuse.</p><p>While some providers improved response times or expanded matching against known material, others scaled back detection features like language analysis. The findings arrive as Australia transitions to a new digital duty of care framework, prompting calls from safety advocates for enforceable legal minimum requirements to ensure comprehensive platform protection.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F976044511%2Foriginal%2F06b09e41e9%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 04:07 UTC | #30378</small>]]></content>
+  </entry>
   <entry>
     <title>Donald Trump Rejects Global AI Regulation at G20 Summit</title>
     <link href="https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/" rel="alternate" />
