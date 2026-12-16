@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-16T03:46:00+00:00</updated>
+  <updated>2026-12-16T03:47:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>U.S. Lawmakers Introduce Bipartisan SAFE and TRACE Acts Targeting AI Developer Liability and Open-Weight Models</title>
+    <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface" rel="alternate" />
+    <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface::v242</id>
+    <published>2026-12-16T03:47:00+00:00</published>
+    <updated>2026-12-16T03:47:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2307.03718%2Fassets%2Flifecycle.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface">tomshardware.com</a> | <a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools">gottheimer.house.gov</a> | <a href="https://www.reddit.com/r/singularity/comments/1yl2h89/bipartisan_safe_and_trace_bills_target_ai_with/">r/singularity</a></small></p><hr/><p>U.S. lawmakers have introduced the bipartisan SAFE AI and TRACE Acts to establish stricter federal oversight, developer liabilities, and capability limits on frontier artificial intelligence models. The proposed legislation seeks to address national security risks by closely monitoring powerful models and potential hacking tools.</p><p>The draft proposals include controversial measures that could restrict open-weight model downloads and require platforms like Hugging Face and GitHub to implement know-your-customer verification processes for users. Supporters argue the rules are necessary to prevent misuse, while critics raise concerns over potential impacts on open-source development.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2307.03718%2Fassets%2Flifecycle.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 09:58 UTC | #30379</small>]]></content>
+  </entry>
   <entry>
     <title>Open Intelligence Foundation Publishes Petition Against TRACE Act and Open AI Restrictions</title>
     <link href="https://openintelligence.foundation/protect-open-models/" rel="alternate" />
