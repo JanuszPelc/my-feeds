@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-16T22:09:00+00:00</updated>
+  <updated>2026-12-16T22:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Lindsey Kuper Shares Final Thoughts with Graduate Programming Languages Students</title>
+    <link href="https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/" rel="alternate" />
+    <id>https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/::v242</id>
+    <published>2026-12-16T22:11:00+00:00</published>
+    <updated>2026-12-16T22:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fecdn.teacherspayteachers.com%2Fcdn-cgi%2Fimage%2Fformat%3Davif%2Cquality%3D70%2Conerror%3Dredirect%2Fthumbitem%2FProgramming-Languages-Overview-15826519-1773687501%2F750f-15826519-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/">decomposition.al</a> | <a href="https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50921576">hacker news</a></small></p><hr/><p>Lindsey Kuper shares her concluding thoughts with students in her graduate programming languages course at UC Santa Cruz, emphasizing the value of adopting a programming language mindset. She discusses how treating computational problems as language design challenges enables students to build rigorous models and deeply understand complex software behavior.</p><p>She frames the study of programming languages as an intellectual foundation that resists corporate technological gatekeeping, arguing that implementation-independent computational knowledge remains permanently empowering. Furthermore, she highlights the importance of cultivating genuine, trusting relationships within the academic community above all other professional or technical milestones.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fecdn.teacherspayteachers.com%2Fcdn-cgi%2Fimage%2Fformat%3Davif%2Cquality%3D70%2Conerror%3Dredirect%2Fthumbitem%2FProgramming-Languages-Overview-15826519-1773687501%2F750f-15826519-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 04:23 UTC | #30527</small>]]></content>
+  </entry>
   <entry>
     <title>Frank Denis Examines Post-Quantum JWT and HTTP Header Limitations</title>
     <link href="https://00f.net/2026/12/09/post-quantum-jwt/" rel="alternate" />
