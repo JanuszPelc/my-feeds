@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-17T05:09:00+00:00</updated>
+  <updated>2026-12-17T11:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Benjamin Breen Discovers 1593 Shakespeare Lawsuit Using AI-Assisted Database</title>
+    <link href="https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack" rel="alternate" />
+    <id>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack::v242</id>
+    <published>2026-12-17T11:02:00+00:00</published>
+    <updated>2026-12-17T11:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21miUt%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fafc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack">resobscura.substack.com</a></small></p><hr/><p>Historian Benjamin Breen used an AI-assisted search tool on a digital legal database to uncover a previously unknown 1593 court record naming William Shakespeare. The document lists Shakespeare as a co-defendant alongside future Lord Chamberlain's Men founders Richard Burbage and Samuel Crosse in a forty-pound debt lawsuit.</p><p>The find pushes back the earliest known documentary link between Shakespeare and Burbage by a year and a half, capturing a twenty-nine-year-old playwright facing financial hardship before the formation of his famous acting company. Shakespeare experts have verified the authenticity of the newly surfaced plea roll.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21miUt%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fafc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 17:59 UTC | #30545</small>]]></content>
+  </entry>
   <entry>
     <title>UN Security Council Deadlock on Next Secretary-General: Options After December 31</title>
     <link href="https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357" rel="alternate" />
