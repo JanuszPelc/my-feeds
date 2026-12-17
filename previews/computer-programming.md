@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Decoupling the Unix Dynamic Linker from the C Library</h2>
+<a name="story-30521"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvelog.velcdn.com%2Fimages%2Fdahyeon%2Fpost%2F93bf3fe5-496a-46bd-8d5b-423aef39f88e%2Fimage.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researchers propose a method to decouple the Unix dynamic linker from the C library by establishing a small public interface. This separation allows the loader to manage memory mapping, symbol resolution, and thread-local storage independently, bypassing the traditional requirement where a custom loader must bundle its own complete C library.</p><p>The team successfully reorganized glibc, musl, and FreeBSD libc around the new interface without altering their binary interfaces. By building a custom loader from scratch that works across all three libraries, they demonstrated how developers can implement advanced features, such as load-time control-flow protection analysis, without modifying core system libraries.</p>
+<p>Dec 16 · <a href="https://arxiv.org/abs/2612.23815">arxiv.org</a> | <a href="https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c">lobsters</a></p>
+<br clear="all" />
+
 <h2>Adobe Adds Generative AI Toggle for Photoshop and Lightroom Users</h2>
 <a name="story-30449"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FAdobe-Gen-AI-Preference-inside-setting.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Adobe is introducing a setting across Photoshop and Lightroom to disable all generative AI features, responding to pushback from photographers and publications like The New York Times. Users updating to version 28.1 of Photoshop or the latest Lightroom releases can uncheck the generative AI option in settings.</p><p>The disable toggle greys out tools like Generative Fill and Remove while leaving non-generative AI features like Subject Select active. Adobe plans to expand the setting to Illustrator and InDesign in January, with video apps following in the spring, as the company addresses creative industry concerns.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30292"><img src="https://wsrv.nl/?url=https%3A%2F%2Frfd.shared.oxide.computer%2Frfd%2Fimage%2F58%2Fsidecar-functional-diagram.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Oxide's Request for Discussion (RFD) 801 outlines the company's philosophy, values, and practical guidelines for conducting technical reviews. The document emphasizes the primacy of human-reviewed artifacts and grounds the review process in core organizational values such as responsibility, teamwork, rigor, empathy, and versatility.</p><p>The text details multiple review mechanisms, ranging from thorough self-review and asynchronous feedback to pair reviews and targeted synchronous walkthroughs. Additionally, it identifies common review anti-patterns, explicitly cautioning engineers against relying on large language models to generate code comments, review feedback, or responses without adequate human oversight.</p>
 <p>Dec 15 · <a href="https://rfd.shared.oxide.computer/rfd/0801">rfd.shared.oxide.computer</a> | <a href="https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50895419">hacker news</a></p>
-<br clear="all" />
-
-<h2>Jon&#x27;s Arm Instruction Set Architecture Reference to Remain Online</h2>
-<p>Jon Palmisc announced that his unofficial Armv8-A and Armv9-A instruction set architecture reference site will remain online. Following a significant community response to a prior takedown notice issued by Arm, the creator successfully coordinated with company representatives to secure permission to continue operating the resource.</p><p>The platform functions as a popular community documentation hub for Arm architectures, offering fast search functionality for instructions and system registers using WebAssembly. The site's continuity follows widespread backing from developers who relied heavily on the detailed documentation for everyday architectural reference and software development.</p>
-<p>Dec 14 · <a href="https://arm.jonpalmisc.com/?date=20261214">arm.jonpalmisc.com</a> | <a href="https://news.ycombinator.com/item?id=50894458">hacker news</a></p>
 <br clear="all" />
 
 ---
