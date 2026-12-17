@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Dynomight Examines Design Issues in RSS Feed Readers</h2>
+<a name="story-30547"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdynomight.net%2Fimg%2Ffeed-readers%2Finterface.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Blogger Dynomight examines why RSS feed readers remain unpopular despite reliable underlying technology, arguing that poor interface design rather than technological failure drives users away. Traditional feed readers often overwhelm users with unread item counts and cluttered chronological lists, turning media curation into a stressful chore.</p><p>The analysis proposes rethinking reader interfaces by eliminating unread counts and balancing user control with appropriate engagement levels. While feed readers face a central tension between displaying updates and avoiding anxiety, addressing these usability challenges could help them compete more effectively against algorithmic social media platforms.</p>
+<p>Dec 17 · <a href="https://dynomight.net/feed-readers/">dynomight.net</a> | <a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues">lobsters</a></p>
+<br clear="all" />
+
 <h2>Lindsey Kuper Shares Final Thoughts with Graduate Programming Languages Students</h2>
 <a name="story-30527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fecdn.teacherspayteachers.com%2Fcdn-cgi%2Fimage%2Fformat%3Davif%2Cquality%3D70%2Conerror%3Dredirect%2Fthumbitem%2FProgramming-Languages-Overview-15826519-1773687501%2F750f-15826519-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Lindsey Kuper shares her concluding thoughts with students in her graduate programming languages course at UC Santa Cruz, emphasizing the value of adopting a programming language mindset. She discusses how treating computational problems as language design challenges enables students to build rigorous models and deeply understand complex software behavior.</p><p>She frames the study of programming languages as an intellectual foundation that resists corporate technological gatekeeping, arguing that implementation-independent computational knowledge remains permanently empowering. Furthermore, she highlights the importance of cultivating genuine, trusting relationships within the academic community above all other professional or technical milestones.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30322"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd3f1iyfxxz8i1e.cloudfront.net%2Fcourses%2Fcourse_image%2Fb119575f268f.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Go team has published new contributor guidelines addressing the surge in LLM-generated code. Citing a doubling of change lists and a drop in the success rate of casual contributions, the project now requires all contributors to fully self-review, understand, and stand behind their code submissions without listing AI tools as co-authors.</p><p>While acknowledging that large language models are valuable development tools, maintainers emphasize that foundational software requires strict human review, architectural consistency, and long-term maintainability. Under the new policy, unreviewed or poorly explained contributions may be closed without feedback, and repeat violators face potential bans from the open-source project.</p>
 <p>Dec 15 · <a href="https://go.dev/blog/llm-era">go.dev</a> | <a href="https://lobste.rs/s/3dxee8/go_contributions_llm_era">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50905666">hacker news</a></p>
-<br clear="all" />
-
-<h2>Divyá Ranjan Pattanaik and Daniel Mendler Introduce Canvas Image Type for Emacs 32</h2>
-<p>Divyá Ranjan Pattanaik and Daniel Mendler introduced a new canvas image type for Emacs 32, which provides a writable pixel buffer accessible from both Emacs Lisp and C via dynamic modules. This feature enables efficient, real-time graphics rendering without the memory overhead and garbage collection bottlenecks typical of previous approaches.</p><p>Developed to overcome performance limitations encountered while building image-based applications, the canvas feature exposes raw ARGB32 pixel data for direct manipulation and smooth graphical rendering. Demonstrations include interactive visual simulations and graphical buffer navigators, highlighting new possibilities for composable graphical user interfaces within the text editor.</p>
-<p>Dec 15 · <a href="https://emacsconf.org/2026/talks/canvas/">emacsconf.org</a> | <a href="https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs">lobsters</a></p>
 <br clear="all" />
 
 ---

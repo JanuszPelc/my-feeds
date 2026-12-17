@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Dynomight Examines Design Issues in RSS Feed Readers</title>
+    <link href="https://dynomight.net/feed-readers/" rel="alternate" />
+    <id>https://dynomight.net/feed-readers/::v242</id>
+    <published>2026-12-17T02:03:00+00:00</published>
+    <updated>2026-12-17T02:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdynomight.net%2Fimg%2Ffeed-readers%2Finterface.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://dynomight.net/feed-readers/">dynomight.net</a> | <a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues">lobsters</a></small></p><hr/><p>Blogger Dynomight examines why RSS feed readers remain unpopular despite reliable underlying technology, arguing that poor interface design rather than technological failure drives users away. Traditional feed readers often overwhelm users with unread item counts and cluttered chronological lists, turning media curation into a stressful chore.</p><p>The analysis proposes rethinking reader interfaces by eliminating unread counts and balancing user control with appropriate engagement levels. While feed readers face a central tension between displaying updates and avoiding anxiety, addressing these usability challenges could help them compete more effectively against algorithmic social media platforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdynomight.net%2Fimg%2Ffeed-readers%2Finterface.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 08:27 UTC | #30547</small>]]></content>
+  </entry>
+  <entry>
     <title>Lindsey Kuper Shares Final Thoughts with Graduate Programming Languages Students</title>
     <link href="https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/" rel="alternate" />
     <id>https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/::v242</id>
