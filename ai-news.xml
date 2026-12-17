@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-16T19:04:00+00:00</updated>
+  <updated>2026-12-16T19:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>OpenAI Reports Significant Reduction in Website Bot-Blocking Rates for ChatGPT Agents</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents::v242</id>
+    <published>2026-12-16T19:41:00+00:00</published>
+    <updated>2026-12-16T19:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fai-bot.cn%2Fwp-content%2Fuploads%2F2025%2F07%2FChatGPT-Agent-website.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents">bloomberg.com</a></small></p><hr/><p>OpenAI announced it reduced bot-blocking rates by more than half across the top one thousand websites over a two-week period in November. The company stated it has successfully persuaded a growing number of website owners to grant access to its ChatGPT artificial intelligence agents.</p><p>Despite these accessibility gains, major platforms such as Amazon, eBay, and United Airlines continue to fully block third-party agent access. Meanwhile, OpenAI is actively developing agent verification solutions to help manage site interactions and address ongoing security and control concerns raised by digital publishers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fai-bot.cn%2Fwp-content%2Fuploads%2F2025%2F07%2FChatGPT-Agent-website.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 01:17 UTC | #30461</small>]]></content>
+  </entry>
   <entry>
     <title>Cloudflare Releases 2026 Radar Year in Review</title>
     <link href="https://blog.cloudflare.com/radar-2026-year-in-review/" rel="alternate" />

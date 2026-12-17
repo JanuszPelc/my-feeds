@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Reports Significant Reduction in Website Bot-Blocking Rates for ChatGPT Agents</h2>
+<a name="story-30461"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai-bot.cn%2Fwp-content%2Fuploads%2F2025%2F07%2FChatGPT-Agent-website.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI announced it reduced bot-blocking rates by more than half across the top one thousand websites over a two-week period in November. The company stated it has successfully persuaded a growing number of website owners to grant access to its ChatGPT artificial intelligence agents.</p><p>Despite these accessibility gains, major platforms such as Amazon, eBay, and United Airlines continue to fully block third-party agent access. Meanwhile, OpenAI is actively developing agent verification solutions to help manage site interactions and address ongoing security and control concerns raised by digital publishers.</p>
+<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Cloudflare Releases 2026 Radar Year in Review</h2>
 <a name="story-30451"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.cloudflare.com%2F_image%3Fhref%3Dhttps%253A%252F%252Fblog.cloudflare.com%252F_emdash%252Fapi%252Fmedia%252Ffile%252F01M9XX56G1R12JXYNX5VFBT5ZZ.png%26w%3D715%26h%3D661%26f%3Dwebp%26fit%3Dcover%26position%3Dcenter&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cloudflare Radar published its 2026 year-in-review report, analyzing global internet traffic patterns through major events like the FIFA World Cup, the U.S. midterms, and a total solar eclipse. The report highlights how physical occurrences directly shape digital behavior, causing massive traffic surges or sudden drops as users looked away from screens.</p><p>Key findings reveal that automated bot requests surpassed human traffic, making up sixty percent of HTML requests on Cloudflare's network. Additionally, Anthropic's Claude overtook ChatGPT among AI agents, search and AI crawlers surged significantly, and Starlink emerged as a top internet provider across numerous countries.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30398"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.comma.ai%2Fimg%2F3e0ba8938c14de00%2Flaunch%2Ffilm-2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Comma.ai has released openpilot 1.0, upgrading its open-source advanced driver assistance system to integrate steering, gas, and braking into a single end-to-end driving model. Trained on ten million minutes of human driving data, the system learns natural driving behaviors entirely from video inputs without hardcoded rules.</p><p>Compatible with 335 vehicle models across 26 brands, the software operates via the comma four hardware device. New features include continuous sleep detection for enhanced driver monitoring, alongside state-of-the-art performance on NVIDIA's driving benchmarks when compared against competing open-source driving models.</p>
 <p>Dec 15 · <a href="https://blog.comma.ai/openpilot1.0/">blog.comma.ai</a> | <a href="https://news.ycombinator.com/item?id=50909348">hacker news</a></p>
-<br clear="all" />
-
-<h2>Google Introduces Lyria 4 Music Generation Model With Co-Production Features</h2>
-<a name="story-30354"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Fimages%2Flyria_blog_song-plan.width-1200.format-webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has announced Lyria 4, its newest generative music model designed for collaborative studio production. Unlike earlier models that required generating entire clips from text prompts, Lyria 4 constructs a structured song outline—including tempo, instrumentation, and lyrics—before audio generation, allowing musicians to edit specific sections, stems, or genres.</p><p>The model supports audio references like user recordings or hummed melodies as starting points for arrangements up to five minutes long. Lyria 4 is rolling out across Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible subscribers, incorporating SynthID audio watermarking for transparent provenance tracking.</p>
-<p>Dec 15 · <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50908817">hacker news</a></p>
 <br clear="all" />
 
 ---
