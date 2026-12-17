@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Native Instruments Releases Maschine+ OS 2.4</h2>
+<a name="story-30555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmaschine-plus-groovebox-closeup.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Native Instruments has released Maschine+ OS 2.4, a major update introducing an official Model Context Protocol server. This allows AI agents like Claude to build clips, load instruments, and control the standalone groovebox using plain-language requests, generating standard projects that remain fully functional without a computer connection.</p><p>The update also enables Lua controller scripts and display skins loaded from an SD card, alongside support for third-party Linux x86-64 VST plugins. Accessible via a new Advanced Settings page behind an opt-in unlock, the firmware includes root SSH access for custom development and Maschine version 3.7.3 improvements.</p>
+<p>Dec 17 · <a href="https://www.kvraudio.com/news/native-instruments-releases-maschine-and-os-2-4-70649?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70649">kvraudio.com</a> | <a href="https://community.native-instruments.com/discussion/52487/maschine-2-4-0-a-new-playground-for-creators-and-developers">community.native-instruments.com</a></p>
+<br clear="all" />
+
 <h2>Audiofile Engineering Updates SoundEdit to Version 1.4.4 for macOS and Expands to iOS and iPadOS</h2>
 <a name="story-30476"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F1---a-band-heard-on-its-own.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audiofile Engineering has released SoundEdit version 1.4.4 for macOS, while also officially expanding the audio editor, sampler, and sample manager application to both the iPhone and iPad. The update introduces new loop-editing capabilities, persistent band listening switches, and enhanced waveform selection controls driven by knobs and controllers.</p><p>Recent previous updates leading up to version 1.4.4 brought expanded file streaming for lengthy recordings, automatic tempo detection, and support for larger WAV files exceeding four gigabytes. SoundEdit is available on the App Store as a free download featuring a fourteen-day trial followed by a one-time unlock purchase.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FAudio-Hertz-Launches-Mk.pre-Preamplifier-and-Drive-Module-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio Hertz has released Mo.pre, a new audio plugin that combines neural-modeled overdrive with a classic analog synthesizer-inspired resonant ladder filter. Designed to shape both the character and amount of distortion, the software features a dedicated Tone control and flexible processing options for modern music producers.</p><p>Additional features include a Peak switch for boosting resonance at the filter cutoff and an Auto Gain function to maintain consistent output levels. Users can also bypass the neural distortion models to use the filter section independently. The plugin supports major formats on Windows and macOS.</p>
 <p>Dec 15 · <a href="https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599">kvraudio.com</a> | <a href="https://audiohertz.com/product/mopre/">audiohertz.com</a></p>
-<br clear="all" />
-
-<h2>Bedroom Producers Blog Publishes Roundup of Unusual Free VST Plugins for 2026</h2>
-<a name="story-30342"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog-api.landr.com%2Fwp-content%2Fuploads%2F2024%2F05%2FBest-Free-Delay-VST-Plugins2024Featured.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bedroom Producers Blog has released a curated list detailing eleven of the most unusual free VST plugins introduced throughout 2026. The selection highlights innovative software instruments and audio effects that break away from traditional production tools to offer unique sound design capabilities.</p><p>The roundup covers experimental releases such as physical modeling synthesizers, chaotic modulation plugins utilizing non-repeating mathematical patterns, and unconventional distortion processors. Each featured entry provides producers with distinctive sonic textures and creative routing options without requiring financial investment.</p>
-<p>Dec 15 · <a href="https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/">bedroomproducersblog.com</a></p>
 <br clear="all" />
 
 ---
