@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-16T18:16:00+00:00</updated>
+  <updated>2026-12-16T19:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Report: Star Wars Knights of the Old Republic Remake Trailer Nearly Pulled From The Game Awards After Leak</title>
+    <link href="https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards" rel="alternate" />
+    <id>https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards::v242</id>
+    <published>2026-12-16T19:02:00+00:00</published>
+    <updated>2026-12-16T19:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FbYbR2F3Sis9F4FhAqer2RS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards">gamedeveloper.com</a> | <a href="https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak">bloomberg.com</a></small></p><hr/><p>According to a Bloomberg report, Saber Interactive’s newly revealed Star Wars: Knights of the Old Republic remake trailer nearly faced removal from The Game Awards after leaking early on the Xbox store. Host Geoff Keighley reportedly considered dropping the major presentation following the premature online leak.</p><p>The trailer was originally slated to serve as the event's final surprise before the Game of the Year award. Following the leak, organizers shifted an unrevealed Capcom title into the closing slot and demanded payment from Saber to maintain an earlier broadcast position during the live ceremony.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FbYbR2F3Sis9F4FhAqer2RS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 00:09 UTC | #30491</small>]]></content>
+  </entry>
   <entry>
     <title>1047 Games Publishes Postmortem on Splitgate and Empulse Struggles</title>
     <link href="https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment" rel="alternate" />

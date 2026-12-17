@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Report: Star Wars Knights of the Old Republic Remake Trailer Nearly Pulled From The Game Awards After Leak</h2>
+<a name="story-30491"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FbYbR2F3Sis9F4FhAqer2RS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>According to a Bloomberg report, Saber Interactive’s newly revealed Star Wars: Knights of the Old Republic remake trailer nearly faced removal from The Game Awards after leaking early on the Xbox store. Host Geoff Keighley reportedly considered dropping the major presentation following the premature online leak.</p><p>The trailer was originally slated to serve as the event's final surprise before the Game of the Year award. Following the leak, organizers shifted an unrevealed Capcom title into the closing slot and demanded payment from Saber to maintain an earlier broadcast position during the live ceremony.</p>
+<p>Dec 16 · <a href="https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards">gamedeveloper.com</a> | <a href="https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>1047 Games Publishes Postmortem on Splitgate and Empulse Struggles</h2>
 <a name="story-30488"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt43f191d7b77ed352%2F66d71f7e7c2beb1bac5b8e3c%2FSplitgate_2.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer 1047 Games has published a detailed postmortem examining the strategic missteps across its portfolio that resulted in severe layoffs and downsizing. Co-founders Ian Proulx and Nicholas Bagamian discussed overscoping issues with Splitgate 2 and the challenges faced by their shooter Empulse.</p><p>Following severe staffing reductions, the studio intends to pivot away from large live-service projects toward smaller indie titles. Additionally, Empulse will transition to a free-to-play model, with previous purchasers receiving the studio's next game at no additional cost.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30217"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.the-sun.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2023%2F12%2FENT_1878229362jpg-JS868435554.jpg%3Fstrip%3Dall%26w%3D960&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The US Supreme Court has declined to hear Apple's appeal challenging a trade tribunal's decision that led to an import ban on certain Apple Watch models. The dispute stems from a long-running patent infringement case involving medical technology company Masimo.</p><p>The refusal lets stand lower court rulings that upheld the International Trade Commission's import restrictions related to blood oxygen sensor technology. The ongoing legal battle highlights high-stakes intellectual property disputes in the consumer electronics and health technology sectors.</p>
 <p>Dec 14 · <a href="https://www.reuters.com/world/us-supreme-court-turns-down-apple-watch-import-ban-case-2026-12-14/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>2002 Independent Games Festival and Game Developers Choice Awards Winners Announced</h2>
-<a name="story-30257"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi1.ytimg.com%2Fvi%2Fd9OP7vnhbMM%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The 2002 Independent Games Festival and Game Developers Choice Awards ceremonies celebrated achievements across the video game industry, honoring standout independent and mainstream titles like Bad Milk, Grand Theft Auto III, and Ico during a joint event held at the San Jose Civic Auditorium in California.</p><p>Organized by the International Game Developers Association and Gamasutra, the event highlighted the expanding independent development community alongside peer-voted accolades for major studio releases, recognizing exceptional creative and technical contributions spanning game design, audio innovation, level design, and rookie studio achievements from the previous year.</p>
-<p>Dec 14 · <a href="https://www.youtube.com/watch?v=d9OP7vnhbMM">youtube.com</a> | <a href="https://gamedeveloper.com/game-platforms/2002-game-developers-choice-awards-recipients-named">gamedeveloper.com</a></p>
 <br clear="all" />
 
 ---
