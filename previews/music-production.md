@@ -8,6 +8,24 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Native Instruments Skanner XT Discounted to $5 at Plugin Boutique</h2>
+<a name="story-30582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.audiofanzine.com%2Fimages%2Fu%2Fproduct%2Fnormal%2Fnative-instruments-skanner-139426.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Plugin Boutique has introduced a discounted price for Native Instruments' Skanner XT virtual instrument, dropping the cost from $49 to $5 until January 4. The sound design tool combines sampling and synthesis, utilizing two oscillators to scan through audio files for dynamic textures and basses.</p><p>Skanner XT runs within Native Instruments' Reaktor or the free Reaktor Player environment, making it accessible to users without the full software suite. Known for its unpredictable and gritty soundscapes, the instrument provides electronic music producers with a distinct toolset for evolving pads and aggressive basslines.</p>
+<p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/native-instruments-skanner-xt-deal/">bedroomproducersblog.com</a> | <a href="https://www.pluginboutique.com/products/18568-Skanner-XT">pluginboutique.com</a></p>
+<br clear="all" />
+
+<h2>Cocon Free Plugin Host Runs 32-Bit VSTs in 64-Bit DAWs</h2>
+<a name="story-30583"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3uEEGGPy1m0%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>French developer Daniel Pompougnac (Le Barrail) has released Cocon, a free modular plugin host for Windows that lets 32-bit VST instruments and effects run inside 64-bit DAWs. Shipped as VST3 and CLAP, it loads a plugin's DLL directly from File Explorer and routes MIDI and audio via virtual cables within a savable rack.</p><p>Each plugin runs in a separate process, so a crash restarts without losing the session; interface zooming and legacy FXP presets and FXB banks are supported. Version 1.31 is a 10.9 MB ZIP requiring no registration, usable commercially, though Windows SmartScreen may flag the unsigned installer. The author demonstrates it with his own 2005 Edda plugin and updated Bigbadabom.</p>
+<p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/cocon-32-bit-converter/">bedroomproducersblog.com</a> | <a href="https://pompougnacdaniel.com/04pages/programmes/02_musique/00_indivi/cocon.html">pompougnacdaniel.com</a></p>
+<br clear="all" />
+
+<h2>STIMMVERK Free Vocal Synthesizer Plugin Released for Windows</h2>
+<a name="story-30584"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKlf36G87PGs%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developed by Alex Knip, STIMMVERK is a new free 64-bit VST3 vocal synthesizer plugin for Windows inspired by Florian Schneider’s modified Votrax speech synthesizer and the Robovox. The open-source instrument allows users to type lyrics in multiple languages and play them directly via MIDI within a digital audio workstation.</p><p>The plugin features an external input sidechain mode enabling users to route external synthesizer chords through its vocal tract emulation. It also includes a Robot mode for reading entire lines at a single pitch, and a choir control supporting up to 64 unison voices for rich choral textures.</p>
+<p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/">bedroomproducersblog.com</a> | <a href="https://alexknip-volgastimme.github.io/stimmverk.html">alexknip-volgastimme.github.io</a></p>
+<br clear="all" />
+
 <h2>Patchpool Releases Beds &amp; Pads Sound Library for UVI Falcon 27</h2>
 <a name="story-30585"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffs_beds_pads_main.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Patchpool has released Beds &amp; Pads, a new sound library designed specifically for UVI's Falcon 27 software instrument. Comprising 54 diverse presets, the collection spans atmospheric beds, cosmic textures, and lush cinematic pads tailored for a wide range of electronic and ambient musical production styles.</p><p>The library utilizes Falcon's Grains and Spectral Stretch oscillators alongside custom sample material. Each patch features multiple macro controls, split keyboard layouts, and tempo-synced modulations for dynamic performance control. The unencrypted content requires Falcon version 27.0.3 or higher and costs 29 euros.</p>
@@ -78,24 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30467"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fserenity-3-main.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Serenity 3 is a generative ambient instrument for Windows and macOS in VST3, AU and Standalone formats. It offers two modes: Generate, which plays evolving chords and melodies autonomously, and Perform, which follows chords played via MIDI keyboard, piano roll or eight chord pads. Output can be recorded as MIDI or exported to WAV, FLAC, OGG or multitrack MIDI.</p><p>Nine layers — drone, synth pad, choir, shimmer, texture, air, bass, Dreams and a bank of 67 sampled pads blended in pairs — combine with six nature sounds across 11 moods and 384 chord progressions. Tuning ranges from 20 to 2000 Hz, including 432 Hz, Solfeggio and chakra frequencies. Audio exports run from 1 minute to 3 hours; 134 presets ship. It follows Serenity SE and Serenity 2.</p>
 <p>Dec 16 · <a href="https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70620">kvraudio.com</a> | <a href="https://quietmusic.eu/plugins/serenity-3/">quietmusic.eu</a></p>
-<br clear="all" />
-
-<h2>Hidenori Matsuoka Releases Chord NOTE 8.9 with iPhone Duo Support</h2>
-<a name="story-30463"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fiphoneduo-2-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chord NOTE, the iOS chord notation app by Hidenori Matsuoka, has been updated to version 8.9, adding support for Apple's iPhone Duo and a resizable iPhone mode. The developer highlights Split View as particularly useful for users working across two displays.</p><p>The update also brings official iOS 27 and iPadOS 27 support, plus optimization for iOS 26 and iPadOS 26 and later. Remaining changes are maintenance-level: improved stability for the app's Sound Engine and Layout Engine. Chord NOTE has previously added iPad Slide Over and Split View support.</p>
-<p>Dec 16 · <a href="https://www.kvraudio.com/news/hidenori-matsuoka-updates-chord-note-to-v8-9---iphone-duo-support-70619?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70619">kvraudio.com</a> | <a href="https://therootage.com/blog/2026/12/16/chord-note-8-9-has-released/">therootage.com</a></p>
-<br clear="all" />
-
-<h2>IK Multimedia Releases TONEX Tube Screamer Collection</h2>
-<a name="story-30384"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftube_screamer_page_banner.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>IK Multimedia has launched the TONEX Tube Screamer Collection, an officially licensed release developed with Ibanez. The package features five parametric tone models with responsive pedal controls, alongside sixty V2 tone models captured from vintage units like the TS-808, ST9, TS10, and TS9.</p><p>Simultaneously, the company updated its TONEX Double Special Signature Collection with eight new parametric models based on vintage Dumble amplifiers. Additional updates include firmware enhancements for the TONEX Board, support within TONEX 2 Player, and the inclusion of White 2A and Black 76 leveling and limiting algorithms.</p>
-<p>Dec 16 · <a href="https://www.kvraudio.com/news/ik-multimedia-releases-tonex-tube-screamer-collection---five-ibanez-pedals-with-parametric-controls-70614?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70614">kvraudio.com</a> | <a href="https://ikmultimedia.com/en-us/products/tonex-tube-screamer">ikmultimedia.com</a></p>
-<br clear="all" />
-
-<h2>UVI Releases Toy Suite 2 Musical Toy Collection</h2>
-<a name="story-30352"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fts2_bannerkvr-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>UVI has released Toy Suite 2, an updated musical toy collection featuring over 500 hand-recorded acoustic and electronic toys. The software includes 127 new items, modernized engines for each instrument, and a multi-instrument feature that allows users to combine multiple toys and a drum machine into a cohesive band setup.</p><p>The library spans traditional acoustic items like toy pianos and music boxes, electronic gear such as home organs and drum machines, and specialized 8-bit and 16-bit vintage game console synths. Available at an introductory price through December 2026, the collection runs within the free UVI Player and Falcon environments.</p>
-<p>Dec 15 · <a href="https://www.kvraudio.com/news/uvi-releases-toy-suite-2---musical-toy-collection-70605?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70605">kvraudio.com</a> | <a href="https://www.uvi.net/toy-suite-2">uvi.net</a></p>
 <br clear="all" />
 
 ---

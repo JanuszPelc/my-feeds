@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Transluce Report Highlights Barriers to External AI Chatbot Safety Testing</h2>
+<a name="story-30581"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fentryandexitbarriers-230408190519-4e31ebd2%2F75%2FEntry-and-Exit-Barriers-pptx-4-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A new report from research non-profit Transluce finds that external evaluators lack the necessary access to thoroughly test consumer AI chatbots for risks like mental health impacts and addiction. Technical and legal barriers imposed by frontier labs prevent automated testing of products currently used by billions of people.</p><p>While some labs grant limited access for alignment research, independent safety evaluations remain rare and restricted. Transluce advocates for technical and legal safe harbors to allow accredited evaluators special access, noting that current internal testing leaves the public vulnerable to unverified risks.</p>
+<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/">techcrunch.com</a> | <a href="https://transluce.org/barriers">transluce.org</a></p>
+<br clear="all" />
+
 <h2>Google Requires Third-Party AI Agents to Use Workspace MCP Servers, With 30-Day Data Retention Limit</h2>
 <a name="story-30539"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftecadrise.ai%2Fimages%2Fblog%2Fgoogle-workspace-cli-architecture-diagram.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google's new Workspace AI Tools Addendum requires AI-driven tools accessing Gmail, Drive, and other Workspace data to connect through Google's Model Context Protocol (MCP) servers or the Workspace CLI rather than calling APIs directly, with enforcement starting February 1, 2027. Derived data such as vector embeddings, memory indexes, and user profiles may be retained for no more than 30 days.</p><p>From April 1, 2027, the free Standard Tier caps MCP usage at 5,000 requests per day per project per product, while the paid Scaled Tier bills Gmail, Calendar, and Drive MCP calls from the first request; Google says over 99% of developers fall within the free tier. User data can't be used for model training and must be deleted when access is revoked. Internal company agents are exempt, and it's unclear whether existing Claude or ChatGPT connectors need changes.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30461"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai-bot.cn%2Fwp-content%2Fuploads%2F2025%2F07%2FChatGPT-Agent-website.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI announced it reduced bot-blocking rates by more than half across the top one thousand websites over a two-week period in November. The company stated it has successfully persuaded a growing number of website owners to grant access to its ChatGPT artificial intelligence agents.</p><p>Despite these accessibility gains, major platforms such as Amazon, eBay, and United Airlines continue to fully block third-party agent access. Meanwhile, OpenAI is actively developing agent verification solutions to help manage site interactions and address ongoing security and control concerns raised by digital publishers.</p>
 <p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Cloudflare Releases 2026 Radar Year in Review</h2>
-<a name="story-30451"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.cloudflare.com%2F_image%3Fhref%3Dhttps%253A%252F%252Fblog.cloudflare.com%252F_emdash%252Fapi%252Fmedia%252Ffile%252F01M9XX56G1R12JXYNX5VFBT5ZZ.png%26w%3D715%26h%3D661%26f%3Dwebp%26fit%3Dcover%26position%3Dcenter&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cloudflare Radar published its 2026 year-in-review report, analyzing global internet traffic patterns through major events like the FIFA World Cup, the U.S. midterms, and a total solar eclipse. The report highlights how physical occurrences directly shape digital behavior, causing massive traffic surges or sudden drops as users looked away from screens.</p><p>Key findings reveal that automated bot requests surpassed human traffic, making up sixty percent of HTML requests on Cloudflare's network. Additionally, Anthropic's Claude overtook ChatGPT among AI agents, search and AI crawlers surged significantly, and Starlink emerged as a top internet provider across numerous countries.</p>
-<p>Dec 16 · <a href="https://blog.cloudflare.com/radar-2026-year-in-review/">blog.cloudflare.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>404 Media Offers Holiday Discount on Gift Subscriptions</h2>
+<a name="story-30576"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2F404year2-33-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Independent technology publication 404 Media is offering a limited-time twenty-five percent discount on annual gift subscriptions, reducing the price from one hundred dollars to seventy-five dollars. The holiday promotion aims to attract readers interested in investigative tech journalism, politics, and science ahead of the new year.</p><p>Gift recipients receive unlimited article access, commenting privileges, full-text RSS feeds, behind-the-scenes reporting insights, ad-free podcast access with bonus episodes, and entry to the Freedom of Information Act forum. Subscriptions directly fund the independent outlet's ongoing impact-driven investigations into consumer technology and corporate practices.</p>
+<p>Dec 17 · <a href="https://www.404media.co/give-the-gift-of-independent-tech-journalism/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Nvidia-Backed Neocloud Companies Nscale and Firmus Face Setbacks</h2>
 <a name="story-30543"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.techrepublic.com%2Fuploads%2F2026%2F03%2Funnamed-2026-03-11T003159.412-770x420.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia-backed neocloud and data center companies, including Nscale and Firmus, are encountering significant operational and financial setbacks. These mounting challenges are actively testing the chipmaker's financial and strategic support for the broader artificial intelligence infrastructure industry amid severe scaling hurdles.</p><p>For instance, Nscale recently paused construction on its West Virginia AI campus intended for Anthropic due to a funding crunch, alongside UK grid power delays and lost tenants. These developments raise critical questions about the sustainability of capital-intensive cloud providers relying on massive GPU deployments.</p>
@@ -41,7 +47,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>FT: Sergey Brin&#x27;s Growing Role in Google&#x27;s AI Strategy Prompted Departures of Jeff Dean and Noam Shazeer</h2>
 <a name="story-30533"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F07%2Fsergey-brin-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google co-founder Sergey Brin has become the pivotal figure in the company's AI strategy, steering it away from open-ended research toward commercial goals, according to people cited by the Financial Times. That shift prompted senior executives including long-time research chief Jeff Dean and Gemini co-lead Noam Shazeer to leave.</p><p>The reported departures form part of a broader 2026 AI reshuffle at Alphabet, with Dean and Gemini technical co-lead Oriol Vinyals founding a separate research venture and compute allocation decisions increasingly running through Brin. Because the account rests on unnamed sources, the specific claims about project cancellations and internal disagreements remain unconfirmed by Google.</p>
-<p>Dec 17 · <a href="https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0">ft.com</a></p>
+<p>Dec 17 · <a href="https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0">ft.com</a> | <a href="https://news.ycombinator.com/item?id=50933214">hacker news</a></p>
 <br clear="all" />
 
 <h2>X Money Now Available to All US Users, Including Free Accounts</h2>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30469"><img src="https://wsrv.nl/?url=https%3A%2F%2Foninvest.com%2Fog-image%3Ftitle%3DOver%2B%24120%2Bbillion%3A%2BOpenAI%2Bextends%2Blargest%2Bfunding%2Bround%2Bahead%2Bof%2Bexpected%2BIPO%26subTitle%3DNews%26entryImage%3Dhttps%3A%2F%2Foninvest.com%2Fuploads%2Fcropped-image-69c31bb5cbd4d.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI is encountering resistance from certain lenders as it attempts to expand its revolving credit facility ahead of a planned initial public offering. Sources familiar with the matter indicate that the artificial intelligence developer is seeking additional financial backing to support its operations.</p><p>The effort builds on previous credit arrangements secured by the firm to manage capital needs. As financial institutions evaluate the risks tied to massive technology market entries, negotiating supplementary funding presents ongoing hurdles for the company's upcoming public listing timeline.</p>
 <p>Dec 16 · <a href="https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/">reuters.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ymchks/exclusive_openai_faces_resistance_from_banks_in/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>Nvidia Appoints Rory Kelleher Healthcare VP Following Kimberly Powell Leave</h2>
-<a name="story-30458"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd.ibtimes.co.uk%2Fen%2Ffull%2F1847970%2Fnvidia-healthcare-executive-kimberly-powell.png%3Fw%3D736%26f%3D9e4e1960439b8d35ab6ed4e3b791a3eb&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia Corp. has appointed Rory Kelleher as vice president of healthcare on an interim basis, stepping in to assume responsibilities previously held by Kimberly Powell. Powell went on voluntary leave following recent media revelations regarding an alleged relationship with Nvidia Chief Executive Officer Jensen Huang.</p><p>The leadership shift marks a notable internal adjustment for the artificial intelligence chipmaker amid heightened corporate scrutiny surrounding executive conduct. Powell, a long-serving executive who previously spearheaded the company's extensive healthcare initiatives, has been temporarily removed from upcoming public speaking engagements during her leave.</p>
-<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp">bloomberg.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ymn7ta/nvidia_promotes_healthcare_executive_after_huang/">r/technology</a></p>
 <br clear="all" />
 
 ---

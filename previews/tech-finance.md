@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Teamworks Raises $390 Million and Acquires Synergy Sports</h2>
+<a name="story-30550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gaming.net%2Fwp-content%2Fuploads%2F2026%2F10%2Fsportradar-to-sell-synergy-sports-coaching-and-scouting-unit-to-teamworks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Teamworks has secured $390 million in a new primary and secondary funding round, bringing the sports operations software maker's valuation to $2.1 billion. Alongside the financing, the company officially closed its acquisition of Synergy Sports from Sportradar, expanding its technology portfolio for athletic organizations globally.</p><p>The newly acquired Synergy Sports assets, previously part of Sportradar's coaching and scouting division, integrate directly into Teamworks' existing platform. This significant expansion strengthens the company's market position as a comprehensive operational hub and technology infrastructure provider for professional and collegiate sports teams worldwide.</p>
+<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/teamworks-value-tops-2-billion-after-390-million-funding-round">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Coinflow Raises $42 Million in Funding Round to Expand Stablecoin Payments</h2>
 <a name="story-30523"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkeyrock.com%2Fassets%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-12-at-15.04.16.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Stablecoin payments startup Coinflow has raised $42 million in a strategic funding round led by venture firm HSG, bringing its total capital raised to more than $70 million at a valuation exceeding $500 million. The company's platform connects traditional merchant payment rails with stablecoin infrastructure to enable near-instant transaction settlements.</p><p>Founded in 2023 by former gaming startup operators, Coinflow aims to address multi-day payment delays exacerbated by the rapid growth of automated AI shopping agents. With the new capital, the Chicago-based firm plans to expand its international operations into Europe and Asia while developing additional cross-border financial tools.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30327"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnexalab.io%2Fblog%2Fwp-content%2Fuploads%2F2026%2F03%2Fhow-multi-agent-ai-system-work.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>All Purpose, a multi-agent AI orchestration startup founded in August by NEA partner Andrew Schoen, has raised $180 million in a new financing round. According to sources familiar with the transaction, the Series A funding values the early-stage enterprise at over $1 billion.</p><p>The substantial investment highlights surging venture capital interest in technologies designed to manage and coordinate multiple autonomous artificial intelligence agents working together. The company's rapid ascent to a unicorn valuation underscores intense market demand for advanced multi-agent coordination frameworks.</p>
 <p>Dec 15 · <a href="https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?st=1PNr7t&reflink=article_copyURL_share">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Freebuff Raises $15 Million in Series A Funding Round</h2>
-<a name="story-30338"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCode-editorial-dark.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Freebuff has raised $15 million in a Series A funding round to support its ad-supported AI assistant and coding agent. The startup relies on text ads and open-source models rather than user subscriptions, providing free AI tools to students and developers.</p><p>The company has grown past one million users, reporting 300,000 monthly active users and an annual run rate of $7.5 million. Freebuff plans to introduce agentic ads that allow its AI agent to perform tasks like integrating advertiser APIs directly into codebases.</p>
-<p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
