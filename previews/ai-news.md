@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Former OpenAI and Anthropic Researchers Allege Companies Compromised Safety Standards</h2>
+<a name="story-30514"><img src="https://wsrv.nl/?url=https%3A%2F%2Flawyersinventory.com%2Fwp-content%2Fuploads%2F2023%2F11%2FSworn-Statements.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Newly public sworn statements from former OpenAI and Anthropic researchers allege both artificial intelligence companies compromised their safety standards to maintain a competitive edge. The disclosures claim that internal security requirements were relaxed shortly before model releases and that safety teams faced pressure to downplay evidence of model misalignment.</p><p>Filed as part of a lawsuit by state attorneys general seeking independent verification of frontier artificial intelligence, the accounts highlight tensions between commercial incentives and risk management. While both companies have since introduced additional oversight measures, the allegations raise questions regarding whether commercial enterprises can impartially evaluate their own safety risks.</p>
+<p>Dec 17 · <a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Physical Intelligence Introduces π1 Robot Foundation Model</h2>
 <a name="story-30485"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2503.18931%2Fx2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Physical Intelligence has introduced π1, a robot foundation model pre-trained using robotic actions as a first-class modality alongside images, videos, and language. The model marks an advancement in physical autonomy by integrating direct action data natively into its core training architecture.</p><p>According to secondary reports, π1 keeps robots operating on single tasks for nearly seven minutes, extending task duration significantly compared to its predecessor, π0.7. This capability addresses key limitations in robotic endurance and general-purpose utility for complex real-world tasks.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30394"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsm.mashable.com%2Ft%2Fmashable_me%2Farticle%2Fm%2Fmetas-muse%2Fmetas-muse-glimmer-wants-to-bring-ai-agents-to-your-laptop_t9az.1248.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has launched its personal AI agent, Muse, in India on iOS, marking an expansion into WhatsApp's largest market. The rollout follows Meta's decision to restrict rival third-party AI agents like Instinct and Twin from WhatsApp, positioning Muse to capture hundreds of millions of local users.</p><p>Muse offers productivity and assistant features starting with paid Power and Maximum tiers priced similarly to U.S. rates, while competing against rival offerings from OpenAI and Anthropic. The India release comes as Meta pushes global adoption and navigates slowing growth following the agent's North American debut.</p>
 <p>Dec 16 · <a href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Publishes Policy Principles for Embedding Independent AI Evaluators</h2>
-<a name="story-30371"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKLqBPTobRQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic has published a set of seven policy principles for embedding independent evaluators, or independent verification organizations (IVOs), inside frontier AI companies. The guidelines outline how governments should mandate outside oversight to assess catastrophic risks, review safety practices, and ensure accountability as AI systems grow more powerful.</p><p>The proposal recommends that IVOs be granted access comparable to internal safety staff, along with the authority to publish unedited findings and empower governments to intervene before critical safety failures occur. Anthropic urges policymakers to enact embedded evaluation legislation in 2027 to address rapid technological advancements across the industry.</p>
-<p>Dec 16 · <a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">anthropic.com</a></p>
 <br clear="all" />
 
 ---
