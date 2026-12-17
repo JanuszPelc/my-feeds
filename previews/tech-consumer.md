@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Panic Lowers Price of Playdate Handheld Console to $199</h2>
+<a name="story-30504"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt73124657d70bb06e%2F69e2396ef56bbb9398296ea3%2FPlaydate_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Console manufacturer Panic has reduced the price of its portable Playdate device from $229 to $199 in the United States, alongside a restock. The price reduction is made possible by a new operational partnership with Teenage Engineering, which has taken over manufacturing, inventory, and warehousing duties for the platform.</p><p>Originally launched at $179 before a previous price increase, the Playdate features a unique mechanical crank and low memory requirements that shield it from broader component shortages. Panic describes the move as a device relaunch intended to increase accessibility as the platform prepares for expansion into European markets.</p>
+<p>Dec 16 · <a href="https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199">gamedeveloper.com</a> | <a href="https://news.play.date/news/better-than-back-in-stock/">news.play.date</a></p>
+<br clear="all" />
+
 <h2>Don&#x27;t Nod&#x27;s Lost Records: Bloom and Rage Set for Television Adaptation</h2>
 <a name="story-30497"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt566d7028cec47845%2F6b22de903576f29d219009d6%2Flostrecords.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Don't Nod's narrative adventure game Lost Records: Bloom &amp; Rage is being adapted into a television series by Warner Bros. Television. The two-part game, released in 2025, follows four teenage girls who experience a transformative summer in 1995 and reunite decades later to confront hidden secrets from their past.</p><p>This project marks the second adaptation of a Don't Nod title, following the television adaptation of Life Is Strange, which finished filming in October. Lee Toland Krieger is reportedly attached to the production, expanding the developer's intellectual properties into prestige live-action television format under Warner Bros.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30294"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZZI7DBWAAAzb3u%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Roblox is launching a test of pre-roll video advertisements for a small percentage of mobile users in free-to-play experiences. The skippable five-second ads will play during game loading screens, excluding Paid Access experiences and Roblox Plus subscribers, while offering creators a 70 percent revenue share.</p><p>Creators cannot opt out of the platform-wide rollout, which aims to create a consistent player experience. Roblox has provided testing tools in Roblox Studio so developers can adjust their game flows, as experiences load in the background while ads play and require neutral positioning upon entry.</p>
 <p>Dec 15 · <a href="https://gamesbeat.com/roblox-to-begin-serving-pre-roll-ads-to-players-on-december-15/">gamesbeat.com</a> | <a href="https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249">devforum.roblox.com</a></p>
-<br clear="all" />
-
-<h2>Producer Desmo Reimagines Lamb of God’s Laid to Rest in 8-Bit</h2>
-<a name="story-30319"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flamb-of-god-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Producer Desmo has shared an 8-bit electronic reimagining of Lamb of God's classic metal track Laid to Rest. Utilizing an Arturia MiniFreak and bitcrushed instrumentation, the viral video blends retro chiptune aesthetics with the aggressive drop-D riffing of the original 2004 recording from Ashes of the Wake.</p><p>The ambitious cover quickly amassed over one million views on Instagram, earning praise from fans who dubbed the style Nintendocore alongside a supportive nod from Lamb of God drummer Art Cruz. Desmo has since teased the possibility of completing the full track following overwhelming online demand.</p>
-<p>Dec 15 · <a href="https://musictech.com/news/music/you-need-to-hear-this-8-bit-reimagining-of-lamb-of-gods-laid-to-rest/">musictech.com</a> | <a href="https://www.instagram.com/reel/DgSk4sEhc61/">instagram.com</a></p>
 <br clear="all" />
 
 ---
