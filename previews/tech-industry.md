@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Free Returns and Their Impact on Online Shopping Decisions</h2>
+<a name="story-30498"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.7news.com.au%2Fpublication%2FC-7310827%2F55b758354fabbbfcc3fbb91ed60dfa887c1139a5.jpg%3Fimwidth%3D650%26impolicy%3Dsevennews_v2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Free return policies shift online shopping behavior by allowing consumers to defer final purchase choices until after products arrive at home. Rather than evaluating items prior to buying, as they do in physical stores, shoppers order multiple sizes or styles and complete their evaluation during an at-home trial phase.</p><p>Although free returns reduce purchase risk, returning items requires time and effort to repack, label, and drop off packages. Consequently, missed return deadlines often leave consumers paying for unwanted goods. Furthermore, high return rates generate environmental waste through excess packaging, emissions, and unresold inventory ending up in landfills.</p>
+<p>Dec 16 · <a href="https://theconversation.com/free-returns-let-online-shoppers-delay-their-final-purchase-decisions-changing-how-people-make-choices-297366">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Meta Faces Shortfalls on 2026 Data Center Capacity Targets</h2>
 <a name="story-30445"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b226c8de1d46fefaa27039a%2Fmaster%2Fw_2560%252Cc_limit%2FGettyImages-2290400797.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Internal documents reveal that Meta is projected to fall short of its 2026 data center computing capacity targets amid equipment delivery delays and design changes. Although the company initially aimed to bring 2.1 gigawatts online, supply chain bottlenecks and modifications have created significant operational hurdles.</p><p>The expansion challenges coincide with a cultural shift inside Meta's infrastructure division following the recruitment of several former Amazon Web Services executives. As CEO Mark Zuckerberg explores entering the commercial cloud computing market, employees face mounting pressure, increased spending scrutiny, and heightened performance expectations.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30345"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkingy.ai%2Fwp-content%2Fuploads%2F2025%2F07%2Fdownload-5-1-1024x576.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York Times Company has signed a multiyear artificial intelligence content licensing agreement with Google. The expanded commercial partnership allows Google to display real-time summaries and short excerpts of Times content across various AI products while utilizing the publisher's text to train its foundational models.</p><p>This agreement highlights the publisher's selective approach to artificial intelligence, balancing lucrative commercial licensing deals with major tech companies like Amazon against ongoing copyright lawsuits targeting unauthorized content scraping by firms including OpenAI, Microsoft, Perplexity, and Grok. Financial terms of the Google partnership were not publicly disclosed.</p>
 <p>Dec 15 · <a href="https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/">thewrap.com</a> | <a href="https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/">nytco.com</a></p>
-<br clear="all" />
-
-<h2>Tuesday Labs Positions Voxel Robot as Cuter Domestic Assistant</h2>
-<a name="story-30363"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_2429-rotated-e1797361385625.jpg%3Fw%3D668&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Tuesday Labs is developing a small humanoid robot named Voxel to serve as a domestic assistant capable of household chores. While the robot lacks full autonomy for complex tasks, its design prioritizes charm and expressive movement, utilizing Pixar-animated motions to encourage user engagement and anthropomorphization.</p><p>Despite skepticism surrounding the reliability and high cost of current home robotics, founder Ros Shinkle believes advances in physical AI models will eventually deliver functional software. Tuesday Labs plans to begin employee beta testing next year, aiming for commercial deliveries of the twenty-thousand-dollar robot by 2028.</p>
-<p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/">techcrunch.com</a> | <a href="https://tuesdaylabs.com/">tuesdaylabs.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-16T17:44:00+00:00</updated>
+  <updated>2026-12-16T19:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>AppLovin Offers $1.5 Billion to Acquire French Adtech Firm Criteo</title>
+    <link href="https://www.reuters.com/legal/transactional/applovin-offers-about-15-billion-french-adtech-firm-criteo-2026-12-16/" rel="alternate" />
+    <id>https://www.reuters.com/legal/transactional/applovin-offers-about-15-billion-french-adtech-firm-criteo-2026-12-16/::v242</id>
+    <published>2026-12-16T19:17:00+00:00</published>
+    <updated>2026-12-16T19:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fapp2top.ru%2Fwp-content%2Fuploads%2F2025%2F02%2FAppLovin.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/legal/transactional/applovin-offers-about-15-billion-french-adtech-firm-criteo-2026-12-16/">reuters.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/2144230/000119312526498574/d182469d425.htm">sec.gov</a></small></p><hr/><p>AppLovin has made a binding cash offer to acquire Paris-based advertising technology firm Criteo for $27.50 per share. The transaction values Criteo at approximately $1.5 billion in equity as the U.S.-based company looks to expand its footprint in the European market.</p><p>The proposed acquisition aligns with AppLovin's broader strategic growth plans within the digital advertising sector. Further details regarding the terms, put option agreements, and completion timelines are outlined in official regulatory filings submitted by both companies.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fapp2top.ru%2Fwp-content%2Fuploads%2F2025%2F02%2FAppLovin.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 00:54 UTC | #30456</small>]]></content>
+  </entry>
   <entry>
     <title>Databricks Raises $4 Billion at $236 Billion Valuation</title>
     <link href="https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?st=kR2HXs&amp;reflink=desktopwebshare_permalink" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Apple and Micron Partner on US-Made Memory for 5G Modems</h2>
+<a name="story-30454"><img src="https://wsrv.nl/?url=https%3A%2F%2Froyalexaminer.com%2Fwp-content%2Fuploads%2F2018%2F08%2Fmicron.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Apple and Micron have announced a partnership involving approximately $8.5 billion in financial commitments to develop and supply specialized memory for Apple's upcoming in-house 5G cellular modems. Production of the LPDDR5X memory is scheduled to begin in 2028 at Micron's manufacturing facility in Manassas, Virginia.</p><p>This collaboration marks a significant step in onshoring advanced semiconductor manufacturing for mobile hardware components within the United States. By securing domestic production capabilities for critical modem components, Apple aims to strengthen its supply chain resilience while supporting local technology manufacturing infrastructure.</p>
+<p>Dec 16 · <a href="https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/">apple.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ymkbwo/micron_and_apple_expand_partnership_with/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=50920167">hacker news</a></p>
+<br clear="all" />
+
 <h2>Report: Star Wars Knights of the Old Republic Remake Trailer Nearly Pulled From The Game Awards After Leak</h2>
 <a name="story-30491"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FbYbR2F3Sis9F4FhAqer2RS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>According to a Bloomberg report, Saber Interactive’s newly revealed Star Wars: Knights of the Old Republic remake trailer nearly faced removal from The Game Awards after leaking early on the Xbox store. Host Geoff Keighley reportedly considered dropping the major presentation following the premature online leak.</p><p>The trailer was originally slated to serve as the event's final surprise before the Game of the Year award. Following the leak, organizers shifted an unrevealed Capcom title into the closing slot and demanded payment from Saber to maintain an earlier broadcast position during the live ceremony.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30239"><img src="https://wsrv.nl/?url=https%3A%2F%2Fapi.backlinko.com%2Fapp%2Fuploads%2F2021%2F04%2Fpatreon-monthly-creators-earnings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Monetization platform Patreon has surpassed $13 billion in total payouts to creators since its 2013 launch, up from $10 billion a year prior. CEO Jack Conte stated that the company remains cash-flow positive following a workforce restructuring earlier this year that cut 20% of its staff.</p><p>Conte attributed the company's momentum to creators seeking reliable income amid challenges from social media algorithms and artificial intelligence. Patreon currently hosts over 300,000 active creators and 25 million paid memberships, while introducing discovery network features to help drive new subscriber growth across the platform.</p>
 <p>Dec 14 · <a href="https://variety.com/2026/digital/news/patreon-13-billion-paid-creators-jack-conte-1236972751/">variety.com</a></p>
-<br clear="all" />
-
-<h2>US Supreme Court Declines to Hear Apple Appeal on Watch Import Ban</h2>
-<a name="story-30217"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.the-sun.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2023%2F12%2FENT_1878229362jpg-JS868435554.jpg%3Fstrip%3Dall%26w%3D960&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The US Supreme Court has declined to hear Apple's appeal challenging a trade tribunal's decision that led to an import ban on certain Apple Watch models. The dispute stems from a long-running patent infringement case involving medical technology company Masimo.</p><p>The refusal lets stand lower court rulings that upheld the International Trade Commission's import restrictions related to blood oxygen sensor technology. The ongoing legal battle highlights high-stakes intellectual property disputes in the consumer electronics and health technology sectors.</p>
-<p>Dec 14 · <a href="https://www.reuters.com/world/us-supreme-court-turns-down-apple-watch-import-ban-case-2026-12-14/">reuters.com</a></p>
 <br clear="all" />
 
 ---
