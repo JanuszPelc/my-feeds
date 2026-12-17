@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>PJM Proposes Cancelling Its May 2027 Capacity Auction Amid Data Center Demand</h2>
+<a name="story-30532"><img src="https://wsrv.nl/?url=https%3A%2F%2Fampica.com%2Fwp-content%2Fuploads%2F2026%2F02%2FScreenshot-2026-02-26-at-83516-AM-1200x853.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>PJM Interconnection, the largest US power grid operator, is proposing to cancel its May 2027 capacity auction and hold more frequent auctions going forward, in an overhaul of how it secures power capacity to meet surging demand from data centers. The cancelled auction would have procured capacity for the 2030-31 delivery window.</p><p>The proposal comes amid a disputed auction schedule: PJM's board has said it is weighing postponing upcoming auctions to implement market reforms while proposing a prompt-auction framework, and only FERC can delay specific auctions. Consumer advocates have pressed FERC to postpone the schedule over affordability concerns, and recent PJM capacity prices have repeatedly hit the regulatory price cap.</p>
+<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction">bloomberg.com</a></p>
+<br clear="all" />
+
+<h2>FT: Sergey Brin&#x27;s Growing Role in Google&#x27;s AI Strategy Prompted Departures of Jeff Dean and Noam Shazeer</h2>
+<a name="story-30533"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F07%2Fsergey-brin-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google co-founder Sergey Brin has become the pivotal figure in the company's AI strategy, steering it away from open-ended research toward commercial goals, according to people cited by the Financial Times. That shift prompted senior executives including long-time research chief Jeff Dean and Gemini co-lead Noam Shazeer to leave.</p><p>The reported departures form part of a broader 2026 AI reshuffle at Alphabet, with Dean and Gemini technical co-lead Oriol Vinyals founding a separate research venture and compute allocation decisions increasingly running through Brin. Because the account rests on unnamed sources, the specific claims about project cancellations and internal disagreements remain unconfirmed by Google.</p>
+<p>Dec 17 · <a href="https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0">ft.com</a></p>
+<br clear="all" />
+
 <h2>X Money Now Available to All US Users, Including Free Accounts</h2>
 <a name="story-30528"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5mac.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2026%2F07%2Fxmoney.webp%3Fw%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>X announced December 16 that its X Money payment service is now open to all US users, including those without a paid X Premium subscription. The service previously launched in July after an invite-only beta, limited to Premium and Premium+ subscribers, and this expansion removes that paid-tier requirement.</p><p>sign-up requirements remain unchanged: US residency, age 18 or older, a verified US phone number, and an X account in good standing. Users can send money by X handle via the Money tab and get a virtual Visa debit card that works in Apple Wallet and with Apple Pay; a physical card is an optional, free add-on.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30439"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.abcotvs.com%2Fdip%2Fimages%2F20167060_121626-KABC-NVIDIA-CHIPS-BUST-FONTANA-TN-IMG.jpg%3Fw%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>California law enforcement recovered more than $200 million worth of stolen Nvidia chips from two tractor-trailers in Southern California. Authorities arrested two men in connection with the heist, describing the operation as the work of a sophisticated criminal syndicate targeting high-value technology cargo.</p><p>Police stopped one fleeing truck on a freeway while recovering the second trailer in Palmdale. The massive seizure highlights ongoing vulnerabilities and organized criminal threats facing the transportation of valuable artificial intelligence hardware and semiconductor supply chains across the region.</p>
 <p>Dec 16 · <a href="https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html?unlocked_article_code=1.YVE.fVdn.C18O4ua-NDQM&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Mira Murati Discusses Thinking Machines, Open-Weight AI, and Her Portrayal in Artificial</h2>
-<a name="story-30432"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b21d7ad870c429530d98523%2Fmaster%2Fw_2560%252Cc_limit%2FWATT_MiraMurati_2537.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In an interview, Thinking Machines cofounder Mira Murati discusses her startup's mission to build safe open-weight AI models that offer an alternative to centralized industry giants like OpenAI and Anthropic. She outlines the company's progress, including the release of the Inkling models and strong commercial traction.</p><p>Murati also addresses the internal turmoil surrounding her departure from OpenAI and her depiction in the film Artificial. She defends her actions during the leadership crisis, emphasizes the need for distributed decision-making in artificial intelligence development, and reflects on the challenges of maintaining idealistic startup values.</p>
-<p>Dec 16 · <a href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/">wired.com</a></p>
-<br clear="all" />
-
-<h2>Jeff Dean&#x27;s AI Startup Discovery Loop Targets $22 Billion Valuation</h2>
-<a name="story-30417"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F286%2F07f6d7f0ed8e11ed819979969b4b51e2%2FAINews3-1786005821461.jpg%3Fmode%3Dcrop%26crop%3Dfaces%26ar%3D2%3A1%26format%3Dauto%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Jeff Dean's artificial intelligence startup, Discovery Loop, is targeting a $22 billion pre-money valuation as it seeks to raise billions of dollars in new funding. The emerging research lab, cofounded by prominent former Google scientists, has not yet launched a commercial product or generated revenue.</p><p>The fundraising effort follows a $1.2 billion seed round closed earlier this month with backing from Radical Ventures, Khosla Ventures, and Alphabet. Although venture capital markets for artificial intelligence have recently cooled, the startup continues to command substantial investor interest for its automated research systems.</p>
-<p>Dec 16 · <a href="https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12">businessinsider.com</a></p>
 <br clear="all" />
 
 ---
