@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Coinflow Raises $42 Million in Funding Round to Expand Stablecoin Payments</h2>
+<a name="story-30523"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkeyrock.com%2Fassets%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-12-at-15.04.16.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Stablecoin payments startup Coinflow has raised $42 million in a strategic funding round led by venture firm HSG, bringing its total capital raised to more than $70 million at a valuation exceeding $500 million. The company's platform connects traditional merchant payment rails with stablecoin infrastructure to enable near-instant transaction settlements.</p><p>Founded in 2023 by former gaming startup operators, Coinflow aims to address multi-day payment delays exacerbated by the rapid growth of automated AI shopping agents. With the new capital, the Chicago-based firm plans to expand its international operations into Europe and Asia while developing additional cross-border financial tools.</p>
+<p>Dec 17 · <a href="https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/">fortune.com</a> | <a href="https://coinflow.cash/blog/42m-strategic-round/">coinflow.cash</a></p>
+<br clear="all" />
+
 <h2>Physical Intelligence Raises $1.5 Billion at $20.6 Billion Valuation</h2>
 <a name="story-30496"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.shellypalmer.com%2Fwp-content%2Fimages%2F2024%2F11%2Fphysical-intelligence-978x550.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Robotics AI startup Physical Intelligence has closed a $1.5 billion funding round led by Avenir and Lux Capital, raising its valuation to $20.6 billion. The financing follows a previous valuation of $11.5 billion earlier this year and coincides with the unveiling of its new π1 robot model.</p><p>The San Francisco-based company is developing general-purpose AI software designed to power robotic hardware across complex, long-horizon physical tasks. This latest capital infusion highlights surging investor enthusiasm and high valuation multiples within the robotics sector, despite the firm generating limited commercial revenue.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30338"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCode-editorial-dark.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Freebuff has raised $15 million in a Series A funding round to support its ad-supported AI assistant and coding agent. The startup relies on text ads and open-source models rather than user subscriptions, providing free AI tools to students and developers.</p><p>The company has grown past one million users, reporting 300,000 monthly active users and an annual run rate of $7.5 million. Freebuff plans to introduce agentic ads that allow its AI agent to perform tasks like integrating advertiser APIs directly into codebases.</p>
 <p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Neuralwatt Raises $7M Seed, Says Its Software Can Double Inference Capacity Without More Power</h2>
-<a name="story-30315"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69451759a4952bcf865fbb2d%2F6a3153bae7e93c72ec5ca8df_image%2B%283%29.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Neuralwatt, a two-year-old startup building software that helps data centers extract more AI inference from existing hardware, has raised $7 million in seed funding led by Blue Bear Capital, with participation from Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital, and Banyan Ventures. The company estimates its tools could double available compute capacity industry-wide without added power draw.</p><p>Its core product, Optimize, deploys custom power governors that adjust GPU energy draw every 100 milliseconds, exploiting the fact that chips are often more efficient below full capacity; uneven request volumes and non-urgent tasks allow slowdowns within response-time limits. In a trial with Mercury Computing and a large U.S. utility, servers cut power 23.3% with no service degradation. Co-founders Chad Gibson and Scott Chamberlain met at Microsoft; two further products, Deploy and Cloud, are in development.</p>
-<p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/">techcrunch.com</a> | <a href="https://neuralwatt.com/news/neuralwatt-secures-7m-seed-round-to-take-on-ais-power-crisis-by-unlocking-capacity-in-existing-data-centers">neuralwatt.com</a></p>
 <br clear="all" />
 
 ---
