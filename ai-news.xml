@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-16T19:43:00+00:00</updated>
+  <updated>2026-12-16T20:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Meta Brings Muse AI Agent to Smart Glasses in US Beta</title>
+    <link href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/::v242</id>
+    <published>2026-12-16T20:39:00+00:00</published>
+    <updated>2026-12-16T20:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.assettype.com%2Fgulfnews%2F2026-06-23%2Feor1fjsg%2FHLgVnYbkAAk5i2.jpg%3Fw%3D1200%26ar%3D40%3A21%26auto%3Dformat%2Ccompress%26ogImage%3Dtrue%26mode%3Dcrop%26enlarge%3Dtrue%26overlay%3Dfalse%26overlay_position%3Dbottom%26overlay_width%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/">techcrunch.com</a></small></p><hr/><p>Meta is rolling out its personal AI agent, Muse, to its smart glasses in a U.S. beta test. Users can interact with the agent using natural voice commands activated by a custom wake word. Muse integrates cross-device conversation histories and connects to third-party services for hands-free assistance.</p><p>The integration allows wearers to perform tasks like logging meals or querying about their surroundings using the glasses' camera and microphone. While the expansion enhances accessibility, the eyewear continues to face intense public scrutiny regarding privacy concerns, unauthorized recording, and the handling of sensitive training data by third-party contractors.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.assettype.com%2Fgulfnews%2F2026-06-23%2Feor1fjsg%2FHLgVnYbkAAk5i2.jpg%3Fw%3D1200%26ar%3D40%3A21%26auto%3Dformat%2Ccompress%26ogImage%3Dtrue%26mode%3Dcrop%26enlarge%3Dtrue%26overlay%3Dfalse%26overlay_position%3Dbottom%26overlay_width%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 02:03 UTC | #30501</small>]]></content>
+  </entry>
   <entry>
     <title>Replit Acquires Open-Source Coding Startup Cline</title>
     <link href="https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee" rel="alternate" />

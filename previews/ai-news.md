@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Meta Brings Muse AI Agent to Smart Glasses in US Beta</h2>
+<a name="story-30501"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.assettype.com%2Fgulfnews%2F2026-06-23%2Feor1fjsg%2FHLgVnYbkAAk5i2.jpg%3Fw%3D1200%26ar%3D40%3A21%26auto%3Dformat%2Ccompress%26ogImage%3Dtrue%26mode%3Dcrop%26enlarge%3Dtrue%26overlay%3Dfalse%26overlay_position%3Dbottom%26overlay_width%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta is rolling out its personal AI agent, Muse, to its smart glasses in a U.S. beta test. Users can interact with the agent using natural voice commands activated by a custom wake word. Muse integrates cross-device conversation histories and connects to third-party services for hands-free assistance.</p><p>The integration allows wearers to perform tasks like logging meals or querying about their surroundings using the glasses' camera and microphone. While the expansion enhances accessibility, the eyewear continues to face intense public scrutiny regarding privacy concerns, unauthorized recording, and the handling of sensitive training data by third-party contractors.</p>
+<p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Replit Acquires Open-Source Coding Startup Cline</h2>
 <a name="story-30460"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOa51RukJJjA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Replit has acquired open-source AI coding startup Cline in an all-stock deal reportedly valued near $110 million. The transaction brings Cline's entire team of 17 staffers to Replit while keeping the popular coding agent project open source under the Apache 2.0 license.</p><p>The acquisition serves as Replit's largest purchase to date as competition intensifies within the AI coding sector. Cline's technology enables developers to execute complex coding tasks locally or in the cloud using various AI models, bolstering Replit's enterprise software development capabilities.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30365"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQGFcYVUjxcT2A%2Farticle-cover_image-shrink_720_1280%2FB56Z66d.YLG0AU-%2F0%2F1781244885292%3Fe%3D2147483647%26v%3Dbeta%26t%3DAwA3iJ9Kp3aZ1ANIrLUFY8eOrsDrk2WjGUGZVxhTKgA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft Corporation’s AI assistant, Copilot, has surpassed 80 million active weekly commercial users across both its free and paid tiers. According to information shared during an internal staff meeting by a company executive, this figure represents more than double the user base recorded a year prior.</p><p>The milestone highlights rapid expansion for Microsoft's enterprise-focused artificial intelligence tools amid intense competition in the productivity software sector. While the company has previously disclosed figures for paying enterprise seats, the latest metric captures the combined scale of daily commercial adoption across its platform ecosystem.</p>
 <p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Google Updates Gemini for Mac with Apple App Integrations and Free Computer Use</h2>
-<a name="story-30362"><img src="https://wsrv.nl/?url=https%3A%2F%2Fappletoolbox.com%2Fwp-content%2Fuploads%2F2026%2F05%2FWhat-the-Gemini-Desktop-App-Will-Bring-to-Mac-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google is rolling out a major update for the Gemini desktop app on macOS, introducing direct integrations with Apple Calendar, Mail, Messages, Notes, and Reminders. The update allows Gemini to draft replies, surface information from text threads, and transform connected files into documents, spreadsheets, and interactive web applications.</p><p>Additionally, Gemini's computer use feature on macOS is now available for free in English across the US, India, Japan, and South Korea, removing previous subscription requirements. Simultaneously, the Windows app received a mini chat view via an Alt+G shortcut, window sharing capabilities, and local folder sandbox integration.</p>
-<p>Dec 15 · <a href="https://9to5google.com/2026/12/15/gemini-mac-messages-mail/">9to5google.com</a> | <a href="https://gemini.google/desktop/">gemini.google</a></p>
 <br clear="all" />
 
 ---
