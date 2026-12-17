@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-17T11:02:00+00:00</updated>
+  <updated>2026-12-17T13:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Arrakis Fictional World Helps Understand Planetary Habitability</title>
+    <link href="https://theconversation.com/dune-part-three-fictional-world-of-arrakis-helps-us-understand-what-allows-planets-to-support-life-298136" rel="alternate" />
+    <id>https://theconversation.com/dune-part-three-fictional-world-of-arrakis-helps-us-understand-what-allows-planets-to-support-life-298136::v242</id>
+    <published>2026-12-17T13:27:00+00:00</published>
+    <updated>2026-12-17T13:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F779299%2Foriginal%2Ffile-20261217-62-n639ft.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/dune-part-three-fictional-world-of-arrakis-helps-us-understand-what-allows-planets-to-support-life-298136">theconversation.com</a></small></p><hr/><p>The fictional desert planet Arrakis from the Dune franchise offers a unique case study for astronomers studying exoplanet habitability. While real-world scientists increasingly search for rocky worlds orbiting within stellar habitable zones, analyzing distant planets requires applying Earth-based geological models to understand complex atmospheric and environmental conditions.</p><p>Climate simulations and geological analyses of Arrakis suggest features like its mountainous north polar shield wall could be remnants of ancient glacial activity, supporting theories of a formerly wet planet. Researchers argue that examining such extreme fictional worlds expands our understanding of planetary evolution and what allows celestial bodies to support life.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F779299%2Foriginal%2Ffile-20261217-62-n639ft.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 18:36 UTC | #30574</small>]]></content>
+  </entry>
   <entry>
     <title>Benjamin Breen Discovers 1593 Shakespeare Lawsuit Using AI-Assisted Database</title>
     <link href="https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack" rel="alternate" />
