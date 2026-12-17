@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anna&#x27;s Archive Shuts Down Following Enforcement Action</h2>
+<a name="story-30535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techworm.net%2Fwp-content%2Fuploads%2F2022%2F11%2Fannas-archive.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anna's Archive has announced the permanent shutdown of its operations due to an apparent enforcement action that locked the team out of its servers and donation channels. Without server access or data, the site cannot continue, though volunteers and companies have backed up most of the content for long-term preservation.</p><p>The project's remaining savings will be directed toward data preservation, and donations will not be refunded. The team noted that any future communications will be authenticated using a provided PGP public key, and cautioned users against fraudulent sites using the name without proper verification.</p>
+<p>Dec 17 · <a href="https://annas-archive.gl/">annas-archive.gl</a> | <a href="https://news.ycombinator.com/item?id=50924202">hacker news</a></p>
+<br clear="all" />
+
 <h2>Anthropic in Talks with Goldman Sachs and Apollo for $17 Billion Nvidia Chip Debt Deal</h2>
 <a name="story-30482"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA29QK3y.img%3Fw%3D1910%26h%3D1000%26m%3D4%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic is currently in discussions with lenders, including Goldman Sachs and Apollo Global Management, to secure approximately $17 billion in financing. The debt package is intended to fund major purchases of artificial intelligence hardware manufactured by Nvidia Corp. to expand the AI startup's computing capacity.</p><p>This proposed transaction represents the inaugural financing agreement stemming from a broader $500 billion infrastructure partnership that Nvidia unveiled earlier in August. That expansive initiative relies on multiple major financial institutions to mobilize third-party capital and support the rapid scaling of advanced AI hardware systems.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30406"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jonesday.com%2F-%2Fmedia%2Fimages%2Fpublications%2F2023%2F04%2Fcommerce-publishes-proposed-rule-setting-conditions-for-use-of-chips-funding%2Farticleimage%2Fcommercereleaseschipsactstrategyalert_social.jpeg%3Frev%3D642223dabff14f73afe5aaee59ed5c7e%26la%3Den%26h%3D800%26w%3D1600%26hash%3D566EF562D0DAA5FFA2176C428AB89079&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Oracle's quarterly 10-Q, filed December 15, discloses that the company will return about $13.3 billion of customer prepayments tied to cloud contracts it abandoned after the US Commerce Department's November rule restricted Chinese companies' access to advanced chips hosted overseas. The total splits into $6.5 billion refundable within a year and $6.8 billion beyond.</p><p>The refunds follow cancellation of large AI deals, including a roughly $7 billion Tencent chip lease, and contributed to remaining performance obligations falling $26 billion to $638 billion despite $42 billion in new cloud contracts. New financing prepayments dropped sharply and free cash flow was negative $24.4 billion, testing the prepayment model underpinning Oracle's AI buildout.</p>
 <p>Dec 16 · <a href="https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01">ft.com</a> | <a href="https://investor.oracle.com/sec-filings/default.aspx">investor.oracle.com</a></p>
-<br clear="all" />
-
-<h2>Fireworks AI Nears $32 Billion Valuation in Funding Round</h2>
-<a name="story-30399"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.cryptobriefing.com%2Fwp-content%2Fuploads%2F2026%2F05%2F26203322%2Ffireworks-ai-has-a-valuation-of-552-million-ukrainians-among-2-1-800x420.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Fireworks AI, a startup that helps developers run and train open-source models, is reportedly in talks to raise a new funding round at a valuation of approximately $32 billion. The potential deal marks a significant increase from its $17.5 billion valuation achieved in July following a major financing round.</p><p>The upcoming financing round is reportedly being led by Atreides Management and Valor Equity Partners. This rapid valuation growth highlights surging enterprise demand for artificial intelligence inference and open-source infrastructure tools as competitive pressures continue to intensify across the broader technology sector.</p>
-<p>Dec 16 · <a href="https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor">theinformation.com</a></p>
 <br clear="all" />
 
 ---
