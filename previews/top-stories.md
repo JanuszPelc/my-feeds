@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Anna&#x27;s Archive Shuts Down Following Enforcement Action</h2>
 <a name="story-30535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techworm.net%2Fwp-content%2Fuploads%2F2022%2F11%2Fannas-archive.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anna's Archive has announced the permanent shutdown of its operations due to an apparent enforcement action that locked the team out of its servers and donation channels. Without server access or data, the site cannot continue, though volunteers and companies have backed up most of the content for long-term preservation.</p><p>The project's remaining savings will be directed toward data preservation, and donations will not be refunded. The team noted that any future communications will be authenticated using a provided PGP public key, and cautioned users against fraudulent sites using the name without proper verification.</p>
-<p>Dec 17 · <a href="https://annas-archive.gl/">annas-archive.gl</a> | <a href="https://news.ycombinator.com/item?id=50924202">hacker news</a></p>
+<p>Dec 17 · <a href="https://annas-archive.gl/">annas-archive.gl</a> | <a href="https://www.reddit.com/r/technology/comments/1ymmkyz/annas_archive_shuts_down_following_suspected/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50924202">hacker news</a></p>
 <br clear="all" />
 
 <h2><img src="../images/tech-finance.png" width="28" align="texttop" /> &nbsp;Oracle Says Its AI Build-Out Is Fully Funded Through Fiscal 2030</h2>
