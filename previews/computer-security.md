@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Resy Platform Suffers Outage Following Detection of Suspicious Activity</h2>
+<a name="story-30522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fposts%2F2026%2F12%2F16%2FResy-app-outage.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Restaurant reservation platform Resy experienced widespread service disruptions across its app, website, and management software after detecting suspicious activity on its systems. The platform was taken offline as a proactive security measure, impacting thousands of clients and diners attempting to manage or book reservations.</p><p>The company began gradually restoring service following the security incident. The outage disrupted operations for numerous restaurants that rely on the system for daily seating, highlighting vulnerabilities in widely used digital hospitality infrastructure.</p>
+<p>Dec 17 · <a href="https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>CVE-2026-145930 &#x27;Dirty Wrap&#x27; Linux Privilege Escalation Disclosed</h2>
 <a name="story-30551"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1000%2Cheight%3D420%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdohyeontech.github.io%2Fassets%2Fimages%2Fthumb_dirty_wrap_ktls_page_cache_en.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researcher Juan Agustin Niccolini disclosed CVE-2026-145930, a high-severity local privilege escalation vulnerability dubbed "Dirty Wrap" affecting the Linux kernel's TLS module. The flaw enables unprivileged users to overwrite the page cache of readable files, facilitating complete host compromise through deterministic exploitation of programs like /bin/su.</p><p>Introduced in kernel version 4.20 and patched in version 7.4-rc6 alongside stable backports, the vulnerability stems from a kTLS copy cursor flaw during memory ring wrapping. Because certain Linux distributions automatically load the TLS module at boot, affected systems face significant risks within container environments requiring immediate mitigation.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>HashiCorp Reports Service Degradation Affecting HCP Vault Dedicated Functions</h2>
 <p>HashiCorp identified a temporary service degradation affecting select functions across HCP Vault Dedicated environments. Although existing production clusters and disaster recovery failovers continue to operate normally, users cannot currently create new clusters, expand existing infrastructure, restore instances from backups, execute upgrades, or switch back following a failover.</p><p>The disruption temporarily restricts administrative and lifecycle management capabilities, though core data workloads remain functional. Customers affected by the outage must rely on existing fault-tolerant configurations and regional setups while waiting for HashiCorp engineering teams to resolve the underlying platform issues and restore full control-plane functionality.</p>
 <p>Dec 14 · <a href="https://status.hashicorp.com">status.hashicorp.com</a> | <a href="https://news.ycombinator.com/item?id=50889233">hacker news</a></p>
-<br clear="all" />
-
-<h2>UK Prime Minister Says Russia&#x27;s FSB Behind Summer Energy Infrastructure Cyberattack</h2>
-<a name="story-30216"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.inkorr.com%2Fuploads%2Fnai_1776294774_69e01b76b7242.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>UK Prime Minister Andy Burnham stated that the government is almost certain Russia's FSB security service was behind a cyberattack on British energy infrastructure over the summer. He characterized the operation as a first, highlighting an escalation in Moscow's hybrid warfare campaign against the United Kingdom.</p><p>The attribution follows growing international concerns regarding state-sponsored digital espionage and cyber operations targeting critical national infrastructure across Europe. Officials continue to urge energy sector operators and allied nations to bolster cyber defenses against evolving intelligence-linked threats.</p>
-<p>Dec 14 · <a href="https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31">ft.com</a></p>
 <br clear="all" />
 
 ---
