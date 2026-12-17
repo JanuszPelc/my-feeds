@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Xkcd Releases Internet Friends Comic</h2>
+<a name="story-30540"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.dailykos.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fimage_483f60.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Webcomic creator XKCD has released a new strip titled "Internet Friends," which explores the humorous complexities of digital relationships. The artwork examines how individuals connect, communicate, and perceive one another across various online platforms and virtual environments, highlighting the quirks of modern virtual socialization.</p><p>The release continues the long-running webcomic's tradition of publishing regular strips touching on computer science, mathematics, science, and pop culture. Readers can view the new installment directly on the official website alongside the creator's extensive archive of previous comics and interactive features.</p>
+<p>Dec 17 · <a href="https://xkcd.com/3338/">xkcd.com</a> | <a href="https://lobste.rs/s/zxir67/internet_friends">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50924121">hacker news</a></p>
+<br clear="all" />
+
 <h2>Own Your Phone Campaign Pushes for EU Device Ownership Legislation</h2>
 <a name="story-30534"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ownyourphone.org%2Fhero-phone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Own Your Phone campaign is preparing a European Citizens' Initiative to demand binding European Union legislation that guarantees unhindered bootloader unlocking and software freedom on consumer hardware. The initiative aims to combat planned obsolescence, reduce electronic waste, and restore true digital property rights for device purchasers.</p><p>Activists argue that locked bootloaders and closed hardware attestations, such as Google Play Integrity, prevent users from installing alternative operating systems and accessing essential banking or public services. By requiring unconditional bootloader unlocking and banning restrictions, the campaign seeks to protect independent developers and extend device longevity.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30324"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.tomshw.it%2Fstorage%2Fmedia%2F2026%2F02%2F84737%2Fmac-mini-made-in-usa-apple-apre-la-produzione-a-houston-2026-02hhbeiptqgikea4qRtja.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has begun shipping Mac mini computers assembled at its Houston, Texas facility to U.S. customers. Powered by M6 and M5 Pro chips, the desktops represent a major step in the company's domestic manufacturing efforts following a facility expansion announced earlier in the year.</p><p>The Houston site also houses an Advanced Manufacturing Center and follows Apple's $600 billion U.S. investment pledge. While domestic production expands for computers and AI servers, the company continues to navigate international supply chains and trade discussions regarding its overseas manufacturing operations.</p>
 <p>Dec 15 · <a href="https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html">cnbc.com</a> | <a href="https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/">apple.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ylfsdc/apple_begins_mac_mini_final_assembly_in_houston/">r/apple</a></p>
-<br clear="all" />
-
-<h2>007 First Light Exceeds 5 Million Copies Sold</h2>
-<a name="story-30347"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt29dd4b5d48c1fd8d%2F6a197e638bc1ea7b224df755%2FBond_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer IO Interactive announced that its 2026 action-adventure game 007 First Light has surpassed five million copies sold globally across all platforms since launching in May. The studio also revealed plans for upcoming downloadable content.</p><p>The initial expansion, titled Crown of Aleph, is scheduled to launch in February 2027. It will introduce a new mission featuring musician Doja Cat alongside returning actor Lenny Kravitz reprising his role as Bawma.</p>
-<p>Dec 15 · <a href="https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold">gamedeveloper.com</a> | <a href="https://ioi.dk/007firstlightgame/news/2026/crown-of-aleph-is-launching-in-february-2027">ioi.dk</a></p>
 <br clear="all" />
 
 ---
