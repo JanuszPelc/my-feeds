@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>CVE-2026-145930 &#x27;Dirty Wrap&#x27; Linux Privilege Escalation Disclosed</h2>
+<a name="story-30551"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D1000%2Cheight%3D420%2Cfit%3Dcover%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdohyeontech.github.io%2Fassets%2Fimages%2Fthumb_dirty_wrap_ktls_page_cache_en.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researcher Juan Agustin Niccolini disclosed CVE-2026-145930, a high-severity local privilege escalation vulnerability dubbed "Dirty Wrap" affecting the Linux kernel's TLS module. The flaw enables unprivileged users to overwrite the page cache of readable files, facilitating complete host compromise through deterministic exploitation of programs like /bin/su.</p><p>Introduced in kernel version 4.20 and patched in version 7.4-rc6 alongside stable backports, the vulnerability stems from a kTLS copy cursor flaw during memory ring wrapping. Because certain Linux distributions automatically load the TLS module at boot, affected systems face significant risks within container environments requiring immediate mitigation.</p>
+<p>Dec 17 · <a href="https://seclists.org/oss-sec/2026/q4/1214">seclists.org</a> | <a href="https://agus.red/DirtyWrap">agus.red</a> | <a href="https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50928210">hacker news</a></p>
+<br clear="all" />
+
 <h2>Robur Adds Network Offloads to Solo5, Raising Unikernel Throughput Tenfold</h2>
 <a name="story-30515"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.cloudkernels.net%2Fstatic%2Frumprun-solo5-high.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Robur reports adding network offload support to Solo5 and its OCaml stack (mkernel, utcp, mnet), covering TCP checksum offload, GRO/GSO and TSO segmentation. With solo5-hvt using tap interfaces, throughput rose from roughly 2–3 Gbits/sec to 23.5 Gbits/sec receive and 9.7 Gbits/sec transmit; an earlier virtqueues-style net-ring change lifted it from about 0.7 to 2–3 Gbits/sec.</p><p>Compared against Unikraft with lwIP running iperf3 (20.7 Gbits/sec rx, 4.5 Gbits/sec tx), Solo5 is ahead on transmit, partly because lwIP's glue does not use TSO; Unikraft reaches higher figures with vhost-net, which moves the I/O thread into host kernel space at the cost of isolation. The post argues improving Solo5 beats adopting a new backend, with USO, WireGuard and multi-core support as next steps.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30216"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.inkorr.com%2Fuploads%2Fnai_1776294774_69e01b76b7242.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UK Prime Minister Andy Burnham stated that the government is almost certain Russia's FSB security service was behind a cyberattack on British energy infrastructure over the summer. He characterized the operation as a first, highlighting an escalation in Moscow's hybrid warfare campaign against the United Kingdom.</p><p>The attribution follows growing international concerns regarding state-sponsored digital espionage and cyber operations targeting critical national infrastructure across Europe. Officials continue to urge energy sector operators and allied nations to bolster cyber defenses against evolving intelligence-linked threats.</p>
 <p>Dec 14 · <a href="https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31">ft.com</a></p>
-<br clear="all" />
-
-<h2>DN42 Gitea Instance Targeted by LLM-Driven Spam Bot</h2>
-<a name="story-30248"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdn42.burble.com%2Fadditional%2Fhorb%2FWAF.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In November 2026, an aggressive, seemingly LLM-driven spam bot targeted the dn42 registry's public Gitea instance. The automated attacker bypassed traditional security defenses by rapidly registering multiple accounts and flooding available public repositories, issues, and merge requests with promotional click-farm spam.</p><p>Although custom web application firewall checks and a newly deployed verification code matrix successfully blocked entry, the persistent bot repeatedly leaked surreal prompt instructions, gibberish poetry, system directives, and prompt-injection text directly into the registration form's username field throughout dozens of failed attempts.</p>
-<p>Dec 14 · <a href="https://dn42.burble.com/additional/horb/">dn42.burble.com</a> | <a href="https://lobste.rs/s/bbxemn/horb_mivvel">lobsters</a></p>
 <br clear="all" />
 
 ---
