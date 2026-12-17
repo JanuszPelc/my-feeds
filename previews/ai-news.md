@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Physical Intelligence Introduces π1 Robot Foundation Model</h2>
+<a name="story-30485"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2503.18931%2Fx2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Physical Intelligence has introduced π1, a robot foundation model pre-trained using robotic actions as a first-class modality alongside images, videos, and language. The model marks an advancement in physical autonomy by integrating direct action data natively into its core training architecture.</p><p>According to secondary reports, π1 keeps robots operating on single tasks for nearly seven minutes, extending task duration significantly compared to its predecessor, π0.7. This capability addresses key limitations in robotic endurance and general-purpose utility for complex real-world tasks.</p>
+<p>Dec 16 · <a href="https://www.pi.website/blog/pi1">pi.website</a></p>
+<br clear="all" />
+
 <h2>Anthropic and Arm Partner on Model Hardware Standard for AI Agents</h2>
 <a name="story-30474"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcthcommunity.com%2Fnews%2Fanthropic-model-hardware-standard%2Fcover-en.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic PBC and Arm Holdings Plc are co-developing the Model Hardware Standard, a shared software specification designed to allow artificial intelligence agents to safely operate physical equipment. The initiative targets specialized environments such as laboratories and manufacturing facilities, enabling automated control of devices like microscopes and robotic arms.</p><p>Anthropic reports that approximately 200 customers currently utilize the standard. The joint collaboration aims to streamline how artificial intelligence models connect with machine hardware while addressing safety and regulatory compliance requirements for automated industrial and scientific applications, marking a significant step into physical artificial intelligence integration.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30371"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKLqBPTobRQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has published a set of seven policy principles for embedding independent evaluators, or independent verification organizations (IVOs), inside frontier AI companies. The guidelines outline how governments should mandate outside oversight to assess catastrophic risks, review safety practices, and ensure accountability as AI systems grow more powerful.</p><p>The proposal recommends that IVOs be granted access comparable to internal safety staff, along with the authority to publish unedited findings and empower governments to intervene before critical safety failures occur. Anthropic urges policymakers to enact embedded evaluation legislation in 2027 to address rapid technological advancements across the industry.</p>
 <p>Dec 16 · <a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">anthropic.com</a></p>
-<br clear="all" />
-
-<h2>Google Announces Gemini Decision 2 Frontier Decision Model</h2>
-<a name="story-30370"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftokens.bd%2Fmedia%2Fcms-assets%2Fuploads%2F1794457785053-73d2bd97-gemini-decision-1-decisions-api-cover-2026.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has released Gemini Decision 2, a new decision model designed to evaluate text, images, audio, video, and PDF inputs directly into probability scores for fixed questions. Tying for the top spot on the Artificial Analysis Decision Index with a score of 79, the model delivers faster performance and lower latency.</p><p>Available through Google AI Studio and Gemini for business via the Decisions API, the model costs $0.10 per one million input tokens with zero output token fees. Improvements focus on multi-step reasoning, long-context document evaluation, complex knowledge tasks, agentic routing, and in-context ranking for production workflows.</p>
-<p>Dec 16 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">blog.google</a> | <a href="https://news.ycombinator.com/item?id=50911482">hacker news</a></p>
 <br clear="all" />
 
 ---
