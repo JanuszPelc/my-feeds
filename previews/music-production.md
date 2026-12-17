@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Patchpool Releases Beds &amp; Pads Sound Library for UVI Falcon 27</h2>
+<a name="story-30585"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffs_beds_pads_main.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Patchpool has released Beds &amp; Pads, a new sound library designed specifically for UVI's Falcon 27 software instrument. Comprising 54 diverse presets, the collection spans atmospheric beds, cosmic textures, and lush cinematic pads tailored for a wide range of electronic and ambient musical production styles.</p><p>The library utilizes Falcon's Grains and Spectral Stretch oscillators alongside custom sample material. Each patch features multiple macro controls, split keyboard layouts, and tempo-synced modulations for dynamic performance control. The unencrypted content requires Falcon version 27.0.3 or higher and costs 29 euros.</p>
+<p>Dec 17 · <a href="https://www.kvraudio.com/news/patchpool-releases-beds-and-pads-for-falcon-27-70657?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70657">kvraudio.com</a> | <a href="https://www.patchpool.net/falcon_singles_electronic.html">patchpool.net</a></p>
+<br clear="all" />
+
 <h2>Native Instruments Releases Maschine+ OS 2.4</h2>
 <a name="story-30555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmaschine-plus-groovebox-closeup.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Native Instruments has released Maschine+ OS 2.4, a major update introducing an official Model Context Protocol server. This allows AI agents like Claude to build clips, load instruments, and control the standalone groovebox using plain-language requests, generating standard projects that remain fully functional without a computer connection.</p><p>The update also enables Lua controller scripts and display skins loaded from an SD card, alongside support for third-party Linux x86-64 VST plugins. Accessible via a new Advanced Settings page behind an opt-in unlock, the firmware includes root SSH access for custom development and Maschine version 3.7.3 improvements.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30352"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fts2_bannerkvr-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>UVI has released Toy Suite 2, an updated musical toy collection featuring over 500 hand-recorded acoustic and electronic toys. The software includes 127 new items, modernized engines for each instrument, and a multi-instrument feature that allows users to combine multiple toys and a drum machine into a cohesive band setup.</p><p>The library spans traditional acoustic items like toy pianos and music boxes, electronic gear such as home organs and drum machines, and specialized 8-bit and 16-bit vintage game console synths. Available at an introductory price through December 2026, the collection runs within the free UVI Player and Falcon environments.</p>
 <p>Dec 15 · <a href="https://www.kvraudio.com/news/uvi-releases-toy-suite-2---musical-toy-collection-70605?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70605">kvraudio.com</a> | <a href="https://www.uvi.net/toy-suite-2">uvi.net</a></p>
-<br clear="all" />
-
-<h2>Audio Hertz Releases Mo.pre Ladder Filter and Distortion Plugin</h2>
-<a name="story-30343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FAudio-Hertz-Launches-Mk.pre-Preamplifier-and-Drive-Module-Plugin-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Audio Hertz has released Mo.pre, a new audio plugin that combines neural-modeled overdrive with a classic analog synthesizer-inspired resonant ladder filter. Designed to shape both the character and amount of distortion, the software features a dedicated Tone control and flexible processing options for modern music producers.</p><p>Additional features include a Peak switch for boosting resonance at the filter cutoff and an Auto Gain function to maintain consistent output levels. Users can also bypass the neural distortion models to use the filter section independently. The plugin supports major formats on Windows and macOS.</p>
-<p>Dec 15 · <a href="https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599">kvraudio.com</a> | <a href="https://audiohertz.com/product/mopre/">audiohertz.com</a></p>
 <br clear="all" />
 
 ---
