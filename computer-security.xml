@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-17T05:16:00+00:00</updated>
+  <updated>2026-12-17T11:00:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>NYT Interviews: 14 of 21 Hacking Groups Used AI in Attacks</title>
+    <link href="https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&amp;smid=nytcore-ios-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&amp;smid=nytcore-ios-share::v242</id>
+    <published>2026-12-17T11:00:00+00:00</published>
+    <updated>2026-12-17T11:00:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fquantum-cyber-ai.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fai-assisted-hacking-header.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&smid=nytcore-ios-share">nytimes.com</a></small></p><hr/><p>Reporters for The New York Times interviewed representatives of 21 hacking groups, and representatives of 14 confirmed they used artificial intelligence in their operations. The groups describe using AI to identify easy targets, extract compromising information on victims, and pressure patients and consumers into paying ransoms, with automation handling many previously manual steps of the attack chain.</p><p>The interviews offer direct testimony from cybercriminals rather than security-vendor telemetry, a rarer source for this topic. Related reporting in the same period — including Anthropic's account of a single AI-automated extortion campaign against at least 17 companies and a CrowdStrike finding on AI-assisted groups — points to the same trend of lower-skill, higher-volume AI-enabled extortion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fquantum-cyber-ai.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fai-assisted-hacking-header.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 17:46 UTC | #30546</small>]]></content>
+  </entry>
   <entry>
     <title>Resy Platform Suffers Outage Following Detection of Suspicious Activity</title>
     <link href="https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html" rel="alternate" />

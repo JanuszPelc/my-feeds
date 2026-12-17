@@ -3,9 +3,27 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-17T10:56:00+00:00</updated>
+  <updated>2026-12-17T10:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia-Backed Neocloud Companies Nscale and Firmus Face Setbacks</title>
+    <link href="https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157" rel="alternate" />
+    <id>https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157::v242</id>
+    <published>2026-12-17T10:59:00+00:00</published>
+    <updated>2026-12-17T10:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.techrepublic.com%2Fuploads%2F2026%2F03%2Funnamed-2026-03-11T003159.412-770x420.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157">ft.com</a></small></p><hr/><p>Nvidia-backed neocloud and data center companies, including Nscale and Firmus, are encountering significant operational and financial setbacks. These mounting challenges are actively testing the chipmaker's financial and strategic support for the broader artificial intelligence infrastructure industry amid severe scaling hurdles.</p><p>For instance, Nscale recently paused construction on its West Virginia AI campus intended for Anthropic due to a funding crunch, alongside UK grid power delays and lost tenants. These developments raise critical questions about the sustainability of capital-intensive cloud providers relying on massive GPU deployments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.techrepublic.com%2Fuploads%2F2026%2F03%2Funnamed-2026-03-11T003159.412-770x420.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 17:41 UTC | #30543</small>]]></content>
+  </entry>
+  <entry>
+    <title>Intel Collaborates With Toray Engineering on Custom Bonding Machines for AI Chip Packaging</title>
+    <link href="https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck" rel="alternate" />
+    <id>https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck::v242</id>
+    <published>2026-12-17T10:58:00+00:00</published>
+    <updated>2026-12-17T10:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Findenatech.com%2Fwp-content%2Fuploads%2F2021%2F12%2FBOD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck">asia.nikkei.com</a></small></p><hr/><p>Intel is collaborating with Japan-based Toray Engineering to develop custom bonding machines aimed at expanding production capacity for advanced semiconductor packaging. This critical technology is increasingly vital for manufacturing high-performance artificial intelligence chips that the American semiconductor company plans to supply to major technology clients like Google and Microsoft.</p><p>The partnership addresses a major industry bottleneck in chip-packaging capacity, which has emerged as a key constraint amid soaring global demand for advanced AI processors. By leveraging Toray's specialized equipment expertise, Intel seeks to strengthen its foundry and packaging operations to better compete in the fast-growing artificial intelligence hardware market.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Findenatech.com%2Fwp-content%2Fuploads%2F2021%2F12%2FBOD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 17:37 UTC | #30544</small>]]></content>
+  </entry>
   <entry>
     <title>CXMT to Acquire 3% Stake in ZTE</title>
     <link href="https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte" rel="alternate" />
@@ -536,14 +554,5 @@
     <updated>2026-12-12T18:07:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F945416016%2Foriginal%2F49ad5c9c80%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world">asteriskmag.com</a> | <a href="https://news.ycombinator.com/item?id=50861500">hacker news</a></small></p><hr/><p>Former Foreign Service officer Abi Olvera argues that at its best the national security apparatus functions as a "distributed fact-checking machine," distinct from journalism and advocacy. Drawing on her posting as an economic officer in Egypt, she describes how diplomats build small, boring, continuously updated models of the world through private practitioner sources and terse two-to-five-page diplomatic cables.</p><p>She contrasts journalists' and advocates' incentives with the diplomat's obligation to write accounts that survive review by multiple embassy sections and agencies, using coverage of Sama's Kenya data-labeling wages as an example. She also explains the exam-based, rotation-heavy hiring and promotion culture that keeps the roughly 14,000-person Foreign Service less partisan than Washington, while acknowledging failures like the 2002 Iraq WMD consensus.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F945416016%2Foriginal%2F49ad5c9c80%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 00:32 UTC | #30100</small>]]></content>
-  </entry>
-  <entry>
-    <title>Anthropic Co-Founder Jared Kaplan Discusses AI's Future in Science</title>
-    <link href="https://www.nature.com/articles/d41586-026-04061-4" rel="alternate" />
-    <id>https://www.nature.com/articles/d41586-026-04061-4::v242</id>
-    <published>2026-12-12T17:29:00+00:00</published>
-    <updated>2026-12-12T17:29:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2F54570800231_8b80a7a0e3_o.jpg%3Fresize%3D1200%2C800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nature.com/articles/d41586-026-04061-4">nature.com</a></small></p><hr/><p>Nature spoke with Anthropic co-founder and chief science officer Jared Kaplan about the company's focus on biology and biomedical research. Kaplan highlighted that integrating artificial intelligence into scientific workflows is a top priority, noting that thousands of researchers are already utilizing discounted access programmes to apply Claude to their work.</p><p>Looking ahead, Kaplan predicted that by 2027 nearly all major scientific discoveries will involve artificial intelligence in some capacity, fundamentally transforming research. He also addressed data privacy concerns, emphasizing that Anthropic does not train its models on user data or confidential health records without explicit permission.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2F54570800231_8b80a7a0e3_o.jpg%3Fresize%3D1200%2C800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>12 Dec 2026, 22:56 UTC | #30079</small>]]></content>
   </entry>
 </feed>

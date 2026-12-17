@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia-Backed Neocloud Companies Nscale and Firmus Face Setbacks</h2>
+<a name="story-30543"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.techrepublic.com%2Fuploads%2F2026%2F03%2Funnamed-2026-03-11T003159.412-770x420.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia-backed neocloud and data center companies, including Nscale and Firmus, are encountering significant operational and financial setbacks. These mounting challenges are actively testing the chipmaker's financial and strategic support for the broader artificial intelligence infrastructure industry amid severe scaling hurdles.</p><p>For instance, Nscale recently paused construction on its West Virginia AI campus intended for Anthropic due to a funding crunch, alongside UK grid power delays and lost tenants. These developments raise critical questions about the sustainability of capital-intensive cloud providers relying on massive GPU deployments.</p>
+<p>Dec 17 · <a href="https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157">ft.com</a></p>
+<br clear="all" />
+
+<h2>Intel Collaborates With Toray Engineering on Custom Bonding Machines for AI Chip Packaging</h2>
+<a name="story-30544"><img src="https://wsrv.nl/?url=https%3A%2F%2Findenatech.com%2Fwp-content%2Fuploads%2F2021%2F12%2FBOD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Intel is collaborating with Japan-based Toray Engineering to develop custom bonding machines aimed at expanding production capacity for advanced semiconductor packaging. This critical technology is increasingly vital for manufacturing high-performance artificial intelligence chips that the American semiconductor company plans to supply to major technology clients like Google and Microsoft.</p><p>The partnership addresses a major industry bottleneck in chip-packaging capacity, which has emerged as a key constraint amid soaring global demand for advanced AI processors. By leveraging Toray's specialized equipment expertise, Intel seeks to strengthen its foundry and packaging operations to better compete in the fast-growing artificial intelligence hardware market.</p>
+<p>Dec 17 · <a href="https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck">asia.nikkei.com</a></p>
+<br clear="all" />
+
 <h2>CXMT to Acquire 3% Stake in ZTE</h2>
 <a name="story-30541"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdivvydiary.com%2Fen%2Fog%2Fsymbols%2FCNE1000004Y2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese state-backed memory chip maker CXMT is set to acquire a 3% stake in telecom and network equipment supplier ZTE for approximately $340 million. A CXMT subsidiary plans to subscribe to about 148 million new H shares, deepening ties within China's domestic technology supply chain.</p><p>The strategic investment uses nearly all of ZTE's authorized room for issuing H shares. Industry observers note that the transaction bridges domestic DRAM manufacturing with China's growing production of artificial intelligence servers, reflecting closer coordination among local semiconductor and hardware firms.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30458"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd.ibtimes.co.uk%2Fen%2Ffull%2F1847970%2Fnvidia-healthcare-executive-kimberly-powell.png%3Fw%3D736%26f%3D9e4e1960439b8d35ab6ed4e3b791a3eb&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Corp. has appointed Rory Kelleher as vice president of healthcare on an interim basis, stepping in to assume responsibilities previously held by Kimberly Powell. Powell went on voluntary leave following recent media revelations regarding an alleged relationship with Nvidia Chief Executive Officer Jensen Huang.</p><p>The leadership shift marks a notable internal adjustment for the artificial intelligence chipmaker amid heightened corporate scrutiny surrounding executive conduct. Powell, a long-serving executive who previously spearheaded the company's extensive healthcare initiatives, has been temporarily removed from upcoming public speaking engagements during her leave.</p>
 <p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp">bloomberg.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ymn7ta/nvidia_promotes_healthcare_executive_after_huang/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Wall Street Journal Reports Enterprise AI Adoption Drives Silent Hiring Freezes</h2>
-<a name="story-30459"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftheaiaura.com%2Fwp-content%2Fuploads%2F2026%2F02%2FThe-Silent-Recruiter-How-AI-is-Transforming-the-Hiring-Process-in-2026.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Enterprise adoption of artificial intelligence is contributing to silent hiring freezes, unfilled positions, and natural attrition rather than widespread mass layoffs. Major corporate employers are quietly canceling open roles and keeping positions vacant as automation handles tasks previously assigned to human workers across departments.</p><p>This silent labor market shift coincides with rising long-term unemployment, leaving nearly two million Americans out of work for six months or longer. Economists and labor analysts note that while emerging technology rarely triggers immediate mass terminations, it fundamentally alters demand by curbing new hiring across sectors.</p>
-<p>Dec 16 · <a href="https://www.wsj.com/tech/ai/ai-job-market-3f8b974b?st=fGJcMC">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Free Returns and Their Impact on Online Shopping Decisions</h2>
-<a name="story-30498"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.7news.com.au%2Fpublication%2FC-7310827%2F55b758354fabbbfcc3fbb91ed60dfa887c1139a5.jpg%3Fimwidth%3D650%26impolicy%3Dsevennews_v2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Free return policies shift online shopping behavior by allowing consumers to defer final purchase choices until after products arrive at home. Rather than evaluating items prior to buying, as they do in physical stores, shoppers order multiple sizes or styles and complete their evaluation during an at-home trial phase.</p><p>Although free returns reduce purchase risk, returning items requires time and effort to repack, label, and drop off packages. Consequently, missed return deadlines often leave consumers paying for unwanted goods. Furthermore, high return rates generate environmental waste through excess packaging, emissions, and unresold inventory ending up in landfills.</p>
-<p>Dec 16 · <a href="https://theconversation.com/free-returns-let-online-shoppers-delay-their-final-purchase-decisions-changing-how-people-make-choices-297366">theconversation.com</a></p>
 <br clear="all" />
 
 ---
