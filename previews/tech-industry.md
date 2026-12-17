@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Ixigo Agrees to Acquire Controlling Stake in Yatra India for Up to $117 Million</h2>
+<a name="story-30538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-cdn.publive.online%2Ffit-in%2F1200x675%2Fentrackr%2Fmedia%2Fmedia_files%2F2026%2F02%2F11%2Fyatra-2026-02-11-11-49-34.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Travel platform ixigo has agreed to acquire a controlling stake of up to 62.66% in Yatra India for approximately $117.27 million. The initial transaction involves acquiring a 55.59% stake, marking a major consolidation move within the Indian online travel agency sector.</p><p>The deal encompasses a substantial open offer and is expected to reshape the competitive landscape for corporate travel and booking services. Yatra Online's board approved the control transaction, with the first closing anticipated as the companies integrate their market operations.</p>
+<p>Dec 17 · <a href="https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>PJM Proposes Cancelling Its May 2027 Capacity Auction Amid Data Center Demand</h2>
 <a name="story-30532"><img src="https://wsrv.nl/?url=https%3A%2F%2Fampica.com%2Fwp-content%2Fuploads%2F2026%2F02%2FScreenshot-2026-02-26-at-83516-AM-1200x853.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PJM Interconnection, the largest US power grid operator, is proposing to cancel its May 2027 capacity auction and hold more frequent auctions going forward, in an overhaul of how it secures power capacity to meet surging demand from data centers. The cancelled auction would have procured capacity for the 2030-31 delivery window.</p><p>The proposal comes amid a disputed auction schedule: PJM's board has said it is weighing postponing upcoming auctions to implement market reforms while proposing a prompt-auction framework, and only FERC can delay specific auctions. Consumer advocates have pressed FERC to postpone the schedule over affordability concerns, and recent PJM capacity prices have repeatedly hit the regulatory price cap.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30445"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b226c8de1d46fefaa27039a%2Fmaster%2Fw_2560%252Cc_limit%2FGettyImages-2290400797.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Internal documents reveal that Meta is projected to fall short of its 2026 data center computing capacity targets amid equipment delivery delays and design changes. Although the company initially aimed to bring 2.1 gigawatts online, supply chain bottlenecks and modifications have created significant operational hurdles.</p><p>The expansion challenges coincide with a cultural shift inside Meta's infrastructure division following the recruitment of several former Amazon Web Services executives. As CEO Mark Zuckerberg explores entering the commercial cloud computing market, employees face mounting pressure, increased spending scrutiny, and heightened performance expectations.</p>
 <p>Dec 16 · <a href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/">wired.com</a></p>
-<br clear="all" />
-
-<h2>California Law Enforcement Recovers $200 Million in Stolen Nvidia Chips and Arrests Two Men</h2>
-<a name="story-30439"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.abcotvs.com%2Fdip%2Fimages%2F20167060_121626-KABC-NVIDIA-CHIPS-BUST-FONTANA-TN-IMG.jpg%3Fw%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>California law enforcement recovered more than $200 million worth of stolen Nvidia chips from two tractor-trailers in Southern California. Authorities arrested two men in connection with the heist, describing the operation as the work of a sophisticated criminal syndicate targeting high-value technology cargo.</p><p>Police stopped one fleeing truck on a freeway while recovering the second trailer in Palmdale. The massive seizure highlights ongoing vulnerabilities and organized criminal threats facing the transportation of valuable artificial intelligence hardware and semiconductor supply chains across the region.</p>
-<p>Dec 16 · <a href="https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html?unlocked_article_code=1.YVE.fVdn.C18O4ua-NDQM&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
