@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Don&#x27;t Nod&#x27;s Lost Records: Bloom and Rage Set for Television Adaptation</h2>
+<a name="story-30497"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt566d7028cec47845%2F6b22de903576f29d219009d6%2Flostrecords.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Don't Nod's narrative adventure game Lost Records: Bloom &amp; Rage is being adapted into a television series by Warner Bros. Television. The two-part game, released in 2025, follows four teenage girls who experience a transformative summer in 1995 and reunite decades later to confront hidden secrets from their past.</p><p>This project marks the second adaptation of a Don't Nod title, following the television adaptation of Life Is Strange, which finished filming in October. Lee Toland Krieger is reportedly attached to the production, expanding the developer's intellectual properties into prestige live-action television format under Warner Bros.</p>
+<p>Dec 16 · <a href="https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation">gamedeveloper.com</a> | <a href="https://variety.com/2026/tv/news/lost-records-bloom-rage-tv-series-lee-toland-krieger-wbtv-1236975166/">variety.com</a></p>
+<br clear="all" />
+
 <h2>Apple and Micron Partner on US-Made Memory for 5G Modems</h2>
 <a name="story-30454"><img src="https://wsrv.nl/?url=https%3A%2F%2Froyalexaminer.com%2Fwp-content%2Fuploads%2F2018%2F08%2Fmicron.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple and Micron have announced a partnership involving approximately $8.5 billion in financial commitments to develop and supply specialized memory for Apple's upcoming in-house 5G cellular modems. Production of the LPDDR5X memory is scheduled to begin in 2028 at Micron's manufacturing facility in Manassas, Virginia.</p><p>This collaboration marks a significant step in onshoring advanced semiconductor manufacturing for mobile hardware components within the United States. By securing domestic production capabilities for critical modem components, Apple aims to strengthen its supply chain resilience while supporting local technology manufacturing infrastructure.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30319"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flamb-of-god-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Producer Desmo has shared an 8-bit electronic reimagining of Lamb of God's classic metal track Laid to Rest. Utilizing an Arturia MiniFreak and bitcrushed instrumentation, the viral video blends retro chiptune aesthetics with the aggressive drop-D riffing of the original 2004 recording from Ashes of the Wake.</p><p>The ambitious cover quickly amassed over one million views on Instagram, earning praise from fans who dubbed the style Nintendocore alongside a supportive nod from Lamb of God drummer Art Cruz. Desmo has since teased the possibility of completing the full track following overwhelming online demand.</p>
 <p>Dec 15 · <a href="https://musictech.com/news/music/you-need-to-hear-this-8-bit-reimagining-of-lamb-of-gods-laid-to-rest/">musictech.com</a> | <a href="https://www.instagram.com/reel/DgSk4sEhc61/">instagram.com</a></p>
-<br clear="all" />
-
-<h2>Patreon Reaches $13 Billion in Creator Payouts and Reports Cash-Flow Positive Status</h2>
-<a name="story-30239"><img src="https://wsrv.nl/?url=https%3A%2F%2Fapi.backlinko.com%2Fapp%2Fuploads%2F2021%2F04%2Fpatreon-monthly-creators-earnings.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Monetization platform Patreon has surpassed $13 billion in total payouts to creators since its 2013 launch, up from $10 billion a year prior. CEO Jack Conte stated that the company remains cash-flow positive following a workforce restructuring earlier this year that cut 20% of its staff.</p><p>Conte attributed the company's momentum to creators seeking reliable income amid challenges from social media algorithms and artificial intelligence. Patreon currently hosts over 300,000 active creators and 25 million paid memberships, while introducing discovery network features to help drive new subscriber growth across the platform.</p>
-<p>Dec 14 · <a href="https://variety.com/2026/digital/news/patreon-13-billion-paid-creators-jack-conte-1236972751/">variety.com</a></p>
 <br clear="all" />
 
 ---

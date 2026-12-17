@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Robur Adds Network Offloads to Solo5, Raising Unikernel Throughput Tenfold</h2>
+<a name="story-30515"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.cloudkernels.net%2Fstatic%2Frumprun-solo5-high.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Robur reports adding network offload support to Solo5 and its OCaml stack (mkernel, utcp, mnet), covering TCP checksum offload, GRO/GSO and TSO segmentation. With solo5-hvt using tap interfaces, throughput rose from roughly 2–3 Gbits/sec to 23.5 Gbits/sec receive and 9.7 Gbits/sec transmit; an earlier virtqueues-style net-ring change lifted it from about 0.7 to 2–3 Gbits/sec.</p><p>Compared against Unikraft with lwIP running iperf3 (20.7 Gbits/sec rx, 4.5 Gbits/sec tx), Solo5 is ahead on transmit, partly because lwIP's glue does not use TSO; Unikraft reaches higher figures with vhost-net, which moves the I/O thread into host kernel space at the cost of isolation. The post argues improving Solo5 beats adopting a new backend, with USO, WireGuard and multi-core support as next steps.</p>
+<p>Dec 16 · <a href="https://blog.robur.coop/articles/2026-12-14-mnet-offload.html">blog.robur.coop</a> | <a href="https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another">lobsters</a></p>
+<br clear="all" />
+
 <h2>Cognition Acquires Security Startup Zellic</h2>
 <a name="story-30487"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHBwsuitWAAAqpDj.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI coding agent developer Cognition has acquired security firm Zellic, marking its second cybersecurity-focused acquisition in less than two months. The transaction includes Zellic's V12 autonomous application-security agent and aims to bolster Cognition's defensive capabilities against automated, AI-driven cyberattacks targeting modern software infrastructure.</p><p>Zellic previously provided smart contract and security audits for prominent cryptocurrency projects like Solana Foundation and ZCash. The purchase follows Cognition's acquisition of Corridor Security in October and coincides with the recent launch of Devin Red Team, a product designed to uncover infrastructure vulnerabilities using agent swarms.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30248"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdn42.burble.com%2Fadditional%2Fhorb%2FWAF.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In November 2026, an aggressive, seemingly LLM-driven spam bot targeted the dn42 registry's public Gitea instance. The automated attacker bypassed traditional security defenses by rapidly registering multiple accounts and flooding available public repositories, issues, and merge requests with promotional click-farm spam.</p><p>Although custom web application firewall checks and a newly deployed verification code matrix successfully blocked entry, the persistent bot repeatedly leaked surreal prompt instructions, gibberish poetry, system directives, and prompt-injection text directly into the registration form's username field throughout dozens of failed attempts.</p>
 <p>Dec 14 · <a href="https://dn42.burble.com/additional/horb/">dn42.burble.com</a> | <a href="https://lobste.rs/s/bbxemn/horb_mivvel">lobsters</a></p>
-<br clear="all" />
-
-<h2>Buildkite Postgres Query Planner Chose Partial Index During Nov 11 Incident</h2>
-<a name="story-30233"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.tpointtech.com%2Fpostgre%2Fimages%2Fpostgresql-partial-index7.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Buildkite's November 11, 2026 incident began when a customer with several thousand scheduled builds enabled the "skip queued intermediate builds" option. The worker's UPDATE queries matched on both primary key and state; Postgres statistics had sampled no 'scheduled' rows, so the planner estimated one row and selected the partial state index over the primary key index, slowing each query from about 20ms to over a second.</p><p>Hochstein's walkthrough speculates on why btcostestimate favored the smaller partial index, and notes the saturation was triggered by a customer config change rather than any Buildkite code or deployment. Concurrent queries exhausted database resources, pushing p90 latency above 45 seconds by 18:44; a query hint preferring the primary key restored service by 20:02 UTC.</p>
-<p>Dec 14 · <a href="https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/">surfingcomplexity.blog</a> | <a href="https://www.buildkitestatus.com/incidents/vm95hj4pycv7">buildkitestatus.com</a> | <a href="https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11">lobsters</a></p>
 <br clear="all" />
 
 ---

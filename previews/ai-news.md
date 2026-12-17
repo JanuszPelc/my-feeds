@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Replit Acquires Open-Source Coding Startup Cline</h2>
+<a name="story-30460"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOa51RukJJjA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Replit has acquired open-source AI coding startup Cline in an all-stock deal reportedly valued near $110 million. The transaction brings Cline's entire team of 17 staffers to Replit while keeping the popular coding agent project open source under the Apache 2.0 license.</p><p>The acquisition serves as Replit's largest purchase to date as competition intensifies within the AI coding sector. Cline's technology enables developers to execute complex coding tasks locally or in the cloud using various AI models, bolstering Replit's enterprise software development capabilities.</p>
+<p>Dec 16 · <a href="https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Reports Significant Reduction in Website Bot-Blocking Rates for ChatGPT Agents</h2>
 <a name="story-30461"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai-bot.cn%2Fwp-content%2Fuploads%2F2025%2F07%2FChatGPT-Agent-website.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI announced it reduced bot-blocking rates by more than half across the top one thousand websites over a two-week period in November. The company stated it has successfully persuaded a growing number of website owners to grant access to its ChatGPT artificial intelligence agents.</p><p>Despite these accessibility gains, major platforms such as Amazon, eBay, and United Airlines continue to fully block third-party agent access. Meanwhile, OpenAI is actively developing agent verification solutions to help manage site interactions and address ongoing security and control concerns raised by digital publishers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30362"><img src="https://wsrv.nl/?url=https%3A%2F%2Fappletoolbox.com%2Fwp-content%2Fuploads%2F2026%2F05%2FWhat-the-Gemini-Desktop-App-Will-Bring-to-Mac-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google is rolling out a major update for the Gemini desktop app on macOS, introducing direct integrations with Apple Calendar, Mail, Messages, Notes, and Reminders. The update allows Gemini to draft replies, surface information from text threads, and transform connected files into documents, spreadsheets, and interactive web applications.</p><p>Additionally, Gemini's computer use feature on macOS is now available for free in English across the US, India, Japan, and South Korea, removing previous subscription requirements. Simultaneously, the Windows app received a mini chat view via an Alt+G shortcut, window sharing capabilities, and local folder sandbox integration.</p>
 <p>Dec 15 · <a href="https://9to5google.com/2026/12/15/gemini-mac-messages-mail/">9to5google.com</a> | <a href="https://gemini.google/desktop/">gemini.google</a></p>
-<br clear="all" />
-
-<h2>Comma.ai Releases Openpilot 1.0</h2>
-<a name="story-30398"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.comma.ai%2Fimg%2F3e0ba8938c14de00%2Flaunch%2Ffilm-2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Comma.ai has released openpilot 1.0, upgrading its open-source advanced driver assistance system to integrate steering, gas, and braking into a single end-to-end driving model. Trained on ten million minutes of human driving data, the system learns natural driving behaviors entirely from video inputs without hardcoded rules.</p><p>Compatible with 335 vehicle models across 26 brands, the software operates via the comma four hardware device. New features include continuous sleep detection for enhanced driver monitoring, alongside state-of-the-art performance on NVIDIA's driving benchmarks when compared against competing open-source driving models.</p>
-<p>Dec 15 · <a href="https://blog.comma.ai/openpilot1.0/">blog.comma.ai</a> | <a href="https://news.ycombinator.com/item?id=50909348">hacker news</a></p>
 <br clear="all" />
 
 ---

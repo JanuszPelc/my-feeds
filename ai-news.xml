@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-16T19:41:00+00:00</updated>
+  <updated>2026-12-16T19:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Replit Acquires Open-Source Coding Startup Cline</title>
+    <link href="https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee" rel="alternate" />
+    <id>https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee::v242</id>
+    <published>2026-12-16T19:43:00+00:00</published>
+    <updated>2026-12-16T19:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOa51RukJJjA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee">theinformation.com</a></small></p><hr/><p>Replit has acquired open-source AI coding startup Cline in an all-stock deal reportedly valued near $110 million. The transaction brings Cline's entire team of 17 staffers to Replit while keeping the popular coding agent project open source under the Apache 2.0 license.</p><p>The acquisition serves as Replit's largest purchase to date as competition intensifies within the AI coding sector. Cline's technology enables developers to execute complex coding tasks locally or in the cloud using various AI models, bolstering Replit's enterprise software development capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOa51RukJJjA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 01:30 UTC | #30460</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Reports Significant Reduction in Website Bot-Blocking Rates for ChatGPT Agents</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents" rel="alternate" />
