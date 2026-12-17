@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-17T07:19:00+00:00</updated>
+  <updated>2026-12-17T09:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -119,9 +119,9 @@
     <link href="https://www.freebsd.org/releases/15.2R/relnotes/" rel="alternate" />
     <id>https://www.freebsd.org/releases/15.2R/relnotes/::v242</id>
     <published>2026-12-15T18:45:00+00:00</published>
-    <updated>2026-12-15T18:45:00+00:00</updated>
+    <updated>2026-12-17T09:06:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fostechnix.com%2Fwp-content%2Fuploads%2F2025%2F12%2FFreeBSD-15.0-Released.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.freebsd.org/releases/15.2R/relnotes/">freebsd.org</a> | <a href="https://lobste.rs/s/1djqez/freebsd_15_2">lobsters</a></small></p><hr/><p>The FreeBSD Project has published the official release notes for FreeBSD 15.2-RELEASE, detailing all operating system changes and updates implemented along the 15-STABLE development line since version 15.1. The document compiles extensive updates spanning the kernel, userland components, device drivers, storage subsystems, and networking stacks.</p><p>Additionally, the release notes chronicle numerous security advisories and errata notices issued between May and September 2026, addressing critical vulnerabilities across file systems, memory management, and system calls. Administrators should consult the documentation and upgrade instructions thoroughly before deploying the new release to production environments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fostechnix.com%2Fwp-content%2Fuploads%2F2025%2F12%2FFreeBSD-15.0-Released.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 00:15 UTC | #30380</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.freebsd.org/releases/15.2R/relnotes/">freebsd.org</a> | <a href="https://lobste.rs/s/1djqez/freebsd_15_2">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50900902">hacker news</a></small></p><hr/><p>The FreeBSD Project has published the official release notes for FreeBSD 15.2-RELEASE, detailing all operating system changes and updates implemented along the 15-STABLE development line since version 15.1. The document compiles extensive updates spanning the kernel, userland components, device drivers, storage subsystems, and networking stacks.</p><p>Additionally, the release notes chronicle numerous security advisories and errata notices issued between May and September 2026, addressing critical vulnerabilities across file systems, memory management, and system calls. Administrators should consult the documentation and upgrade instructions thoroughly before deploying the new release to production environments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fostechnix.com%2Fwp-content%2Fuploads%2F2025%2F12%2FFreeBSD-15.0-Released.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 00:15 UTC | #30380</small>]]></content>
   </entry>
   <entry>
     <title>Jon Williams Publishes Principles of Loop Engineering</title>

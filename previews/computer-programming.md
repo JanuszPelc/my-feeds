@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>FreeBSD 15.2-RELEASE Release Notes Published</h2>
 <a name="story-30380"><img src="https://wsrv.nl/?url=https%3A%2F%2Fostechnix.com%2Fwp-content%2Fuploads%2F2025%2F12%2FFreeBSD-15.0-Released.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The FreeBSD Project has published the official release notes for FreeBSD 15.2-RELEASE, detailing all operating system changes and updates implemented along the 15-STABLE development line since version 15.1. The document compiles extensive updates spanning the kernel, userland components, device drivers, storage subsystems, and networking stacks.</p><p>Additionally, the release notes chronicle numerous security advisories and errata notices issued between May and September 2026, addressing critical vulnerabilities across file systems, memory management, and system calls. Administrators should consult the documentation and upgrade instructions thoroughly before deploying the new release to production environments.</p>
-<p>Dec 15 · <a href="https://www.freebsd.org/releases/15.2R/relnotes/">freebsd.org</a> | <a href="https://lobste.rs/s/1djqez/freebsd_15_2">lobsters</a></p>
+<p>Dec 15 · <a href="https://www.freebsd.org/releases/15.2R/relnotes/">freebsd.org</a> | <a href="https://lobste.rs/s/1djqez/freebsd_15_2">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50900902">hacker news</a></p>
 <br clear="all" />
 
 <h2>Jon Williams Publishes Principles of Loop Engineering</h2>
