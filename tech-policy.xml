@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-17T10:53:00+00:00</updated>
+  <updated>2026-12-17T10:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>U.S. and South Korea Reject Financial Times Report That Washington Sought 15% Samsung Stake</title>
+    <link href="https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html::v242</id>
+    <published>2026-12-17T10:57:00+00:00</published>
+    <updated>2026-12-17T10:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fresource.tradingkey.com%2Fuploads%2F20260812%2Fsamsung-812-2-1214a7a4a63541e2be13d0c3af9db105.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html">cnbc.com</a> | <a href="https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b">ft.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1ymrjg9/us_and_south_korean_officials_reject_claims/">r/hardware</a> | <a href="https://news.ycombinator.com/item?id=50918608">hacker news</a></small></p><hr/><p>U.S. Commerce Secretary Howard Lutnick and South Korea's presidential office denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics ahead of the August 2025 Trump–Lee Jae Myung summit. Lutnick demanded a retraction and apology, sharing a message from Trade Minister Kim Jung-kwan calling the report "absurd" fake news.</p><p>The FT cited people familiar with the talks, saying Lutnick told Lee that President Donald Trump valued Seoul's $350 billion investment pledge and wanted the Samsung stake, prompting Lee to threaten to cancel his Washington trip until Trump ordered the meeting salvaged. The South Korean Blue House said it had already rejected similar reports in August 2025. Samsung did not respond to CNBC.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fresource.tradingkey.com%2Fuploads%2F20260812%2Fsamsung-812-2-1214a7a4a63541e2be13d0c3af9db105.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 17:21 UTC | #30542</small>]]></content>
+  </entry>
   <entry>
     <title>Lutnick's Written Testimony to Senate Banking Defends Commerce Department's Chip Export Controls</title>
     <link href="https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462" rel="alternate" />
