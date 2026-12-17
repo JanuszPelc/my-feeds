@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-16T19:12:00+00:00</updated>
+  <updated>2026-12-16T23:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>McGurk Effect Marks 50 Years Since Discovery of Audiovisual Speech Perception</title>
+    <link href="https://theconversation.com/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-296818" rel="alternate" />
+    <id>https://theconversation.com/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-296818::v242</id>
+    <published>2026-12-16T23:27:00+00:00</published>
+    <updated>2026-12-16T23:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage1.slideserve.com%2F2026258%2Fmcgurk-effect1-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-296818">theconversation.com</a> | <a href="https://doi.org/10.1038/264746a0">doi.org</a></small></p><hr/><p>Fifty years ago, psychologists Harry McGurk and John MacDonald accidentally discovered an audiovisual illusion where mismatched visual and auditory speech cues lead listeners to perceive a third, non-existent sound. This phenomenon, known as the McGurk effect, demonstrated that human speech perception relies heavily on visual information from a speaker's mouth alongside auditory input.</p><p>Although researchers now recognize that the effect primarily occurs with artificially dubbed video rather than natural speech, it served as a foundational launchpad for modern studies on multisensory communication. Understanding how brains integrate sight and sound has since improved speech recognition technologies and communication strategies for noisy environments and face-covering masks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage1.slideserve.com%2F2026258%2Fmcgurk-effect1-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 04:36 UTC | #30512</small>]]></content>
+  </entry>
   <entry>
     <title>Astronomers Discover UMP-DLA-1, Most Pristine Galaxy Found to Date</title>
     <link href="https://theconversation.com/we-found-a-galaxy-so-primitive-it-shows-what-the-universes-very-first-stars-were-like-298254" rel="alternate" />
