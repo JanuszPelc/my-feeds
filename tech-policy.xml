@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-16T22:07:00+00:00</updated>
+  <updated>2026-12-17T05:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Trump States Amazon and Microsoft Will Join White House AI Safety Accord</title>
+    <link href="https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/" rel="alternate" />
+    <id>https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/::v242</id>
+    <published>2026-12-17T05:11:00+00:00</published>
+    <updated>2026-12-17T05:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F338c72ac9321d9b7dba5d4c549be9f8bfd2a5e9f7b756aeb09cac8568ab2a3e8%2Flightyear_networkapi%2Fresizefill_w976%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmashable_articles_863%2Fdc09b53040b265ca7ca3d372a76d13b2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/">reuters.com</a></small></p><hr/><p>US President Donald Trump announced that Amazon and Microsoft will be permitted to sign the White House Accord on Super Intelligence. The voluntary agreement, initially established in September, commits major artificial intelligence developers to specific safety controls, independent audits, and board oversight measures.</p><p>When the accord was originally signed, companies like Nvidia, OpenAI, Meta, Google, and Anthropic participated, while Amazon and Microsoft were notably absent from the initial lineup. The new announcement opens the pathway for these prominent tech giants to formally join the voluntary safety framework.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F338c72ac9321d9b7dba5d4c549be9f8bfd2a5e9f7b756aeb09cac8568ab2a3e8%2Flightyear_networkapi%2Fresizefill_w976%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmashable_articles_863%2Fdc09b53040b265ca7ca3d372a76d13b2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 11:17 UTC | #30517</small>]]></content>
+  </entry>
   <entry>
     <title>Hakeem Jeffries Releases AI Bill of Rights Framework</title>
     <link href="https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html" rel="alternate" />
