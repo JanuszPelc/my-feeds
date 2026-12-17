@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Meta Adds Image and Video Generation to Muse AI Agent</h2>
+<a name="story-30516"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA27shYV.img%3Fw%3D640%26h%3D427%26m%3D6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta has introduced new image and video generation features to its consumer agent Muse, powered by two new models developed by Meta’s Superintelligence Labs: Muse Video 2 and Muse Image 2. Users can create, edit, and iterate pictures and videos directly from prompts within the Muse app.</p><p>The video model supports clips up to 30 seconds long and can string micro-videos together into longer narratives while maintaining consistent characters and settings across scenes. Meta is marketing the capabilities as a creative studio for advertisements and content creation, as the company continues integrating the Muse agent across its consumer platforms and hardware.</p>
+<p>Dec 17 · <a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/">techcrunch.com</a> | <a href="https://dev.meta.ai/models/muse-video">dev.meta.ai</a></p>
+<br clear="all" />
+
 <h2>Anthropic Launches Sign in with Claude Beta for Plugins and Apps</h2>
 <a name="story-30495"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.graisol.com%2Fblog%2Fclaude-code-setup%2F08-claude-oauth-browser.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic's Sign in with Claude beta lets users create an account or log in to supported third-party plugins using their existing Claude account, launched December 16, 2026. Developers can add Claude as a sign-in option from their plugin's MCP server or on their own app or website login page, and eligible Claude Platform organizations can link billing.</p><p>At launch, 22 plugins support it, including Airtable, Zapier, Webflow, Notion-adjacent tools like Evernote, Sentry, Supabase, Vercel, Runway and monday.com, with HubSpot and Plaud coming soon. The beta covers Free, Pro, Max, Ultra and Team plans, handles account creation and login only, and excludes Claude credits or plan usage; it complements admin-driven auto-connect for Team and Enterprise.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30392"><img src="https://wsrv.nl/?url=https%3A%2F%2Frocket-boys.co.jp%2Fwp-content%2Fuploads%2F2026%2F05%2Fginx-rift-cve-2026-42945-active-exploitation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI introduced dynamic weird machine programming, a technique where an AI model reasons about a target system at runtime during an exploit. Using GPT-6 Cyber and source code access, the model adapts an NGINX HTTP/2 vulnerability exploit on the fly to achieve reliable remote code execution.</p><p>Traditional hardcoded exploits often fail under real-world server load variations, requiring manual adjustments for different environments. By allowing models to dynamically inspect live memory and choose subsequent actions, security teams can better evaluate actual system vulnerability, highlighting the need for defenders to test exploitability with similar capabilities.</p>
 <p>Dec 16 · <a href="https://openai.com/index/dynamic-weird-machine-programming">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50919046">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI Submits Jalapeño AI Chip to AgentX Benchmark</h2>
-<a name="story-30374"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.iphoneincanada.ca%2Fwp-content%2Fuploads%2F2026%2F08%2FBenchmarks-1536x963.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has submitted its custom in-house Jalapeño AI chip to the AgentX agentic inference benchmark and Meta’s Muse Spark. According to recent performance data, the specialized inference processor delivers substantially higher performance per watt than competing hardware architectures, marking a key milestone in OpenAI's silicon strategy.</p><p>These benchmark evaluations are designed to test the processor's general-purpose capabilities across demanding enterprise AI workloads. Independent analysts and industry observers are closely monitoring these metrics to assess how custom silicon impacts operating costs and infrastructure scalability for foundational model providers.</p>
-<p>Dec 16 · <a href="https://x.com/semianalysis_/status/2132922319513239687">x.com</a> | <a href="https://openai.com/index/jalapeno-first-results/">openai.com</a></p>
 <br clear="all" />
 
 ---
