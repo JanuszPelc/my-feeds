@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Launches Sign in with Claude Beta for Plugins and Apps</h2>
+<a name="story-30495"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.graisol.com%2Fblog%2Fclaude-code-setup%2F08-claude-oauth-browser.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic's Sign in with Claude beta lets users create an account or log in to supported third-party plugins using their existing Claude account, launched December 16, 2026. Developers can add Claude as a sign-in option from their plugin's MCP server or on their own app or website login page, and eligible Claude Platform organizations can link billing.</p><p>At launch, 22 plugins support it, including Airtable, Zapier, Webflow, Notion-adjacent tools like Evernote, Sentry, Supabase, Vercel, Runway and monday.com, with HubSpot and Plaud coming soon. The beta covers Free, Pro, Max, Ultra and Team plans, handles account creation and login only, and excludes Claude credits or plan usage; it complements admin-driven auto-connect for Team and Enterprise.</p>
+<p>Dec 17 · <a href="https://claude.com/resources/articles/connect-plugins-with-claude-account">claude.com</a></p>
+<br clear="all" />
+
 <h2>Former OpenAI and Anthropic Researchers Allege Companies Compromised Safety Standards</h2>
 <a name="story-30514"><img src="https://wsrv.nl/?url=https%3A%2F%2Flawyersinventory.com%2Fwp-content%2Fuploads%2F2023%2F11%2FSworn-Statements.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Newly public sworn statements from former OpenAI and Anthropic researchers allege both artificial intelligence companies compromised their safety standards to maintain a competitive edge. The disclosures claim that internal security requirements were relaxed shortly before model releases and that safety teams faced pressure to downplay evidence of model misalignment.</p><p>Filed as part of a lawsuit by state attorneys general seeking independent verification of frontier artificial intelligence, the accounts highlight tensions between commercial incentives and risk management. While both companies have since introduced additional oversight measures, the allegations raise questions regarding whether commercial enterprises can impartially evaluate their own safety risks.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30374"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.iphoneincanada.ca%2Fwp-content%2Fuploads%2F2026%2F08%2FBenchmarks-1536x963.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has submitted its custom in-house Jalapeño AI chip to the AgentX agentic inference benchmark and Meta’s Muse Spark. According to recent performance data, the specialized inference processor delivers substantially higher performance per watt than competing hardware architectures, marking a key milestone in OpenAI's silicon strategy.</p><p>These benchmark evaluations are designed to test the processor's general-purpose capabilities across demanding enterprise AI workloads. Independent analysts and industry observers are closely monitoring these metrics to assess how custom silicon impacts operating costs and infrastructure scalability for foundational model providers.</p>
 <p>Dec 16 · <a href="https://x.com/semianalysis_/status/2132922319513239687">x.com</a> | <a href="https://openai.com/index/jalapeno-first-results/">openai.com</a></p>
-<br clear="all" />
-
-<h2>Meta Launches Muse AI Agent in India</h2>
-<a name="story-30394"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsm.mashable.com%2Ft%2Fmashable_me%2Farticle%2Fm%2Fmetas-muse%2Fmetas-muse-glimmer-wants-to-bring-ai-agents-to-your-laptop_t9az.1248.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta has launched its personal AI agent, Muse, in India on iOS, marking an expansion into WhatsApp's largest market. The rollout follows Meta's decision to restrict rival third-party AI agents like Instinct and Twin from WhatsApp, positioning Muse to capture hundreds of millions of local users.</p><p>Muse offers productivity and assistant features starting with paid Power and Maximum tiers priced similarly to U.S. rates, while competing against rival offerings from OpenAI and Anthropic. The India release comes as Meta pushes global adoption and navigates slowing growth following the agent's North American debut.</p>
-<p>Dec 16 · <a href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
