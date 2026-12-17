@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-16T21:49:00+00:00</updated>
+  <updated>2026-12-17T00:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Meta Fined €275 Million by French Competition Authority Over Ad Verification Practices</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification::v242</id>
+    <published>2026-12-17T00:35:00+00:00</published>
+    <updated>2026-12-17T00:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sudouest.fr%2F25189856%2F1000x625%2F3a01e220-d8bd-49d0-8c2f-80ae0dc219eb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification">bloomberg.com</a> | <a href="https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent">autoritedelaconcurrence.fr</a></small></p><hr/><p>France's Autorité de la concurrence has fined Meta Platforms €275 million ($295 million) for abusing its dominant position in the social media advertising market. In a statement Tuesday, the watchdog said Meta imposed unfair conditions on companies seeking ad verification services on its platforms and unfairly blocked the third-party service Adloox, conduct it deemed particularly serious given its duration and deliberate nature.</p><p>The decision closes proceedings on the merits opened in 2022 after Adloox — now known as P39 France — filed a complaint. It follows interim measures the regulator imposed on Meta in May 2023 over the same ad-verification practices, making it one of the more significant EU antitrust actions against the company over its advertising business.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sudouest.fr%2F25189856%2F1000x625%2F3a01e220-d8bd-49d0-8c2f-80ae0dc219eb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>15 Dec 2026, 20:44 UTC | #30306 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>Open Intelligence Foundation Publishes Petition Against TRACE Act and Open AI Restrictions</title>
     <link href="https://openintelligence.foundation/protect-open-models/" rel="alternate" />
