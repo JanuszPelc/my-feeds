@@ -8,6 +8,24 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Foxconn Subsidiary Ingrasys Dismisses Staff Over Alleged Nvidia Chip Smuggling</h2>
+<a name="story-30562"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi7MT6KeqmbJo%2Fv1%2F1200x800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hon Hai Precision Industry, operating as Foxconn, has dismissed all employees at its Ingrasys subsidiary implicated in an alleged scheme to steal and smuggle restricted Nvidia chips to buyers in China and Hong Kong. Nearly one hundred high-performance chips reportedly vanished from a facility in Hsinchu.</p><p>The company stated it is cooperating fully with local law enforcement following the internal discovery and subsequent police reports. This security breach highlights ongoing compliance challenges surrounding strict international export controls designed to prevent advanced artificial intelligence hardware from reaching prohibited markets in China.</p>
+<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china">bloomberg.com</a></p>
+<br clear="all" />
+
+<h2>Chinese Semiconductor Firms Use Novel Chip Designs to Counter US Curbs</h2>
+<a name="story-30560"><img src="https://wsrv.nl/?url=https%3A%2F%2Felchapuzasinformatico.com%2Fwp-content%2Fuploads%2F2023%2F12%2FASML-Multi-Patterning-Double-Patterning-Triple-Patterning-Quad-and-Five-Patterning-SADP-y-SAQP-DSA-o-EUV-768x447.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Major Chinese semiconductor companies, including Huawei, CXMT, SMIC, and YMTC, are increasingly adopting novel chip design techniques and multi-patterning methods with older DUV tools to navigate strict US export restrictions and the ongoing absence of access to ASML extreme ultraviolet lithography equipment.</p><p>Although these technical workarounds enable domestic production of advanced semiconductors without cutting-edge equipment, they introduce significant manufacturing hurdles. These challenges include larger die sizes, reduced production yields, and substantially longer processing times, which collectively drive up the overall cost of domestic semiconductor fabrication.</p>
+<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/china-leans-on-novel-chip-designs-to-outsmart-us-tech-curbs">bloomberg.com</a></p>
+<br clear="all" />
+
+<h2>Music Labels Seek to Overturn OpenAI&#x27;s Landmark Court Win in India</h2>
+<a name="story-30558"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.timesnownews.com%2Fthumb%2Fmsid-118278268%2Cwidth-1280%2Cheight-720%2Cresizemode-75%2F118278268.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sony Music, Warner Music, Universal Music, and India's T-Series have filed to overturn a New Delhi court's July interim ruling that favored OpenAI. The previous decision held that storing copyrighted material for AI training may fall under fair dealing exceptions at the interim stage.</p><p>The music labels argue the ruling could legitimize unauthorized commercial AI training without adequate copyright protections. Their joint filing was submitted in December, and the Delhi High Court is scheduled to hear the case in March.</p>
+<p>Dec 17 · <a href="https://www.reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Family Sues Relatives Over Alleged $6 Million Embezzlement for Fake AI Chatbot Businesses</h2>
 <a name="story-30613"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FScreenshot-2026-12-17-at-10.10.18---AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Adult children are suing their relatives in Oklahoma County district court for allegedly misappropriating over six million dollars from a family trust fund. The defendants reportedly claimed the funds were being used to develop artificial intelligence chat software for OnlyFans creators, though plaintiffs suspect the businesses never existed.</p><p>According to the lawsuit, the defendants relied on the technical complexity of AI and the social stigma of sex work to avoid oversight. A forensic accountant found that millions were instead spent on luxury travel, mansions, watches, and personal credit card bills between 2024 and 2026.</p>
@@ -78,24 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fobserver.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2025%2F07%2FGettyImages-2212801537.jpg%3Fquality%3D80%26w%3D970&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Speaking to reporters at a news conference in Florida following the G20 summit, President Trump called Nvidia CEO Jensen Huang "10 years ahead" of any competitor in chip development and warned that mistreating him could push him to work for China instead. Trump also said he raised unresolved allegations surrounding Huang directly with Chinese President Xi Jinping.</p><p>Trump attributed damage to the US economy to the controversy rather than defending Huang. The remarks extend his recent pattern of public endorsements — in late November he credited the reinstated Huang with giving America its AI lead and compared him to Babe Ruth — even as Nvidia's shares have fallen sharply and Huang faces scrutiny from lawmakers over chip exports and technology risk.</p>
 <p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/trump-warns-against-pushing-jensen-huang-s-chip-genius-to-china">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Chinese State Media Say Trump Told Xi US Willing to Export More Chips to China</h2>
-<a name="story-30403"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.galleries.smcloud.net%2Fthumbs%2Fgf-UEuk-X19a-Neap_donald-trump-14-j.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>After a private dinner at Trump's Doral resort on the closing day of the G20 Miami summit, Xinhua reported that President Trump told President Xi the US is willing to export more semiconductors to China and that the two sides agreed to cooperate in the chip sector for "mutual benefit and win-win outcomes." The readout also referenced cooperation on AI and exchanges on AI chips.</p>
-<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner">bloomberg.com</a> | <a href="https://english.news.cn/20261216/daceeba11e3d4781bdc561aca0cce7e9/c.html">english.news.cn</a></p>
-<br clear="all" />
-
-<h2>Lawmakers Question TikTok US Chief Security Officer at House Committee Hearing</h2>
-<a name="story-30402"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.wsj.net%2Fim-749844%2Fsocial&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Congressional lawmakers sharply questioned a TikTok US executive during a House China committee hearing regarding the company's ongoing relationship with ByteDance. Members pressed the chief security officer on whether the platform operates independently of its Chinese parent company amid persistent data privacy concerns and regulatory scrutiny.</p><p>The hearing highlights ongoing legislative tensions in Washington surrounding foreign ownership and data governance in popular social media applications. Lawmakers continue to scrutinize corporate structures and algorithmic controls, demanding concrete assurances that American user data remains entirely shielded from foreign influence and oversight.</p>
-<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>US Computer Exports to Southeast Asia Surged Prior to Latest Curbs</h2>
-<a name="story-30400"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.bsi.uk.com%2FAI%2Fservers%2FNVIDIA-DGX-A100.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>US trade data shows that computer exports to Southeast Asia, particularly digital processing units and Nvidia AI servers, surged significantly during the first ten months of 2026. Malaysia led the region, capturing 16.2% of the global total, just ahead of impending export restrictions.</p><p>The sharp increase highlights a rush to ship advanced hardware before tighter regulatory curbs took effect, amid concerns over unauthorized access and regional transshipment. Industry analysts noted these movements reflect rapidly shifting global technology supply chains and intensifying trade policy enforcement.</p>
-<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/us-computer-exports-to-southeast-asia-surged-before-latest-curbs?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM3NDA1OSwiZXhwIjoxNzk3OTc4ODU5LCJhcnRpY2xlSWQiOiJUUFVDTVlUOU5KTFUwMCIsImJjb25uZWN0SWQiOiI2ODY0RjREM0JBOUI0NzRBQjVERkJDNTUyQjA0M0YxQyJ9.fKrvnefjKFXW-3HC6p9z7dUiC-hAhpzmqLW-QLB3YXI">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

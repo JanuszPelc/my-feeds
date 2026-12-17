@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/computer-programming.png" width="28" align="texttop" /> &nbsp;Benchmarking Cryptography Performance on Older CPUs</h2>
+<a name="story-30490"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcurevpn.com%2Fwp-content%2Fuploads%2F2025%2F12%2FUntitled-design-20-1-1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Benchmarks conducted on a decade-old workstation demonstrate that modern cryptographic algorithms—including AES-256 and post-quantum ML-KEM—execute rapidly on older hardware. A single core of a 2017 Xeon processor achieves gigabytes of encrypted throughput per second, directly challenging long-standing performance assumptions against stronger security measures.</p><p>Tests reveal unexpected behaviors, such as the P-521 elliptic curve outperforming P-384 in specific operations, while post-quantum ML-KEM requires minimal CPU time despite larger public keys. These findings indicate that factors like network latency and storage subsystems often create bottlenecks long before cryptography impacts system performance.</p>
+<p>Dec 17 · <a href="https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/">xpil.eu</a> | <a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming">lobsters</a></p>
+<br clear="all" />
+
 <h2><img src="../images/tech-consumer.png" width="28" align="texttop" /> &nbsp;Own Your Phone Campaign Pushes for EU Device Ownership Legislation</h2>
 <a name="story-30534"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ownyourphone.org%2Fhero-phone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Own Your Phone campaign is preparing a European Citizens' Initiative to demand binding European Union legislation that guarantees unhindered bootloader unlocking and software freedom on consumer hardware. The initiative aims to combat planned obsolescence, reduce electronic waste, and restore true digital property rights for device purchasers.</p><p>Activists argue that locked bootloaders and closed hardware attestations, such as Google Play Integrity, prevent users from installing alternative operating systems and accessing essential banking or public services. By requiring unconditional bootloader unlocking and banning restrictions, the campaign seeks to protect independent developers and extend device longevity.</p>
@@ -59,7 +65,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/computer-security.png" width="28" align="texttop" /> &nbsp;Hotd0g: Researcher Publishes iOS Sandbox Escape Affecting iOS 15.0 to 27.3 RC</h2>
 <a name="story-30389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.macstories.net%2F002%2FShortcuts%2Bresolving%2Bbookmarks%2Binline.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hotd0g is a published sandbox escape for iOS 15.0 through 27.3 (RC), built on a missing access check in siriactionsd's VoiceShortcuts XPC interface. The method resolveBookmarkData:completion: resolves caller-supplied bookmark data without the VCAccessSpecifier allowFileBookmarksAccess gate used by similar methods, returning an FPSandboxingURLWrapper.</p><p>The researcher says siriactionsd resolves only the blob's HMAC, allowing the provider and item fields to be swapped; pointing them at PhotosFileProvider enables path traversal into /private/var/mobile/Containers and Media, while LocalStorage inode lookups reach Library. Reported to Apple on 24 July 2026, it was released as a zero-day after five months with no fix; Keychain, TCC and live Health data are excluded.</p>
-<p>Dec 16 · <a href="https://github.com/lostfnm/hotd0g">github.com</a> | <a href="https://news.ycombinator.com/item?id=50906571">hacker news</a></p>
+<p>Dec 16 · <a href="https://github.com/lostfnm/hotd0g">github.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1ylprhr/ios_zeroday_lets_apps_escape_sandbox_and_access/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=50906571">hacker news</a></p>
 <br clear="all" />
 
 <h2><img src="../images/tech-consumer.png" width="28" align="texttop" /> &nbsp;Ampere Analysis Reports Global Streaming Subscription Revenue Overtakes Pay TV</h2>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30173"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgravitylinux.org%2Fimages%2Felden-ring.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gravity Linux has announced an alpha release supporting all M4-class Macs and the MacBook Neo, featuring options for KDE, GNOME, and Sway desktop environments. The update introduces Vulkan 1.4 and D3D12 support, successfully enabling playable AAA gaming performance like Elden Ring and Skyrim on Apple Silicon hardware.</p><p>Additional improvements include a custom userspace audio daemon called beatdropd, a redesigned Swift-based graphical installer, and initial reverse-engineering progress for upcoming M5 chips. Known limitations for the current M4 release involve non-working fingerprint readers, unreliable HDR, and minor Wi-Fi stability issues on the MacBook Neo device.</p>
 <p>Dec 15 · <a href="https://gravitylinux.org/blog/m4-release/">gravitylinux.org</a> | <a href="https://news.ycombinator.com/item?id=50880229">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;SemiAnalysis Examines US Datacenter Construction Labor Constraints</h2>
-<a name="story-30185"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.azuraconsultancy.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fmodular-data-center.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SemiAnalysis analyzes the acute labor constraints facing the unprecedented United States datacenter and artificial intelligence infrastructure buildout through 2030. The firm's research models craft labor demand by trade and region, evaluating whether there are enough skilled workers to meet soaring capacity requirements across key regional markets.</p><p>The analysis concludes that while aggregate labor exists, geographical mismatches and tight construction schedules drive up costs significantly. Increased modularization, optimized worker logistics, and expanded union apprentice ratios can alleviate shortages and reduce reliance on massive wage premiums required to fill critical electrical and mechanical seats.</p>
-<p>Dec 15 · <a href="https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to">newsletter.semianalysis.com</a></p>
 <br clear="all" />
 
 ---

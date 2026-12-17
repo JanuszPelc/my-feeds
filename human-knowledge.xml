@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-17T13:54:00+00:00</updated>
+  <updated>2026-12-17T15:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Tsinghua Mathematician Kaiyi Zhang Publishes AI-Assisted Elliptic Curve Algorithm Preprint</title>
+    <link href="https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23" rel="alternate" />
+    <id>https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23::v242</id>
+    <published>2026-12-17T15:29:00+00:00</published>
+    <updated>2026-12-17T15:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fai2-s2-public.s3.amazonaws.com%2Ffigures%2F2017-08-08%2F82700055476bc73d1105eb9782aa43cdf366323e%2F5-Figure1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23">ft.com</a> | <a href="https://hexagonmath.org/2612.02490v1">hexagonmath.org</a></small></p><hr/><p>Tsinghua University mathematician Kaiyi Zhang has released a preprint detailing a classical, non-quantum algorithm designed to address the elliptic curve discrete logarithm problem. The theoretical method reportedly achieves an L[1/2] time complexity bound across arbitrary elliptic curves defined over finite fields.</p><p>The author credits an artificial intelligence model with substantial contributions to algorithm design, mathematical derivations, and formalization. Although experts emphasize that the current theoretical approach remains far too inefficient to pose an immediate threat to cryptography, the publication underscores ongoing advances in AI-driven mathematical research.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fai2-s2-public.s3.amazonaws.com%2Ffigures%2F2017-08-08%2F82700055476bc73d1105eb9782aa43cdf366323e%2F5-Figure1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 22:29 UTC | #30557 | t91</small>]]></content>
+  </entry>
   <entry>
     <title>Festive Resemblances and Adaptations Across the Animal Kingdom Examined</title>
     <link href="https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415" rel="alternate" />
@@ -301,32 +310,5 @@
     <updated>2026-12-13T03:11:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FyeCghHcx54Dx5aMnyPkSGuK67w.png%3Fwidth%3D2880%26height%3D1564&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://institute.anthropic.com/your-thoughts-on-ai/">institute.anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50840859">hacker news</a></small></p><hr/><p>Anthropic published the results of a large-scale global survey examining public attitudes toward artificial intelligence, drawing on interviews with nearly half a million people. The findings reveal a geographic divide in priorities, with respondents in wealthier regions primarily requesting enhanced safety measures, while those in lower-income countries prioritize increased access.</p><p>The survey also highlights a paradox regarding economic impacts, as most participants reported personal benefits from AI while viewing its broader societal effects negatively. Respondents most frequently sought to protect jobs, relationships, and the arts from automation, while expressing a desire for AI to reshape education, work environments, and government services.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FyeCghHcx54Dx5aMnyPkSGuK67w.png%3Fwidth%3D2880%26height%3D1564&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 13:16 UTC | #30105 | t95</small>]]></content>
-  </entry>
-  <entry>
-    <title>Andrew Sutherland Reports Successful Verification of Extended Riemann Hypothesis in Lean</title>
-    <link href="https://math.mit.edu/~drew/erh/" rel="alternate" />
-    <id>https://math.mit.edu/~drew/erh/::v242</id>
-    <published>2026-12-12T22:49:00+00:00</published>
-    <updated>2026-12-12T22:49:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F07785326d9f493d323b729166ff7ad8f2b5c59299f6600a539e2a8a241bc9d1a%2Fbridgerlogan9%2Friemann-hypothesis-lean&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://math.mit.edu/~drew/erh/">math.mit.edu</a> | <a href="https://news.ycombinator.com/item?id=50870672">hacker news</a></small></p><hr/><p>Andrew Sutherland at MIT has published verification results confirming that the Lean formalizations for OpenAI's Extended Riemann Hypothesis and Hecke-Artin challenges pass all kernel checks. Running on an AWS machine using Lean 4, the verified proofs span over two thousand modules and thousands of lines of code.</p><p>The verification process utilized independent replay tools including leanchecker and lean4lean to validate the source code and ensure the theorems depend only on standard foundational axioms. While confirming that the code compiles successfully, the checks do not independently verify whether the statements precisely match the underlying mathematical literature.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F07785326d9f493d323b729166ff7ad8f2b5c59299f6600a539e2a8a241bc9d1a%2Fbridgerlogan9%2Friemann-hypothesis-lean&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 08:46 UTC | #30125 | h13</small>]]></content>
-  </entry>
-  <entry>
-    <title>New Jersey Online Gambling Growth Triggers Addiction and Debt Crisis</title>
-    <link href="https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631" rel="alternate" />
-    <id>https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631::v242</id>
-    <published>2026-12-12T21:49:00+00:00</published>
-    <updated>2026-12-12T21:49:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia-cldnry.s-nbcnews.com%2Fimage%2Fupload%2Ft_fit-760w%2Cf_avif%2Cq_auto%3Abest%2Frockcms%2F2026-12%2F261203-online-gambling-addiction-main-v2-cs-c3eefc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631">nbcnews.com</a></small></p><hr/><p>An NBC News investigation reveals that New Jersey's eight-year online gambling boom has driven many residents into severe debt, compulsive addiction, and financial ruin. Utilizing exclusive data, the report highlights how accessible digital sports betting and casino apps have led individuals to drain savings and compromise their personal lives.</p><p>The findings underscore growing concerns over the societal costs of legalized digital wagering as states across the country increasingly embrace online betting. While proponents point to tax revenue and economic growth, public health advocates warn that ubiquitous smartphone access accelerates compulsive behaviors and deepens financial vulnerabilities among players.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia-cldnry.s-nbcnews.com%2Fimage%2Fupload%2Ft_fit-760w%2Cf_avif%2Cq_auto%3Abest%2Frockcms%2F2026-12%2F261203-online-gambling-addiction-main-v2-cs-c3eefc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 07:36 UTC | #30096 | t58</small>]]></content>
-  </entry>
-  <entry>
-    <title>Casey Handmer Finds Reused Images in Alzheimer's Research Papers</title>
-    <link href="https://science.caseyhandmer.com/alzheimers/" rel="alternate" />
-    <id>https://science.caseyhandmer.com/alzheimers/::v242</id>
-    <published>2026-12-12T21:45:00+00:00</published>
-    <updated>2026-12-12T21:45:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbigthink.com%2Fwp-content%2Fuploads%2F2026%2F04%2FCasey-Handmar-profile-01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://science.caseyhandmer.com/alzheimers/">science.caseyhandmer.com</a> | <a href="https://news.ycombinator.com/item?id=50870018">hacker news</a></small></p><hr/><p>Researcher Casey Handmer used an AI-assisted image-matching engine to audit open-access papers from the top 200 most-cited Alzheimer's research groups. The analysis identified apparent image recycling and data duplication across multiple prominent publications, building on a field already plagued by high-profile scandals and retractions.</p><p>While the audit highlights widespread potential errors rather than definitively proving deliberate fraud, it underscores persistent vulnerabilities in a heavily funded research area that has struggled with slow progress and unreliable data. Handmer notes that automated tools make such large-scale literature screenings exponentially faster and cheaper.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbigthink.com%2Fwp-content%2Fuploads%2F2026%2F04%2FCasey-Handmar-profile-01.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 06:13 UTC | #30112 | h28</small>]]></content>
   </entry>
 </feed>

@@ -3,9 +3,27 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-17T14:53:00+00:00</updated>
+  <updated>2026-12-17T17:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Pocket Reports 600,000 Device Sales Ahead of Work Automation Agent Launch</title>
+    <link href="https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/::v242</id>
+    <published>2026-12-17T17:01:00+00:00</published>
+    <updated>2026-12-17T17:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fheypocket.com%2Fcdn%2Fshop%2Ffiles%2FThumnail_1.png%3Fv%3D1772470703&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/">techcrunch.com</a></small></p><hr/><p>Hardware startup Pocket reports selling more than 600,000 credit-card-sized AI note-taking devices, reaching an annualized run-rate revenue of $200 million. The company focuses on a single hardware form factor while expanding its software capabilities and growing its enterprise customer base.</p><p>Pocket plans to introduce an agentic work automation product at CES next month. The upcoming tool will automatically suggest actions based on meeting notes, such as drafting emails, managing schedules, and triaging messages, aiming to keep users within its proprietary intelligence layer.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fheypocket.com%2Fcdn%2Fshop%2Ffiles%2FThumnail_1.png%3Fv%3D1772470703&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 22:52 UTC | #30595</small>]]></content>
+  </entry>
+  <entry>
+    <title>Blackbird Interactive Staff Unionize with CWA Canada</title>
+    <link href="https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada" rel="alternate" />
+    <id>https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada::v242</id>
+    <published>2026-12-17T16:09:00+00:00</published>
+    <updated>2026-12-17T16:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcwacanada.ca%2Fwp-content%2Fuploads%2F2026%2F02%2F1000050132-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada">gamedeveloper.com</a> | <a href="https://cwacanada.ca/2026/12/16/blackbird-interactive-game-workers-unionize-with-cwa-canada/">cwacanada.ca</a></small></p><hr/><p>More than 160 staff members at the game developer Blackbird Interactive have officially unionized with CWA Canada, forming a wall-to-wall bargaining unit spanning British Columbia, Ontario, and Quebec provinces. The newly formed coalition represents employees across diverse departments, including quality assurance, engineering, audio, art, design, and production personnel.</p><p>Certified following a majority vote by the Canada Industrial Relations Board in November, the union is now discussing a voluntary recognition agreement with studio management. The development arrives as Blackbird works on multiple upcoming titles, including new entries in the Hardspace series following the reacquisition of its intellectual property rights.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcwacanada.ca%2Fwp-content%2Fuploads%2F2026%2F02%2F1000050132-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 22:48 UTC | #30590</small>]]></content>
+  </entry>
   <entry>
     <title>Avengers: Doomsday Production Style and Aesthetic Resemble AI-Generated Content</title>
     <link href="https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/" rel="alternate" />
@@ -293,14 +311,5 @@
     <updated>2026-12-14T03:52:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgamesbeat.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fmemory.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06">ft.com</a> | <a href="https://news.ycombinator.com/item?id=50883720">hacker news</a></small></p><hr/><p>US personal computer prices rose 10.5 percent in the year leading to November, while Eurozone prices increased by over 13 percent in the year to October. These figures represent increases at more than twice the rate of overall inflation across the United States, Eurozone, Canada, and the United Kingdom.</p><p>The upward price pressures are driven by growing component shortages and heightened demand for memory chips, particularly fueled by artificial intelligence developments. Analysts warn that rising costs for vital hardware like CPUs and RAM are straining supply chains and threatening further price hikes for consumer electronics.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgamesbeat.com%2Fwp-content%2Fuploads%2F2026%2F02%2Fmemory.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 23:48 UTC | #30130 | t82</small>]]></content>
-  </entry>
-  <entry>
-    <title>Derek Thompson Examines the Rise of the Regret Economy in Leisure Technology</title>
-    <link href="https://www.derekthompson.org/p/the-regret-economy" rel="alternate" />
-    <id>https://www.derekthompson.org/p/the-regret-economy::v242</id>
-    <published>2026-12-12T22:12:00+00:00</published>
-    <updated>2026-12-12T22:12:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YlYU%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b505b5c-07f8-40dd-b6a4-5f78b10acd4c_1421x1200.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.derekthompson.org/p/the-regret-economy">derekthompson.org</a></small></p><hr/><p>Derek Thompson's essay examines how modern digital leisure technologies, particularly 21st-century smartphone apps like social media platforms and online gambling, generate widespread consumer regret. Citing exclusive poll data, the article notes that younger adults feel significantly more remorse about their free time than older generations.</p><p>The piece argues that unlike passive or older pastimes like reading or listening to music, modern infinite-scroll media fails to provide genuine momentary enjoyment while leaving users with persistent feelings of compulsion. This dynamic underpins a multi-trillion-dollar industry that monetizes self-control problems and daily behavioral loops.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YlYU%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b505b5c-07f8-40dd-b6a4-5f78b10acd4c_1421x1200.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 08:22 UTC | #30097 | t94</small>]]></content>
   </entry>
 </feed>

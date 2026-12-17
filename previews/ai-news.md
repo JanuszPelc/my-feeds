@@ -47,7 +47,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Meta Adds Image and Video Generation to Muse AI Agent</h2>
 <a name="story-30516"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA27shYV.img%3Fw%3D640%26h%3D427%26m%3D6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has introduced new image and video generation features to its consumer agent Muse, powered by two new models developed by Meta’s Superintelligence Labs: Muse Video 2 and Muse Image 2. Users can create, edit, and iterate pictures and videos directly from prompts within the Muse app.</p><p>The video model supports clips up to 30 seconds long and can string micro-videos together into longer narratives while maintaining consistent characters and settings across scenes. Meta is marketing the capabilities as a creative studio for advertisements and content creation, as the company continues integrating the Muse agent across its consumer platforms and hardware.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/">techcrunch.com</a> | <a href="https://dev.meta.ai/models/muse-video">dev.meta.ai</a></p>
+<p>Dec 17 · <a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/">techcrunch.com</a> | <a href="https://dev.meta.ai/models/muse-video">dev.meta.ai</a> | <a href="https://www.reddit.com/r/accelerate/comments/1ymmznf/introducing_muse_video_2_and_muse_image_2_major/">r/accelerate</a></p>
 <br clear="all" />
 
 <h2>Anthropic Launches Sign in with Claude Beta for Plugins and Apps</h2>

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Kyle Kingsbury Shuts Down Long-Running Server Kovacs After Twenty Years</h2>
+<p>Kyle Kingsbury has announced the retirement of kovacs, a Debian virtual machine that has hosted aphyr.com and personal self-hosted services on Linode since 2005. After two decades of continuous operation supporting mail, web publishing, and custom tools, the server is being permanently shut down.</p><p>The decision was driven by an increasingly unsustainable security landscape, characterized by frequent remote code execution vulnerabilities and relentless automated threats that make part-time administration perilous. Consequently, the site has migrated to Fly.io, with email services outsourced to a commercial provider to ensure professional security oversight.</p>
+<p>Dec 17 · <a href="https://aphyr.com/posts/432-rip-kovacs">aphyr.com</a> | <a href="https://lobste.rs/s/ofn27w/rip_kovacs">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50711706">hacker news</a></p>
+<br clear="all" />
+
 <h2>Mitigating Business Disruptions from Major Tech Failures</h2>
 <a name="story-30571"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftfipost.com%2Fwp-content%2Fuploads%2F2026%2F11%2F200-675-2026-11-14T195957.378.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent widespread technology failures, including cloud outages at Microsoft, cyberattacks on website providers like Optimizely, and telecommunications glitches at the Federal Aviation Administration, demonstrate how heavily modern businesses depend on external digital infrastructure. These incidents reveal that hidden vulnerabilities across complex supply chains can rapidly cascade into severe operational crises.</p><p>To build greater resilience, management scholar Murugan Anandarajan argues that organizations must conduct holistic risk assessments that account for interconnected systems and simultaneous failures. Companies should rigorously test backup procedures, evaluate recovery mechanisms to ensure they do not exacerbate outages, and involve cross-functional teams to accurately gauge disruption costs.</p>
@@ -71,7 +76,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Hotd0g: Researcher Publishes iOS Sandbox Escape Affecting iOS 15.0 to 27.3 RC</h2>
 <a name="story-30389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.macstories.net%2F002%2FShortcuts%2Bresolving%2Bbookmarks%2Binline.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hotd0g is a published sandbox escape for iOS 15.0 through 27.3 (RC), built on a missing access check in siriactionsd's VoiceShortcuts XPC interface. The method resolveBookmarkData:completion: resolves caller-supplied bookmark data without the VCAccessSpecifier allowFileBookmarksAccess gate used by similar methods, returning an FPSandboxingURLWrapper.</p><p>The researcher says siriactionsd resolves only the blob's HMAC, allowing the provider and item fields to be swapped; pointing them at PhotosFileProvider enables path traversal into /private/var/mobile/Containers and Media, while LocalStorage inode lookups reach Library. Reported to Apple on 24 July 2026, it was released as a zero-day after five months with no fix; Keychain, TCC and live Health data are excluded.</p>
-<p>Dec 15 · <a href="https://github.com/lostfnm/hotd0g">github.com</a> | <a href="https://news.ycombinator.com/item?id=50906571">hacker news</a></p>
+<p>Dec 15 · <a href="https://github.com/lostfnm/hotd0g">github.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1ylprhr/ios_zeroday_lets_apps_escape_sandbox_and_access/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=50906571">hacker news</a></p>
 <br clear="all" />
 
 <h2>Stefano Marinelli Details Ten Non-Interactive Uses for OpenSSH</h2>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30281"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbnaskrecki.faculty.wmi.amu.edu.pl%2Fcrypto%2Fbook%2F_images%2F3b6220e520cf6beee2ac0e8e3357061de4b5cd6044d25600f7b5ed055b74aa2f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cryptographers Daniel J. Bernstein and Tanja Lange have published a statement addressing recent rumors that artificial intelligence has enabled a practical attack on NIST P-256 encryption keys. Speculation arose regarding a machine using 286 elliptic-curve computations to break targeted keys, causing widespread panic across the cryptographic community.</p><p>The authors note that their own 2012 research paper already outlined a similar non-uniform attack machine, but proved it remains entirely infeasible due to extreme requirements in computation, storage, and latency. They emphasize that developers should have long ago integrated post-quantum cryptography as an additional security layer.</p>
 <p>Dec 14 · <a href="https://projectbullrun.org/statements/20261214-cuberoot.html">projectbullrun.org</a> | <a href="https://lobste.rs/s/ur8sep/cube_root_attacks">lobsters</a></p>
-<br clear="all" />
-
-<h2>Akira Ransomware Gang Infrastructure Seized in 12-Country Crackdown</h2>
-<a name="story-30227"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdocuments.trendmicro.com%2Fimages%2FTEx%2Farticles%2Frs-akira-figure-9tViJc18.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Law enforcement agencies from 12 countries, led by Europol and Eurojust, executed a coordinated operation against the Akira ransomware group. The crackdown resulted in one arrest in Romania and the seizure or disruption of more than 300 servers and web domains used in the cybercriminal enterprise's global extortion campaign.</p><p>Investigators copied over 750 servers and seized millions in assets from a suspect accused of running Akira's bulletproof hosting service. Active since 2023, Akira targeted small and medium enterprises worldwide using a double-extortion model, while sharing tactics with other Russian-speaking hacking networks linked to Wizard Spider.</p>
-<p>Dec 14 · <a href="https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/">cyberscoop.com</a> | <a href="https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation">europol.europa.eu</a></p>
 <br clear="all" />
 
 ---

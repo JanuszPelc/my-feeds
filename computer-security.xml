@@ -3,9 +3,17 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-17T13:49:00+00:00</updated>
+  <updated>2026-12-17T22:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Kyle Kingsbury Shuts Down Long-Running Server Kovacs After Twenty Years</title>
+    <link href="https://aphyr.com/posts/432-rip-kovacs" rel="alternate" />
+    <id>https://aphyr.com/posts/432-rip-kovacs::v242</id>
+    <published>2026-12-17T15:36:00+00:00</published>
+    <updated>2026-12-17T15:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://aphyr.com/posts/432-rip-kovacs">aphyr.com</a> | <a href="https://lobste.rs/s/ofn27w/rip_kovacs">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50711706">hacker news</a></small></p><hr/><p>Kyle Kingsbury has announced the retirement of kovacs, a Debian virtual machine that has hosted aphyr.com and personal self-hosted services on Linode since 2005. After two decades of continuous operation supporting mail, web publishing, and custom tools, the server is being permanently shut down.</p><p>The decision was driven by an increasingly unsustainable security landscape, characterized by frequent remote code execution vulnerabilities and relentless automated threats that make part-time administration perilous. Consequently, the site has migrated to Fly.io, with email services outsourced to a commercial provider to ensure professional security oversight.</p><hr/><small>17 Dec 2026, 22:44 UTC | #30624</small>]]></content>
+  </entry>
   <entry>
     <title>Mitigating Business Disruptions from Major Tech Failures</title>
     <link href="https://theconversation.com/tech-failures-are-inevitable-the-disruptions-they-cause-dont-have-to-be-296937" rel="alternate" />
@@ -101,9 +109,9 @@
     <link href="https://github.com/lostfnm/hotd0g" rel="alternate" />
     <id>https://github.com/lostfnm/hotd0g::v242</id>
     <published>2026-12-15T20:34:00+00:00</published>
-    <updated>2026-12-15T20:34:00+00:00</updated>
+    <updated>2026-12-17T22:57:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.macstories.net%2F002%2FShortcuts%2Bresolving%2Bbookmarks%2Binline.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/lostfnm/hotd0g">github.com</a> | <a href="https://news.ycombinator.com/item?id=50906571">hacker news</a></small></p><hr/><p>Hotd0g is a published sandbox escape for iOS 15.0 through 27.3 (RC), built on a missing access check in siriactionsd's VoiceShortcuts XPC interface. The method resolveBookmarkData:completion: resolves caller-supplied bookmark data without the VCAccessSpecifier allowFileBookmarksAccess gate used by similar methods, returning an FPSandboxingURLWrapper.</p><p>The researcher says siriactionsd resolves only the blob's HMAC, allowing the provider and item fields to be swapped; pointing them at PhotosFileProvider enables path traversal into /private/var/mobile/Containers and Media, while LocalStorage inode lookups reach Library. Reported to Apple on 24 July 2026, it was released as a zero-day after five months with no fix; Keychain, TCC and live Health data are excluded.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.macstories.net%2F002%2FShortcuts%2Bresolving%2Bbookmarks%2Binline.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 02:04 UTC | #30389 | h93,t64</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/lostfnm/hotd0g">github.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1ylprhr/ios_zeroday_lets_apps_escape_sandbox_and_access/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=50906571">hacker news</a></small></p><hr/><p>Hotd0g is a published sandbox escape for iOS 15.0 through 27.3 (RC), built on a missing access check in siriactionsd's VoiceShortcuts XPC interface. The method resolveBookmarkData:completion: resolves caller-supplied bookmark data without the VCAccessSpecifier allowFileBookmarksAccess gate used by similar methods, returning an FPSandboxingURLWrapper.</p><p>The researcher says siriactionsd resolves only the blob's HMAC, allowing the provider and item fields to be swapped; pointing them at PhotosFileProvider enables path traversal into /private/var/mobile/Containers and Media, while LocalStorage inode lookups reach Library. Reported to Apple on 24 July 2026, it was released as a zero-day after five months with no fix; Keychain, TCC and live Health data are excluded.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.macstories.net%2F002%2FShortcuts%2Bresolving%2Bbookmarks%2Binline.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 02:04 UTC | #30389 | h93,t64</small>]]></content>
   </entry>
   <entry>
     <title>Stefano Marinelli Details Ten Non-Interactive Uses for OpenSSH</title>

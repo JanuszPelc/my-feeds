@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Waldorf Music Releases Lector 2 Vocoder Plugin</h2>
+<a name="story-30589"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flector-2.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Waldorf Music has released Lector 2, a major update to its classic vocoder plug-in. Retaining the core sound engine of the original software, the new instrument introduces three blendable carrier sources, featuring a built-in synthesizer with ADSR envelopes, Streichfett string machine textures, and external audio side-chain capabilities.</p><p>The plug-in supports up to 100 frequency bands with adjustable stereo spreading and band mapping for complex timbral control. It also integrates signature effects from other Waldorf hardware and software, such as the Iridium shimmer reverb and Microwave 1 delay, and is available in VST3, AAX, and AU formats.</p>
+<p>Dec 17 · <a href="https://www.kvraudio.com/news/waldorf-music-releases-lector-2-70663?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70663">kvraudio.com</a> | <a href="https://waldorfmusic.com/lector-2/">waldorfmusic.com</a></p>
+<br clear="all" />
+
+<h2>Zero-G Releases Occult Sound Design Instrument for Kontakt</h2>
+<a name="story-30633"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fzg_occult_banner-kvr_vi-control.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Zero-G has released Occult, a new sound design instrument for Native Instruments Kontakt created by sound designer Si Begg with programming by Stefano Maccarelli. The library focuses on unsettling, textured, and atmospheric elements rather than isolated musical hits, designed specifically for film composers, music producers, and sound designers.</p><p>The instrument contains 1.22 GB of 24-bit, 48kHz audio samples sourced from bespoke recordings like contact-mic'd wires, dragged chains, and bowed battered cellos. It features 475 presets, a 3-layer texture designer, an arpeggiator, and fully integrated controls designed to run in the full version of Kontakt 8.12.1.</p>
+<p>Dec 17 · <a href="https://www.kvraudio.com/news/zero-g-releases-occult-by-si-begg-70664?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70664">kvraudio.com</a> | <a href="https://zero-g.co.uk/products/occult">zero-g.co.uk</a></p>
+<br clear="all" />
+
 <h2>Native Instruments Skanner XT Discounted to $5 at Plugin Boutique</h2>
 <a name="story-30582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.audiofanzine.com%2Fimages%2Fu%2Fproduct%2Fnormal%2Fnative-instruments-skanner-139426.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Plugin Boutique has introduced a discounted price for Native Instruments' Skanner XT virtual instrument, dropping the cost from $49 to $5 until January 4. The sound design tool combines sampling and synthesis, utilizing two oscillators to scan through audio files for dynamic textures and basses.</p><p>Skanner XT runs within Native Instruments' Reaktor or the free Reaktor Player environment, making it accessible to users without the full software suite. Known for its unpredictable and gritty soundscapes, the instrument provides electronic music producers with a distinct toolset for evolving pads and aggressive basslines.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30438"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7cIdiQGnnjw%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Arturia has released Mix VOCALS, an all-in-one vocal processing plugin developed in collaboration with producer and mix engineer Yoad Nevo. Built around Nevo's studio vocal chain, the software combines pitch correction, dynamics processing, EQ, and effects into a single interface with low-latency monitoring options.</p><p>The plugin features dual compressors, dual de-essers, a four-band denoiser, and a resonance suppressor equipped with Delta Listen capabilities for precise frequency monitoring. It includes 70 genre-specific presets, support for Live and Mixing modes, and is available for $99 with introductory offers running through January 5, 2027.</p>
 <p>Dec 16 · <a href="https://bedroomproducersblog.com/2026/12/16/arturia-mix-vocals/">bedroomproducersblog.com</a> | <a href="https://www.arturia.com/company/press/press-releases/arturia-announces-mix-vocals">arturia.com</a></p>
-<br clear="all" />
-
-<h2>Rast Sound Releases Rare Instruments Plugin</h2>
-<a name="story-30422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frare-instruments-engine-thumbnail.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Rast Sound has released Rare Instruments, a virtual instrument plug-in built from a decade of worldwide recordings. The software features fifty distinct acoustic world instruments, encompassing bowed and plucked strings, winds, mallets, percussion, and ethnic vocal elements designed for contemporary musical production environments.</p><p>The dual-layer engine includes ninety-one layer sounds, one hundred twenty-nine presets, spectral morphing controls, playable solos, and synchronized phrase playback capabilities. It operates in VST3, AU, and AAX formats across macOS and Windows systems, currently offered at an introductory promotional price until late December.</p>
-<p>Dec 16 · <a href="https://www.kvraudio.com/news/rast-sound-releases-rare-instruments-plug-in-with-50-world-instruments-70000?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70000">kvraudio.com</a> | <a href="https://rastsound.com/downloads/rare-instruments/">rastsound.com</a></p>
-<br clear="all" />
-
-<h2>Quiet Music Releases Serenity 3 Ambient Instrument with Free Lite Edition</h2>
-<a name="story-30467"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fserenity-3-main.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Serenity 3 is a generative ambient instrument for Windows and macOS in VST3, AU and Standalone formats. It offers two modes: Generate, which plays evolving chords and melodies autonomously, and Perform, which follows chords played via MIDI keyboard, piano roll or eight chord pads. Output can be recorded as MIDI or exported to WAV, FLAC, OGG or multitrack MIDI.</p><p>Nine layers — drone, synth pad, choir, shimmer, texture, air, bass, Dreams and a bank of 67 sampled pads blended in pairs — combine with six nature sounds across 11 moods and 384 chord progressions. Tuning ranges from 20 to 2000 Hz, including 432 Hz, Solfeggio and chakra frequencies. Audio exports run from 1 minute to 3 hours; 134 presets ship. It follows Serenity SE and Serenity 2.</p>
-<p>Dec 16 · <a href="https://www.kvraudio.com/news/quiet-music-releases-serenity-3---an-ambient-instrument-for-relaxation-meditation-and-sleep-music-70620?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70620">kvraudio.com</a> | <a href="https://quietmusic.eu/plugins/serenity-3/">quietmusic.eu</a></p>
 <br clear="all" />
 
 ---
