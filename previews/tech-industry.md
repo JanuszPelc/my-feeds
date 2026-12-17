@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>CXMT to Acquire 3% Stake in ZTE</h2>
+<a name="story-30541"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdivvydiary.com%2Fen%2Fog%2Fsymbols%2FCNE1000004Y2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese state-backed memory chip maker CXMT is set to acquire a 3% stake in telecom and network equipment supplier ZTE for approximately $340 million. A CXMT subsidiary plans to subscribe to about 148 million new H shares, deepening ties within China's domestic technology supply chain.</p><p>The strategic investment uses nearly all of ZTE's authorized room for issuing H shares. Industry observers note that the transaction bridges domestic DRAM manufacturing with China's growing production of artificial intelligence servers, reflecting closer coordination among local semiconductor and hardware firms.</p>
+<p>Dec 17 · <a href="https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte">asia.nikkei.com</a></p>
+<br clear="all" />
+
 <h2>Ixigo Agrees to Acquire Controlling Stake in Yatra India for Up to $117 Million</h2>
 <a name="story-30538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-cdn.publive.online%2Ffit-in%2F1200x675%2Fentrackr%2Fmedia%2Fmedia_files%2F2026%2F02%2F11%2Fyatra-2026-02-11-11-49-34.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Travel platform ixigo has agreed to acquire a controlling stake of up to 62.66% in Yatra India for approximately $117.27 million. The initial transaction involves acquiring a 55.59% stake, marking a major consolidation move within the Indian online travel agency sector.</p><p>The deal encompasses a substantial open offer and is expected to reshape the competitive landscape for corporate travel and booking services. Yatra Online's board approved the control transaction, with the first closing anticipated as the companies integrate their market operations.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30498"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.7news.com.au%2Fpublication%2FC-7310827%2F55b758354fabbbfcc3fbb91ed60dfa887c1139a5.jpg%3Fimwidth%3D650%26impolicy%3Dsevennews_v2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Free return policies shift online shopping behavior by allowing consumers to defer final purchase choices until after products arrive at home. Rather than evaluating items prior to buying, as they do in physical stores, shoppers order multiple sizes or styles and complete their evaluation during an at-home trial phase.</p><p>Although free returns reduce purchase risk, returning items requires time and effort to repack, label, and drop off packages. Consequently, missed return deadlines often leave consumers paying for unwanted goods. Furthermore, high return rates generate environmental waste through excess packaging, emissions, and unresold inventory ending up in landfills.</p>
 <p>Dec 16 · <a href="https://theconversation.com/free-returns-let-online-shoppers-delay-their-final-purchase-decisions-changing-how-people-make-choices-297366">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Meta Faces Shortfalls on 2026 Data Center Capacity Targets</h2>
-<a name="story-30445"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b226c8de1d46fefaa27039a%2Fmaster%2Fw_2560%252Cc_limit%2FGettyImages-2290400797.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Internal documents reveal that Meta is projected to fall short of its 2026 data center computing capacity targets amid equipment delivery delays and design changes. Although the company initially aimed to bring 2.1 gigawatts online, supply chain bottlenecks and modifications have created significant operational hurdles.</p><p>The expansion challenges coincide with a cultural shift inside Meta's infrastructure division following the recruitment of several former Amazon Web Services executives. As CEO Mark Zuckerberg explores entering the commercial cloud computing market, employees face mounting pressure, increased spending scrutiny, and heightened performance expectations.</p>
-<p>Dec 16 · <a href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/">wired.com</a></p>
 <br clear="all" />
 
 ---

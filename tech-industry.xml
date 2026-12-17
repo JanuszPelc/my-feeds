@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-17T10:51:00+00:00</updated>
+  <updated>2026-12-17T10:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>CXMT to Acquire 3% Stake in ZTE</title>
+    <link href="https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte" rel="alternate" />
+    <id>https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte::v242</id>
+    <published>2026-12-17T10:56:00+00:00</published>
+    <updated>2026-12-17T10:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdivvydiary.com%2Fen%2Fog%2Fsymbols%2FCNE1000004Y2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte">asia.nikkei.com</a></small></p><hr/><p>Chinese state-backed memory chip maker CXMT is set to acquire a 3% stake in telecom and network equipment supplier ZTE for approximately $340 million. A CXMT subsidiary plans to subscribe to about 148 million new H shares, deepening ties within China's domestic technology supply chain.</p><p>The strategic investment uses nearly all of ZTE's authorized room for issuing H shares. Industry observers note that the transaction bridges domestic DRAM manufacturing with China's growing production of artificial intelligence servers, reflecting closer coordination among local semiconductor and hardware firms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdivvydiary.com%2Fen%2Fog%2Fsymbols%2FCNE1000004Y2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 17:04 UTC | #30541</small>]]></content>
+  </entry>
   <entry>
     <title>Ixigo Agrees to Acquire Controlling Stake in Yatra India for Up to $117 Million</title>
     <link href="https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/" rel="alternate" />
