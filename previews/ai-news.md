@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Unsloth Adds Connected Apps Support and Christmas Themes in Update</h2>
+<a name="story-30566"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdebuggercafe.com%2Fwp-content%2Fuploads%2F2026%2F04%2Funsloth-studio-installation-768x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Unsloth has released an update enabling direct integration with 26 external applications, including GitHub, Notion, Linear, Google Workspace, and Telegram. The update also introduces chat-based skill mentions via the @ symbol, eleven festive winter themes, and capabilities for GRPO model training with built-in rewards.</p><p>Additional enhancements include optimized Qwen4 context lengths up to 48K and faster processing speeds on NVIDIA and AMD hardware. Users can now edit model defaults directly through the Model Hub, configure custom character voices, and utilize separate Model Context Protocol servers for scheduled tasks.</p>
+<p>Dec 17 · <a href="https://unsloth.ai/docs/new/changelog#connected-apps--christmas-themes">unsloth.ai</a></p>
+<br clear="all" />
+
 <h2>Google Gemini Live Duplex 1 Takes First Place on Artificial Analysis Speech-to-Speech Index</h2>
 <a name="story-30503"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-live-duplex-1-vs-fish-audio-live-3-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google's Gemini Live Duplex 1 has claimed the top spot on the Artificial Analysis Speech-to-Speech Index with a score of 90.9. The model leads the benchmark for real-time voice interaction, outperforming other prominent conversational AI systems evaluated on the platform.</p><p>The evaluation highlights competitive positioning among modern voice models, with Phonic 1.1 securing the second position at 90.2 and Gemini Live 1 (High) following closely in third place with 89.6. These scores reflect ongoing advancements in latency, natural dialogue handling, and speech synthesis capabilities across leading AI providers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30508"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.auntminnie.com%2Fmindful%2Fsmg%2Fworkspaces%2Fdefault%2Fuploads%2F2026%2F09%2Fai-ct-lung-nodules.aqTuUKvofx.jpg%3Fauto%3Dformat%2Ccompress%26dpr%3D2%26fit%3Dmax%26q%3D70%26w%3D400&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dr. Mark Bekhit developed RadAIBench, an independent public benchmark evaluating eight frontier and medical AI models across 356 medical scans and real radiologist dictations. While these models perform well on narrow binary checklists like fracture detection, their accuracy degrades significantly when generating full, unassisted clinical CT reports.</p><p>Testing seventy chest and abdominal CT scans revealed that even the top-performing model produced major clinical errors in over eighty percent of full reports. Similarly, speech-to-text engines experienced dramatic increases in clinical safety errors when transcribing real clinician dictations compared to clean studio-recorded audio samples.</p>
 <p>Dec 16 · <a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/">radaibench.org</a> | <a href="https://news.ycombinator.com/item?id=50917761">hacker news</a></p>
-<br clear="all" />
-
-<h2>Social Media Tests Claim GPT-6.3 Astra Can Guess Phone Passwords From Video</h2>
-<a name="story-30424"><img src="https://wsrv.nl/?url=https%3A%2F%2Fares.shiftdelete.net%2F2026%2F09%2Fopenaiin-en-guclu-modeli-gpt-6-astra-kullanima-acildi.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Social media benchmarks claim that the GPT-6.3 Astra AI model can deduce a phone password from video footage. According to the tests, the model successfully guessed the correct passcode within its first ten tries in four out of five trials where the phone screen was completely obscured.</p><p>The results highlight the growing capabilities of multimodal artificial intelligence models in processing visual and audio data. However, security experts and fact-checkers note that such claims require rigorous scrutiny, as real-world password security depends heavily on context, user behavior, and the specific conditions under which video is captured.</p>
-<p>Dec 16 · <a href="https://x.com/intelligence_ai/status/2132995321836052915">x.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ymbp1u/countdown_on_how_long_it_takes_apple_to_implement/">r/apple</a></p>
 <br clear="all" />
 
 ---
