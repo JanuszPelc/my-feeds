@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Announces Gemini Live 1 and Gemini Live Duplex 1 Models</h2>
+<a name="story-30502"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2133285917540376576%2Fimg%2FzhGRE6fqmqd7J9pc%3Fformat%3Djpg%26name%3Dmedium&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google has announced Gemini Live 1 and Gemini Live Duplex 1, a pair of real-time conversational AI models designed for audio-visual dialogue. Built on low-latency infrastructure, Gemini Live Duplex 1 is a full-duplex model capable of seeing, listening, and talking simultaneously, while Gemini Live 1 scales production voice agents globally across over seventy languages.</p><p>Gemini Live Duplex 1 introduces active listening cues, bidirectional interruptions, and continuous video streaming comprehension, allowing users to collaborate and brainstorm fluidly. Both models are available now in Google AI Studio and via the Live Interactions API, with Gemini Live 1 also powering updates within the mobile Gemini application.</p>
+<p>Dec 17 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ymoe5n/announcing_gemini_live_1_and_gemini_live_duplex_1/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50925298">hacker news</a></p>
+<br clear="all" />
+
 <h2>Meta Adds Image and Video Generation to Muse AI Agent</h2>
 <a name="story-30516"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA27shYV.img%3Fw%3D640%26h%3D427%26m%3D6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has introduced new image and video generation features to its consumer agent Muse, powered by two new models developed by Meta’s Superintelligence Labs: Muse Video 2 and Muse Image 2. Users can create, edit, and iterate pictures and videos directly from prompts within the Muse app.</p><p>The video model supports clips up to 30 seconds long and can string micro-videos together into longer narratives while maintaining consistent characters and settings across scenes. Meta is marketing the capabilities as a creative studio for advertisements and content creation, as the company continues integrating the Muse agent across its consumer platforms and hardware.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30425"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFwp3hveOjHJw%2Ffeedshare-shrink_800%2FB56ZsxeCYYKEAg-%2F0%2F1766061517385%3Fe%3D2147483647%26v%3Dbeta%26t%3DjPNobz3pGQH44gg7R_krN2ILOelVHmdR4aBjhSxTlpA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI’s latest Enterprise Signals report reveals that the adoption gap between top-performing enterprise AI users and typical firms widened to 8.1x over the past six months. The data shows a significant operational shift, with agentic products growing to account for 76 percent of enterprise output tokens by November.</p><p>The report highlights that leading organizations increasingly utilize advanced capabilities like computer use, plugins, and custom skills to automate complex workflows. OpenAI outlines strategic recommendations for businesses preparing for agentic operations, emphasizing targeted workforce training, tightly integrated business tools, and robust governance frameworks to support autonomous systems.</p>
 <p>Dec 16 · <a href="https://openai.com/signals/enterprise-data/">openai.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Details Dynamic Weird Machine Programming for NGINX Exploits</h2>
-<a name="story-30392"><img src="https://wsrv.nl/?url=https%3A%2F%2Frocket-boys.co.jp%2Fwp-content%2Fuploads%2F2026%2F05%2Fginx-rift-cve-2026-42945-active-exploitation.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI introduced dynamic weird machine programming, a technique where an AI model reasons about a target system at runtime during an exploit. Using GPT-6 Cyber and source code access, the model adapts an NGINX HTTP/2 vulnerability exploit on the fly to achieve reliable remote code execution.</p><p>Traditional hardcoded exploits often fail under real-world server load variations, requiring manual adjustments for different environments. By allowing models to dynamically inspect live memory and choose subsequent actions, security teams can better evaluate actual system vulnerability, highlighting the need for defenders to test exploitability with similar capabilities.</p>
-<p>Dec 16 · <a href="https://openai.com/index/dynamic-weird-machine-programming">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50919046">hacker news</a></p>
 <br clear="all" />
 
 ---

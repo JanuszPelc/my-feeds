@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-17T00:58:00+00:00</updated>
+  <updated>2026-12-17T06:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Anna's Archive Shuts Down Following Enforcement Action</title>
+    <link href="https://annas-archive.gl/" rel="alternate" />
+    <id>https://annas-archive.gl/::v242</id>
+    <published>2026-12-17T06:46:00+00:00</published>
+    <updated>2026-12-17T06:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.techworm.net%2Fwp-content%2Fuploads%2F2022%2F11%2Fannas-archive.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://annas-archive.gl/">annas-archive.gl</a> | <a href="https://news.ycombinator.com/item?id=50924202">hacker news</a></small></p><hr/><p>Anna's Archive has announced the permanent shutdown of its operations due to an apparent enforcement action that locked the team out of its servers and donation channels. Without server access or data, the site cannot continue, though volunteers and companies have backed up most of the content for long-term preservation.</p><p>The project's remaining savings will be directed toward data preservation, and donations will not be refunded. The team noted that any future communications will be authenticated using a provided PGP public key, and cautioned users against fraudulent sites using the name without proper verification.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techworm.net%2Fwp-content%2Fuploads%2F2022%2F11%2Fannas-archive.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 06:29 UTC | #30535 | h,tr</small>]]></content>
+  </entry>
   <entry>
     <title>Oracle Says Its AI Build-Out Is Fully Funded Through Fiscal 2030</title>
     <link href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" rel="alternate" />

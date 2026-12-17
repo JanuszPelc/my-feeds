@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Anna&#x27;s Archive Shuts Down Following Enforcement Action</h2>
+<a name="story-30535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techworm.net%2Fwp-content%2Fuploads%2F2022%2F11%2Fannas-archive.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anna's Archive has announced the permanent shutdown of its operations due to an apparent enforcement action that locked the team out of its servers and donation channels. Without server access or data, the site cannot continue, though volunteers and companies have backed up most of the content for long-term preservation.</p><p>The project's remaining savings will be directed toward data preservation, and donations will not be refunded. The team noted that any future communications will be authenticated using a provided PGP public key, and cautioned users against fraudulent sites using the name without proper verification.</p>
+<p>Dec 17 · <a href="https://annas-archive.gl/">annas-archive.gl</a> | <a href="https://news.ycombinator.com/item?id=50924202">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="../images/tech-finance.png" width="28" align="texttop" /> &nbsp;Oracle Says Its AI Build-Out Is Fully Funded Through Fiscal 2030</h2>
 <a name="story-30276"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D12AQFdsd50YDnErg%2Farticle-cover_image-shrink_720_1280%2FB4DZzZjZ0CJsAI-%2F0%2F1773176465558%3Fe%3D2147483647%26v%3Dbeta%26t%3D7kVWO4yvNE_Bzi8qyrhahCnEl_axt-GO3eDJXmWfPzY&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In its fiscal 2027 Q2 report, Oracle said it is fully funded for its fiscal 2027 through 2030 investment cycle, excluding refinancing of existing debt, and announced early completion of its gigawatt-scale Abilene, Texas data center campus. Revenue rose 38% to $22.1 billion, beating estimates, though net income fell 19% to just under $5 billion.</p><p>Remaining performance obligations reached $638 billion, up $115 billion year over year but below the ~$689 billion some analysts expected, and free cash flow was negative $24.4 billion. Oracle is leaning on customers and suppliers, citing $40 billion in customer prepayments, $45 billion in customer-supplied hardware, $25 billion in vendor financing—including an unnamed $15.7 billion committed facility—and a prior $20 billion raise. The stock still trades near its 52-week low.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30229"><img src="https://wsrv.nl/?url=https%3A%2F%2Faiode.com%2Fmedia%2F2025%2F09%2Fcreate-beats-scaled-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI music tool developer Aiode has launched its Open Platform in public beta, allowing developers and musicians to access its proprietary AI models through a single API. The platform provides core capabilities including stem generation, natural language-driven stem separation, and precise beat mapping for various software applications.</p><p>The system is designed for integration into fields such as DJ software, video games, and synchronized lighting systems. Aiode emphasizes that its models are trained on fully licensed, traceable audio. Developers can manage API access and usage, while a free Playground is available for testing audio processing features.</p>
 <p>Dec 15 · <a href="https://musictech.com/news/industry/aiode-open-platform/">musictech.com</a> | <a href="https://build.aiode.com/">build.aiode.com</a></p>
-<br clear="all" />
-
-<h2><img src="../images/computer-programming.png" width="28" align="texttop" /> &nbsp;Jon&#x27;s Arm Instruction Set Architecture Reference to Remain Online</h2>
-<p>Jon Palmisc announced that his unofficial Armv8-A and Armv9-A instruction set architecture reference site will remain online. Following a significant community response to a prior takedown notice issued by Arm, the creator successfully coordinated with company representatives to secure permission to continue operating the resource.</p><p>The platform functions as a popular community documentation hub for Arm architectures, offering fast search functionality for instructions and system registers using WebAssembly. The site's continuity follows widespread backing from developers who relied heavily on the detailed documentation for everyday architectural reference and software development.</p>
-<p>Dec 15 · <a href="https://arm.jonpalmisc.com/?date=20261214">arm.jonpalmisc.com</a> | <a href="https://news.ycombinator.com/item?id=50894458">hacker news</a></p>
 <br clear="all" />
 
 ---
