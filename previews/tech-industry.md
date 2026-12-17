@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>X Money Now Available to All US Users, Including Free Accounts</h2>
+<a name="story-30528"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5mac.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2026%2F07%2Fxmoney.webp%3Fw%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>X announced December 16 that its X Money payment service is now open to all US users, including those without a paid X Premium subscription. The service previously launched in July after an invite-only beta, limited to Premium and Premium+ subscribers, and this expansion removes that paid-tier requirement.</p><p>sign-up requirements remain unchanged: US residency, age 18 or older, a verified US phone number, and an X account in good standing. Users can send money by X handle via the Money tab and get a virtual Visa debit card that works in Apple Wallet and with Apple Pay; a physical card is an optional, free add-on.</p>
+<p>Dec 17 · <a href="https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/">9to5mac.com</a></p>
+<br clear="all" />
+
 <h2>US Bankruptcy Judge Approves Character.AI&#x27;s $24.7 Million Sale Despite Higher $40 Million Bid</h2>
 <a name="story-30513"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fwidth-1200%2Cheight-900%2Cimgsize-95554%2Cresizemode-75%2Cmsid-134908390%2Ftech%2Fartificial-intelligence%2Fcharacter-ai-files-for-bankruptcy-agrees-to-sell-some-assets-to-disney-for-20-million.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A US bankruptcy judge on Wednesday approved Character.AI's sale of its app and chatbot business to Smirks and Pangs Acquisition LLC for $24.7 million, overruling an objection from Blackrand, a competing bidder backed by Chinese crypto figure Justin Sun that had offered $40 million. The approval clears the way for the transaction to close in the company's Chapter 11 case in Delaware.</p><p>The higher bid was set aside over concerns tied to its ownership, including regulatory risk associated with Chinese backing. The sale follows a court-supervised Section 363 auction; a separate $20 million bid for Character.AI's intellectual property drew objections from the US Trustee. State attorneys general recently agreed privacy terms, while a court-appointed privacy watchdog said more work is needed on minors' accounts and chat records.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30417"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.yourstory.com%2Fcs%2F286%2F07f6d7f0ed8e11ed819979969b4b51e2%2FAINews3-1786005821461.jpg%3Fmode%3Dcrop%26crop%3Dfaces%26ar%3D2%3A1%26format%3Dauto%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jeff Dean's artificial intelligence startup, Discovery Loop, is targeting a $22 billion pre-money valuation as it seeks to raise billions of dollars in new funding. The emerging research lab, cofounded by prominent former Google scientists, has not yet launched a commercial product or generated revenue.</p><p>The fundraising effort follows a $1.2 billion seed round closed earlier this month with backing from Radical Ventures, Khosla Ventures, and Alphabet. Although venture capital markets for artificial intelligence have recently cooled, the startup continues to command substantial investor interest for its automated research systems.</p>
 <p>Dec 16 · <a href="https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12">businessinsider.com</a></p>
-<br clear="all" />
-
-<h2>Meta Adds Teen Safety Features and Break Reminders Following Settlement</h2>
-<a name="story-30466"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F0a0b0b_8447d01908b74794a3771c846b396e73~mv2.png%2Fv1%2Ffill%2Fw_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto%2F0a0b0b_8447d01908b74794a3771c846b396e73~mv2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta is rolling out new safety features for teenage users on Facebook and Instagram, introducing 15-minute break reminders and default chronological feeds. These changes follow a major legal settlement with U.S. state attorneys general that requires sweeping platform modifications to address ongoing youth safety concerns.</p><p>Upcoming restrictions will block teen access between midnight and 6 AM, mute notifications during school hours, and enable parental controls like a two-hour daily usage limit. Meta is also urging competitors like TikTok and YouTube to adopt similar safeguards as part of the broader regulatory response to online harms.</p>
-<p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
