@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Decoupling the Unix Dynamic Linker from the C Library</h2>
 <a name="story-30521"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvelog.velcdn.com%2Fimages%2Fdahyeon%2Fpost%2F93bf3fe5-496a-46bd-8d5b-423aef39f88e%2Fimage.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers propose a method to decouple the Unix dynamic linker from the C library by establishing a small public interface. This separation allows the loader to manage memory mapping, symbol resolution, and thread-local storage independently, bypassing the traditional requirement where a custom loader must bundle its own complete C library.</p><p>The team successfully reorganized glibc, musl, and FreeBSD libc around the new interface without altering their binary interfaces. By building a custom loader from scratch that works across all three libraries, they demonstrated how developers can implement advanced features, such as load-time control-flow protection analysis, without modifying core system libraries.</p>
-<p>Dec 16 · <a href="https://arxiv.org/abs/2612.23815">arxiv.org</a> | <a href="https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c">lobsters</a></p>
+<p>Dec 16 · <a href="https://arxiv.org/abs/2612.23815">arxiv.org</a> | <a href="https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50919789">hacker news</a></p>
 <br clear="all" />
 
 <h2>Adobe Adds Generative AI Toggle for Photoshop and Lightroom Users</h2>

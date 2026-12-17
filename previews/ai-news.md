@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Gemini Live Duplex 1 Takes First Place on Artificial Analysis Speech-to-Speech Index</h2>
+<a name="story-30503"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-live-duplex-1-vs-fish-audio-live-3-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google's Gemini Live Duplex 1 has claimed the top spot on the Artificial Analysis Speech-to-Speech Index with a score of 90.9. The model leads the benchmark for real-time voice interaction, outperforming other prominent conversational AI systems evaluated on the platform.</p><p>The evaluation highlights competitive positioning among modern voice models, with Phonic 1.1 securing the second position at 90.2 and Gemini Live 1 (High) following closely in third place with 89.6. These scores reflect ongoing advancements in latency, natural dialogue handling, and speech synthesis capabilities across leading AI providers.</p>
+<p>Dec 17 · <a href="https://x.com/artificialanlys/status/2133291149771334036">x.com</a> | <a href="https://artificialanalysis.ai/speech-to-speech">artificialanalysis.ai</a></p>
+<br clear="all" />
+
 <h2>Google Announces Gemini Live 1 and Gemini Live Duplex 1 Models</h2>
 <a name="story-30502"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2133285917540376576%2Fimg%2FzhGRE6fqmqd7J9pc%3Fformat%3Djpg%26name%3Dmedium&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has announced Gemini Live 1 and Gemini Live Duplex 1, a pair of real-time conversational AI models designed for audio-visual dialogue. Built on low-latency infrastructure, Gemini Live Duplex 1 is a full-duplex model capable of seeing, listening, and talking simultaneously, while Gemini Live 1 scales production voice agents globally across over seventy languages.</p><p>Gemini Live Duplex 1 introduces active listening cues, bidirectional interruptions, and continuous video streaming comprehension, allowing users to collaborate and brainstorm fluidly. Both models are available now in Google AI Studio and via the Live Interactions API, with Gemini Live 1 also powering updates within the mobile Gemini application.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30424"><img src="https://wsrv.nl/?url=https%3A%2F%2Fares.shiftdelete.net%2F2026%2F09%2Fopenaiin-en-guclu-modeli-gpt-6-astra-kullanima-acildi.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Social media benchmarks claim that the GPT-6.3 Astra AI model can deduce a phone password from video footage. According to the tests, the model successfully guessed the correct passcode within its first ten tries in four out of five trials where the phone screen was completely obscured.</p><p>The results highlight the growing capabilities of multimodal artificial intelligence models in processing visual and audio data. However, security experts and fact-checkers note that such claims require rigorous scrutiny, as real-world password security depends heavily on context, user behavior, and the specific conditions under which video is captured.</p>
 <p>Dec 16 · <a href="https://x.com/intelligence_ai/status/2132995321836052915">x.com</a> | <a href="https://www.reddit.com/r/apple/comments/1ymbp1u/countdown_on_how_long_it_takes_apple_to_implement/">r/apple</a></p>
-<br clear="all" />
-
-<h2>OpenAI Report Shows Widening Gap in Enterprise AI Adoption</h2>
-<a name="story-30425"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQFwp3hveOjHJw%2Ffeedshare-shrink_800%2FB56ZsxeCYYKEAg-%2F0%2F1766061517385%3Fe%3D2147483647%26v%3Dbeta%26t%3DjPNobz3pGQH44gg7R_krN2ILOelVHmdR4aBjhSxTlpA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI’s latest Enterprise Signals report reveals that the adoption gap between top-performing enterprise AI users and typical firms widened to 8.1x over the past six months. The data shows a significant operational shift, with agentic products growing to account for 76 percent of enterprise output tokens by November.</p><p>The report highlights that leading organizations increasingly utilize advanced capabilities like computer use, plugins, and custom skills to automate complex workflows. OpenAI outlines strategic recommendations for businesses preparing for agentic operations, emphasizing targeted workforce training, tightly integrated business tools, and robust governance frameworks to support autonomous systems.</p>
-<p>Dec 16 · <a href="https://openai.com/signals/enterprise-data/">openai.com</a></p>
 <br clear="all" />
 
 ---
