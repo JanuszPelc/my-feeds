@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>NASA Advances Lunar Exploration Through Artemis Program Milestones in 2026</h2>
+<a name="story-30693"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F773355%2Foriginal%2Ffile-20261120-76-e1wbsv.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Artemis program experienced a transformative year in 2026, highlighted by the crewed Artemis II mission around the Moon and major structural updates to NASA's lunar exploration roadmap. NASA restructured upcoming missions, shifting crewed surface landings to Artemis IV while designating Artemis III for critical Earth-orbit system testing.</p><p>Alongside these programmatic shifts, NASA unveiled the all-male Artemis III astronaut crew and announced ambitious long-term plans to establish a permanent lunar base by the 2030s. These developments reflect a broader U.S. strategy prioritizing sustained presence and international competition, particularly against China's space program, as commercial partners develop landers.</p>
+<p>Dec 18 · <a href="https://theconversation.com/2026-was-a-landmark-year-for-nasas-return-to-the-moon-5-essential-reads-on-why-297016">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Review of 2026 Space Exploration Highlights Major Missions and Setbacks</h2>
 <a name="story-30680"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F729295%2Foriginal%2Ffile-20260410-57-oga0vv.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A retrospective review highlights the major milestones and setbacks in space exploration during 2026, featuring significant achievements by NASA and commercial space companies. Key events included NASA's crewed Artemis II lunar flyby and the launch of the Nancy Grace Roman Space Telescope to study distant galaxies and dark matter.</p><p>The collection also examines notable challenges and losses, such as the failed rescue and subsequent atmospheric re-entry of the Neil Gehrels Swift Observatory, a launchpad explosion for Blue Origin's New Glenn rocket, and crucial orbital testing milestones achieved by SpaceX's Starship rocket system.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30512"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage1.slideserve.com%2F2026258%2Fmcgurk-effect1-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fifty years ago, psychologists Harry McGurk and John MacDonald accidentally discovered an audiovisual illusion where mismatched visual and auditory speech cues lead listeners to perceive a third, non-existent sound. This phenomenon, known as the McGurk effect, demonstrated that human speech perception relies heavily on visual information from a speaker's mouth alongside auditory input.</p><p>Although researchers now recognize that the effect primarily occurs with artificially dubbed video rather than natural speech, it served as a foundational launchpad for modern studies on multisensory communication. Understanding how brains integrate sight and sound has since improved speech recognition technologies and communication strategies for noisy environments and face-covering masks.</p>
 <p>Dec 16 · <a href="https://theconversation.com/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-296818">theconversation.com</a> | <a href="https://doi.org/10.1038/264746a0">doi.org</a></p>
-<br clear="all" />
-
-<h2>Astronomers Discover UMP-DLA-1, Most Pristine Galaxy Found to Date</h2>
-<a name="story-30493"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.zapnito.com%2Fusers%2F673454%2Fposters%2F3295b868-0bfc-4748-b5d4-5bca1cbbc67a_large.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Astronomers have discovered UMP-DLA-1, identified as the most pristine galaxy found to date. Located approximately 1.1 billion years after the Big Bang, this distant system consists primarily of primordial hydrogen and helium, featuring exceptionally low concentrations of carbon and oxygen compared to typical early galaxies.</p><p>Detected using the GHOST spectrograph on the Gemini South Telescope in Chile, the galaxy absorbs light from a background quasar. This rare chemical composition suggests the system was dominated by massive, short-lived stars, offering researchers key insights into stellar formation and chemical evolution in the early universe.</p>
-<p>Dec 16 · <a href="https://theconversation.com/we-found-a-galaxy-so-primitive-it-shows-what-the-universes-very-first-stars-were-like-298254">theconversation.com</a> | <a href="https://doi.org/10.1038/s41586-026-11349-y">doi.org</a></p>
 <br clear="all" />
 
 ---
