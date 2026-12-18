@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-18T16:19:00+00:00</updated>
+  <updated>2026-12-18T16:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Google Search Requires Sign-In Beyond 30 Results, Disrupting SEO Rank Tracking Tools</title>
+    <link href="https://www.seroundtable.com/google-search-login-30-results-42783.html" rel="alternate" />
+    <id>https://www.seroundtable.com/google-search-login-30-results-42783.html::v242</id>
+    <published>2026-12-18T16:51:00+00:00</published>
+    <updated>2026-12-18T16:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.seroundtable.com%2Fgoogle-login-hero-vkBytAhd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.seroundtable.com/google-search-login-30-results-42783.html">seroundtable.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yn6yx1/google_search_now_requires_you_to_sign_in_to_see/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50928360">hacker news</a></small></p><hr/><p>Google Search now prompts signed-out users with "Sign in to verify you're a human and see more results" when navigating past page three, cutting off access beyond the top 30 organic results on desktop. Mobile search is unaffected. SEO tracking tools that monitor rankings past position 30 are losing data depth.</p><p>Accuranker and Keyword.com keep fresh top-30 data but carry stale ranks for positions 31–100; Semrush paused Organic Research and Domain Analytics refreshes before restoring 15 databases on December 17; DataForSEO now returns at most three SERP pages, and SerpApi reports intermittent API failures. The change lands during Google's December 2026 core update.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.seroundtable.com%2Fgoogle-login-hero-vkBytAhd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 16:51 UTC | #30651 | h08,t85</small>]]></content>
+  </entry>
   <entry>
     <title>Huawei Targets Over 2 Million AI Chip Shipments in 2027 Amid HBM Shortage, Sources Say</title>
     <link href="https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/" rel="alternate" />
