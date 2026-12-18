@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Systemd Shell Integration and OSC 3008 Reveal Machine Information on Older Terminals</h2>
+<a name="story-30722"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F12%2Falpha-systemd-boot-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>When connecting a 1983 ADDS Viewpoint/3A+ serial terminal to a modern Debian system, a developer discovered that systemd injects scripts into bash to implement the UAPI.15 OSC 3008 hierarchical context signaling specification, causing unhandled escape sequences to corrupt the terminal display.</p><p>The feature emits unauthenticated operating system commands during boots, logins, and command executions, rendering raw control codes visible on hardware lacking modern emulation. This behavior exposes confidential details like machine identifiers to unverified terminal emulators and script logs, raising both compatibility and security concerns.</p>
+<p>Dec 18 · <a href="https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information">changelog.complete.org</a> | <a href="https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me">lobsters</a></p>
+<br clear="all" />
+
 <h2>meet.hn Maps Hacker News Users for In-Person Meetups by City</h2>
 <p>meet.hn is a site by @borisfyi that lets Hacker News readers list themselves on a map to find other HN users in their city. Visitors click map icons to see hackers from a particular location, then fill out a form, paste generated text into their HN profile's "about" section, and press "Join" to appear on the map. The site also offers a delete link for removal.</p><p>The project encourages offline meetups and asks participants who gather in real life to share photos on X by tagging @meet_hn, the account's operator says he will retweet them. It is a lightweight, self-listing directory rather than an event platform: participation depends entirely on users choosing to advertise their city and HN handle themselves.</p>
 <p>Dec 18 · <a href="https://meet.hn">meet.hn</a> | <a href="https://news.ycombinator.com/item?id=50947153">hacker news</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30521"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvelog.velcdn.com%2Fimages%2Fdahyeon%2Fpost%2F93bf3fe5-496a-46bd-8d5b-423aef39f88e%2Fimage.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers propose a method to decouple the Unix dynamic linker from the C library by establishing a small public interface. This separation allows the loader to manage memory mapping, symbol resolution, and thread-local storage independently, bypassing the traditional requirement where a custom loader must bundle its own complete C library.</p><p>The team successfully reorganized glibc, musl, and FreeBSD libc around the new interface without altering their binary interfaces. By building a custom loader from scratch that works across all three libraries, they demonstrated how developers can implement advanced features, such as load-time control-flow protection analysis, without modifying core system libraries.</p>
 <p>Dec 16 · <a href="https://arxiv.org/abs/2612.23815">arxiv.org</a> | <a href="https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50919789">hacker news</a></p>
-<br clear="all" />
-
-<h2>Adobe Adds Generative AI Toggle for Photoshop and Lightroom Users</h2>
-<a name="story-30449"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FAdobe-Gen-AI-Preference-inside-setting.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Adobe is introducing a setting across Photoshop and Lightroom to disable all generative AI features, responding to pushback from photographers and publications like The New York Times. Users updating to version 28.1 of Photoshop or the latest Lightroom releases can uncheck the generative AI option in settings.</p><p>The disable toggle greys out tools like Generative Fill and Remove while leaving non-generative AI features like Subject Select active. Adobe plans to expand the setting to Illustrator and InDesign in January, with video apps following in the spring, as the company addresses creative industry concerns.</p>
-<p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

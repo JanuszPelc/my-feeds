@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-18T12:53:00+00:00</updated>
+  <updated>2026-12-18T14:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Systemd Shell Integration and OSC 3008 Reveal Machine Information on Older Terminals</title>
+    <link href="https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information" rel="alternate" />
+    <id>https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information::v242</id>
+    <published>2026-12-18T14:44:00+00:00</published>
+    <updated>2026-12-18T14:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F12%2Falpha-systemd-boot-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information">changelog.complete.org</a> | <a href="https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me">lobsters</a></small></p><hr/><p>When connecting a 1983 ADDS Viewpoint/3A+ serial terminal to a modern Debian system, a developer discovered that systemd injects scripts into bash to implement the UAPI.15 OSC 3008 hierarchical context signaling specification, causing unhandled escape sequences to corrupt the terminal display.</p><p>The feature emits unauthenticated operating system commands during boots, logins, and command executions, rendering raw control codes visible on hardware lacking modern emulation. This behavior exposes confidential details like machine identifiers to unverified terminal emulators and script logs, raising both compatibility and security concerns.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F12%2Falpha-systemd-boot-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 20:04 UTC | #30722</small>]]></content>
+  </entry>
   <entry>
     <title>meet.hn Maps Hacker News Users for In-Person Meetups by City</title>
     <link href="https://meet.hn" rel="alternate" />
