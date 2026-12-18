@@ -3,9 +3,17 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-18T01:32:00+00:00</updated>
+  <updated>2026-12-18T01:36:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Canadian Parliament Passes Bill C-22 Lawful Access Legislation</title>
+    <link href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake" rel="alternate" />
+    <id>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake::v242</id>
+    <published>2026-12-18T01:36:00+00:00</published>
+    <updated>2026-12-18T01:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">openmedia.org</a> | <a href="https://news.ycombinator.com/item?id=50936183">hacker news</a></small></p><hr/><p>The Canadian House of Commons passed Bill C-22, the Lawful Access Act, after rejecting several Senate privacy amendments. The legislation permits the government to issue secret ministerial orders requiring digital service providers to build surveillance capabilities and retain user metadata for up to six months.</p><p>Advocacy groups like OpenMedia criticized the passage as a major threat to digital privacy, warning that the lack of transparency and encryption safeguards will lead to systemic security risks. Legal experts anticipate potential constitutional challenges under the Canadian Charter of Rights and Freedoms regarding metadata collection.</p><hr/><small>18 Dec 2026, 07:19 UTC | #30652</small>]]></content>
+  </entry>
   <entry>
     <title>AT&amp;T Agrees to $59 Million Settlement With State Attorneys General Over Data Breaches</title>
     <link href="https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254" rel="alternate" />
