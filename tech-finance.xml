@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-17T19:57:00+00:00</updated>
+  <updated>2026-12-17T21:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Ellipsis Health Raises $70M Series B for AI Voice Agent Sage</title>
+    <link href="https://www.axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b" rel="alternate" />
+    <id>https://www.axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b::v242</id>
+    <published>2026-12-17T21:58:00+00:00</published>
+    <updated>2026-12-17T21:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsg-imgs.dealroom.co%2Fcbec9449cc9019402da71f55e5c4d29e.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b">axios.com</a> | <a href="https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-$70-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care">businesswire.com</a></small></p><hr/><p>Ellipsis Health has secured $70 million in a Series B funding round co-led by CVS Health Ventures and Salesforce. The new capital will support the expansion of the company's AI voice agent, Sage, which conducts automated health check-ins and care management tasks between scheduled doctor visits.</p><p>Sage operates as an intelligent clinical assistant designed to bridge gaps in patient care by monitoring health status and assisting with routine triage. With the fresh funding, Ellipsis Health plans to scale the technology into additional clinical specialties, deepen electronic health record integrations, and enhance safety infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsg-imgs.dealroom.co%2Fcbec9449cc9019402da71f55e5c4d29e.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 03:26 UTC | #30596</small>]]></content>
+  </entry>
   <entry>
     <title>Vertical Exits Stealth with $15M to Build AI Teammates for Engineers</title>
     <link href="https://resiliencemedia.co/londons-vertical-exits-stealth-with-15m-to-build-ai-teammates-for-engineers/" rel="alternate" />
