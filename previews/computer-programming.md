@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>OpenCode v2.6.0 Replaces Electron with Rune and Adds Psychoscript GUI Plugins</h2>
+<p>OpenCode has released version 2.6.0, migrating its desktop application and web user interface from Electron to Rune to improve performance and reduce installer sizes. The update introduces experimental Psychoscript GUI plugins, a full-width automations workbench, and enhanced subagent delegation capabilities out of the box.</p><p>Additional changes include auto-compaction matching official provider limits, native tab tear-out, isolated sandboxed browser playback with mute controls, and smaller binary delta updates. The release also brings breaking changes, such as retiring the desktop beta channel, requiring updated GUI plugin imports, and mandating newer web browsers supporting WebAssembly JSPI.</p>
+<p>Dec 18 · <a href="https://opencode.ai/changelog/v2.6.0">opencode.ai</a> | <a href="https://news.ycombinator.com/item?id=50936753">hacker news</a></p>
+<br clear="all" />
+
 <h2>Artin Ghasivand Introduces HTC Haskell Typechecker</h2>
 <a name="story-30646"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FNR5xY.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Artin Ghasivand has introduced HTC, a new typechecker designed specifically for Haskell's surface language. The project aims to improve readability and maintain a strict one-to-one correspondence with an underlying formal type system developed alongside researchers Simon Peyton Jones and Richard Eisenberg.</p><p>HTC supports numerous advanced language extensions, including GADTs, ImpredicativeTypes, and RankNTypes. A notable feature is its ability to automatically generate and export detailed program derivation trees, which can be inspected recursively through an accompanying web application to assist language researchers and programmers.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30380"><img src="https://wsrv.nl/?url=https%3A%2F%2Fostechnix.com%2Fwp-content%2Fuploads%2F2025%2F12%2FFreeBSD-15.0-Released.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The FreeBSD Project has published the official release notes for FreeBSD 15.2-RELEASE, detailing all operating system changes and updates implemented along the 15-STABLE development line since version 15.1. The document compiles extensive updates spanning the kernel, userland components, device drivers, storage subsystems, and networking stacks.</p><p>Additionally, the release notes chronicle numerous security advisories and errata notices issued between May and September 2026, addressing critical vulnerabilities across file systems, memory management, and system calls. Administrators should consult the documentation and upgrade instructions thoroughly before deploying the new release to production environments.</p>
 <p>Dec 15 · <a href="https://www.freebsd.org/releases/15.2R/relnotes/">freebsd.org</a> | <a href="https://lobste.rs/s/1djqez/freebsd_15_2">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50900902">hacker news</a></p>
-<br clear="all" />
-
-<h2>Jon Williams Publishes Principles of Loop Engineering</h2>
-<a name="story-30375"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmyifew.com%2Fwp-content%2Fuploads%2F2026%2F07%2Floop-engineering-3-product-development-loops.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Loop engineering designs structured workflows that enable autonomous artificial intelligence systems to execute coding tasks, evaluate results, and deliver corrections repeatedly. To achieve sustainable meta-stability in complex software development rather than pursuing absolute perfection, systems must incorporate clear measurable goals and maintain a tolerance for controlled regressions.</p><p>Building resilient autonomous loops requires applying specific operational practices, including managing queue backpressure, preventing cyclic conflicts between agents, closing feedback loops with production data, and maintaining codebases as self-improving harnesses. Additional safeguards such as strict sub-tasks, subtractive refactoring capabilities, and automated kill switches ensure operational stability.</p>
-<p>Dec 15 · <a href="https://jonathannen.com/principles-of-loop-engineering/">jonathannen.com</a> | <a href="https://news.ycombinator.com/item?id=50903585">hacker news</a></p>
 <br clear="all" />
 
 ---
