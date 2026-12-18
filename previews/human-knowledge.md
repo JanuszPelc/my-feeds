@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Straits Times Publishes Interactive ADHD Simulator</h2>
+<p>The Straits Times has published an interactive digital feature designed to simulate the daily experiences of living with ADHD. Created by a team of journalists, including individuals with the condition, the project illustrates common challenges like task paralysis, rejection sensitivity, and the difficulty of directing attention.</p><p>Informed by interviews with individuals in Singapore and research from experts such as Russell Barkley and William Dodson, the simulator aims to bridge the gap between public perception and the internal reality of ADHD, highlighting how cognitive differences also foster creativity and resilience.</p>
+<p>Dec 18 · <a href="https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html">straitstimes.com</a> | <a href="https://lobste.rs/s/2epvs0/adhd_simulator">lobsters</a></p>
+<br clear="all" />
+
 <h2>Atlantic Bluefin Tuna Return to British Waters After Decades</h2>
 <a name="story-30695"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F603%2Fcpsprodpb%2F15EB3%2Fproduction%2F_131897798_tunalarryhartwell2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Atlantic bluefin tuna have returned to British and Irish waters after disappearing in the 1960s due to overfishing. This population recovery has enabled limited commercial and recreational fishing under strict UK and Welsh quotas, representing a notable milestone for regional marine conservation and local fisheries.</p><p>Despite this comeback, environmental experts warn that rising international catch limits and industrial purse-seine fishing pressures in Mediterranean spawning grounds threaten long-term stability. Furthermore, climate change alters migration patterns and prey availability, requiring careful management to prevent a recurrence of past overexploitation.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30545"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21miUt%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fafc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Historian Benjamin Breen used an AI-assisted search tool on a digital legal database to uncover a previously unknown 1593 court record naming William Shakespeare. The document lists Shakespeare as a co-defendant alongside future Lord Chamberlain's Men founders Richard Burbage and Samuel Crosse in a forty-pound debt lawsuit.</p><p>The find pushes back the earliest known documentary link between Shakespeare and Burbage by a year and a half, capturing a twenty-nine-year-old playwright facing financial hardship before the formation of his famous acting company. Shakespeare experts have verified the authenticity of the newly surfaced plea roll.</p>
 <p>Dec 17 · <a href="https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack">resobscura.substack.com</a></p>
-<br clear="all" />
-
-<h2>UN Security Council Deadlock on Next Secretary-General: Options After December 31</h2>
-<a name="story-30531"><img src="https://wsrv.nl/?url=https%3A%2F%2Fforeignpolicy.com%2Fwp-content%2Fuploads%2F2024%2F04%2Funited-nations-gridlock-gaza-GettyImages-2105323218.jpg%3Fresize%3D1000&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>After 11 rounds of informal straw polling since July, the UN Security Council still cannot recommend a successor to António Guterres, whose term ends December 31. The article explains the sparse selection rules — the UN Charter devotes one sentence to the process, in practice requiring nine votes plus no veto from any permanent member — and traces precedents from Trygve Lie to U Thant.</p><p>Four candidates lead: Rafael Grossi, Rebeca Grynspan, Carolyn Rodrigues Birkett and Lana Nusseibeh, the last backed by the US and Russia but opposed by the UK over UAE human rights records and arms flows to Sudan. Ramesh Thakur outlines five routes out — a compromise candidate, a short term, a general-assembly-appointed acting chief, extending Guterres' term, or a caretaker under-secretary-general — and argues the assembly could rescind the 1946 resolution, propose multiple candidates and require a two-thirds majority.</p>
-<p>Dec 17 · <a href="https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357">theconversation.com</a></p>
 <br clear="all" />
 
 ---
