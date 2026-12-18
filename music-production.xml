@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-18T13:20:00+00:00</updated>
+  <updated>2026-12-18T13:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Digital Digger Free Sampling App Now Available</title>
+    <link href="https://bedroomproducersblog.com/2026/12/18/digital-digger-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/18/digital-digger-free/::v242</id>
+    <published>2026-12-18T13:44:00+00:00</published>
+    <updated>2026-12-18T13:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sweetwater.com%2Fm%2Fproducts%2Fimage%2Fbd65129c10DaluL1Pb8SIUazAGCfIDhTHPA5gBmY.png%3Fquality%3D1%26ha%3Dbd65129c1055d7a2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/18/digital-digger-free/">bedroomproducersblog.com</a> | <a href="https://digitaldigger.app">digitaldigger.app</a></small></p><hr/><p>Digital Digger is a free standalone desktop sample editor and library manager for macOS and Windows developed by Tomasz Bread. It allows users to isolate audio into six distinct stems—drums, bass, vocals, guitar, piano, and other elements—while keeping all audio processing locally on the disk.</p><p>Designed to streamline the sampling workflow, the application also includes features for looping specific sections of audio. Distributed as freeware with an optional donation model, it provides producers with an efficient, privacy-focused tool for slicing and preparing audio material directly on their computers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sweetwater.com%2Fm%2Fproducts%2Fimage%2Fbd65129c10DaluL1Pb8SIUazAGCfIDhTHPA5gBmY.png%3Fquality%3D1%26ha%3Dbd65129c1055d7a2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 18:53 UTC | #30688</small>]]></content>
+  </entry>
   <entry>
     <title>Mercurial Tones Offers Audio-to-MIDI Plugin Blink Free Until December 25</title>
     <link href="https://bedroomproducersblog.com/2026/12/18/mercurial-tones-blink-free/" rel="alternate" />

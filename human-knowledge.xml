@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-18T02:05:00+00:00</updated>
+  <updated>2026-12-18T13:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Review of 2026 Space Exploration Highlights Major Missions and Setbacks</title>
+    <link href="https://theconversation.com/a-dizzying-year-for-space-8-essential-reads-on-space-exploration-in-2026-297027" rel="alternate" />
+    <id>https://theconversation.com/a-dizzying-year-for-space-8-essential-reads-on-space-exploration-in-2026-297027::v242</id>
+    <published>2026-12-18T13:33:00+00:00</published>
+    <updated>2026-12-18T13:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F729295%2Foriginal%2Ffile-20260410-57-oga0vv.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/a-dizzying-year-for-space-8-essential-reads-on-space-exploration-in-2026-297027">theconversation.com</a></small></p><hr/><p>A retrospective review highlights the major milestones and setbacks in space exploration during 2026, featuring significant achievements by NASA and commercial space companies. Key events included NASA's crewed Artemis II lunar flyby and the launch of the Nancy Grace Roman Space Telescope to study distant galaxies and dark matter.</p><p>The collection also examines notable challenges and losses, such as the failed rescue and subsequent atmospheric re-entry of the Neil Gehrels Swift Observatory, a launchpad explosion for Blue Origin's New Glenn rocket, and crucial orbital testing milestones achieved by SpaceX's Starship rocket system.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F729295%2Foriginal%2Ffile-20260410-57-oga0vv.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 18:49 UTC | #30680</small>]]></content>
+  </entry>
   <entry>
     <title>Marathon Fusion Raises $25M to Make Cancer-Treatment Isotopes Before Fusion Power</title>
     <link href="https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/" rel="alternate" />

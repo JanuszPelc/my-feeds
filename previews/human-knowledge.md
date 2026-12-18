@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Review of 2026 Space Exploration Highlights Major Missions and Setbacks</h2>
+<a name="story-30680"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F729295%2Foriginal%2Ffile-20260410-57-oga0vv.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A retrospective review highlights the major milestones and setbacks in space exploration during 2026, featuring significant achievements by NASA and commercial space companies. Key events included NASA's crewed Artemis II lunar flyby and the launch of the Nancy Grace Roman Space Telescope to study distant galaxies and dark matter.</p><p>The collection also examines notable challenges and losses, such as the failed rescue and subsequent atmospheric re-entry of the Neil Gehrels Swift Observatory, a launchpad explosion for Blue Origin's New Glenn rocket, and crucial orbital testing milestones achieved by SpaceX's Starship rocket system.</p>
+<p>Dec 18 · <a href="https://theconversation.com/a-dizzying-year-for-space-8-essential-reads-on-space-exploration-in-2026-297027">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Marathon Fusion Raises $25M to Make Cancer-Treatment Isotopes Before Fusion Power</h2>
 <p>Marathon Fusion, which drew attention in October for proposing that fusion plants transmute mercury into gold, has raised a $25 million Series A, disclosed exclusively to TechCrunch. The startup will build kilowatt-scale fusion devices that bombard elements with neutrons to produce medical isotopes, starting with actinium-225 used in targeted alpha cancer therapies. Investors include Collaborative Fund, Breakthrough Energy Discovery, Long Journey, Übermorgen Ventures, Rosecliff, and Drumbeat.</p><p>The pivot replaces Marathon's original mission of supplying tritium fusion fuel with an intermediate revenue market; CEO Kyle Schiller says actinium-225 shortages have stalled patient enrollment in clinical trials, and he estimates a few hundred million dollar isotope market within a broader $10 billion sector. Revenue would fund a move into full power-plant construction, with gold co-production potentially offsetting $40–$80 per megawatt-hour.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/">techcrunch.com</a> | <a href="https://www.marathonfusion.com/">marathonfusion.com</a></p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30493"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.zapnito.com%2Fusers%2F673454%2Fposters%2F3295b868-0bfc-4748-b5d4-5bca1cbbc67a_large.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Astronomers have discovered UMP-DLA-1, identified as the most pristine galaxy found to date. Located approximately 1.1 billion years after the Big Bang, this distant system consists primarily of primordial hydrogen and helium, featuring exceptionally low concentrations of carbon and oxygen compared to typical early galaxies.</p><p>Detected using the GHOST spectrograph on the Gemini South Telescope in Chile, the galaxy absorbs light from a background quasar. This rare chemical composition suggests the system was dominated by massive, short-lived stars, offering researchers key insights into stellar formation and chemical evolution in the early universe.</p>
 <p>Dec 16 · <a href="https://theconversation.com/we-found-a-galaxy-so-primitive-it-shows-what-the-universes-very-first-stars-were-like-298254">theconversation.com</a> | <a href="https://doi.org/10.1038/s41586-026-11349-y">doi.org</a></p>
-<br clear="all" />
-
-<h2>Conservation Biologist Philip Seddon Argues De-Extinction Is Impossible and Distracts From Living Species</h2>
-<p>Conservation biologist Philip Seddon argues that current de-extinction projects, such as efforts by Colossal Biosciences to resurrect the moa or create dire wolf proxies, are scientifically impossible. He notes that gene-edited animals are merely synthetic lookalikes rather than true restorations of extinct species.</p><p>Seddon cautions that promises of de-extinction create a misleading techno-fix narrative. This hype undermines core conservation principles by suggesting technology can reverse permanent losses, ultimately diverting critical funding, attention, and urgency away from protecting endangered living species and their natural habitats.</p>
-<p>Dec 16 · <a href="https://theconversation.com/theres-no-way-to-de-extinct-lost-species-and-it-distracts-from-the-urgency-of-saving-living-ones-298340">theconversation.com</a></p>
 <br clear="all" />
 
 ---
