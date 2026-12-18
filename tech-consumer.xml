@@ -3,9 +3,27 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-18T01:32:00+00:00</updated>
+  <updated>2026-12-18T02:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Readwise Launches All-in-One Book Reader and Tracker Readwise Books</title>
+    <link href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/::v242</id>
+    <published>2026-12-18T02:04:00+00:00</published>
+    <updated>2026-12-18T02:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F03-audible.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/">techcrunch.com</a> | <a href="https://blog.readwise.io/readwise-books-launched/">blog.readwise.io</a></small></p><hr/><p>Readwise has officially launched Readwise Books, a new application that combines e-reader and book-tracking features to compete with Amazon's Kindle and Goodreads. Exiting its beta phase, the app integrates multiple platforms by allowing users to read EPUBs, track Kindle reading sessions via Cloud Reader, and upload offline reading logs.</p><p>The public release introduces features such as audiobook library syncing with Audible, imports from StoryGraph, Goodreads cross-posting, custom shelves, and detailed metrics on reading habits. While the app is free, an optional annual subscription offers advanced tools, and it is included at no extra cost for existing Readwise subscribers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F03-audible.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 10:08 UTC | #30664</small>]]></content>
+  </entry>
+  <entry>
+    <title>Google Launches Dedicated iOS App for Google Finance</title>
+    <link href="https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/::v242</id>
+    <published>2026-12-18T02:01:00+00:00</published>
+    <updated>2026-12-18T02:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.futura-sciences.com%2Fsources%2Fimages%2Factu%2Fgoogle-definition.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/">blog.google</a></small></p><hr/><p>Google's Google Finance app is now available globally on iPhone, adding AI-powered financial research to the platform. Users can ask finance questions and receive AI-generated answers with links to relevant web sources, such as comparing stocks or getting context on a portfolio. The iOS release follows the standalone Android app that launched in June.</p><p>The app supports portfolio creation and modification synced between mobile and web, insights on asset allocation, concentration risk, and daily performance, plus custom watchlists, breaking news, and interactive charts highlighting key events behind stock moves. The launch positions Google against consumer finance services like Yahoo Finance and trading apps such as Robinhood.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.futura-sciences.com%2Fsources%2Fimages%2Factu%2Fgoogle-definition.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 10:03 UTC | #30661</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI's First Hardware Device Launch Slips to March or April 2027</title>
     <link href="https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses" rel="alternate" />

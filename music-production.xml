@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-17T19:59:00+00:00</updated>
+  <updated>2026-12-18T02:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Suno Releases Spin Feature for Prompt-Free AI Music Remixing</title>
+    <link href="https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/::v242</id>
+    <published>2026-12-18T02:02:00+00:00</published>
+    <updated>2026-12-18T02:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FBlog-image-%25C2%25B7-Spin-v2.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/">techcrunch.com</a></small></p><hr/><p>AI music platform Suno has introduced a new feature called Spin, enabling users to remix songs by adjusting instruments, styles, tempo, and lyrics through presets, sliders, and quadrants rather than writing text prompts. Powered by Suno’s v6 models, the tool aims to overcome the blank canvas problem by providing near-real-time iteration.</p><p>The feature will be available on Android and iOS with a dedicated allowance separate from standard generation credits. Suno executives suggest that tracks produced via Spin may qualify for a forthcoming label designed to highlight music with substantial human creative iteration.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FBlog-image-%25C2%25B7-Spin-v2.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 10:05 UTC | #30662</small>]]></content>
+  </entry>
   <entry>
     <title>Spotify Updates Local Files to Allow Cloud Streaming and Sharing</title>
     <link href="https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing" rel="alternate" />
@@ -409,14 +418,5 @@
     <updated>2026-12-13T10:35:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fso-xmas-800px.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/authentic-soundware-releases-christmas-toolkit-for-kontakt-70534?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70534">kvraudio.com</a> | <a href="https://authentic-soundware.com/products/christmas-toolkit">authentic-soundware.com</a></small></p><hr/><p>Authentic Soundware has released the Christmas Toolkit, a sample library designed for the full version of Native Instruments Kontakt. Recorded at Sear Sound Studios using both vintage and modern microphones, the library features chimes, a glockenspiel, and five unique sets of sleigh bells intended for holiday-themed music production.</p><p>Created to blend seamlessly with the developer's existing Space Age Orchestra collection, the instrument library draws stylistic inspiration from classic 1950s and 1960s Christmas music. It is available at an introductory price of $29 through December 25, 2026, prior to returning to its regular price of $39.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fso-xmas-800px.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 17:50 UTC | #30140</small>]]></content>
-  </entry>
-  <entry>
-    <title>RiverFlux Audio Updates Relic Free Effect Bundle to 22 Plugins</title>
-    <link href="https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/" rel="alternate" />
-    <id>https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/::v242</id>
-    <published>2026-12-13T10:16:00+00:00</published>
-    <updated>2026-12-13T10:16:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F10%2Frelic-riverflux-1536x439.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/">bedroomproducersblog.com</a> | <a href="https://shop.riverfluxaudio.com/l/Relic">shop.riverfluxaudio.com</a></small></p><hr/><p>RiverFlux Audio has updated its free Relic effect collection to version 0.5.5, adding the RF-37 tape machine and the RF-3A optical leveling amplifier. These additions expand the total bundle size to 22 plugins, incorporating valve recorder emulation and automatic attack and release compression features.</p><p>The update also introduces a unified Relic Hub window for managing skins and settings, a compressor analysis view, and improved parameter smoothness. Compatible with major plugin formats across Windows, macOS, and Linux, the entire bundle remains available as a free download through the developer's store page.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F10%2Frelic-riverflux-1536x439.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>13 Dec 2026, 15:23 UTC | #30127</small>]]></content>
   </entry>
 </feed>

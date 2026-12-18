@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Pool Introduces Sign in with Photos Toolkit for Apps</h2>
+<a name="story-30663"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F6pool-sign-in-with-photos.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Pool has launched a new developer toolkit called "Sign in with Photos," which allows third-party applications to access specific images on a user's camera roll rather than requiring full library permissions. The SDK processes photos on-device to help apps understand user preferences, habits, and context.</p><p>Powered by the Swift-based PoolKit engine, the tool addresses limitations in Apple's PhotoKit by providing built-in AI indexing without requiring developers to bundle their own models. Pool offers the SDK for free up to 100,000 monthly active users and has filed provisional patents for its broader verification capabilities.</p>
+<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/">techcrunch.com</a> | <a href="https://pool.day/developers">pool.day</a></p>
+<br clear="all" />
+
 <h2>Perplexity Launches Perplexity for Engineering Coding Agent Workspace</h2>
 <a name="story-30630"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.eigent.ai%2Fblog%2Feigent-open-source-cowork-vs-perplexity-computer%2Fassets%2Fperplexity-orchestration-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Perplexity has launched Perplexity for Engineering, a model-agnostic coding agent workspace designed to let developers orchestrate multiple frontier models from a single interface. Available on Mac and CLI, the tool enables engineers to switch between models mid-task while maintaining context and code history.</p><p>The platform includes Connected Devices for distributing tasks across local hardware and remote servers, alongside persistent Teammates agents for long-running workflows. It is available on Pro and Max plans, offering enterprise controls and integration with existing development tools and remote environments.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30502"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2133285917540376576%2Fimg%2FzhGRE6fqmqd7J9pc%3Fformat%3Djpg%26name%3Dmedium&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has announced Gemini Live 1 and Gemini Live Duplex 1, a pair of real-time conversational AI models designed for audio-visual dialogue. Built on low-latency infrastructure, Gemini Live Duplex 1 is a full-duplex model capable of seeing, listening, and talking simultaneously, while Gemini Live 1 scales production voice agents globally across over seventy languages.</p><p>Gemini Live Duplex 1 introduces active listening cues, bidirectional interruptions, and continuous video streaming comprehension, allowing users to collaborate and brainstorm fluidly. Both models are available now in Google AI Studio and via the Live Interactions API, with Gemini Live 1 also powering updates within the mobile Gemini application.</p>
 <p>Dec 17 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ymoe5n/announcing_gemini_live_1_and_gemini_live_duplex_1/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50925298">hacker news</a></p>
-<br clear="all" />
-
-<h2>Meta Adds Image and Video Generation to Muse AI Agent</h2>
-<a name="story-30516"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA27shYV.img%3Fw%3D640%26h%3D427%26m%3D6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta has introduced new image and video generation features to its consumer agent Muse, powered by two new models developed by Meta’s Superintelligence Labs: Muse Video 2 and Muse Image 2. Users can create, edit, and iterate pictures and videos directly from prompts within the Muse app.</p><p>The video model supports clips up to 30 seconds long and can string micro-videos together into longer narratives while maintaining consistent characters and settings across scenes. Meta is marketing the capabilities as a creative studio for advertisements and content creation, as the company continues integrating the Muse agent across its consumer platforms and hardware.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/">techcrunch.com</a> | <a href="https://dev.meta.ai/models/muse-video">dev.meta.ai</a> | <a href="https://www.reddit.com/r/accelerate/comments/1ymmznf/introducing_muse_video_2_and_muse_image_2_major/">r/accelerate</a></p>
 <br clear="all" />
 
 ---

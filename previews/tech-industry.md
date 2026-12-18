@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Scout Motors to Build New Off-Road Audi Vehicle for US Market at South Carolina Factory</h2>
+<a name="story-30660"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.scoutmotors.com%2Fwp-content%2Fuploads%2F2025%2F03%2Fscout-factory-paintshop-feb25-2048x1136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Scout Motors is investing an additional $800 million to expand its South Carolina manufacturing plant to build a new off-road-capable Audi vehicle. The agreement marks the first time an Audi model will be manufactured in the United States and introduces Scout in a contract manufacturing role.</p><p>The upcoming vehicle will combine Audi’s luxury design with the vehicle platform developed by Scout Motors. Production is scheduled to begin around the turn of the decade, helping Audi expand its U.S. market presence and avoid import tariffs while Scout continues preparations for its own branded trucks and SUVs.</p>
+<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/">techcrunch.com</a> | <a href="https://www.scoutmotors.com/newsroom/scout-motors-to-manufacture-all-new-audi-vehicle-for-the-u-s-market-at-its-south-carolina-production-center">scoutmotors.com</a></p>
+<br clear="all" />
+
+<h2>Tesla Cybercab Crashes into Barrier in Texas Amid Robotaxi Expansion</h2>
+<a name="story-30659"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.headtopics.com%2Fimages%2F2026%2F12%2F17%2Fyahoofinanceca%2Ftesla-faces-robotaxi-setback-with-crash-in-round-r-tesla-faces-robotaxi-setback-with-crash-in-round-r-1F9EDFEF5A9C37F37E58880CAF1DD14D.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A passengerless Tesla Cybercab crashed into a barrier near Austin, Texas, after taking evasive action to avoid a potential collision. The single-vehicle incident resulted in no injuries, though it prompted inquiries from the National Highway Traffic Safety Administration as police review video footage of the event.</p><p>Following the crash, customer logs and tracking data indicate that Tesla temporarily suspended its robotaxi service in the Round Rock area, while operations continue elsewhere in Austin, Dallas, and Miami. The crash occurred shortly after Tesla rolled out commercial rides for the pedal-free, steering-wheel-free vehicle.</p>
+<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Deel Launches Termination Service for International Employees</h2>
 <a name="story-30631"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhelp.letsdeel.com%2Fhc%2Farticle_attachments%2F35765666932497&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Global HR platform Deel has launched a new termination service designed to negotiate employee departures and manage legal disputes for companies using its employer-of-record platform. For an annual fee equivalent to 5% of gross salaries, the service covers negotiated settlements and legal costs up to $75,000 per employee.</p><p>The product release sparked immediate online criticism, with critics describing it as "layoffs as a service" and questioning the commercial incentives of a platform that handles worker dismissals on behalf of paying corporate clients while promising fair exits. CEO Alex Bouaziz later acknowledged that the celebratory tone of the initial announcement was inappropriate.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-cdn.publive.online%2Ffit-in%2F1200x675%2Fentrackr%2Fmedia%2Fmedia_files%2F2026%2F02%2F11%2Fyatra-2026-02-11-11-49-34.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Travel platform ixigo has agreed to acquire a controlling stake of up to 62.66% in Yatra India for approximately $117.27 million. The initial transaction involves acquiring a 55.59% stake, marking a major consolidation move within the Indian online travel agency sector.</p><p>The deal encompasses a substantial open offer and is expected to reshape the competitive landscape for corporate travel and booking services. Yatra Online's board approved the control transaction, with the first closing anticipated as the companies integrate their market operations.</p>
 <p>Dec 17 · <a href="https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>PJM Proposes Cancelling Its May 2027 Capacity Auction Amid Data Center Demand</h2>
-<a name="story-30532"><img src="https://wsrv.nl/?url=https%3A%2F%2Fampica.com%2Fwp-content%2Fuploads%2F2026%2F02%2FScreenshot-2026-02-26-at-83516-AM-1200x853.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>PJM Interconnection, the largest US power grid operator, is proposing to cancel its May 2027 capacity auction and hold more frequent auctions going forward, in an overhaul of how it secures power capacity to meet surging demand from data centers. The cancelled auction would have procured capacity for the 2030-31 delivery window.</p><p>The proposal comes amid a disputed auction schedule: PJM's board has said it is weighing postponing upcoming auctions to implement market reforms while proposing a prompt-auction framework, and only FERC can delay specific auctions. Consumer advocates have pressed FERC to postpone the schedule over affordability concerns, and recent PJM capacity prices have repeatedly hit the regulatory price cap.</p>
-<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>FT: Sergey Brin&#x27;s Growing Role in Google&#x27;s AI Strategy Prompted Departures of Jeff Dean and Noam Shazeer</h2>
-<a name="story-30533"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F07%2Fsergey-brin-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google co-founder Sergey Brin has become the pivotal figure in the company's AI strategy, steering it away from open-ended research toward commercial goals, according to people cited by the Financial Times. That shift prompted senior executives including long-time research chief Jeff Dean and Gemini co-lead Noam Shazeer to leave.</p><p>The reported departures form part of a broader 2026 AI reshuffle at Alphabet, with Dean and Gemini technical co-lead Oriol Vinyals founding a separate research venture and compute allocation decisions increasingly running through Brin. Because the account rests on unnamed sources, the specific claims about project cancellations and internal disagreements remain unconfirmed by Google.</p>
-<p>Dec 17 · <a href="https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0">ft.com</a> | <a href="https://news.ycombinator.com/item?id=50933214">hacker news</a></p>
 <br clear="all" />
 
 ---

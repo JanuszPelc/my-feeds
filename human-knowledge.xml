@@ -3,9 +3,17 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-17T21:57:00+00:00</updated>
+  <updated>2026-12-18T02:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Marathon Fusion Raises $25M to Make Cancer-Treatment Isotopes Before Fusion Power</title>
+    <link href="https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/::v242</id>
+    <published>2026-12-18T02:05:00+00:00</published>
+    <updated>2026-12-18T02:05:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/">techcrunch.com</a> | <a href="https://www.marathonfusion.com/">marathonfusion.com</a></small></p><hr/><p>Marathon Fusion, which drew attention in October for proposing that fusion plants transmute mercury into gold, has raised a $25 million Series A, disclosed exclusively to TechCrunch. The startup will build kilowatt-scale fusion devices that bombard elements with neutrons to produce medical isotopes, starting with actinium-225 used in targeted alpha cancer therapies. Investors include Collaborative Fund, Breakthrough Energy Discovery, Long Journey, Übermorgen Ventures, Rosecliff, and Drumbeat.</p><p>The pivot replaces Marathon's original mission of supplying tritium fusion fuel with an intermediate revenue market; CEO Kyle Schiller says actinium-225 shortages have stalled patient enrollment in clinical trials, and he estimates a few hundred million dollar isotope market within a broader $10 billion sector. Revenue would fund a move into full power-plant construction, with gold co-production potentially offsetting $40–$80 per megawatt-hour.</p><hr/><small>18 Dec 2026, 10:19 UTC | #30665</small>]]></content>
+  </entry>
   <entry>
     <title>Gaia Space Telescope Publishes Fourth Data Release With Thousands of Exoplanet Candidates</title>
     <link href="https://theconversation.com/thousands-of-new-potential-planets-outside-the-solar-system-announced-with-one-huge-data-drop-from-the-gaia-telescope-299042" rel="alternate" />
