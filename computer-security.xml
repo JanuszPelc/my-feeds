@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>UK Information Commissioner's Office Reports Record Rise in Personal Data Cyber Attacks</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week" rel="alternate" />
+    <id>https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week::v242</id>
+    <published>2026-12-18T15:27:00+00:00</published>
+    <updated>2026-12-18T15:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.guim.co.uk%2Fimg%2Fmedia%2F818bb54ca983e646b9053b27fcef01bdf19a7cb8%2F944_0_6880_5504%2Fmaster%2F6880.jpg%3Fwidth%3D445%26dpr%3D1%26s%3Dnone%26crop%3Dnone&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week">theguardian.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1ynx8vw/how_one_ai_tool_is_fuelling_the_chaos_phase_of/">r/cybersecurity</a></small></p><hr/><p>The UK Information Commissioner’s Office has reported that the country faces over 100 cyber-attacks weekly involving personal information, with 3,270 incidents logged in the first nine months of 2026. This surge follows high-profile breaches at major retailers, investment platforms, and public sector services.</p><p>Watchdog officials warn that organisations must strengthen their data security measures or face substantial fines as AI-enabled attacks escalate. The agency also urges consumers to adopt rigorous security habits, including unique passwords, password managers, and two-step verification, especially when setting up new connected devices over the holidays.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.guim.co.uk%2Fimg%2Fmedia%2F818bb54ca983e646b9053b27fcef01bdf19a7cb8%2F944_0_6880_5504%2Fmaster%2F6880.jpg%3Fwidth%3D445%26dpr%3D1%26s%3Dnone%26crop%3Dnone&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 20:58 UTC | #30669 | t79</small>]]></content>
+  </entry>
+  <entry>
     <title>Australian Retailers Including Kathmandu Link Data Breaches to Yotpo Hack</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands" rel="alternate" />
     <id>https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands::v242</id>

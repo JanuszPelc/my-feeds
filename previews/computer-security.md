@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>UK Information Commissioner&#x27;s Office Reports Record Rise in Personal Data Cyber Attacks</h2>
+<a name="story-30669"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.guim.co.uk%2Fimg%2Fmedia%2F818bb54ca983e646b9053b27fcef01bdf19a7cb8%2F944_0_6880_5504%2Fmaster%2F6880.jpg%3Fwidth%3D445%26dpr%3D1%26s%3Dnone%26crop%3Dnone&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The UK Information Commissioner’s Office has reported that the country faces over 100 cyber-attacks weekly involving personal information, with 3,270 incidents logged in the first nine months of 2026. This surge follows high-profile breaches at major retailers, investment platforms, and public sector services.</p><p>Watchdog officials warn that organisations must strengthen their data security measures or face substantial fines as AI-enabled attacks escalate. The agency also urges consumers to adopt rigorous security habits, including unique passwords, password managers, and two-step verification, especially when setting up new connected devices over the holidays.</p>
+<p>Dec 18 · <a href="https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week">theguardian.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1ynx8vw/how_one_ai_tool_is_fuelling_the_chaos_phase_of/">r/cybersecurity</a></p>
+<br clear="all" />
+
 <h2>Australian Retailers Including Kathmandu Link Data Breaches to Yotpo Hack</h2>
 <p>More than a dozen Australian retailers, including outdoor outfitter Kathmandu, have disclosed data leaks they attribute to a hack of Yotpo Ltd., a little-known third-party review, ratings and loyalty management platform serving roughly 35,000 brands in 100 countries. Bloomberg's reporting traces a spiraling number of Australian business breaches back to this single vendor.</p><p>Yotpo told merchants on Dec. 10 that it had become aware of claims from a third party that data had been accessed via an internal system; it disabled the access, rotated credentials and API keys, engaged outside cybersecurity experts, and warned customers about suspicious phishing messages. U.S. bookseller Barnes &amp; Noble also confirmed customer data exposure in the Yotpo-linked breach.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands">bloomberg.com</a> | <a href="https://www.yotpo.com/blog/notice-of-security-incident.md">yotpo.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30515"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.cloudkernels.net%2Fstatic%2Frumprun-solo5-high.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Robur reports adding network offload support to Solo5 and its OCaml stack (mkernel, utcp, mnet), covering TCP checksum offload, GRO/GSO and TSO segmentation. With solo5-hvt using tap interfaces, throughput rose from roughly 2–3 Gbits/sec to 23.5 Gbits/sec receive and 9.7 Gbits/sec transmit; an earlier virtqueues-style net-ring change lifted it from about 0.7 to 2–3 Gbits/sec.</p><p>Compared against Unikraft with lwIP running iperf3 (20.7 Gbits/sec rx, 4.5 Gbits/sec tx), Solo5 is ahead on transmit, partly because lwIP's glue does not use TSO; Unikraft reaches higher figures with vhost-net, which moves the I/O thread into host kernel space at the cost of isolation. The post argues improving Solo5 beats adopting a new backend, with USO, WireGuard and multi-core support as next steps.</p>
 <p>Dec 16 · <a href="https://blog.robur.coop/articles/2026-12-14-mnet-offload.html">blog.robur.coop</a> | <a href="https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another">lobsters</a></p>
-<br clear="all" />
-
-<h2>Cognition Acquires Security Startup Zellic</h2>
-<a name="story-30487"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHBwsuitWAAAqpDj.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI coding agent developer Cognition has acquired security firm Zellic, marking its second cybersecurity-focused acquisition in less than two months. The transaction includes Zellic's V12 autonomous application-security agent and aims to bolster Cognition's defensive capabilities against automated, AI-driven cyberattacks targeting modern software infrastructure.</p><p>Zellic previously provided smart contract and security audits for prominent cryptocurrency projects like Solana Foundation and ZCash. The purchase follows Cognition's acquisition of Corridor Security in October and coincides with the recent launch of Devin Red Team, a product designed to uncover infrastructure vulnerabilities using agent swarms.</p>
-<p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
