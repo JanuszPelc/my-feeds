@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Ploum Details Five Years of Offline Web Browsing with Offpunk</title>
+    <link href="https://ploum.net/2026-12-17-5years-offpunk.html" rel="alternate" />
+    <id>https://ploum.net/2026-12-17-5years-offpunk.html::v242</id>
+    <published>2026-12-18T03:04:00+00:00</published>
+    <updated>2026-12-18T03:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgit.sr.ht%2F~lioploum%2Foffpunk%2Fblob%2FHEAD%2Fscreenshots%2F2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ploum.net/2026-12-17-5years-offpunk.html">ploum.net</a> | <a href="https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing">lobsters</a></small></p><hr/><p>Developer and writer Ploum reflects on five years of using offpunk, an offline-first command-line browser he adapted for web and RSS reading. Over five years, his local cache grew to nearly 100 gigabytes, capturing text, articles, and pre-fetched links from various protocols including HTTPS, Gemini, and Gopher.</p><p>An analysis of the cache revealed that traditional media sites like local news portals consumed a disproportionate amount of space despite being barely skimmed, prompting selective cleanups. Ploum notes that the distraction-free offline browsing setup successfully reduced screen fatigue, achieving his long-term goal of fostering mindful reading habits.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgit.sr.ht%2F~lioploum%2Foffpunk%2Fblob%2FHEAD%2Fscreenshots%2F2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 13:39 UTC | #30679</small>]]></content>
+  </entry>
+  <entry>
     <title>Offpunk Offline-First Command-Line Browser</title>
     <link href="https://offpunk.net/index.html" rel="alternate" />
     <id>https://offpunk.net/index.html::v242</id>

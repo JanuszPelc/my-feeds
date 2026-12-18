@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Ploum Details Five Years of Offline Web Browsing with Offpunk</h2>
+<a name="story-30679"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgit.sr.ht%2F~lioploum%2Foffpunk%2Fblob%2FHEAD%2Fscreenshots%2F2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer and writer Ploum reflects on five years of using offpunk, an offline-first command-line browser he adapted for web and RSS reading. Over five years, his local cache grew to nearly 100 gigabytes, capturing text, articles, and pre-fetched links from various protocols including HTTPS, Gemini, and Gopher.</p><p>An analysis of the cache revealed that traditional media sites like local news portals consumed a disproportionate amount of space despite being barely skimmed, prompting selective cleanups. Ploum notes that the distraction-free offline browsing setup successfully reduced screen fatigue, achieving his long-term goal of fostering mindful reading habits.</p>
+<p>Dec 18 · <a href="https://ploum.net/2026-12-17-5years-offpunk.html">ploum.net</a> | <a href="https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing">lobsters</a></p>
+<br clear="all" />
+
 <h2>Offpunk Offline-First Command-Line Browser</h2>
 <p>Offpunk is a command-line browser designed for offline use, enabling users to access the web, Gemini, and Gopher protocols, as well as subscribe to RSS feeds directly from their terminal. Created by Lionel Dricot, the software focuses on offline workflows, synchronization, and bookmark management.</p><p>The project incorporates independent utility components including netcache, ansicat, and openk, and supports community-contributed workflows alongside integration projects like Neopunk. Documentation and installation guides provide setup instructions for users looking to manage content consumption entirely through text-based interfaces.</p>
 <p>Dec 18 · <a href="https://offpunk.net/index.html">offpunk.net</a> | <a href="https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line">lobsters</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30415"><img src="https://wsrv.nl/?url=https%3A%2F%2Fqtdocs.narod.ru%2F4.1.0%2Fdoc%2Fhtml%2Fimages%2Ftextedit-demo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Qt plans to change the default text format for components like QLabel and Text from AutoText to PlainText starting in Qt 6.14. This security-focused update aims to prevent applications from inadvertently interpreting untrusted third-party input as rich HTML text, mitigating potential security vulnerabilities across user interfaces.</p><p>Since Qt 2, AutoText has automatically detected formatting based on string contents, which often caused unexpected behaviors and security risks when displaying user data. Qt 6.13 will introduce console warnings for components depending on implicit HTML support, allowing developers time to explicitly set their text formats before the transition.</p>
 <p>Dec 16 · <a href="https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt">qt.io</a> | <a href="https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format">lobsters</a></p>
-<br clear="all" />
-
-<h2>NeonTerm Serial Terminal Emulator Released for DOS with Unicode Support</h2>
-<a name="story-30412"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackaday.com%2Fwp-content%2Fuploads%2F2022%2F03%2Fserial-terminal.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>NeonTerm is a new serial terminal emulator designed for DOS-compatible retro computers equipped with a 286 or newer processor. Operating in 640x480x16 VGA video mode, the software provides an 80x34 character grid with full support for Unicode characters and emojis. It enables vintage machines to function as usable terminals for modern UNIX systems.</p><p>Derived from the suckless st codebase, the program is adapted to be compatible with xterm, eliminating the need for custom terminfo files on target hosts. It uses the Terminus font alongside glyphs from other open-source font projects and requires a null-modem serial cable connected via an RS232-to-USB adapter.</p>
-<p>Dec 16 · <a href="https://luke8086.dev/neonterm/">luke8086.dev</a> | <a href="https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos">lobsters</a></p>
 <br clear="all" />
 
 ---
