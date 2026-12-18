@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Artin Ghasivand Introduces HTC Haskell Typechecker</h2>
+<a name="story-30646"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FNR5xY.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Artin Ghasivand has introduced HTC, a new typechecker designed specifically for Haskell's surface language. The project aims to improve readability and maintain a strict one-to-one correspondence with an underlying formal type system developed alongside researchers Simon Peyton Jones and Richard Eisenberg.</p><p>HTC supports numerous advanced language extensions, including GADTs, ImpredicativeTypes, and RankNTypes. A notable feature is its ability to automatically generate and export detailed program derivation trees, which can be inspected recursively through an accompanying web application to assist language researchers and programmers.</p>
+<p>Dec 17 · <a href="https://artingh.com/posts/introducing-htc/index.html">artingh.com</a> | <a href="https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker">lobsters</a></p>
+<br clear="all" />
+
 <h2>X.Org Server 26.1 Released as First Major Version in Five Years</h2>
 <a name="story-30548"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.blogspan.net%2Fwp-content%2Fuploads%2F2026%2F08%2Fxorg-server-26-1-rc1-1280x720.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>X.Org Server 26.1 has been released, marking the first major version of the X11 display server in five years. Led by Oracle's Alan Coopersmith, the release follows months of testing and code cleanup aimed at modernizing the long-standing codebase for current Unix-like operating systems.</p><p>The update completely transitions the build system from Autoconf and Automake to Meson while deprecating legacy features like byte-swapped client support for improved security. Additionally, it introduces support for the DPMS 1.2 specification, the DRM platform for BSD, and expanded Xvfb multi-CRTC capabilities.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30375"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmyifew.com%2Fwp-content%2Fuploads%2F2026%2F07%2Floop-engineering-3-product-development-loops.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Loop engineering designs structured workflows that enable autonomous artificial intelligence systems to execute coding tasks, evaluate results, and deliver corrections repeatedly. To achieve sustainable meta-stability in complex software development rather than pursuing absolute perfection, systems must incorporate clear measurable goals and maintain a tolerance for controlled regressions.</p><p>Building resilient autonomous loops requires applying specific operational practices, including managing queue backpressure, preventing cyclic conflicts between agents, closing feedback loops with production data, and maintaining codebases as self-improving harnesses. Additional safeguards such as strict sub-tasks, subtractive refactoring capabilities, and automated kill switches ensure operational stability.</p>
 <p>Dec 15 · <a href="https://jonathannen.com/principles-of-loop-engineering/">jonathannen.com</a> | <a href="https://news.ycombinator.com/item?id=50903585">hacker news</a></p>
-<br clear="all" />
-
-<h2>Oracle VirtualBox Activity Slows as Key Developers Leave Oracle</h2>
-<a name="story-30335"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdoc.yunohost.org%2Fen%2Fassets%2Fimages%2Fvirtualbox_packaging4-en-d7ee728feaba66c548073dbe6c8a1853.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Development of Oracle's VirtualBox appears to have stalled, with Git activity dropping sharply since late September and only bundled-library maintenance commits since, mostly from one contributor. Two comments on a Flathub pull request adding a VirtualBox package suggest the official repository can no longer be updated and that Oracle has laid off the development team.</p><p>No formal deprecation or end-of-life announcement exists from Oracle; the latest release is 7.2.22. Longtime architect Knut St. Osmundsen, who worked on the project since the InnoTek days starting in 2002, left Oracle in October for a security firm, and a Linux kernel module engineer left in November. The article speculates on outright discontinuation versus Solaris-style long-term maintenance.</p>
-<p>Dec 15 · <a href="https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End">phoronix.com</a> | <a href="https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50900215">hacker news</a></p>
 <br clear="all" />
 
 ---
