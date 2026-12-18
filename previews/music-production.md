@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>KeySolutions Sounds Updates Traveler Synth to 1.3 and Releases KeyView Metering Plug-in</h2>
+<a name="story-30742"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftraveler-hero2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>KeySolutions Sounds has released Traveler version 1.3, adding MIDI Polyphonic Expression support, new wavetables, and delay and reverb algorithms to its software synthesizer. Additionally, the company introduced KeyView, an audio metering and visualization plug-in designed for analyzing individual tracks and full mixes.</p><p>Traveler 1.3 introduces independent per-note expression control, new presets, and features like MIDI Thru and arpeggiator output. KeyView combines an oscilloscope, true-peak level metering, stereo analysis tools, and analog-style VU meters. KeyView is free for existing customers and available for new users at twenty dollars.</p>
+<p>Dec 18 · <a href="https://www.kvraudio.com/news/keysolutions-sounds-adds-mpe-to-traveler-1-3-and-releases-keyview-metering-plug-in-70668?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70668">kvraudio.com</a> | <a href="https://www.keysolutionssounds.com/">keysolutionssounds.com</a></p>
+<br clear="all" />
+
 <h2>SameSet Real-Time Collaboration Tool Released in Open Beta for Ableton Live</h2>
 <a name="story-30698"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsameset-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SameSet is a new real-time collaboration tool currently in open beta for Mac and Windows that allows multiple users to edit the same Ableton Live project simultaneously. Operating as multiplayer functionality for the digital audio workstation, changes made by one collaborator instantly appear across other connected copies over the internet.</p><p>The software syncs clips, notes, knobs, and samples across sessions while letting each user hear the project locally in full audio quality. Only the host is required to pay, with tiered subscription pricing available alongside a free tier, clearly distinguishing it from traditional local network tools like Ableton Link.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30633"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fzg_occult_banner-kvr_vi-control.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Zero-G has released Occult, a new sound design instrument for Native Instruments Kontakt created by sound designer Si Begg with programming by Stefano Maccarelli. The library focuses on unsettling, textured, and atmospheric elements rather than isolated musical hits, designed specifically for film composers, music producers, and sound designers.</p><p>The instrument contains 1.22 GB of 24-bit, 48kHz audio samples sourced from bespoke recordings like contact-mic'd wires, dragged chains, and bowed battered cellos. It features 475 presets, a 3-layer texture designer, an arpeggiator, and fully integrated controls designed to run in the full version of Kontakt 8.12.1.</p>
 <p>Dec 17 · <a href="https://www.kvraudio.com/news/zero-g-releases-occult-by-si-begg-70664?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70664">kvraudio.com</a> | <a href="https://zero-g.co.uk/products/occult">zero-g.co.uk</a></p>
-<br clear="all" />
-
-<h2>Native Instruments Skanner XT Discounted to $5 at Plugin Boutique</h2>
-<a name="story-30582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.audiofanzine.com%2Fimages%2Fu%2Fproduct%2Fnormal%2Fnative-instruments-skanner-139426.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Plugin Boutique has introduced a discounted price for Native Instruments' Skanner XT virtual instrument, dropping the cost from $49 to $5 until January 4. The sound design tool combines sampling and synthesis, utilizing two oscillators to scan through audio files for dynamic textures and basses.</p><p>Skanner XT runs within Native Instruments' Reaktor or the free Reaktor Player environment, making it accessible to users without the full software suite. Known for its unpredictable and gritty soundscapes, the instrument provides electronic music producers with a distinct toolset for evolving pads and aggressive basslines.</p>
-<p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/native-instruments-skanner-xt-deal/">bedroomproducersblog.com</a> | <a href="https://www.pluginboutique.com/products/18568-Skanner-XT">pluginboutique.com</a></p>
 <br clear="all" />
 
 ---
