@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Aphex Twin&#x27;s First Authorized Biography Announced for 2027</h2>
+<a name="story-30676"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2023%2F07%2FAphex-Twin%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Richard D. James has authorized the first biography of Aphex Twin, written by The Quietus co-founder John Doran and published by Astra House in autumn 2027 under the title Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words. It is billed as the first full account of the producer's four-decade career.</p><p>The publisher's synopsis frames the book as the story of how affordable synthesizers, home computers and Detroit techno and Chicago house influenced a generation of British bedroom producers, while rooting James in Cornish history, folklore and mythology. The book is written with the approval of James and Warp Records; no cover art or firm date has been revealed. James has not issued a full studio album since 2014's Syro.</p>
+<p>Dec 18 · <a href="https://musictech.com/news/music/aphex-twin-biography/">musictech.com</a> | <a href="https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/">pitchfork.com</a></p>
+<br clear="all" />
+
 <h2>A Sound Effect Offers Free Dromos Starter Pack Surround Recordings</h2>
 <a name="story-30690"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.asoundeffect.com%2Fwp-content%2Fuploads%2F2026%2F07%2FBUNDLE.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Sound Effect is offering the Dromos Starter Pack, a collection of 5.0 surround sound ambiences normally priced at ten dollars, for free to newsletter subscribers through December 26. The library features twenty-two field recordings totaling ninety-six minutes of audio.</p><p>Created by Dromos Library, the 6.8 GB collection includes twenty-four-bit and ninety-six-kilohertz WAV files with embedded metadata. Users can utilize the royalty-free recordings in music and video productions, provided they are not redistributed as standalone sound effects.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30478"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fphotondsp-%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Kyiv-based audio developer PhotonDSP has released two Windows VST3 plugins, 3D GammaDelay and 3D WideEngine, featuring fully interactive 3D virtual device interfaces inside digital audio workstations. Both plugins allow users to rotate, zoom, and inspect internal components while manipulating complex tape echo and stereo-widening controls during playback.</p><p>The 3D GammaDelay combines twenty tape modelling processes with a spectral unmasking system, whereas 3D WideEngine utilizes eight-order crossovers for multi-band stereo manipulation and spatial decorrelation. Each perpetual license costs forty-nine dollars, accompanied by a fourteen-day trial period, alongside a separate non-3D free tape emulation plugin named TapeEngine.</p>
 <p>Dec 16 · <a href="https://musictech.com/news/gear/these-new-plugins-from-photondsp-are-3d/">musictech.com</a> | <a href="https://photondsp.com/">photondsp.com</a></p>
-<br clear="all" />
-
-<h2>Acon Digital Launches Mix &amp; Mastering Suite 2 and Acoustica 8.1</h2>
-<a name="story-30477"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmms2-banner-16x9-red.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Acon Digital has released Mix &amp; Mastering Suite 2, introducing its new Analogue Precision technology that processes continuous signals instead of individual samples. The company also announced Equalize 3 and a free Acoustica 8.1 update for existing users, which now includes the new suite and EQ plug-in.</p><p>Analogue Precision replaces traditional oversampling in four processors, reducing aliasing while lowering CPU usage and latency. Acoustica 8.1 adds a dedicated Music Release project type supporting multi-tier delivery checks, DDP 2.00 export, and validation tools. A discounted introductory pricing window runs through January 4.</p>
-<p>Dec 16 · <a href="https://www.kvraudio.com/news/acon-digital-launches-mix-and-mastering-suite-2-with-analogue-precision-and-acoustica-8-1-70628?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70628">kvraudio.com</a> | <a href="https://acondigital.com/blog/mix-and-mastering-suite-2-analogue-precision-and-acoustica-8-1?utm_source=kvr&utm_medium=news&utm_campaign=mms2-launch">acondigital.com</a></p>
 <br clear="all" />
 
 ---

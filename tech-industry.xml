@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-18T11:45:00+00:00</updated>
+  <updated>2026-12-18T12:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>VRChat Thrives as Rival Social VR Platforms Shut Down</title>
+    <link href="https://theconversation.com/welcome-to-the-vr-underworld-meet-the-headset-holdouts-who-dont-care-if-you-think-the-metaverse-is-dead-295670" rel="alternate" />
+    <id>https://theconversation.com/welcome-to-the-vr-underworld-meet-the-headset-holdouts-who-dont-care-if-you-think-the-metaverse-is-dead-295670::v242</id>
+    <published>2026-12-18T12:51:00+00:00</published>
+    <updated>2026-12-18T12:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774748%2Foriginal%2Ffile-20261127-62-ecr8c8.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/welcome-to-the-vr-underworld-meet-the-headset-holdouts-who-dont-care-if-you-think-the-metaverse-is-dead-295670">theconversation.com</a></small></p><hr/><p>An examination of VRChat, which despite predictions of social VR's decline has become the largest surviving platform, with a record 158,192 concurrent users in May, 100,000 daily average users and over 250,000 active communities built across 13 years. The piece maps its main subcultures, from military re-enactment groups and LGBTQ+ spaces to furry communities, sleep worlds and language-learning hubs.</p><p>Context: Meta made Horizon Worlds mobile-only in June, and Rec Room shut down after reaching 150 million players without becoming profitable. VRChat co-founders Graham Gaylor and Jesse Joudrey published a blog post affirming the platform will endure. The article covers the 50/30/20 creator revenue split, why many creators sell externally on Booth.pm, and safety tensions following a 2022 BBC investigation, with VRChat saying it tripled trust-and-safety spending.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774748%2Foriginal%2Ffile-20261127-62-ecr8c8.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 18:03 UTC | #30678</small>]]></content>
+  </entry>
   <entry>
     <title>Black Box Secures $140 Million Texas Data Center Order</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order" rel="alternate" />

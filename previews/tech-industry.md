@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>VRChat Thrives as Rival Social VR Platforms Shut Down</h2>
+<a name="story-30678"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774748%2Foriginal%2Ffile-20261127-62-ecr8c8.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An examination of VRChat, which despite predictions of social VR's decline has become the largest surviving platform, with a record 158,192 concurrent users in May, 100,000 daily average users and over 250,000 active communities built across 13 years. The piece maps its main subcultures, from military re-enactment groups and LGBTQ+ spaces to furry communities, sleep worlds and language-learning hubs.</p><p>Context: Meta made Horizon Worlds mobile-only in June, and Rec Room shut down after reaching 150 million players without becoming profitable. VRChat co-founders Graham Gaylor and Jesse Joudrey published a blog post affirming the platform will endure. The article covers the 50/30/20 creator revenue split, why many creators sell externally on Booth.pm, and safety tensions following a 2022 BBC investigation, with VRChat saying it tripled trust-and-safety spending.</p>
+<p>Dec 18 · <a href="https://theconversation.com/welcome-to-the-vr-underworld-meet-the-headset-holdouts-who-dont-care-if-you-think-the-metaverse-is-dead-295670">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Black Box Secures $140 Million Texas Data Center Order</h2>
 <p>Black Box Limited secured an additional $140 million order from an existing US-based Tier-1 hyperscaler for a data center program in Texas. The new contract expands the company's total engagement value with the client to $270 million, more than doubling its initial commitment.</p><p>The announcement drove a significant rally in the digital infrastructure provider's shares, pushing year-to-date gains past 105 percent. As part of the Texas expansion, the company plans to hire approximately 400 professionals locally, supporting its broader strategic goal of growing its project backlog.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order">bloomberg.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30543"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.techrepublic.com%2Fuploads%2F2026%2F03%2Funnamed-2026-03-11T003159.412-770x420.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia-backed neocloud and data center companies, including Nscale and Firmus, are encountering significant operational and financial setbacks. These mounting challenges are actively testing the chipmaker's financial and strategic support for the broader artificial intelligence infrastructure industry amid severe scaling hurdles.</p><p>For instance, Nscale recently paused construction on its West Virginia AI campus intended for Anthropic due to a funding crunch, alongside UK grid power delays and lost tenants. These developments raise critical questions about the sustainability of capital-intensive cloud providers relying on massive GPU deployments.</p>
 <p>Dec 17 · <a href="https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157">ft.com</a></p>
-<br clear="all" />
-
-<h2>Intel Collaborates With Toray Engineering on Custom Bonding Machines for AI Chip Packaging</h2>
-<a name="story-30544"><img src="https://wsrv.nl/?url=https%3A%2F%2Findenatech.com%2Fwp-content%2Fuploads%2F2021%2F12%2FBOD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Intel is collaborating with Japan-based Toray Engineering to develop custom bonding machines aimed at expanding production capacity for advanced semiconductor packaging. This critical technology is increasingly vital for manufacturing high-performance artificial intelligence chips that the American semiconductor company plans to supply to major technology clients like Google and Microsoft.</p><p>The partnership addresses a major industry bottleneck in chip-packaging capacity, which has emerged as a key constraint amid soaring global demand for advanced AI processors. By leveraging Toray's specialized equipment expertise, Intel seeks to strengthen its foundry and packaging operations to better compete in the fast-growing artificial intelligence hardware market.</p>
-<p>Dec 17 · <a href="https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck">asia.nikkei.com</a></p>
 <br clear="all" />
 
 ---
