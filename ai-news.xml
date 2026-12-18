@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Perplexity Launches Perplexity for Engineering Coding Agent Workspace</title>
+    <link href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering" rel="alternate" />
+    <id>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering::v242</id>
+    <published>2026-12-18T01:37:00+00:00</published>
+    <updated>2026-12-18T01:37:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.eigent.ai%2Fblog%2Feigent-open-source-cowork-vs-perplexity-computer%2Fassets%2Fperplexity-orchestration-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">perplexity.ai</a></small></p><hr/><p>Perplexity has launched Perplexity for Engineering, a model-agnostic coding agent workspace designed to let developers orchestrate multiple frontier models from a single interface. Available on Mac and CLI, the tool enables engineers to switch between models mid-task while maintaining context and code history.</p><p>The platform includes Connected Devices for distributing tasks across local hardware and remote servers, alongside persistent Teammates agents for long-running workflows. It is available on Pro and Max plans, offering enterprise controls and integration with existing development tools and remote environments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.eigent.ai%2Fblog%2Feigent-open-source-cowork-vs-perplexity-computer%2Fassets%2Fperplexity-orchestration-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 07:34 UTC | #30630 | t82</small>]]></content>
+  </entry>
+  <entry>
     <title>Thinking Machines Lab Releases Real-Time Model Inkling Interaction in Limited Preview</title>
     <link href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/::v242</id>
