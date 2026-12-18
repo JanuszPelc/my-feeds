@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Australian Retailers Including Kathmandu Link Data Breaches to Yotpo Hack</h2>
+<p>More than a dozen Australian retailers, including outdoor outfitter Kathmandu, have disclosed data leaks they attribute to a hack of Yotpo Ltd., a little-known third-party review, ratings and loyalty management platform serving roughly 35,000 brands in 100 countries. Bloomberg's reporting traces a spiraling number of Australian business breaches back to this single vendor.</p><p>Yotpo told merchants on Dec. 10 that it had become aware of claims from a third party that data had been accessed via an internal system; it disabled the access, rotated credentials and API keys, engaged outside cybersecurity experts, and warned customers about suspicious phishing messages. U.S. bookseller Barnes &amp; Noble also confirmed customer data exposure in the Yotpo-linked breach.</p>
+<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands">bloomberg.com</a> | <a href="https://www.yotpo.com/blog/notice-of-security-incident.md">yotpo.com</a></p>
+<br clear="all" />
+
 <h2>macOS securityd System Keychain Master Key Extraction Flaw Disclosed</h2>
 <a name="story-30681"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuploads-us-west-2.insided.com%2Fjamf-en%2Fattachment%2F10641iCBEEE37B9BF70FB0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Nicolas Seriot disclosed a vulnerability in macOS securityd where local processes could extract the System keychain master key without authorization. By calling the legacy CSSM keychain API with null credentials, callers could bypass access checks and retrieve the master key, enabling offline decryption of sensitive credential items.</p><p>The flaw stemmed from an unvalidated credential argument in the keychain database extraction logic and an improper client-supplied path check that automatically unlocked the system keychain. Apple addressed the issue in macOS 27.3 following disclosure, preventing unauthorized extraction of enterprise tokens, Wi-Fi passwords, and device management private keys.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30487"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHBwsuitWAAAqpDj.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI coding agent developer Cognition has acquired security firm Zellic, marking its second cybersecurity-focused acquisition in less than two months. The transaction includes Zellic's V12 autonomous application-security agent and aims to bolster Cognition's defensive capabilities against automated, AI-driven cyberattacks targeting modern software infrastructure.</p><p>Zellic previously provided smart contract and security audits for prominent cryptocurrency projects like Solana Foundation and ZCash. The purchase follows Cognition's acquisition of Corridor Security in October and coincides with the recent launch of Devin Red Team, a product designed to uncover infrastructure vulnerabilities using agent swarms.</p>
 <p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Woolworths Delays Online Shopping Restart Until 2027 After Cyberattacks</h2>
-<a name="story-30410"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabnewsinternational.com%2Fwp-content%2Fuploads%2F2026%2F04%2FWoolworths-Faces-Federal-Court-Over-ACCC-Allegations-as-ASX-Slips-After-Early-Gains-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Australian supermarket giant Woolworths announced that its online shopping services will remain suspended until 2027. The extended shutdown follows a series of severe December cyberattacks that compromised personal records belonging to approximately half of Australia's population, forcing the company to prioritize system security before resuming operations.</p><p>Physical stores across Australia and New Zealand continue to operate, though facing supply chain gaps. The ongoing digital outage has caused significant financial disruption, with the company reporting substantial sales hits and working alongside government agencies to address the massive data breach fallout.</p>
-<p>Dec 16 · <a href="https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/">reuters.com</a></p>
 <br clear="all" />
 
 ---

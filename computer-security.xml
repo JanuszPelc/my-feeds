@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Australian Retailers Including Kathmandu Link Data Breaches to Yotpo Hack</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands::v242</id>
+    <published>2026-12-18T09:24:00+00:00</published>
+    <updated>2026-12-18T09:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands">bloomberg.com</a> | <a href="https://www.yotpo.com/blog/notice-of-security-incident.md">yotpo.com</a></small></p><hr/><p>More than a dozen Australian retailers, including outdoor outfitter Kathmandu, have disclosed data leaks they attribute to a hack of Yotpo Ltd., a little-known third-party review, ratings and loyalty management platform serving roughly 35,000 brands in 100 countries. Bloomberg's reporting traces a spiraling number of Australian business breaches back to this single vendor.</p><p>Yotpo told merchants on Dec. 10 that it had become aware of claims from a third party that data had been accessed via an internal system; it disabled the access, rotated credentials and API keys, engaged outside cybersecurity experts, and warned customers about suspicious phishing messages. U.S. bookseller Barnes &amp; Noble also confirmed customer data exposure in the Yotpo-linked breach.</p><hr/><small>18 Dec 2026, 14:50 UTC | #30647 | t13</small>]]></content>
+  </entry>
+  <entry>
     <title>macOS securityd System Keychain Master Key Extraction Flaw Disclosed</title>
     <link href="https://seriot.ch/security/macos_securityd_system.html" rel="alternate" />
     <id>https://seriot.ch/security/macos_securityd_system.html::v242</id>
