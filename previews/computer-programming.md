@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Offpunk Offline-First Command-Line Browser</h2>
+<p>Offpunk is a command-line browser designed for offline use, enabling users to access the web, Gemini, and Gopher protocols, as well as subscribe to RSS feeds directly from their terminal. Created by Lionel Dricot, the software focuses on offline workflows, synchronization, and bookmark management.</p><p>The project incorporates independent utility components including netcache, ansicat, and openk, and supports community-contributed workflows alongside integration projects like Neopunk. Documentation and installation guides provide setup instructions for users looking to manage content consumption entirely through text-based interfaces.</p>
+<p>Dec 18 · <a href="https://offpunk.net/index.html">offpunk.net</a> | <a href="https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line">lobsters</a></p>
+<br clear="all" />
+
 <h2>Former VirtualBox Developers Plan Fork to Keep Project Alive</h2>
 <p>Former Oracle VirtualBox developers are evaluating plans to fork the virtualization software under a new name to prevent the project from perishing. Following indications that Oracle's development on VirtualBox may be winding down, several former team members have co-signed a statement confirming their intent to maintain the codebase.</p><p>Writing on the project's public GitHub repository, developer Alexander Eichner noted that most core features already reside within the open-source package, with the proprietary extension pack limited to specific integrations like Intel PXE ROM and OCI. While a formal fork will take time to materialize, other key contributors have also voiced support.</p>
 <p>Dec 18 · <a href="https://www.phoronix.com/news/VirtualBox-Fork-Likely">phoronix.com</a> | <a href="https://github.com/VirtualBox/virtualbox/issues/1053#issuecomment-7803905138">github.com</a> | <a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50935374">hacker news</a></p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30412"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackaday.com%2Fwp-content%2Fuploads%2F2022%2F03%2Fserial-terminal.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>NeonTerm is a new serial terminal emulator designed for DOS-compatible retro computers equipped with a 286 or newer processor. Operating in 640x480x16 VGA video mode, the software provides an 80x34 character grid with full support for Unicode characters and emojis. It enables vintage machines to function as usable terminals for modern UNIX systems.</p><p>Derived from the suckless st codebase, the program is adapted to be compatible with xterm, eliminating the need for custom terminfo files on target hosts. It uses the Terminus font alongside glyphs from other open-source font projects and requires a null-modem serial cable connected via an RS232-to-USB adapter.</p>
 <p>Dec 16 · <a href="https://luke8086.dev/neonterm/">luke8086.dev</a> | <a href="https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos">lobsters</a></p>
-<br clear="all" />
-
-<h2>Arya Dradjica Details Capillary Query System for Krabby Rust Compiler</h2>
-<a name="story-30391"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkobzol.github.io%2Fassets%2Fposts%2Fcompile-sections%2Fbinaries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Arya Dradjica details the design and implementation of Capillary, a new query system integrated into Krabby, an experimental Rust compiler built from scratch. Capillary provides incremental computation and memoization to optimize compilation workflows dynamically, supporting parallel execution and finer-grained performance controls across the codebase.</p><p>Developed over six months, Capillary departs from traditional build systems like make by discovering dependencies dynamically during execution rather than requiring them upfront. This integration marks a significant milestone for Krabby, which aims to sandbox high-level architectural ideas for faster Rust compilation.</p>
-<p>Dec 15 · <a href="https://bal-e.org/speed/krabby/2026/building-a-query-system/">bal-e.org</a> | <a href="https://lobste.rs/s/yoxodf/building_query_system">lobsters</a></p>
 <br clear="all" />
 
 ---

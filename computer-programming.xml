@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Offpunk Offline-First Command-Line Browser</title>
+    <link href="https://offpunk.net/index.html" rel="alternate" />
+    <id>https://offpunk.net/index.html::v242</id>
+    <published>2026-12-18T02:20:00+00:00</published>
+    <updated>2026-12-18T02:20:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://offpunk.net/index.html">offpunk.net</a> | <a href="https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line">lobsters</a></small></p><hr/><p>Offpunk is a command-line browser designed for offline use, enabling users to access the web, Gemini, and Gopher protocols, as well as subscribe to RSS feeds directly from their terminal. Created by Lionel Dricot, the software focuses on offline workflows, synchronization, and bookmark management.</p><p>The project incorporates independent utility components including netcache, ansicat, and openk, and supports community-contributed workflows alongside integration projects like Neopunk. Documentation and installation guides provide setup instructions for users looking to manage content consumption entirely through text-based interfaces.</p><hr/><small>18 Dec 2026, 12:40 UTC | #30674</small>]]></content>
+  </entry>
+  <entry>
     <title>Former VirtualBox Developers Plan Fork to Keep Project Alive</title>
     <link href="https://www.phoronix.com/news/VirtualBox-Fork-Likely" rel="alternate" />
     <id>https://www.phoronix.com/news/VirtualBox-Fork-Likely::v242</id>
