@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Ars Technica Launches Annual Charity Drive Sweepstakes</h2>
+<a name="story-30709"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ars Technica is hosting its annual charity drive sweepstakes, encouraging readers to support Child’s Play or the Electronic Frontier Foundation through financial donations. Participants can enter the sweepstakes by submitting their donation receipts via email to be eligible for hardware, collectibles, and other prizes.</p><p>The sweepstakes is open to United States residents with a submission deadline of January 4, 2027. Winners will be contacted and allowed to select their prizes by January 31, 2027, with official rules providing instructions for alternative methods of entry that do not require a donation.</p>
+<p>Dec 18 · <a href="https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/">arstechnica.com</a></p>
+<br clear="all" />
+
 <h2>RGG Studio Head Masayoshi Yokoyama Dismisses Growing Female Fanbase in Livestream Comments</h2>
 <a name="story-30704"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblteea59a9ed415677f%2F6b25574b0f6dde296f47dc18%2Fstrangerthanheavensteam.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sega's Ryu Ga Gotoku Studio head Masayoshi Yokoyama faced criticism after stating during an ABEMA TV livestream appearance that he would be fine if the growing demographic of female fans for the Like a Dragon series left the fandom, provided male players continued playing and sales figures remained stable.</p><p>While Yokoyama previously acknowledged the rising proportion of female players in a 2024 internal interview while maintaining that game content would not change to pander to specific groups, his recent blunt remarks sparked widespread surprise and discussion online regarding the studio's audience engagement approach.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30540"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.dailykos.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fimage_483f60.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Webcomic creator XKCD has released a new strip titled "Internet Friends," which explores the humorous complexities of digital relationships. The artwork examines how individuals connect, communicate, and perceive one another across various online platforms and virtual environments, highlighting the quirks of modern virtual socialization.</p><p>The release continues the long-running webcomic's tradition of publishing regular strips touching on computer science, mathematics, science, and pop culture. Readers can view the new installment directly on the official website alongside the creator's extensive archive of previous comics and interactive features.</p>
 <p>Dec 17 · <a href="https://xkcd.com/3338/">xkcd.com</a> | <a href="https://lobste.rs/s/zxir67/internet_friends">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50924121">hacker news</a></p>
-<br clear="all" />
-
-<h2>Own Your Phone Campaign Pushes for EU Device Ownership Legislation</h2>
-<a name="story-30534"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ownyourphone.org%2Fhero-phone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Own Your Phone campaign is preparing a European Citizens' Initiative to demand binding European Union legislation that guarantees unhindered bootloader unlocking and software freedom on consumer hardware. The initiative aims to combat planned obsolescence, reduce electronic waste, and restore true digital property rights for device purchasers.</p><p>Activists argue that locked bootloaders and closed hardware attestations, such as Google Play Integrity, prevent users from installing alternative operating systems and accessing essential banking or public services. By requiring unconditional bootloader unlocking and banning restrictions, the campaign seeks to protect independent developers and extend device longevity.</p>
-<p>Dec 17 · <a href="https://www.ownyourphone.org/">ownyourphone.org</a> | <a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50925154">hacker news</a></p>
 <br clear="all" />
 
 ---

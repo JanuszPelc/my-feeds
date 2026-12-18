@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>The Enshittification Index Tracks Big Tech Service Declines</h2>
+<a name="story-30740"><img src="https://wsrv.nl/?url=https%3A%2F%2Fenshittification.peng.ly%2Fog%2Findex.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Enshittification Index is a curated database tracking hundreds of documented instances where major technology services have declined in quality, raised prices, or introduced advertisements after initial user adoption. The project chronicles service degradations across dozens of consumer platforms dating back to 2005.</p><p>The platform logs specific corporate actions such as discontinued RSS feeds, removed features, increased subscription fees, and forced artificial intelligence integrations. By systematically recording these ongoing changes, the index provides a detailed historical record of platform decay and declining user value across the technology sector.</p>
+<p>Dec 18 · <a href="https://enshittification.peng.ly/">enshittification.peng.ly</a> | <a href="https://news.ycombinator.com/item?id=50950460">hacker news</a></p>
+<br clear="all" />
+
 <h2>Qualcomm Confirms Global Job Cuts and Alphawave Staff Reductions</h2>
 <p>Qualcomm has confirmed a global headcount reduction through a regulatory filing, following up on earlier reports of performance-focused layoffs. The chipmaker stated it plans to eliminate approximately five percent of employees from its Alphawave unit, which was acquired last year as part of its data center expansion strategy.</p><p>The workforce reductions occur amid a severe downturn in global smartphone sales driven by soaring memory prices. This broader market slump has heavily impacted mobile chip demand and pressured financial performance, prompting extensive operational adjustments across its enterprise and ongoing internal restructuring initiatives.</p>
 <p>Dec 18 · <a href="https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/">reuters.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30556"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2022%2F05%2F02%2F17%2F25%2Ftiktok-7170115_1280.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The European Commission has fined TikTok €1.91 billion for violating the Digital Services Act due to addictive design features like infinite scrolling and autoplay. Regulators stated that these mechanisms function similarly to a slot machine, encouraging compulsive use and posing physical and mental well-being risks to minors and adults alike.</p><p>In addition to the record penalty, the platform must disable key addictive elements, introduce effective screen time breaks, and restrict nighttime access for minors. TikTok strongly disagreed with the decision and announced plans to appeal it before European courts, criticizing the ruling as politically motivated.</p>
 <p>Dec 17 · <a href="https://www.independent.ie/business/tiktok-hit-with-record-1.9bn-eu-fine-for-slot-machine-style-addictive-algorithms/a/166353153.html">independent.ie</a> | <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854">ec.europa.eu</a></p>
-<br clear="all" />
-
-<h2>404 Media Offers Holiday Discount on Gift Subscriptions</h2>
-<a name="story-30576"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2F404year2-33-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Independent technology publication 404 Media is offering a limited-time twenty-five percent discount on annual gift subscriptions, reducing the price from one hundred dollars to seventy-five dollars. The holiday promotion aims to attract readers interested in investigative tech journalism, politics, and science ahead of the new year.</p><p>Gift recipients receive unlimited article access, commenting privileges, full-text RSS feeds, behind-the-scenes reporting insights, ad-free podcast access with bonus episodes, and entry to the Freedom of Information Act forum. Subscriptions directly fund the independent outlet's ongoing impact-driven investigations into consumer technology and corporate practices.</p>
-<p>Dec 17 · <a href="https://www.404media.co/give-the-gift-of-independent-tech-journalism/">404media.co</a></p>
 <br clear="all" />
 
 ---

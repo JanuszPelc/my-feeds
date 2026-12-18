@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-18T16:47:00+00:00</updated>
+  <updated>2026-12-18T17:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Ars Technica Launches Annual Charity Drive Sweepstakes</title>
+    <link href="https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/" rel="alternate" />
+    <id>https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/::v242</id>
+    <published>2026-12-18T17:46:00+00:00</published>
+    <updated>2026-12-18T17:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/">arstechnica.com</a></small></p><hr/><p>Ars Technica is hosting its annual charity drive sweepstakes, encouraging readers to support Child’s Play or the Electronic Frontier Foundation through financial donations. Participants can enter the sweepstakes by submitting their donation receipts via email to be eligible for hardware, collectibles, and other prizes.</p><p>The sweepstakes is open to United States residents with a submission deadline of January 4, 2027. Winners will be contacted and allowed to select their prizes by January 31, 2027, with official rules providing instructions for alternative methods of entry that do not require a donation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 22:55 UTC | #30709</small>]]></content>
+  </entry>
   <entry>
     <title>RGG Studio Head Masayoshi Yokoyama Dismisses Growing Female Fanbase in Livestream Comments</title>
     <link href="https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance" rel="alternate" />
