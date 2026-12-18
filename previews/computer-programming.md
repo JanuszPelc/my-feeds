@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>NoModem Runs a Software-Defined LTE Stack on a $5 ESP32-S3</h2>
+<a name="story-30726"><img src="https://wsrv.nl/?url=https%3A%2F%2Fssdielect.com%2F27153-large_default%2Ft-a7670x-s3-standard-gps.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The NoModem GitHub project turns the ESP32-S3's Wi-Fi radio into a software-defined radio that speaks standard 4G LTE, with no modem chip or SIM card. Built on parts of srsRAN and esp-sdr, it implements PHY through NAS plus Milenage SIM authentication and encryption, authenticates with a file-based SoftSIM profile, and exposes a normal ESP-IDF esp_netif interface with real IP, DNS, UDP and TCP sockets.</p><p>The developers report 24 of 24 test runs signed in to a lab cell connected to an operator's core network and exchanged DNS, UDP and TCP traffic, with 20 MHz cells still experimental. A receive-only cell scanner, flashable from the browser, needs no SIM at all. Transmission on licensed spectrum is off by default and documented as shielded-lab-only.</p>
+<p>Dec 18 · <a href="https://github.com/jonathanmuller/NoModem">github.com</a> | <a href="https://news.ycombinator.com/item?id=50947421">hacker news</a></p>
+<br clear="all" />
+
 <h2>Systemd Shell Integration and OSC 3008 Reveal Machine Information on Older Terminals</h2>
 <a name="story-30722"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F12%2Falpha-systemd-boot-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>When connecting a 1983 ADDS Viewpoint/3A+ serial terminal to a modern Debian system, a developer discovered that systemd injects scripts into bash to implement the UAPI.15 OSC 3008 hierarchical context signaling specification, causing unhandled escape sequences to corrupt the terminal display.</p><p>The feature emits unauthenticated operating system commands during boots, logins, and command executions, rendering raw control codes visible on hardware lacking modern emulation. This behavior exposes confidential details like machine identifiers to unverified terminal emulators and script logs, raising both compatibility and security concerns.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30525"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F34ks94fhxyy97jongc7f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Standard post-quantum signature algorithms like ML-DSA produce signatures that are too large for typical HTTP cookie and header limits when used in JSON Web Tokens. Because traditional schemes exceed standard size constraints, developers face significant hurdles when attempting to transition existing authenticated applications to post-quantum cryptography.</p><p>The article suggests adopting alternative signature schemes such as Falcon or UOV, which offer much smaller signature sizes suited for HTTP headers. While Falcon presents implementation challenges due to floating-point arithmetic, UOV provides exceptionally compact signatures, making both viable options for developers controlling token issuance today.</p>
 <p>Dec 16 · <a href="https://00f.net/2026/12/09/post-quantum-jwt/">00f.net</a> | <a href="https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers">lobsters</a></p>
-<br clear="all" />
-
-<h2>Decoupling the Unix Dynamic Linker from the C Library</h2>
-<a name="story-30521"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvelog.velcdn.com%2Fimages%2Fdahyeon%2Fpost%2F93bf3fe5-496a-46bd-8d5b-423aef39f88e%2Fimage.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers propose a method to decouple the Unix dynamic linker from the C library by establishing a small public interface. This separation allows the loader to manage memory mapping, symbol resolution, and thread-local storage independently, bypassing the traditional requirement where a custom loader must bundle its own complete C library.</p><p>The team successfully reorganized glibc, musl, and FreeBSD libc around the new interface without altering their binary interfaces. By building a custom loader from scratch that works across all three libraries, they demonstrated how developers can implement advanced features, such as load-time control-flow protection analysis, without modifying core system libraries.</p>
-<p>Dec 16 · <a href="https://arxiv.org/abs/2612.23815">arxiv.org</a> | <a href="https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50919789">hacker news</a></p>
 <br clear="all" />
 
 ---
