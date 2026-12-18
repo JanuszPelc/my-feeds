@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Go Updates Toolchains and TLS Defaults for Post-Quantum Cryptography</h2>
+<a name="story-30684"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fpqcbrieframeshnagappan-181014230801%2F75%2FPost-Quantum-Cryptography-Technical-Overview-17-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Go project has released Go 1.27.5 and Go 1.26.12 to advance post-quantum cryptography support across its toolchain. These updates introduce new ML-DSA-44 signatures for the Go Checksum Database, modify TLS and SSH key exchange defaults, and incorporate the validated Go Cryptographic Module v1.26.0 for FIPS 140-3 compliance.</p><p>The changes follow a recent U.S. National Security Agency advisory urging a transition to post-quantum standards. While enhancing resistance against harvest-now-decrypt-later attacks, the cryptographic shifts increase client-side CPU usage and introduce new GODEBUG settings allowing developers to enforce stricter post-quantum policies for TLS and SSH connections.</p>
+<p>Dec 18 · <a href="https://go.dev/blog/go-256ecc-pqc">go.dev</a> | <a href="https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography">lobsters</a></p>
+<br clear="all" />
+
 <h2>Ploum Details Five Years of Offline Web Browsing with Offpunk</h2>
 <a name="story-30679"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgit.sr.ht%2F~lioploum%2Foffpunk%2Fblob%2FHEAD%2Fscreenshots%2F2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer and writer Ploum reflects on five years of using offpunk, an offline-first command-line browser he adapted for web and RSS reading. Over five years, his local cache grew to nearly 100 gigabytes, capturing text, articles, and pre-fetched links from various protocols including HTTPS, Gemini, and Gopher.</p><p>An analysis of the cache revealed that traditional media sites like local news portals consumed a disproportionate amount of space despite being barely skimmed, prompting selective cleanups. Ploum notes that the distraction-free offline browsing setup successfully reduced screen fatigue, achieving his long-term goal of fostering mindful reading habits.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30420"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpointersgonewild.com%2F2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language%2Ftremor_glass_canyon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Maxime Chevalier-Boisvert built Tremor, a Quake-like engine and FPS game written in his register-based interpreted language Plush, with no GPU or graphics API — computing each pixel directly into a frame buffer and reaching 720p 60fps on a MacBook Air M5. The Plush interpreter dispatches about 1040 MIPS, roughly 7-8x a 1998 Pentium 166 on a single core.</p><p>Techniques include native byte arrays as frame buffers, a specialized memset32 host function, Claude-optimized rasterization kernels hitting ~64 megapixels per second (enough for 720p at zero overdraw), new shift+mask bytecode instructions, BSP trees for front-to-back ordering, S-buffers to eliminate overdraw without Z-fighting, and multi-actor parallel rendering for alpha-blended surfaces. Per-vertex colored lighting follows N64 Perfect Dark's constraints.</p>
 <p>Dec 16 · <a href="https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/">pointersgonewild.com</a> | <a href="https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics">lobsters</a></p>
-<br clear="all" />
-
-<h2>Qt to Change Default Text Format to PlainText in Version 6.14</h2>
-<a name="story-30415"><img src="https://wsrv.nl/?url=https%3A%2F%2Fqtdocs.narod.ru%2F4.1.0%2Fdoc%2Fhtml%2Fimages%2Ftextedit-demo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Qt plans to change the default text format for components like QLabel and Text from AutoText to PlainText starting in Qt 6.14. This security-focused update aims to prevent applications from inadvertently interpreting untrusted third-party input as rich HTML text, mitigating potential security vulnerabilities across user interfaces.</p><p>Since Qt 2, AutoText has automatically detected formatting based on string contents, which often caused unexpected behaviors and security risks when displaying user data. Qt 6.13 will introduce console warnings for components depending on implicit HTML support, allowing developers time to explicitly set their text formats before the transition.</p>
-<p>Dec 16 · <a href="https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt">qt.io</a> | <a href="https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format">lobsters</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Go Updates Toolchains and TLS Defaults for Post-Quantum Cryptography</title>
+    <link href="https://go.dev/blog/go-256ecc-pqc" rel="alternate" />
+    <id>https://go.dev/blog/go-256ecc-pqc::v242</id>
+    <published>2026-12-18T03:53:00+00:00</published>
+    <updated>2026-12-18T03:53:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fpqcbrieframeshnagappan-181014230801%2F75%2FPost-Quantum-Cryptography-Technical-Overview-17-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://go.dev/blog/go-256ecc-pqc">go.dev</a> | <a href="https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography">lobsters</a></small></p><hr/><p>The Go project has released Go 1.27.5 and Go 1.26.12 to advance post-quantum cryptography support across its toolchain. These updates introduce new ML-DSA-44 signatures for the Go Checksum Database, modify TLS and SSH key exchange defaults, and incorporate the validated Go Cryptographic Module v1.26.0 for FIPS 140-3 compliance.</p><p>The changes follow a recent U.S. National Security Agency advisory urging a transition to post-quantum standards. While enhancing resistance against harvest-now-decrypt-later attacks, the cryptographic shifts increase client-side CPU usage and introduce new GODEBUG settings allowing developers to enforce stricter post-quantum policies for TLS and SSH connections.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fpqcbrieframeshnagappan-181014230801%2F75%2FPost-Quantum-Cryptography-Technical-Overview-17-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 14:10 UTC | #30684</small>]]></content>
+  </entry>
+  <entry>
     <title>Ploum Details Five Years of Offline Web Browsing with Offpunk</title>
     <link href="https://ploum.net/2026-12-17-5years-offpunk.html" rel="alternate" />
     <id>https://ploum.net/2026-12-17-5years-offpunk.html::v242</id>
