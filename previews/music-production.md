@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>A Sound Effect Offers Free Dromos Starter Pack Surround Recordings</h2>
+<a name="story-30690"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.asoundeffect.com%2Fwp-content%2Fuploads%2F2026%2F07%2FBUNDLE.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A Sound Effect is offering the Dromos Starter Pack, a collection of 5.0 surround sound ambiences normally priced at ten dollars, for free to newsletter subscribers through December 26. The library features twenty-two field recordings totaling ninety-six minutes of audio.</p><p>Created by Dromos Library, the 6.8 GB collection includes twenty-four-bit and ninety-six-kilohertz WAV files with embedded metadata. Users can utilize the royalty-free recordings in music and video productions, provided they are not redistributed as standalone sound effects.</p>
+<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/dromos-starter-pack/">bedroomproducersblog.com</a> | <a href="https://www.asoundeffect.com/gift">asoundeffect.com</a></p>
+<br clear="all" />
+
 <h2>TeMuFra Releases Redesigned Colours Additive Synthesizer in Free and Full Editions</h2>
 <a name="story-30672"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fui-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TeMuFra's additive synthesizer Colours has been rebuilt with a redesigned interface, a colour-coded harmonic system, expanded stereo control and 200 factory presets. Harmonics are grouped into 16 colour families of octave-related partials, each with individual amplitude and panning, blended alongside classic waveforms, odd/even harmonic generators and four noise bands.</p><p>Modulation includes four DAHDSR envelopes, six LFOs, two random modulators, drag-and-drop routing and four assignable performance macros, plus unison, detune, glide and pitch drift. Colours Free offers the factory library, macros and an engine preview; Colours Full adds complete sound design and preset saving. Available for Windows, macOS and Linux in AU, CLAP and VST3 formats.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30477"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmms2-banner-16x9-red.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Acon Digital has released Mix &amp; Mastering Suite 2, introducing its new Analogue Precision technology that processes continuous signals instead of individual samples. The company also announced Equalize 3 and a free Acoustica 8.1 update for existing users, which now includes the new suite and EQ plug-in.</p><p>Analogue Precision replaces traditional oversampling in four processors, reducing aliasing while lowering CPU usage and latency. Acoustica 8.1 adds a dedicated Music Release project type supporting multi-tier delivery checks, DDP 2.00 export, and validation tools. A discounted introductory pricing window runs through January 4.</p>
 <p>Dec 16 · <a href="https://www.kvraudio.com/news/acon-digital-launches-mix-and-mastering-suite-2-with-analogue-precision-and-acoustica-8-1-70628?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70628">kvraudio.com</a> | <a href="https://acondigital.com/blog/mix-and-mastering-suite-2-analogue-precision-and-acoustica-8-1?utm_source=kvr&utm_medium=news&utm_campaign=mms2-launch">acondigital.com</a></p>
-<br clear="all" />
-
-<h2>GS DSP Updates All Plugins to Version 2026.7</h2>
-<a name="story-30462"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fgs-dsp-update-2026-7.1797431879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>GS DSP has released version 2026.7 across its entire audio plugin suite, introducing a new Step Sequencer Modulator with integrated Performance Mode. The update also delivers stability improvements for the Double Pendulum feature and various user interface enhancements designed for live performance workflows.</p><p>The release addresses a heavily requested addition to the developer's modulation system. These continuous updates reflect ongoing refinement of the software ecosystem. The new package is available as a free download for existing users directly through the official company website without any additional fees.</p>
-<p>Dec 16 · <a href="https://www.kvraudio.com/news/gs-dsp-updates-all-plugins-to-2026-7-70626?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70626">kvraudio.com</a> | <a href="https://gs-dsp.com/">gs-dsp.com</a></p>
 <br clear="all" />
 
 ---
