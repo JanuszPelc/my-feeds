@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
+    <title>Nvidia Proposes New Revenue-Sharing Terms for Non-US Cloud Providers</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers::v242</id>
+    <published>2026-12-17T22:25:00+00:00</published>
+    <updated>2026-12-17T22:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84248cc5-37f4-47cf-a2d6-7c29d5a9d823_1200x916.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers">bloomberg.com</a></small></p><hr/><p>Nvidia has reportedly begun proposing a new business model for non-US cloud providers that involves multi-year commitments. Under the proposed terms, Nvidia would retain hardware ownership, take the first five-dollar-per-hour rental fee, and split any revenue exceeding eight dollars per hour with the cloud operators.</p><p>This framework serves to curb unauthorized chip diversion and manage overseas deployments, particularly for advanced architectures like Vera Rubin. By maintaining direct ownership and enforcing strict pricing tiers, Nvidia aims to tighten oversight of its high-performance artificial intelligence infrastructure outside the United States.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84248cc5-37f4-47cf-a2d6-7c29d5a9d823_1200x916.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 05:21 UTC | #30622 | t75</small>]]></content>
+  </entry>
+  <entry>
     <title>Attorney General Todd Blanche Distances Himself From Howard Lutnick Testimony on Alice Huang Indictment</title>
     <link href="https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony" rel="alternate" />
     <id>https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony::v242</id>

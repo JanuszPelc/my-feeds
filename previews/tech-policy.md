@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Nvidia Proposes New Revenue-Sharing Terms for Non-US Cloud Providers</h2>
+<a name="story-30622"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84248cc5-37f4-47cf-a2d6-7c29d5a9d823_1200x916.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia has reportedly begun proposing a new business model for non-US cloud providers that involves multi-year commitments. Under the proposed terms, Nvidia would retain hardware ownership, take the first five-dollar-per-hour rental fee, and split any revenue exceeding eight dollars per hour with the cloud operators.</p><p>This framework serves to curb unauthorized chip diversion and manage overseas deployments, particularly for advanced architectures like Vera Rubin. By maintaining direct ownership and enforcing strict pricing tiers, Nvidia aims to tighten oversight of its high-performance artificial intelligence infrastructure outside the United States.</p>
+<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Attorney General Todd Blanche Distances Himself From Howard Lutnick Testimony on Alice Huang Indictment</h2>
 <a name="story-30601"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2026%2F07%2FLutnick-and-Huang-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Attorney General Todd Blanche distanced himself from Commerce Secretary Howard Lutnick’s congressional testimony suggesting that Alice Huang, a central figure in the Nvidia chip smuggling investigation, will face imminent indictment. Blanche stated that while Lutnick's prediction could be correct, the Justice Department has no such official knowledge.</p><p>During a Senate Banking Committee hearing, Lutnick defended the administration’s pace on restrictions and asserted that Huang and her partner would be prosecuted soon for participating in illegal chip diversions. The Department of Justice declined to comment on ongoing investigations, following prior charges against a Chinese executive linked to Megaspeed.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30517"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F338c72ac9321d9b7dba5d4c549be9f8bfd2a5e9f7b756aeb09cac8568ab2a3e8%2Flightyear_networkapi%2Fresizefill_w976%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmashable_articles_863%2Fdc09b53040b265ca7ca3d372a76d13b2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US President Donald Trump announced that Amazon and Microsoft will be permitted to sign the White House Accord on Super Intelligence. The voluntary agreement, initially established in September, commits major artificial intelligence developers to specific safety controls, independent audits, and board oversight measures.</p><p>When the accord was originally signed, companies like Nvidia, OpenAI, Meta, Google, and Anthropic participated, while Amazon and Microsoft were notably absent from the initial lineup. The new announcement opens the pathway for these prominent tech giants to formally join the voluntary safety framework.</p>
 <p>Dec 17 · <a href="https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Hakeem Jeffries Releases AI Bill of Rights Framework</h2>
-<a name="story-30484"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchbowl.news%2Fwp-content%2Fuploads%2F92425-PM-3-20250924-053044pm-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>House Speaker-designate Hakeem Jeffries and the House Democratic Commission on AI and the Innovation Economy released a comprehensive "AI Bill of Rights" framework. The initiative outlines ten key policy pillars to guide upcoming legislative efforts as Democrats prepare to take the majority in the next Congress.</p><p>The proposal establishes broad priorities focusing on artificial intelligence safety, civil rights protections, worker safeguards, data center regulation, and cybersecurity enhancement. While it does not endorse specific bills, House leaders plan to hold a formal vote on the resolution early in the 120th Congress.</p>
-<p>Dec 16 · <a href="https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html">cnbc.com</a> | <a href="https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation">democraticleader.house.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1ymh9k9/jeffries_releases_ai_bill_of_rights_laying_out/">r/technology</a></p>
 <br clear="all" />
 
 ---

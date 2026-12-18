@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Mistral Releases Mistral Nano and Flash 5 Open-Weight Models</h2>
 <a name="story-30607"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-22.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>French artificial intelligence startup Mistral AI has released two open-weight models, Mistral Nano and Mistral Flash 5, developed in collaboration with Nvidia. The company positions the new models to compete directly with leading open-source offerings from Chinese developers, emphasizing high efficiency and strong performance across long-context and agentic tasks.</p><p>Mistral Flash 5 offers performance comparable to DeepSeek’s V4.1 Flash while featuring a significantly smaller parameter count, making it more cost-effective for enterprise deployment. Meanwhile, Mistral Nano delivers high token-generation speeds suitable for on-premise document analysis, supporting Mistral's broader strategy to expand its European data infrastructure.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">techcrunch.com</a></p>
+<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">techcrunch.com</a> | <a href="https://news.ycombinator.com/item?id=50940325">hacker news</a></p>
 <br clear="all" />
 
 <h2>Lovable Adds Native iOS and Android App Building Support</h2>
