@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-18T14:47:00+00:00</updated>
+  <updated>2026-12-18T15:30:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Peter Saxton Reflects on Eight Years with the Gleam Programming Language</title>
+    <link href="https://crowdhailer.me/2026-12-17/8-years-with-gleam/" rel="alternate" />
+    <id>https://crowdhailer.me/2026-12-17/8-years-with-gleam/::v242</id>
+    <published>2026-12-18T15:30:00+00:00</published>
+    <updated>2026-12-18T15:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://crowdhailer.me/2026-12-17/8-years-with-gleam/">crowdhailer.me</a> | <a href="https://lobste.rs/s/rhejhq/8_years_with_gleam">lobsters</a></small></p><hr/><p>Developer Peter Saxton reflects on eight years of working with the Gleam programming language, highlighting its growing adoption in production and commercial environments. The retrospective follows the inaugural Gleam Gathering conference held earlier this year in Bristol and looks ahead to the next event planned for London.</p><p>The piece notes that Gleam has achieved high rankings among developers in the Stack Overflow survey, sharing top positions for admired languages with Rust. Additionally, Saxton discusses ongoing community growth, weekly newsletter expansion, and his own work building the EYG programming language entirely in Gleam.</p><hr/><small>18 Dec 2026, 21:11 UTC | #30730</small>]]></content>
+  </entry>
   <entry>
     <title>NoModem Runs a Software-Defined LTE Stack on a $5 ESP32-S3</title>
     <link href="https://github.com/jonathanmuller/NoModem" rel="alternate" />

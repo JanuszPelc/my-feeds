@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Qualcomm Confirms Global Job Cuts and Alphawave Staff Reductions</h2>
+<p>Qualcomm has confirmed a global headcount reduction through a regulatory filing, following up on earlier reports of performance-focused layoffs. The chipmaker stated it plans to eliminate approximately five percent of employees from its Alphawave unit, which was acquired last year as part of its data center expansion strategy.</p><p>The workforce reductions occur amid a severe downturn in global smartphone sales driven by soaring memory prices. This broader market slump has heavily impacted mobile chip demand and pressured financial performance, prompting extensive operational adjustments across its enterprise and ongoing internal restructuring initiatives.</p>
+<p>Dec 18 · <a href="https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>VRChat Thrives as Rival Social VR Platforms Shut Down</h2>
 <a name="story-30678"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774748%2Foriginal%2Ffile-20261127-62-ecr8c8.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An examination of VRChat, which despite predictions of social VR's decline has become the largest surviving platform, with a record 158,192 concurrent users in May, 100,000 daily average users and over 250,000 active communities built across 13 years. The piece maps its main subcultures, from military re-enactment groups and LGBTQ+ spaces to furry communities, sleep worlds and language-learning hubs.</p><p>Context: Meta made Horizon Worlds mobile-only in June, and Rec Room shut down after reaching 150 million players without becoming profitable. VRChat co-founders Graham Gaylor and Jesse Joudrey published a blog post affirming the platform will endure. The article covers the 50/30/20 creator revenue split, why many creators sell externally on Booth.pm, and safety tensions following a 2022 BBC investigation, with VRChat saying it tripled trust-and-safety spending.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30576"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2F404year2-33-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Independent technology publication 404 Media is offering a limited-time twenty-five percent discount on annual gift subscriptions, reducing the price from one hundred dollars to seventy-five dollars. The holiday promotion aims to attract readers interested in investigative tech journalism, politics, and science ahead of the new year.</p><p>Gift recipients receive unlimited article access, commenting privileges, full-text RSS feeds, behind-the-scenes reporting insights, ad-free podcast access with bonus episodes, and entry to the Freedom of Information Act forum. Subscriptions directly fund the independent outlet's ongoing impact-driven investigations into consumer technology and corporate practices.</p>
 <p>Dec 17 · <a href="https://www.404media.co/give-the-gift-of-independent-tech-journalism/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Nvidia-Backed Neocloud Companies Nscale and Firmus Face Setbacks</h2>
-<a name="story-30543"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.techrepublic.com%2Fuploads%2F2026%2F03%2Funnamed-2026-03-11T003159.412-770x420.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia-backed neocloud and data center companies, including Nscale and Firmus, are encountering significant operational and financial setbacks. These mounting challenges are actively testing the chipmaker's financial and strategic support for the broader artificial intelligence infrastructure industry amid severe scaling hurdles.</p><p>For instance, Nscale recently paused construction on its West Virginia AI campus intended for Anthropic due to a funding crunch, alongside UK grid power delays and lost tenants. These developments raise critical questions about the sustainability of capital-intensive cloud providers relying on massive GPU deployments.</p>
-<p>Dec 17 · <a href="https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157">ft.com</a></p>
 <br clear="all" />
 
 ---

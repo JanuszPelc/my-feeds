@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Adds Live Video Chat to ChatGPT</h2>
+<a name="story-30697"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamequizy.pl%2Fwp-content%2Fuploads%2F2026%2F12%2F14%2Fimages_302daeb09720f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI has launched GPT-Live-1.2, a new full-duplex model that enables ChatGPT to process live video input from phone cameras. Users can show their surroundings, share screens, and interact in real time for tasks like translation, appliance troubleshooting, and assembly guidance.</p><p>The update serves as the default voice mode for paid tiers, while a lighter variant powers free accounts. OpenAI has also introduced 15 new international voices and made the model accessible to developers via an API, positioning the assistant alongside competitors like Google's Gemini Live.</p>
+<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">techcrunch.com</a> | <a href="https://openai.com/index/introducing-gpt-live-1-2/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50953208">hacker news</a></p>
+<br clear="all" />
+
 <h2>Pool Introduces Sign in with Photos Toolkit for Apps</h2>
 <a name="story-30663"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F6pool-sign-in-with-photos.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Pool has launched a new developer toolkit called "Sign in with Photos," which allows third-party applications to access specific images on a user's camera roll rather than requiring full library permissions. The SDK processes photos on-device to help apps understand user preferences, habits, and context.</p><p>Powered by the Swift-based PoolKit engine, the tool addresses limitations in Apple's PhotoKit by providing built-in AI indexing without requiring developers to bundle their own models. Pool offers the SDK for free up to 100,000 monthly active users and has filed provisional patents for its broader verification capabilities.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30503"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-live-duplex-1-vs-fish-audio-live-3-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google's Gemini Live Duplex 1 has claimed the top spot on the Artificial Analysis Speech-to-Speech Index with a score of 90.9. The model leads the benchmark for real-time voice interaction, outperforming other prominent conversational AI systems evaluated on the platform.</p><p>The evaluation highlights competitive positioning among modern voice models, with Phonic 1.1 securing the second position at 90.2 and Gemini Live 1 (High) following closely in third place with 89.6. These scores reflect ongoing advancements in latency, natural dialogue handling, and speech synthesis capabilities across leading AI providers.</p>
 <p>Dec 17 · <a href="https://x.com/artificialanlys/status/2133291149771334036">x.com</a> | <a href="https://artificialanalysis.ai/speech-to-speech">artificialanalysis.ai</a></p>
-<br clear="all" />
-
-<h2>Google Announces Gemini Live 1 and Gemini Live Duplex 1 Models</h2>
-<a name="story-30502"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2133285917540376576%2Fimg%2FzhGRE6fqmqd7J9pc%3Fformat%3Djpg%26name%3Dmedium&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has announced Gemini Live 1 and Gemini Live Duplex 1, a pair of real-time conversational AI models designed for audio-visual dialogue. Built on low-latency infrastructure, Gemini Live Duplex 1 is a full-duplex model capable of seeing, listening, and talking simultaneously, while Gemini Live 1 scales production voice agents globally across over seventy languages.</p><p>Gemini Live Duplex 1 introduces active listening cues, bidirectional interruptions, and continuous video streaming comprehension, allowing users to collaborate and brainstorm fluidly. Both models are available now in Google AI Studio and via the Live Interactions API, with Gemini Live 1 also powering updates within the mobile Gemini application.</p>
-<p>Dec 17 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ymoe5n/announcing_gemini_live_1_and_gemini_live_duplex_1/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50925298">hacker news</a></p>
 <br clear="all" />
 
 ---

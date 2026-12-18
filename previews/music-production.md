@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>SameSet Real-Time Collaboration Tool Released in Open Beta for Ableton Live</h2>
+<a name="story-30698"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsameset-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SameSet is a new real-time collaboration tool currently in open beta for Mac and Windows that allows multiple users to edit the same Ableton Live project simultaneously. Operating as multiplayer functionality for the digital audio workstation, changes made by one collaborator instantly appear across other connected copies over the internet.</p><p>The software syncs clips, notes, knobs, and samples across sessions while letting each user hear the project locally in full audio quality. Only the host is required to pay, with tiered subscription pricing available alongside a free tier, clearly distinguishing it from traditional local network tools like Ableton Link.</p>
+<p>Dec 18 · <a href="https://musictech.com/news/gear/sameset-ableton-live/">musictech.com</a> | <a href="https://sameset.app/">sameset.app</a></p>
+<br clear="all" />
+
+<h2>IK Multimedia LO-FI Punch Plugin Offered Free With Newsletter Signup</h2>
+<a name="story-30700"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2025%2F09%2FIK-ReSing%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>IK Multimedia is currently offering its LO-FI Punch audio texture plugin for free as part of a promotional newsletter subscription. Normally priced at $99.99, the processor is designed to add grit, saturation, and vintage character to individual tracks, instrument buses, or complete mixes.</p><p>The plugin operates within the T-RackS 6 mixing and mastering ecosystem, where it is already included for users who own higher-tier Pro or Max bundles. This limited-time giveaway provides an accessible option for producers seeking hardware-emulated lo-fi processing without purchasing the broader suite.</p>
+<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/">bedroomproducersblog.com</a> | <a href="https://ikmultimedia.com/en-us/products/trlofipunch">ikmultimedia.com</a></p>
+<br clear="all" />
+
 <h2>Noiz Audio Releases Free Micrograph Real-Time Time-Stretching Plugin</h2>
 <a name="story-30687"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZLWDpKwOXrM%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Noiz Audio has released Micrograph, a free real-time time-stretching and granular effect plugin for Windows. Designed for sound design and music production, the VST3 plugin allows users to stretch audio up to 32 times its original length without altering its pitch, utilizing a circular interface and adjustable grain parameters.</p><p>The plugin features automatable time controls and supports grain length adjustments for custom textures, though it can lag up to 87 seconds behind the input at standard sample rates. While currently limited to Windows 10 and 11, the developer is considering a macOS port depending on user support.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.audiofanzine.com%2Fimages%2Fu%2Fproduct%2Fnormal%2Fnative-instruments-skanner-139426.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Plugin Boutique has introduced a discounted price for Native Instruments' Skanner XT virtual instrument, dropping the cost from $49 to $5 until January 4. The sound design tool combines sampling and synthesis, utilizing two oscillators to scan through audio files for dynamic textures and basses.</p><p>Skanner XT runs within Native Instruments' Reaktor or the free Reaktor Player environment, making it accessible to users without the full software suite. Known for its unpredictable and gritty soundscapes, the instrument provides electronic music producers with a distinct toolset for evolving pads and aggressive basslines.</p>
 <p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/native-instruments-skanner-xt-deal/">bedroomproducersblog.com</a> | <a href="https://www.pluginboutique.com/products/18568-Skanner-XT">pluginboutique.com</a></p>
-<br clear="all" />
-
-<h2>Cocon Free Plugin Host Runs 32-Bit VSTs in 64-Bit DAWs</h2>
-<a name="story-30583"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3uEEGGPy1m0%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>French developer Daniel Pompougnac (Le Barrail) has released Cocon, a free modular plugin host for Windows that lets 32-bit VST instruments and effects run inside 64-bit DAWs. Shipped as VST3 and CLAP, it loads a plugin's DLL directly from File Explorer and routes MIDI and audio via virtual cables within a savable rack.</p><p>Each plugin runs in a separate process, so a crash restarts without losing the session; interface zooming and legacy FXP presets and FXB banks are supported. Version 1.31 is a 10.9 MB ZIP requiring no registration, usable commercially, though Windows SmartScreen may flag the unsigned installer. The author demonstrates it with his own 2005 Edda plugin and updated Bigbadabom.</p>
-<p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/cocon-32-bit-converter/">bedroomproducersblog.com</a> | <a href="https://pompougnacdaniel.com/04pages/programmes/02_musique/00_indivi/cocon.html">pompougnacdaniel.com</a></p>
-<br clear="all" />
-
-<h2>STIMMVERK Free Vocal Synthesizer Plugin Released for Windows</h2>
-<a name="story-30584"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKlf36G87PGs%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developed by Alex Knip, STIMMVERK is a new free 64-bit VST3 vocal synthesizer plugin for Windows inspired by Florian Schneider’s modified Votrax speech synthesizer and the Robovox. The open-source instrument allows users to type lyrics in multiple languages and play them directly via MIDI within a digital audio workstation.</p><p>The plugin features an external input sidechain mode enabling users to route external synthesizer chords through its vocal tract emulation. It also includes a Robot mode for reading entire lines at a single pitch, and a choir control supporting up to 64 unison voices for rich choral textures.</p>
-<p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/">bedroomproducersblog.com</a> | <a href="https://alexknip-volgastimme.github.io/stimmverk.html">alexknip-volgastimme.github.io</a></p>
 <br clear="all" />
 
 ---
