@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Terra Research Finds 1Password Autofill Menu Leaked Names, Emails and Card Digits</h2>
+<a name="story-30675"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69ae0fbab3042e626006d4c5%2F6b153aaa2789119acce73750_image6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Terra researchers showed that a web page with 1Password's vault unlocked could infer saved names, email addresses and the first and last four digits of stored cards by measuring the height of the extension's closed-shadow-root autofill menu. The page brute-forced one character at a time, writing guesses into its own hidden input and checking whether menu entries dropped out.</p><p>The technique, which uses hiding borrowed from Marek Tóth's DEF CON 33 DOM clickjacking research, took about 15 seconds per three cards on the researchers' vault. Reported in October 2026 via HackerOne against extension 8.12.41.1, it was partially fixed in 8.12.48.25 (cards) and 8.12.50.20 (names); email addresses still leak via the default-on "Show emails and usernames in autofill suggestions" setting, which users must disable manually.</p>
+<p>Dec 18 · <a href="https://www.terra.security/blog/1leak-1password-autofill-leak">terra.security</a> | <a href="https://news.ycombinator.com/item?id=50939439">hacker news</a></p>
+<br clear="all" />
+
 <h2>Geomys Announces Magnolia Free Post-Quantum Certification Authority</h2>
 <p>Geomys has announced Magnolia, a public post-quantum certification authority operated from Europe. The service will issue Merkle Tree Certificates globally through the ACME protocol for free and without requiring a separate sign-up, aiming to facilitate the internet's necessary and urgent transition to quantum-safe cryptographic algorithms.</p><p>Developed by a team of web public key infrastructure veterans, Magnolia leverages Crypto4A hardware security modules featuring post-quantum attestation capabilities. The European-operated infrastructure intends to enhance resilience, reduce single points of failure, and participate in Chrome’s Quantum Resistant Root Program as an independent certificate authority.</p>
 <p>Dec 18 · <a href="https://blog.magnolia-ca.eu/hello/">blog.magnolia-ca.eu</a> | <a href="https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50942178">hacker news</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30386"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ad-lux.com%2Fnewsv2%2Fmeta-suspends-work-with-10-billion-ai-startup-mercor-after-cyberattack-20260406-142359%2Fopengraph-image%3F53e75b26da07afe6&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Forbes, citing sources, reports that AI data-labeling startup Mercor suffered a major cyberattack in late November 2026, prompting Google to suspend its work with the company. The nature of the intrusion and the extent of the damage remain unclear, and the attack may have affected Mercor clients including OpenAI.</p><p>Mercor was already known for a separate incident: it confirmed in late March 2026 a breach tied to a supply-chain compromise of the open-source LiteLLM project, after which hackers claimed roughly 4TB of stolen data. Meta also paused work with the startup following that earlier breach. Google has declined to comment on the current suspension.</p>
 <p>Dec 16 · <a href="https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/">forbes.com</a></p>
-<br clear="all" />
-
-<h2>Allstate Discloses Tech Outage Caused by AI-Driven Cyberattacks</h2>
-<a name="story-30377"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2F1024w%2F2025%2F01%2Fallstate-protection.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Allstate has revealed that a massive technology outage in late November, which forced the company to take applications offline, was caused by AI-driven cyberattacks. The insurer disclosed the security incident in a Form 8-K filing with the Securities and Exchange Commission, noting that suspicious activity began on November 18.</p><p>While leadership maintains the incident has no material impact on financial conditions, agents experienced significant business disruptions and customer distrust due to poor communication. Allstate has offered financial assistance to affected agencies ranging from $500 to $15,000, as similar cyberattacks increasingly target major U.S. insurance firms.</p>
-<p>Dec 15 · <a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/">techcrunch.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---
