@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Canarics GCP Project Temporarily Suspended by Google Over Gemini Terms Violation</h2>
+<a name="story-30671"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHH-1gMsXcAAAkpM.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Canarics, a small voice-agent startup based in Riga, experienced a complete Google Cloud Platform project suspension due to an alleged violation of Gemini service terms. The sudden shutdown disabled critical infrastructure including databases, authentication, and storage, leaving their automated parking and garage phone services temporarily nonfunctional.</p><p>The founders migrated core operations to Azure within hours while appealing the decision. After the incident gained traction on Hacker News, a Google human reviewer restored the project later that evening. The event highlighted risks associated with single-provider cloud reliance and the vulnerability of cloud-based user authentication systems during outages.</p>
+<p>Dec 18 · <a href="https://canarics.com/blog/google-suspended-our-gcp-project">canarics.com</a> | <a href="https://news.ycombinator.com/item?id=50938539">hacker news</a></p>
+<br clear="all" />
+
 <h2>Block Agrees to $964 Million Settlement with DOJ Over Cash App Anti-Money Laundering Probe</h2>
 <a name="story-30638"><img src="https://wsrv.nl/?url=https%3A%2F%2Fliterasihukum.com%2Fstorage%2Fcovers%2Fdeferred-prosecution-agreement-pemidanaan-bernuansa-efisiensi-20260511-114813-hfms.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Payments firm Block has agreed to a $964 million settlement with the United States Department of Justice to resolve an investigation into anti-money laundering and Bank Secrecy Act violations. The probe alleged that Jack Dorsey's company failed to effectively police transactions on its Cash App platform.</p><p>The resolution includes a substantial monetary penalty and addresses long-standing regulatory scrutiny regarding compliance shortcomings. Block previously accrued funds for the expected agreement, which aims to resolve the federal probe into risk management practices within its popular consumer financial services business.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30558"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.timesnownews.com%2Fthumb%2Fmsid-118278268%2Cwidth-1280%2Cheight-720%2Cresizemode-75%2F118278268.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sony Music, Warner Music, Universal Music, and India's T-Series have filed to overturn a New Delhi court's July interim ruling that favored OpenAI. The previous decision held that storing copyrighted material for AI training may fall under fair dealing exceptions at the interim stage.</p><p>The music labels argue the ruling could legitimize unauthorized commercial AI training without adequate copyright protections. Their joint filing was submitted in December, and the Delhi High Court is scheduled to hear the case in March.</p>
 <p>Dec 17 · <a href="https://www.reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Family Sues Relatives Over Alleged $6 Million Embezzlement for Fake AI Chatbot Businesses</h2>
-<a name="story-30613"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FScreenshot-2026-12-17-at-10.10.18---AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Adult children are suing their relatives in Oklahoma County district court for allegedly misappropriating over six million dollars from a family trust fund. The defendants reportedly claimed the funds were being used to develop artificial intelligence chat software for OnlyFans creators, though plaintiffs suspect the businesses never existed.</p><p>According to the lawsuit, the defendants relied on the technical complexity of AI and the social stigma of sex work to avoid oversight. A forensic accountant found that millions were instead spent on luxury travel, mansions, watches, and personal credit card bills between 2024 and 2026.</p>
-<p>Dec 17 · <a href="https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/">404media.co</a> | <a href="https://www.documentcloud.org/documents/29002217-lee/?ref=404media.co">documentcloud.org</a></p>
 <br clear="all" />
 
 ---

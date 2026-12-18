@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
+    <title>Canarics GCP Project Temporarily Suspended by Google Over Gemini Terms Violation</title>
+    <link href="https://canarics.com/blog/google-suspended-our-gcp-project" rel="alternate" />
+    <id>https://canarics.com/blog/google-suspended-our-gcp-project::v242</id>
+    <published>2026-12-18T02:10:00+00:00</published>
+    <updated>2026-12-18T02:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHH-1gMsXcAAAkpM.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://canarics.com/blog/google-suspended-our-gcp-project">canarics.com</a> | <a href="https://news.ycombinator.com/item?id=50938539">hacker news</a></small></p><hr/><p>Canarics, a small voice-agent startup based in Riga, experienced a complete Google Cloud Platform project suspension due to an alleged violation of Gemini service terms. The sudden shutdown disabled critical infrastructure including databases, authentication, and storage, leaving their automated parking and garage phone services temporarily nonfunctional.</p><p>The founders migrated core operations to Azure within hours while appealing the decision. After the incident gained traction on Hacker News, a Google human reviewer restored the project later that evening. The event highlighted risks associated with single-provider cloud reliance and the vulnerability of cloud-based user authentication systems during outages.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHH-1gMsXcAAAkpM.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 12:11 UTC | #30671</small>]]></content>
+  </entry>
+  <entry>
     <title>Block Agrees to $964 Million Settlement with DOJ Over Cash App Anti-Money Laundering Probe</title>
     <link href="https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/" rel="alternate" />
     <id>https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/::v242</id>
