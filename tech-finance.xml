@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-17T13:52:00+00:00</updated>
+  <updated>2026-12-17T19:48:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Crux Raises $100 Million Series C to Finance Energy Infrastructure</title>
+    <link href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/::v242</id>
+    <published>2026-12-17T19:48:00+00:00</published>
+    <updated>2026-12-17T19:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/">techcrunch.com</a></small></p><hr/><p>Energy financing platform Crux has raised $100 million in a Series C funding round led by G2 Venture Partners and the California State Teachers’ Retirement System. The capital will help expand the company’s software platform, which connects project developers and manufacturers with diverse financial backers to support growing power infrastructure demand.</p><p>As data center construction and the broader electrification of the economy drive surging electricity demand, tech companies and developers are increasingly looking beyond traditional financing toward newer energy sources like geothermal and nuclear. Crux’s AI-native platform uses automated agents and risk scoring to accelerate deal execution and attract broader private capital.</p><hr/><small>18 Dec 2026, 01:47 UTC | #30586</small>]]></content>
+  </entry>
   <entry>
     <title>Teamworks Raises $390 Million and Acquires Synergy Sports</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-16/teamworks-value-tops-2-billion-after-390-million-funding-round" rel="alternate" />

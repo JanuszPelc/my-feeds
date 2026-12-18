@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>OpenAI&#x27;s First Hardware Device Launch Slips to March or April 2027</h2>
+<a name="story-30587"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20260807%2Fv2_af453c611bc94481a598e7b72369ea09%406100851_oswg584822oswg1053oswg495_img_png%3Fx-oss-process%3Dimage%2Fresize%2Cm_mfit%2Cw_600%2Ch_400%2Climit_0%2Fcrop%2Cw_600%2Ch_400%2Cg_center&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI's timeline for its first consumer hardware device has slipped from February 2027 to at least March or April, according to reporting by The Information. The device is expected to be a donut-shaped smart speaker priced above $300. Sam Altman and Greg Brockman are working to stem delays on the long-awaited product.</p><p>The slip extends a schedule that has already moved once: OpenAI abandoned plans for a 2026 reveal, pushing the device to 2027, a change Altman attributed partly to the risk of leaks. The project, designed with Jony Ive, also has the company reportedly exploring corporate uses as it searches for a stronger pitch to business buyers.</p>
+<p>Dec 17 · <a href="https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Pierre Hintze Departs as Head of Halo Studios</h2>
 <a name="story-30611"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1Zo0Xb.img%3Fw%3D768%26h%3D432%26m%3D6%26x%3D124%26y%3D220%26s%3D276%26d%3D276&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Pierre Hintze has stepped down as head of Halo Studios, according to industry reports. Executive producer Damon Conn and director of operations Angela Hession will jointly take over leadership of the Xbox subsidiary, which manages the flagship Halo franchise following its recent transition from 343 Industries.</p><p>Hintze's departure follows recent allegations of workplace misconduct and mismanagement made by former employees, though it remains unconfirmed whether these complaints influenced his exit. His tenure included steering multiplayer improvements for The Master Chief Collection and overseeing subsequent franchise developments amid broader restructuring across Microsoft's Xbox division.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30491"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FbYbR2F3Sis9F4FhAqer2RS.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>According to a Bloomberg report, Saber Interactive’s newly revealed Star Wars: Knights of the Old Republic remake trailer nearly faced removal from The Game Awards after leaking early on the Xbox store. Host Geoff Keighley reportedly considered dropping the major presentation following the premature online leak.</p><p>The trailer was originally slated to serve as the event's final surprise before the Game of the Year award. Following the leak, organizers shifted an unrevealed Capcom title into the closing slot and demanded payment from Saber to maintain an earlier broadcast position during the live ceremony.</p>
 <p>Dec 16 · <a href="https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards">gamedeveloper.com</a> | <a href="https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>1047 Games Publishes Postmortem on Splitgate and Empulse Struggles</h2>
-<a name="story-30488"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt43f191d7b77ed352%2F66d71f7e7c2beb1bac5b8e3c%2FSplitgate_2.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer 1047 Games has published a detailed postmortem examining the strategic missteps across its portfolio that resulted in severe layoffs and downsizing. Co-founders Ian Proulx and Nicholas Bagamian discussed overscoping issues with Splitgate 2 and the challenges faced by their shooter Empulse.</p><p>Following severe staffing reductions, the studio intends to pivot away from large live-service projects toward smaller indie titles. Additionally, Empulse will transition to a free-to-play model, with previous purchasers receiving the studio's next game at no additional cost.</p>
-<p>Dec 16 · <a href="https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment">gamedeveloper.com</a> | <a href="https://www.splitgate.com/news/what-happened-at-1047-games">splitgate.com</a></p>
 <br clear="all" />
 
 ---

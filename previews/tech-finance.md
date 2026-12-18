@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Crux Raises $100 Million Series C to Finance Energy Infrastructure</h2>
+<p>Energy financing platform Crux has raised $100 million in a Series C funding round led by G2 Venture Partners and the California State Teachers’ Retirement System. The capital will help expand the company’s software platform, which connects project developers and manufacturers with diverse financial backers to support growing power infrastructure demand.</p><p>As data center construction and the broader electrification of the economy drive surging electricity demand, tech companies and developers are increasingly looking beyond traditional financing toward newer energy sources like geothermal and nuclear. Crux’s AI-native platform uses automated agents and risk scoring to accelerate deal execution and attract broader private capital.</p>
+<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Teamworks Raises $390 Million and Acquires Synergy Sports</h2>
 <a name="story-30550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gaming.net%2Fwp-content%2Fuploads%2F2026%2F10%2Fsportradar-to-sell-synergy-sports-coaching-and-scouting-unit-to-teamworks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Teamworks has secured $390 million in a new primary and secondary funding round, bringing the sports operations software maker's valuation to $2.1 billion. Alongside the financing, the company officially closed its acquisition of Synergy Sports from Sportradar, expanding its technology portfolio for athletic organizations globally.</p><p>The newly acquired Synergy Sports assets, previously part of Sportradar's coaching and scouting division, integrate directly into Teamworks' existing platform. This significant expansion strengthens the company's market position as a comprehensive operational hub and technology infrastructure provider for professional and collegiate sports teams worldwide.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30337"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.moneycontrol.com%2Fstatic-mcnews%2F2026%2F03%2F20260322035034_Halter.png%3Fimpolicy%3Dwebsite%26width%3D770%26height%3D431&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Halter, a startup that produces artificial intelligence-enabled collars for cattle, has secured a $5.3 billion valuation following a $255 million Series F financing round. The new investment more than doubles the agricultural technology company's previous valuation of $2 billion recorded earlier in the year.</p><p>The financing round was co-led by new investors Iconiq and DST Global, alongside continued participation from existing backers including Blackbird Ventures and Peter Thiel’s Founders Fund. This rapid valuation growth highlights surging demand among ranchers for automated pasture management and virtual fencing technology.</p>
 <p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>All Purpose Raises $180 Million at Billion-Dollar Valuation for AI Agent Orchestration</h2>
-<a name="story-30327"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnexalab.io%2Fblog%2Fwp-content%2Fuploads%2F2026%2F03%2Fhow-multi-agent-ai-system-work.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>All Purpose, a multi-agent AI orchestration startup founded in August by NEA partner Andrew Schoen, has raised $180 million in a new financing round. According to sources familiar with the transaction, the Series A funding values the early-stage enterprise at over $1 billion.</p><p>The substantial investment highlights surging venture capital interest in technologies designed to manage and coordinate multiple autonomous artificial intelligence agents working together. The company's rapid ascent to a unicorn valuation underscores intense market demand for advanced multi-agent coordination frameworks.</p>
-<p>Dec 15 · <a href="https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?st=1PNr7t&reflink=article_copyURL_share">wsj.com</a></p>
 <br clear="all" />
 
 ---
