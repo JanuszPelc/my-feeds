@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Black Box Secures $140 Million Texas Data Center Order</h2>
+<p>Black Box Limited secured an additional $140 million order from an existing US-based Tier-1 hyperscaler for a data center program in Texas. The new contract expands the company's total engagement value with the client to $270 million, more than doubling its initial commitment.</p><p>The announcement drove a significant rally in the digital infrastructure provider's shares, pushing year-to-date gains past 105 percent. As part of the Texas expansion, the company plans to hire approximately 400 professionals locally, supporting its broader strategic goal of growing its project backlog.</p>
+<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Huawei Targets Over 2 Million AI Chip Shipments in 2027 Amid HBM Shortage, Sources Say</h2>
 <p>Huawei has told suppliers it plans to more than double its AI chip shipments in 2027 to over 2 million units, according to three people familiar with the matter, as it seeks to take share from Nvidia in China. The previously unreported target is threatened by a shortage of high-bandwidth memory in China, which could constrain output.</p><p>The company has reportedly asked some customers to secure their own HBM supply so Huawei can build chips around it, and may use older HBM2/HBM2E or LPDDR5 memory that is easier to obtain. Huawei said it shipped more than 1 million Ascend products in 2026 and has projected tenfold Ascend growth over five years; US export controls have limited Chinese access to Nvidia's top-end accelerators.</p>
 <p>Dec 18 · <a href="https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/">reuters.com</a></p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30544"><img src="https://wsrv.nl/?url=https%3A%2F%2Findenatech.com%2Fwp-content%2Fuploads%2F2021%2F12%2FBOD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Intel is collaborating with Japan-based Toray Engineering to develop custom bonding machines aimed at expanding production capacity for advanced semiconductor packaging. This critical technology is increasingly vital for manufacturing high-performance artificial intelligence chips that the American semiconductor company plans to supply to major technology clients like Google and Microsoft.</p><p>The partnership addresses a major industry bottleneck in chip-packaging capacity, which has emerged as a key constraint amid soaring global demand for advanced AI processors. By leveraging Toray's specialized equipment expertise, Intel seeks to strengthen its foundry and packaging operations to better compete in the fast-growing artificial intelligence hardware market.</p>
 <p>Dec 17 · <a href="https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck">asia.nikkei.com</a></p>
-<br clear="all" />
-
-<h2>CXMT to Acquire 3% Stake in ZTE</h2>
-<a name="story-30541"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdivvydiary.com%2Fen%2Fog%2Fsymbols%2FCNE1000004Y2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese state-backed memory chip maker CXMT is set to acquire a 3% stake in telecom and network equipment supplier ZTE for approximately $340 million. A CXMT subsidiary plans to subscribe to about 148 million new H shares, deepening ties within China's domestic technology supply chain.</p><p>The strategic investment uses nearly all of ZTE's authorized room for issuing H shares. Industry observers note that the transaction bridges domestic DRAM manufacturing with China's growing production of artificial intelligence servers, reflecting closer coordination among local semiconductor and hardware firms.</p>
-<p>Dec 17 · <a href="https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte">asia.nikkei.com</a></p>
 <br clear="all" />
 
 ---
