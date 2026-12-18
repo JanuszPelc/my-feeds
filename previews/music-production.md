@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Notable Audio Plugins That Became Free in 2026</h2>
+<a name="story-30627"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F04%2FUniversal-Audio-UAD-free-bundle-hero%402000x1500-1068x801.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Several major music software developers transitioned paid audio plugins and effects suites into permanent freeware offerings throughout 2026. Prominent software releases included Reason Studios making key synth and effect devices available at no cost, alongside free bundles from Universal Audio and Slate Digital designed to expand accessibility for independent producers.</p><p>These strategic shifts reflect a broader industry trend toward lowering entry barriers for digital audio workstations and virtual studio technology. By transitioning established commercial ecosystems to free tiers, companies are attracting wider user bases and competing more effectively against alternative platforms in the rapidly evolving modern music production software market.</p>
+<p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/plugins-that-went-free-2026/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
 <h2>Waldorf Music Releases Lector 2 Vocoder Plugin</h2>
 <a name="story-30589"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flector-2.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Waldorf Music has released Lector 2, a major update to its classic vocoder plug-in. Retaining the core sound engine of the original software, the new instrument introduces three blendable carrier sources, featuring a built-in synthesizer with ADSR envelopes, Streichfett string machine textures, and external audio side-chain capabilities.</p><p>The plug-in supports up to 100 frequency bands with adjustable stereo spreading and band mapping for complex timbral control. It also integrates signature effects from other Waldorf hardware and software, such as the Iridium shimmer reverb and Microwave 1 delay, and is available in VST3, AAX, and AU formats.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30437"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2020%2F08%2Fu-he-Tyrell-N6%401400x1050.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>u-he released the public beta of Tyrell Pro, the paid successor to its freeware TyrellN6 virtual analog synth, on December 15. The beta is free to download with a license card that removes demo restrictions, but expires at some point in 2027. The original TyrellN6 remains free, and existing N6 patches load automatically in the new version.</p><p>Tyrell Pro uses modeling technology rewritten from Diva and Repro, adds tape delay, plate reverb, new oscillators and filters, and an eight-slot modulation matrix, though adapted patches can sound slightly different. It ships in VST3, CLAP, AAX and AU formats at an introductory €49, rising to €79 with version 1.0, expected in Q1 2027.</p>
 <p>Dec 16 · <a href="https://bedroomproducersblog.com/2026/12/16/tyrell-pro-beta-release/">bedroomproducersblog.com</a> | <a href="https://u-he.com/products/plug-ins/tyrellpro/">u-he.com</a></p>
-<br clear="all" />
-
-<h2>Arturia Releases Mix VOCALS Vocal Processing Plugin</h2>
-<a name="story-30438"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7cIdiQGnnjw%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Arturia has released Mix VOCALS, an all-in-one vocal processing plugin developed in collaboration with producer and mix engineer Yoad Nevo. Built around Nevo's studio vocal chain, the software combines pitch correction, dynamics processing, EQ, and effects into a single interface with low-latency monitoring options.</p><p>The plugin features dual compressors, dual de-essers, a four-band denoiser, and a resonance suppressor equipped with Delta Listen capabilities for precise frequency monitoring. It includes 70 genre-specific presets, support for Live and Mixing modes, and is available for $99 with introductory offers running through January 5, 2027.</p>
-<p>Dec 16 · <a href="https://bedroomproducersblog.com/2026/12/16/arturia-mix-vocals/">bedroomproducersblog.com</a> | <a href="https://www.arturia.com/company/press/press-releases/arturia-announces-mix-vocals">arturia.com</a></p>
 <br clear="all" />
 
 ---

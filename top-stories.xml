@@ -327,12 +327,4 @@
     <updated>2026-12-13T02:56:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers">bloomberg.com</a> | <a href="https://interchange.puc.texas.gov/search/filings/?ControlNumber=59142">interchange.puc.texas.gov</a></small></p><hr/><p>Two-thirds of the data center projects seeking connections to the Texas power grid do not yet have customers lined up, according to a report from the Electric Reliability Council of Texas. Out of 429 facilities applying for grid access, 286 lack confirmed clients.</p><p>This lack of committed customers highlights potential speculation or uncertainty surrounding the rapid expansion of artificial intelligence infrastructure in the state. Grid operators face growing pressure to manage massive power demand requests while ensuring that proposed projects are commercially viable and capable of moving forward.</p><hr/><small>12 Dec 2026, 18:04 UTC | #30073 | r,ht</small>]]></content>
   </entry>
-  <entry>
-    <title>OpenFace Launches Decentralized Archive for Open-Source AI Models</title>
-    <link href="https://openface.co/" rel="alternate" />
-    <id>https://openface.co/::v242</id>
-    <published>2026-12-12T23:30:00+00:00</published>
-    <updated>2026-12-12T23:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://openface.co/">openface.co</a> | <a href="https://news.ycombinator.com/item?id=50850418">hacker news</a></small></p><hr/><p>OpenFace is a decentralized, MIT-licensed platform designed to permanently preserve open-source AI models and datasets without central storage. It distributes verified archives using BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors to maintain reliable long-term access for the artificial intelligence community.</p><p>The system offers command-line tools that allow users to pull verified model weights, seed their Hugging Face cache, or operate independent mirrors on virtual private servers. It also incorporates automated stream-hashing to process public repositories and prioritize endangered archives based on active network copies.</p><hr/><small>11 Dec 2026, 23:35 UTC | #30048 | h,tr</small>]]></content>
-  </entry>
 </feed>

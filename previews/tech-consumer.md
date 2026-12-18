@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>GameMaker Restructures and Lays Off Undisclosed Number of Staff</h2>
+<a name="story-30597"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt734556b7d95b0e3c%2F6adba2900194af6b95dc39c5%2Fgamemakerfeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>GameMaker is restructuring its business model and laying off an undisclosed number of employees. Head of GameMaker Russell Kay announced the changes in a blog post, citing severe industry challenges and the necessity of securing a sustainable future for the established cross-platform game engine.</p><p>The company intends to move forward with a smaller core team while maintaining close collaboration with its user community. Operating alongside YoYo Games, the engine powers prominent independent titles like Deltarune and Katana Zero, shortly after implementing new policies regarding AI contributions.</p>
+<p>Dec 17 · <a href="https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff">gamedeveloper.com</a> | <a href="https://gamemaker.io/en/blog/gamemaker-team-update">gamemaker.io</a></p>
+<br clear="all" />
+
 <h2>Pocket Reports 600,000 Device Sales Ahead of Work Automation Agent Launch</h2>
 <a name="story-30595"><img src="https://wsrv.nl/?url=https%3A%2F%2Fheypocket.com%2Fcdn%2Fshop%2Ffiles%2FThumnail_1.png%3Fv%3D1772470703&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hardware startup Pocket reports selling more than 600,000 credit-card-sized AI note-taking devices, reaching an annualized run-rate revenue of $200 million. The company focuses on a single hardware form factor while expanding its software capabilities and growing its enterprise customer base.</p><p>Pocket plans to introduce an agentic work automation product at CES next month. The upcoming tool will automatically suggest actions based on meeting notes, such as drafting emails, managing schedules, and triaging messages, aiming to keep users within its proprietary intelligence layer.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30401"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fcc%2Ffd%2F73%2Fccfd7351a439d96f899776f46908884e.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Review website RTINGS discovered firmware code in televisions from major brands like Samsung, LG, TCL, and Hisense referencing its independent test patterns. An investigation revealed that while some manufacturers used these references to fix real-world performance issues, others optimized their firmware specifically to pass test patterns without improving actual viewing experiences.</p><p>The findings highlight how predictable standardized testing conditions can incentivize manufacturers to game benchmarks rather than deliver consistent performance. To combat this, testing methodologies must continually evolve, incorporating secret patterns and real-world user feedback to ensure review scores accurately reflect consumer experiences.</p>
 <p>Dec 15 · <a href="https://www.youtube.com/watch?v=1Lka-hNXP74">youtube.com</a> | <a href="https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50912948">hacker news</a></p>
-<br clear="all" />
-
-<h2>Rahul Kohli Says Community Harassment May Prevent Him From Acting in Video Games Again</h2>
-<a name="story-30357"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt1d0aeb7c71378e88%2F69ea5a2ba8e44f7d51a23e51%2Fsaroskeyartfeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Actor Rahul Kohli, who voiced the protagonist Arjun in the PlayStation game Saros, stated that pervasive community harassment may deter him from taking future video game roles. During an interview with Polygon alongside Troy Baker, Kohli criticized toxicity directed at minorities and women within gaming spaces.</p><p>Kohli faced significant backlash after his casting as the lead in Saros was announced. His remarks highlight ongoing challenges studios face in attracting star talent to major roles, as prominent developers and publishers continue to struggle with addressing widespread harassment campaigns across platforms.</p>
-<p>Dec 15 · <a href="https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-">gamedeveloper.com</a> | <a href="https://www.polygon.com/saros-rahul-kohli-done-with-video-games-troy-baker-conversation/">polygon.com</a></p>
 <br clear="all" />
 
 ---

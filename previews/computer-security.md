@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Citizen Lab Discovers Candiru Zero-Click Exploit Targeting Android WeChat Users</h2>
+<a name="story-30564"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.digitalxraid.com%2Fwp-content%2Fuploads%2F2025%2F06%2Fwhat-is-a-zero-click-exploit-attack-1080x475.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researchers at The Citizen Lab discovered a sophisticated zero-click exploit chain linked to spyware firm Candiru that targeted Android users of WeChat. The attack leveraged semantic and logic bugs through malicious friend requests, allowing remote code execution without user interaction beyond simply opening the application.</p><p>Logs from an exposed server suggested the infrastructure was used to test exploits against devices in Israel, Finland, China, and Yemen. Tencent implemented server-side fixes and client updates after being notified, though researchers warn that AI-assisted vulnerability discovery in widely used third-party apps poses growing security challenges.</p>
+<p>Dec 17 · <a href="https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/">wired.com</a> | <a href="https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/">citizenlab.ca</a></p>
+<br clear="all" />
+
 <h2>Kyle Kingsbury Shuts Down Long-Running Server Kovacs After Twenty Years</h2>
 <p>Kyle Kingsbury has announced the retirement of kovacs, a Debian virtual machine that has hosted aphyr.com and personal self-hosted services on Linode since 2005. After two decades of continuous operation supporting mail, web publishing, and custom tools, the server is being permanently shut down.</p><p>The decision was driven by an increasingly unsustainable security landscape, characterized by frequent remote code execution vulnerabilities and relentless automated threats that make part-time administration perilous. Consequently, the site has migrated to Fly.io, with email services outsourced to a commercial provider to ensure professional security oversight.</p>
 <p>Dec 17 · <a href="https://aphyr.com/posts/432-rip-kovacs">aphyr.com</a> | <a href="https://lobste.rs/s/ofn27w/rip_kovacs">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50711706">hacker news</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30282"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.safebreach.com%2Fwp-content%2Fuploads%2F2026%2F12%2FNemesIIS-screenshot-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cyber intelligence firms SOCRadar and Infrawatch reported that hackers exploited a severe vulnerability in the Microsoft .NET software framework, known as NemesIIS, to target more than 80 federal, state, and local government agencies. The flaws allowed malicious actors to breach or compromise numerous high-level networks.</p><p>According to the researchers' findings, Chinese-speaking hackers and other actors used the security gap to infiltrate websites belonging to multiple federal agencies, courts, and municipal organizations. The targeted infrastructure spanned critical sectors including national security, judiciary, energy, research, emergency services, and public health.</p>
 <p>Dec 15 · <a href="https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254">politico.com</a> | <a href="https://socradar.io/blog/us-government-exploitation-nemesiis-cve-2026-142748/">socradar.io</a> | <a href="https://www.reddit.com/r/technology/comments/1ykplvo/us_space_energy_and_patent_office_hit_by_ai/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Daniel J. Bernstein and Tanja Lange Address Rumors on NIST P-256 Cube-Root Attacks</h2>
-<a name="story-30281"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbnaskrecki.faculty.wmi.amu.edu.pl%2Fcrypto%2Fbook%2F_images%2F3b6220e520cf6beee2ac0e8e3357061de4b5cd6044d25600f7b5ed055b74aa2f.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cryptographers Daniel J. Bernstein and Tanja Lange have published a statement addressing recent rumors that artificial intelligence has enabled a practical attack on NIST P-256 encryption keys. Speculation arose regarding a machine using 286 elliptic-curve computations to break targeted keys, causing widespread panic across the cryptographic community.</p><p>The authors note that their own 2012 research paper already outlined a similar non-uniform attack machine, but proved it remains entirely infeasible due to extreme requirements in computation, storage, and latency. They emphasize that developers should have long ago integrated post-quantum cryptography as an additional security layer.</p>
-<p>Dec 14 · <a href="https://projectbullrun.org/statements/20261214-cuberoot.html">projectbullrun.org</a> | <a href="https://lobste.rs/s/ur8sep/cube_root_attacks">lobsters</a></p>
 <br clear="all" />
 
 ---

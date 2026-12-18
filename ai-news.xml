@@ -7,6 +7,42 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Mistral Releases Mistral Nano and Flash 5 Open-Weight Models</title>
+    <link href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/::v242</id>
+    <published>2026-12-17T18:30:00+00:00</published>
+    <updated>2026-12-17T18:30:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-22.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">techcrunch.com</a></small></p><hr/><p>French artificial intelligence startup Mistral AI has released two open-weight models, Mistral Nano and Mistral Flash 5, developed in collaboration with Nvidia. The company positions the new models to compete directly with leading open-source offerings from Chinese developers, emphasizing high efficiency and strong performance across long-context and agentic tasks.</p><p>Mistral Flash 5 offers performance comparable to DeepSeek’s V4.1 Flash while featuring a significantly smaller parameter count, making it more cost-effective for enterprise deployment. Meanwhile, Mistral Nano delivers high token-generation speeds suitable for on-premise document analysis, supporting Mistral's broader strategy to expand its European data infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-22.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 00:31 UTC | #30607</small>]]></content>
+  </entry>
+  <entry>
+    <title>Lovable Adds Native iOS and Android App Building Support</title>
+    <link href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/::v242</id>
+    <published>2026-12-17T18:10:00+00:00</published>
+    <updated>2026-12-17T18:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.technologynews.uk%2Fwp-content%2Fuploads%2F2026%2F04%2FChatGPT-Image-Apr-29-2026-12_16_02-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/">techcrunch.com</a> | <a href="https://lovable.dev/mobile-apps">lovable.dev</a></small></p><hr/><p>No-code AI builder Lovable has introduced native iOS and Android app development across all subscription plans, allowing users to create software for app store distribution using prompt-based instructions. The feature builds on the platform's existing web development tools to support complete application creation and deployment.</p><p>Built using Expo and React Native, the functionality integrates backend setup, testing, and app store submission steps into a single workflow. Users can test apps on personal devices and address review feedback directly through prompts, placing Lovable in competition with platforms like Replit in the mobile development space.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.technologynews.uk%2Fwp-content%2Fuploads%2F2026%2F04%2FChatGPT-Image-Apr-29-2026-12_16_02-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 00:25 UTC | #30603</small>]]></content>
+  </entry>
+  <entry>
+    <title>Anthropic Updates Claude with Voice-Triggered Tasks and Dictation</title>
+    <link href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/::v242</id>
+    <published>2026-12-17T18:03:00+00:00</published>
+    <updated>2026-12-17T18:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fvoicedash.ai%2Fwp-content%2Fuploads%2F2026%2F07%2Fclaud-voice-input.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/">techcrunch.com</a></small></p><hr/><p>Anthropic has updated its Claude assistant with enhanced voice capabilities, allowing users to trigger complex tasks like document creation, spreadsheet updates, and presentations using voice commands. The update also introduces a dictation feature, a Quick Write mode for drafting and refining messages, and live translation across dozens of languages.</p><p>The release arrives amid a broader industry push for real-time voice AI features among major tech competitors. Anthropic confirmed that audio data is not stored or used for model training, with the new dictation and task features rolled out across various pricing tiers on mobile and desktop platforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fvoicedash.ai%2Fwp-content%2Fuploads%2F2026%2F07%2Fclaud-voice-input.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 00:19 UTC | #30605</small>]]></content>
+  </entry>
+  <entry>
+    <title>Meta Releases Muse Realtime Voice API for Developers</title>
+    <link href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/::v242</id>
+    <published>2026-12-17T18:02:00+00:00</published>
+    <updated>2026-12-17T18:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2FAPI%2Fdocs%2Fimages%2Fdiagram-speech-to-speech.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/">techcrunch.com</a> | <a href="https://research.meta.ai/blog/muse-realtime-voice">research.meta.ai</a></small></p><hr/><p>Meta has released its Muse Realtime Voice model through the Meta Model API, offering developers a speech-to-speech conversational tool. Previously used exclusively to power the Muse assistant, the model delivers fast replies and low-level reasoning to compete directly with similar voice offerings from OpenAI and Google.</p><p>The platform includes more than 200 preset voices with adjustable personality and style settings. Meta emphasizes the model's cost efficiency and strong benchmark performance, entering a crowded market as industry-wide competition intensifies around voice-controlled applications and hands-free computer interfaces.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2FAPI%2Fdocs%2Fimages%2Fdiagram-speech-to-speech.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 00:14 UTC | #30604</small>]]></content>
+  </entry>
+  <entry>
     <title>Transluce Report Highlights Barriers to External AI Chatbot Safety Testing</title>
     <link href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/::v242</id>

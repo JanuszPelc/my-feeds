@@ -3,9 +3,27 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-17T15:33:00+00:00</updated>
+  <updated>2026-12-17T17:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>At Least Sixteen Americans Wrongfully Arrested Due to AI Facial Recognition Flaws</title>
+    <link href="https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?st=3igSLc&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?st=3igSLc&amp;reflink=desktopwebshare_permalink::v242</id>
+    <published>2026-12-17T17:06:00+00:00</published>
+    <updated>2026-12-17T17:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthelogicstick.com%2Fwp-content%2Fuploads%2F2026%2F04%2FWrongly-jailed-by-Face-Recognition.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?st=3igSLc&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>Criminal justice groups report that at least sixteen Americans have been wrongfully arrested due to errors in police-utilized artificial intelligence facial recognition technology. Law enforcement reliance on these automated matching systems has increasingly led to misidentifications, forcing innocent individuals to fight to clear their names and reputations.</p><p>The findings have intensified national scrutiny over the deployment of biometric surveillance tools within the criminal justice system. Critics and civil rights advocates argue that frequent software flaws, combined with a lack of transparency regarding how police use these algorithms, pose severe risks to civil liberties and public safety.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthelogicstick.com%2Fwp-content%2Fuploads%2F2026%2F04%2FWrongly-jailed-by-Face-Recognition.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 00:03 UTC | #30568</small>]]></content>
+  </entry>
+  <entry>
+    <title>US Senate Panel to Seek Testimony from Nvidia Board Chair and Directors</title>
+    <link href="https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/" rel="alternate" />
+    <id>https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/::v242</id>
+    <published>2026-12-17T17:05:00+00:00</published>
+    <updated>2026-12-17T17:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiRv6qIfbAGfA%2Fv0%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/">reuters.com</a></small></p><hr/><p>The leaders of the US Senate Banking Committee plan to request public testimony from Nvidia board chair Harvey Jones, three company directors, Tim Teter, and US official Jeffrey Kessler. According to a congressional aide, lawmakers intend to question these key figures regarding ongoing regulatory and export control matters.</p><p>This development follows earlier legislative scrutiny and summons directed at Nvidia leadership concerning chip sales and artificial intelligence export policies. The committee's continued oversight highlights mounting congressional interest in corporate governance, compliance, and international semiconductor distribution practices involving major technology firms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiRv6qIfbAGfA%2Fv0%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 23:59 UTC | #30567 | t00</small>]]></content>
+  </entry>
   <entry>
     <title>Foxconn Subsidiary Ingrasys Dismisses Staff Over Alleged Nvidia Chip Smuggling</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china" rel="alternate" />
