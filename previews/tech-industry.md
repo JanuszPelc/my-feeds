@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Deel Launches Termination Service for International Employees</h2>
+<a name="story-30631"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhelp.letsdeel.com%2Fhc%2Farticle_attachments%2F35765666932497&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Global HR platform Deel has launched a new termination service designed to negotiate employee departures and manage legal disputes for companies using its employer-of-record platform. For an annual fee equivalent to 5% of gross salaries, the service covers negotiated settlements and legal costs up to $75,000 per employee.</p><p>The product release sparked immediate online criticism, with critics describing it as "layoffs as a service" and questioning the commercial incentives of a platform that handles worker dismissals on behalf of paying corporate clients while promising fair exits. CEO Alex Bouaziz later acknowledged that the celebratory tone of the initial announcement was inappropriate.</p>
+<p>Dec 18 · <a href="https://www.calcalistech.com/ctechnews/article/t29mbzsst">calcalistech.com</a> | <a href="https://www.deel.com/blog/deel-termination-service/">deel.com</a></p>
+<br clear="all" />
+
 <h2>Microsoft Withheld Copilot Paid Seat Figures Amid Slowing Growth</h2>
 <a name="story-30600"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjnzbohshyskcshyjftrn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcontent-images%2Farticles%2Fmicrosoft-copilot-20m-paid-users-37b-arr-enterprise-deployment%2Farr-dashboard-1777849328383.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft reportedly concluded September with approximately 38 million paid seats for its Microsoft 365 Copilot service. However, the technology giant chose to withhold the precise metric from its October earnings report as quarter-over-quarter user growth decelerated sharply to an estimated 15 percent.</p><p>The apparent slowdown follows rapid expansion during earlier quarters, when the enterprise artificial intelligence assistant reached milestones of 15 million and 20 million paid users. While management continues to emphasize large-scale customer deployments, the omission highlights cooling adoption momentum for its flagship productivity tool.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30533"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F07%2Fsergey-brin-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google co-founder Sergey Brin has become the pivotal figure in the company's AI strategy, steering it away from open-ended research toward commercial goals, according to people cited by the Financial Times. That shift prompted senior executives including long-time research chief Jeff Dean and Gemini co-lead Noam Shazeer to leave.</p><p>The reported departures form part of a broader 2026 AI reshuffle at Alphabet, with Dean and Gemini technical co-lead Oriol Vinyals founding a separate research venture and compute allocation decisions increasingly running through Brin. Because the account rests on unnamed sources, the specific claims about project cancellations and internal disagreements remain unconfirmed by Google.</p>
 <p>Dec 17 · <a href="https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0">ft.com</a> | <a href="https://news.ycombinator.com/item?id=50933214">hacker news</a></p>
-<br clear="all" />
-
-<h2>X Money Now Available to All US Users, Including Free Accounts</h2>
-<a name="story-30528"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5mac.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2026%2F07%2Fxmoney.webp%3Fw%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>X announced December 16 that its X Money payment service is now open to all US users, including those without a paid X Premium subscription. The service previously launched in July after an invite-only beta, limited to Premium and Premium+ subscribers, and this expansion removes that paid-tier requirement.</p><p>sign-up requirements remain unchanged: US residency, age 18 or older, a verified US phone number, and an X account in good standing. Users can send money by X handle via the Money tab and get a virtual Visa debit card that works in Apple Wallet and with Apple Pay; a physical card is an optional, free add-on.</p>
-<p>Dec 17 · <a href="https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/">9to5mac.com</a></p>
 <br clear="all" />
 
 ---
