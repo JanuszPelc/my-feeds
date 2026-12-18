@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>meet.hn Maps Hacker News Users for In-Person Meetups by City</h2>
+<p>meet.hn is a site by @borisfyi that lets Hacker News readers list themselves on a map to find other HN users in their city. Visitors click map icons to see hackers from a particular location, then fill out a form, paste generated text into their HN profile's "about" section, and press "Join" to appear on the map. The site also offers a delete link for removal.</p><p>The project encourages offline meetups and asks participants who gather in real life to share photos on X by tagging @meet_hn, the account's operator says he will retweet them. It is a lightweight, self-listing directory rather than an event platform: participation depends entirely on users choosing to advertise their city and HN handle themselves.</p>
+<p>Dec 18 · <a href="https://meet.hn">meet.hn</a> | <a href="https://news.ycombinator.com/item?id=50947153">hacker news</a></p>
+<br clear="all" />
+
 <h2>Google Search Requires Sign-In Beyond 30 Results, Disrupting SEO Rank Tracking Tools</h2>
 <a name="story-30651"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.seroundtable.com%2Fgoogle-login-hero-vkBytAhd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google Search now prompts signed-out users with "Sign in to verify you're a human and see more results" when navigating past page three, cutting off access beyond the top 30 organic results on desktop. Mobile search is unaffected. SEO tracking tools that monitor rankings past position 30 are losing data depth.</p><p>Accuranker and Keyword.com keep fresh top-30 data but carry stale ranks for positions 31–100; Semrush paused Organic Research and Domain Analytics refreshes before restoring 15 databases on December 17; DataForSEO now returns at most three SERP pages, and SerpApi reports intermittent API failures. The change lands during Google's December 2026 core update.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30449"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FAdobe-Gen-AI-Preference-inside-setting.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Adobe is introducing a setting across Photoshop and Lightroom to disable all generative AI features, responding to pushback from photographers and publications like The New York Times. Users updating to version 28.1 of Photoshop or the latest Lightroom releases can uncheck the generative AI option in settings.</p><p>The disable toggle greys out tools like Generative Fill and Remove while leaving non-generative AI features like Subject Select active. Adobe plans to expand the setting to Illustrator and InDesign in January, with video apps following in the spring, as the company addresses creative industry concerns.</p>
 <p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Benchmarking Cryptography Performance on Older CPUs</h2>
-<a name="story-30490"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcurevpn.com%2Fwp-content%2Fuploads%2F2025%2F12%2FUntitled-design-20-1-1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Benchmarks conducted on a decade-old workstation demonstrate that modern cryptographic algorithms—including AES-256 and post-quantum ML-KEM—execute rapidly on older hardware. A single core of a 2017 Xeon processor achieves gigabytes of encrypted throughput per second, directly challenging long-standing performance assumptions against stronger security measures.</p><p>Tests reveal unexpected behaviors, such as the P-521 elliptic curve outperforming P-384 in specific operations, while post-quantum ML-KEM requires minimal CPU time despite larger public keys. These findings indicate that factors like network latency and storage subsystems often create bottlenecks long before cryptography impacts system performance.</p>
-<p>Dec 16 · <a href="https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/">xpil.eu</a> | <a href="https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming">lobsters</a></p>
 <br clear="all" />
 
 ---

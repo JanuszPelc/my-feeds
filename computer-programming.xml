@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-18T11:45:00+00:00</updated>
+  <updated>2026-12-18T12:53:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>meet.hn Maps Hacker News Users for In-Person Meetups by City</title>
+    <link href="https://meet.hn" rel="alternate" />
+    <id>https://meet.hn::v242</id>
+    <published>2026-12-18T12:53:00+00:00</published>
+    <updated>2026-12-18T12:53:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://meet.hn">meet.hn</a> | <a href="https://news.ycombinator.com/item?id=50947153">hacker news</a></small></p><hr/><p>meet.hn is a site by @borisfyi that lets Hacker News readers list themselves on a map to find other HN users in their city. Visitors click map icons to see hackers from a particular location, then fill out a form, paste generated text into their HN profile's "about" section, and press "Join" to appear on the map. The site also offers a delete link for removal.</p><p>The project encourages offline meetups and asks participants who gather in real life to share photos on X by tagging @meet_hn, the account's operator says he will retweet them. It is a lightweight, self-listing directory rather than an event platform: participation depends entirely on users choosing to advertise their city and HN handle themselves.</p><hr/><small>18 Dec 2026, 18:30 UTC | #30711</small>]]></content>
+  </entry>
   <entry>
     <title>Google Search Requires Sign-In Beyond 30 Results, Disrupting SEO Rank Tracking Tools</title>
     <link href="https://www.seroundtable.com/google-search-login-30-results-42783.html" rel="alternate" />

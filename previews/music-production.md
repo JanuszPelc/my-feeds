@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Mercurial Tones Offers Audio-to-MIDI Plugin Blink Free Until December 25</h2>
+<a name="story-30689"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FhcF6_U3r1tY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Mercurial Tones is giving away Blink, its new audio-to-MIDI conversion plugin, through December 25 via a free checkout that delivers download links and a serial number by email. After the promotion ends, the plugin will cost €49. It runs standalone or as VST3, AAX, or AU (macOS only), on macOS 11+ and 64-bit Windows 10+.</p><p>In Multi mode, Blink splits a stereo mix into three MIDI lanes labeled Vocals, Music, and Bass, with a Single mode for isolated instrument recordings. Its piano roll resembles that of Siren, the developer's free vocal tuner; notes can be drawn in, with adjustable length and velocity, then dragged into a DAW.</p>
+<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/mercurial-tones-blink-free/">bedroomproducersblog.com</a> | <a href="https://shop.mercurialtones.com/products/blink">shop.mercurialtones.com</a></p>
+<br clear="all" />
+
 <h2>Aphex Twin&#x27;s First Authorized Biography Announced for 2027</h2>
 <a name="story-30676"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2023%2F07%2FAphex-Twin%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Richard D. James has authorized the first biography of Aphex Twin, written by The Quietus co-founder John Doran and published by Astra House in autumn 2027 under the title Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words. It is billed as the first full account of the producer's four-decade career.</p><p>The publisher's synopsis frames the book as the story of how affordable synthesizers, home computers and Detroit techno and Chicago house influenced a generation of British bedroom producers, while rooting James in Cornish history, folklore and mythology. The book is written with the approval of James and Warp Records; no cover art or firm date has been revealed. James has not issued a full studio album since 2014's Syro.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30476"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F1---a-band-heard-on-its-own.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audiofile Engineering has released SoundEdit version 1.4.4 for macOS, while also officially expanding the audio editor, sampler, and sample manager application to both the iPhone and iPad. The update introduces new loop-editing capabilities, persistent band listening switches, and enhanced waveform selection controls driven by knobs and controllers.</p><p>Recent previous updates leading up to version 1.4.4 brought expanded file streaming for lengthy recordings, automatic tempo detection, and support for larger WAV files exceeding four gigabytes. SoundEdit is available on the App Store as a free download featuring a fourteen-day trial followed by a one-time unlock purchase.</p>
 <p>Dec 16 · <a href="https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-4-for-macos-and-brings-it-to-iphone-and-ipad-70610?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70610">kvraudio.com</a> | <a href="https://audiofile.engineering/soundedit/">audiofile.engineering</a></p>
-<br clear="all" />
-
-<h2>PhotonDSP Releases 3D GammaDelay and 3D WideEngine Audio Plugins</h2>
-<a name="story-30478"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fphotondsp-%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Kyiv-based audio developer PhotonDSP has released two Windows VST3 plugins, 3D GammaDelay and 3D WideEngine, featuring fully interactive 3D virtual device interfaces inside digital audio workstations. Both plugins allow users to rotate, zoom, and inspect internal components while manipulating complex tape echo and stereo-widening controls during playback.</p><p>The 3D GammaDelay combines twenty tape modelling processes with a spectral unmasking system, whereas 3D WideEngine utilizes eight-order crossovers for multi-band stereo manipulation and spatial decorrelation. Each perpetual license costs forty-nine dollars, accompanied by a fourteen-day trial period, alongside a separate non-3D free tape emulation plugin named TapeEngine.</p>
-<p>Dec 16 · <a href="https://musictech.com/news/gear/these-new-plugins-from-photondsp-are-3d/">musictech.com</a> | <a href="https://photondsp.com/">photondsp.com</a></p>
 <br clear="all" />
 
 ---

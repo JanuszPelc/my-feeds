@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-18T15:33:00+00:00</updated>
+  <updated>2026-12-18T18:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -28,9 +28,9 @@
     <link href="https://www.terra.security/blog/1leak-1password-autofill-leak" rel="alternate" />
     <id>https://www.terra.security/blog/1leak-1password-autofill-leak::v242</id>
     <published>2026-12-18T02:22:00+00:00</published>
-    <updated>2026-12-18T02:22:00+00:00</updated>
+    <updated>2026-12-18T18:37:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69ae0fbab3042e626006d4c5%2F6b153aaa2789119acce73750_image6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.terra.security/blog/1leak-1password-autofill-leak">terra.security</a> | <a href="https://news.ycombinator.com/item?id=50939439">hacker news</a></small></p><hr/><p>Terra researchers showed that a web page with 1Password's vault unlocked could infer saved names, email addresses and the first and last four digits of stored cards by measuring the height of the extension's closed-shadow-root autofill menu. The page brute-forced one character at a time, writing guesses into its own hidden input and checking whether menu entries dropped out.</p><p>The technique, which uses hiding borrowed from Marek Tóth's DEF CON 33 DOM clickjacking research, took about 15 seconds per three cards on the researchers' vault. Reported in October 2026 via HackerOne against extension 8.12.41.1, it was partially fixed in 8.12.48.25 (cards) and 8.12.50.20 (names); email addresses still leak via the default-on "Show emails and usernames in autofill suggestions" setting, which users must disable manually.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69ae0fbab3042e626006d4c5%2F6b153aaa2789119acce73750_image6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 13:07 UTC | #30675</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.terra.security/blog/1leak-1password-autofill-leak">terra.security</a> | <a href="https://news.ycombinator.com/item?id=50939439">hacker news</a></small></p><hr/><p>Terra researchers showed that a web page with 1Password's vault unlocked could infer saved names, email addresses and the first and last four digits of stored cards by measuring the height of the extension's closed-shadow-root autofill menu. The page brute-forced one character at a time, writing guesses into its own hidden input and checking whether menu entries dropped out.</p><p>The technique, which uses hiding borrowed from Marek Tóth's DEF CON 33 DOM clickjacking research, took about 15 seconds per three cards on the researchers' vault. Reported in October 2026 via HackerOne against extension 8.12.41.1, it was partially fixed in 8.12.48.25 (cards) and 8.12.50.20 (names); email addresses still leak via the default-on "Show emails and usernames in autofill suggestions" setting, which users must disable manually.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69ae0fbab3042e626006d4c5%2F6b153aaa2789119acce73750_image6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 13:07 UTC | #30675 | h09</small>]]></content>
   </entry>
   <entry>
     <title>Geomys Announces Magnolia Free Post-Quantum Certification Authority</title>
