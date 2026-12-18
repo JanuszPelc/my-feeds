@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Noiz Audio Releases Free Micrograph Real-Time Time-Stretching Plugin</h2>
+<a name="story-30687"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZLWDpKwOXrM%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Noiz Audio has released Micrograph, a free real-time time-stretching and granular effect plugin for Windows. Designed for sound design and music production, the VST3 plugin allows users to stretch audio up to 32 times its original length without altering its pitch, utilizing a circular interface and adjustable grain parameters.</p><p>The plugin features automatable time controls and supports grain length adjustments for custom textures, though it can lag up to 87 seconds behind the input at standard sample rates. While currently limited to Windows 10 and 11, the developer is considering a macOS port depending on user support.</p>
+<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/">bedroomproducersblog.com</a> | <a href="https://noizaudio.com/plugins/micrograph/">noizaudio.com</a></p>
+<br clear="all" />
+
+<h2>W.A. Production Offers Bass House Burst Sample Pack Free with Coupon Code</h2>
+<a name="story-30686"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F362kN82g3F8%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>W.A. Production is offering its Bass House Burst sample pack for free using a promotional coupon code shared by a community reader. Normally priced at $29.90, the 312 MB download includes 250 audio samples and loops, 60 MIDI loops, and 50 Serum synth presets tailored for electronic music production.</p><p>The royalty-free collection features a variety of drum loops, individual percussion hits, bass sounds, and sound effects designed for house music producers. Users need a W.A. Production account to claim the promotion, ensuring the specific pack is the only item in their cart before applying the discount code.</p>
+<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/wa-bass-house-burst/">bedroomproducersblog.com</a> | <a href="https://www.waproduction.com/sounds/view/bass-house-burst">waproduction.com</a></p>
+<br clear="all" />
+
 <h2>Digital Digger Free Sampling App Now Available</h2>
 <a name="story-30688"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sweetwater.com%2Fm%2Fproducts%2Fimage%2Fbd65129c10DaluL1Pb8SIUazAGCfIDhTHPA5gBmY.png%3Fquality%3D1%26ha%3Dbd65129c1055d7a2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Digital Digger is a free standalone desktop sample editor and library manager for macOS and Windows developed by Tomasz Bread. It allows users to isolate audio into six distinct stems—drums, bass, vocals, guitar, piano, and other elements—while keeping all audio processing locally on the disk.</p><p>Designed to streamline the sampling workflow, the application also includes features for looping specific sections of audio. Distributed as freeware with an optional donation model, it provides producers with an efficient, privacy-focused tool for slicing and preparing audio material directly on their computers.</p>
@@ -84,18 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30584"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKlf36G87PGs%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developed by Alex Knip, STIMMVERK is a new free 64-bit VST3 vocal synthesizer plugin for Windows inspired by Florian Schneider’s modified Votrax speech synthesizer and the Robovox. The open-source instrument allows users to type lyrics in multiple languages and play them directly via MIDI within a digital audio workstation.</p><p>The plugin features an external input sidechain mode enabling users to route external synthesizer chords through its vocal tract emulation. It also includes a Robot mode for reading entire lines at a single pitch, and a choir control supporting up to 64 unison voices for rich choral textures.</p>
 <p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/">bedroomproducersblog.com</a> | <a href="https://alexknip-volgastimme.github.io/stimmverk.html">alexknip-volgastimme.github.io</a></p>
-<br clear="all" />
-
-<h2>Patchpool Releases Beds &amp; Pads Sound Library for UVI Falcon 27</h2>
-<a name="story-30585"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffs_beds_pads_main.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Patchpool has released Beds &amp; Pads, a new sound library designed specifically for UVI's Falcon 27 software instrument. Comprising 54 diverse presets, the collection spans atmospheric beds, cosmic textures, and lush cinematic pads tailored for a wide range of electronic and ambient musical production styles.</p><p>The library utilizes Falcon's Grains and Spectral Stretch oscillators alongside custom sample material. Each patch features multiple macro controls, split keyboard layouts, and tempo-synced modulations for dynamic performance control. The unencrypted content requires Falcon version 27.0.3 or higher and costs 29 euros.</p>
-<p>Dec 17 · <a href="https://www.kvraudio.com/news/patchpool-releases-beds-and-pads-for-falcon-27-70657?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70657">kvraudio.com</a> | <a href="https://www.patchpool.net/falcon_singles_electronic.html">patchpool.net</a></p>
-<br clear="all" />
-
-<h2>Native Instruments Releases Maschine+ OS 2.4</h2>
-<a name="story-30555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmaschine-plus-groovebox-closeup.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Native Instruments has released Maschine+ OS 2.4, a major update introducing an official Model Context Protocol server. This allows AI agents like Claude to build clips, load instruments, and control the standalone groovebox using plain-language requests, generating standard projects that remain fully functional without a computer connection.</p><p>The update also enables Lua controller scripts and display skins loaded from an SD card, alongside support for third-party Linux x86-64 VST plugins. Accessible via a new Advanced Settings page behind an opt-in unlock, the firmware includes root SSH access for custom development and Maschine version 3.7.3 improvements.</p>
-<p>Dec 17 · <a href="https://www.kvraudio.com/news/native-instruments-releases-maschine-and-os-2-4-70649?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70649">kvraudio.com</a> | <a href="https://community.native-instruments.com/discussion/52487/maschine-2-4-0-a-new-playground-for-creators-and-developers">community.native-instruments.com</a></p>
 <br clear="all" />
 
 ---
