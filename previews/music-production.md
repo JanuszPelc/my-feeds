@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>TeMuFra Releases Redesigned Colours Additive Synthesizer in Free and Full Editions</h2>
+<a name="story-30672"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fui-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TeMuFra's additive synthesizer Colours has been rebuilt with a redesigned interface, a colour-coded harmonic system, expanded stereo control and 200 factory presets. Harmonics are grouped into 16 colour families of octave-related partials, each with individual amplitude and panning, blended alongside classic waveforms, odd/even harmonic generators and four noise bands.</p><p>Modulation includes four DAHDSR envelopes, six LFOs, two random modulators, drag-and-drop routing and four assignable performance macros, plus unison, detune, glide and pitch drift. Colours Free offers the factory library, macros and an engine preview; Colours Full adds complete sound design and preset saving. Available for Windows, macOS and Linux in AU, CLAP and VST3 formats.</p>
+<p>Dec 18 · <a href="https://www.kvraudio.com/news/temufra-releases-colours---redesigned-additive-synthesizer-with-free-and-full-editions-70682?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70682">kvraudio.com</a> | <a href="https://temufra.com/colours">temufra.com</a></p>
+<br clear="all" />
+
 <h2>Suno Releases Spin Feature for Prompt-Free AI Music Remixing</h2>
 <a name="story-30662"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FBlog-image-%25C2%25B7-Spin-v2.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI music platform Suno has introduced a new feature called Spin, enabling users to remix songs by adjusting instruments, styles, tempo, and lyrics through presets, sliders, and quadrants rather than writing text prompts. Powered by Suno’s v6 models, the tool aims to overcome the blank canvas problem by providing near-real-time iteration.</p><p>The feature will be available on Android and iOS with a dedicated allowance separate from standard generation credits. Suno executives suggest that tracks produced via Spin may qualify for a forthcoming label designed to highlight music with substantial human creative iteration.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30462"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fgs-dsp-update-2026-7.1797431879.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GS DSP has released version 2026.7 across its entire audio plugin suite, introducing a new Step Sequencer Modulator with integrated Performance Mode. The update also delivers stability improvements for the Double Pendulum feature and various user interface enhancements designed for live performance workflows.</p><p>The release addresses a heavily requested addition to the developer's modulation system. These continuous updates reflect ongoing refinement of the software ecosystem. The new package is available as a free download for existing users directly through the official company website without any additional fees.</p>
 <p>Dec 16 · <a href="https://www.kvraudio.com/news/gs-dsp-updates-all-plugins-to-2026-7-70626?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70626">kvraudio.com</a> | <a href="https://gs-dsp.com/">gs-dsp.com</a></p>
-<br clear="all" />
-
-<h2>Arvital Audio Offers Discount on AudioRoute System Audio Capture Plugin</h2>
-<a name="story-30435"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F11-meters-moving.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Arvital Audio is offering a limited-time 15 percent discount on AudioRoute, a utility plugin designed to capture system audio and application output directly into digital audio workstations. The promotional pricing reduces the software cost from €39 to €33.15 and remains active through December 23, 2026, using a designated discount code.</p><p>Compatible with macOS and Windows, AudioRoute offers flexible capture methods including standard VST3, AU, and AAX plugin formats, virtual audio input devices, and a built-in recorder. The software enables producers to record streaming media, browser audio, or individual application tracks without configuring complex multi-client routing setups or aggregate devices.</p>
-<p>Dec 16 · <a href="https://bedroomproducersblog.com/2026/12/16/audioroute-deal/">bedroomproducersblog.com</a> | <a href="https://audio-route.com/">audio-route.com</a></p>
 <br clear="all" />
 
 ---
