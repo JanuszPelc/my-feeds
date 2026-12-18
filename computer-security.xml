@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>AdvancedMD Takes Healthcare Software Offline Over Security Concern</title>
+    <link href="https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/::v242</id>
+    <published>2026-12-18T17:05:00+00:00</published>
+    <updated>2026-12-18T17:05:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/">techcrunch.com</a> | <a href="https://status.advancedmd.com/">status.advancedmd.com</a></small></p><hr/><p>Cloud-based healthcare software provider AdvancedMD has taken its systems offline for multiple days following a security concern. The unexpected outage has disrupted electronic health records, e-prescribing, scheduling, and telehealth services for approximately 65,000 practitioners across more than 14,000 medical practices in the United States.</p><p>The incident began when errors emerged during reporting, prompting the company to pause sign-ins as a protective precaution. Third-party integration platforms like Redox temporarily disabled their connections, while affected clinicians relied on manual workarounds, paper schedules, and alternative documentation tools to maintain patient care.</p><hr/><small>18 Dec 2026, 22:12 UTC | #30706</small>]]></content>
+  </entry>
+  <entry>
     <title>Canada Adopts New Action Plan and Guidance to Address Evolving AI Cybersecurity Threats</title>
     <link href="https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420" rel="alternate" />
     <id>https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420::v242</id>
