@@ -3,7 +3,7 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-18T17:47:00+00:00</updated>
+  <updated>2026-12-18T23:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
   <entry>
@@ -20,9 +20,9 @@
     <link href="https://enshittification.peng.ly/" rel="alternate" />
     <id>https://enshittification.peng.ly/::v242</id>
     <published>2026-12-18T17:09:00+00:00</published>
-    <updated>2026-12-18T17:09:00+00:00</updated>
+    <updated>2026-12-18T23:44:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fenshittification.peng.ly%2Fog%2Findex.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://enshittification.peng.ly/">enshittification.peng.ly</a> | <a href="https://news.ycombinator.com/item?id=50950460">hacker news</a></small></p><hr/><p>The Enshittification Index is a curated database tracking hundreds of documented instances where major technology services have declined in quality, raised prices, or introduced advertisements after initial user adoption. The project chronicles service degradations across dozens of consumer platforms dating back to 2005.</p><p>The platform logs specific corporate actions such as discontinued RSS feeds, removed features, increased subscription fees, and forced artificial intelligence integrations. By systematically recording these ongoing changes, the index provides a detailed historical record of platform decay and declining user value across the technology sector.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fenshittification.peng.ly%2Fog%2Findex.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 22:52 UTC | #30740</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://enshittification.peng.ly/">enshittification.peng.ly</a> | <a href="https://news.ycombinator.com/item?id=50950460">hacker news</a></small></p><hr/><p>The Enshittification Index is a curated database tracking hundreds of documented instances where major technology services have declined in quality, raised prices, or introduced advertisements after initial user adoption. The project chronicles service degradations across dozens of consumer platforms dating back to 2005.</p><p>The platform logs specific corporate actions such as discontinued RSS feeds, removed features, increased subscription fees, and forced artificial intelligence integrations. By systematically recording these ongoing changes, the index provides a detailed historical record of platform decay and declining user value across the technology sector.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fenshittification.peng.ly%2Fog%2Findex.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 22:52 UTC | #30740 | h77</small>]]></content>
   </entry>
   <entry>
     <title>Qualcomm Confirms Global Job Cuts and Alphawave Staff Reductions</title>

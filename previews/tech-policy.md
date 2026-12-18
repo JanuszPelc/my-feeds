@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Nvidia Requires AI Cloud Providers to Vet Downstream Customers Under New Compliance Rules</h2>
+<a name="story-30683"><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn-more.supermicro.com%2Fhs-fs%2Fhubfs%2Fundefined-1.gif%3Fwidth%3D624%26height%3D352%26name%3Dundefined-1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Following new U.S. export restrictions targeting remote access to advanced artificial intelligence chips, Nvidia is requiring neocloud providers to police their downstream users. Internal compliance documents show the chipmaker is asking compute providers to report suspected export violations, vet secondary clients, and supply detailed verification records upon request.</p><p>The measures reflect mounting regulatory scrutiny following revelations that advanced Nvidia hardware reached restricted markets like China through multi-layered supply chains. Industry participants report that the heightened due diligence, alongside required government licenses, is significantly extending equipment procurement timelines and complicating sales across overseas data center markets.</p>
+<p>Dec 18 · <a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>Spartanburg County Council Approves Three New Data Centers Despite Moratorium</h2>
 <a name="story-30691"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fmedia%2F2026%2F12%2F---Twas-the-month-before-a-new-county-council-would-be-cast._thumb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Spartanburg County Council in South Carolina unanimously approved the construction of three new data centers during a heated December meeting. The council previously enacted a data center moratorium that included broad exemptions for projects under 65 megawatts, allowing these new developments to proceed along a highway.</p><p>The approvals sparked intense public backlash from local residents and officials who accused the council of circumventing its own rules. Protesters voiced their frustration through anti-data center poetry and sharp criticism before police escorted an outraged citizen from the chambers following the final vote.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30562"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi7MT6KeqmbJo%2Fv1%2F1200x800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hon Hai Precision Industry, operating as Foxconn, has dismissed all employees at its Ingrasys subsidiary implicated in an alleged scheme to steal and smuggle restricted Nvidia chips to buyers in China and Hong Kong. Nearly one hundred high-performance chips reportedly vanished from a facility in Hsinchu.</p><p>The company stated it is cooperating fully with local law enforcement following the internal discovery and subsequent police reports. This security breach highlights ongoing compliance challenges surrounding strict international export controls designed to prevent advanced artificial intelligence hardware from reaching prohibited markets in China.</p>
 <p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Chinese Semiconductor Firms Use Novel Chip Designs to Counter US Curbs</h2>
-<a name="story-30560"><img src="https://wsrv.nl/?url=https%3A%2F%2Felchapuzasinformatico.com%2Fwp-content%2Fuploads%2F2023%2F12%2FASML-Multi-Patterning-Double-Patterning-Triple-Patterning-Quad-and-Five-Patterning-SADP-y-SAQP-DSA-o-EUV-768x447.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Major Chinese semiconductor companies, including Huawei, CXMT, SMIC, and YMTC, are increasingly adopting novel chip design techniques and multi-patterning methods with older DUV tools to navigate strict US export restrictions and the ongoing absence of access to ASML extreme ultraviolet lithography equipment.</p><p>Although these technical workarounds enable domestic production of advanced semiconductors without cutting-edge equipment, they introduce significant manufacturing hurdles. These challenges include larger die sizes, reduced production yields, and substantially longer processing times, which collectively drive up the overall cost of domestic semiconductor fabrication.</p>
-<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/china-leans-on-novel-chip-designs-to-outsmart-us-tech-curbs">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

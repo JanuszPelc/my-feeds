@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-18T17:31:00+00:00</updated>
+  <updated>2026-12-18T17:52:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Requires AI Cloud Providers to Vet Downstream Customers Under New Compliance Rules</title>
+    <link href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html::v242</id>
+    <published>2026-12-18T17:52:00+00:00</published>
+    <updated>2026-12-18T17:52:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flearn-more.supermicro.com%2Fhs-fs%2Fhubfs%2Fundefined-1.gif%3Fwidth%3D624%26height%3D352%26name%3Dundefined-1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">cnbc.com</a></small></p><hr/><p>Following new U.S. export restrictions targeting remote access to advanced artificial intelligence chips, Nvidia is requiring neocloud providers to police their downstream users. Internal compliance documents show the chipmaker is asking compute providers to report suspected export violations, vet secondary clients, and supply detailed verification records upon request.</p><p>The measures reflect mounting regulatory scrutiny following revelations that advanced Nvidia hardware reached restricted markets like China through multi-layered supply chains. Industry participants report that the heightened due diligence, alongside required government licenses, is significantly extending equipment procurement timelines and complicating sales across overseas data center markets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn-more.supermicro.com%2Fhs-fs%2Fhubfs%2Fundefined-1.gif%3Fwidth%3D624%26height%3D352%26name%3Dundefined-1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 23:43 UTC | #30683 | t66</small>]]></content>
+  </entry>
   <entry>
     <title>Spartanburg County Council Approves Three New Data Centers Despite Moratorium</title>
     <link href="https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/" rel="alternate" />

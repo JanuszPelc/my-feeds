@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Sony CEO Hiroki Totoki Says Company Is Not Rushing Next-Generation Consoles</h2>
+<a name="story-30714"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblte4c604a2b857d10c%2F69c67f33e4404f7a8b748017%2FPS5_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sony president and CEO Hiroki Totoki stated that the company is under no pressure to accelerate its next-generation console transition. Speaking in a recent interview, Totoki noted that the PlayStation 5 continues to perform strongly in sales and platform user engagement following recent price increases.</p><p>Although previous financial reports and industry rumors suggested a potential hardware release as early as late 2027, ongoing leadership skepticism and widespread memory supply constraints have created considerable uncertainty. Meanwhile, rival Microsoft faces similar hardware scheduling challenges regarding its own next-generation strategic initiatives.</p>
+<p>Dec 18 · <a href="https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation">gamedeveloper.com</a> | <a href="https://www.irwebmeeting.com/sony/vod/202612/nFsse5En/movie_02_en/index.html">irwebmeeting.com</a></p>
+<br clear="all" />
+
 <h2>Ars Technica Launches Annual Charity Drive Sweepstakes</h2>
 <a name="story-30709"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ars Technica is hosting its annual charity drive sweepstakes, encouraging readers to support Child’s Play or the Electronic Frontier Foundation through financial donations. Participants can enter the sweepstakes by submitting their donation receipts via email to be eligible for hardware, collectibles, and other prizes.</p><p>The sweepstakes is open to United States residents with a submission deadline of January 4, 2027. Winners will be contacted and allowed to select their prizes by January 31, 2027, with official rules providing instructions for alternative methods of entry that do not require a donation.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30580"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FScreenshot-2026-12-16-132747.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Matthew Gault's analysis on 404 Media argues that Avengers: Doomsday features an aesthetic, characterized by muted color grading and liminal LED soundstage sets, that closely mirrors AI-generated video slop. Leaks and spoilers circulating on social media ahead of the film's release further blurred the line between real footage and fan-made generative clips.</p><p>Despite Marvel leadership denying the use of artificial intelligence, heavy reliance on virtual production techniques like LED volumes produces a visually uniform, artificial look. This stylistic convergence demonstrates how modern blockbuster filmmaking increasingly resembles the low-effort digital content circulating online, complicating audience engagement amid widespread pre-release leaks.</p>
 <p>Dec 17 · <a href="https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Xkcd Releases Internet Friends Comic</h2>
-<a name="story-30540"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.dailykos.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fimage_483f60.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Webcomic creator XKCD has released a new strip titled "Internet Friends," which explores the humorous complexities of digital relationships. The artwork examines how individuals connect, communicate, and perceive one another across various online platforms and virtual environments, highlighting the quirks of modern virtual socialization.</p><p>The release continues the long-running webcomic's tradition of publishing regular strips touching on computer science, mathematics, science, and pop culture. Readers can view the new installment directly on the official website alongside the creator's extensive archive of previous comics and interactive features.</p>
-<p>Dec 17 · <a href="https://xkcd.com/3338/">xkcd.com</a> | <a href="https://lobste.rs/s/zxir67/internet_friends">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50924121">hacker news</a></p>
 <br clear="all" />
 
 ---
