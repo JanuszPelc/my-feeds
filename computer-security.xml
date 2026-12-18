@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Operational Technology Vulnerabilities and Cyber Security Risks</title>
+    <link href="https://theconversation.com/what-is-operational-technology-how-hackers-can-hit-the-tech-that-runs-our-daily-lives-296275" rel="alternate" />
+    <id>https://theconversation.com/what-is-operational-technology-how-hackers-can-hit-the-tech-that-runs-our-daily-lives-296275::v242</id>
+    <published>2026-12-17T19:11:00+00:00</published>
+    <updated>2026-12-17T19:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.xenospectrum.com%2Flarge_french_supermarket_refrigeration_cyberattack_ccd4fd0e3a.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/what-is-operational-technology-how-hackers-can-hit-the-tech-that-runs-our-daily-lives-296275">theconversation.com</a></small></p><hr/><p>Operational technology (OT) systems, unlike conventional IT, interact with the physical world, governing everything from home smart appliances to critical infrastructure like water utilities, hospitals, and supermarket refrigerators. Recent cyber attacks across Europe targeting unpatched refrigeration controllers highlight the physical risks posed by insecure OT networks.</p><p>Many operational technology devices remain vulnerable due to outdated software, default passwords, and public internet exposure. Securing these vital systems requires robust asset management, timely security patches, and restricting remote access through phishing-resistant multi-factor authentication to prevent disruptions in essential public services.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.xenospectrum.com%2Flarge_french_supermarket_refrigeration_cyberattack_ccd4fd0e3a.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 01:18 UTC | #30615</small>]]></content>
+  </entry>
+  <entry>
     <title>Citizen Lab Discovers Candiru Zero-Click Exploit Targeting Android WeChat Users</title>
     <link href="https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/" rel="alternate" />
     <id>https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/::v242</id>

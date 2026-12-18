@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Autofac Emerges from Stealth with $4.5 Million to Automate Fluid Line Manufacturing</h2>
+<a name="story-30610"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Faircraftfluidlinesandfittingsrigid-210425184222%2F85%2FAircraft-fluid-lines-and-fittings-Rigid-tubing-15-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Startup Autofac has emerged from stealth with a $4.5 million seed round led by Root Ventures to build an automated fluid line factory. Founded by former SpaceX and Tesla engineers Blake Mouser and Patrick Manser, the company aims to disrupt the fragmented supply chain for critical piping used in aerospace, defense, and energy sectors.</p><p>While cutting and bending pipes are largely automated, Autofac focuses on accelerating quality inspection processes, which account for roughly 80% of production cycle time. The company is currently designing its factory and anticipates receiving initial industrial certifications early next year, with potential partners including small nuclear reactor developer Oklo.</p>
+<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Alibaba, ByteDance, and Tencent Seek to Reduce Memory Chip Contracts with Samsung and SK Hynix</h2>
 <a name="story-30569"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftech4gamers.com%2Fwp-content%2Fuploads%2F2026%2F04%2FSamsung-vs-SK-Hynix.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alibaba, ByteDance, and Tencent are reportedly attempting to reduce their agreed-upon purchase volumes and negotiated prices in multiyear DRAM and NAND memory chip contracts with South Korean suppliers Samsung Electronics and SK Hynix. The major Chinese technology firms are attempting to scale back previous commitments.</p><p>This pushback by China's largest buyers of artificial intelligence servers could signal shifting market demand or cost pressures across the hardware sector. Samsung and SK Hynix had previously locked in extensive long-term supply agreements with major cloud providers amid rising global demand for specialized server infrastructure.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30507"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FDgx8Dtf8eWqmL28B99B96o.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX is developing an in-house artificial intelligence chip in collaboration with Broadcom, aiming to reduce its heavy reliance on Nvidia hardware. According to sources briefed on the matter, the new semiconductor could be manufactured by TSMC as early as mid-2028, though the design may not be finalized until 2029.</p><p>This hardware initiative follows earlier investor disclosures detailing capital expenditures for custom component production and broader supply chain management strategies. The collaboration operates alongside separate orbital data center plans, highlighting how major technology enterprises are increasingly pursuing custom silicon to support demanding artificial intelligence computing workloads.</p>
 <p>Dec 17 · <a href="https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/">reuters.com</a> | <a href="https://www.reddit.com/r/accelerate/comments/1ymm7yn/spacex_is_developing_inhouse_ai_chip_with/">r/accelerate</a></p>
-<br clear="all" />
-
-<h2>Anna&#x27;s Archive Shuts Down Following Enforcement Action</h2>
-<a name="story-30535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techworm.net%2Fwp-content%2Fuploads%2F2022%2F11%2Fannas-archive.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anna's Archive has announced the permanent shutdown of its operations due to an apparent enforcement action that locked the team out of its servers and donation channels. Without server access or data, the site cannot continue, though volunteers and companies have backed up most of the content for long-term preservation.</p><p>The project's remaining savings will be directed toward data preservation, and donations will not be refunded. The team noted that any future communications will be authenticated using a provided PGP public key, and cautioned users against fraudulent sites using the name without proper verification.</p>
-<p>Dec 17 · <a href="https://annas-archive.gl/">annas-archive.gl</a> | <a href="https://www.reddit.com/r/technology/comments/1ymmkyz/annas_archive_shuts_down_following_suspected/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50924202">hacker news</a></p>
 <br clear="all" />
 
 ---
