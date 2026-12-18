@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>London High Court Rejects Meta Challenge to Ofcom Fine Calculations</h2>
+<a name="story-30677"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_xLMnaZuAj0%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>London's High Court dismissed a legal challenge brought by Meta against the UK media regulator Ofcom. Meta had contested the method Ofcom used to calculate potential fines under the Online Safety Act, specifically arguing that the regulator applied an excessively broad definition of qualifying worldwide revenue.</p><p>The Online Safety Act grants Ofcom powers to penalise major tech platforms for regulatory breaches with fines reaching up to ten percent of their global turnover. Meta's judicial review sought to narrow the financial scope of these potential regulatory penalties before enforcement fully takes effect.</p>
+<p>Dec 18 · <a href="https://www.reuters.com/world/meta-legal-challenge-against-uk-media-regulator-fails-2026-12-18/">reuters.com</a> | <a href="https://www.judiciary.uk/judgments/meta-platforms-v-ofcom/">judiciary.uk</a></p>
+<br clear="all" />
+
 <h2>The Enshittification Index Tracks Big Tech Service Declines</h2>
 <a name="story-30740"><img src="https://wsrv.nl/?url=https%3A%2F%2Fenshittification.peng.ly%2Fog%2Findex.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Enshittification Index is a curated database tracking hundreds of documented instances where major technology services have declined in quality, raised prices, or introduced advertisements after initial user adoption. The project chronicles service degradations across dozens of consumer platforms dating back to 2005.</p><p>The platform logs specific corporate actions such as discontinued RSS feeds, removed features, increased subscription fees, and forced artificial intelligence integrations. By systematically recording these ongoing changes, the index provides a detailed historical record of platform decay and declining user value across the technology sector.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30563"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ceotodaymagazine.com%2Fwp-content%2Fuploads%2F2025%2F06%2F106834308-1612305540142-2016-10-25T120000Z_740727991_D1BEUJAJFNAA_RTRMADP_3_USA-WSJDCONFERENCE-1536x1024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ben Thompson interviews Amazon CEO Andy Jassy about his career path from early e-commerce expansion to succeeding Jeff Bezos. The conversation covers the origins of AWS, lessons from COVID-era capacity overbuilds, and Amazon's massive capital investments in artificial intelligence infrastructure.</p><p>Jassy explains why he views AI as Amazon's largest commercial opportunity ever, detailing the company's strategic partnership with Anthropic. They also examine the emergence of agentic commerce, discussing how automated purchasing systems will reshape consumer retail experiences and platform operations.</p>
 <p>Dec 17 · <a href="https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/">stratechery.com</a></p>
-<br clear="all" />
-
-<h2>European Commission Fines TikTok €1.91 Billion Over Addictive Algorithms</h2>
-<a name="story-30556"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2022%2F05%2F02%2F17%2F25%2Ftiktok-7170115_1280.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The European Commission has fined TikTok €1.91 billion for violating the Digital Services Act due to addictive design features like infinite scrolling and autoplay. Regulators stated that these mechanisms function similarly to a slot machine, encouraging compulsive use and posing physical and mental well-being risks to minors and adults alike.</p><p>In addition to the record penalty, the platform must disable key addictive elements, introduce effective screen time breaks, and restrict nighttime access for minors. TikTok strongly disagreed with the decision and announced plans to appeal it before European courts, criticizing the ruling as politically motivated.</p>
-<p>Dec 17 · <a href="https://www.independent.ie/business/tiktok-hit-with-record-1.9bn-eu-fine-for-slot-machine-style-addictive-algorithms/a/166353153.html">independent.ie</a> | <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854">ec.europa.eu</a></p>
 <br clear="all" />
 
 ---
