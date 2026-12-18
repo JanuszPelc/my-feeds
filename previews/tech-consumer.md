@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Chinese Gaming Studios Hire Young Africans to Farm Gold in Delta Force</h2>
+<a name="story-30645"><img src="https://wsrv.nl/?url=https%3A%2F%2Fzambianbusinesstimes.com%2Fwp-content%2Fuploads%2F2024%2F08%2F273373829_341494114651331_1576343540924868899_n.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese gaming studios are increasingly establishing operations across several African countries, including Kenya, Nigeria, and Madagascar, to hire local youth for video game gold farming. These workers spend long hours playing titles like Delta Force to collect rare in-game items for customers in China.</p><p>Driven by significantly lower labor costs compared to China, studio owners utilize local talent to bypass intense domestic market competition and reduce expenses. While some participants view the work as a viable income source, industry reports indicate that certain operators engage in exploitative practices and derogatory marketing.</p>
+<p>Dec 18 · <a href="https://www.bbc.com/news/articles/c6eq4d5x02y2o">bbc.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yn5tj5/chinese_gamers_hire_young_africans_to_grind_video/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Readwise Launches All-in-One Book Reader and Tracker Readwise Books</h2>
 <a name="story-30664"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F03-audible.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Readwise has officially launched Readwise Books, a new application that combines e-reader and book-tracking features to compete with Amazon's Kindle and Goodreads. Exiting its beta phase, the app integrates multiple platforms by allowing users to read EPUBs, track Kindle reading sessions via Cloud Reader, and upload offline reading logs.</p><p>The public release introduces features such as audiobook library syncing with Audible, imports from StoryGraph, Goodreads cross-posting, custom shelves, and detailed metrics on reading habits. While the app is free, an optional annual subscription offers advanced tools, and it is included at no extra cost for existing Readwise subscribers.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30504"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt73124657d70bb06e%2F69e2396ef56bbb9398296ea3%2FPlaydate_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Console manufacturer Panic has reduced the price of its portable Playdate device from $229 to $199 in the United States, alongside a restock. The price reduction is made possible by a new operational partnership with Teenage Engineering, which has taken over manufacturing, inventory, and warehousing duties for the platform.</p><p>Originally launched at $179 before a previous price increase, the Playdate features a unique mechanical crank and low memory requirements that shield it from broader component shortages. Panic describes the move as a device relaunch intended to increase accessibility as the platform prepares for expansion into European markets.</p>
 <p>Dec 16 · <a href="https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199">gamedeveloper.com</a> | <a href="https://news.play.date/news/better-than-back-in-stock/">news.play.date</a></p>
-<br clear="all" />
-
-<h2>Don&#x27;t Nod&#x27;s Lost Records: Bloom and Rage Set for Television Adaptation</h2>
-<a name="story-30497"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt566d7028cec47845%2F6b22de903576f29d219009d6%2Flostrecords.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Don't Nod's narrative adventure game Lost Records: Bloom &amp; Rage is being adapted into a television series by Warner Bros. Television. The two-part game, released in 2025, follows four teenage girls who experience a transformative summer in 1995 and reunite decades later to confront hidden secrets from their past.</p><p>This project marks the second adaptation of a Don't Nod title, following the television adaptation of Life Is Strange, which finished filming in October. Lee Toland Krieger is reportedly attached to the production, expanding the developer's intellectual properties into prestige live-action television format under Warner Bros.</p>
-<p>Dec 16 · <a href="https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation">gamedeveloper.com</a> | <a href="https://variety.com/2026/tv/news/lost-records-bloom-rage-tv-series-lee-toland-krieger-wbtv-1236975166/">variety.com</a></p>
 <br clear="all" />
 
 ---
