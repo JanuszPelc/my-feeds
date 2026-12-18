@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Singapore&#x27;s Top Banks Lose $44 Billion in Market Value Amid AI Lending Concerns</h2>
+<a name="story-30654"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fmerlion-official-mascot-singapore_1170530-6772.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Singapore’s largest banks have experienced a $44 billion market value reduction following tighter United States chip export restrictions introduced in mid-November. The downturn reflects growing investor anxiety regarding potential defaults and exposures within Southeast Asian data center financing tied to restricted artificial intelligence hardware.</p><p>Lenders across the region are facing heightened scrutiny regarding which corporate clients utilize advanced artificial intelligence chips, causing billions of dollars in data center deals to pause. Market analysts note that these developments threaten a previously booming sector critical to regional economic growth and financial institution loan portfolios.</p>
+<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Renesas to Buy Aras Corp. for $2.25 Billion in Cash</h2>
 <a name="story-30649"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engineering.com%2Fwp-content%2Fuploads%2F2025%2F03%2FRenesas-365-powered-by-Altium-unveiled-for-software-defined-products-768x432.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Renesas Electronics has agreed to acquire US product lifecycle management software company Aras Corp. from private equity firm GI Partners for $2.25 billion in cash, the Japanese chipmaker's latest move to expand into higher-margin software and better tie together hardware design and software. Renesas confirmed the definitive agreement in an announcement dated December 17-18, 2026.</p><p>The deal targets Aras's PLM and digital thread technology, which links product requirements, bills of materials, approvals and engineering changes across design, manufacturing and retirement. Renesas plans to fold Aras into its Renesas 365 ecosystem, building on earlier software purchases including Altium for about $5.9 billion, Pictorus and Dialog. Closing is expected around the first half of 2027.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30440"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcio.eletsonline.com%2Fwp-content%2Fuploads%2F2025%2F12%2FDatabricks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Databricks is raising $4 billion in a new funding round led by TPG, Clearlake, JPMorgan, and T. Rowe Price, bringing the company's valuation to $236 billion. The startup also reported that it crossed an annual revenue run rate of $8 billion during the third quarter.</p><p>The massive investment highlights continued strong financial momentum for the data and AI company as it scales operations. The latest round follows previous funding milestones that have rapidly elevated the company's private market valuation amid growing demand for enterprise data tools.</p>
 <p>Dec 16 · <a href="https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?st=kR2HXs&reflink=desktopwebshare_permalink">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Cyera Raises $1 Billion at $20 Billion Valuation</h2>
-<a name="story-30433"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.businessdesk.co.nz%2Ffile%2Fc_fill%2Cw_700%2Cq_100%2FCyera-GETTY.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cloud security startup Cyera has raised $1 billion in a funding round that values the company at $20 billion. The financing cycle was led by Cyberstarts and included participation from several major financial institutions and existing investors.</p><p>The capital infusion supports the five-year-old firm's data security platform designed to help enterprises secure corporate assets amid growing adoption of artificial intelligence technologies. The round pushes Cyera's total fundraising to date significantly higher as demand for specialized enterprise security solutions accelerates.</p>
-<p>Dec 16 · <a href="https://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/">forbes.com</a> | <a href="https://finance.yahoo.com/technology/ai/articles/cyera-raises-1-billion-deliver-120000382.html">finance.yahoo.com</a></p>
 <br clear="all" />
 
 ---
