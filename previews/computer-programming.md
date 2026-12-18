@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Devine Lu Linvega Discusses Software Preservation and Low-Power Computing at Øredev</h2>
+<p>Devine Lu Linvega, co-founder of the Hundred Rabbits art collective, delivered a talk at Øredev exploring software preservation from the perspective of low-power computing aboard a sailboat. He discussed how living with limited solar energy forced them to abandon resource-heavy modern engines and target older, simpler hardware platforms.</p><p>Linvega argued that piracy remains the most effective technology for software preservation, noting how proprietary software and corporate platform shifts routinely strand digital works. He also examined historical parallels in linguistic stability, comparing the enduring readability of ancient languages like Latin and Icelandic to frozen software standards.</p>
+<p>Dec 18 · <a href="https://www.youtube.com/watch?v=LctBimd4ewk">youtube.com</a> | <a href="https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev">lobsters</a></p>
+<br clear="all" />
+
 <h2>OpenCode v2.6.0 Replaces Electron with Rune and Adds Psychoscript GUI Plugins</h2>
 <p>OpenCode has released version 2.6.0, migrating its desktop application and web user interface from Electron to Rune to improve performance and reduce installer sizes. The update introduces experimental Psychoscript GUI plugins, a full-width automations workbench, and enhanced subagent delegation capabilities out of the box.</p><p>Additional changes include auto-compaction matching official provider limits, native tab tear-out, isolated sandboxed browser playback with mute controls, and smaller binary delta updates. The release also brings breaking changes, such as retiring the desktop beta channel, requiring updated GUI plugin imports, and mandating newer web browsers supporting WebAssembly JSPI.</p>
 <p>Dec 18 · <a href="https://opencode.ai/changelog/v2.6.0">opencode.ai</a> | <a href="https://news.ycombinator.com/item?id=50936753">hacker news</a></p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30388"><img src="https://wsrv.nl/?url=https%3A%2F%2Fencode64.com%2Fimages%2Fog%2Frust-formatter.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer spirali has released apfmt, an experimental Rust code formatter designed to explore advanced non-greedy pretty-printing algorithms. Built completely from scratch in Rust, the tool evaluates entire code layouts simultaneously using a Pareto frontier rather than making rigid local formatting decisions from left to right.</p><p>The formatter successfully preserves helpful comments that standard formatters like rustfmt frequently discard and maintains correct relative alignments for complex multi-line block comments. It supports multithreaded processing for significantly faster execution, though it remains experimental and reports unsupported nightly language features as explicit warnings.</p>
 <p>Dec 15 · <a href="https://spirali.github.io/blog/apfmt/">spirali.github.io</a> | <a href="https://github.com/spirali/apfmt">github.com</a> | <a href="https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter">lobsters</a></p>
-<br clear="all" />
-
-<h2>FreeBSD 15.2-RELEASE Release Notes Published</h2>
-<a name="story-30380"><img src="https://wsrv.nl/?url=https%3A%2F%2Fostechnix.com%2Fwp-content%2Fuploads%2F2025%2F12%2FFreeBSD-15.0-Released.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The FreeBSD Project has published the official release notes for FreeBSD 15.2-RELEASE, detailing all operating system changes and updates implemented along the 15-STABLE development line since version 15.1. The document compiles extensive updates spanning the kernel, userland components, device drivers, storage subsystems, and networking stacks.</p><p>Additionally, the release notes chronicle numerous security advisories and errata notices issued between May and September 2026, addressing critical vulnerabilities across file systems, memory management, and system calls. Administrators should consult the documentation and upgrade instructions thoroughly before deploying the new release to production environments.</p>
-<p>Dec 15 · <a href="https://www.freebsd.org/releases/15.2R/relnotes/">freebsd.org</a> | <a href="https://lobste.rs/s/1djqez/freebsd_15_2">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50900902">hacker news</a></p>
 <br clear="all" />
 
 ---

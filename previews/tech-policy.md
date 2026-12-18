@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Block Agrees to $964 Million Settlement with DOJ Over Cash App Anti-Money Laundering Probe</h2>
+<a name="story-30638"><img src="https://wsrv.nl/?url=https%3A%2F%2Fliterasihukum.com%2Fstorage%2Fcovers%2Fdeferred-prosecution-agreement-pemidanaan-bernuansa-efisiensi-20260511-114813-hfms.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Payments firm Block has agreed to a $964 million settlement with the United States Department of Justice to resolve an investigation into anti-money laundering and Bank Secrecy Act violations. The probe alleged that Jack Dorsey's company failed to effectively police transactions on its Cash App platform.</p><p>The resolution includes a substantial monetary penalty and addresses long-standing regulatory scrutiny regarding compliance shortcomings. Block previously accrued funds for the expected agreement, which aims to resolve the federal probe into risk management practices within its popular consumer financial services business.</p>
+<p>Dec 18 · <a href="https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>NYC Council Passes Delivery Protection Act Over Amazon Opposition</h2>
 <a name="story-30636"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b21add56a13df8526f5422b%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York City Council approved the contentious Delivery Protection Act, a measure championed by Mayor Zohran Mamdani to regulate last-mile e-commerce logistics. The legislation establishes new safety, training, and worker-protection standards for third-party delivery providers, following a fierce political battle and heavy lobbying efforts.</p><p>Amazon fiercely opposed the bill, funding a multi-million-dollar lobbying campaign and warning that the regulations could eliminate thousands of jobs and increase delivery fees. Although amended to remove a direct-hiring mandate, the law gives the company roughly one year to adjust its operational strategies in the city.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30613"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FScreenshot-2026-12-17-at-10.10.18---AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Adult children are suing their relatives in Oklahoma County district court for allegedly misappropriating over six million dollars from a family trust fund. The defendants reportedly claimed the funds were being used to develop artificial intelligence chat software for OnlyFans creators, though plaintiffs suspect the businesses never existed.</p><p>According to the lawsuit, the defendants relied on the technical complexity of AI and the social stigma of sex work to avoid oversight. A forensic accountant found that millions were instead spent on luxury travel, mansions, watches, and personal credit card bills between 2024 and 2026.</p>
 <p>Dec 17 · <a href="https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/">404media.co</a> | <a href="https://www.documentcloud.org/documents/29002217-lee/?ref=404media.co">documentcloud.org</a></p>
-<br clear="all" />
-
-<h2>Howard Lutnick Testifies Before Senate on Nvidia Chip Export Controls and Megaspeed Delay</h2>
-<a name="story-30575"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA22wAx5.img%3Fw%3D768%26h%3D402%26m%3D6%26x%3D143%26y%3D77%26s%3D585%26d%3D210&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding export controls, the diversion of restricted Nvidia chips to China, and the Megaspeed delay. Senators pressed him on agency timelines, potential national security failures, and when officials first learned about circumvention methods used by the firm.</p><p>Lutnick defended the Bureau of Industry and Security, asserting that investigations into Megaspeed began in late 2024 and chip supplies were cut off in 2025. He also stated he expects imminent criminal indictments related to the case, despite the Commerce Department lacking oversight of Department of Justice prosecutions.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/">techcrunch.com</a> | <a href="https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/">banking.senate.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yn4s37/live_coverage_alice_huang_tied_to_nvidia_scandal/">r/technology</a></p>
 <br clear="all" />
 
 ---
