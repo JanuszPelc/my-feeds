@@ -2,7 +2,7 @@
 
 <h1><img src="../images/top-stories.png" width="36" align="absmiddle" /> top-stories</h1>
 
-*Stories worth reading from all the other feeds. Add it to your RSS reader:*
+*The most important stories in technology and the business around it. Add it to your RSS reader:*
 
 ```
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml

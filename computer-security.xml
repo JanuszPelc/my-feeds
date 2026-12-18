@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-18T01:49:00+00:00</updated>
+  <updated>2026-12-18T02:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>US Megabanks Face AI-Fueled Cyberattacks Linked to Chinese State Actors</title>
+    <link href="https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytPCYW&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytPCYW&amp;reflink=desktopwebshare_permalink::v242</id>
+    <published>2026-12-18T02:08:00+00:00</published>
+    <updated>2026-12-18T02:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fglance-web.glance-cdn.com%2FAI_Trends_for_2030_The_Future_of_Generative_AI_3_7624fc4dcf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytPCYW&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>Several major United States financial institutions suspect that Chinese state-backed actors are orchestrating a wave of sophisticated, artificial intelligence-fueled cyberattacks. People familiar with the matter report that these advanced digital intrusions have increasingly targeted major banks, prompting heightened security concerns across the American financial sector.</p><p>Investigators indicate that the primary objective behind the campaign appears to be gathering intelligence on the United States financial system rather than executing direct financial thefts or system disruptions. As threat actors rapidly adopt AI tools to enhance their capabilities, regulatory agencies and lenders are intensifying defensive measures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fglance-web.glance-cdn.com%2FAI_Trends_for_2030_The_Future_of_Generative_AI_3_7624fc4dcf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 11:42 UTC | #30642 | t56</small>]]></content>
+  </entry>
   <entry>
     <title>1Password Releases Technical Analysis of November 2026 Security Incident</title>
     <link href="https://1password.com/blog/security-incident-technical-analysis-nov-2026" rel="alternate" />
