@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-18T01:03:00+00:00</updated>
+  <updated>2026-12-18T01:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Micron Technology Reports Fiscal First-Quarter 2027 Earnings and Revenue That Beat Expectations</title>
+    <link href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" rel="alternate" />
+    <id>https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html::v242</id>
+    <published>2026-12-18T01:38:00+00:00</published>
+    <updated>2026-12-18T01:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F09%2FScreenshot-2025-09-24-115903.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html">cnbc.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm">sec.gov</a></small></p><hr/><p>Micron Technology reported fiscal first-quarter 2027 revenue of $63.61 billion and adjusted earnings of $39.93 per share, surpassing analyst consensus estimates. Revenue more than quadrupled compared to the same period last year, driven by soaring demand for high-bandwidth memory chips used in artificial intelligence infrastructure.</p><p>Despite record financial results and a second-quarter revenue forecast of approximately $68 billion, Micron's stock declined in extended trading. Company executives cited ongoing supply constraints and tight market conditions expected to persist through calendar 2028, alongside major domestic manufacturing investments and long-term customer commitments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F09%2FScreenshot-2025-09-24-115903.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 07:49 UTC | #30629 | t13</small>]]></content>
+  </entry>
   <entry>
     <title>India's Deep Tech Startups Face Venture Capital Funding Challenges</title>
     <link href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/" rel="alternate" />
