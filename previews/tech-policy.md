@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Spartanburg County Council Approves Three New Data Centers Despite Moratorium</h2>
+<a name="story-30691"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fmedia%2F2026%2F12%2F---Twas-the-month-before-a-new-county-council-would-be-cast._thumb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Spartanburg County Council in South Carolina unanimously approved the construction of three new data centers during a heated December meeting. The council previously enacted a data center moratorium that included broad exemptions for projects under 65 megawatts, allowing these new developments to proceed along a highway.</p><p>The approvals sparked intense public backlash from local residents and officials who accused the council of circumventing its own rules. Protesters voiced their frustration through anti-data center poetry and sharp criticism before police escorted an outraged citizen from the chambers following the final vote.</p>
+<p>Dec 18 · <a href="https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Canarics GCP Project Temporarily Suspended by Google Over Gemini Terms Violation</h2>
 <a name="story-30671"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHH-1gMsXcAAAkpM.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Canarics, a small voice-agent startup based in Riga, experienced a complete Google Cloud Platform project suspension due to an alleged violation of Gemini service terms. The sudden shutdown disabled critical infrastructure including databases, authentication, and storage, leaving their automated parking and garage phone services temporarily nonfunctional.</p><p>The founders migrated core operations to Azure within hours while appealing the decision. After the incident gained traction on Hacker News, a Google human reviewer restored the project later that evening. The event highlighted risks associated with single-provider cloud reliance and the vulnerability of cloud-based user authentication systems during outages.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30560"><img src="https://wsrv.nl/?url=https%3A%2F%2Felchapuzasinformatico.com%2Fwp-content%2Fuploads%2F2023%2F12%2FASML-Multi-Patterning-Double-Patterning-Triple-Patterning-Quad-and-Five-Patterning-SADP-y-SAQP-DSA-o-EUV-768x447.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Major Chinese semiconductor companies, including Huawei, CXMT, SMIC, and YMTC, are increasingly adopting novel chip design techniques and multi-patterning methods with older DUV tools to navigate strict US export restrictions and the ongoing absence of access to ASML extreme ultraviolet lithography equipment.</p><p>Although these technical workarounds enable domestic production of advanced semiconductors without cutting-edge equipment, they introduce significant manufacturing hurdles. These challenges include larger die sizes, reduced production yields, and substantially longer processing times, which collectively drive up the overall cost of domestic semiconductor fabrication.</p>
 <p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/china-leans-on-novel-chip-designs-to-outsmart-us-tech-curbs">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Music Labels Seek to Overturn OpenAI&#x27;s Landmark Court Win in India</h2>
-<a name="story-30558"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.timesnownews.com%2Fthumb%2Fmsid-118278268%2Cwidth-1280%2Cheight-720%2Cresizemode-75%2F118278268.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sony Music, Warner Music, Universal Music, and India's T-Series have filed to overturn a New Delhi court's July interim ruling that favored OpenAI. The previous decision held that storing copyrighted material for AI training may fall under fair dealing exceptions at the interim stage.</p><p>The music labels argue the ruling could legitimize unauthorized commercial AI training without adequate copyright protections. Their joint filing was submitted in December, and the Delhi High Court is scheduled to hear the case in March.</p>
-<p>Dec 17 · <a href="https://www.reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17/">reuters.com</a></p>
 <br clear="all" />
 
 ---
