@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-18T02:47:00+00:00</updated>
+  <updated>2026-12-18T05:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Northwestern University Demonstrates Quantum Network Over Chicago Optical Fibres</title>
+    <link href="https://theconversation.com/the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it-298645" rel="alternate" />
+    <id>https://theconversation.com/the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it-298645::v242</id>
+    <published>2026-12-18T05:58:00+00:00</published>
+    <updated>2026-12-18T05:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.laserfocusworld.com%2Ffiles%2Fbase%2Febm%2Flfw%2Fimage%2F2021%2F11%2F1905LFW_nb_2.5ef4c2bfa9c2e.618d4a2c547db.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it-298645">theconversation.com</a> | <a href="https://www.mccormick.northwestern.edu/news/articles/2026/11/expanding-a-quantum-network-across-chicago">mccormick.northwestern.edu</a></small></p><hr/><p>Researchers at Northwestern University and international partners demonstrated at the SC26 conference in Chicago that quantum and conventional internet traffic can share existing optical fibres. Using dense wavelength division multiplexing, the teams successfully distributed entangled photons and performed quantum key distribution without constructing dedicated separate networks.</p><p>Although short of a fully realized quantum internet, these experiments prove that quantum-safe security and networking capabilities can integrate into current telecommunications infrastructure. Addressing challenges like signal noise and environmental disruption brings closer the gradual deployment of hybrid networks supporting advanced encryption and distributed quantum computing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.laserfocusworld.com%2Ffiles%2Fbase%2Febm%2Flfw%2Fimage%2F2021%2F11%2F1905LFW_nb_2.5ef4c2bfa9c2e.618d4a2c547db.png%3Fauto%3Dformat%2Ccompress%26fit%3Dfill%26fill%3Dblur%26w%3D1200%26h%3D630&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 18:23 UTC | #30443 | r,ht</small>]]></content>
+  </entry>
   <entry>
     <title>US Bankruptcy Judge Approves Character.AI's $24.7 Million Sale Despite Higher $40 Million Bid</title>
     <link href="https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/" rel="alternate" />
