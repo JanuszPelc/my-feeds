@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Vertical Exits Stealth with $15M to Build AI Teammates for Engineers</h2>
+<a name="story-30592"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F65fb8dc6ea85400f35e94af7%2F6a55e01b003837bb9ea263a6_25%2BBest%2BSeed%2BFunds%2BBacking%2BFirst-Time%2BFounders-p-800.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Vertical, a London-based AI startup founded by former Formula 1 technologists and deep tech researchers, has emerged from stealth with $15 million in seed funding. Co-led by Founders Fund and Creandum, the company develops autonomous AI systems designed to work alongside human engineers rather than merely serving as supplementary software tools.</p><p>The startup aims to address critical engineering shortages across sectors like nuclear energy, aerospace, and advanced batteries. By providing autonomous teammates that handle design loops from goal-setting to validation, Vertical seeks to scale complex physical systems development amid high demand and a persistent scarcity of qualified human technical talent.</p>
+<p>Dec 17 · <a href="https://resiliencemedia.co/londons-vertical-exits-stealth-with-15m-to-build-ai-teammates-for-engineers/">resiliencemedia.co</a> | <a href="https://buildvertical.ai/">buildvertical.ai</a></p>
+<br clear="all" />
+
 <h2>Crux Raises $100 Million Series C to Finance Energy Infrastructure</h2>
 <p>Energy financing platform Crux has raised $100 million in a Series C funding round led by G2 Venture Partners and the California State Teachers’ Retirement System. The capital will help expand the company’s software platform, which connects project developers and manufacturers with diverse financial backers to support growing power infrastructure demand.</p><p>As data center construction and the broader electrification of the economy drive surging electricity demand, tech companies and developers are increasingly looking beyond traditional financing toward newer energy sources like geothermal and nuclear. Crux’s AI-native platform uses automated agents and risk scoring to accelerate deal execution and attract broader private capital.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/">techcrunch.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30346"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5610AQESSQPyxq0t1Q%2Fimage-shrink_800%2Fimage-shrink_800%2F0%2F1728424907018%3Fe%3D2147483647%26v%3Dbeta%26t%3DRm1QZBwkkGeaonjyD621q9kt_sPtVZuwGZkXMPgJrHg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fraud-fighting fintech company SentiLink has achieved a valuation of $1 billion following a $70 million secondary share transaction. The firm currently provides identity theft and fraud detection services to fourteen of the fifteen largest banks in the United States, surpassing $100 million in annualized revenue.</p><p>This valuation marks a significant increase from its $430 million valuation recorded in 2021. Alongside its growth in the banking sector, the company is expanding its operations by challenging traditional credit bureaus with alternative financial risk and scoring products.</p>
 <p>Dec 15 · <a href="https://www.forbes.com/sites/jeffkauflin/2026/12/15/this-fraud-fighting-fintech-just-doubled-its-valuation-to-1-billion/">forbes.com</a></p>
-<br clear="all" />
-
-<h2>Halter Reaches $5.3 Billion Valuation in Series F Funding Round</h2>
-<a name="story-30337"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.moneycontrol.com%2Fstatic-mcnews%2F2026%2F03%2F20260322035034_Halter.png%3Fimpolicy%3Dwebsite%26width%3D770%26height%3D431&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Halter, a startup that produces artificial intelligence-enabled collars for cattle, has secured a $5.3 billion valuation following a $255 million Series F financing round. The new investment more than doubles the agricultural technology company's previous valuation of $2 billion recorded earlier in the year.</p><p>The financing round was co-led by new investors Iconiq and DST Global, alongside continued participation from existing backers including Blackbird Ventures and Peter Thiel’s Founders Fund. This rapid valuation growth highlights surging demand among ranchers for automated pasture management and virtual fencing technology.</p>
-<p>Dec 15 · <a href="https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

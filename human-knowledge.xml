@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-17T19:12:00+00:00</updated>
+  <updated>2026-12-17T20:47:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Why Equivalent Big and Small Ratios Feel Different in Statistical Communication</title>
+    <link href="https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597" rel="alternate" />
+    <id>https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597::v242</id>
+    <published>2026-12-17T20:47:00+00:00</published>
+    <updated>2026-12-17T20:47:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777861%2Foriginal%2Ffile-20261210-62-83smht.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597">theconversation.com</a></small></p><hr/><p>Two statistical ratios with identical mathematical meanings can create vastly different psychological impressions depending on how they are framed. Research shows that numbers expressed as big ratios greater than one feel significantly more extreme than their reciprocal small ratios bounded between zero and one.</p><p>In experiments examining ratio interpretation and spatial estimation, participants consistently judged big ratios as representing larger differences and compressed them on a mental scale. This framing effect impacts public understanding in fields like health and politics, suggesting communicators should provide both perspectives or raw data.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777861%2Foriginal%2Ffile-20261210-62-83smht.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 02:27 UTC | #30628</small>]]></content>
+  </entry>
   <entry>
     <title>Study Traces Early Human Migration and Disappearance in Southern Arabia</title>
     <link href="https://theconversation.com/some-early-humans-left-africa-100-000-years-ago-then-they-suddenly-disappeared-295630" rel="alternate" />

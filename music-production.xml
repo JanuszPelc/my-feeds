@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-17T18:44:00+00:00</updated>
+  <updated>2026-12-17T19:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Spotify Updates Local Files to Allow Cloud Streaming and Sharing</title>
+    <link href="https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing" rel="alternate" />
+    <id>https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing::v242</id>
+    <published>2026-12-17T19:59:00+00:00</published>
+    <updated>2026-12-17T19:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fpr-newsroom-wp%2F1%2F2023%2F03%2FNew-Home-Feed_FTR-Header.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing">theverge.com</a> | <a href="https://newsroom.spotify.com/2026-12-17/local-files-import-your-audio/">newsroom.spotify.com</a></small></p><hr/><p>Spotify is introducing a local files update for free and premium users, enabling them to upload audio from their devices to the cloud for streaming across multiple platforms. Uploaded files are restricted from public search, recommendations, and charts, and they cannot generate royalties.</p><p>Users can share their uploaded files with up to ten other people and include them in private, public, or collaborative playlists. The feature imposes storage limits of ten hours for free accounts and one hundred hours for premium subscribers, while existing local setups remain playable on their original devices.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fpr-newsroom-wp%2F1%2F2023%2F03%2FNew-Home-Feed_FTR-Header.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 02:26 UTC | #30594 | t68</small>]]></content>
+  </entry>
   <entry>
     <title>Notable Audio Plugins That Became Free in 2026</title>
     <link href="https://bedroomproducersblog.com/2026/12/17/plugins-that-went-free-2026/" rel="alternate" />

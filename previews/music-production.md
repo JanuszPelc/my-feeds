@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Spotify Updates Local Files to Allow Cloud Streaming and Sharing</h2>
+<a name="story-30594"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fpr-newsroom-wp%2F1%2F2023%2F03%2FNew-Home-Feed_FTR-Header.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Spotify is introducing a local files update for free and premium users, enabling them to upload audio from their devices to the cloud for streaming across multiple platforms. Uploaded files are restricted from public search, recommendations, and charts, and they cannot generate royalties.</p><p>Users can share their uploaded files with up to ten other people and include them in private, public, or collaborative playlists. The feature imposes storage limits of ten hours for free accounts and one hundred hours for premium subscribers, while existing local setups remain playable on their original devices.</p>
+<p>Dec 17 · <a href="https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing">theverge.com</a> | <a href="https://newsroom.spotify.com/2026-12-17/local-files-import-your-audio/">newsroom.spotify.com</a></p>
+<br clear="all" />
+
 <h2>Notable Audio Plugins That Became Free in 2026</h2>
 <a name="story-30627"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F04%2FUniversal-Audio-UAD-free-bundle-hero%402000x1500-1068x801.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Several major music software developers transitioned paid audio plugins and effects suites into permanent freeware offerings throughout 2026. Prominent software releases included Reason Studios making key synth and effect devices available at no cost, alongside free bundles from Universal Audio and Slate Digital designed to expand accessibility for independent producers.</p><p>These strategic shifts reflect a broader industry trend toward lowering entry barriers for digital audio workstations and virtual studio technology. By transitioning established commercial ecosystems to free tiers, companies are attracting wider user bases and competing more effectively against alternative platforms in the rapidly evolving modern music production software market.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30436"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fn1pjVTwa6LU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The article highlights nine high-quality free guitar plugins available in 2026, catering to both guitarists and sound designers. Featured tools include TONE3000 for audio-based tone matching, ToneGrid for pedal modeling, and several amp simulators like ML Sound Lab's Amped Omni Free and Two Notes' Genome Intro, providing diverse options for virtual rigs.</p><p>Many of these plugins support Neural Amp Modeler (NAM) technology, allowing for flexible loading of custom captures and impulse responses. The selection also features specialized utilities like Veles Audio's feedback emulator and Bogren's IRDX Studio, offering professional-grade performance and sound design capabilities without the cost of expensive hardware.</p>
 <p>Dec 16 · <a href="https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>u-he Releases Public Beta of Tyrell Pro Virtual Analog Synth</h2>
-<a name="story-30437"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2020%2F08%2Fu-he-Tyrell-N6%401400x1050.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>u-he released the public beta of Tyrell Pro, the paid successor to its freeware TyrellN6 virtual analog synth, on December 15. The beta is free to download with a license card that removes demo restrictions, but expires at some point in 2027. The original TyrellN6 remains free, and existing N6 patches load automatically in the new version.</p><p>Tyrell Pro uses modeling technology rewritten from Diva and Repro, adds tape delay, plate reverb, new oscillators and filters, and an eight-slot modulation matrix, though adapted patches can sound slightly different. It ships in VST3, CLAP, AAX and AU formats at an introductory €49, rising to €79 with version 1.0, expected in Q1 2027.</p>
-<p>Dec 16 · <a href="https://bedroomproducersblog.com/2026/12/16/tyrell-pro-beta-release/">bedroomproducersblog.com</a> | <a href="https://u-he.com/products/plug-ins/tyrellpro/">u-he.com</a></p>
 <br clear="all" />
 
 ---
