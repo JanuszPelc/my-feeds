@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Attorney General Todd Blanche Distances Himself From Howard Lutnick Testimony on Alice Huang Indictment</h2>
+<a name="story-30601"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2026%2F07%2FLutnick-and-Huang-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Attorney General Todd Blanche distanced himself from Commerce Secretary Howard Lutnick’s congressional testimony suggesting that Alice Huang, a central figure in the Nvidia chip smuggling investigation, will face imminent indictment. Blanche stated that while Lutnick's prediction could be correct, the Justice Department has no such official knowledge.</p><p>During a Senate Banking Committee hearing, Lutnick defended the administration’s pace on restrictions and asserted that Huang and her partner would be prosecuted soon for participating in illegal chip diversions. The Department of Justice declined to comment on ongoing investigations, following prior charges against a Chinese executive linked to Megaspeed.</p>
+<p>Dec 17 · <a href="https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony">axios.com</a></p>
+<br clear="all" />
+
 <h2>US Appeals Court Overturns $525 Million Patent Verdict Against Amazon</h2>
 <a name="story-30598"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.sternekessler.com%2Fapp%2Fuploads%2F2022%2F09%2Ftab_5_-_update_on_patent_subject_matter_eligibility_abstract_ideas.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A U.S. appeals court has overturned a $525 million patent infringement verdict that tech company Kove IO won against Amazon Web Services. The U.S. Court of Appeals for the Federal Circuit ruled on the data storage technology patents, vacating the massive award and sending the case back for further proceedings regarding patent eligibility and damages.</p><p>The original 2024 jury verdict found that AWS infringed three of Kove's data management patents, though it determined the infringement was not willful. In its latest precedential opinion, the appeals court concluded that the disputed patents may improperly cover abstract ideas, prompting a reassessment of patent subject-matter eligibility.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30484"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpunchbowl.news%2Fwp-content%2Fuploads%2F92425-PM-3-20250924-053044pm-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>House Speaker-designate Hakeem Jeffries and the House Democratic Commission on AI and the Innovation Economy released a comprehensive "AI Bill of Rights" framework. The initiative outlines ten key policy pillars to guide upcoming legislative efforts as Democrats prepare to take the majority in the next Congress.</p><p>The proposal establishes broad priorities focusing on artificial intelligence safety, civil rights protections, worker safeguards, data center regulation, and cybersecurity enhancement. While it does not endorse specific bills, House leaders plan to hold a formal vote on the resolution early in the 120th Congress.</p>
 <p>Dec 16 · <a href="https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html">cnbc.com</a> | <a href="https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation">democraticleader.house.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1ymh9k9/jeffries_releases_ai_bill_of_rights_laying_out/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Timeline of Nvidia CEO Jensen Huang Affair and Congressional Inquiries</h2>
-<a name="story-30500"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.khoahocdoisong.vn%2Fimages%2F8ac35c26b9ee34ca8e0cd1041be7c18a65a05f284a660115194ea261381b790718cdce39736a23a05df25276552fc8fc%2Fg23g-f4acaayrtk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia co-founder and CEO Jensen Huang faced intense scrutiny, a temporary ouster, and multiple congressional hearings following admissions of extramarital affairs, including one with an executive at Megaspeed, an AI infrastructure firm under federal investigation for illegally diverting advanced U.S. chips to China.</p><p>Despite initial board resistance and national security probes, Huang was reinstated as CEO following high-level political advocacy, prompting Nvidia to overhaul its internal compliance programs and require strict software tracking for foreign cloud customers amid an ongoing U.S.-China technological arms race.</p>
-<p>Dec 16 · <a href="https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

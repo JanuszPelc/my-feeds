@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Microsoft Withheld Copilot Paid Seat Figures Amid Slowing Growth</h2>
+<a name="story-30600"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjnzbohshyskcshyjftrn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcontent-images%2Farticles%2Fmicrosoft-copilot-20m-paid-users-37b-arr-enterprise-deployment%2Farr-dashboard-1777849328383.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microsoft reportedly concluded September with approximately 38 million paid seats for its Microsoft 365 Copilot service. However, the technology giant chose to withhold the precise metric from its October earnings report as quarter-over-quarter user growth decelerated sharply to an estimated 15 percent.</p><p>The apparent slowdown follows rapid expansion during earlier quarters, when the enterprise artificial intelligence assistant reached milestones of 15 million and 20 million paid users. While management continues to emphasize large-scale customer deployments, the omission highlights cooling adoption momentum for its flagship productivity tool.</p>
+<p>Dec 17 · <a href="https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Micron Plans $25 Billion Advanced Packaging Facility in New York</h2>
 <a name="story-30588"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.syracuse.com%2Fresizer%2Fv2%2F5BFHGIAJP5GRDN74WKJ2OI5Y5E.png%3Fauth%3D3a7c60f3764fa746e7a416a8f534331a835795c8449e4f0d24c3f81fb3f21543%26width%3D1280%26smart%3Dtrue&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Micron Technology announced plans to invest $25 billion to build its first U.S. advanced packaging facility for high-bandwidth memory chips in Marcy, New York. The project is expected to begin production by 2031, aiming to support growing domestic semiconductor manufacturing demands.</p><p>The initiative includes a partnership to lease cleanroom space at Wolfspeed's adjacent facility for a low-volume pilot line by 2028. The development benefits from state tax credits and federal manufacturing incentives designed to expand critical high-tech supply chains domestically.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30528"><img src="https://wsrv.nl/?url=https%3A%2F%2F9to5mac.com%2Fwp-content%2Fuploads%2Fsites%2F6%2F2026%2F07%2Fxmoney.webp%3Fw%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>X announced December 16 that its X Money payment service is now open to all US users, including those without a paid X Premium subscription. The service previously launched in July after an invite-only beta, limited to Premium and Premium+ subscribers, and this expansion removes that paid-tier requirement.</p><p>sign-up requirements remain unchanged: US residency, age 18 or older, a verified US phone number, and an X account in good standing. Users can send money by X handle via the Money tab and get a virtual Visa debit card that works in Apple Wallet and with Apple Pay; a physical card is an optional, free add-on.</p>
 <p>Dec 17 · <a href="https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/">9to5mac.com</a></p>
-<br clear="all" />
-
-<h2>US Bankruptcy Judge Approves Character.AI&#x27;s $24.7 Million Sale Despite Higher $40 Million Bid</h2>
-<a name="story-30513"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.etimg.com%2Fthumb%2Fwidth-1200%2Cheight-900%2Cimgsize-95554%2Cresizemode-75%2Cmsid-134908390%2Ftech%2Fartificial-intelligence%2Fcharacter-ai-files-for-bankruptcy-agrees-to-sell-some-assets-to-disney-for-20-million.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A US bankruptcy judge on Wednesday approved Character.AI's sale of its app and chatbot business to Smirks and Pangs Acquisition LLC for $24.7 million, overruling an objection from Blackrand, a competing bidder backed by Chinese crypto figure Justin Sun that had offered $40 million. The approval clears the way for the transaction to close in the company's Chapter 11 case in Delaware.</p><p>The higher bid was set aside over concerns tied to its ownership, including regulatory risk associated with Chinese backing. The sale follows a court-supervised Section 363 auction; a separate $20 million bid for Character.AI's intellectual property drew objections from the US Trustee. State attorneys general recently agreed privacy terms, while a court-appointed privacy watchdog said more work is needed on minors' accounts and chat records.</p>
-<p>Dec 17 · <a href="https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/">reuters.com</a></p>
 <br clear="all" />
 
 ---
