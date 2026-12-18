@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>TP-Link Systems Renamed Arqorem in US Amid Router Regulations</h2>
+<p>TP-Link Systems has changed its corporate name to Arqorem in the United States to distance itself from its Chinese origins amid strict foreign router regulations. The rebrand follows the company's 2024 legal separation from TP-Link Technologies and emphasizes its ongoing commitment to the American market.</p><p>Despite the corporate title change, consumer hardware will continue using the TP-Link brand alongside Tapo, Omada, and Aginet product lines. Arqorem maintains plans to invest one billion dollars in domestic research and development and establish local manufacturing partnerships to comply with shifting US market requirements.</p>
+<p>Dec 18 · <a href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban">theverge.com</a> | <a href="https://www.businesswire.com/news/home/20261218199578/en/TP-Link-Systems-Changes-Its-Name-to-Arqorem">businesswire.com</a></p>
+<br clear="all" />
+
 <h2>Sony CEO Hiroki Totoki Says Company Is Not Rushing Next-Generation Consoles</h2>
 <a name="story-30714"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblte4c604a2b857d10c%2F69c67f33e4404f7a8b748017%2FPS5_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sony president and CEO Hiroki Totoki stated that the company is under no pressure to accelerate its next-generation console transition. Speaking in a recent interview, Totoki noted that the PlayStation 5 continues to perform strongly in sales and platform user engagement following recent price increases.</p><p>Although previous financial reports and industry rumors suggested a potential hardware release as early as late 2027, ongoing leadership skepticism and widespread memory supply constraints have created considerable uncertainty. Meanwhile, rival Microsoft faces similar hardware scheduling challenges regarding its own next-generation strategic initiatives.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30590"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcwacanada.ca%2Fwp-content%2Fuploads%2F2026%2F02%2F1000050132-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>More than 160 staff members at the game developer Blackbird Interactive have officially unionized with CWA Canada, forming a wall-to-wall bargaining unit spanning British Columbia, Ontario, and Quebec provinces. The newly formed coalition represents employees across diverse departments, including quality assurance, engineering, audio, art, design, and production personnel.</p><p>Certified following a majority vote by the Canada Industrial Relations Board in November, the union is now discussing a voluntary recognition agreement with studio management. The development arrives as Blackbird works on multiple upcoming titles, including new entries in the Hardspace series following the reacquisition of its intellectual property rights.</p>
 <p>Dec 17 · <a href="https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada">gamedeveloper.com</a> | <a href="https://cwacanada.ca/2026/12/16/blackbird-interactive-game-workers-unionize-with-cwa-canada/">cwacanada.ca</a></p>
-<br clear="all" />
-
-<h2>Avengers: Doomsday Production Style and Aesthetic Resemble AI-Generated Content</h2>
-<a name="story-30580"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FScreenshot-2026-12-16-132747.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Matthew Gault's analysis on 404 Media argues that Avengers: Doomsday features an aesthetic, characterized by muted color grading and liminal LED soundstage sets, that closely mirrors AI-generated video slop. Leaks and spoilers circulating on social media ahead of the film's release further blurred the line between real footage and fan-made generative clips.</p><p>Despite Marvel leadership denying the use of artificial intelligence, heavy reliance on virtual production techniques like LED volumes produces a visually uniform, artificial look. This stylistic convergence demonstrates how modern blockbuster filmmaking increasingly resembles the low-effort digital content circulating online, complicating audience engagement amid widespread pre-release leaks.</p>
-<p>Dec 17 · <a href="https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/">404media.co</a></p>
 <br clear="all" />
 
 ---

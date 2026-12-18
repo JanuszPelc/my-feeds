@@ -3,9 +3,17 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-18T18:43:00+00:00</updated>
+  <updated>2026-12-18T18:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>TP-Link Systems Renamed Arqorem in US Amid Router Regulations</title>
+    <link href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban" rel="alternate" />
+    <id>https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban::v242</id>
+    <published>2026-12-18T18:44:00+00:00</published>
+    <updated>2026-12-18T18:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban">theverge.com</a> | <a href="https://www.businesswire.com/news/home/20261218199578/en/TP-Link-Systems-Changes-Its-Name-to-Arqorem">businesswire.com</a></small></p><hr/><p>TP-Link Systems has changed its corporate name to Arqorem in the United States to distance itself from its Chinese origins amid strict foreign router regulations. The rebrand follows the company's 2024 legal separation from TP-Link Technologies and emphasizes its ongoing commitment to the American market.</p><p>Despite the corporate title change, consumer hardware will continue using the TP-Link brand alongside Tapo, Omada, and Aginet product lines. Arqorem maintains plans to invest one billion dollars in domestic research and development and establish local manufacturing partnerships to comply with shifting US market requirements.</p><hr/><small>18 Dec 2026, 23:56 UTC | #30682</small>]]></content>
+  </entry>
   <entry>
     <title>Sony CEO Hiroki Totoki Says Company Is Not Rushing Next-Generation Consoles</title>
     <link href="https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation" rel="alternate" />
