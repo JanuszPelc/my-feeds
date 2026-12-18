@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-17T22:57:00+00:00</updated>
+  <updated>2026-12-18T01:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>1Password Releases Technical Analysis of November 2026 Security Incident</title>
+    <link href="https://1password.com/blog/security-incident-technical-analysis-nov-2026" rel="alternate" />
+    <id>https://1password.com/blog/security-incident-technical-analysis-nov-2026::v242</id>
+    <published>2026-12-18T01:49:00+00:00</published>
+    <updated>2026-12-18T01:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fsecurity%2Fblog%2Fwp-content%2Fuploads%2F2022%2F11%2FCloud-token-theft_3_Adversary-in-the-Middle-attack-flowchart.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://1password.com/blog/security-incident-technical-analysis-nov-2026">1password.com</a> | <a href="https://lobste.rs/s/ww4um6/technical_analysis_november_2026">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50939388">hacker news</a></small></p><hr/><p>In November 2026, a threat actor compromised a 1Password developer's device following a fraudulent interview coding challenge, stealing a GitHub OAuth token. The attacker cloned internal repositories, poisoned a continuous integration workflow to exfiltrate secrets, and deployed modified code to a production backend service to export user records.</p><p>1Password confirmed that customer vault contents, encrypted items, and protecting keys remained secure because they were never downloaded or accessed. Responders revoked the compromised token, rolled back the unauthorized deployments within twenty-four minutes, and engaged CrowdStrike to validate containment efforts and share lessons with the security community.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fsecurity%2Fblog%2Fwp-content%2Fuploads%2F2022%2F11%2FCloud-token-theft_3_Adversary-in-the-Middle-attack-flowchart.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 09:14 UTC | #30658</small>]]></content>
+  </entry>
   <entry>
     <title>Operational Technology Vulnerabilities and Cyber Security Risks</title>
     <link href="https://theconversation.com/what-is-operational-technology-how-hackers-can-hit-the-tech-that-runs-our-daily-lives-296275" rel="alternate" />

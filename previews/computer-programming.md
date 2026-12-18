@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Former VirtualBox Developers Plan Fork to Keep Project Alive</h2>
+<p>Former Oracle VirtualBox developers are evaluating plans to fork the virtualization software under a new name to prevent the project from perishing. Following indications that Oracle's development on VirtualBox may be winding down, several former team members have co-signed a statement confirming their intent to maintain the codebase.</p><p>Writing on the project's public GitHub repository, developer Alexander Eichner noted that most core features already reside within the open-source package, with the proprietary extension pack limited to specific integrations like Intel PXE ROM and OCI. While a formal fork will take time to materialize, other key contributors have also voiced support.</p>
+<p>Dec 18 · <a href="https://www.phoronix.com/news/VirtualBox-Fork-Likely">phoronix.com</a> | <a href="https://github.com/VirtualBox/virtualbox/issues/1053#issuecomment-7803905138">github.com</a> | <a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50935374">hacker news</a></p>
+<br clear="all" />
+
 <h2>Devine Lu Linvega Discusses Software Preservation and Low-Power Computing at Øredev</h2>
 <p>Devine Lu Linvega, co-founder of the Hundred Rabbits art collective, delivered a talk at Øredev exploring software preservation from the perspective of low-power computing aboard a sailboat. He discussed how living with limited solar energy forced them to abandon resource-heavy modern engines and target older, simpler hardware platforms.</p><p>Linvega argued that piracy remains the most effective technology for software preservation, noting how proprietary software and corporate platform shifts routinely strand digital works. He also examined historical parallels in linguistic stability, comparing the enduring readability of ancient languages like Latin and Icelandic to frozen software standards.</p>
 <p>Dec 18 · <a href="https://www.youtube.com/watch?v=LctBimd4ewk">youtube.com</a> | <a href="https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev">lobsters</a></p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30391"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkobzol.github.io%2Fassets%2Fposts%2Fcompile-sections%2Fbinaries.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Arya Dradjica details the design and implementation of Capillary, a new query system integrated into Krabby, an experimental Rust compiler built from scratch. Capillary provides incremental computation and memoization to optimize compilation workflows dynamically, supporting parallel execution and finer-grained performance controls across the codebase.</p><p>Developed over six months, Capillary departs from traditional build systems like make by discovering dependencies dynamically during execution rather than requiring them upfront. This integration marks a significant milestone for Krabby, which aims to sandbox high-level architectural ideas for faster Rust compilation.</p>
 <p>Dec 15 · <a href="https://bal-e.org/speed/krabby/2026/building-a-query-system/">bal-e.org</a> | <a href="https://lobste.rs/s/yoxodf/building_query_system">lobsters</a></p>
-<br clear="all" />
-
-<h2>Apfmt Experimental Rust Formatter Released</h2>
-<a name="story-30388"><img src="https://wsrv.nl/?url=https%3A%2F%2Fencode64.com%2Fimages%2Fog%2Frust-formatter.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer spirali has released apfmt, an experimental Rust code formatter designed to explore advanced non-greedy pretty-printing algorithms. Built completely from scratch in Rust, the tool evaluates entire code layouts simultaneously using a Pareto frontier rather than making rigid local formatting decisions from left to right.</p><p>The formatter successfully preserves helpful comments that standard formatters like rustfmt frequently discard and maintains correct relative alignments for complex multi-line block comments. It supports multithreaded processing for significantly faster execution, though it remains experimental and reports unsupported nightly language features as explicit warnings.</p>
-<p>Dec 15 · <a href="https://spirali.github.io/blog/apfmt/">spirali.github.io</a> | <a href="https://github.com/spirali/apfmt">github.com</a> | <a href="https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter">lobsters</a></p>
 <br clear="all" />
 
 ---
