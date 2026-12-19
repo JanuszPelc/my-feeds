@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Flock Safety to Delete Police Audit Logs Older Than Two Years</h2>
+<a name="story-30723"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2026%2F02%2F28%2F0e8c7a14-bbe3-43f1-a548-31320a7f2239%2Fthumbnail%2F1240x698%2F24ca5e52b271db206f612c56931ce963%2Fflock-automatic-license-plate-reader.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Flock Safety announced it will permanently delete automatic license plate reader audit logs dating before January 1, 2025, starting on January 1, 2027. The company is changing its default data retention policy to a two-year limit, citing varying state legal requirements regarding police search records.</p><p>These audit logs have previously allowed journalists and researchers to expose instances of police misusing the camera network for personal stalking, tracking abortions, or unauthorized lookups for federal immigration enforcement. While law enforcement can use bulk export tools to save records, critics warn the deletion hampers oversight.</p>
+<p>Dec 18 · <a href="https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/">404media.co</a> | <a href="https://www.flocksafety.com/blog/updating-lpr-and-video-audit-log-retention?ref=404media.co">flocksafety.com</a></p>
+<br clear="all" />
+
 <h2>Deutscher Bundestag Passes IP Address Storage Law</h2>
 <a name="story-30749"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pandasecurity.com%2Fen%2Fmediacenter%2Fsrc%2Fuploads%2F2022%2F11%2Fip-address.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The German Bundestag passed a government bill requiring internet access providers to store users' IP addresses and associated names for three months. Supported by the CDU/CSU and SPD coalition, the legislation aims to assist police and judicial authorities in prosecuting serious crimes and combating digital abuse.</p><p>Opposition parties including the AfD, Greens, and The Linke strongly criticized the measure as unconstitutional mass surveillance with significant abuse potential. The legislative package also introduces safeguards for professional secrecy holders and exempts non-commercial networks like community Wi-Fi from the storage obligation.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30568"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthelogicstick.com%2Fwp-content%2Fuploads%2F2026%2F04%2FWrongly-jailed-by-Face-Recognition.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Criminal justice groups report that at least sixteen Americans have been wrongfully arrested due to errors in police-utilized artificial intelligence facial recognition technology. Law enforcement reliance on these automated matching systems has increasingly led to misidentifications, forcing innocent individuals to fight to clear their names and reputations.</p><p>The findings have intensified national scrutiny over the deployment of biometric surveillance tools within the criminal justice system. Critics and civil rights advocates argue that frequent software flaws, combined with a lack of transparency regarding how police use these algorithms, pose severe risks to civil liberties and public safety.</p>
 <p>Dec 17 · <a href="https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?st=3igSLc&reflink=desktopwebshare_permalink">wsj.com</a></p>
-<br clear="all" />
-
-<h2>US Senate Panel to Seek Testimony from Nvidia Board Chair and Directors</h2>
-<a name="story-30567"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiRv6qIfbAGfA%2Fv0%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The leaders of the US Senate Banking Committee plan to request public testimony from Nvidia board chair Harvey Jones, three company directors, Tim Teter, and US official Jeffrey Kessler. According to a congressional aide, lawmakers intend to question these key figures regarding ongoing regulatory and export control matters.</p><p>This development follows earlier legislative scrutiny and summons directed at Nvidia leadership concerning chip sales and artificial intelligence export policies. The committee's continued oversight highlights mounting congressional interest in corporate governance, compliance, and international semiconductor distribution practices involving major technology firms.</p>
-<p>Dec 17 · <a href="https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/">reuters.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-18T18:49:00+00:00</updated>
+  <updated>2026-12-18T19:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Flock Safety to Delete Police Audit Logs Older Than Two Years</title>
+    <link href="https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/" rel="alternate" />
+    <id>https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/::v242</id>
+    <published>2026-12-18T19:58:00+00:00</published>
+    <updated>2026-12-18T19:58:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2026%2F02%2F28%2F0e8c7a14-bbe3-43f1-a548-31320a7f2239%2Fthumbnail%2F1240x698%2F24ca5e52b271db206f612c56931ce963%2Fflock-automatic-license-plate-reader.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/">404media.co</a> | <a href="https://www.flocksafety.com/blog/updating-lpr-and-video-audit-log-retention?ref=404media.co">flocksafety.com</a></small></p><hr/><p>Flock Safety announced it will permanently delete automatic license plate reader audit logs dating before January 1, 2025, starting on January 1, 2027. The company is changing its default data retention policy to a two-year limit, citing varying state legal requirements regarding police search records.</p><p>These audit logs have previously allowed journalists and researchers to expose instances of police misusing the camera network for personal stalking, tracking abortions, or unauthorized lookups for federal immigration enforcement. While law enforcement can use bulk export tools to save records, critics warn the deletion hampers oversight.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2026%2F02%2F28%2F0e8c7a14-bbe3-43f1-a548-31320a7f2239%2Fthumbnail%2F1240x698%2F24ca5e52b271db206f612c56931ce963%2Fflock-automatic-license-plate-reader.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 01:07 UTC | #30723</small>]]></content>
+  </entry>
   <entry>
     <title>Deutscher Bundestag Passes IP Address Storage Law</title>
     <link href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328" rel="alternate" />
