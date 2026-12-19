@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>W. A. Production Releases Monstrum Bass Growler Plugin</h2>
+<a name="story-30780"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmonstrum_1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>W. A. Production has released Monstrum, a bass growl effect processor designed for macOS and Windows. The plugin combines FM synthesis, resonant formant filtering, and character controls into an intuitive interface featuring an XY pad to shape aggressive bass sounds quickly.</p><p>Monstrum includes five formant filters, eight character parameters, and pitch-tracked FM to transform simple waveforms into complex, talkative bass textures. Available in VST2, VST3, AU, and AAX formats, the processor is offered at an introductory price through January 7, 2027.</p>
+<p>Dec 19 · <a href="https://www.kvraudio.com/news/w-a-production-releases-monstrum-bass-growler-plug-in-70694?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70694">kvraudio.com</a> | <a href="https://www.waproduction.com/plugins/view/monstrum">waproduction.com</a></p>
+<br clear="all" />
+
+<h2>Algoriffix Updates Transkr to v4.3 with MIDI CC Output</h2>
+<a name="story-30779"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.algoriffix.com%2Fassets%2Fpiano_roll-chords-BlFGZCgP.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Algoriffix has released version 4.3 of Transkr, its real-time audio-to-MIDI plug-in and standalone application. The update introduces the ability to transmit detected tempo, key, and chord information as MIDI CC messages, allowing external hardware and software to dynamically follow incoming musical performances.</p><p>Additional improvements in version 4.3 include automatic listening resumption upon project launch, dynamic vocal expression tracking for sung notes, enhanced chord and key detection stability, and slightly reduced latency. These refinements aim to provide more reliable real-time tracking for generative systems and live backing tracks.</p>
+<p>Dec 19 · <a href="https://www.kvraudio.com/news/algoriffix-updates-transkr-to-v4-3-with-midi-cc-output-70697?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70697">kvraudio.com</a> | <a href="https://www.algoriffix.com/transkr">algoriffix.com</a></p>
+<br clear="all" />
+
 <h2>sonicLAB Releases StarWaves 3</h2>
 <a name="story-30782"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fp1-copy.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>sonicLAB has released StarWaves 3, an advanced audiovisual instrument that transforms three-dimensional scenes into playable environments constructed from audio samples. Moving emitters project laser beams and particles onto customizable sample platforms, triggering specific audio slices upon impact to create dynamic, interactive electronic soundscapes.</p><p>The updated software introduces comprehensive 3D editing tools, signal routing via portals, waveform editing with manual slice markers, and expanded collision behaviors. It also features binaural headphone monitoring, MIDI and OSC output for external hardware control, and a redesigned remote application for digital audio workstations.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30662"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FBlog-image-%25C2%25B7-Spin-v2.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI music platform Suno has introduced a new feature called Spin, enabling users to remix songs by adjusting instruments, styles, tempo, and lyrics through presets, sliders, and quadrants rather than writing text prompts. Powered by Suno’s v6 models, the tool aims to overcome the blank canvas problem by providing near-real-time iteration.</p><p>The feature will be available on Android and iOS with a dedicated allowance separate from standard generation credits. Suno executives suggest that tracks produced via Spin may qualify for a forthcoming label designed to highlight music with substantial human creative iteration.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Spotify Updates Local Files to Allow Cloud Streaming and Sharing</h2>
-<a name="story-30594"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fpr-newsroom-wp%2F1%2F2023%2F03%2FNew-Home-Feed_FTR-Header.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Spotify is introducing a local files update for free and premium users, enabling them to upload audio from their devices to the cloud for streaming across multiple platforms. Uploaded files are restricted from public search, recommendations, and charts, and they cannot generate royalties.</p><p>Users can share their uploaded files with up to ten other people and include them in private, public, or collaborative playlists. The feature imposes storage limits of ten hours for free accounts and one hundred hours for premium subscribers, while existing local setups remain playable on their original devices.</p>
-<p>Dec 17 · <a href="https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing">theverge.com</a> | <a href="https://newsroom.spotify.com/2026-12-17/local-files-import-your-audio/">newsroom.spotify.com</a></p>
-<br clear="all" />
-
-<h2>Notable Audio Plugins That Became Free in 2026</h2>
-<a name="story-30627"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F04%2FUniversal-Audio-UAD-free-bundle-hero%402000x1500-1068x801.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Several major music software developers transitioned paid audio plugins and effects suites into permanent freeware offerings throughout 2026. Prominent software releases included Reason Studios making key synth and effect devices available at no cost, alongside free bundles from Universal Audio and Slate Digital designed to expand accessibility for independent producers.</p><p>These strategic shifts reflect a broader industry trend toward lowering entry barriers for digital audio workstations and virtual studio technology. By transitioning established commercial ecosystems to free tiers, companies are attracting wider user bases and competing more effectively against alternative platforms in the rapidly evolving modern music production software market.</p>
-<p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/plugins-that-went-free-2026/">bedroomproducersblog.com</a></p>
 <br clear="all" />
 
 ---
