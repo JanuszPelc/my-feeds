@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-18T22:31:00+00:00</updated>
+  <updated>2026-12-19T01:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Colossal Biosciences Faces Scrutiny Over Dire Wolf Genetic Edits</title>
+    <link href="https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/::v242</id>
+    <published>2026-12-19T01:11:00+00:00</published>
+    <updated>2026-12-19T01:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.siliconhillsnews.com%2Fwp-content%2Fuploads%2F2025%2F04%2FBenLamm_DW-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/">techcrunch.com</a> | <a href="https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html">nytimes.com</a></small></p><hr/><p>A recent New York Times investigation challenges Colossal Biosciences' claims regarding its debut of three "dire wolves" last year. Patent filings indicate that two of the animals contain only five genetic edits derived from domestic dogs rather than ancient dire wolf DNA, contradicting the startup's narrative of species revival.</p><p>The report also reveals health complications in a third cloned wolf and a previously undisclosed sibling that died shortly after birth. Meanwhile, Colossal recently sued a former co-inventor for alleged trade secret theft and unveiled a separate venture, Warhound, focused on engineering enhanced working dogs for military and police use.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.siliconhillsnews.com%2Fwp-content%2Fuploads%2F2025%2F04%2FBenLamm_DW-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 06:17 UTC | #30751</small>]]></content>
+  </entry>
   <entry>
     <title>University of California Portfolio Data Indicates Strong Sequoia Capital Returns Amid Wider Venture Slump</title>
     <link href="https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/" rel="alternate" />
