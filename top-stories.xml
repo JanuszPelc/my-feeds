@@ -3,7 +3,7 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-19T08:57:00+00:00</updated>
+  <updated>2026-12-19T11:17:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
   <entry>
@@ -11,8 +11,8 @@
     <link href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown" rel="alternate" />
     <id>https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown::v242</id>
     <published>2026-12-19T08:57:00+00:00</published>
-    <updated>2026-12-19T08:57:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></small></p><hr/><p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p><hr/><small>19 Dec 2026, 08:57 UTC | #30741 | t86</small>]]></content>
+    <updated>2026-12-19T11:17:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></small></p><hr/><p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p><hr/><small>19 Dec 2026, 08:57 UTC | #30741 | t90</small>]]></content>
   </entry>
   <entry>
     <title>Timeline of Nvidia CEO Jensen Huang Affair and Congressional Inquiries</title>
