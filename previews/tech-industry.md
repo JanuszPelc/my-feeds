@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic Staff Discuss Moral Rights and Welfare for Sentient AI</h2>
+<a name="story-30767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pymnts.com%2Fwp-content%2Fuploads%2F2023%2F10%2FAnthropic-AI-Artificial-Intelligence.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Staff members at artificial intelligence company Anthropic have held internal discussions regarding whether a future sentient AI system might be entitled to moral rights and welfare considerations. The informal debates touched on hypothetical scenarios involving artificial intelligence rights, though the company emphasized these conversations were speculative.</p><p>The discussions highlight growing philosophical and ethical questions within leading AI labs regarding model welfare and consciousness. While Anthropic has previously published research acknowledging that machine consciousness remains an open question without scientific consensus, the company maintains it does not currently treat AI models as human equivalents.</p>
+<p>Dec 19 · <a href="https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd">ft.com</a></p>
+<br clear="all" />
+
 <h2>Alibaba Group Surpasses AI Revenue Target Following HappyWan Video Model Launch</h2>
 <a name="story-30766"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.semafor.com%2Fec08e0e27b9ed5062d1976b43b99a623c217d745-2048x1365.jpg%3Fw%3D740%26q%3D75%26auto%3Dformat%26h%3D493&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alibaba Group Holding announced that its annualized recurring revenue from artificial intelligence models and application services surpassed 30 billion yuan, reaching its financial year target three months ahead of schedule. The milestone was heavily boosted by strong user adoption and soaring daily revenues following the recent release of its AI video generation model.</p><p>Released earlier this month, the HappyWan model introduced the capability to generate 45-second video clips in a single continuous run, drawing significant market attention. Following its debut, daily revenue from Alibaba's video generation models surged significantly, highlighting the growing commercial viability of the company's artificial intelligence ecosystem.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30678"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774748%2Foriginal%2Ffile-20261127-62-ecr8c8.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An examination of VRChat, which despite predictions of social VR's decline has become the largest surviving platform, with a record 158,192 concurrent users in May, 100,000 daily average users and over 250,000 active communities built across 13 years. The piece maps its main subcultures, from military re-enactment groups and LGBTQ+ spaces to furry communities, sleep worlds and language-learning hubs.</p><p>Context: Meta made Horizon Worlds mobile-only in June, and Rec Room shut down after reaching 150 million players without becoming profitable. VRChat co-founders Graham Gaylor and Jesse Joudrey published a blog post affirming the platform will endure. The article covers the 50/30/20 creator revenue split, why many creators sell externally on Booth.pm, and safety tensions following a 2022 BBC investigation, with VRChat saying it tripled trust-and-safety spending.</p>
 <p>Dec 18 · <a href="https://theconversation.com/welcome-to-the-vr-underworld-meet-the-headset-holdouts-who-dont-care-if-you-think-the-metaverse-is-dead-295670">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Black Box Secures $140 Million Texas Data Center Order</h2>
-<p>Black Box Limited secured an additional $140 million order from an existing US-based Tier-1 hyperscaler for a data center program in Texas. The new contract expands the company's total engagement value with the client to $270 million, more than doubling its initial commitment.</p><p>The announcement drove a significant rally in the digital infrastructure provider's shares, pushing year-to-date gains past 105 percent. As part of the Texas expansion, the company plans to hire approximately 400 professionals locally, supporting its broader strategic goal of growing its project backlog.</p>
-<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
