@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Felix Zumstein Releases xlwings Studio as a Python Successor to Excel VBA</h2>
+<a name="story-30786"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.xlwings.org%2F_astro%2Flanding-page.BWhbOI0O_Zuq5je.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Felix Zumstein has released xlwings Studio, an Office.js add-in that allows users to run Python directly inside Excel using WebAssembly and Pyodide. Designed as a modern successor to Excel VBA, the tool combines Python script automation, custom user-defined functions, and event handling within standard workbook files.</p><p>Developed over thirteen years through earlier iterations like classic xlwings and server-side setups, the tool leverages browser sandboxing for security while integrating advanced features like an AI coding assistant, a pytest runner, and static type checking. It aims to match VBA's core strengths while providing modern developer workflows.</p>
+<p>Dec 19 · <a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor">xlwings.org</a> | <a href="https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel">lobsters</a></p>
+<br clear="all" />
+
 <h2>Jonathan Lee Proposes City Wikis to Revive Local Internet Culture</h2>
 <a name="story-30778"><img src="https://wsrv.nl/?url=https%3A%2F%2Fweirdgloop.org%2Fimages%2Fposts%2Fcity-wikis-dumpster-diving.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jonathan Lee of Weird Gloop has proposed the widespread adoption of city wikis, modeled after the successful DavisWiki project from Davis, California. He argues that community-run local wikis can capture hyper-niche neighborhood knowledge, local legends, hobbies, and practical resources that fail to meet mainstream encyclopedia notability standards.</p><p>Lee plans to spend 2027 developing a dedicated wiki for New York City to test whether modern internet users will engage with cozy, decentralized local spaces. By shifting away from algorithmic feeds toward collaborative documentation, city wikis could recreate the high participation rates seen in historical local web experiments.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Offpunk Offline-First Command-Line Browser</h2>
 <p>Offpunk is a command-line browser designed for offline use, enabling users to access the web, Gemini, and Gopher protocols, as well as subscribe to RSS feeds directly from their terminal. Created by Lionel Dricot, the software focuses on offline workflows, synchronization, and bookmark management.</p><p>The project incorporates independent utility components including netcache, ansicat, and openk, and supports community-contributed workflows alongside integration projects like Neopunk. Documentation and installation guides provide setup instructions for users looking to manage content consumption entirely through text-based interfaces.</p>
 <p>Dec 18 · <a href="https://offpunk.net/index.html">offpunk.net</a> | <a href="https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line">lobsters</a></p>
-<br clear="all" />
-
-<h2>Former VirtualBox Developers Plan Fork to Keep Project Alive</h2>
-<p>Former Oracle VirtualBox developers are evaluating plans to fork the virtualization software under a new name to prevent the project from perishing. Following indications that Oracle's development on VirtualBox may be winding down, several former team members have co-signed a statement confirming their intent to maintain the codebase.</p><p>Writing on the project's public GitHub repository, developer Alexander Eichner noted that most core features already reside within the open-source package, with the proprietary extension pack limited to specific integrations like Intel PXE ROM and OCI. While a formal fork will take time to materialize, other key contributors have also voiced support.</p>
-<p>Dec 18 · <a href="https://www.phoronix.com/news/VirtualBox-Fork-Likely">phoronix.com</a> | <a href="https://github.com/VirtualBox/virtualbox/issues/1053#issuecomment-7803905138">github.com</a> | <a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50935374">hacker news</a></p>
 <br clear="all" />
 
 ---

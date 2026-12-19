@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>New York Times Profile Details CoreWeave Financial Profile and Debt Risks</h2>
+<a name="story-30770"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHHvnJhbbUAAfbUi.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A profile published by The New York Times examines the financial standing of cloud provider CoreWeave, highlighting heavy debt obligations, substantial quarterly losses, and massive capital expenditures that significantly outpace its projected revenue as the company scales operations for artificial intelligence infrastructure.</p><p>The company's aggressive approach to funding and building out massive data centers has driven up quarterly interest payments and net deficits, offering a close look at the high financial stakes and risks associated with the rapid expansion of the generative artificial intelligence market.</p>
+<p>Dec 19 · <a href="https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html?unlocked_article_code=1.ZFE.LwMm.x94OvLSedHTu&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Indeed Data Shows Rise in US and UK Software Job Postings Mentioning Agentic AI</h2>
 <p>Recruitment data from Indeed shows that software job postings in the United States and the United Kingdom mentioning agentic artificial intelligence rose sharply from approximately 5% in January to roughly 12.5% by November, reflecting rapid adoption and shifting technical requirements across the technology sector.</p><p>Professionals capable of deploying AI agents can command substantially higher compensation packages across multiple industries. This trend highlights how specialized technical expertise in automation is becoming a significant factor in wage growth and employment opportunities even as broader labor markets experience fluctuations.</p>
 <p>Dec 19 · <a href="https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da">ft.com</a></p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30740"><img src="https://wsrv.nl/?url=https%3A%2F%2Fenshittification.peng.ly%2Fog%2Findex.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Enshittification Index is a curated database tracking hundreds of documented instances where major technology services have declined in quality, raised prices, or introduced advertisements after initial user adoption. The project chronicles service degradations across dozens of consumer platforms dating back to 2005.</p><p>The platform logs specific corporate actions such as discontinued RSS feeds, removed features, increased subscription fees, and forced artificial intelligence integrations. By systematically recording these ongoing changes, the index provides a detailed historical record of platform decay and declining user value across the technology sector.</p>
 <p>Dec 18 · <a href="https://enshittification.peng.ly/">enshittification.peng.ly</a> | <a href="https://news.ycombinator.com/item?id=50950460">hacker news</a></p>
-<br clear="all" />
-
-<h2>Qualcomm Confirms Global Job Cuts and Alphawave Staff Reductions</h2>
-<p>Qualcomm has confirmed a global headcount reduction through a regulatory filing, following up on earlier reports of performance-focused layoffs. The chipmaker stated it plans to eliminate approximately five percent of employees from its Alphawave unit, which was acquired last year as part of its data center expansion strategy.</p><p>The workforce reductions occur amid a severe downturn in global smartphone sales driven by soaring memory prices. This broader market slump has heavily impacted mobile chip demand and pressured financial performance, prompting extensive operational adjustments across its enterprise and ongoing internal restructuring initiatives.</p>
-<p>Dec 18 · <a href="https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/">reuters.com</a></p>
 <br clear="all" />
 
 ---
