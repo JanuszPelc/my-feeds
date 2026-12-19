@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Jensen Huang Opposed Biden Administration AI Export Controls, Reports Show</h2>
+<a name="story-30747"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fcms.ipressroom.com%2F219%2Ffiles%2F20237%2Fnvidia-gh200-platform.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>New accounts reveal that Nvidia Chief Executive Jensen Huang aggressively campaigned against the Biden administration’s export controls, including a January 2025 call pushing back against the proposed AI diffusion rule. Nvidia general counsel Tim Teter also criticized the regulatory plan as policy malpractice during the dispute.</p><p>The disclosures highlight intense lobbying efforts by the chipmaker against sweeping last-minute restrictions designed to curb advanced artificial intelligence technology exports. These regulatory battles underscore ongoing tensions between major technology companies and federal authorities regarding global trade policies for critical semiconductor hardware.</p>
+<p>Dec 19 · <a href="https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html?unlocked_article_code=1.Y1E.DI8v.9zy6fKveK0Qe&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Board Tells Senator Scott Bessent and Jay Clayton Discussed National Security During Jensen Huang&#x27;s Return</h2>
 <a name="story-30743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.isbtech.pl%2Fwp-content%2Fuploads%2F2024%2F07%2FNVIDIA-AI-Enterprise.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Corp.'s board informed Senator Cory Booker that Treasury Secretary Scott Bessent and Director of National Intelligence Jay Clayton spoke with directors about national security considerations. The discussions took place while the company was weighing the reinstatement of Jensen Huang as its chief executive officer.</p><p>The disclosure came in response to congressional inquiries regarding federal communications and potential administration intervention surrounding leadership changes at the chipmaker. The board previously stated it moved to reinstate Huang because no clear successor was available to lead the company.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30622"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84248cc5-37f4-47cf-a2d6-7c29d5a9d823_1200x916.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has reportedly begun proposing a new business model for non-US cloud providers that involves multi-year commitments. Under the proposed terms, Nvidia would retain hardware ownership, take the first five-dollar-per-hour rental fee, and split any revenue exceeding eight dollars per hour with the cloud operators.</p><p>This framework serves to curb unauthorized chip diversion and manage overseas deployments, particularly for advanced architectures like Vera Rubin. By maintaining direct ownership and enforcing strict pricing tiers, Nvidia aims to tighten oversight of its high-performance artificial intelligence infrastructure outside the United States.</p>
 <p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Attorney General Todd Blanche Distances Himself From Howard Lutnick Testimony on Alice Huang Indictment</h2>
-<a name="story-30601"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.thewirechina.com%2Fwp-content%2Fuploads%2F2026%2F07%2FLutnick-and-Huang-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Attorney General Todd Blanche distanced himself from Commerce Secretary Howard Lutnick’s congressional testimony suggesting that Alice Huang, a central figure in the Nvidia chip smuggling investigation, will face imminent indictment. Blanche stated that while Lutnick's prediction could be correct, the Justice Department has no such official knowledge.</p><p>During a Senate Banking Committee hearing, Lutnick defended the administration’s pace on restrictions and asserted that Huang and her partner would be prosecuted soon for participating in illegal chip diversions. The Department of Justice declined to comment on ongoing investigations, following prior charges against a Chinese executive linked to Megaspeed.</p>
-<p>Dec 17 · <a href="https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony">axios.com</a></p>
 <br clear="all" />
 
 ---
