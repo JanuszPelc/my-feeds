@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Develops Intelligent UI Compiler for ChatGPT Responses</h2>
+<p>OpenAI developed an Intelligent UI system for ChatGPT, replacing traditional Markdown and slow inline HTML with a custom compiler that combines Markdown, JSX, and JavaScript. This new architecture allows models to generate bespoke, interactive interfaces and charts on the fly while maintaining high token efficiency for users.</p><p>The system relies on a server-side compiler, a client-side runtime, and sandboxed execution to safely render components as responses stream in. Although server CPU overhead initially doubled during testing, optimization reduced it to single-digit percentages, and OpenAI currently limits the feature to its consumer ChatGPT platform.</p>
+<p>Dec 18 · <a href="https://thenewstack.io/chatgpt-intelligent-ui-compiler/">thenewstack.io</a> | <a href="https://openai.com/index/how-we-built-intelligent-ui/">openai.com</a></p>
+<br clear="all" />
+
 <h2>Google Releases Gemini Helium AI Model for High-Volume Coding</h2>
 <a name="story-30703"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FkhFPxsQnHBMwjXkGCXtWB8.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has released Gemini Helium, a new artificial intelligence model designed for high-volume tasks such as fixing bugs and managing multi-step workflows. The company states that the model operates up to twice as fast as its predecessor, Gemini Hydrogen, while reducing coding task costs by 20% to 30%.</p><p>Priced 25% lower than comparable models from OpenAI and Anthropic, Helium is rolling out across the Gemini app, Google Search, and Workspace. The release follows recent product launches aimed at developer markets and reflects Google's efforts to regain ground in agentic coding platforms.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30529"><img src="https://wsrv.nl/?url=https%3A%2F%2Fworld.edu%2Fwp-content%2Fuploads%2F2025%2F05%2Fgemionionphone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Newly released internal documents reveal that Google executives urged workers to take a more aggressive approach in promoting the Gemini chatbot to children, pushing back against internal hesitation. Staff members reportedly expressed concern that leadership might dismiss safety safeguards and parental controls.</p><p>The disclosures emerge alongside broader scrutiny of Google's child privacy practices, including a reported multibillion-dollar regulatory settlement. The rollout of AI features to users under thirteen has faced sustained criticism from child safety advocacy groups over potential risks and compliance issues.</p>
 <p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ3OTgyNCwiZXhwIjoxNzk4MDg0NjI0LCJhcnRpY2xlSWQiOiJUUTYwTDVSS1YyVFgwMCIsImJjb25uZWN0SWQiOiIxMEJDQkE5REUzM0U0M0M0ODBBNzNCMjFFQzdGQ0Q2RiJ9.i365qKrEfxsY8yKDNZOzWAH6U0n6doNgbmioovyeqT0">bloomberg.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yn0erp/google_went_hardcore_in_bringing_ai_to_kids/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Unsloth Adds Connected Apps Support and Christmas Themes in Update</h2>
-<a name="story-30566"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdebuggercafe.com%2Fwp-content%2Fuploads%2F2026%2F04%2Funsloth-studio-installation-768x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Unsloth has released an update enabling direct integration with 26 external applications, including GitHub, Notion, Linear, Google Workspace, and Telegram. The update also introduces chat-based skill mentions via the @ symbol, eleven festive winter themes, and capabilities for GRPO model training with built-in rewards.</p><p>Additional enhancements include optimized Qwen4 context lengths up to 48K and faster processing speeds on NVIDIA and AMD hardware. Users can now edit model defaults directly through the Model Hub, configure custom character voices, and utilize separate Model Context Protocol servers for scheduled tasks.</p>
-<p>Dec 17 · <a href="https://unsloth.ai/docs/new/changelog#connected-apps--christmas-themes">unsloth.ai</a></p>
 <br clear="all" />
 
 ---
