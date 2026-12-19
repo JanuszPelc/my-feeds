@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>OpenAI and Etched Collaborate to Accelerate Model Inference on New Silicon</title>
+    <link href="https://openai.com/index/faster-inference-with-etched/" rel="alternate" />
+    <id>https://openai.com/index/faster-inference-with-etched/::v242</id>
+    <published>2026-12-19T02:57:00+00:00</published>
+    <updated>2026-12-19T02:57:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://openai.com/index/faster-inference-with-etched/">openai.com</a></small></p><hr/><p>OpenAI and Etched collaborated to demonstrate how artificial intelligence models can automatically develop and optimize inference software for new hardware architectures. Given documentation for Etched's programming model, OpenAI's models created a numerically accurate Gated MLA kernel and optimized it to 97 percent of roofline performance within 28 hours.</p><p>The models also improved prefill and decode performance for already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware. These results highlight the potential for AI models to generalize across heterogeneous compute platforms, accelerating software development cycles from months to hours without prior training data on the target hardware.</p><hr/><small>19 Dec 2026, 11:39 UTC | #30752</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenAI Brings ChatGPT Skydive Voice Control to Windows</title>
     <link href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" rel="alternate" />
     <id>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control::v242</id>
