@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Anthropic Market Capitalization Exceeds $2 Trillion Following 12% Stock Gain</h2>
 <a name="story-30735"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.time.com%2Fv3%2Fassets%2Fbltea6093859af6183b%2Fblt13016fdd3984a3a5%2F6ab1aae2d5c34f3013bc33e2%2FGettyImages-2278736579.jpg%3Fbranch%3Dproduction%26width%3D1080%26quality%3D75%26auto%3Dwebp%26crop%3D3%3A2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic shares surged 12% to close above a $2 trillion market capitalization for the first time. This milestone follows a broader rebound in investor confidence regarding the artificial intelligence sector and precedes the company's scheduled entry into the Nasdaq-100 index.</p><p>Piper Sandler recently initiated coverage of the stock with an overweight rating and a $170 price target, highlighting strong enterprise market positioning and future monetization potential. The artificial intelligence firm previously completed a record initial public offering in November.</p>
-<p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html">cnbc.com</a></p>
+<p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html">cnbc.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yoisvr/anthropic_soars_12_to_close_above_2_trillion/">r/technology</a></p>
 <br clear="all" />
 
 <h2>Current Research Labs in Talks to Raise $200 Million at $2.5 Billion Valuation</h2>
