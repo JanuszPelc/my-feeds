@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;Timeline of Nvidia CEO Jensen Huang Affair and Congressional Inquiries</h2>
+<a name="story-30500"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.khoahocdoisong.vn%2Fimages%2F8ac35c26b9ee34ca8e0cd1041be7c18a65a05f284a660115194ea261381b790718cdce39736a23a05df25276552fc8fc%2Fg23g-f4acaayrtk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia co-founder and CEO Jensen Huang faced intense scrutiny, a temporary ouster, and multiple congressional hearings following admissions of extramarital affairs, including one with an executive at Megaspeed, an AI infrastructure firm under federal investigation for illegally diverting advanced U.S. chips to China.</p><p>Despite initial board resistance and national security probes, Huang was reinstated as CEO following high-level political advocacy, prompting Nvidia to overhaul its internal compliance programs and require strict software tracking for foreign cloud customers amid an ongoing U.S.-China technological arms race.</p>
+<p>Dec 19 · <a href="https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/">techcrunch.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo1xzo/nvidias_board_tells_congress_it_had_to_bring/">r/technology</a></p>
+<br clear="all" />
+
 <h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;OpenAI Adds Live Video Chat to ChatGPT</h2>
 <a name="story-30697"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamequizy.pl%2Fwp-content%2Fuploads%2F2026%2F12%2F14%2Fimages_302daeb09720f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has launched GPT-Live-1.2, a new full-duplex model that enables ChatGPT to process live video input from phone cameras. Users can show their surroundings, share screens, and interact in real time for tasks like translation, appliance troubleshooting, and assembly guidance.</p><p>The update serves as the default voice mode for paid tiers, while a lighter variant powers free accounts. OpenAI has also introduced 15 new international voices and made the model accessible to developers via an API, positioning the assistant alongside competitors like Google's Gemini Live.</p>
@@ -98,12 +104,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techworm.net%2Fwp-content%2Fuploads%2F2022%2F11%2Fannas-archive.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anna's Archive has announced the permanent shutdown of its operations due to an apparent enforcement action that locked the team out of its servers and donation channels. Without server access or data, the site cannot continue, though volunteers and companies have backed up most of the content for long-term preservation.</p><p>The project's remaining savings will be directed toward data preservation, and donations will not be refunded. The team noted that any future communications will be authenticated using a provided PGP public key, and cautioned users against fraudulent sites using the name without proper verification.</p>
 <p>Dec 17 · <a href="https://annas-archive.gl/">annas-archive.gl</a> | <a href="https://www.reddit.com/r/technology/comments/1ymmkyz/annas_archive_shuts_down_following_suspected/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50924202">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;Allstate Discloses Tech Outage Caused by AI-Driven Cyberattacks</h2>
-<a name="story-30377"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cybernews.com%2Fimages%2F1024w%2F2025%2F01%2Fallstate-protection.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Allstate has revealed that a massive technology outage in late November, which forced the company to take applications offline, was caused by AI-driven cyberattacks. The insurer disclosed the security incident in a Form 8-K filing with the Securities and Exchange Commission, noting that suspicious activity began on November 18.</p><p>While leadership maintains the incident has no material impact on financial conditions, agents experienced significant business disruptions and customer distrust due to poor communication. Allstate has offered financial assistance to affected agencies ranging from $500 to $15,000, as similar cyberattacks increasingly target major U.S. insurance firms.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/">techcrunch.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---

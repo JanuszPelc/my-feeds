@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-18T17:07:00+00:00</updated>
+  <updated>2026-12-18T22:31:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>University of California Portfolio Data Indicates Strong Sequoia Capital Returns Amid Wider Venture Slump</title>
+    <link href="https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/::v242</id>
+    <published>2026-12-18T22:31:00+00:00</published>
+    <updated>2026-12-18T22:31:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Ff_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fca9e53db-e411-4b61-8a7e-ef3a4421e07d_1216x1790.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/">techcrunch.com</a> | <a href="https://www.ucop.edu/investment-office/investment-reports/private-equity-holdings-disclosure-06-30-2026-vf.pdf">ucop.edu</a></small></p><hr/><p>Data from the University of California’s private equity portfolio reveals that Sequoia Capital's historical venture funds have delivered strong returns, contrasting with a broader venture capital landscape where many peer firms underperform public market benchmarks. Sequoia's early-stage and select growth funds significantly outpaced median vintages, despite recent structural pullbacks at the firm.</p><p>The disclosure highlights the persistent challenges institutional investors face in selecting consistently top-performing venture managers and beating simple index funds like the S&amp;P 500. While top-tier funds yield exceptional profits, median vintage returns frequently lag behind public equities, prompting ongoing questions about why institutional backers continue committing capital to illiquid assets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Ff_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fca9e53db-e411-4b61-8a7e-ef3a4421e07d_1216x1790.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 03:49 UTC | #30739</small>]]></content>
+  </entry>
   <entry>
     <title>Straits Times Publishes Interactive ADHD Simulator</title>
     <link href="https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html" rel="alternate" />
