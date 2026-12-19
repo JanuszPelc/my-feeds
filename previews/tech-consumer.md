@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Xteink X4 Classic Pocket E-Reader Reviewed</h2>
+<a name="story-30787"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fxteink-in-the-hand.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Xteink X4 Classic is a 4.3-inch pocket-sized e-reader featuring a 920mAh battery and physical navigation buttons. Priced affordably, it offers a highly portable reading experience with clear text, though it lacks a front-light, a touchscreen, and a traditional USB-C port, relying instead on a magnetic Pogo connector.</p><p>While marketed as a distraction-free device, its open firmware ecosystem and expansive app store enable extensive customization, including games, widgets, and custom wallpapers. This versatility makes the compact device engaging, though reviewers note it frequently functions more as a customizable second screen than a pure reading tool.</p>
+<p>Dec 19 · <a href="https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/">techcrunch.com</a> | <a href="https://www.xteink.com/products/xteink-x4-classic-pocket-ereader">xteink.com</a></p>
+<br clear="all" />
+
 <h2>TechCrunch Publishes Holiday Travel Gadget Recommendations</h2>
 <a name="story-30785"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-at-2.14.18-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch has released a curated selection of travel gadgets and accessories designed to alleviate the stress of holiday journeys, including long-haul flights and road trips. The recommendations focus on improving comfort, organization, device power management, and in-flight entertainment accessibility during seasonal travel.</p><p>The featured items span multiple categories, highlighting products such as the Twelve South AirFly Pro 2 for wireless audio, Apple AirTags for luggage tracking, Anker portable chargers, Amazon Kindle Paperwhite e-readers, Sennheiser wireless headphones, and Epicka universal travel adapters. Several selections feature holiday discounts.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30578"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimfounder.com%2Fwp-content%2Fuploads%2F2026%2F06%2FGTA6-sales-record-imfounder.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US video game spending rose 31% year-over-year to a record $7.13 billion in November, according to data from market research firm Circana. The surge was primarily driven by the launch of Grand Theft Auto VI alongside the Ocarina of Time remake.</p><p>Grand Theft Auto VI delivered the largest entertainment debut in history, fueling massive hardware and software sales for the month. The record-breaking figures highlight the profound commercial impact of major franchise releases on the broader gaming industry.</p>
 <p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending">bloomberg.com</a> | <a href="https://www.reddit.com/r/pcgaming/comments/1yn5ekd/witcher_iv_makers_say_theyre_in_awe_of_gta_vi_top/">r/pcgaming</a></p>
-<br clear="all" />
-
-<h2>GameMaker Restructures and Lays Off Undisclosed Number of Staff</h2>
-<a name="story-30597"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt734556b7d95b0e3c%2F6adba2900194af6b95dc39c5%2Fgamemakerfeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>GameMaker is restructuring its business model and laying off an undisclosed number of employees. Head of GameMaker Russell Kay announced the changes in a blog post, citing severe industry challenges and the necessity of securing a sustainable future for the established cross-platform game engine.</p><p>The company intends to move forward with a smaller core team while maintaining close collaboration with its user community. Operating alongside YoYo Games, the engine powers prominent independent titles like Deltarune and Katana Zero, shortly after implementing new policies regarding AI contributions.</p>
-<p>Dec 17 · <a href="https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff">gamedeveloper.com</a> | <a href="https://gamemaker.io/en/blog/gamemaker-team-update">gamemaker.io</a></p>
 <br clear="all" />
 
 ---
