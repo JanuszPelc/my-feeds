@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Wall Street Analyst Reports Initiate Anthropic Coverage With Overweight Ratings</h2>
+<a name="story-30728"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffinancefeeds.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fanthropic-claude-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Recent financial reports from JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting massive annual revenues by 2031. Their optimistic forecasts rely on the AI developer heavily investing in computing power to maintain its frontier leadership and leveraging recursive self-improvement to accelerate research.</p><p>This growth-driven investment strategy contrasts with Anthropic's own warnings about the risks of rapid capability scaling and CEO Dario Amodei's calls for regulatory pacing. Meanwhile, external pressures including proposed legislation and lawsuits from state attorneys general seek to enforce safety limits on frontier development.</p>
+<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">techcrunch.com</a></p>
+<br clear="all" />
+
+<h2>Disney Wins Court Approval for $20 Million Character.AI Technology License</h2>
+<a name="story-30696"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.abcnewsfe.com%2Fa%2F778864ba-55f6-40c3-aad2-0fc129d6fcd1%2Fdisney-1-gty-er-230918_1695056853332_hpMain_4x3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A US bankruptcy judge approved Walt Disney Co.’s $20 million deal to license artificial intelligence technology from Character.AI. The agreement grants Disney nonexclusive rights to use the chatbot developer's assets while shielding former Character.AI employees hired by Disney from ongoing legal liabilities involving child safety lawsuits.</p><p>The ruling follows Character.AI's bankruptcy filing and separate court approval for its business sale to another buyer. Disney previously hired dozens of the startup's engineers and planned to integrate the technology into parks, streaming platforms, and consumer products, despite prior regulatory scrutiny regarding the platform's impact on children.</p>
+<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic UK Workers Averaged £1.2 Million in Pay in 2025 Driven by Stock Awards</h2>
 <p>Anthropic PBC's UK workers earned an average of approximately £1.2 million, or $1.5 million, in 2025. This figure represents more than double the average compensation from the previous year, driven predominantly by substantial stock-based payments and share awards distributed to the expanding workforce.</p><p>During the same period, the company's UK headcount increased from 43 to 103 employees, while total staff costs reached £120.8 million. The filing highlights the lucrative compensation packages common among top artificial intelligence firms competing for specialized engineering and research talent in London.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay">bloomberg.com</a></p>
@@ -80,18 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30610"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Faircraftfluidlinesandfittingsrigid-210425184222%2F85%2FAircraft-fluid-lines-and-fittings-Rigid-tubing-15-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Startup Autofac has emerged from stealth with a $4.5 million seed round led by Root Ventures to build an automated fluid line factory. Founded by former SpaceX and Tesla engineers Blake Mouser and Patrick Manser, the company aims to disrupt the fragmented supply chain for critical piping used in aerospace, defense, and energy sectors.</p><p>While cutting and bending pipes are largely automated, Autofac focuses on accelerating quality inspection processes, which account for roughly 80% of production cycle time. The company is currently designing its factory and anticipates receiving initial industrial certifications early next year, with potential partners including small nuclear reactor developer Oklo.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Alibaba, ByteDance, and Tencent Seek to Reduce Memory Chip Contracts with Samsung and SK Hynix</h2>
-<a name="story-30569"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftech4gamers.com%2Fwp-content%2Fuploads%2F2026%2F04%2FSamsung-vs-SK-Hynix.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Alibaba, ByteDance, and Tencent are reportedly attempting to reduce their agreed-upon purchase volumes and negotiated prices in multiyear DRAM and NAND memory chip contracts with South Korean suppliers Samsung Electronics and SK Hynix. The major Chinese technology firms are attempting to scale back previous commitments.</p><p>This pushback by China's largest buyers of artificial intelligence servers could signal shifting market demand or cost pressures across the hardware sector. Samsung and SK Hynix had previously locked in extensive long-term supply agreements with major cloud providers amid rising global demand for specialized server infrastructure.</p>
-<p>Dec 17 · <a href="https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Sophie Rain Reports 35 Percent Earnings Drop on OnlyFans Due to AI Competition</h2>
-<a name="story-30565"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1Vdwyb.img%3Fw%3D1200%26h%3D738%26m%3D4%26q%3D83&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OnlyFans creator Sophie Rain reported that her monthly earnings fell by 35 percent between May and October 2026. Grossing $121 million since 2023, the prominent creator attributed the recent financial decline directly to increasing competition from artificial intelligence bots and deepfakes within the digital subscription market.</p><p>Characterizing the platform as a declining avenue for creators, Rain expressed concern that automated technologies will soon make human presence in the space obsolete. Her remarks highlight growing anxieties among digital content producers regarding the economic disruption caused by generative AI tools and synthetic media.</p>
-<p>Dec 17 · <a href="https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html?unlocked_article_code=1.YlE.mHrn.mXtdxEf1tGQq&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
