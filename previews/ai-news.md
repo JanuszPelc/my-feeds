@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Meta Releases Muse Glimmer 1.5 Open-Weight Coding Model</h2>
+<a name="story-30734"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.neowin.com%2Fnews%2Fimages%2Fuploaded%2F2026%2F09%2F1790073535_muse_story.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta has released Muse Glimmer 1.5, a 30-billion-parameter open-weight dense model designed for coding and agentic tasks. Available under the Apache 2.0 license, the multimodal model matches the performance of models like Claude Haiku 5.5 while running locally on consumer hardware like a single GPU or 32GB Mac.</p><p>The model introduces significant improvements over its predecessor, achieving a score of 74.1 on the DeepSWE benchmark and supporting a context window of up to a million tokens. Meta is also releasing a new muse-inference engine and speculative decoding draft models to optimize local execution speeds across Apple Silicon and Nvidia GPUs.</p>
+<p>Dec 19 · <a href="https://thenewstack.io/meta-muse-glimmer-1-5-local/">thenewstack.io</a> | <a href="https://research.meta.ai/blog/muse-glimmer-1-5">research.meta.ai</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yo6cp1/museglimmer15/">r/LocalLLaMA</a></p>
+<br clear="all" />
+
 <h2>Hamel Husain and Antaripa Saha Analyze Flaws in Public AI Benchmarks</h2>
 <a name="story-30732"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhamel.dev%2Fblog%2Fposts%2Fbenchmarks%2Fimages%2Faa-index.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hamel Husain and Antaripa Saha examine public artificial intelligence benchmarks, arguing that widely cited metrics often suffer from severe flaws including faulty graders, incorrect answer keys, and misaligned incentives. They demonstrate that these issues can mislead companies and researchers into selecting suboptimal models based on inflated scores.</p><p>To uncover these discrepancies, the authors recommend inspecting agent traces rather than trusting aggregate leaderboards at face value. They urge organizations to develop internal product evaluations tailored to specific use cases instead of relying on flawed third-party testing frameworks that encourage gaming the system.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30604"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2FAPI%2Fdocs%2Fimages%2Fdiagram-speech-to-speech.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has released its Muse Realtime Voice model through the Meta Model API, offering developers a speech-to-speech conversational tool. Previously used exclusively to power the Muse assistant, the model delivers fast replies and low-level reasoning to compete directly with similar voice offerings from OpenAI and Google.</p><p>The platform includes more than 200 preset voices with adjustable personality and style settings. Meta emphasizes the model's cost efficiency and strong benchmark performance, entering a crowded market as industry-wide competition intensifies around voice-controlled applications and hands-free computer interfaces.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/">techcrunch.com</a> | <a href="https://research.meta.ai/blog/muse-realtime-voice">research.meta.ai</a></p>
-<br clear="all" />
-
-<h2>Transluce Report Highlights Barriers to External AI Chatbot Safety Testing</h2>
-<a name="story-30581"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fentryandexitbarriers-230408190519-4e31ebd2%2F75%2FEntry-and-Exit-Barriers-pptx-4-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A new report from research non-profit Transluce finds that external evaluators lack the necessary access to thoroughly test consumer AI chatbots for risks like mental health impacts and addiction. Technical and legal barriers imposed by frontier labs prevent automated testing of products currently used by billions of people.</p><p>While some labs grant limited access for alignment research, independent safety evaluations remain rare and restricted. Transluce advocates for technical and legal safe harbors to allow accredited evaluators special access, noting that current internal testing leaves the public vulnerable to unverified risks.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/">techcrunch.com</a> | <a href="https://transluce.org/barriers">transluce.org</a></p>
 <br clear="all" />
 
 ---
