@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>EFF Calls on Google to Let Everyone Turn Off AI in Search and Releases Blocker Extension</h2>
+<a name="story-30736"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fjust-the-lynx-banner-2_1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Following a settlement in which Google agreed to let schools disable AI features in search, the Electronic Frontier Foundation urged the company to extend that option to all users. The organization criticized Google's AI integration as self-preferencing and released a browser extension that blocks AI overviews on Google and Bing.</p><p>The open-source extension, named Just the Links, operates across multiple browsers on desktop and mobile devices without collecting or sharing user data. While the EFF views the tool as a helpful stopgap measure, it maintains that Google should provide a built-in, account-independent setting for universal control over search features.</p>
+<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/">techcrunch.com</a> | <a href="https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search">eff.org</a></p>
+<br clear="all" />
+
 <h2>Git Prepares for Version 3.0 Release</h2>
 <a name="story-30758"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe9lnsKot_SQ%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Git version control project has released the second release candidate for version 2.98, marking an antepenultimate step toward the long-anticipated Git 3.0 release. Version 2.99 is planned as a long-term support release for users not yet ready to adopt the breaking changes introduced in version 3.0.</p><p>A major focus of the upcoming major version is transitioning default object hashes from SHA-1 to SHA-256 to mitigate collision risks. Developers are actively working on interoperability tools and pluggable storage backends to ease the transition for large repositories, submodules, and existing workflows before the final release.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30646"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FNR5xY.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Artin Ghasivand has introduced HTC, a new typechecker designed specifically for Haskell's surface language. The project aims to improve readability and maintain a strict one-to-one correspondence with an underlying formal type system developed alongside researchers Simon Peyton Jones and Richard Eisenberg.</p><p>HTC supports numerous advanced language extensions, including GADTs, ImpredicativeTypes, and RankNTypes. A notable feature is its ability to automatically generate and export detailed program derivation trees, which can be inspected recursively through an accompanying web application to assist language researchers and programmers.</p>
 <p>Dec 17 · <a href="https://artingh.com/posts/introducing-htc/index.html">artingh.com</a> | <a href="https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker">lobsters</a></p>
-<br clear="all" />
-
-<h2>X.Org Server 26.1 Released as First Major Version in Five Years</h2>
-<a name="story-30548"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.blogspan.net%2Fwp-content%2Fuploads%2F2026%2F08%2Fxorg-server-26-1-rc1-1280x720.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>X.Org Server 26.1 has been released, marking the first major version of the X11 display server in five years. Led by Oracle's Alan Coopersmith, the release follows months of testing and code cleanup aimed at modernizing the long-standing codebase for current Unix-like operating systems.</p><p>The update completely transitions the build system from Autoconf and Automake to Meson while deprecating legacy features like byte-swapped client support for improved security. Additionally, it introduces support for the DPMS 1.2 specification, the DRM platform for BSD, and expanded Xvfb multi-CRTC capabilities.</p>
-<p>Dec 17 · <a href="https://www.phoronix.com/news/X.Org-Server-26.1">phoronix.com</a> | <a href="https://lists.x.org/archives/xorg-announce/2026-December/003775.html">lists.x.org</a> | <a href="https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50925118">hacker news</a></p>
 <br clear="all" />
 
 ---
