@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Jonathan Lee Proposes City Wikis to Revive Local Internet Culture</h2>
 <a name="story-30778"><img src="https://wsrv.nl/?url=https%3A%2F%2Fweirdgloop.org%2Fimages%2Fposts%2Fcity-wikis-dumpster-diving.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jonathan Lee of Weird Gloop has proposed the widespread adoption of city wikis, modeled after the successful DavisWiki project from Davis, California. He argues that community-run local wikis can capture hyper-niche neighborhood knowledge, local legends, hobbies, and practical resources that fail to meet mainstream encyclopedia notability standards.</p><p>Lee plans to spend 2027 developing a dedicated wiki for New York City to test whether modern internet users will engage with cozy, decentralized local spaces. By shifting away from algorithmic feeds toward collaborative documentation, city wikis could recreate the high participation rates seen in historical local web experiments.</p>
-<p>Dec 19 · <a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">weirdgloop.org</a> | <a href="https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet">lobsters</a></p>
+<p>Dec 19 · <a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">weirdgloop.org</a> | <a href="https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50955613">hacker news</a></p>
 <br clear="all" />
 
 <h2>Modestas Valauskas Identifies Three Syntax Bugs in Anthropic Verified Rattle Parser</h2>

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Rast Sound Releases Mad Filter 2 With Step Sequencer</h2>
+<a name="story-30788"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fssz8V46Lso0%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Rast Sound has released Mad Filter 2, introducing a built-in step sequencer and five modulation modes to transform sustained audio into rhythmic patterns. The plugin features two analog-style filter models, a vowel morphing mode, and a low-frequency pass filter designed to preserve kick drum frequencies.</p><p>Normally priced at €79, the full software version is available for free as a limited-time holiday promotion for three weeks. It supports VST3, AU, and AAX formats across Windows and macOS operating systems, requiring online license activation via the developer's website.</p>
+<p>Dec 19 · <a href="https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/">bedroomproducersblog.com</a> | <a href="https://rastsound.com/downloads/mad-filter/">rastsound.com</a></p>
+<br clear="all" />
+
 <h2>HoRNet Releases Natural Piano Physically Modelled Plugin</h2>
 <a name="story-30781"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fnaturalpiano-screenshot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>HoRNet has released Natural Piano, a virtual instrument that generates sound using a real-time physical model rather than recorded samples. It features a 320-mode soundboard, sympathetic resonance, and twelve physical behaviour and timbre controls across upright, medium grand, and concert grand model families.</p><p>The plugin includes 21 factory presets, a ray-traced room stage powered by the Spaces MK2 engine, and a four-band stereo parametric EQ. Priced at €35.99, it is available for macOS and Windows in VST3, AUv2, and AAX formats, with a 40% discount offered to Complete Bundle owners.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30690"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.asoundeffect.com%2Fwp-content%2Fuploads%2F2026%2F07%2FBUNDLE.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Sound Effect is offering the Dromos Starter Pack, a collection of 5.0 surround sound ambiences normally priced at ten dollars, for free to newsletter subscribers through December 26. The library features twenty-two field recordings totaling ninety-six minutes of audio.</p><p>Created by Dromos Library, the 6.8 GB collection includes twenty-four-bit and ninety-six-kilohertz WAV files with embedded metadata. Users can utilize the royalty-free recordings in music and video productions, provided they are not redistributed as standalone sound effects.</p>
 <p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/dromos-starter-pack/">bedroomproducersblog.com</a> | <a href="https://www.asoundeffect.com/gift">asoundeffect.com</a></p>
-<br clear="all" />
-
-<h2>TeMuFra Releases Redesigned Colours Additive Synthesizer in Free and Full Editions</h2>
-<a name="story-30672"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fui-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TeMuFra's additive synthesizer Colours has been rebuilt with a redesigned interface, a colour-coded harmonic system, expanded stereo control and 200 factory presets. Harmonics are grouped into 16 colour families of octave-related partials, each with individual amplitude and panning, blended alongside classic waveforms, odd/even harmonic generators and four noise bands.</p><p>Modulation includes four DAHDSR envelopes, six LFOs, two random modulators, drag-and-drop routing and four assignable performance macros, plus unison, detune, glide and pitch drift. Colours Free offers the factory library, macros and an engine preview; Colours Full adds complete sound design and preset saving. Available for Windows, macOS and Linux in AU, CLAP and VST3 formats.</p>
-<p>Dec 18 · <a href="https://www.kvraudio.com/news/temufra-releases-colours---redesigned-additive-synthesizer-with-free-and-full-editions-70682?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70682">kvraudio.com</a> | <a href="https://temufra.com/colours">temufra.com</a></p>
 <br clear="all" />
 
 ---

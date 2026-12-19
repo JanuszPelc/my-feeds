@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>TechCrunch Publishes Holiday Travel Gadget Recommendations</h2>
+<a name="story-30785"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-at-2.14.18-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TechCrunch has released a curated selection of travel gadgets and accessories designed to alleviate the stress of holiday journeys, including long-haul flights and road trips. The recommendations focus on improving comfort, organization, device power management, and in-flight entertainment accessibility during seasonal travel.</p><p>The featured items span multiple categories, highlighting products such as the Twelve South AirFly Pro 2 for wireless audio, Apple AirTags for luggage tracking, Anker portable chargers, Amazon Kindle Paperwhite e-readers, Sennheiser wireless headphones, and Epicka universal travel adapters. Several selections feature holiday discounts.</p>
+<p>Dec 19 · <a href="https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>IO Interactive Announces 007 First Light Sequel With Amazon MGM</h2>
 <a name="story-30719"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthekoalition.com%2Fimages%2F2026%2F12%2F007FirstLight_KeyArt_Logo_16x9_Full-Res-5b72c6d415cfb3d51030.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>IO Interactive has officially announced that development is underway on a sequel to the James Bond title 007 First Light, following the original game's commercial success. The studio is partnering with Amazon MGM Studios for the project, resolving earlier uncertainty regarding who would handle future entries in the franchise.</p><p>The announcement arrives after 007 First Light surpassed five million copies sold earlier this year. While initial comments from Amazon executives sparked speculation that internal teams might take over development, the newly confirmed partnership ensures IO Interactive will continue leading the franchise's creative direction moving forward.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30597"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt734556b7d95b0e3c%2F6adba2900194af6b95dc39c5%2Fgamemakerfeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GameMaker is restructuring its business model and laying off an undisclosed number of employees. Head of GameMaker Russell Kay announced the changes in a blog post, citing severe industry challenges and the necessity of securing a sustainable future for the established cross-platform game engine.</p><p>The company intends to move forward with a smaller core team while maintaining close collaboration with its user community. Operating alongside YoYo Games, the engine powers prominent independent titles like Deltarune and Katana Zero, shortly after implementing new policies regarding AI contributions.</p>
 <p>Dec 17 · <a href="https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff">gamedeveloper.com</a> | <a href="https://gamemaker.io/en/blog/gamemaker-team-update">gamemaker.io</a></p>
-<br clear="all" />
-
-<h2>Pocket Reports 600,000 Device Sales Ahead of Work Automation Agent Launch</h2>
-<a name="story-30595"><img src="https://wsrv.nl/?url=https%3A%2F%2Fheypocket.com%2Fcdn%2Fshop%2Ffiles%2FThumnail_1.png%3Fv%3D1772470703&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hardware startup Pocket reports selling more than 600,000 credit-card-sized AI note-taking devices, reaching an annualized run-rate revenue of $200 million. The company focuses on a single hardware form factor while expanding its software capabilities and growing its enterprise customer base.</p><p>Pocket plans to introduce an agentic work automation product at CES next month. The upcoming tool will automatically suggest actions based on meeting notes, such as drafting emails, managing schedules, and triaging messages, aiming to keep users within its proprietary intelligence layer.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

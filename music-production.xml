@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-19T14:56:00+00:00</updated>
+  <updated>2026-12-19T17:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Rast Sound Releases Mad Filter 2 With Step Sequencer</title>
+    <link href="https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/::v242</id>
+    <published>2026-12-19T17:26:00+00:00</published>
+    <updated>2026-12-19T17:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fssz8V46Lso0%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/">bedroomproducersblog.com</a> | <a href="https://rastsound.com/downloads/mad-filter/">rastsound.com</a></small></p><hr/><p>Rast Sound has released Mad Filter 2, introducing a built-in step sequencer and five modulation modes to transform sustained audio into rhythmic patterns. The plugin features two analog-style filter models, a vowel morphing mode, and a low-frequency pass filter designed to preserve kick drum frequencies.</p><p>Normally priced at €79, the full software version is available for free as a limited-time holiday promotion for three weeks. It supports VST3, AU, and AAX formats across Windows and macOS operating systems, requiring online license activation via the developer's website.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fssz8V46Lso0%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 22:28 UTC | #30788</small>]]></content>
+  </entry>
   <entry>
     <title>HoRNet Releases Natural Piano Physically Modelled Plugin</title>
     <link href="https://www.kvraudio.com/news/hornet-releases-natural-piano---physically-modelled-piano-instrument-70699?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70699" rel="alternate" />
