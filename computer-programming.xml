@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Git Prepares for Version 3.0 Release</title>
+    <link href="https://lwn.net/SubscriberLink/1113183/274435b7696666a2/" rel="alternate" />
+    <id>https://lwn.net/SubscriberLink/1113183/274435b7696666a2/::v242</id>
+    <published>2026-12-18T21:04:00+00:00</published>
+    <updated>2026-12-18T21:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe9lnsKot_SQ%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lwn.net/SubscriberLink/1113183/274435b7696666a2/">lwn.net</a> | <a href="https://git-scm.com/docs/BreakingChanges">git-scm.com</a> | <a href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release">lobsters</a></small></p><hr/><p>The Git version control project has released the second release candidate for version 2.98, marking an antepenultimate step toward the long-anticipated Git 3.0 release. Version 2.99 is planned as a long-term support release for users not yet ready to adopt the breaking changes introduced in version 3.0.</p><p>A major focus of the upcoming major version is transitioning default object hashes from SHA-1 to SHA-256 to mitigate collision risks. Developers are actively working on interoperability tools and pluggable storage backends to ease the transition for large repositories, submodules, and existing workflows before the final release.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe9lnsKot_SQ%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 03:17 UTC | #30758</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Releases Rattle Dependently-Typed Programming Language Research Preview</title>
     <link href="https://github.com/anthropics/rattle" rel="alternate" />
     <id>https://github.com/anthropics/rattle::v242</id>
@@ -348,14 +357,5 @@
     <updated>2026-12-14T06:22:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IUCt%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffce33e89-d31a-4377-acf2-76d9175b1d85_2048x1130.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/">lucumr.pocoo.org</a> | <a href="https://lobste.rs/s/byrvks/language_for_nobody">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50878383">hacker news</a></small></p><hr/><p>Armin Ronacher argues that language design has shifted from humans designing languages for agents to agents building languages for agents. Anthropic moved its Python API server stack to Rust, largely via automated migration, and Rust's type system and borrow checker suit agent-written code — but slow compile times and disk usage now frustrate high-concurrency agentic workflows.</p><p>He catalogs an explosion of "slopforks" of the Rust compiler (Relax, rustd, blaze, and Astral's Ohm, which reportedly compiles twice as fast on half the disk) and Anomaly's agent-written Blood language, built initially in under 12 hours and now supposedly 35k commits, replacing fd, du, jq and awk. He argues this works because reference implementations like ripgrep act as oracles for hillclimbing, and closes with concerns about what agent-made languages mean for human language communities, citing Zig's LLM ban and Bun's Rust port.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IUCt%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffce33e89-d31a-4377-acf2-76d9175b1d85_2048x1130.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 14:36 UTC | #30207</small>]]></content>
-  </entry>
-  <entry>
-    <title>Canonical Head of Documentation to Step Down After Five Years</title>
-    <link href="https://vurt.org/articles/leaving-canonical/" rel="alternate" />
-    <id>https://vurt.org/articles/leaving-canonical/::v242</id>
-    <published>2026-12-14T03:08:00+00:00</published>
-    <updated>2026-12-14T03:08:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shortpixel.ai%2Fspai%2Fq_lossy%2Bret_img%2Bto_auto%2Flinuxiac.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fcanonical-thanks-dev-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://vurt.org/articles/leaving-canonical/">vurt.org</a> | <a href="https://news.ycombinator.com/item?id=50882876">hacker news</a></small></p><hr/><p>The director of engineering and head of documentation at Canonical has announced they are leaving the company after five and a half years. During their tenure, the documentation team expanded significantly and embedded technical authors directly within engineering teams to establish high industry standards.</p><p>Following their departure, the author plans to dedicate 2027 to advancing open-source software initiatives in Namibia, collaborating closely with local schools, universities, startups, and businesses. They intend to apply open-source principles to create measurable, repeatable value before potentially returning to Canonical in the future.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shortpixel.ai%2Fspai%2Fq_lossy%2Bret_img%2Bto_auto%2Flinuxiac.com%2Fwp-content%2Fuploads%2F2025%2F05%2Fcanonical-thanks-dev-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>14 Dec 2026, 13:40 UTC | #30205 | h44</small>]]></content>
   </entry>
 </feed>

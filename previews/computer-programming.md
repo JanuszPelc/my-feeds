@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Git Prepares for Version 3.0 Release</h2>
+<a name="story-30758"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe9lnsKot_SQ%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Git version control project has released the second release candidate for version 2.98, marking an antepenultimate step toward the long-anticipated Git 3.0 release. Version 2.99 is planned as a long-term support release for users not yet ready to adopt the breaking changes introduced in version 3.0.</p><p>A major focus of the upcoming major version is transitioning default object hashes from SHA-1 to SHA-256 to mitigate collision risks. Developers are actively working on interoperability tools and pluggable storage backends to ease the transition for large repositories, submodules, and existing workflows before the final release.</p>
+<p>Dec 18 · <a href="https://lwn.net/SubscriberLink/1113183/274435b7696666a2/">lwn.net</a> | <a href="https://git-scm.com/docs/BreakingChanges">git-scm.com</a> | <a href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release">lobsters</a></p>
+<br clear="all" />
+
 <h2>Anthropic Releases Rattle Dependently-Typed Programming Language Research Preview</h2>
 <a name="story-30755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20261219%2Fv2_844dc9b30ffd479ba9078994b64ef26e%40000000_oswg199011oswg1080oswg407_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has released Rattle, a Rust-like, dependently-typed programming language designed for end-to-end formal verification of general-purpose software. Released as a research preview, the language combines memory safety with functional correctness proofs, targeting low-level systems programming and high-performance applications while explicitly stating its environmental assumptions.</p><p>The open-source repository contains the Rattle compiler, the AnTT dependent type theory and proof assistant, and a formal x86 processor model capable of running Linux and user-space tools like GCC. Anthropic built the framework to scale verification alongside increasing model intelligence, assisting with complex implementation proofs.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30548"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.blogspan.net%2Fwp-content%2Fuploads%2F2026%2F08%2Fxorg-server-26-1-rc1-1280x720.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>X.Org Server 26.1 has been released, marking the first major version of the X11 display server in five years. Led by Oracle's Alan Coopersmith, the release follows months of testing and code cleanup aimed at modernizing the long-standing codebase for current Unix-like operating systems.</p><p>The update completely transitions the build system from Autoconf and Automake to Meson while deprecating legacy features like byte-swapped client support for improved security. Additionally, it introduces support for the DPMS 1.2 specification, the DRM platform for BSD, and expanded Xvfb multi-CRTC capabilities.</p>
 <p>Dec 17 · <a href="https://www.phoronix.com/news/X.Org-Server-26.1">phoronix.com</a> | <a href="https://lists.x.org/archives/xorg-announce/2026-December/003775.html">lists.x.org</a> | <a href="https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50925118">hacker news</a></p>
-<br clear="all" />
-
-<h2>Dynomight Examines Design Issues in RSS Feed Readers</h2>
-<a name="story-30547"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdynomight.net%2Fimg%2Ffeed-readers%2Finterface.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Blogger Dynomight examines why RSS feed readers remain unpopular despite reliable underlying technology, arguing that poor interface design rather than technological failure drives users away. Traditional feed readers often overwhelm users with unread item counts and cluttered chronological lists, turning media curation into a stressful chore.</p><p>The analysis proposes rethinking reader interfaces by eliminating unread counts and balancing user control with appropriate engagement levels. While feed readers face a central tension between displaying updates and avoiding anxiety, addressing these usability challenges could help them compete more effectively against algorithmic social media platforms.</p>
-<p>Dec 17 · <a href="https://dynomight.net/feed-readers/">dynomight.net</a> | <a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues">lobsters</a></p>
 <br clear="all" />
 
 ---
