@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-19T04:57:00+00:00</updated>
+  <updated>2026-12-19T05:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -19,9 +19,9 @@
     <link href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html" rel="alternate" />
     <id>https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html::v242</id>
     <published>2026-12-18T20:54:00+00:00</published>
-    <updated>2026-12-18T20:54:00+00:00</updated>
+    <updated>2026-12-19T05:08:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FkhFPxsQnHBMwjXkGCXtWB8.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">cnbc.com</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ynzupz/gemini_helium_is_out/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50953587">hacker news</a></small></p><hr/><p>Google has released Gemini Helium, a new artificial intelligence model designed for high-volume tasks such as fixing bugs and managing multi-step workflows. The company states that the model operates up to twice as fast as its predecessor, Gemini Hydrogen, while reducing coding task costs by 20% to 30%.</p><p>Priced 25% lower than comparable models from OpenAI and Anthropic, Helium is rolling out across the Gemini app, Google Search, and Workspace. The release follows recent product launches aimed at developer markets and reflects Google's efforts to regain ground in agentic coding platforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FkhFPxsQnHBMwjXkGCXtWB8.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 02:21 UTC | #30703 | t98</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">cnbc.com</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ynzupz/gemini_helium_is_out/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50953587">hacker news</a></small></p><hr/><p>Google has released Gemini Helium, a new artificial intelligence model designed for high-volume tasks such as fixing bugs and managing multi-step workflows. The company states that the model operates up to twice as fast as its predecessor, Gemini Hydrogen, while reducing coding task costs by 20% to 30%.</p><p>Priced 25% lower than comparable models from OpenAI and Anthropic, Helium is rolling out across the Gemini app, Google Search, and Workspace. The release follows recent product launches aimed at developer markets and reflects Google's efforts to regain ground in agentic coding platforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FkhFPxsQnHBMwjXkGCXtWB8.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 02:21 UTC | #30703 | h56,t98</small>]]></content>
   </entry>
   <entry>
     <title>OpenAI Adds Live Video Chat to ChatGPT</title>
