@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-18T18:44:00+00:00</updated>
+  <updated>2026-12-18T19:32:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>IO Interactive Announces 007 First Light Sequel With Amazon MGM</title>
+    <link href="https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm" rel="alternate" />
+    <id>https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm::v242</id>
+    <published>2026-12-18T19:32:00+00:00</published>
+    <updated>2026-12-18T19:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthekoalition.com%2Fimages%2F2026%2F12%2F007FirstLight_KeyArt_Logo_16x9_Full-Res-5b72c6d415cfb3d51030.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm">gamedeveloper.com</a> | <a href="https://ioi.dk/?panel=/007firstlightgame/news/2026/007-first-light-sequel-announced">ioi.dk</a></small></p><hr/><p>IO Interactive has officially announced that development is underway on a sequel to the James Bond title 007 First Light, following the original game's commercial success. The studio is partnering with Amazon MGM Studios for the project, resolving earlier uncertainty regarding who would handle future entries in the franchise.</p><p>The announcement arrives after 007 First Light surpassed five million copies sold earlier this year. While initial comments from Amazon executives sparked speculation that internal teams might take over development, the newly confirmed partnership ensures IO Interactive will continue leading the franchise's creative direction moving forward.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthekoalition.com%2Fimages%2F2026%2F12%2F007FirstLight_KeyArt_Logo_16x9_Full-Res-5b72c6d415cfb3d51030.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 00:43 UTC | #30719</small>]]></content>
+  </entry>
   <entry>
     <title>TP-Link Systems Renamed Arqorem in US Amid Router Regulations</title>
     <link href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban" rel="alternate" />

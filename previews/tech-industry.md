@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic UK Workers Averaged £1.2 Million in Pay in 2025 Driven by Stock Awards</h2>
+<p>Anthropic PBC's UK workers earned an average of approximately £1.2 million, or $1.5 million, in 2025. This figure represents more than double the average compensation from the previous year, driven predominantly by substantial stock-based payments and share awards distributed to the expanding workforce.</p><p>During the same period, the company's UK headcount increased from 43 to 103 employees, while total staff costs reached £120.8 million. The filing highlights the lucrative compensation packages common among top artificial intelligence firms competing for specialized engineering and research talent in London.</p>
+<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>London High Court Rejects Meta Challenge to Ofcom Fine Calculations</h2>
 <a name="story-30677"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_xLMnaZuAj0%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>London's High Court dismissed a legal challenge brought by Meta against the UK media regulator Ofcom. Meta had contested the method Ofcom used to calculate potential fines under the Online Safety Act, specifically arguing that the regulator applied an excessively broad definition of qualifying worldwide revenue.</p><p>The Online Safety Act grants Ofcom powers to penalise major tech platforms for regulatory breaches with fines reaching up to ten percent of their global turnover. Meta's judicial review sought to narrow the financial scope of these potential regulatory penalties before enforcement fully takes effect.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30565"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1Vdwyb.img%3Fw%3D1200%26h%3D738%26m%3D4%26q%3D83&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OnlyFans creator Sophie Rain reported that her monthly earnings fell by 35 percent between May and October 2026. Grossing $121 million since 2023, the prominent creator attributed the recent financial decline directly to increasing competition from artificial intelligence bots and deepfakes within the digital subscription market.</p><p>Characterizing the platform as a declining avenue for creators, Rain expressed concern that automated technologies will soon make human presence in the space obsolete. Her remarks highlight growing anxieties among digital content producers regarding the economic disruption caused by generative AI tools and synthetic media.</p>
 <p>Dec 17 · <a href="https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html?unlocked_article_code=1.YlE.mHrn.mXtdxEf1tGQq&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Amazon CEO Andy Jassy Discusses AI Investment and Agentic Commerce</h2>
-<a name="story-30563"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ceotodaymagazine.com%2Fwp-content%2Fuploads%2F2025%2F06%2F106834308-1612305540142-2016-10-25T120000Z_740727991_D1BEUJAJFNAA_RTRMADP_3_USA-WSJDCONFERENCE-1536x1024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ben Thompson interviews Amazon CEO Andy Jassy about his career path from early e-commerce expansion to succeeding Jeff Bezos. The conversation covers the origins of AWS, lessons from COVID-era capacity overbuilds, and Amazon's massive capital investments in artificial intelligence infrastructure.</p><p>Jassy explains why he views AI as Amazon's largest commercial opportunity ever, detailing the company's strategic partnership with Anthropic. They also examine the emergence of agentic commerce, discussing how automated purchasing systems will reshape consumer retail experiences and platform operations.</p>
-<p>Dec 17 · <a href="https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/">stratechery.com</a></p>
 <br clear="all" />
 
 ---

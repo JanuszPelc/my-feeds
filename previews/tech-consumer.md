@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>IO Interactive Announces 007 First Light Sequel With Amazon MGM</h2>
+<a name="story-30719"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthekoalition.com%2Fimages%2F2026%2F12%2F007FirstLight_KeyArt_Logo_16x9_Full-Res-5b72c6d415cfb3d51030.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>IO Interactive has officially announced that development is underway on a sequel to the James Bond title 007 First Light, following the original game's commercial success. The studio is partnering with Amazon MGM Studios for the project, resolving earlier uncertainty regarding who would handle future entries in the franchise.</p><p>The announcement arrives after 007 First Light surpassed five million copies sold earlier this year. While initial comments from Amazon executives sparked speculation that internal teams might take over development, the newly confirmed partnership ensures IO Interactive will continue leading the franchise's creative direction moving forward.</p>
+<p>Dec 18 · <a href="https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm">gamedeveloper.com</a> | <a href="https://ioi.dk/?panel=/007firstlightgame/news/2026/007-first-light-sequel-announced">ioi.dk</a></p>
+<br clear="all" />
+
 <h2>TP-Link Systems Renamed Arqorem in US Amid Router Regulations</h2>
 <p>TP-Link Systems has changed its corporate name to Arqorem in the United States to distance itself from its Chinese origins amid strict foreign router regulations. The rebrand follows the company's 2024 legal separation from TP-Link Technologies and emphasizes its ongoing commitment to the American market.</p><p>Despite the corporate title change, consumer hardware will continue using the TP-Link brand alongside Tapo, Omada, and Aginet product lines. Arqorem maintains plans to invest one billion dollars in domestic research and development and establish local manufacturing partnerships to comply with shifting US market requirements.</p>
 <p>Dec 18 · <a href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban">theverge.com</a> | <a href="https://www.businesswire.com/news/home/20261218199578/en/TP-Link-Systems-Changes-Its-Name-to-Arqorem">businesswire.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30595"><img src="https://wsrv.nl/?url=https%3A%2F%2Fheypocket.com%2Fcdn%2Fshop%2Ffiles%2FThumnail_1.png%3Fv%3D1772470703&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hardware startup Pocket reports selling more than 600,000 credit-card-sized AI note-taking devices, reaching an annualized run-rate revenue of $200 million. The company focuses on a single hardware form factor while expanding its software capabilities and growing its enterprise customer base.</p><p>Pocket plans to introduce an agentic work automation product at CES next month. The upcoming tool will automatically suggest actions based on meeting notes, such as drafting emails, managing schedules, and triaging messages, aiming to keep users within its proprietary intelligence layer.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Blackbird Interactive Staff Unionize with CWA Canada</h2>
-<a name="story-30590"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcwacanada.ca%2Fwp-content%2Fuploads%2F2026%2F02%2F1000050132-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>More than 160 staff members at the game developer Blackbird Interactive have officially unionized with CWA Canada, forming a wall-to-wall bargaining unit spanning British Columbia, Ontario, and Quebec provinces. The newly formed coalition represents employees across diverse departments, including quality assurance, engineering, audio, art, design, and production personnel.</p><p>Certified following a majority vote by the Canada Industrial Relations Board in November, the union is now discussing a voluntary recognition agreement with studio management. The development arrives as Blackbird works on multiple upcoming titles, including new entries in the Hardspace series following the reacquisition of its intellectual property rights.</p>
-<p>Dec 17 · <a href="https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada">gamedeveloper.com</a> | <a href="https://cwacanada.ca/2026/12/16/blackbird-interactive-game-workers-unionize-with-cwa-canada/">cwacanada.ca</a></p>
 <br clear="all" />
 
 ---

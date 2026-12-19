@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-18T21:36:00+00:00</updated>
+  <updated>2026-12-19T00:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -19,9 +19,9 @@
     <link href="https://github.com/jonathanmuller/NoModem" rel="alternate" />
     <id>https://github.com/jonathanmuller/NoModem::v242</id>
     <published>2026-12-18T14:47:00+00:00</published>
-    <updated>2026-12-18T14:47:00+00:00</updated>
+    <updated>2026-12-19T00:43:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fssdielect.com%2F27153-large_default%2Ft-a7670x-s3-standard-gps.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/jonathanmuller/NoModem">github.com</a> | <a href="https://news.ycombinator.com/item?id=50947421">hacker news</a></small></p><hr/><p>The NoModem GitHub project turns the ESP32-S3's Wi-Fi radio into a software-defined radio that speaks standard 4G LTE, with no modem chip or SIM card. Built on parts of srsRAN and esp-sdr, it implements PHY through NAS plus Milenage SIM authentication and encryption, authenticates with a file-based SoftSIM profile, and exposes a normal ESP-IDF esp_netif interface with real IP, DNS, UDP and TCP sockets.</p><p>The developers report 24 of 24 test runs signed in to a lab cell connected to an operator's core network and exchanged DNS, UDP and TCP traffic, with 20 MHz cells still experimental. A receive-only cell scanner, flashable from the browser, needs no SIM at all. Transmission on licensed spectrum is off by default and documented as shielded-lab-only.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fssdielect.com%2F27153-large_default%2Ft-a7670x-s3-standard-gps.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 20:28 UTC | #30726</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/jonathanmuller/NoModem">github.com</a> | <a href="https://news.ycombinator.com/item?id=50947421">hacker news</a></small></p><hr/><p>The NoModem GitHub project turns the ESP32-S3's Wi-Fi radio into a software-defined radio that speaks standard 4G LTE, with no modem chip or SIM card. Built on parts of srsRAN and esp-sdr, it implements PHY through NAS plus Milenage SIM authentication and encryption, authenticates with a file-based SoftSIM profile, and exposes a normal ESP-IDF esp_netif interface with real IP, DNS, UDP and TCP sockets.</p><p>The developers report 24 of 24 test runs signed in to a lab cell connected to an operator's core network and exchanged DNS, UDP and TCP traffic, with 20 MHz cells still experimental. A receive-only cell scanner, flashable from the browser, needs no SIM at all. Transmission on licensed spectrum is off by default and documented as shielded-lab-only.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fssdielect.com%2F27153-large_default%2Ft-a7670x-s3-standard-gps.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 20:28 UTC | #30726 | h39</small>]]></content>
   </entry>
   <entry>
     <title>Systemd Shell Integration and OSC 3008 Reveal Machine Information on Older Terminals</title>
