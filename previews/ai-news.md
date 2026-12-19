@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Brings ChatGPT Skydive Voice Control to Windows</h2>
+<p>OpenAI has expanded its Skydive voice-controlled computer use tool to the ChatGPT desktop application for Windows, following its recent macOS release. Additionally, the company is temporarily offering limited free access to the feature for ChatGPT Plus and Business Standard subscribers through early January.</p><p>Skydive enables users to control their desktop environments entirely using voice commands with notable processing speed. Operating the feature requires granting permissions to record audio and capture screen contents, though OpenAI states that it does not permanently store the captured screen images or audio recordings.</p>
+<p>Dec 19 · <a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">theverge.com</a> | <a href="https://openai.com/index/meet-skydive/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50895017">hacker news</a></p>
+<br clear="all" />
+
 <h2>Unsloth Adds Support for Meta Muse Glimmer 1.5 with Faster Inference and GRPO Training</h2>
 <p>Unsloth's latest beta release (v0.1.938-beta) adds support for Meta's Muse Glimmer 1.5, a 30B dense vision model that runs in 18 GB of RAM at up to 170 tokens/s on a single RTX 5090, with over 1 million tokens of context. The update also lists speedups of 2× for DeepSeek V4 and Qwen4, 1.4× for Mistral 5 and 1.3× for Muse.</p><p>Other changes include GRPO training on the Train page with built-in rewards, and 250+ bug fixes across training, inference, model reloading and the interface. Mistral 5 Nano NemoChonk activates 6.7B of its 95B parameters per token at 172 tokens/s. Independent testing has put Muse Glimmer's VRAM floor nearer 24 GB than Unsloth's 18 GB figure.</p>
 <p>Dec 19 · <a href="https://unsloth.ai/docs/new/changelog#meta-muse-glimmer">unsloth.ai</a></p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30607"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-22.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>French artificial intelligence startup Mistral AI has released two open-weight models, Mistral Nano and Mistral Flash 5, developed in collaboration with Nvidia. The company positions the new models to compete directly with leading open-source offerings from Chinese developers, emphasizing high efficiency and strong performance across long-context and agentic tasks.</p><p>Mistral Flash 5 offers performance comparable to DeepSeek’s V4.1 Flash while featuring a significantly smaller parameter count, making it more cost-effective for enterprise deployment. Meanwhile, Mistral Nano delivers high token-generation speeds suitable for on-premise document analysis, supporting Mistral's broader strategy to expand its European data infrastructure.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">techcrunch.com</a> | <a href="https://news.ycombinator.com/item?id=50940325">hacker news</a></p>
-<br clear="all" />
-
-<h2>Lovable Adds Native iOS and Android App Building Support</h2>
-<a name="story-30603"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.technologynews.uk%2Fwp-content%2Fuploads%2F2026%2F04%2FChatGPT-Image-Apr-29-2026-12_16_02-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>No-code AI builder Lovable has introduced native iOS and Android app development across all subscription plans, allowing users to create software for app store distribution using prompt-based instructions. The feature builds on the platform's existing web development tools to support complete application creation and deployment.</p><p>Built using Expo and React Native, the functionality integrates backend setup, testing, and app store submission steps into a single workflow. Users can test apps on personal devices and address review feedback directly through prompts, placing Lovable in competition with platforms like Replit in the mobile development space.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/">techcrunch.com</a> | <a href="https://lovable.dev/mobile-apps">lovable.dev</a></p>
 <br clear="all" />
 
 ---
