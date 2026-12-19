@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon Signs Deal With Zipline to Boost Drone Deliveries</h2>
+<a name="story-30727"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.slashgear.com%2Fimg%2Fgallery%2F5-amazon-features-that-will-change-the-way-you-shop-online%2Fl-intro-1678234875.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon has signed an agreement with rival drone delivery company Zipline to handle orders for its ultrafast Amazon Now service and select same-day sites beginning next year. The partnership marks a notable shift for the e-commerce giant, which has previously relied exclusively on its proprietary Prime Air drone fleet.</p><p>Zipline will complement Amazon's existing operations by providing additional delivery capacity. Founded in 2014, Zipline has completed millions of commercial deliveries and recently closed a large funding round. Meanwhile, Amazon's Prime Air continues its own expansion across multiple U.S. states despite prior regulatory hurdles and technological challenges.</p>
+<p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html">cnbc.com</a> | <a href="https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement">aboutamazon.com</a></p>
+<br clear="all" />
+
 <h2>AMD Zen 6 Retains Memory-Level Parallelism Lead in Benchmark</h2>
 <a name="story-30761"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.scientecheasy.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ftypes-of-primary-memory.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Daniel Lemire evaluated memory-level parallelism using a pointer-chase benchmark across various modern processor architectures, including an AMD EPYC 9996 featuring Zen 6c cores. The benchmark measured how many independent cache line requests a single processor core can maintain in flight simultaneously.</p><p>The Zen 6c processor reached a peak bandwidth of 29.5 GiB/s with 54 cache misses in flight and a 109-nanosecond latency. This performance outperforms prior-generation Zen 5 chips as well as competing Intel Xeon and AWS Graviton hardware, reinforcing AMD's standing as the industry leader in memory-level parallelism.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30631"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhelp.letsdeel.com%2Fhc%2Farticle_attachments%2F35765666932497&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Global HR platform Deel has launched a new termination service designed to negotiate employee departures and manage legal disputes for companies using its employer-of-record platform. For an annual fee equivalent to 5% of gross salaries, the service covers negotiated settlements and legal costs up to $75,000 per employee.</p><p>The product release sparked immediate online criticism, with critics describing it as "layoffs as a service" and questioning the commercial incentives of a platform that handles worker dismissals on behalf of paying corporate clients while promising fair exits. CEO Alex Bouaziz later acknowledged that the celebratory tone of the initial announcement was inappropriate.</p>
 <p>Dec 18 · <a href="https://www.calcalistech.com/ctechnews/article/t29mbzsst">calcalistech.com</a> | <a href="https://www.deel.com/blog/deel-termination-service/">deel.com</a></p>
-<br clear="all" />
-
-<h2>Microsoft Withheld Copilot Paid Seat Figures Amid Slowing Growth</h2>
-<a name="story-30600"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjnzbohshyskcshyjftrn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcontent-images%2Farticles%2Fmicrosoft-copilot-20m-paid-users-37b-arr-enterprise-deployment%2Farr-dashboard-1777849328383.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Microsoft reportedly concluded September with approximately 38 million paid seats for its Microsoft 365 Copilot service. However, the technology giant chose to withhold the precise metric from its October earnings report as quarter-over-quarter user growth decelerated sharply to an estimated 15 percent.</p><p>The apparent slowdown follows rapid expansion during earlier quarters, when the enterprise artificial intelligence assistant reached milestones of 15 million and 20 million paid users. While management continues to emphasize large-scale customer deployments, the omission highlights cooling adoption momentum for its flagship productivity tool.</p>
-<p>Dec 17 · <a href="https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply">theinformation.com</a></p>
 <br clear="all" />
 
 ---
