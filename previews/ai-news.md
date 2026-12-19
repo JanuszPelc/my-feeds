@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>OpenAI Adds Live Video Chat to ChatGPT</h2>
 <a name="story-30697"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamequizy.pl%2Fwp-content%2Fuploads%2F2026%2F12%2F14%2Fimages_302daeb09720f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has launched GPT-Live-1.2, a new full-duplex model that enables ChatGPT to process live video input from phone cameras. Users can show their surroundings, share screens, and interact in real time for tasks like translation, appliance troubleshooting, and assembly guidance.</p><p>The update serves as the default voice mode for paid tiers, while a lighter variant powers free accounts. OpenAI has also introduced 15 new international voices and made the model accessible to developers via an API, positioning the assistant alongside competitors like Google's Gemini Live.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">techcrunch.com</a> | <a href="https://openai.com/index/introducing-gpt-live-1-2/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50953208">hacker news</a></p>
+<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">techcrunch.com</a> | <a href="https://openai.com/index/introducing-gpt-live-1-2/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ynz48j/gptlive12_with_fullduplex_video/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50953208">hacker news</a></p>
 <br clear="all" />
 
 <h2>Pool Introduces Sign in with Photos Toolkit for Apps</h2>

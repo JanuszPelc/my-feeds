@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Anthropic Releases Rattle Dependently-Typed Programming Language Research Preview</h2>
+<a name="story-30755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20261219%2Fv2_844dc9b30ffd479ba9078994b64ef26e%40000000_oswg199011oswg1080oswg407_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has released Rattle, a Rust-like, dependently-typed programming language designed for end-to-end formal verification of general-purpose software. Released as a research preview, the language combines memory safety with functional correctness proofs, targeting low-level systems programming and high-performance applications while explicitly stating its environmental assumptions.</p><p>The open-source repository contains the Rattle compiler, the AnTT dependent type theory and proof assistant, and a formal x86 processor model capable of running Linux and user-space tools like GCC. Anthropic built the framework to scale verification alongside increasing model intelligence, assisting with complex implementation proofs.</p>
+<p>Dec 18 · <a href="https://github.com/anthropics/rattle">github.com</a> | <a href="https://news.ycombinator.com/item?id=50953345">hacker news</a></p>
+<br clear="all" />
+
 <h2>Peter Saxton Reflects on Eight Years with the Gleam Programming Language</h2>
 <p>Developer Peter Saxton reflects on eight years of working with the Gleam programming language, highlighting its growing adoption in production and commercial environments. The retrospective follows the inaugural Gleam Gathering conference held earlier this year in Bristol and looks ahead to the next event planned for London.</p><p>The piece notes that Gleam has achieved high rankings among developers in the Stack Overflow survey, sharing top positions for admired languages with Rust. Additionally, Saxton discusses ongoing community growth, weekly newsletter expansion, and his own work building the EYG programming language entirely in Gleam.</p>
 <p>Dec 18 · <a href="https://crowdhailer.me/2026-12-17/8-years-with-gleam/">crowdhailer.me</a> | <a href="https://lobste.rs/s/rhejhq/8_years_with_gleam">lobsters</a></p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30547"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdynomight.net%2Fimg%2Ffeed-readers%2Finterface.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Blogger Dynomight examines why RSS feed readers remain unpopular despite reliable underlying technology, arguing that poor interface design rather than technological failure drives users away. Traditional feed readers often overwhelm users with unread item counts and cluttered chronological lists, turning media curation into a stressful chore.</p><p>The analysis proposes rethinking reader interfaces by eliminating unread counts and balancing user control with appropriate engagement levels. While feed readers face a central tension between displaying updates and avoiding anxiety, addressing these usability challenges could help them compete more effectively against algorithmic social media platforms.</p>
 <p>Dec 17 · <a href="https://dynomight.net/feed-readers/">dynomight.net</a> | <a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues">lobsters</a></p>
-<br clear="all" />
-
-<h2>Lindsey Kuper Shares Final Thoughts with Graduate Programming Languages Students</h2>
-<a name="story-30527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fecdn.teacherspayteachers.com%2Fcdn-cgi%2Fimage%2Fformat%3Davif%2Cquality%3D70%2Conerror%3Dredirect%2Fthumbitem%2FProgramming-Languages-Overview-15826519-1773687501%2F750f-15826519-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Lindsey Kuper shares her concluding thoughts with students in her graduate programming languages course at UC Santa Cruz, emphasizing the value of adopting a programming language mindset. She discusses how treating computational problems as language design challenges enables students to build rigorous models and deeply understand complex software behavior.</p><p>She frames the study of programming languages as an intellectual foundation that resists corporate technological gatekeeping, arguing that implementation-independent computational knowledge remains permanently empowering. Furthermore, she highlights the importance of cultivating genuine, trusting relationships within the academic community above all other professional or technical milestones.</p>
-<p>Dec 16 · <a href="https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/">decomposition.al</a> | <a href="https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50921576">hacker news</a></p>
 <br clear="all" />
 
 ---
