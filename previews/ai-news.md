@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Releases Gemini Helium AI Model for High-Volume Coding</h2>
+<a name="story-30703"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FkhFPxsQnHBMwjXkGCXtWB8.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google has released Gemini Helium, a new artificial intelligence model designed for high-volume tasks such as fixing bugs and managing multi-step workflows. The company states that the model operates up to twice as fast as its predecessor, Gemini Hydrogen, while reducing coding task costs by 20% to 30%.</p><p>Priced 25% lower than comparable models from OpenAI and Anthropic, Helium is rolling out across the Gemini app, Google Search, and Workspace. The release follows recent product launches aimed at developer markets and reflects Google's efforts to regain ground in agentic coding platforms.</p>
+<p>Dec 18 · <a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">cnbc.com</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ynzupz/gemini_helium_is_out/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50953587">hacker news</a></p>
+<br clear="all" />
+
 <h2>OpenAI Adds Live Video Chat to ChatGPT</h2>
 <a name="story-30697"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamequizy.pl%2Fwp-content%2Fuploads%2F2026%2F12%2F14%2Fimages_302daeb09720f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has launched GPT-Live-1.2, a new full-duplex model that enables ChatGPT to process live video input from phone cameras. Users can show their surroundings, share screens, and interact in real time for tasks like translation, appliance troubleshooting, and assembly guidance.</p><p>The update serves as the default voice mode for paid tiers, while a lighter variant powers free accounts. OpenAI has also introduced 15 new international voices and made the model accessible to developers via an API, positioning the assistant alongside competitors like Google's Gemini Live.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30566"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdebuggercafe.com%2Fwp-content%2Fuploads%2F2026%2F04%2Funsloth-studio-installation-768x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Unsloth has released an update enabling direct integration with 26 external applications, including GitHub, Notion, Linear, Google Workspace, and Telegram. The update also introduces chat-based skill mentions via the @ symbol, eleven festive winter themes, and capabilities for GRPO model training with built-in rewards.</p><p>Additional enhancements include optimized Qwen4 context lengths up to 48K and faster processing speeds on NVIDIA and AMD hardware. Users can now edit model defaults directly through the Model Hub, configure custom character voices, and utilize separate Model Context Protocol servers for scheduled tasks.</p>
 <p>Dec 17 · <a href="https://unsloth.ai/docs/new/changelog#connected-apps--christmas-themes">unsloth.ai</a></p>
-<br clear="all" />
-
-<h2>Google Gemini Live Duplex 1 Takes First Place on Artificial Analysis Speech-to-Speech Index</h2>
-<a name="story-30503"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-live-duplex-1-vs-fish-audio-live-3-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google's Gemini Live Duplex 1 has claimed the top spot on the Artificial Analysis Speech-to-Speech Index with a score of 90.9. The model leads the benchmark for real-time voice interaction, outperforming other prominent conversational AI systems evaluated on the platform.</p><p>The evaluation highlights competitive positioning among modern voice models, with Phonic 1.1 securing the second position at 90.2 and Gemini Live 1 (High) following closely in third place with 89.6. These scores reflect ongoing advancements in latency, natural dialogue handling, and speech synthesis capabilities across leading AI providers.</p>
-<p>Dec 17 · <a href="https://x.com/artificialanlys/status/2133291149771334036">x.com</a> | <a href="https://artificialanalysis.ai/speech-to-speech">artificialanalysis.ai</a></p>
 <br clear="all" />
 
 ---
