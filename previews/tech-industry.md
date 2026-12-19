@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Bridge Data Centres Terminates Malaysia Contract With Zenlayer to Comply With US Curbs</h2>
+<p>Bain Capital-owned Bridge Data Centres is terminating its Malaysian contract with US sublandlord Zenlayer. According to people familiar with the matter, the decision is designed to comply with United States export restrictions following previous regulatory scrutiny involving an earlier tenant at the facility.</p><p>Zenlayer had previously replaced Megaspeed in February after the Southeast Asian firm faced US suspicions regarding the handling of restricted Nvidia chips. The ongoing adjustments highlight growing regulatory pressure on international data center operators navigating compliance involving high-performance computing hardware across Southeast Asia.</p>
+<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Wall Street Analyst Reports Initiate Anthropic Coverage With Overweight Ratings</h2>
 <a name="story-30728"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffinancefeeds.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fanthropic-claude-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent financial reports from JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting massive annual revenues by 2031. Their optimistic forecasts rely on the AI developer heavily investing in computing power to maintain its frontier leadership and leveraging recursive self-improvement to accelerate research.</p><p>This growth-driven investment strategy contrasts with Anthropic's own warnings about the risks of rapid capability scaling and CEO Dario Amodei's calls for regulatory pacing. Meanwhile, external pressures including proposed legislation and lawsuits from state attorneys general seek to enforce safety limits on frontier development.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30588"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.syracuse.com%2Fresizer%2Fv2%2F5BFHGIAJP5GRDN74WKJ2OI5Y5E.png%3Fauth%3D3a7c60f3764fa746e7a416a8f534331a835795c8449e4f0d24c3f81fb3f21543%26width%3D1280%26smart%3Dtrue&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Micron Technology announced plans to invest $25 billion to build its first U.S. advanced packaging facility for high-bandwidth memory chips in Marcy, New York. The project is expected to begin production by 2031, aiming to support growing domestic semiconductor manufacturing demands.</p><p>The initiative includes a partnership to lease cleanroom space at Wolfspeed's adjacent facility for a low-volume pilot line by 2028. The development benefits from state tax credits and federal manufacturing incentives designed to expand critical high-tech supply chains domestically.</p>
 <p>Dec 17 · <a href="https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/">reuters.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/17/3423625/14450/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html">globenewswire.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1yn8bte/micron_unveiled_a_25_billion_investment_in_a_new/">r/hardware</a></p>
-<br clear="all" />
-
-<h2>Autofac Emerges from Stealth with $4.5 Million to Automate Fluid Line Manufacturing</h2>
-<a name="story-30610"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Faircraftfluidlinesandfittingsrigid-210425184222%2F85%2FAircraft-fluid-lines-and-fittings-Rigid-tubing-15-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Startup Autofac has emerged from stealth with a $4.5 million seed round led by Root Ventures to build an automated fluid line factory. Founded by former SpaceX and Tesla engineers Blake Mouser and Patrick Manser, the company aims to disrupt the fragmented supply chain for critical piping used in aerospace, defense, and energy sectors.</p><p>While cutting and bending pipes are largely automated, Autofac focuses on accelerating quality inspection processes, which account for roughly 80% of production cycle time. The company is currently designing its factory and anticipates receiving initial industrial certifications early next year, with potential partners including small nuclear reactor developer Oklo.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
