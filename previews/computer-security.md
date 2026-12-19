@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>ATor Torrent Swarm Triage Dashboard Launches for Anna&#x27;s Archive</h2>
+<p>ATor is a live health dashboard designed to monitor the torrent swarm of Anna's Archive. The tool tracks torrent states across categories such as dead, critical, endangered, and healthy, providing real-time data to help users identify vulnerable files and support archive preservation efforts.</p><p>The platform includes a seed generator that calculates the most critical torrents fitting a user's available disk space. Users can copy magnet links directly from the interface to seed files in clients like qBittorrent, while contributors can update swarm data by running the open-source Python scraper script.</p>
+<p>Dec 18 · <a href="https://project-elyx.github.io/ATor/">project-elyx.github.io</a> | <a href="https://news.ycombinator.com/item?id=50955002">hacker news</a></p>
+<br clear="all" />
+
 <h2>Deloitte Data Breach Exposes Payroll Data of Nearly 390,000 Employees</h2>
 <a name="story-30694"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2Fxu.kVDcsxDmeAKpIhk5aKA--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwpri-providence%2F775fb374c4c4f439c01a1bda9da12416&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Accounting firm Deloitte disclosed that a September cyberattack exposed the payroll records of nearly 390,000 U.S. employees. The unauthorized access was detected on September 21, and the company began notifying affected individuals, stating that no client systems or external operations were impacted by the security incident.</p><p>The compromised data includes names, Social Security numbers, dates of birth, compensation details, and banking information or corporate credit card numbers. Deloitte reported the breach to law enforcement and regulatory authorities, while noting that no ransomware group or extortion operation has claimed responsibility for the attack.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30571"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftfipost.com%2Fwp-content%2Fuploads%2F2026%2F11%2F200-675-2026-11-14T195957.378.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent widespread technology failures, including cloud outages at Microsoft, cyberattacks on website providers like Optimizely, and telecommunications glitches at the Federal Aviation Administration, demonstrate how heavily modern businesses depend on external digital infrastructure. These incidents reveal that hidden vulnerabilities across complex supply chains can rapidly cascade into severe operational crises.</p><p>To build greater resilience, management scholar Murugan Anandarajan argues that organizations must conduct holistic risk assessments that account for interconnected systems and simultaneous failures. Companies should rigorously test backup procedures, evaluate recovery mechanisms to ensure they do not exacerbate outages, and involve cross-functional teams to accurately gauge disruption costs.</p>
 <p>Dec 17 · <a href="https://theconversation.com/tech-failures-are-inevitable-the-disruptions-they-cause-dont-have-to-be-296937">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>NYT Interviews: 14 of 21 Hacking Groups Used AI in Attacks</h2>
-<a name="story-30546"><img src="https://wsrv.nl/?url=https%3A%2F%2Fquantum-cyber-ai.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fai-assisted-hacking-header.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Reporters for The New York Times interviewed representatives of 21 hacking groups, and representatives of 14 confirmed they used artificial intelligence in their operations. The groups describe using AI to identify easy targets, extract compromising information on victims, and pressure patients and consumers into paying ransoms, with automation handling many previously manual steps of the attack chain.</p><p>The interviews offer direct testimony from cybercriminals rather than security-vendor telemetry, a rarer source for this topic. Related reporting in the same period — including Anthropic's account of a single AI-automated extortion campaign against at least 17 companies and a CrowdStrike finding on AI-assisted groups — points to the same trend of lower-skill, higher-volume AI-enabled extortion.</p>
-<p>Dec 17 · <a href="https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&smid=nytcore-ios-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---

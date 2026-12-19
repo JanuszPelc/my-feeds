@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
   <entry>
+    <title>AMD Zen 6 Retains Memory-Level Parallelism Lead in Benchmark</title>
+    <link href="https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/" rel="alternate" />
+    <id>https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/::v242</id>
+    <published>2026-12-18T22:36:00+00:00</published>
+    <updated>2026-12-18T22:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.scientecheasy.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ftypes-of-primary-memory.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/">lemire.me</a> | <a href="https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level">lobsters</a></small></p><hr/><p>Daniel Lemire evaluated memory-level parallelism using a pointer-chase benchmark across various modern processor architectures, including an AMD EPYC 9996 featuring Zen 6c cores. The benchmark measured how many independent cache line requests a single processor core can maintain in flight simultaneously.</p><p>The Zen 6c processor reached a peak bandwidth of 29.5 GiB/s with 54 cache misses in flight and a 109-nanosecond latency. This performance outperforms prior-generation Zen 5 chips as well as competing Intel Xeon and AWS Graviton hardware, reinforcing AMD's standing as the industry leader in memory-level parallelism.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.scientecheasy.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ftypes-of-primary-memory.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 04:08 UTC | #30761</small>]]></content>
+  </entry>
+  <entry>
     <title>Bridge Data Centres Terminates Malaysia Contract With Zenlayer to Comply With US Curbs</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant" rel="alternate" />
     <id>https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant::v242</id>

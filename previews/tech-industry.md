@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>AMD Zen 6 Retains Memory-Level Parallelism Lead in Benchmark</h2>
+<a name="story-30761"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.scientecheasy.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ftypes-of-primary-memory.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Daniel Lemire evaluated memory-level parallelism using a pointer-chase benchmark across various modern processor architectures, including an AMD EPYC 9996 featuring Zen 6c cores. The benchmark measured how many independent cache line requests a single processor core can maintain in flight simultaneously.</p><p>The Zen 6c processor reached a peak bandwidth of 29.5 GiB/s with 54 cache misses in flight and a 109-nanosecond latency. This performance outperforms prior-generation Zen 5 chips as well as competing Intel Xeon and AWS Graviton hardware, reinforcing AMD's standing as the industry leader in memory-level parallelism.</p>
+<p>Dec 18 · <a href="https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/">lemire.me</a> | <a href="https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level">lobsters</a></p>
+<br clear="all" />
+
 <h2>Bridge Data Centres Terminates Malaysia Contract With Zenlayer to Comply With US Curbs</h2>
 <p>Bain Capital-owned Bridge Data Centres is terminating its Malaysian contract with US sublandlord Zenlayer. According to people familiar with the matter, the decision is designed to comply with United States export restrictions following previous regulatory scrutiny involving an earlier tenant at the facility.</p><p>Zenlayer had previously replaced Megaspeed in February after the Southeast Asian firm faced US suspicions regarding the handling of restricted Nvidia chips. The ongoing adjustments highlight growing regulatory pressure on international data center operators navigating compliance involving high-performance computing hardware across Southeast Asia.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant">bloomberg.com</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30600"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjnzbohshyskcshyjftrn.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcontent-images%2Farticles%2Fmicrosoft-copilot-20m-paid-users-37b-arr-enterprise-deployment%2Farr-dashboard-1777849328383.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft reportedly concluded September with approximately 38 million paid seats for its Microsoft 365 Copilot service. However, the technology giant chose to withhold the precise metric from its October earnings report as quarter-over-quarter user growth decelerated sharply to an estimated 15 percent.</p><p>The apparent slowdown follows rapid expansion during earlier quarters, when the enterprise artificial intelligence assistant reached milestones of 15 million and 20 million paid users. While management continues to emphasize large-scale customer deployments, the omission highlights cooling adoption momentum for its flagship productivity tool.</p>
 <p>Dec 17 · <a href="https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Micron Plans $25 Billion Advanced Packaging Facility in New York</h2>
-<a name="story-30588"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.syracuse.com%2Fresizer%2Fv2%2F5BFHGIAJP5GRDN74WKJ2OI5Y5E.png%3Fauth%3D3a7c60f3764fa746e7a416a8f534331a835795c8449e4f0d24c3f81fb3f21543%26width%3D1280%26smart%3Dtrue&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Micron Technology announced plans to invest $25 billion to build its first U.S. advanced packaging facility for high-bandwidth memory chips in Marcy, New York. The project is expected to begin production by 2031, aiming to support growing domestic semiconductor manufacturing demands.</p><p>The initiative includes a partnership to lease cleanroom space at Wolfspeed's adjacent facility for a low-volume pilot line by 2028. The development benefits from state tax credits and federal manufacturing incentives designed to expand critical high-tech supply chains domestically.</p>
-<p>Dec 17 · <a href="https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/">reuters.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/17/3423625/14450/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html">globenewswire.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1yn8bte/micron_unveiled_a_25_billion_investment_in_a_new/">r/hardware</a></p>
 <br clear="all" />
 
 ---

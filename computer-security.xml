@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>ATor Torrent Swarm Triage Dashboard Launches for Anna's Archive</title>
+    <link href="https://project-elyx.github.io/ATor/" rel="alternate" />
+    <id>https://project-elyx.github.io/ATor/::v242</id>
+    <published>2026-12-18T22:35:00+00:00</published>
+    <updated>2026-12-18T22:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://project-elyx.github.io/ATor/">project-elyx.github.io</a> | <a href="https://news.ycombinator.com/item?id=50955002">hacker news</a></small></p><hr/><p>ATor is a live health dashboard designed to monitor the torrent swarm of Anna's Archive. The tool tracks torrent states across categories such as dead, critical, endangered, and healthy, providing real-time data to help users identify vulnerable files and support archive preservation efforts.</p><p>The platform includes a seed generator that calculates the most critical torrents fitting a user's available disk space. Users can copy magnet links directly from the interface to seed files in clients like qBittorrent, while contributors can update swarm data by running the open-source Python scraper script.</p><hr/><small>19 Dec 2026, 04:04 UTC | #30760</small>]]></content>
+  </entry>
+  <entry>
     <title>Deloitte Data Breach Exposes Payroll Data of Nearly 390,000 Employees</title>
     <link href="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/" rel="alternate" />
     <id>https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/::v242</id>
