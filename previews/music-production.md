@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Bedroom Producers Blog Publishes 2026 Free Reverb Plugin Roundup</h2>
+<p>Tomislav Zlatic has published a curated roundup detailing eight free reverb plugins available for music producers in 2026. The selection highlights various software tools designed to offer professional-grade spatial effects and ambient processing without any financial cost to the user.</p><p>The featured software includes major updates like Valhalla Supermassive 6.0, Variety of Sound epicVerb mkII, Sweet Audio Scintillate, and the author's proprietary BPB Microspace plugin. These tools provide producers with a diverse array of digital and algorithmic acoustic simulation options for modern mixing workflows.</p>
+<p>Dec 19 · <a href="https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
 <h2>Rast Sound Releases Mad Filter 2 With Step Sequencer</h2>
 <a name="story-30788"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fssz8V46Lso0%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Rast Sound has released Mad Filter 2, introducing a built-in step sequencer and five modulation modes to transform sustained audio into rhythmic patterns. The plugin features two analog-style filter models, a vowel morphing mode, and a low-frequency pass filter designed to preserve kick drum frequencies.</p><p>Normally priced at €79, the full software version is available for free as a limited-time holiday promotion for three weeks. It supports VST3, AU, and AAX formats across Windows and macOS operating systems, requiring online license activation via the developer's website.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30676"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2023%2F07%2FAphex-Twin%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Richard D. James has authorized the first biography of Aphex Twin, written by The Quietus co-founder John Doran and published by Astra House in autumn 2027 under the title Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words. It is billed as the first full account of the producer's four-decade career.</p><p>The publisher's synopsis frames the book as the story of how affordable synthesizers, home computers and Detroit techno and Chicago house influenced a generation of British bedroom producers, while rooting James in Cornish history, folklore and mythology. The book is written with the approval of James and Warp Records; no cover art or firm date has been revealed. James has not issued a full studio album since 2014's Syro.</p>
 <p>Dec 18 · <a href="https://musictech.com/news/music/aphex-twin-biography/">musictech.com</a> | <a href="https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/">pitchfork.com</a></p>
-<br clear="all" />
-
-<h2>A Sound Effect Offers Free Dromos Starter Pack Surround Recordings</h2>
-<a name="story-30690"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.asoundeffect.com%2Fwp-content%2Fuploads%2F2026%2F07%2FBUNDLE.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A Sound Effect is offering the Dromos Starter Pack, a collection of 5.0 surround sound ambiences normally priced at ten dollars, for free to newsletter subscribers through December 26. The library features twenty-two field recordings totaling ninety-six minutes of audio.</p><p>Created by Dromos Library, the 6.8 GB collection includes twenty-four-bit and ninety-six-kilohertz WAV files with embedded metadata. Users can utilize the royalty-free recordings in music and video productions, provided they are not redistributed as standalone sound effects.</p>
-<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/dromos-starter-pack/">bedroomproducersblog.com</a> | <a href="https://www.asoundeffect.com/gift">asoundeffect.com</a></p>
 <br clear="all" />
 
 ---
