@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Haveli Investments to Acquire Tecsys in $897-Million Deal</h2>
+<a name="story-30768"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2Fc43977169cb51427441d9f5234d7836aac7376ced596cebe52c99b58f87ca045.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Montréal-based supply chain software provider Tecsys has agreed to be acquired by Austin-based private equity firm Haveli Investments in an all-cash deal valued at $897 million CAD. Under the agreement, Tecsys shareholders will receive $60 per share, representing a significant premium over recent trading prices.</p><p>Founded in 1983 and public since 1998, Tecsys plans to delist from the Toronto Stock Exchange once the transaction closes in the first half of 2027. Management noted that private ownership will provide greater flexibility to pursue long-term strategy and strategic acquisitions without quarterly reporting pressures.</p>
+<p>Dec 19 · <a href="https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/">betakit.com</a></p>
+<br clear="all" />
+
 <h2>J.P. Morgan Chase Institute Report Shows AI Stocks Comprise 34% of US Retail Portfolios</h2>
 <a name="story-30765"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jpmorganchase.com%2Fcontent%2Fdam%2Fjpmorganchase%2Fimages%2Finstitute%2Fretail-investors-exposure-to-ai-stocks%2Fbanner-retail-investors-exposure-to-ai-stocks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A report from the J.P. Morgan Chase Institute reveals that artificial intelligence-related equities constitute 34% of the average US retail investor's portfolio, representing 37% of all invested capital and 48% excluding fixed income, which elevates concerns that an industry downturn could impact consumers.</p><p>Examining nearly 450,000 self-directed accounts, the study indicates that younger demographics maintain much higher concentrations, with investors aged 18 to 29 dedicating 39% of their portfolios to artificial intelligence holdings, contrasted with 25% among individuals aged 60 and older.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30523"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkeyrock.com%2Fassets%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-12-at-15.04.16.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Stablecoin payments startup Coinflow has raised $42 million in a strategic funding round led by venture firm HSG, bringing its total capital raised to more than $70 million at a valuation exceeding $500 million. The company's platform connects traditional merchant payment rails with stablecoin infrastructure to enable near-instant transaction settlements.</p><p>Founded in 2023 by former gaming startup operators, Coinflow aims to address multi-day payment delays exacerbated by the rapid growth of automated AI shopping agents. With the new capital, the Chicago-based firm plans to expand its international operations into Europe and Asia while developing additional cross-border financial tools.</p>
 <p>Dec 17 · <a href="https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/">fortune.com</a> | <a href="https://coinflow.cash/blog/42m-strategic-round/">coinflow.cash</a></p>
-<br clear="all" />
-
-<h2>Physical Intelligence Raises $1.5 Billion at $20.6 Billion Valuation</h2>
-<a name="story-30496"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.shellypalmer.com%2Fwp-content%2Fimages%2F2024%2F11%2Fphysical-intelligence-978x550.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Robotics AI startup Physical Intelligence has closed a $1.5 billion funding round led by Avenir and Lux Capital, raising its valuation to $20.6 billion. The financing follows a previous valuation of $11.5 billion earlier this year and coincides with the unveiling of its new π1 robot model.</p><p>The San Francisco-based company is developing general-purpose AI software designed to power robotic hardware across complex, long-horizon physical tasks. This latest capital infusion highlights surging investor enthusiasm and high valuation multiples within the robotics sector, despite the firm generating limited commercial revenue.</p>
-<p>Dec 17 · <a href="https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/">forbes.com</a></p>
 <br clear="all" />
 
 ---
