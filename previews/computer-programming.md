@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Flatpak STF Finalizes Terminal Intent Specification</h2>
+<a name="story-30792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogs.gnome.org%2Fignapk%2Ffiles%2F2026%2F12%2Ffinal-settings-default-terminal-825x510.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ignacy Kuchciński’s update details the finalization and acceptance of the freedesktop.org Terminal Intent specification under the Flatpak STF initiative. GLib 2.91.0 has merged support for the standard, enabling system-wide default terminal changes and integration across various GNOME components including Settings, Shell, and Ptyxis.</p><p>Additional implementations for GNOME Console and Files remain under review. The project provides a custom GNOME OS testing image and nightly app builds to help developers and users test terminal switching. As this phase concludes, developers plan to expand intent-based workflows to other desktop components.</p>
+<p>Dec 19 · <a href="https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/">blogs.gnome.org</a> | <a href="https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal">lobsters</a></p>
+<br clear="all" />
+
 <h2>Felix Zumstein Releases xlwings Studio as a Python Successor to Excel VBA</h2>
 <a name="story-30786"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.xlwings.org%2F_astro%2Flanding-page.BWhbOI0O_Zuq5je.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Felix Zumstein has released xlwings Studio, an Office.js add-in that allows users to run Python directly inside Excel using WebAssembly and Pyodide. Designed as a modern successor to Excel VBA, the tool combines Python script automation, custom user-defined functions, and event handling within standard workbook files.</p><p>Developed over thirteen years through earlier iterations like classic xlwings and server-side setups, the tool leverages browser sandboxing for security while integrating advanced features like an AI coding assistant, a pytest runner, and static type checking. It aims to match VBA's core strengths while providing modern developer workflows.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30679"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgit.sr.ht%2F~lioploum%2Foffpunk%2Fblob%2FHEAD%2Fscreenshots%2F2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer and writer Ploum reflects on five years of using offpunk, an offline-first command-line browser he adapted for web and RSS reading. Over five years, his local cache grew to nearly 100 gigabytes, capturing text, articles, and pre-fetched links from various protocols including HTTPS, Gemini, and Gopher.</p><p>An analysis of the cache revealed that traditional media sites like local news portals consumed a disproportionate amount of space despite being barely skimmed, prompting selective cleanups. Ploum notes that the distraction-free offline browsing setup successfully reduced screen fatigue, achieving his long-term goal of fostering mindful reading habits.</p>
 <p>Dec 18 · <a href="https://ploum.net/2026-12-17-5years-offpunk.html">ploum.net</a> | <a href="https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing">lobsters</a></p>
-<br clear="all" />
-
-<h2>Offpunk Offline-First Command-Line Browser</h2>
-<p>Offpunk is a command-line browser designed for offline use, enabling users to access the web, Gemini, and Gopher protocols, as well as subscribe to RSS feeds directly from their terminal. Created by Lionel Dricot, the software focuses on offline workflows, synchronization, and bookmark management.</p><p>The project incorporates independent utility components including netcache, ansicat, and openk, and supports community-contributed workflows alongside integration projects like Neopunk. Documentation and installation guides provide setup instructions for users looking to manage content consumption entirely through text-based interfaces.</p>
-<p>Dec 18 · <a href="https://offpunk.net/index.html">offpunk.net</a> | <a href="https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line">lobsters</a></p>
 <br clear="all" />
 
 ---

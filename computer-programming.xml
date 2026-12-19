@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Flatpak STF Finalizes Terminal Intent Specification</title>
+    <link href="https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/" rel="alternate" />
+    <id>https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/::v242</id>
+    <published>2026-12-19T13:29:00+00:00</published>
+    <updated>2026-12-19T13:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblogs.gnome.org%2Fignapk%2Ffiles%2F2026%2F12%2Ffinal-settings-default-terminal-825x510.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/">blogs.gnome.org</a> | <a href="https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal">lobsters</a></small></p><hr/><p>Ignacy Kuchciński’s update details the finalization and acceptance of the freedesktop.org Terminal Intent specification under the Flatpak STF initiative. GLib 2.91.0 has merged support for the standard, enabling system-wide default terminal changes and integration across various GNOME components including Settings, Shell, and Ptyxis.</p><p>Additional implementations for GNOME Console and Files remain under review. The project provides a custom GNOME OS testing image and nightly app builds to help developers and users test terminal switching. As this phase concludes, developers plan to expand intent-based workflows to other desktop components.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogs.gnome.org%2Fignapk%2Ffiles%2F2026%2F12%2Ffinal-settings-default-terminal-825x510.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 19:33 UTC | #30792</small>]]></content>
+  </entry>
+  <entry>
     <title>Felix Zumstein Releases xlwings Studio as a Python Successor to Excel VBA</title>
     <link href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor" rel="alternate" />
     <id>https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor::v242</id>
