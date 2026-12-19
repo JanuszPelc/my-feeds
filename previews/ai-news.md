@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Unsloth Adds Support for Meta Muse Glimmer 1.5 with Faster Inference and GRPO Training</h2>
+<p>Unsloth's latest beta release (v0.1.938-beta) adds support for Meta's Muse Glimmer 1.5, a 30B dense vision model that runs in 18 GB of RAM at up to 170 tokens/s on a single RTX 5090, with over 1 million tokens of context. The update also lists speedups of 2× for DeepSeek V4 and Qwen4, 1.4× for Mistral 5 and 1.3× for Muse.</p><p>Other changes include GRPO training on the Train page with built-in rewards, and 250+ bug fixes across training, inference, model reloading and the interface. Mistral 5 Nano NemoChonk activates 6.7B of its 95B parameters per token at 172 tokens/s. Independent testing has put Muse Glimmer's VRAM floor nearer 24 GB than Unsloth's 18 GB figure.</p>
+<p>Dec 19 · <a href="https://unsloth.ai/docs/new/changelog#meta-muse-glimmer">unsloth.ai</a></p>
+<br clear="all" />
+
 <h2>Google AI Researcher Neel Nanda Resigns Over Safety Concerns</h2>
 <p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p>
 <p>Dec 19 · <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30603"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.technologynews.uk%2Fwp-content%2Fuploads%2F2026%2F04%2FChatGPT-Image-Apr-29-2026-12_16_02-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>No-code AI builder Lovable has introduced native iOS and Android app development across all subscription plans, allowing users to create software for app store distribution using prompt-based instructions. The feature builds on the platform's existing web development tools to support complete application creation and deployment.</p><p>Built using Expo and React Native, the functionality integrates backend setup, testing, and app store submission steps into a single workflow. Users can test apps on personal devices and address review feedback directly through prompts, placing Lovable in competition with platforms like Replit in the mobile development space.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/">techcrunch.com</a> | <a href="https://lovable.dev/mobile-apps">lovable.dev</a></p>
-<br clear="all" />
-
-<h2>Anthropic Updates Claude with Voice-Triggered Tasks and Dictation</h2>
-<a name="story-30605"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvoicedash.ai%2Fwp-content%2Fuploads%2F2026%2F07%2Fclaud-voice-input.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic has updated its Claude assistant with enhanced voice capabilities, allowing users to trigger complex tasks like document creation, spreadsheet updates, and presentations using voice commands. The update also introduces a dictation feature, a Quick Write mode for drafting and refining messages, and live translation across dozens of languages.</p><p>The release arrives amid a broader industry push for real-time voice AI features among major tech competitors. Anthropic confirmed that audio data is not stored or used for model training, with the new dictation and task features rolled out across various pricing tiers on mobile and desktop platforms.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
