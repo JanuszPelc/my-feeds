@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Hamel Husain and Antaripa Saha Analyze Flaws in Public AI Benchmarks</h2>
+<a name="story-30732"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhamel.dev%2Fblog%2Fposts%2Fbenchmarks%2Fimages%2Faa-index.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hamel Husain and Antaripa Saha examine public artificial intelligence benchmarks, arguing that widely cited metrics often suffer from severe flaws including faulty graders, incorrect answer keys, and misaligned incentives. They demonstrate that these issues can mislead companies and researchers into selecting suboptimal models based on inflated scores.</p><p>To uncover these discrepancies, the authors recommend inspecting agent traces rather than trusting aggregate leaderboards at face value. They urge organizations to develop internal product evaluations tailored to specific use cases instead of relying on flawed third-party testing frameworks that encourage gaming the system.</p>
+<p>Dec 19 · <a href="https://hamel.dev/blog/posts/benchmarks/">hamel.dev</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yo0dmy/lies_damned_lies_and_ai_benchmarks/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=50948647">hacker news</a></p>
+<br clear="all" />
+
 <h2>Robinhood Launches Trading Integration for ChatGPT, Muse, and Grok Bot Plugins</h2>
 <p>Robinhood has introduced new plugins enabling its roughly 30 million US customers to trade equities, options, and cryptocurrencies directly through artificial intelligence assistants including ChatGPT, Muse, and Grok Bot. The system connects external AI agents to Robinhood's trading infrastructure using a Model Context Protocol server.</p><p>While trades executed via Muse and ChatGPT require manual human confirmation, Grok Bot users are given the option to bypass human approval for transactions. The integration allows users to conduct asset research, review portfolios, and place trades using dedicated sub-accounts funded separately from their main balances.</p>
 <p>Dec 18 · <a href="https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725">ft.com</a> | <a href="https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/">robinhood.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30581"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fentryandexitbarriers-230408190519-4e31ebd2%2F75%2FEntry-and-Exit-Barriers-pptx-4-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A new report from research non-profit Transluce finds that external evaluators lack the necessary access to thoroughly test consumer AI chatbots for risks like mental health impacts and addiction. Technical and legal barriers imposed by frontier labs prevent automated testing of products currently used by billions of people.</p><p>While some labs grant limited access for alignment research, independent safety evaluations remain rare and restricted. Transluce advocates for technical and legal safe harbors to allow accredited evaluators special access, noting that current internal testing leaves the public vulnerable to unverified risks.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/">techcrunch.com</a> | <a href="https://transluce.org/barriers">transluce.org</a></p>
-<br clear="all" />
-
-<h2>Google Requires Third-Party AI Agents to Use Workspace MCP Servers, With 30-Day Data Retention Limit</h2>
-<a name="story-30539"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftecadrise.ai%2Fimages%2Fblog%2Fgoogle-workspace-cli-architecture-diagram.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google's new Workspace AI Tools Addendum requires AI-driven tools accessing Gmail, Drive, and other Workspace data to connect through Google's Model Context Protocol (MCP) servers or the Workspace CLI rather than calling APIs directly, with enforcement starting February 1, 2027. Derived data such as vector embeddings, memory indexes, and user profiles may be retained for no more than 30 days.</p><p>From April 1, 2027, the free Standard Tier caps MCP usage at 5,000 requests per day per project per product, while the paid Scaled Tier bills Gmail, Calendar, and Drive MCP calls from the first request; Google says over 99% of developers fall within the free tier. User data can't be used for model training and must be deleted when access is revoked. Internal company agents are exempt, and it's unclear whether existing Claude or ChatGPT connectors need changes.</p>
-<p>Dec 17 · <a href="https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/">androidauthority.com</a> | <a href="https://workspace.google.com/terms/ai-tools">workspace.google.com</a></p>
 <br clear="all" />
 
 ---
