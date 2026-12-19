@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Microsoft Accelerates Post-Quantum Cryptography Timeline to 2027</h2>
+<a name="story-30729"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthequantuminsider.com%2Fwp-content%2Fuploads%2F2025%2F08%2FQSP-Roadmap-1024x483.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microsoft has accelerated its timeline to transition critical products and services to post-quantum cryptography to the end of 2027. The company cited an AI-accelerated threat landscape where artificial intelligence can discover new mathematical attacks on current encryption algorithms, pushing the tech industry toward faster adoption of quantum-resistant standards.</p><p>Alongside the timeline shift, Microsoft joined the Linux Foundation’s Post-Quantum Cryptography Alliance and a joint statement with major technology firms backing rapid implementation. The migration will utilize hybrid cryptography, combining classical and post-quantum algorithms to maintain security and flexibility as industry standards continue to evolve.</p>
+<p>Dec 19 · <a href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/">cyberscoop.com</a> | <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">microsoft.com</a></p>
+<br clear="all" />
+
 <h2>Binance and FBI Link CITA Lab to Record $6.3 Billion Crypto Heist</h2>
 <a name="story-30720"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.disruptionbanking.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcita-lab.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Binance has identified CITA Lab as the startup that used a fake job interview to target a staffer ahead of its record $6.3 billion cryptocurrency heist. Concurrently, federal investigators and the FBI have classified CITA Lab as a front operation for North Korea's TraderTraitor hacking collective.</p><p>The elaborate recruitment scheme involved fictitious company representatives who tricked software engineers into executing malicious code disguised as routine coding assessments. This sophisticated operation highlights how state-sponsored threat actors increasingly weaponize professional networking and employment processes to infiltrate high-value financial institutions and execute massive digital asset thefts.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30615"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.xenospectrum.com%2Flarge_french_supermarket_refrigeration_cyberattack_ccd4fd0e3a.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Operational technology (OT) systems, unlike conventional IT, interact with the physical world, governing everything from home smart appliances to critical infrastructure like water utilities, hospitals, and supermarket refrigerators. Recent cyber attacks across Europe targeting unpatched refrigeration controllers highlight the physical risks posed by insecure OT networks.</p><p>Many operational technology devices remain vulnerable due to outdated software, default passwords, and public internet exposure. Securing these vital systems requires robust asset management, timely security patches, and restricting remote access through phishing-resistant multi-factor authentication to prevent disruptions in essential public services.</p>
 <p>Dec 17 · <a href="https://theconversation.com/what-is-operational-technology-how-hackers-can-hit-the-tech-that-runs-our-daily-lives-296275">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Citizen Lab Discovers Candiru Zero-Click Exploit Targeting Android WeChat Users</h2>
-<a name="story-30564"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.digitalxraid.com%2Fwp-content%2Fuploads%2F2025%2F06%2Fwhat-is-a-zero-click-exploit-attack-1080x475.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers at The Citizen Lab discovered a sophisticated zero-click exploit chain linked to spyware firm Candiru that targeted Android users of WeChat. The attack leveraged semantic and logic bugs through malicious friend requests, allowing remote code execution without user interaction beyond simply opening the application.</p><p>Logs from an exposed server suggested the infrastructure was used to test exploits against devices in Israel, Finland, China, and Yemen. Tencent implemented server-side fixes and client updates after being notified, though researchers warn that AI-assisted vulnerability discovery in widely used third-party apps poses growing security challenges.</p>
-<p>Dec 17 · <a href="https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/">wired.com</a> | <a href="https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/">citizenlab.ca</a></p>
 <br clear="all" />
 
 ---

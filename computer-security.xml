@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Microsoft Accelerates Post-Quantum Cryptography Timeline to 2027</title>
+    <link href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/" rel="alternate" />
+    <id>https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/::v242</id>
+    <published>2026-12-19T01:13:00+00:00</published>
+    <updated>2026-12-19T01:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthequantuminsider.com%2Fwp-content%2Fuploads%2F2025%2F08%2FQSP-Roadmap-1024x483.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/">cyberscoop.com</a> | <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">microsoft.com</a></small></p><hr/><p>Microsoft has accelerated its timeline to transition critical products and services to post-quantum cryptography to the end of 2027. The company cited an AI-accelerated threat landscape where artificial intelligence can discover new mathematical attacks on current encryption algorithms, pushing the tech industry toward faster adoption of quantum-resistant standards.</p><p>Alongside the timeline shift, Microsoft joined the Linux Foundation’s Post-Quantum Cryptography Alliance and a joint statement with major technology firms backing rapid implementation. The migration will utilize hybrid cryptography, combining classical and post-quantum algorithms to maintain security and flexibility as industry standards continue to evolve.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthequantuminsider.com%2Fwp-content%2Fuploads%2F2025%2F08%2FQSP-Roadmap-1024x483.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 06:46 UTC | #30729 | t69</small>]]></content>
+  </entry>
+  <entry>
     <title>Binance and FBI Link CITA Lab to Record $6.3 Billion Crypto Heist</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance" rel="alternate" />
     <id>https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance::v242</id>
