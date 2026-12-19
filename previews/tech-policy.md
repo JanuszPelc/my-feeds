@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Gannon Ken Van Dyke Convicted of Wire Fraud in Polymarket Insider Trading Trial</h2>
+<p>A federal jury convicted US special forces soldier Gannon Ken Van Dyke of wire fraud after he used classified military information about the capture of Venezuelan president Nicolás Maduro to profit on Polymarket. However, the jury acquitted him on commodities fraud and other charges in a split verdict.</p><p>The outcome deals a blow to federal efforts to apply existing financial laws to prediction markets. While the wire fraud conviction is a significant win, the acquittals on commodities charges complicate regulatory disputes over whether these rapidly growing online betting platforms should be overseen by federal financial regulators or treated strictly as gambling.</p>
+<p>Dec 19 · <a href="https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/">wired.com</a> | <a href="https://www.justice.gov/usao-sdny/pr/statement-deputy-us-attorney-sean-s-buckley-conviction-gannon-ken-van-dyke">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yol6ux/soldier_acquitted_of_insider_trading_charges_in/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Jensen Huang Opposed Biden Administration AI Export Controls, Reports Show</h2>
 <a name="story-30747"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fcms.ipressroom.com%2F219%2Ffiles%2F20237%2Fnvidia-gh200-platform.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New accounts reveal that Nvidia Chief Executive Jensen Huang aggressively campaigned against the Biden administration’s export controls, including a January 2025 call pushing back against the proposed AI diffusion rule. Nvidia general counsel Tim Teter also criticized the regulatory plan as policy malpractice during the dispute.</p><p>The disclosures highlight intense lobbying efforts by the chipmaker against sweeping last-minute restrictions designed to curb advanced artificial intelligence technology exports. These regulatory battles underscore ongoing tensions between major technology companies and federal authorities regarding global trade policies for critical semiconductor hardware.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30616"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F642f23e5f54b794300ac12a6%2F68911f90b69728dcc9b5db99_ZMVCbl1hW7aIKUPNL1dmPrvkmEDb_Z6_JWt9ZOzkFIM.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AT&amp;T has agreed to pay $59 million to settle allegations from 43 state attorneys general that it failed to adequately protect customer data. The multistate investigation focused on a massive 2019–2020 security breach affecting over 70 million records, as well as a subsequent breach that occurred in 2024.</p><p>Under the terms of the agreement, the telecommunications company must also significantly strengthen its internal data-security practices, including enhanced incident response and data-loss prevention protocols. The settlement resolves claims regarding how the company handled consumer information and delayed notifications during the major cyber incidents.</p>
 <p>Dec 18 · <a href="https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254">wsj.com</a> | <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-59-million-settlement-att-over-data-breaches">oag.ca.gov</a></p>
-<br clear="all" />
-
-<h2>Nvidia Proposes New Revenue-Sharing Terms for Non-US Cloud Providers</h2>
-<a name="story-30622"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84248cc5-37f4-47cf-a2d6-7c29d5a9d823_1200x916.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia has reportedly begun proposing a new business model for non-US cloud providers that involves multi-year commitments. Under the proposed terms, Nvidia would retain hardware ownership, take the first five-dollar-per-hour rental fee, and split any revenue exceeding eight dollars per hour with the cloud operators.</p><p>This framework serves to curb unauthorized chip diversion and manage overseas deployments, particularly for advanced architectures like Vera Rubin. By maintaining direct ownership and enforcing strict pricing tiers, Nvidia aims to tighten oversight of its high-performance artificial intelligence infrastructure outside the United States.</p>
-<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Meta to Use Muse AI Conversations for Ad Targeting on Facebook and Instagram</h2>
+<a name="story-30750"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.tradersunion.com%2Fimages%2Fregional-news%2Fcustom-by-date%2F2026%2F12%2F19%2F4781753.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta is introducing an optional feature called Interests that allows its Muse AI agent to share summaries of user conversations and shopping preferences with Facebook and Instagram. The new connector aims to integrate personal AI interactions into the company's core advertising and ad personalization systems.</p><p>The feature is enabled by default for new accounts, while existing users can opt in, with sensitive topics like politics excluded. Although Meta committed to keeping the tool optional, executives have not ruled out potential future pricing or feature tiering for privacy-conscious users who disable data sharing.</p>
+<p>Dec 19 · <a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy">axios.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;Google AI Researcher Neel Nanda Resigns Over Safety Concerns</h2>
 <p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p>
 <p>Dec 19 · <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30556"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2022%2F05%2F02%2F17%2F25%2Ftiktok-7170115_1280.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The European Commission has fined TikTok €1.91 billion for violating the Digital Services Act due to addictive design features like infinite scrolling and autoplay. Regulators stated that these mechanisms function similarly to a slot machine, encouraging compulsive use and posing physical and mental well-being risks to minors and adults alike.</p><p>In addition to the record penalty, the platform must disable key addictive elements, introduce effective screen time breaks, and restrict nighttime access for minors. TikTok strongly disagreed with the decision and announced plans to appeal it before European courts, criticizing the ruling as politically motivated.</p>
 <p>Dec 17 · <a href="https://www.independent.ie/business/tiktok-hit-with-record-1.9bn-eu-fine-for-slot-machine-style-addictive-algorithms/a/166353153.html">independent.ie</a> | <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854">ec.europa.eu</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-consumer.png" width="28" align="texttop" /> &nbsp;Own Your Phone Campaign Pushes for EU Device Ownership Legislation</h2>
-<a name="story-30534"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ownyourphone.org%2Fhero-phone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Own Your Phone campaign is preparing a European Citizens' Initiative to demand binding European Union legislation that guarantees unhindered bootloader unlocking and software freedom on consumer hardware. The initiative aims to combat planned obsolescence, reduce electronic waste, and restore true digital property rights for device purchasers.</p><p>Activists argue that locked bootloaders and closed hardware attestations, such as Google Play Integrity, prevent users from installing alternative operating systems and accessing essential banking or public services. By requiring unconditional bootloader unlocking and banning restrictions, the campaign seeks to protect independent developers and extend device longevity.</p>
-<p>Dec 17 · <a href="https://www.ownyourphone.org/">ownyourphone.org</a> | <a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50925154">hacker news</a></p>
 <br clear="all" />
 
 ---
