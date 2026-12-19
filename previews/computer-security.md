@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Prosody Explains XMPP Channel Binding and Security Updates</h2>
+<a name="story-30795"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fq%2Fquoll00%2F20220812%2F20220812065541.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Prosody Team published an informational guide regarding channel binding, a security feature that cryptographically ties authentication to a TLS connection to detect man-in-the-middle attacks. Recent updates to clients like Conversations have enabled channel binding by default, prompting users and operators to understand its requirements and operational constraints.</p><p>Channel binding functions automatically in Prosody 13.0 and later under default configurations, provided TLS termination and credential verification occur directly within the server rather than via external services. While it provides robust protection against certificate compromises, deployments utilizing external authentication or proxy offloading may require configuration adjustments or disabling the requirement in client applications.</p>
+<p>Dec 19 · <a href="https://blog.prosody.im/channel-binding/">blog.prosody.im</a> | <a href="https://lobste.rs/s/vvvp9q/xmpp_channel_binding">lobsters</a></p>
+<br clear="all" />
+
 <h2>Wall Street Journal Reports Surge in AI-Assisted Cyberattacks and Executive Precautions</h2>
 <a name="story-30763"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techbuzz.ai%2Fcdn-cgi%2Fimage%2Fwidth%3D1200%2Cheight%3D1200%2Cquality%3D80%2Cformat%3Dauto%2Cfit%3Dcover%2Fhttps%3A%2F%2Fcharming-card-d91ad3487b.media.strapiapp.com%2Ffile_3bc0039545.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amid a sharp increase in cyberattacks, corporate executives are adopting unconventional defensive measures, including hiring professional negotiators and printing critical company records on physical paper. According to cybersecurity firm CrowdStrike, AI-assisted intrusions surged significantly between July and November, reflecting a dramatic escalation in automated digital threats.</p><p>The findings highlight growing concern among corporate leadership regarding sophisticated threat actors and autonomous attack frameworks. Security experts note that the volume of such incidents far exceeds public disclosures, prompting businesses to reassess their operational security and contingency planning against modern cyber risks.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Geomys Announces Magnolia Free Post-Quantum Certification Authority</h2>
 <p>Geomys has announced Magnolia, a public post-quantum certification authority operated from Europe. The service will issue Merkle Tree Certificates globally through the ACME protocol for free and without requiring a separate sign-up, aiming to facilitate the internet's necessary and urgent transition to quantum-safe cryptographic algorithms.</p><p>Developed by a team of web public key infrastructure veterans, Magnolia leverages Crypto4A hardware security modules featuring post-quantum attestation capabilities. The European-operated infrastructure intends to enhance resilience, reduce single points of failure, and participate in Chrome’s Quantum Resistant Root Program as an independent certificate authority.</p>
 <p>Dec 18 · <a href="https://blog.magnolia-ca.eu/hello/">blog.magnolia-ca.eu</a> | <a href="https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50942178">hacker news</a></p>
-<br clear="all" />
-
-<h2>US Megabanks Face AI-Fueled Cyberattacks Linked to Chinese State Actors</h2>
-<a name="story-30642"><img src="https://wsrv.nl/?url=https%3A%2F%2Fglance-web.glance-cdn.com%2FAI_Trends_for_2030_The_Future_of_Generative_AI_3_7624fc4dcf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Several major United States financial institutions suspect that Chinese state-backed actors are orchestrating a wave of sophisticated, artificial intelligence-fueled cyberattacks. People familiar with the matter report that these advanced digital intrusions have increasingly targeted major banks, prompting heightened security concerns across the American financial sector.</p><p>Investigators indicate that the primary objective behind the campaign appears to be gathering intelligence on the United States financial system rather than executing direct financial thefts or system disruptions. As threat actors rapidly adopt AI tools to enhance their capabilities, regulatory agencies and lenders are intensifying defensive measures.</p>
-<p>Dec 18 · <a href="https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytPCYW&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---
