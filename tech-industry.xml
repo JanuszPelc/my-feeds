@@ -3,9 +3,27 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-19T01:12:00+00:00</updated>
+  <updated>2026-12-19T02:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Cybersecurity Leaders Face Severe Burnout Amid Surge in AI-Driven Attacks</title>
+    <link href="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/::v242</id>
+    <published>2026-12-19T02:46:00+00:00</published>
+    <updated>2026-12-19T02:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsupermarket-hack-2309357844.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/">techcrunch.com</a></small></p><hr/><p>Cybersecurity leaders across corporate, government, and defense sectors are experiencing severe burnout and exhaustion due to an unprecedented surge in AI-driven cyberattacks. These automated threats are rapidly overwhelming security teams, draining corporate resources, and exposing long-standing technological vulnerabilities across a wide range of global networks.</p><p>The rapid proliferation of open-source autonomous hacking frameworks has drastically accelerated the frequency and scale of incidents, leaving organizations struggling with severe talent shortages, delayed patches, and structural limitations that industry experts warn will continue to worsen throughout the coming year.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsupermarket-hack-2309357844.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 08:10 UTC | #30756</small>]]></content>
+  </entry>
+  <entry>
+    <title>OpenAI Reverses Safety Team Reorganization and Restores Mark Chen's Oversight</title>
+    <link href="https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=Vg3AQX&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=Vg3AQX&amp;reflink=desktopwebshare_permalink::v242</id>
+    <published>2026-12-19T01:17:00+00:00</published>
+    <updated>2026-12-19T01:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2024%2F06%2FCNBC.-OpenAI-Safety.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=Vg3AQX&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>OpenAI Chief Research Officer Mark Chen is reassuming direct oversight of the company's safety teams. This move reverses a summer restructuring that merged safety divisions into research following the departure of the previous safety head, a change that sparked internal clashes over model safeguards and third-party assessments.</p><p>The prior shake-up and subsequent friction highlighted ongoing tensions within the artificial intelligence lab regarding how to balance rapid product development with rigorous risk evaluation. By restoring Chen's direct management, leadership hopes to stabilize the safety apparatus and address researcher concerns regarding upcoming frontier models.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2024%2F06%2FCNBC.-OpenAI-Safety.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 07:59 UTC | #30733 | t57</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon Signs Deal With Zipline to Boost Drone Deliveries</title>
     <link href="https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html" rel="alternate" />

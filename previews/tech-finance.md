@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Anthropic Market Capitalization Exceeds $2 Trillion Following 12% Stock Gain</h2>
+<a name="story-30735"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.time.com%2Fv3%2Fassets%2Fbltea6093859af6183b%2Fblt13016fdd3984a3a5%2F6ab1aae2d5c34f3013bc33e2%2FGettyImages-2278736579.jpg%3Fbranch%3Dproduction%26width%3D1080%26quality%3D75%26auto%3Dwebp%26crop%3D3%3A2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic shares surged 12% to close above a $2 trillion market capitalization for the first time. This milestone follows a broader rebound in investor confidence regarding the artificial intelligence sector and precedes the company's scheduled entry into the Nasdaq-100 index.</p><p>Piper Sandler recently initiated coverage of the stock with an overweight rating and a $170 price target, highlighting strong enterprise market positioning and future monetization potential. The artificial intelligence firm previously completed a record initial public offering in November.</p>
+<p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>Current Research Labs in Talks to Raise $200 Million at $2.5 Billion Valuation</h2>
 <p>Artificial intelligence startup Current Research Labs, founded by researchers from institutions including Harvard, Stanford, and Carnegie Mellon, is reportedly in discussions to secure over $200 million in a new funding round. The financing talks place the company's valuation at approximately $2.5 billion.</p><p>The startup features founders who previously helped pioneer technology aimed at reducing the costs associated with building AI chatbots. This fundraising effort highlights continued investor appetite for high-value artificial intelligence ventures founded by academic and industry researchers, amidst a broader wave of capital deployments into specialized labs.</p>
 <p>Dec 18 · <a href="https://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/">forbes.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30464"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgNR8-QKfBjoO8ExX2sUBd9AialEweBHZ6cyFKlqlwGDSx415czYWHFUBBK-5DfGvKR1e3XAAgxN8FgBwVcyW2niKjiAjN3kGvKpCCCs0Bzh_DyZe8CRKvKyDEQUAmyyGvAuKh5mXEaW6Xg1-8NIXYKcX9po0bULi2pHDI6_LklWHOnNjXTrVuvJ43vuvk%3Dw635-h640-rw&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US-listed public companies raised a record $318 billion through share sales in 2026, surpassing the previous peak of $285 billion set in 2020. This historic surge in equity fundraising was heavily driven by technology firms rushing to secure capital to fund ambitious artificial intelligence spending plans and large-scale infrastructure projects.</p><p>The unprecedented volume of equity issuance sets a notably high bar for financial markets heading into 2027. Market participants and analysts suggest that matching this level of fundraising will prove challenging, as tech sector capital expenditure demands continue to evolve and influence broader market liquidity and corporate financing strategies.</p>
 <p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/tech-s-318-billion-us-share-sale-record-sets-high-bar-for-2027">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>AppLovin Offers $1.5 Billion to Acquire French Adtech Firm Criteo</h2>
-<a name="story-30456"><img src="https://wsrv.nl/?url=https%3A%2F%2Fapp2top.ru%2Fwp-content%2Fuploads%2F2025%2F02%2FAppLovin.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AppLovin has made a binding cash offer to acquire Paris-based advertising technology firm Criteo for $27.50 per share. The transaction values Criteo at approximately $1.5 billion in equity as the U.S.-based company looks to expand its footprint in the European market.</p><p>The proposed acquisition aligns with AppLovin's broader strategic growth plans within the digital advertising sector. Further details regarding the terms, put option agreements, and completion timelines are outlined in official regulatory filings submitted by both companies.</p>
-<p>Dec 16 · <a href="https://www.reuters.com/legal/transactional/applovin-offers-about-15-billion-french-adtech-firm-criteo-2026-12-16/">reuters.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/2144230/000119312526498574/d182469d425.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Cybersecurity Leaders Face Severe Burnout Amid Surge in AI-Driven Attacks</h2>
+<a name="story-30756"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsupermarket-hack-2309357844.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cybersecurity leaders across corporate, government, and defense sectors are experiencing severe burnout and exhaustion due to an unprecedented surge in AI-driven cyberattacks. These automated threats are rapidly overwhelming security teams, draining corporate resources, and exposing long-standing technological vulnerabilities across a wide range of global networks.</p><p>The rapid proliferation of open-source autonomous hacking frameworks has drastically accelerated the frequency and scale of incidents, leaving organizations struggling with severe talent shortages, delayed patches, and structural limitations that industry experts warn will continue to worsen throughout the coming year.</p>
+<p>Dec 19 · <a href="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/">techcrunch.com</a></p>
+<br clear="all" />
+
+<h2>OpenAI Reverses Safety Team Reorganization and Restores Mark Chen&#x27;s Oversight</h2>
+<a name="story-30733"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2024%2F06%2FCNBC.-OpenAI-Safety.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI Chief Research Officer Mark Chen is reassuming direct oversight of the company's safety teams. This move reverses a summer restructuring that merged safety divisions into research following the departure of the previous safety head, a change that sparked internal clashes over model safeguards and third-party assessments.</p><p>The prior shake-up and subsequent friction highlighted ongoing tensions within the artificial intelligence lab regarding how to balance rapid product development with rigorous risk evaluation. By restoring Chen's direct management, leadership hopes to stabilize the safety apparatus and address researcher concerns regarding upcoming frontier models.</p>
+<p>Dec 19 · <a href="https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=Vg3AQX&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Signs Deal With Zipline to Boost Drone Deliveries</h2>
 <a name="story-30727"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.slashgear.com%2Fimg%2Fgallery%2F5-amazon-features-that-will-change-the-way-you-shop-online%2Fl-intro-1678234875.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon has signed an agreement with rival drone delivery company Zipline to handle orders for its ultrafast Amazon Now service and select same-day sites beginning next year. The partnership marks a notable shift for the e-commerce giant, which has previously relied exclusively on its proprietary Prime Air drone fleet.</p><p>Zipline will complement Amazon's existing operations by providing additional delivery capacity. Founded in 2014, Zipline has completed millions of commercial deliveries and recently closed a large funding round. Meanwhile, Amazon's Prime Air continues its own expansion across multiple U.S. states despite prior regulatory hurdles and technological challenges.</p>
@@ -79,18 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30660"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.scoutmotors.com%2Fwp-content%2Fuploads%2F2025%2F03%2Fscout-factory-paintshop-feb25-2048x1136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Scout Motors is investing an additional $800 million to expand its South Carolina manufacturing plant to build a new off-road-capable Audi vehicle. The agreement marks the first time an Audi model will be manufactured in the United States and introduces Scout in a contract manufacturing role.</p><p>The upcoming vehicle will combine Audi’s luxury design with the vehicle platform developed by Scout Motors. Production is scheduled to begin around the turn of the decade, helping Audi expand its U.S. market presence and avoid import tariffs while Scout continues preparations for its own branded trucks and SUVs.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/">techcrunch.com</a> | <a href="https://www.scoutmotors.com/newsroom/scout-motors-to-manufacture-all-new-audi-vehicle-for-the-u-s-market-at-its-south-carolina-production-center">scoutmotors.com</a></p>
-<br clear="all" />
-
-<h2>Tesla Cybercab Crashes into Barrier in Texas Amid Robotaxi Expansion</h2>
-<a name="story-30659"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.headtopics.com%2Fimages%2F2026%2F12%2F17%2Fyahoofinanceca%2Ftesla-faces-robotaxi-setback-with-crash-in-round-r-tesla-faces-robotaxi-setback-with-crash-in-round-r-1F9EDFEF5A9C37F37E58880CAF1DD14D.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A passengerless Tesla Cybercab crashed into a barrier near Austin, Texas, after taking evasive action to avoid a potential collision. The single-vehicle incident resulted in no injuries, though it prompted inquiries from the National Highway Traffic Safety Administration as police review video footage of the event.</p><p>Following the crash, customer logs and tracking data indicate that Tesla temporarily suspended its robotaxi service in the Round Rock area, while operations continue elsewhere in Austin, Dallas, and Miami. The crash occurred shortly after Tesla rolled out commercial rides for the pedal-free, steering-wheel-free vehicle.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Deel Launches Termination Service for International Employees</h2>
-<a name="story-30631"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhelp.letsdeel.com%2Fhc%2Farticle_attachments%2F35765666932497&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Global HR platform Deel has launched a new termination service designed to negotiate employee departures and manage legal disputes for companies using its employer-of-record platform. For an annual fee equivalent to 5% of gross salaries, the service covers negotiated settlements and legal costs up to $75,000 per employee.</p><p>The product release sparked immediate online criticism, with critics describing it as "layoffs as a service" and questioning the commercial incentives of a platform that handles worker dismissals on behalf of paying corporate clients while promising fair exits. CEO Alex Bouaziz later acknowledged that the celebratory tone of the initial announcement was inappropriate.</p>
-<p>Dec 18 · <a href="https://www.calcalistech.com/ctechnews/article/t29mbzsst">calcalistech.com</a> | <a href="https://www.deel.com/blog/deel-termination-service/">deel.com</a></p>
 <br clear="all" />
 
 ---

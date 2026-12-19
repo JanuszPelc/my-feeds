@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Blind Programmer Quin Explains How Code Sounds and Appears in Braille</h2>
+<a name="story-30771"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F4ETgAMYxRAA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A completely blind software developer details their daily programming workflow, explaining how screen readers like NVDA read code aloud at high speeds with customized punctuation rules and pitch-based audio cues that indicate line indentation levels without cluttering the audio stream.</p><p>Rather than visualizing standard text or ASCII, the author mentally processes code using a hybrid of six-dot braille systems, combining English Braille, Unified English Braille, and Nemeth math codes, while relying on lightweight editors and command-line search tools rather than modern autocomplete environments.</p>
+<p>Dec 19 · <a href="https://quin.fyi/posts/what-code-looks-like.html">quin.fyi</a> | <a href="https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind">lobsters</a></p>
+<br clear="all" />
+
 <h2>EFF Calls on Google to Let Everyone Turn Off AI in Search and Releases Blocker Extension</h2>
 <a name="story-30736"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fjust-the-lynx-banner-2_1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following a settlement in which Google agreed to let schools disable AI features in search, the Electronic Frontier Foundation urged the company to extend that option to all users. The organization criticized Google's AI integration as self-preferencing and released a browser extension that blocks AI overviews on Google and Bing.</p><p>The open-source extension, named Just the Links, operates across multiple browsers on desktop and mobile devices without collecting or sharing user data. While the EFF views the tool as a helpful stopgap measure, it maintains that Google should provide a built-in, account-independent setting for universal control over search features.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>OpenCode v2.6.0 Replaces Electron with Rune and Adds Psychoscript GUI Plugins</h2>
 <p>OpenCode has released version 2.6.0, migrating its desktop application and web user interface from Electron to Rune to improve performance and reduce installer sizes. The update introduces experimental Psychoscript GUI plugins, a full-width automations workbench, and enhanced subagent delegation capabilities out of the box.</p><p>Additional changes include auto-compaction matching official provider limits, native tab tear-out, isolated sandboxed browser playback with mute controls, and smaller binary delta updates. The release also brings breaking changes, such as retiring the desktop beta channel, requiring updated GUI plugin imports, and mandating newer web browsers supporting WebAssembly JSPI.</p>
 <p>Dec 18 · <a href="https://opencode.ai/changelog/v2.6.0">opencode.ai</a> | <a href="https://news.ycombinator.com/item?id=50936753">hacker news</a></p>
-<br clear="all" />
-
-<h2>Artin Ghasivand Introduces HTC Haskell Typechecker</h2>
-<a name="story-30646"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FNR5xY.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Artin Ghasivand has introduced HTC, a new typechecker designed specifically for Haskell's surface language. The project aims to improve readability and maintain a strict one-to-one correspondence with an underlying formal type system developed alongside researchers Simon Peyton Jones and Richard Eisenberg.</p><p>HTC supports numerous advanced language extensions, including GADTs, ImpredicativeTypes, and RankNTypes. A notable feature is its ability to automatically generate and export detailed program derivation trees, which can be inspected recursively through an accompanying web application to assist language researchers and programmers.</p>
-<p>Dec 17 · <a href="https://artingh.com/posts/introducing-htc/index.html">artingh.com</a> | <a href="https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker">lobsters</a></p>
 <br clear="all" />
 
 ---
