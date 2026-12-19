@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-18T18:37:00+00:00</updated>
+  <updated>2026-12-19T00:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -63,8 +63,8 @@
     <link href="https://blog.magnolia-ca.eu/hello/" rel="alternate" />
     <id>https://blog.magnolia-ca.eu/hello/::v242</id>
     <published>2026-12-18T02:19:00+00:00</published>
-    <updated>2026-12-18T02:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.magnolia-ca.eu/hello/">blog.magnolia-ca.eu</a> | <a href="https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50942178">hacker news</a></small></p><hr/><p>Geomys has announced Magnolia, a public post-quantum certification authority operated from Europe. The service will issue Merkle Tree Certificates globally through the ACME protocol for free and without requiring a separate sign-up, aiming to facilitate the internet's necessary and urgent transition to quantum-safe cryptographic algorithms.</p><p>Developed by a team of web public key infrastructure veterans, Magnolia leverages Crypto4A hardware security modules featuring post-quantum attestation capabilities. The European-operated infrastructure intends to enhance resilience, reduce single points of failure, and participate in Chrome’s Quantum Resistant Root Program as an independent certificate authority.</p><hr/><small>18 Dec 2026, 12:38 UTC | #30673</small>]]></content>
+    <updated>2026-12-19T00:11:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.magnolia-ca.eu/hello/">blog.magnolia-ca.eu</a> | <a href="https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50942178">hacker news</a></small></p><hr/><p>Geomys has announced Magnolia, a public post-quantum certification authority operated from Europe. The service will issue Merkle Tree Certificates globally through the ACME protocol for free and without requiring a separate sign-up, aiming to facilitate the internet's necessary and urgent transition to quantum-safe cryptographic algorithms.</p><p>Developed by a team of web public key infrastructure veterans, Magnolia leverages Crypto4A hardware security modules featuring post-quantum attestation capabilities. The European-operated infrastructure intends to enhance resilience, reduce single points of failure, and participate in Chrome’s Quantum Resistant Root Program as an independent certificate authority.</p><hr/><small>18 Dec 2026, 12:38 UTC | #30673 | h13</small>]]></content>
   </entry>
   <entry>
     <title>US Megabanks Face AI-Fueled Cyberattacks Linked to Chinese State Actors</title>
