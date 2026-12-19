@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Modestas Valauskas Identifies Three Syntax Bugs in Anthropic Verified Rattle Parser</h2>
+<a name="story-30772"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage3.slideserve.com%2F5825229%2Fexample-parsing-process-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Modestas Valauskas identified three syntax bugs in Rattle, a Rust-like programming language recently released as a research preview by Anthropic. Despite Rattle featuring a formally verified parser, these issues cause valid code constructs to be incorrectly rejected due to discrepancies in the underlying specification.</p><p>The flaws involve a compiler hint placed before a character literal, a trait named after the contract keyword spec, and a target clause following generic bounds. These errors demonstrate that formal verification guarantees adherence to a specification, but cannot ensure the specification accurately reflects author intent.</p>
+<p>Dec 19 · <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">modulovalue.com</a> | <a href="https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50958822">hacker news</a></p>
+<br clear="all" />
+
 <h2>Blind Programmer Quin Explains How Code Sounds and Appears in Braille</h2>
 <a name="story-30771"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F4ETgAMYxRAA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A completely blind software developer details their daily programming workflow, explaining how screen readers like NVDA read code aloud at high speeds with customized punctuation rules and pitch-based audio cues that indicate line indentation levels without cluttering the audio stream.</p><p>Rather than visualizing standard text or ASCII, the author mentally processes code using a hybrid of six-dot braille systems, combining English Braille, Unified English Braille, and Nemeth math codes, while relying on lightweight editors and command-line search tools rather than modern autocomplete environments.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Devine Lu Linvega Discusses Software Preservation and Low-Power Computing at Øredev</h2>
 <p>Devine Lu Linvega, co-founder of the Hundred Rabbits art collective, delivered a talk at Øredev exploring software preservation from the perspective of low-power computing aboard a sailboat. He discussed how living with limited solar energy forced them to abandon resource-heavy modern engines and target older, simpler hardware platforms.</p><p>Linvega argued that piracy remains the most effective technology for software preservation, noting how proprietary software and corporate platform shifts routinely strand digital works. He also examined historical parallels in linguistic stability, comparing the enduring readability of ancient languages like Latin and Icelandic to frozen software standards.</p>
 <p>Dec 18 · <a href="https://www.youtube.com/watch?v=LctBimd4ewk">youtube.com</a> | <a href="https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev">lobsters</a></p>
-<br clear="all" />
-
-<h2>OpenCode v2.6.0 Replaces Electron with Rune and Adds Psychoscript GUI Plugins</h2>
-<p>OpenCode has released version 2.6.0, migrating its desktop application and web user interface from Electron to Rune to improve performance and reduce installer sizes. The update introduces experimental Psychoscript GUI plugins, a full-width automations workbench, and enhanced subagent delegation capabilities out of the box.</p><p>Additional changes include auto-compaction matching official provider limits, native tab tear-out, isolated sandboxed browser playback with mute controls, and smaller binary delta updates. The release also brings breaking changes, such as retiring the desktop beta channel, requiring updated GUI plugin imports, and mandating newer web browsers supporting WebAssembly JSPI.</p>
-<p>Dec 18 · <a href="https://opencode.ai/changelog/v2.6.0">opencode.ai</a> | <a href="https://news.ycombinator.com/item?id=50936753">hacker news</a></p>
 <br clear="all" />
 
 ---

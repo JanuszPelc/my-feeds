@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Elad Gil Outlines AI Predictions and 2027 Acceleration Trends</h2>
+<a name="story-30737"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21vw9q%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4f780e9c-1a0b-490b-aaa8-5d6f6b075dc5_1408x1408.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a new essay, investor and author Elad Gil examines the exponential compounding of artificial intelligence capabilities, contrasting rapid advancements by frontier labs with slower societal adoption and communication. He argues that 2027 will bring massive structural changes, dividing organizations between accelerated early adopters and traditional institutions.</p><p>The post forecasts the rise of default agentic swarms, increased cyber security threats driven by accessible nation-state-level capabilities, and sudden inflection points across scientific disciplines like biology and mathematics. Gil also emphasizes the importance of matching exponential valuations to genuinely exponential companies during this period of high turbulence.</p>
+<p>Dec 19 · <a href="https://blog.eladgil.com/p/ai-10x-in-2027">blog.eladgil.com</a></p>
+<br clear="all" />
+
 <h2>Colossal Biosciences Faces Scrutiny Over Dire Wolf Genetic Edits</h2>
 <a name="story-30751"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.siliconhillsnews.com%2Fwp-content%2Fuploads%2F2025%2F04%2FBenLamm_DW-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent New York Times investigation challenges Colossal Biosciences' claims regarding its debut of three "dire wolves" last year. Patent filings indicate that two of the animals contain only five genetic edits derived from domestic dogs rather than ancient dire wolf DNA, contradicting the startup's narrative of species revival.</p><p>The report also reveals health complications in a third cloned wolf and a previously undisclosed sibling that died shortly after birth. Meanwhile, Colossal recently sued a former co-inventor for alleged trade secret theft and unveiled a separate venture, Warhound, focused on engineering enhanced working dogs for military and police use.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30573"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F779080%2Foriginal%2Ffile-20261216-76-ius41t.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Various marine and terrestrial animal species, including Christmas tree worms, candy cane shrimp, and decorator crabs, possess physical traits or behaviors that coincidentally resemble festive symbols. These adaptations, such as spiral crowns or bioluminescent lures, serve critical survival functions like feeding, respiration, camouflage, and defense.</p><p>Evolutionary pressures drive these remarkable characteristics across diverse ecosystems, from coral reefs to deep-sea environments and caves. While these festive resemblances are entirely coincidental, they highlight the extraordinary complexity of natural adaptations developed over millions of years of evolution.</p>
 <p>Dec 17 · <a href="https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Three Candidate Exomoons Reported Orbiting Super-Jupiter STORM 58</h2>
-<a name="story-30570"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fau9v3WRsX4o%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Astronomers using the James Webb Space Telescope have identified three candidate exomoons orbiting STORM 58, an 8.5 Jupiter-mass planet located in the Orion Nebula. If confirmed through follow-up observations, these candidates would represent the first securely detected moons beyond our solar system, offering new targets for astrobiology and the search for alien life.</p><p>Because moons in our solar system like Europa and Titan can host subsurface oceans driven by tidal heating, researchers suspect exomoons could similarly provide habitable environments. However, distinguishing true exomoon transit signals from circumstellar dust disks remains challenging, and previous candidate claims have frequently faced challenges or refutations.</p>
-<p>Dec 17 · <a href="https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074">theconversation.com</a> | <a href="https://doi.org/10.3847/2041-8213/aec1da">doi.org</a></p>
 <br clear="all" />
 
 ---
