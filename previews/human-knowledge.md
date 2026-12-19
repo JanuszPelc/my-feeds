@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Study Links Dog Behavioral Traits to Human Psychological Genes</h2>
+<a name="story-30775"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A recent science roundup highlights new research showing that temperament and personality traits in dogs, such as boldness and sociability, share underlying genetic networks with humans. Other featured studies examine Neanderthal mortuary practices, bioluminescent wood engineering, and mortality rates among heavy metal musicians.</p><p>By sequencing the genomes of over a thousand retrievers, scientists linked canine behavioral patterns to human temperament gene sets. Additional research investigated cut marks on ancient Neanderthal bones, fungal colonization of structural wood for lighting, and data debunking the myth of higher mortality risks for rock drummers.</p>
+<p>Dec 19 · <a href="https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Elad Gil Outlines AI Predictions and 2027 Acceleration Trends</h2>
 <a name="story-30737"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21vw9q%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4f780e9c-1a0b-490b-aaa8-5d6f6b075dc5_1408x1408.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a new essay, investor and author Elad Gil examines the exponential compounding of artificial intelligence capabilities, contrasting rapid advancements by frontier labs with slower societal adoption and communication. He argues that 2027 will bring massive structural changes, dividing organizations between accelerated early adopters and traditional institutions.</p><p>The post forecasts the rise of default agentic swarms, increased cyber security threats driven by accessible nation-state-level capabilities, and sudden inflection points across scientific disciplines like biology and mathematics. Gil also emphasizes the importance of matching exponential valuations to genuinely exponential companies during this period of high turbulence.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30557"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai2-s2-public.s3.amazonaws.com%2Ffigures%2F2017-08-08%2F82700055476bc73d1105eb9782aa43cdf366323e%2F5-Figure1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tsinghua University mathematician Kaiyi Zhang has released a preprint detailing a classical, non-quantum algorithm designed to address the elliptic curve discrete logarithm problem. The theoretical method reportedly achieves an L[1/2] time complexity bound across arbitrary elliptic curves defined over finite fields.</p><p>The author credits an artificial intelligence model with substantial contributions to algorithm design, mathematical derivations, and formalization. Although experts emphasize that the current theoretical approach remains far too inefficient to pose an immediate threat to cryptography, the publication underscores ongoing advances in AI-driven mathematical research.</p>
 <p>Dec 17 · <a href="https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23">ft.com</a> | <a href="https://hexagonmath.org/2612.02490v1">hexagonmath.org</a></p>
-<br clear="all" />
-
-<h2>Festive Resemblances and Adaptations Across the Animal Kingdom Examined</h2>
-<a name="story-30573"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F779080%2Foriginal%2Ffile-20261216-76-ius41t.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Various marine and terrestrial animal species, including Christmas tree worms, candy cane shrimp, and decorator crabs, possess physical traits or behaviors that coincidentally resemble festive symbols. These adaptations, such as spiral crowns or bioluminescent lures, serve critical survival functions like feeding, respiration, camouflage, and defense.</p><p>Evolutionary pressures drive these remarkable characteristics across diverse ecosystems, from coral reefs to deep-sea environments and caves. While these festive resemblances are entirely coincidental, they highlight the extraordinary complexity of natural adaptations developed over millions of years of evolution.</p>
-<p>Dec 17 · <a href="https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415">theconversation.com</a></p>
 <br clear="all" />
 
 ---

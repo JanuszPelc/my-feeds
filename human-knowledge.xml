@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-19T02:48:00+00:00</updated>
+  <updated>2026-12-19T12:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Study Links Dog Behavioral Traits to Human Psychological Genes</title>
+    <link href="https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/" rel="alternate" />
+    <id>https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/::v242</id>
+    <published>2026-12-19T12:01:00+00:00</published>
+    <updated>2026-12-19T12:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/">404media.co</a></small></p><hr/><p>A recent science roundup highlights new research showing that temperament and personality traits in dogs, such as boldness and sociability, share underlying genetic networks with humans. Other featured studies examine Neanderthal mortuary practices, bioluminescent wood engineering, and mortality rates among heavy metal musicians.</p><p>By sequencing the genomes of over a thousand retrievers, scientists linked canine behavioral patterns to human temperament gene sets. Additional research investigated cut marks on ancient Neanderthal bones, fungal colonization of structural wood for lighting, and data debunking the myth of higher mortality risks for rock drummers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 17:03 UTC | #30775</small>]]></content>
+  </entry>
   <entry>
     <title>Elad Gil Outlines AI Predictions and 2027 Acceleration Trends</title>
     <link href="https://blog.eladgil.com/p/ai-10x-in-2027" rel="alternate" />
