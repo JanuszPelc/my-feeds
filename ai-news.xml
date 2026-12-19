@@ -3,9 +3,17 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-19T06:18:00+00:00</updated>
+  <updated>2026-12-19T08:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Google AI Researcher Neel Nanda Resigns Over Safety Concerns</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown" rel="alternate" />
+    <id>https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown::v242</id>
+    <published>2026-12-19T02:50:00+00:00</published>
+    <updated>2026-12-19T08:57:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></small></p><hr/><p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p><hr/><small>19 Dec 2026, 08:57 UTC | #30741 | t86</small>]]></content>
+  </entry>
   <entry>
     <title>Meta Releases Muse Glimmer 1.5 Open-Weight Coding Model</title>
     <link href="https://thenewstack.io/meta-muse-glimmer-1-5-local/" rel="alternate" />

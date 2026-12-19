@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google AI Researcher Neel Nanda Resigns Over Safety Concerns</h2>
+<p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p>
+<p>Dec 19 · <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Meta Releases Muse Glimmer 1.5 Open-Weight Coding Model</h2>
 <a name="story-30734"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.neowin.com%2Fnews%2Fimages%2Fuploaded%2F2026%2F09%2F1790073535_muse_story.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has released Muse Glimmer 1.5, a 30-billion-parameter open-weight dense model designed for coding and agentic tasks. Available under the Apache 2.0 license, the multimodal model matches the performance of models like Claude Haiku 5.5 while running locally on consumer hardware like a single GPU or 32GB Mac.</p><p>The model introduces significant improvements over its predecessor, achieving a score of 74.1 on the DeepSWE benchmark and supporting a context window of up to a million tokens. Meta is also releasing a new muse-inference engine and speculative decoding draft models to optimize local execution speeds across Apple Silicon and Nvidia GPUs.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30605"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvoicedash.ai%2Fwp-content%2Fuploads%2F2026%2F07%2Fclaud-voice-input.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has updated its Claude assistant with enhanced voice capabilities, allowing users to trigger complex tasks like document creation, spreadsheet updates, and presentations using voice commands. The update also introduces a dictation feature, a Quick Write mode for drafting and refining messages, and live translation across dozens of languages.</p><p>The release arrives amid a broader industry push for real-time voice AI features among major tech competitors. Anthropic confirmed that audio data is not stored or used for model training, with the new dictation and task features rolled out across various pricing tiers on mobile and desktop platforms.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Meta Releases Muse Realtime Voice API for Developers</h2>
-<a name="story-30604"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2FAPI%2Fdocs%2Fimages%2Fdiagram-speech-to-speech.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta has released its Muse Realtime Voice model through the Meta Model API, offering developers a speech-to-speech conversational tool. Previously used exclusively to power the Muse assistant, the model delivers fast replies and low-level reasoning to compete directly with similar voice offerings from OpenAI and Google.</p><p>The platform includes more than 200 preset voices with adjustable personality and style settings. Meta emphasizes the model's cost efficiency and strong benchmark performance, entering a crowded market as industry-wide competition intensifies around voice-controlled applications and hands-free computer interfaces.</p>
-<p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/">techcrunch.com</a> | <a href="https://research.meta.ai/blog/muse-realtime-voice">research.meta.ai</a></p>
 <br clear="all" />
 
 ---

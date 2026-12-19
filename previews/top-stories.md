@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;Google AI Researcher Neel Nanda Resigns Over Safety Concerns</h2>
+<p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p>
+<p>Dec 19 · <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></p>
+<br clear="all" />
+
 <h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Timeline of Nvidia CEO Jensen Huang Affair and Congressional Inquiries</h2>
 <a name="story-30500"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.khoahocdoisong.vn%2Fimages%2F8ac35c26b9ee34ca8e0cd1041be7c18a65a05f284a660115194ea261381b790718cdce39736a23a05df25276552fc8fc%2Fg23g-f4acaayrtk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia co-founder and CEO Jensen Huang faced intense scrutiny, a temporary ouster, and multiple congressional hearings following admissions of extramarital affairs, including one with an executive at Megaspeed, an AI infrastructure firm under federal investigation for illegally diverting advanced U.S. chips to China.</p><p>Despite initial board resistance and national security probes, Huang was reinstated as CEO following high-level political advocacy, prompting Nvidia to overhaul its internal compliance programs and require strict software tracking for foreign cloud customers amid an ongoing U.S.-China technological arms race.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30534"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ownyourphone.org%2Fhero-phone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Own Your Phone campaign is preparing a European Citizens' Initiative to demand binding European Union legislation that guarantees unhindered bootloader unlocking and software freedom on consumer hardware. The initiative aims to combat planned obsolescence, reduce electronic waste, and restore true digital property rights for device purchasers.</p><p>Activists argue that locked bootloaders and closed hardware attestations, such as Google Play Integrity, prevent users from installing alternative operating systems and accessing essential banking or public services. By requiring unconditional bootloader unlocking and banning restrictions, the campaign seeks to protect independent developers and extend device longevity.</p>
 <p>Dec 17 · <a href="https://www.ownyourphone.org/">ownyourphone.org</a> | <a href="https://lobste.rs/s/m1joiz/own_your_phone_initiative">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50925154">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Anna&#x27;s Archive Shuts Down Following Enforcement Action</h2>
-<a name="story-30535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techworm.net%2Fwp-content%2Fuploads%2F2022%2F11%2Fannas-archive.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anna's Archive has announced the permanent shutdown of its operations due to an apparent enforcement action that locked the team out of its servers and donation channels. Without server access or data, the site cannot continue, though volunteers and companies have backed up most of the content for long-term preservation.</p><p>The project's remaining savings will be directed toward data preservation, and donations will not be refunded. The team noted that any future communications will be authenticated using a provided PGP public key, and cautioned users against fraudulent sites using the name without proper verification.</p>
-<p>Dec 17 · <a href="https://annas-archive.gl/">annas-archive.gl</a> | <a href="https://www.reddit.com/r/technology/comments/1ymmkyz/annas_archive_shuts_down_following_suspected/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50924202">hacker news</a></p>
 <br clear="all" />
 
 ---
