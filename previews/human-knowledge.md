@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 
 <h2>Straits Times Publishes Interactive ADHD Simulator</h2>
 <p>The Straits Times has published an interactive digital feature designed to simulate the daily experiences of living with ADHD. Created by a team of journalists, including individuals with the condition, the project illustrates common challenges like task paralysis, rejection sensitivity, and the difficulty of directing attention.</p><p>Informed by interviews with individuals in Singapore and research from experts such as Russell Barkley and William Dodson, the simulator aims to bridge the gap between public perception and the internal reality of ADHD, highlighting how cognitive differences also foster creativity and resilience.</p>
-<p>Dec 18 · <a href="https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html">straitstimes.com</a> | <a href="https://lobste.rs/s/2epvs0/adhd_simulator">lobsters</a></p>
+<p>Dec 18 · <a href="https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html">straitstimes.com</a> | <a href="https://lobste.rs/s/2epvs0/adhd_simulator">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50918178">hacker news</a></p>
 <br clear="all" />
 
 <h2>Atlantic Bluefin Tuna Return to British Waters After Decades</h2>
