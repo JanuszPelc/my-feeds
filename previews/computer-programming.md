@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Linebender Outlines Progress on Fearless SIMD Since Version 1.0</h2>
+<p>Linebender details the development progress of its fearless_simd Rust crate since version 1.0, highlighting a significant adoption surge to 150 direct dependents and 2,700 total dependents. Driven largely by user contributions, recent updates span expanded portable operations, performance optimizations across architectures, and enhancements to the core macro.</p><p>New features include comprehensive mask APIs, float classification, rounding, and integer widening operations. Performance gains feature faster fused multiply-add operations on SSE2 and WebAssembly, explicit SIMD implementations for floating-point rounding, and expanded support for lifetimes and const generics within the core kernel macro.</p>
+<p>Dec 19 · <a href="https://linebender.org/blog/progress-since-fearless-simd-1-0/">linebender.org</a> | <a href="https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0">lobsters</a></p>
+<br clear="all" />
+
 <h2>Flatpak STF Finalizes Terminal Intent Specification</h2>
 <a name="story-30792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogs.gnome.org%2Fignapk%2Ffiles%2F2026%2F12%2Ffinal-settings-default-terminal-825x510.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ignacy Kuchciński’s update details the finalization and acceptance of the freedesktop.org Terminal Intent specification under the Flatpak STF initiative. GLib 2.91.0 has merged support for the standard, enabling system-wide default terminal changes and integration across various GNOME components including Settings, Shell, and Ptyxis.</p><p>Additional implementations for GNOME Console and Files remain under review. The project provides a custom GNOME OS testing image and nightly app builds to help developers and users test terminal switching. As this phase concludes, developers plan to expand intent-based workflows to other desktop components.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30684"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fpqcbrieframeshnagappan-181014230801%2F75%2FPost-Quantum-Cryptography-Technical-Overview-17-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Go project has released Go 1.27.5 and Go 1.26.12 to advance post-quantum cryptography support across its toolchain. These updates introduce new ML-DSA-44 signatures for the Go Checksum Database, modify TLS and SSH key exchange defaults, and incorporate the validated Go Cryptographic Module v1.26.0 for FIPS 140-3 compliance.</p><p>The changes follow a recent U.S. National Security Agency advisory urging a transition to post-quantum standards. While enhancing resistance against harvest-now-decrypt-later attacks, the cryptographic shifts increase client-side CPU usage and introduce new GODEBUG settings allowing developers to enforce stricter post-quantum policies for TLS and SSH connections.</p>
 <p>Dec 18 · <a href="https://go.dev/blog/go-256ecc-pqc">go.dev</a> | <a href="https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography">lobsters</a></p>
-<br clear="all" />
-
-<h2>Ploum Details Five Years of Offline Web Browsing with Offpunk</h2>
-<a name="story-30679"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgit.sr.ht%2F~lioploum%2Foffpunk%2Fblob%2FHEAD%2Fscreenshots%2F2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer and writer Ploum reflects on five years of using offpunk, an offline-first command-line browser he adapted for web and RSS reading. Over five years, his local cache grew to nearly 100 gigabytes, capturing text, articles, and pre-fetched links from various protocols including HTTPS, Gemini, and Gopher.</p><p>An analysis of the cache revealed that traditional media sites like local news portals consumed a disproportionate amount of space despite being barely skimmed, prompting selective cleanups. Ploum notes that the distraction-free offline browsing setup successfully reduced screen fatigue, achieving his long-term goal of fostering mindful reading habits.</p>
-<p>Dec 18 · <a href="https://ploum.net/2026-12-17-5years-offpunk.html">ploum.net</a> | <a href="https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing">lobsters</a></p>
 <br clear="all" />
 
 ---
