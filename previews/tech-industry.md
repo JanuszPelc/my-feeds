@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Micron Advances $100 Billion AI Chip Megafab Project in Upstate New York</h2>
+<p>Micron is advancing a $100 billion megafab project in Clay, New York, to manufacture advanced memory chips for artificial intelligence. Supported by federal and state subsidies, the multi-decade undertaking aims to revitalize a Rust Belt region historically impacted by industrial closures and economic decline.</p><p>While local officials anticipate thousands of permanent jobs and significant economic growth, the rapid development has triggered concerns regarding soaring housing costs, increased water consumption, and strains on local infrastructure. Economists also caution against overreliance on the memory industry's notoriously volatile boom-and-bust cycles.</p>
+<p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html">cnbc.com</a> | <a href="https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory">micron.com</a></p>
+<br clear="all" />
+
 <h2>New York Times Profile Details CoreWeave Financial Profile and Debt Risks</h2>
 <a name="story-30770"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHHvnJhbbUAAfbUi.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A profile published by The New York Times examines the financial standing of cloud provider CoreWeave, highlighting heavy debt obligations, substantial quarterly losses, and massive capital expenditures that significantly outpace its projected revenue as the company scales operations for artificial intelligence infrastructure.</p><p>The company's aggressive approach to funding and building out massive data centers has driven up quarterly interest payments and net deficits, offering a close look at the high financial stakes and risks associated with the rapid expansion of the generative artificial intelligence market.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30677"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_xLMnaZuAj0%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>London's High Court dismissed a legal challenge brought by Meta against the UK media regulator Ofcom. Meta had contested the method Ofcom used to calculate potential fines under the Online Safety Act, specifically arguing that the regulator applied an excessively broad definition of qualifying worldwide revenue.</p><p>The Online Safety Act grants Ofcom powers to penalise major tech platforms for regulatory breaches with fines reaching up to ten percent of their global turnover. Meta's judicial review sought to narrow the financial scope of these potential regulatory penalties before enforcement fully takes effect.</p>
 <p>Dec 18 · <a href="https://www.reuters.com/world/meta-legal-challenge-against-uk-media-regulator-fails-2026-12-18/">reuters.com</a> | <a href="https://www.judiciary.uk/judgments/meta-platforms-v-ofcom/">judiciary.uk</a></p>
-<br clear="all" />
-
-<h2>The Enshittification Index Tracks Big Tech Service Declines</h2>
-<a name="story-30740"><img src="https://wsrv.nl/?url=https%3A%2F%2Fenshittification.peng.ly%2Fog%2Findex.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Enshittification Index is a curated database tracking hundreds of documented instances where major technology services have declined in quality, raised prices, or introduced advertisements after initial user adoption. The project chronicles service degradations across dozens of consumer platforms dating back to 2005.</p><p>The platform logs specific corporate actions such as discontinued RSS feeds, removed features, increased subscription fees, and forced artificial intelligence integrations. By systematically recording these ongoing changes, the index provides a detailed historical record of platform decay and declining user value across the technology sector.</p>
-<p>Dec 18 · <a href="https://enshittification.peng.ly/">enshittification.peng.ly</a> | <a href="https://news.ycombinator.com/item?id=50950460">hacker news</a></p>
 <br clear="all" />
 
 ---
