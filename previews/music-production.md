@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>HoRNet Releases Natural Piano Physically Modelled Plugin</h2>
+<a name="story-30781"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fnaturalpiano-screenshot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>HoRNet has released Natural Piano, a virtual instrument that generates sound using a real-time physical model rather than recorded samples. It features a 320-mode soundboard, sympathetic resonance, and twelve physical behaviour and timbre controls across upright, medium grand, and concert grand model families.</p><p>The plugin includes 21 factory presets, a ray-traced room stage powered by the Spaces MK2 engine, and a four-band stereo parametric EQ. Priced at €35.99, it is available for macOS and Windows in VST3, AUv2, and AAX formats, with a 40% discount offered to Complete Bundle owners.</p>
+<p>Dec 19 · <a href="https://www.kvraudio.com/news/hornet-releases-natural-piano---physically-modelled-piano-instrument-70699?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70699">kvraudio.com</a> | <a href="https://www.hornetplugins.com/plugins/hornet-natural-piano/">hornetplugins.com</a></p>
+<br clear="all" />
+
 <h2>W. A. Production Releases Monstrum Bass Growler Plugin</h2>
 <a name="story-30780"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmonstrum_1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>W. A. Production has released Monstrum, a bass growl effect processor designed for macOS and Windows. The plugin combines FM synthesis, resonant formant filtering, and character controls into an intuitive interface featuring an XY pad to shape aggressive bass sounds quickly.</p><p>Monstrum includes five formant filters, eight character parameters, and pitch-tracked FM to transform simple waveforms into complex, talkative bass textures. Available in VST2, VST3, AU, and AAX formats, the processor is offered at an introductory price through January 7, 2027.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30672"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fui-3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TeMuFra's additive synthesizer Colours has been rebuilt with a redesigned interface, a colour-coded harmonic system, expanded stereo control and 200 factory presets. Harmonics are grouped into 16 colour families of octave-related partials, each with individual amplitude and panning, blended alongside classic waveforms, odd/even harmonic generators and four noise bands.</p><p>Modulation includes four DAHDSR envelopes, six LFOs, two random modulators, drag-and-drop routing and four assignable performance macros, plus unison, detune, glide and pitch drift. Colours Free offers the factory library, macros and an engine preview; Colours Full adds complete sound design and preset saving. Available for Windows, macOS and Linux in AU, CLAP and VST3 formats.</p>
 <p>Dec 18 · <a href="https://www.kvraudio.com/news/temufra-releases-colours---redesigned-additive-synthesizer-with-free-and-full-editions-70682?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70682">kvraudio.com</a> | <a href="https://temufra.com/colours">temufra.com</a></p>
-<br clear="all" />
-
-<h2>Suno Releases Spin Feature for Prompt-Free AI Music Remixing</h2>
-<a name="story-30662"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FBlog-image-%25C2%25B7-Spin-v2.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AI music platform Suno has introduced a new feature called Spin, enabling users to remix songs by adjusting instruments, styles, tempo, and lyrics through presets, sliders, and quadrants rather than writing text prompts. Powered by Suno’s v6 models, the tool aims to overcome the blank canvas problem by providing near-real-time iteration.</p><p>The feature will be available on Android and iOS with a dedicated allowance separate from standard generation credits. Suno executives suggest that tracks produced via Spin may qualify for a forthcoming label designed to highlight music with substantial human creative iteration.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
