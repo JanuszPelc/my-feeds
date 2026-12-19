@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Indeed Data Shows Rise in US and UK Software Job Postings Mentioning Agentic AI</h2>
+<p>Recruitment data from Indeed shows that software job postings in the United States and the United Kingdom mentioning agentic artificial intelligence rose sharply from approximately 5% in January to roughly 12.5% by November, reflecting rapid adoption and shifting technical requirements across the technology sector.</p><p>Professionals capable of deploying AI agents can command substantially higher compensation packages across multiple industries. This trend highlights how specialized technical expertise in automation is becoming a significant factor in wage growth and employment opportunities even as broader labor markets experience fluctuations.</p>
+<p>Dec 19 · <a href="https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da">ft.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Staff Discuss Moral Rights and Welfare for Sentient AI</h2>
 <a name="story-30767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pymnts.com%2Fwp-content%2Fuploads%2F2023%2F10%2FAnthropic-AI-Artificial-Intelligence.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Staff members at artificial intelligence company Anthropic have held internal discussions regarding whether a future sentient AI system might be entitled to moral rights and welfare considerations. The informal debates touched on hypothetical scenarios involving artificial intelligence rights, though the company emphasized these conversations were speculative.</p><p>The discussions highlight growing philosophical and ethical questions within leading AI labs regarding model welfare and consciousness. While Anthropic has previously published research acknowledging that machine consciousness remains an open question without scientific consensus, the company maintains it does not currently treat AI models as human equivalents.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Qualcomm Confirms Global Job Cuts and Alphawave Staff Reductions</h2>
 <p>Qualcomm has confirmed a global headcount reduction through a regulatory filing, following up on earlier reports of performance-focused layoffs. The chipmaker stated it plans to eliminate approximately five percent of employees from its Alphawave unit, which was acquired last year as part of its data center expansion strategy.</p><p>The workforce reductions occur amid a severe downturn in global smartphone sales driven by soaring memory prices. This broader market slump has heavily impacted mobile chip demand and pressured financial performance, prompting extensive operational adjustments across its enterprise and ongoing internal restructuring initiatives.</p>
 <p>Dec 18 · <a href="https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>VRChat Thrives as Rival Social VR Platforms Shut Down</h2>
-<a name="story-30678"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F774748%2Foriginal%2Ffile-20261127-62-ecr8c8.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An examination of VRChat, which despite predictions of social VR's decline has become the largest surviving platform, with a record 158,192 concurrent users in May, 100,000 daily average users and over 250,000 active communities built across 13 years. The piece maps its main subcultures, from military re-enactment groups and LGBTQ+ spaces to furry communities, sleep worlds and language-learning hubs.</p><p>Context: Meta made Horizon Worlds mobile-only in June, and Rec Room shut down after reaching 150 million players without becoming profitable. VRChat co-founders Graham Gaylor and Jesse Joudrey published a blog post affirming the platform will endure. The article covers the 50/30/20 creator revenue split, why many creators sell externally on Booth.pm, and safety tensions following a 2022 BBC investigation, with VRChat saying it tripled trust-and-safety spending.</p>
-<p>Dec 18 · <a href="https://theconversation.com/welcome-to-the-vr-underworld-meet-the-headset-holdouts-who-dont-care-if-you-think-the-metaverse-is-dead-295670">theconversation.com</a></p>
 <br clear="all" />
 
 ---
