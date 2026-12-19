@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-19T12:01:00+00:00</updated>
+  <updated>2026-12-19T13:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Sean Goedecke Essay Argues Internet Nostalgia Stems From Aging</title>
+    <link href="https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/" rel="alternate" />
+    <id>https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/::v242</id>
+    <published>2026-12-19T13:27:00+00:00</published>
+    <updated>2026-12-19T13:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimgs.xkcd.com%2Fcomics%2Fballoon_internet.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/">seangoedecke.com</a> | <a href="https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50962090">hacker news</a></small></p><hr/><p>Sean Goedecke’s essay argues that people who lament the decline of the early internet are confusing structural changes with the experience of aging. He suggests that the excitement, niche communities, and intense subcultures people remember fondly are simply characteristic of being a teenager, not a superior bygone era.</p><p>The author notes that the pre-2005 internet was frequently plagued by severe gatekeeping, misogyny, and toxic contempt culture, aspects often erased by rose-tinted recollections. Furthermore, he contends that true niche communities and open spaces remain readily available today for anyone willing to look past mainstream platforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgs.xkcd.com%2Fcomics%2Fballoon_internet.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 18:49 UTC | #30790</small>]]></content>
+  </entry>
   <entry>
     <title>Study Links Dog Behavioral Traits to Human Psychological Genes</title>
     <link href="https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/" rel="alternate" />
