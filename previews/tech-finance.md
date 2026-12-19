@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Current Research Labs in Talks to Raise $200 Million at $2.5 Billion Valuation</h2>
+<p>Artificial intelligence startup Current Research Labs, founded by researchers from institutions including Harvard, Stanford, and Carnegie Mellon, is reportedly in discussions to secure over $200 million in a new funding round. The financing talks place the company's valuation at approximately $2.5 billion.</p><p>The startup features founders who previously helped pioneer technology aimed at reducing the costs associated with building AI chatbots. This fundraising effort highlights continued investor appetite for high-value artificial intelligence ventures founded by academic and industry researchers, amidst a broader wave of capital deployments into specialized labs.</p>
+<p>Dec 18 · <a href="https://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/">forbes.com</a></p>
+<br clear="all" />
+
 <h2>Singapore&#x27;s Top Banks Lose $44 Billion in Market Value Amid AI Lending Concerns</h2>
 <a name="story-30654"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fmerlion-official-mascot-singapore_1170530-6772.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Singapore’s largest banks have experienced a $44 billion market value reduction following tighter United States chip export restrictions introduced in mid-November. The downturn reflects growing investor anxiety regarding potential defaults and exposures within Southeast Asian data center financing tied to restricted artificial intelligence hardware.</p><p>Lenders across the region are facing heightened scrutiny regarding which corporate clients utilize advanced artificial intelligence chips, causing billions of dollars in data center deals to pause. Market analysts note that these developments threaten a previously booming sector critical to regional economic growth and financial institution loan portfolios.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30456"><img src="https://wsrv.nl/?url=https%3A%2F%2Fapp2top.ru%2Fwp-content%2Fuploads%2F2025%2F02%2FAppLovin.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AppLovin has made a binding cash offer to acquire Paris-based advertising technology firm Criteo for $27.50 per share. The transaction values Criteo at approximately $1.5 billion in equity as the U.S.-based company looks to expand its footprint in the European market.</p><p>The proposed acquisition aligns with AppLovin's broader strategic growth plans within the digital advertising sector. Further details regarding the terms, put option agreements, and completion timelines are outlined in official regulatory filings submitted by both companies.</p>
 <p>Dec 16 · <a href="https://www.reuters.com/legal/transactional/applovin-offers-about-15-billion-french-adtech-firm-criteo-2026-12-16/">reuters.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/2144230/000119312526498574/d182469d425.htm">sec.gov</a></p>
-<br clear="all" />
-
-<h2>Databricks Raises $4 Billion at $236 Billion Valuation</h2>
-<a name="story-30440"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcio.eletsonline.com%2Fwp-content%2Fuploads%2F2025%2F12%2FDatabricks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Databricks is raising $4 billion in a new funding round led by TPG, Clearlake, JPMorgan, and T. Rowe Price, bringing the company's valuation to $236 billion. The startup also reported that it crossed an annual revenue run rate of $8 billion during the third quarter.</p><p>The massive investment highlights continued strong financial momentum for the data and AI company as it scales operations. The latest round follows previous funding milestones that have rapidly elevated the company's private market valuation amid growing demand for enterprise data tools.</p>
-<p>Dec 16 · <a href="https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?st=kR2HXs&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---

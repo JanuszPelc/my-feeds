@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Binance and FBI Link CITA Lab to Record $6.3 Billion Crypto Heist</h2>
+<a name="story-30720"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.disruptionbanking.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcita-lab.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Binance has identified CITA Lab as the startup that used a fake job interview to target a staffer ahead of its record $6.3 billion cryptocurrency heist. Concurrently, federal investigators and the FBI have classified CITA Lab as a front operation for North Korea's TraderTraitor hacking collective.</p><p>The elaborate recruitment scheme involved fictitious company representatives who tricked software engineers into executing malicious code disguised as routine coding assessments. This sophisticated operation highlights how state-sponsored threat actors increasingly weaponize professional networking and employment processes to infiltrate high-value financial institutions and execute massive digital asset thefts.</p>
+<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Andreessen Horowitz Investor Martin Casado Argues AI Cybersecurity Risks Are Manageable</h2>
 <a name="story-30745"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rapid7.com%2Fcdn%2Fimages%2Fblt6336edc1ca2cf125%2F6a037034ec3f1be526b1e586%2Ftypes-of-ai-cyberattacks.png%3Fwidth%3D3840%26quality%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Andreessen Horowitz partner and computer scientist Martin Casado argues that the tech industry is well-equipped to handle AI-powered cybersecurity threats, downplaying fears of an impending AI security apocalypse. He contends that while artificial intelligence lowers the barrier for attackers, it simultaneously empowers defenders with equal capabilities to secure systems.</p><p>Drawing on historical parallels to the early internet and the 1988 Morris Worm, Casado views current AI-driven cyber incidents as short-term growing pains similar to Y2K patching. However, he acknowledges that distinct, severe risks remain outside traditional computing, such as the potential development of autonomous AI-powered bioweapons.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30564"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.digitalxraid.com%2Fwp-content%2Fuploads%2F2025%2F06%2Fwhat-is-a-zero-click-exploit-attack-1080x475.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at The Citizen Lab discovered a sophisticated zero-click exploit chain linked to spyware firm Candiru that targeted Android users of WeChat. The attack leveraged semantic and logic bugs through malicious friend requests, allowing remote code execution without user interaction beyond simply opening the application.</p><p>Logs from an exposed server suggested the infrastructure was used to test exploits against devices in Israel, Finland, China, and Yemen. Tencent implemented server-side fixes and client updates after being notified, though researchers warn that AI-assisted vulnerability discovery in widely used third-party apps poses growing security challenges.</p>
 <p>Dec 17 · <a href="https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/">wired.com</a> | <a href="https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/">citizenlab.ca</a></p>
-<br clear="all" />
-
-<h2>Kyle Kingsbury Shuts Down Long-Running Server Kovacs After Twenty Years</h2>
-<p>Kyle Kingsbury has announced the retirement of kovacs, a Debian virtual machine that has hosted aphyr.com and personal self-hosted services on Linode since 2005. After two decades of continuous operation supporting mail, web publishing, and custom tools, the server is being permanently shut down.</p><p>The decision was driven by an increasingly unsustainable security landscape, characterized by frequent remote code execution vulnerabilities and relentless automated threats that make part-time administration perilous. Consequently, the site has migrated to Fly.io, with email services outsourced to a commercial provider to ensure professional security oversight.</p>
-<p>Dec 17 · <a href="https://aphyr.com/posts/432-rip-kovacs">aphyr.com</a> | <a href="https://lobste.rs/s/ofn27w/rip_kovacs">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50711706">hacker news</a></p>
 <br clear="all" />
 
 ---
