@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Commerce Department Adds 47 Entities to Trade Blacklist Over Chip Diversion</h2>
+<a name="story-30712"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjdsupra-html-images.s3-us-west-1.amazonaws.com%2F5e5cb3bd-b5cf-46b6-ac86-d5b5403ab3a4-image_1759334141_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The United States Commerce Department has placed 47 entities across China and other countries, including Megaspeed Indonesia, onto its trade blacklist. The action addresses growing concerns regarding the illicit diversion of critical semiconductor chips.</p><p>The additions follow broader regulatory efforts and federal investigations into networks suspected of funneling restricted high-tech components, such as advanced artificial intelligence chips, into unauthorized jurisdictions.</p>
+<p>Dec 18 · <a href="https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Flock Safety to Delete Police Audit Logs Older Than Two Years</h2>
 <a name="story-30723"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2026%2F02%2F28%2F0e8c7a14-bbe3-43f1-a548-31320a7f2239%2Fthumbnail%2F1240x698%2F24ca5e52b271db206f612c56931ce963%2Fflock-automatic-license-plate-reader.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Flock Safety announced it will permanently delete automatic license plate reader audit logs dating before January 1, 2025, starting on January 1, 2027. The company is changing its default data retention policy to a two-year limit, citing varying state legal requirements regarding police search records.</p><p>These audit logs have previously allowed journalists and researchers to expose instances of police misusing the camera network for personal stalking, tracking abortions, or unauthorized lookups for federal immigration enforcement. While law enforcement can use bulk export tools to save records, critics warn the deletion hampers oversight.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30609"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1W4Tau.img%3Fw%3D768%26h%3D768%26m%3D6%26x%3D389%26y%3D141%26s%3D153%26d%3D153&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>During a Senate Banking Committee hearing, U.S. Commerce Secretary Howard Lutnick announced that his department plans to require chip manufacturers to integrate software location tracking and automatic "bricking" capabilities. This measure aims to prevent export-restricted artificial intelligence GPUs from being smuggled into China.</p><p>While Nvidia recently introduced optional location-tracking tools for cloud providers, Lutnick's proposed mandate would be broader and enforce automatic shutdowns without relying on government audits. Such a requirement could raise concerns among chipmakers regarding international customer trust and potential financial risks from accidental device shutdowns.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>At Least Sixteen Americans Wrongfully Arrested Due to AI Facial Recognition Flaws</h2>
-<a name="story-30568"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthelogicstick.com%2Fwp-content%2Fuploads%2F2026%2F04%2FWrongly-jailed-by-Face-Recognition.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Criminal justice groups report that at least sixteen Americans have been wrongfully arrested due to errors in police-utilized artificial intelligence facial recognition technology. Law enforcement reliance on these automated matching systems has increasingly led to misidentifications, forcing innocent individuals to fight to clear their names and reputations.</p><p>The findings have intensified national scrutiny over the deployment of biometric surveillance tools within the criminal justice system. Critics and civil rights advocates argue that frequent software flaws, combined with a lack of transparency regarding how police use these algorithms, pose severe risks to civil liberties and public safety.</p>
-<p>Dec 17 · <a href="https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?st=3igSLc&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---
