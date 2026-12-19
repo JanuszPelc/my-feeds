@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Chainalysis Reports Record $10 Billion in Crypto Theft for 2026</h2>
+<a name="story-30777"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.chainalysis.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcombined-recorded-hack-and-personal-wallet-losses-by-year.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Crypto theft surpassed a record $10 billion in 2026, more than doubling from the previous year, according to a report by Chainalysis. The surge was driven by over 350 service hacks, led by the $6.4 billion Binance breach, alongside a rising volume of personal wallet compromises.</p><p>Attackers backed by North Korea accounted for approximately 86 percent of total stolen funds, orchestrating sophisticated exploits despite being linked to a small fraction of incidents. Meanwhile, the proliferation of open-weight artificial intelligence models coincided with a sustained rise in the baseline frequency of code-related security exploits.</p>
+<p>Dec 19 · <a href="https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/">chainalysis.com</a></p>
+<br clear="all" />
+
 <h2>Prosody Explains XMPP Channel Binding and Security Updates</h2>
 <a name="story-30795"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fq%2Fquoll00%2F20220812%2F20220812065541.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Prosody Team published an informational guide regarding channel binding, a security feature that cryptographically ties authentication to a TLS connection to detect man-in-the-middle attacks. Recent updates to clients like Conversations have enabled channel binding by default, prompting users and operators to understand its requirements and operational constraints.</p><p>Channel binding functions automatically in Prosody 13.0 and later under default configurations, provided TLS termination and credential verification occur directly within the server rather than via external services. While it provides robust protection against certificate compromises, deployments utilizing external authentication or proxy offloading may require configuration adjustments or disabling the requirement in client applications.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30675"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F69ae0fbab3042e626006d4c5%2F6b153aaa2789119acce73750_image6.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Terra researchers showed that a web page with 1Password's vault unlocked could infer saved names, email addresses and the first and last four digits of stored cards by measuring the height of the extension's closed-shadow-root autofill menu. The page brute-forced one character at a time, writing guesses into its own hidden input and checking whether menu entries dropped out.</p><p>The technique, which uses hiding borrowed from Marek Tóth's DEF CON 33 DOM clickjacking research, took about 15 seconds per three cards on the researchers' vault. Reported in October 2026 via HackerOne against extension 8.12.41.1, it was partially fixed in 8.12.48.25 (cards) and 8.12.50.20 (names); email addresses still leak via the default-on "Show emails and usernames in autofill suggestions" setting, which users must disable manually.</p>
 <p>Dec 18 · <a href="https://www.terra.security/blog/1leak-1password-autofill-leak">terra.security</a> | <a href="https://news.ycombinator.com/item?id=50939439">hacker news</a></p>
-<br clear="all" />
-
-<h2>Geomys Announces Magnolia Free Post-Quantum Certification Authority</h2>
-<p>Geomys has announced Magnolia, a public post-quantum certification authority operated from Europe. The service will issue Merkle Tree Certificates globally through the ACME protocol for free and without requiring a separate sign-up, aiming to facilitate the internet's necessary and urgent transition to quantum-safe cryptographic algorithms.</p><p>Developed by a team of web public key infrastructure veterans, Magnolia leverages Crypto4A hardware security modules featuring post-quantum attestation capabilities. The European-operated infrastructure intends to enhance resilience, reduce single points of failure, and participate in Chrome’s Quantum Resistant Root Program as an independent certificate authority.</p>
-<p>Dec 18 · <a href="https://blog.magnolia-ca.eu/hello/">blog.magnolia-ca.eu</a> | <a href="https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50942178">hacker news</a></p>
 <br clear="all" />
 
 ---

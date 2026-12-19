@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Chainalysis Reports Record $10 Billion in Crypto Theft for 2026</title>
+    <link href="https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/" rel="alternate" />
+    <id>https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/::v242</id>
+    <published>2026-12-19T18:17:00+00:00</published>
+    <updated>2026-12-19T18:17:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.chainalysis.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcombined-recorded-hack-and-personal-wallet-losses-by-year.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/">chainalysis.com</a></small></p><hr/><p>Crypto theft surpassed a record $10 billion in 2026, more than doubling from the previous year, according to a report by Chainalysis. The surge was driven by over 350 service hacks, led by the $6.4 billion Binance breach, alongside a rising volume of personal wallet compromises.</p><p>Attackers backed by North Korea accounted for approximately 86 percent of total stolen funds, orchestrating sophisticated exploits despite being linked to a small fraction of incidents. Meanwhile, the proliferation of open-weight artificial intelligence models coincided with a sustained rise in the baseline frequency of code-related security exploits.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.chainalysis.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcombined-recorded-hack-and-personal-wallet-losses-by-year.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 23:46 UTC | #30777 | t72</small>]]></content>
+  </entry>
+  <entry>
     <title>Prosody Explains XMPP Channel Binding and Security Updates</title>
     <link href="https://blog.prosody.im/channel-binding/" rel="alternate" />
     <id>https://blog.prosody.im/channel-binding/::v242</id>
