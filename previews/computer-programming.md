@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Jonathan Lee Proposes City Wikis to Revive Local Internet Culture</h2>
+<a name="story-30778"><img src="https://wsrv.nl/?url=https%3A%2F%2Fweirdgloop.org%2Fimages%2Fposts%2Fcity-wikis-dumpster-diving.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Jonathan Lee of Weird Gloop has proposed the widespread adoption of city wikis, modeled after the successful DavisWiki project from Davis, California. He argues that community-run local wikis can capture hyper-niche neighborhood knowledge, local legends, hobbies, and practical resources that fail to meet mainstream encyclopedia notability standards.</p><p>Lee plans to spend 2027 developing a dedicated wiki for New York City to test whether modern internet users will engage with cozy, decentralized local spaces. By shifting away from algorithmic feeds toward collaborative documentation, city wikis could recreate the high participation rates seen in historical local web experiments.</p>
+<p>Dec 19 · <a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">weirdgloop.org</a> | <a href="https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet">lobsters</a></p>
+<br clear="all" />
+
 <h2>Modestas Valauskas Identifies Three Syntax Bugs in Anthropic Verified Rattle Parser</h2>
 <a name="story-30772"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage3.slideserve.com%2F5825229%2Fexample-parsing-process-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Modestas Valauskas identified three syntax bugs in Rattle, a Rust-like programming language recently released as a research preview by Anthropic. Despite Rattle featuring a formally verified parser, these issues cause valid code constructs to be incorrectly rejected due to discrepancies in the underlying specification.</p><p>The flaws involve a compiler hint placed before a character literal, a trait named after the contract keyword spec, and a target clause following generic bounds. These errors demonstrate that formal verification guarantees adherence to a specification, but cannot ensure the specification accurately reflects author intent.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Former VirtualBox Developers Plan Fork to Keep Project Alive</h2>
 <p>Former Oracle VirtualBox developers are evaluating plans to fork the virtualization software under a new name to prevent the project from perishing. Following indications that Oracle's development on VirtualBox may be winding down, several former team members have co-signed a statement confirming their intent to maintain the codebase.</p><p>Writing on the project's public GitHub repository, developer Alexander Eichner noted that most core features already reside within the open-source package, with the proprietary extension pack limited to specific integrations like Intel PXE ROM and OCI. While a formal fork will take time to materialize, other key contributors have also voiced support.</p>
 <p>Dec 18 · <a href="https://www.phoronix.com/news/VirtualBox-Fork-Likely">phoronix.com</a> | <a href="https://github.com/VirtualBox/virtualbox/issues/1053#issuecomment-7803905138">github.com</a> | <a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50935374">hacker news</a></p>
-<br clear="all" />
-
-<h2>Devine Lu Linvega Discusses Software Preservation and Low-Power Computing at Øredev</h2>
-<p>Devine Lu Linvega, co-founder of the Hundred Rabbits art collective, delivered a talk at Øredev exploring software preservation from the perspective of low-power computing aboard a sailboat. He discussed how living with limited solar energy forced them to abandon resource-heavy modern engines and target older, simpler hardware platforms.</p><p>Linvega argued that piracy remains the most effective technology for software preservation, noting how proprietary software and corporate platform shifts routinely strand digital works. He also examined historical parallels in linguistic stability, comparing the enduring readability of ancient languages like Latin and Icelandic to frozen software standards.</p>
-<p>Dec 18 · <a href="https://www.youtube.com/watch?v=LctBimd4ewk">youtube.com</a> | <a href="https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev">lobsters</a></p>
 <br clear="all" />
 
 ---
