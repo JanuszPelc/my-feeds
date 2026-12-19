@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Alibaba Group Surpasses AI Revenue Target Following HappyWan Video Model Launch</h2>
+<a name="story-30766"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.semafor.com%2Fec08e0e27b9ed5062d1976b43b99a623c217d745-2048x1365.jpg%3Fw%3D740%26q%3D75%26auto%3Dformat%26h%3D493&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Alibaba Group Holding announced that its annualized recurring revenue from artificial intelligence models and application services surpassed 30 billion yuan, reaching its financial year target three months ahead of schedule. The milestone was heavily boosted by strong user adoption and soaring daily revenues following the recent release of its AI video generation model.</p><p>Released earlier this month, the HappyWan model introduced the capability to generate 45-second video clips in a single continuous run, drawing significant market attention. Following its debut, daily revenue from Alibaba's video generation models surged significantly, highlighting the growing commercial viability of the company's artificial intelligence ecosystem.</p>
+<p>Dec 19 · <a href="https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target">scmp.com</a></p>
+<br clear="all" />
+
 <h2>Meta to Use Muse AI Conversations for Ad Targeting on Facebook and Instagram</h2>
 <a name="story-30750"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.tradersunion.com%2Fimages%2Fregional-news%2Fcustom-by-date%2F2026%2F12%2F19%2F4781753.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta is introducing an optional feature called Interests that allows its Muse AI agent to share summaries of user conversations and shopping preferences with Facebook and Instagram. The new connector aims to integrate personal AI interactions into the company's core advertising and ad personalization systems.</p><p>The feature is enabled by default for new accounts, while existing users can opt in, with sensitive topics like politics excluded. Although Meta committed to keeping the tool optional, executives have not ruled out potential future pricing or feature tiering for privacy-conscious users who disable data sharing.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Black Box Secures $140 Million Texas Data Center Order</h2>
 <p>Black Box Limited secured an additional $140 million order from an existing US-based Tier-1 hyperscaler for a data center program in Texas. The new contract expands the company's total engagement value with the client to $270 million, more than doubling its initial commitment.</p><p>The announcement drove a significant rally in the digital infrastructure provider's shares, pushing year-to-date gains past 105 percent. As part of the Texas expansion, the company plans to hire approximately 400 professionals locally, supporting its broader strategic goal of growing its project backlog.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Huawei Targets Over 2 Million AI Chip Shipments in 2027 Amid HBM Shortage, Sources Say</h2>
-<p>Huawei has told suppliers it plans to more than double its AI chip shipments in 2027 to over 2 million units, according to three people familiar with the matter, as it seeks to take share from Nvidia in China. The previously unreported target is threatened by a shortage of high-bandwidth memory in China, which could constrain output.</p><p>The company has reportedly asked some customers to secure their own HBM supply so Huawei can build chips around it, and may use older HBM2/HBM2E or LPDDR5 memory that is easier to obtain. Huawei said it shipped more than 1 million Ascend products in 2026 and has projected tenfold Ascend growth over five years; US export controls have limited Chinese access to Nvidia's top-end accelerators.</p>
-<p>Dec 18 · <a href="https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/">reuters.com</a></p>
 <br clear="all" />
 
 ---
