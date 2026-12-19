@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>J.P. Morgan Chase Institute Report Shows AI Stocks Comprise 34% of US Retail Portfolios</h2>
+<a name="story-30765"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jpmorganchase.com%2Fcontent%2Fdam%2Fjpmorganchase%2Fimages%2Finstitute%2Fretail-investors-exposure-to-ai-stocks%2Fbanner-retail-investors-exposure-to-ai-stocks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A report from the J.P. Morgan Chase Institute reveals that artificial intelligence-related equities constitute 34% of the average US retail investor's portfolio, representing 37% of all invested capital and 48% excluding fixed income, which elevates concerns that an industry downturn could impact consumers.</p><p>Examining nearly 450,000 self-directed accounts, the study indicates that younger demographics maintain much higher concentrations, with investors aged 18 to 29 dedicating 39% of their portfolios to artificial intelligence holdings, contrasted with 25% among individuals aged 60 and older.</p>
+<p>Dec 19 · <a href="https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b">ft.com</a> | <a href="https://www.jpmorganchase.com/institute/all-topics/household-financial-health/retail-investors-exposure-to-ai-stocks">jpmorganchase.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Market Capitalization Exceeds $2 Trillion Following 12% Stock Gain</h2>
 <a name="story-30735"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.time.com%2Fv3%2Fassets%2Fbltea6093859af6183b%2Fblt13016fdd3984a3a5%2F6ab1aae2d5c34f3013bc33e2%2FGettyImages-2278736579.jpg%3Fbranch%3Dproduction%26width%3D1080%26quality%3D75%26auto%3Dwebp%26crop%3D3%3A2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic shares surged 12% to close above a $2 trillion market capitalization for the first time. This milestone follows a broader rebound in investor confidence regarding the artificial intelligence sector and precedes the company's scheduled entry into the Nasdaq-100 index.</p><p>Piper Sandler recently initiated coverage of the stock with an overweight rating and a $170 price target, highlighting strong enterprise market positioning and future monetization potential. The artificial intelligence firm previously completed a record initial public offering in November.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30496"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.shellypalmer.com%2Fwp-content%2Fimages%2F2024%2F11%2Fphysical-intelligence-978x550.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Robotics AI startup Physical Intelligence has closed a $1.5 billion funding round led by Avenir and Lux Capital, raising its valuation to $20.6 billion. The financing follows a previous valuation of $11.5 billion earlier this year and coincides with the unveiling of its new π1 robot model.</p><p>The San Francisco-based company is developing general-purpose AI software designed to power robotic hardware across complex, long-horizon physical tasks. This latest capital infusion highlights surging investor enthusiasm and high valuation multiples within the robotics sector, despite the firm generating limited commercial revenue.</p>
 <p>Dec 17 · <a href="https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/">forbes.com</a></p>
-<br clear="all" />
-
-<h2>US-Listed Companies Raise Record $318 Billion via Share Sales in 2026</h2>
-<a name="story-30464"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgNR8-QKfBjoO8ExX2sUBd9AialEweBHZ6cyFKlqlwGDSx415czYWHFUBBK-5DfGvKR1e3XAAgxN8FgBwVcyW2niKjiAjN3kGvKpCCCs0Bzh_DyZe8CRKvKyDEQUAmyyGvAuKh5mXEaW6Xg1-8NIXYKcX9po0bULi2pHDI6_LklWHOnNjXTrVuvJ43vuvk%3Dw635-h640-rw&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>US-listed public companies raised a record $318 billion through share sales in 2026, surpassing the previous peak of $285 billion set in 2020. This historic surge in equity fundraising was heavily driven by technology firms rushing to secure capital to fund ambitious artificial intelligence spending plans and large-scale infrastructure projects.</p><p>The unprecedented volume of equity issuance sets a notably high bar for financial markets heading into 2027. Market participants and analysts suggest that matching this level of fundraising will prove challenging, as tech sector capital expenditure demands continue to evolve and influence broader market liquidity and corporate financing strategies.</p>
-<p>Dec 16 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/tech-s-318-billion-us-share-sale-record-sets-high-bar-for-2027">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
