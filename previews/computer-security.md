@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Deloitte Data Breach Exposes Payroll Data of Nearly 390,000 Employees</h2>
+<a name="story-30694"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2Fxu.kVDcsxDmeAKpIhk5aKA--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwpri-providence%2F775fb374c4c4f439c01a1bda9da12416&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Accounting firm Deloitte disclosed that a September cyberattack exposed the payroll records of nearly 390,000 U.S. employees. The unauthorized access was detected on September 21, and the company began notifying affected individuals, stating that no client systems or external operations were impacted by the security incident.</p><p>The compromised data includes names, Social Security numbers, dates of birth, compensation details, and banking information or corporate credit card numbers. Deloitte reported the breach to law enforcement and regulatory authorities, while noting that no ransomware group or extortion operation has claimed responsibility for the attack.</p>
+<p>Dec 18 · <a href="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/">bleepingcomputer.com</a></p>
+<br clear="all" />
+
 <h2>AdvancedMD Takes Healthcare Software Offline Over Security Concern</h2>
 <p>Cloud-based healthcare software provider AdvancedMD has taken its systems offline for multiple days following a security concern. The unexpected outage has disrupted electronic health records, e-prescribing, scheduling, and telehealth services for approximately 65,000 practitioners across more than 14,000 medical practices in the United States.</p><p>The incident began when errors emerged during reporting, prompting the company to pause sign-ins as a protective precaution. Third-party integration platforms like Redox temporarily disabled their connections, while affected clinicians relied on manual workarounds, paper schedules, and alternative documentation tools to maintain patient care.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/">techcrunch.com</a> | <a href="https://status.advancedmd.com/">status.advancedmd.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30546"><img src="https://wsrv.nl/?url=https%3A%2F%2Fquantum-cyber-ai.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fai-assisted-hacking-header.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Reporters for The New York Times interviewed representatives of 21 hacking groups, and representatives of 14 confirmed they used artificial intelligence in their operations. The groups describe using AI to identify easy targets, extract compromising information on victims, and pressure patients and consumers into paying ransoms, with automation handling many previously manual steps of the attack chain.</p><p>The interviews offer direct testimony from cybercriminals rather than security-vendor telemetry, a rarer source for this topic. Related reporting in the same period — including Anthropic's account of a single AI-automated extortion campaign against at least 17 companies and a CrowdStrike finding on AI-assisted groups — points to the same trend of lower-skill, higher-volume AI-enabled extortion.</p>
 <p>Dec 17 · <a href="https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&smid=nytcore-ios-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Resy Platform Suffers Outage Following Detection of Suspicious Activity</h2>
-<a name="story-30522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fposts%2F2026%2F12%2F16%2FResy-app-outage.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Restaurant reservation platform Resy experienced widespread service disruptions across its app, website, and management software after detecting suspicious activity on its systems. The platform was taken offline as a proactive security measure, impacting thousands of clients and diners attempting to manage or book reservations.</p><p>The company began gradually restoring service following the security incident. The outage disrupted operations for numerous restaurants that rely on the system for daily seating, highlighting vulnerabilities in widely used digital hospitality infrastructure.</p>
-<p>Dec 17 · <a href="https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html">nytimes.com</a></p>
 <br clear="all" />
 
 ---
