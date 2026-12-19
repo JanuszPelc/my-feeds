@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>sonicLAB Releases StarWaves 3</h2>
+<a name="story-30782"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fp1-copy.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>sonicLAB has released StarWaves 3, an advanced audiovisual instrument that transforms three-dimensional scenes into playable environments constructed from audio samples. Moving emitters project laser beams and particles onto customizable sample platforms, triggering specific audio slices upon impact to create dynamic, interactive electronic soundscapes.</p><p>The updated software introduces comprehensive 3D editing tools, signal routing via portals, waveform editing with manual slice markers, and expanded collision behaviors. It also features binaural headphone monitoring, MIDI and OSC output for external hardware control, and a redesigned remote application for digital audio workstations.</p>
+<p>Dec 19 · <a href="https://www.kvraudio.com/news/soniclab-releases-starwaves-3-70701?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70701">kvraudio.com</a> | <a href="https://www.sonic-lab.com/starwaves">sonic-lab.com</a></p>
+<br clear="all" />
+
 <h2>Universal Audio Offers Topline Vocal Tune for Free Through December 31</h2>
 <p>Universal Audio is offering its Topline Vocal Tune real-time pitch-correction plugin for free through December 31. The software runs natively on computers without requiring specialized hardware and provides automatic pitch correction, formant controls, and MIDI harmony generation capabilities similar to Antares Auto-Tune.</p><p>The plugin features customizable correction settings, including an expressive mode for subtle adjustments and an elastic mode for smooth pitch slides. Compatible with major digital audio workstations on macOS and Windows, installation requires UA Connect and a free iLok account for activation.</p>
 <p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/">bedroomproducersblog.com</a> | <a href="https://www.uaudio.com/products/topline-vocal-tune">uaudio.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30627"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F04%2FUniversal-Audio-UAD-free-bundle-hero%402000x1500-1068x801.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Several major music software developers transitioned paid audio plugins and effects suites into permanent freeware offerings throughout 2026. Prominent software releases included Reason Studios making key synth and effect devices available at no cost, alongside free bundles from Universal Audio and Slate Digital designed to expand accessibility for independent producers.</p><p>These strategic shifts reflect a broader industry trend toward lowering entry barriers for digital audio workstations and virtual studio technology. By transitioning established commercial ecosystems to free tiers, companies are attracting wider user bases and competing more effectively against alternative platforms in the rapidly evolving modern music production software market.</p>
 <p>Dec 17 · <a href="https://bedroomproducersblog.com/2026/12/17/plugins-that-went-free-2026/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>Waldorf Music Releases Lector 2 Vocoder Plugin</h2>
-<a name="story-30589"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Flector-2.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Waldorf Music has released Lector 2, a major update to its classic vocoder plug-in. Retaining the core sound engine of the original software, the new instrument introduces three blendable carrier sources, featuring a built-in synthesizer with ADSR envelopes, Streichfett string machine textures, and external audio side-chain capabilities.</p><p>The plug-in supports up to 100 frequency bands with adjustable stereo spreading and band mapping for complex timbral control. It also integrates signature effects from other Waldorf hardware and software, such as the Iridium shimmer reverb and Microwave 1 delay, and is available in VST3, AAX, and AU formats.</p>
-<p>Dec 17 · <a href="https://www.kvraudio.com/news/waldorf-music-releases-lector-2-70663?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70663">kvraudio.com</a> | <a href="https://waldorfmusic.com/lector-2/">waldorfmusic.com</a></p>
 <br clear="all" />
 
 ---
