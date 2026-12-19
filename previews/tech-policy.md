@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Deutscher Bundestag Passes IP Address Storage Law</h2>
+<a name="story-30749"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pandasecurity.com%2Fen%2Fmediacenter%2Fsrc%2Fuploads%2F2022%2F11%2Fip-address.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The German Bundestag passed a government bill requiring internet access providers to store users' IP addresses and associated names for three months. Supported by the CDU/CSU and SPD coalition, the legislation aims to assist police and judicial authorities in prosecuting serious crimes and combating digital abuse.</p><p>Opposition parties including the AfD, Greens, and The Linke strongly criticized the measure as unconstitutional mass surveillance with significant abuse potential. The legislative package also introduces safeguards for professional secrecy holders and exempts non-commercial networks like community Wi-Fi from the storage obligation.</p>
+<p>Dec 18 · <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">bundestag.de</a> | <a href="https://news.ycombinator.com/item?id=50950000">hacker news</a></p>
+<br clear="all" />
+
 <h2>Nvidia Requires AI Cloud Providers to Vet Downstream Customers Under New Compliance Rules</h2>
 <a name="story-30683"><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn-more.supermicro.com%2Fhs-fs%2Fhubfs%2Fundefined-1.gif%3Fwidth%3D624%26height%3D352%26name%3Dundefined-1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following new U.S. export restrictions targeting remote access to advanced artificial intelligence chips, Nvidia is requiring neocloud providers to police their downstream users. Internal compliance documents show the chipmaker is asking compute providers to report suspected export violations, vet secondary clients, and supply detailed verification records upon request.</p><p>The measures reflect mounting regulatory scrutiny following revelations that advanced Nvidia hardware reached restricted markets like China through multi-layered supply chains. Industry participants report that the heightened due diligence, alongside required government licenses, is significantly extending equipment procurement timelines and complicating sales across overseas data center markets.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30567"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiRv6qIfbAGfA%2Fv0%2F-1x-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The leaders of the US Senate Banking Committee plan to request public testimony from Nvidia board chair Harvey Jones, three company directors, Tim Teter, and US official Jeffrey Kessler. According to a congressional aide, lawmakers intend to question these key figures regarding ongoing regulatory and export control matters.</p><p>This development follows earlier legislative scrutiny and summons directed at Nvidia leadership concerning chip sales and artificial intelligence export policies. The committee's continued oversight highlights mounting congressional interest in corporate governance, compliance, and international semiconductor distribution practices involving major technology firms.</p>
 <p>Dec 17 · <a href="https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Foxconn Subsidiary Ingrasys Dismisses Staff Over Alleged Nvidia Chip Smuggling</h2>
-<a name="story-30562"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi7MT6KeqmbJo%2Fv1%2F1200x800.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hon Hai Precision Industry, operating as Foxconn, has dismissed all employees at its Ingrasys subsidiary implicated in an alleged scheme to steal and smuggle restricted Nvidia chips to buyers in China and Hong Kong. Nearly one hundred high-performance chips reportedly vanished from a facility in Hsinchu.</p><p>The company stated it is cooperating fully with local law enforcement following the internal discovery and subsequent police reports. This security breach highlights ongoing compliance challenges surrounding strict international export controls designed to prevent advanced artificial intelligence hardware from reaching prohibited markets in China.</p>
-<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
