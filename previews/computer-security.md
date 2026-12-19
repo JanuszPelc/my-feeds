@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Andreessen Horowitz Investor Martin Casado Argues AI Cybersecurity Risks Are Manageable</h2>
+<a name="story-30745"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rapid7.com%2Fcdn%2Fimages%2Fblt6336edc1ca2cf125%2F6a037034ec3f1be526b1e586%2Ftypes-of-ai-cyberattacks.png%3Fwidth%3D3840%26quality%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Andreessen Horowitz partner and computer scientist Martin Casado argues that the tech industry is well-equipped to handle AI-powered cybersecurity threats, downplaying fears of an impending AI security apocalypse. He contends that while artificial intelligence lowers the barrier for attackers, it simultaneously empowers defenders with equal capabilities to secure systems.</p><p>Drawing on historical parallels to the early internet and the 1988 Morris Worm, Casado views current AI-driven cyber incidents as short-term growing pains similar to Y2K patching. However, he acknowledges that distinct, severe risks remain outside traditional computing, such as the potential development of autonomous AI-powered bioweapons.</p>
+<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>ATor Torrent Swarm Triage Dashboard Launches for Anna&#x27;s Archive</h2>
 <p>ATor is a live health dashboard designed to monitor the torrent swarm of Anna's Archive. The tool tracks torrent states across categories such as dead, critical, endangered, and healthy, providing real-time data to help users identify vulnerable files and support archive preservation efforts.</p><p>The platform includes a seed generator that calculates the most critical torrents fitting a user's available disk space. Users can copy magnet links directly from the interface to seed files in clients like qBittorrent, while contributors can update swarm data by running the open-source Python scraper script.</p>
 <p>Dec 18 · <a href="https://project-elyx.github.io/ATor/">project-elyx.github.io</a> | <a href="https://news.ycombinator.com/item?id=50955002">hacker news</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Kyle Kingsbury Shuts Down Long-Running Server Kovacs After Twenty Years</h2>
 <p>Kyle Kingsbury has announced the retirement of kovacs, a Debian virtual machine that has hosted aphyr.com and personal self-hosted services on Linode since 2005. After two decades of continuous operation supporting mail, web publishing, and custom tools, the server is being permanently shut down.</p><p>The decision was driven by an increasingly unsustainable security landscape, characterized by frequent remote code execution vulnerabilities and relentless automated threats that make part-time administration perilous. Consequently, the site has migrated to Fly.io, with email services outsourced to a commercial provider to ensure professional security oversight.</p>
 <p>Dec 17 · <a href="https://aphyr.com/posts/432-rip-kovacs">aphyr.com</a> | <a href="https://lobste.rs/s/ofn27w/rip_kovacs">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50711706">hacker news</a></p>
-<br clear="all" />
-
-<h2>Mitigating Business Disruptions from Major Tech Failures</h2>
-<a name="story-30571"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftfipost.com%2Fwp-content%2Fuploads%2F2026%2F11%2F200-675-2026-11-14T195957.378.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Recent widespread technology failures, including cloud outages at Microsoft, cyberattacks on website providers like Optimizely, and telecommunications glitches at the Federal Aviation Administration, demonstrate how heavily modern businesses depend on external digital infrastructure. These incidents reveal that hidden vulnerabilities across complex supply chains can rapidly cascade into severe operational crises.</p><p>To build greater resilience, management scholar Murugan Anandarajan argues that organizations must conduct holistic risk assessments that account for interconnected systems and simultaneous failures. Companies should rigorously test backup procedures, evaluate recovery mechanisms to ensure they do not exacerbate outages, and involve cross-functional teams to accurately gauge disruption costs.</p>
-<p>Dec 17 · <a href="https://theconversation.com/tech-failures-are-inevitable-the-disruptions-they-cause-dont-have-to-be-296937">theconversation.com</a></p>
 <br clear="all" />
 
 ---
