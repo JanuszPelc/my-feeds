@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Amazon Deploys AI Smart Glasses to Assist Delivery Drivers</h2>
+<a name="story-30797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2bw95mh2ee04s.cloudfront.net%2Fprod%2Fcontent%2Fwp-content%2Fuploads%2F2025%2F09%2F19075825%2Ftemu-sales-vs-amazon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon is deploying artificial intelligence-powered smart glasses to help delivery drivers reduce navigational errors, capture hands-free proof-of-delivery photos, and receive automated warnings about nearby dogs. The company has already deployed thousands of pairs and plans to expand the rollout significantly.</p><p>The wearable device aims to shave seconds off individual stops and streamline the delivery workflow during peak holiday rushes. By integrating turn-by-turn directions directly into the driver's field of view, the technology represents a major step in Amazon's ongoing automation push across its logistics network.</p>
+<p>Dec 20 · <a href="https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://aboutamazon.com/news/transportation/smart-glasses-amazon-delivery-drivers">aboutamazon.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/computer-programming.png" width="28" align="texttop" /> &nbsp;Anthropic Releases Rattle Dependently-Typed Programming Language Research Preview</h2>
 <a name="story-30755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20261219%2Fv2_844dc9b30ffd479ba9078994b64ef26e%40000000_oswg199011oswg1080oswg407_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has released Rattle, a Rust-like, dependently-typed programming language designed for end-to-end formal verification of general-purpose software. Released as a research preview, the language combines memory safety with functional correctness proofs, targeting low-level systems programming and high-performance applications while explicitly stating its environmental assumptions.</p><p>The open-source repository contains the Rattle compiler, the AnTT dependent type theory and proof assistant, and a formal x86 processor model capable of running Linux and user-space tools like GCC. Anthropic built the framework to scale verification alongside increasing model intelligence, assisting with complex implementation proofs.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/computer-programming.png" width="28" align="texttop" /> &nbsp;OpenCode v2.6.0 Replaces Electron with Rune and Adds Psychoscript GUI Plugins</h2>
 <p>OpenCode has released version 2.6.0, migrating its desktop application and web user interface from Electron to Rune to improve performance and reduce installer sizes. The update introduces experimental Psychoscript GUI plugins, a full-width automations workbench, and enhanced subagent delegation capabilities out of the box.</p><p>Additional changes include auto-compaction matching official provider limits, native tab tear-out, isolated sandboxed browser playback with mute controls, and smaller binary delta updates. The release also brings breaking changes, such as retiring the desktop beta channel, requiring updated GUI plugin imports, and mandating newer web browsers supporting WebAssembly JSPI.</p>
 <p>Dec 18 · <a href="https://opencode.ai/changelog/v2.6.0">opencode.ai</a> | <a href="https://news.ycombinator.com/item?id=50936753">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Canadian Parliament Passes Bill C-22 Lawful Access Legislation</h2>
-<p>The Canadian House of Commons passed Bill C-22, the Lawful Access Act, after rejecting several Senate privacy amendments. The legislation permits the government to issue secret ministerial orders requiring digital service providers to build surveillance capabilities and retain user metadata for up to six months.</p><p>Advocacy groups like OpenMedia criticized the passage as a major threat to digital privacy, warning that the lack of transparency and encryption safeguards will lead to systemic security risks. Legal experts anticipate potential constitutional challenges under the Canadian Charter of Rights and Freedoms regarding metadata collection.</p>
-<p>Dec 18 · <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">openmedia.org</a> | <a href="https://news.ycombinator.com/item?id=50936183">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon Deploys AI Smart Glasses to Assist Delivery Drivers</h2>
+<a name="story-30797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2bw95mh2ee04s.cloudfront.net%2Fprod%2Fcontent%2Fwp-content%2Fuploads%2F2025%2F09%2F19075825%2Ftemu-sales-vs-amazon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon is deploying artificial intelligence-powered smart glasses to help delivery drivers reduce navigational errors, capture hands-free proof-of-delivery photos, and receive automated warnings about nearby dogs. The company has already deployed thousands of pairs and plans to expand the rollout significantly.</p><p>The wearable device aims to shave seconds off individual stops and streamline the delivery workflow during peak holiday rushes. By integrating turn-by-turn directions directly into the driver's field of view, the technology represents a major step in Amazon's ongoing automation push across its logistics network.</p>
+<p>Dec 19 · <a href="https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://aboutamazon.com/news/transportation/smart-glasses-amazon-delivery-drivers">aboutamazon.com</a></p>
+<br clear="all" />
+
 <h2>Axa CEO Thomas Buberl Says Using Chinese AI Models May Become Unavoidable</h2>
 <a name="story-30783"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeepseekai.guide%2Fwp-content%2Fuploads%2F2026%2F04%2Fchinese-models-lineup-card-mpl-1-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Axa chief executive Thomas Buberl stated that adopting Chinese artificial intelligence models could become unavoidable for the French insurer due to lower usage fees and rapid development. He noted that while the company currently uses no such models and prefers keeping data within Europe, cost factors make openness necessary.</p><p>Buberl also argued that artificial intelligence will likely increase rather than reduce demand for human workers across the insurance industry. He projected substantial net savings from digital transformation while highlighting new commercial growth opportunities tied to the expanding infrastructure buildout for data centers.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30696"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.abcnewsfe.com%2Fa%2F778864ba-55f6-40c3-aad2-0fc129d6fcd1%2Fdisney-1-gty-er-230918_1695056853332_hpMain_4x3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A US bankruptcy judge approved Walt Disney Co.’s $20 million deal to license artificial intelligence technology from Character.AI. The agreement grants Disney nonexclusive rights to use the chatbot developer's assets while shielding former Character.AI employees hired by Disney from ongoing legal liabilities involving child safety lawsuits.</p><p>The ruling follows Character.AI's bankruptcy filing and separate court approval for its business sale to another buyer. Disney previously hired dozens of the startup's engineers and planned to integrate the technology into parks, streaming platforms, and consumer products, despite prior regulatory scrutiny regarding the platform's impact on children.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic UK Workers Averaged £1.2 Million in Pay in 2025 Driven by Stock Awards</h2>
-<p>Anthropic PBC's UK workers earned an average of approximately £1.2 million, or $1.5 million, in 2025. This figure represents more than double the average compensation from the previous year, driven predominantly by substantial stock-based payments and share awards distributed to the expanding workforce.</p><p>During the same period, the company's UK headcount increased from 43 to 103 employees, while total staff costs reached £120.8 million. The filing highlights the lucrative compensation packages common among top artificial intelligence firms competing for specialized engineering and research talent in London.</p>
-<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
