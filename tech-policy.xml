@@ -3,9 +3,17 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-20T02:50:00+00:00</updated>
+  <updated>2026-12-20T10:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Russian National Artem Revenskii Sentenced in US for ICS Hacking Spree</title>
+    <link href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/" rel="alternate" />
+    <id>https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/::v242</id>
+    <published>2026-12-20T04:34:00+00:00</published>
+    <updated>2026-12-20T04:34:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">securityweek.com</a> | <a href="https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yo8bwp/russian_governmentbacked_hacker_sentenced_to_100/">r/technology</a></small></p><hr/><p>A US court sentenced 31-year-old Russian national Artem Revenskii to over eight years in prison for conspiring with the government-backed Sector16 hacking group. Revenskii admitted to targeting industrial control and SCADA systems at oil and gas facilities across the United States, Ukraine, and several European countries.</p><p>Arrested in the Dominican Republic in November 2025, Revenskii pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft. Prosecutors noted he funded SCADA intrusions, helped sell the group's malicious services, and operated a separate travel-site malware and hotel reservation fraud scheme.</p><hr/><small>20 Dec 2026, 10:27 UTC | #30803 | t94</small>]]></content>
+  </entry>
   <entry>
     <title>New York Governor Kathy Hochul Vetoes Statewide Surveillance Pricing Bill</title>
     <link href="https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/" rel="alternate" />
@@ -20,9 +28,9 @@
     <link href="https://github.com/the-shop/mitnc" rel="alternate" />
     <id>https://github.com/the-shop/mitnc::v242</id>
     <published>2026-12-19T18:19:00+00:00</published>
-    <updated>2026-12-20T02:37:00+00:00</updated>
+    <updated>2026-12-20T10:27:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUMIG4KnM8xw%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/the-shop/mitnc">github.com</a> | <a href="https://news.ycombinator.com/item?id=50966598">hacker news</a></small></p><hr/><p>The MIT + NO CLAUDE License (MITNC-1.0) is a new source-available license that provides MIT-style permissive terms for everyone while explicitly excluding Anthropic, PBC. Created in response to Anthropic's restrictions on public AI pretraining research, the license prohibits the company and its affiliates from using covered code, research, and datasets.</p><p>Independent developers and third-party companies retain full freedom to use, modify, and distribute licensed works. Because the Open Source Definition forbids restrictions targeting specific organizations, MITNC-1.0 is classified as source-available rather than official open source. The repository provides instructions for adopting the license and blocking Anthropic crawlers on self-hosted sites.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUMIG4KnM8xw%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 00:33 UTC | #30802 | h85</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/the-shop/mitnc">github.com</a> | <a href="https://news.ycombinator.com/item?id=50966598">hacker news</a></small></p><hr/><p>The MIT + NO CLAUDE License (MITNC-1.0) is a new source-available license that provides MIT-style permissive terms for everyone while explicitly excluding Anthropic, PBC. Created in response to Anthropic's restrictions on public AI pretraining research, the license prohibits the company and its affiliates from using covered code, research, and datasets.</p><p>Independent developers and third-party companies retain full freedom to use, modify, and distribute licensed works. Because the Open Source Definition forbids restrictions targeting specific organizations, MITNC-1.0 is classified as source-available rather than official open source. The repository provides instructions for adopting the license and blocking Anthropic crawlers on self-hosted sites.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUMIG4KnM8xw%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 00:33 UTC | #30802 | h90</small>]]></content>
   </entry>
   <entry>
     <title>Gannon Ken Van Dyke Convicted of Wire Fraud in Polymarket Insider Trading Trial</title>

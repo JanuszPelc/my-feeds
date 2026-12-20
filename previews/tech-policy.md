@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Russian National Artem Revenskii Sentenced in US for ICS Hacking Spree</h2>
+<p>A US court sentenced 31-year-old Russian national Artem Revenskii to over eight years in prison for conspiring with the government-backed Sector16 hacking group. Revenskii admitted to targeting industrial control and SCADA systems at oil and gas facilities across the United States, Ukraine, and several European countries.</p><p>Arrested in the Dominican Republic in November 2025, Revenskii pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft. Prosecutors noted he funded SCADA intrusions, helped sell the group's malicious services, and operated a separate travel-site malware and hotel reservation fraud scheme.</p>
+<p>Dec 20 · <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">securityweek.com</a> | <a href="https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yo8bwp/russian_governmentbacked_hacker_sentenced_to_100/">r/technology</a></p>
+<br clear="all" />
+
 <h2>New York Governor Kathy Hochul Vetoes Statewide Surveillance Pricing Bill</h2>
 <a name="story-30798"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2FGettyImages-1234626394.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New York Governor Kathy Hochul announced plans to veto a statewide bill banning surveillance pricing, a practice where companies use personal data to charge consumers varying rates. Hochul contended that while consumers need protection, honest businesses should still be permitted to offer genuine discounts.</p><p>This decision removes a major hurdle for New York City’s municipal surveillance pricing ban, enacted in December and set to take effect in late 2027. A statewide prohibition would have preempted local rules, but negotiations over the governor's proposed legislative amendments ultimately collapsed.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30638"><img src="https://wsrv.nl/?url=https%3A%2F%2Fliterasihukum.com%2Fstorage%2Fcovers%2Fdeferred-prosecution-agreement-pemidanaan-bernuansa-efisiensi-20260511-114813-hfms.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Payments firm Block has agreed to a $964 million settlement with the United States Department of Justice to resolve an investigation into anti-money laundering and Bank Secrecy Act violations. The probe alleged that Jack Dorsey's company failed to effectively police transactions on its Cash App platform.</p><p>The resolution includes a substantial monetary penalty and addresses long-standing regulatory scrutiny regarding compliance shortcomings. Block previously accrued funds for the expected agreement, which aims to resolve the federal probe into risk management practices within its popular consumer financial services business.</p>
 <p>Dec 18 · <a href="https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>NYC Council Passes Delivery Protection Act Over Amazon Opposition</h2>
-<a name="story-30636"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b21add56a13df8526f5422b%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The New York City Council approved the contentious Delivery Protection Act, a measure championed by Mayor Zohran Mamdani to regulate last-mile e-commerce logistics. The legislation establishes new safety, training, and worker-protection standards for third-party delivery providers, following a fierce political battle and heavy lobbying efforts.</p><p>Amazon fiercely opposed the bill, funding a multi-million-dollar lobbying campaign and warning that the regulations could eliminate thousands of jobs and increase delivery fees. Although amended to remove a direct-hiring mandate, the law gives the company roughly one year to adjust its operational strategies in the city.</p>
-<p>Dec 18 · <a href="https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12">businessinsider.com</a> | <a href="https://council.nyc.gov/press/2026/12/17/3448/">council.nyc.gov</a></p>
 <br clear="all" />
 
 ---
