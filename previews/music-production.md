@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>NovoNotes Updates SnapClip Standard Plugin</h2>
+<a name="story-30839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsnapclip-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>NovoNotes has released an update for the standard version of its SnapClip audio plugin, introducing several technical and interface improvements designed to streamline the clipping workflow.</p><p>The update incorporates a new Gain Link feature that automatically adjusts output gain in the opposite direction of input gain, maintaining consistent volume levels during clipping adjustments. Additionally, the plugin now supports 64-bit processing precision when matched with compatible Digital Audio Workstations and features a redesigned graphical user interface with an updated color scheme.</p>
+<p>Dec 20 · <a href="https://www.kvraudio.com/news/novonotes-updates-snapclip-with-gain-link-64-bit-processing-and-a-redesigned-gui-70705?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70705">kvraudio.com</a> | <a href="https://novo-notes.com/en/snapclip-pro">novo-notes.com</a></p>
+<br clear="all" />
+
 <h2>A.O.M. Updates Plug-Ins to Version 1.18.11</h2>
 <a name="story-30813"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Finvisible-limiter-g2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A.O.M. has released version 1.18.11 of its audio plug-in suite, introducing important platform-specific improvements and bug fixes. Notable changes include a workaround for macOS host applications like Logic Pro and GarageBand where secondary pop-up menus became unresponsive, alongside enhanced compliance for the CLAP Validator tool.</p><p>Additional updates include reduced CPU load during undo history recording across all plug-ins, a fix for an Attack Time parameter bug in Invisible Limiter G2, and a Windows installer correction that resolves an issue where VCRedist components were accidentally deselected during setup.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30686"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F362kN82g3F8%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>W.A. Production is offering its Bass House Burst sample pack for free using a promotional coupon code shared by a community reader. Normally priced at $29.90, the 312 MB download includes 250 audio samples and loops, 60 MIDI loops, and 50 Serum synth presets tailored for electronic music production.</p><p>The royalty-free collection features a variety of drum loops, individual percussion hits, bass sounds, and sound effects designed for house music producers. Users need a W.A. Production account to claim the promotion, ensuring the specific pack is the only item in their cart before applying the discount code.</p>
 <p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/wa-bass-house-burst/">bedroomproducersblog.com</a> | <a href="https://www.waproduction.com/sounds/view/bass-house-burst">waproduction.com</a></p>
-<br clear="all" />
-
-<h2>Digital Digger Free Sampling App Now Available</h2>
-<a name="story-30688"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sweetwater.com%2Fm%2Fproducts%2Fimage%2Fbd65129c10DaluL1Pb8SIUazAGCfIDhTHPA5gBmY.png%3Fquality%3D1%26ha%3Dbd65129c1055d7a2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Digital Digger is a free standalone desktop sample editor and library manager for macOS and Windows developed by Tomasz Bread. It allows users to isolate audio into six distinct stems—drums, bass, vocals, guitar, piano, and other elements—while keeping all audio processing locally on the disk.</p><p>Designed to streamline the sampling workflow, the application also includes features for looping specific sections of audio. Distributed as freeware with an optional donation model, it provides producers with an efficient, privacy-focused tool for slicing and preparing audio material directly on their computers.</p>
-<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/digital-digger-free/">bedroomproducersblog.com</a> | <a href="https://digitaldigger.app">digitaldigger.app</a></p>
 <br clear="all" />
 
 ---
