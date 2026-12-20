@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-20T00:18:00+00:00</updated>
+  <updated>2026-12-20T04:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Shenzhen Operates AI-Powered Wastewater Plant with Minimal Staff</title>
+    <link href="https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471" rel="alternate" />
+    <id>https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471::v242</id>
+    <published>2026-12-20T04:33:00+00:00</published>
+    <updated>2026-12-20T04:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9ePxXvB6JJg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471">ft.com</a></small></p><hr/><p>Shenzhen features a fully automated underground wastewater plant capable of treating 100,000 tons of sewage daily while operating with a staff of just seven on-site workers. The facility highlights significant advancements in water technology and automation across China.</p><p>Similar high-tech installations are rolling out nationwide as part of a broader push into digital utilities and smart infrastructure. These facilities leverage artificial intelligence and robotics to optimize operations and reduce manpower requirements in municipal services.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9ePxXvB6JJg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 10:04 UTC | #30801 | t82</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon Deploys AI Smart Glasses to Assist Delivery Drivers</title>
     <link href="https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&amp;reflink=desktopwebshare_permalink" rel="alternate" />

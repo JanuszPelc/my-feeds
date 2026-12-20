@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Shenzhen Operates AI-Powered Wastewater Plant with Minimal Staff</h2>
+<a name="story-30801"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9ePxXvB6JJg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Shenzhen features a fully automated underground wastewater plant capable of treating 100,000 tons of sewage daily while operating with a staff of just seven on-site workers. The facility highlights significant advancements in water technology and automation across China.</p><p>Similar high-tech installations are rolling out nationwide as part of a broader push into digital utilities and smart infrastructure. These facilities leverage artificial intelligence and robotics to optimize operations and reduce manpower requirements in municipal services.</p>
+<p>Dec 20 · <a href="https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471">ft.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Deploys AI Smart Glasses to Assist Delivery Drivers</h2>
 <a name="story-30797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2bw95mh2ee04s.cloudfront.net%2Fprod%2Fcontent%2Fwp-content%2Fuploads%2F2025%2F09%2F19075825%2Ftemu-sales-vs-amazon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon is deploying artificial intelligence-powered smart glasses to help delivery drivers reduce navigational errors, capture hands-free proof-of-delivery photos, and receive automated warnings about nearby dogs. The company has already deployed thousands of pairs and plans to expand the rollout significantly.</p><p>The wearable device aims to shave seconds off individual stops and streamline the delivery workflow during peak holiday rushes. By integrating turn-by-turn directions directly into the driver's field of view, the technology represents a major step in Amazon's ongoing automation push across its logistics network.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30728"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffinancefeeds.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fanthropic-claude-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent financial reports from JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting massive annual revenues by 2031. Their optimistic forecasts rely on the AI developer heavily investing in computing power to maintain its frontier leadership and leveraging recursive self-improvement to accelerate research.</p><p>This growth-driven investment strategy contrasts with Anthropic's own warnings about the risks of rapid capability scaling and CEO Dario Amodei's calls for regulatory pacing. Meanwhile, external pressures including proposed legislation and lawsuits from state attorneys general seek to enforce safety limits on frontier development.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Disney Wins Court Approval for $20 Million Character.AI Technology License</h2>
-<a name="story-30696"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.abcnewsfe.com%2Fa%2F778864ba-55f6-40c3-aad2-0fc129d6fcd1%2Fdisney-1-gty-er-230918_1695056853332_hpMain_4x3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A US bankruptcy judge approved Walt Disney Co.’s $20 million deal to license artificial intelligence technology from Character.AI. The agreement grants Disney nonexclusive rights to use the chatbot developer's assets while shielding former Character.AI employees hired by Disney from ongoing legal liabilities involving child safety lawsuits.</p><p>The ruling follows Character.AI's bankruptcy filing and separate court approval for its business sale to another buyer. Disney previously hired dozens of the startup's engineers and planned to integrate the technology into parks, streaming platforms, and consumer products, despite prior regulatory scrutiny regarding the platform's impact on children.</p>
-<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
