@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Panic Audion and the Classic Mac OS Transparency Hack</h2>
+<a name="story-30848"><img src="https://wsrv.nl/?url=https%3A%2F%2Funsung.aresluna.org%2F_media%2Fthe-idea-was-so-cool-i-just-had-to-try-it%2F1.1088w.avif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>During the late 1990s, software developer Panic created the MP3 player Audion for Classic Mac OS, successfully incorporating custom non-rectangular window shapes and soft drop shadows despite the operating system lacking native alpha channel support for individual windows at the time.</p><p>To achieve this visual effect, developer Steve Frank engineered a clever workaround that captured the desktop area beneath the application, composited the custom skin offscreen, and continuously updated the display as the window moved, effectively functioning as an early custom compositor.</p>
+<p>Dec 20 · <a href="https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/">unsung.aresluna.org</a> | <a href="https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50935372">hacker news</a></p>
+<br clear="all" />
+
 <h2>Contentbomb Heap Overflow Exploit Detailed for Wii System Menu</h2>
 <a name="story-30830"><img src="https://wsrv.nl/?url=https%3A%2F%2Flayle.me%2Fimages%2Fcontentbomb%2Fsd-card.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Layle detailed Contentbomb, a heap overflow vulnerability in the Nintendo Wii System Menu's SD Card channel page. Triggered by a crafted Yaz0-compressed channel icon, the vulnerability allows arbitrary code execution and launching of boot.elf directly from the SD card across all Wii System Menu versions from 2.0 through 4.3.</p><p>The attack leverages flaws in the System Menu's decompression wrapper and backreference handling to overwrite heap headers and return slots. By using fifteen sequential custom channel icons, the exploit achieves precise heap manipulation and redirects execution to a custom loader, bypassing the need for game saves or external exploits.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30758"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe9lnsKot_SQ%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Git version control project has released the second release candidate for version 2.98, marking an antepenultimate step toward the long-anticipated Git 3.0 release. Version 2.99 is planned as a long-term support release for users not yet ready to adopt the breaking changes introduced in version 3.0.</p><p>A major focus of the upcoming major version is transitioning default object hashes from SHA-1 to SHA-256 to mitigate collision risks. Developers are actively working on interoperability tools and pluggable storage backends to ease the transition for large repositories, submodules, and existing workflows before the final release.</p>
 <p>Dec 18 · <a href="https://lwn.net/SubscriberLink/1113183/274435b7696666a2/">lwn.net</a> | <a href="https://git-scm.com/docs/BreakingChanges">git-scm.com</a> | <a href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release">lobsters</a></p>
-<br clear="all" />
-
-<h2>Anthropic Releases Rattle Dependently-Typed Programming Language Research Preview</h2>
-<a name="story-30755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20261219%2Fv2_844dc9b30ffd479ba9078994b64ef26e%40000000_oswg199011oswg1080oswg407_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic has released Rattle, a Rust-like, dependently-typed programming language designed for end-to-end formal verification of general-purpose software. Released as a research preview, the language combines memory safety with functional correctness proofs, targeting low-level systems programming and high-performance applications while explicitly stating its environmental assumptions.</p><p>The open-source repository contains the Rattle compiler, the AnTT dependent type theory and proof assistant, and a formal x86 processor model capable of running Linux and user-space tools like GCC. Anthropic built the framework to scale verification alongside increasing model intelligence, assisting with complex implementation proofs.</p>
-<p>Dec 18 · <a href="https://github.com/anthropics/rattle">github.com</a> | <a href="https://www.reddit.com/r/accelerate/comments/1ynz4zt/anthropic_created_a_new_programming_language_with/">r/accelerate</a> | <a href="https://news.ycombinator.com/item?id=50953345">hacker news</a></p>
 <br clear="all" />
 
 ---
