@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>India IT Campus Placements Drop Sharply Amid AI Adoption</h2>
+<a name="story-30808"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2023%2F09%2F22%2F11%2F30%2Findia-map-8268866_1280.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>IT hiring for recent graduates across multiple Indian universities experienced a sharp decline during the 2026 recruitment cycle, with placement drops ranging from roughly 15 percent to as high as 50 percent. Placement officers attribute the downturn to the growing adoption of artificial intelligence in software development.</p><p>This contraction threatens a sector that has served as a primary avenue for upward economic mobility in India for three decades. The mounting evidence of reduced entry-level opportunities highlights broader anxieties among young workers regarding automation and job displacement across the global technology industry.</p>
+<p>Dec 20 · <a href="https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yovar5/young_people_fear_ai_is_taking_their_jobs/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50969502">hacker news</a></p>
+<br clear="all" />
+
 <h2>Shenzhen Operates AI-Powered Wastewater Plant with Minimal Staff</h2>
 <a name="story-30801"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9ePxXvB6JJg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Shenzhen features a fully automated underground wastewater plant capable of treating 100,000 tons of sewage daily while operating with a staff of just seven on-site workers. The facility highlights significant advancements in water technology and automation across China.</p><p>Similar high-tech installations are rolling out nationwide as part of a broader push into digital utilities and smart infrastructure. These facilities leverage artificial intelligence and robotics to optimize operations and reduce manpower requirements in municipal services.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Bridge Data Centres Terminates Malaysia Contract With Zenlayer to Comply With US Curbs</h2>
 <p>Bain Capital-owned Bridge Data Centres is terminating its Malaysian contract with US sublandlord Zenlayer. According to people familiar with the matter, the decision is designed to comply with United States export restrictions following previous regulatory scrutiny involving an earlier tenant at the facility.</p><p>Zenlayer had previously replaced Megaspeed in February after the Southeast Asian firm faced US suspicions regarding the handling of restricted Nvidia chips. The ongoing adjustments highlight growing regulatory pressure on international data center operators navigating compliance involving high-performance computing hardware across Southeast Asia.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Wall Street Analyst Reports Initiate Anthropic Coverage With Overweight Ratings</h2>
-<a name="story-30728"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffinancefeeds.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fanthropic-claude-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Recent financial reports from JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting massive annual revenues by 2031. Their optimistic forecasts rely on the AI developer heavily investing in computing power to maintain its frontier leadership and leveraging recursive self-improvement to accelerate research.</p><p>This growth-driven investment strategy contrasts with Anthropic's own warnings about the risks of rapid capability scaling and CEO Dario Amodei's calls for regulatory pacing. Meanwhile, external pressures including proposed legislation and lawsuits from state attorneys general seek to enforce safety limits on frontier development.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
