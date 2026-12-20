@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>LEXUGE Releases Robotic Repository to Block Anthropic Source Networks</h2>
+<a name="story-30842"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1X3hCS.img%3Fw%3D1920%26h%3D1080%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>LEXUGE has published a GitHub repository named robotic, which provides network configurations and rules designed to block known source networks associated with Anthropic. The open-source project has quickly garnered significant attention from system administrators and developers looking for automated network-level blocking solutions against specific AI scrapers.</p><p>The repository highlights a growing interest in network-level traffic management as website operators seek alternatives to standard robots.txt configurations. By targeting underlying source networks directly, tools like robotic offer more stringent controls over web crawlers and automated systems compared to traditional application-layer restrictions alone.</p>
+<p>Dec 20 · <a href="https://github.com/LEXUGE/robotic">github.com</a> | <a href="https://news.ycombinator.com/item?id=50976255">hacker news</a></p>
+<br clear="all" />
+
 <h2>Noetra Develops Sovereign Physical AI Models for Japan</h2>
 <a name="story-30816"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%252Fimages%252F7%252F6%252F0%252F5%252F13635067-2-eng-GB%252F06122da7a348-photo_SXM2026121800007457.jpg%3Ffit%3Dcover%26gravity%3Dfaces%26dpr%3D2%26quality%3Dmedium%26source%3Dnar-cms%26format%3Dauto%26width%3D780&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Japanese sovereign AI consortium Noetra has developed foundation models for robots and other physical artificial intelligence applications. Rolled out ahead of schedule, the initiative aims to provide widely usable domestic options rather than competing directly with frontier artificial intelligence systems in the United States and China.</p><p>Backed by companies such as SoftBank and Sony, the consortium focuses on practical, domestic implementations to support local industries. The newly released models are designed for quick iteration and broad integration, marking a significant milestone for Japan's collaborative push toward technological self-reliance in the robotics sector.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Robinhood Launches Trading Integration for ChatGPT, Muse, and Grok Bot Plugins</h2>
 <p>Robinhood has introduced new plugins enabling its roughly 30 million US customers to trade equities, options, and cryptocurrencies directly through artificial intelligence assistants including ChatGPT, Muse, and Grok Bot. The system connects external AI agents to Robinhood's trading infrastructure using a Model Context Protocol server.</p><p>While trades executed via Muse and ChatGPT require manual human confirmation, Grok Bot users are given the option to bypass human approval for transactions. The integration allows users to conduct asset research, review portfolios, and place trades using dedicated sub-accounts funded separately from their main balances.</p>
 <p>Dec 18 · <a href="https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725">ft.com</a> | <a href="https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/">robinhood.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Develops Intelligent UI Compiler for ChatGPT Responses</h2>
-<p>OpenAI developed an Intelligent UI system for ChatGPT, replacing traditional Markdown and slow inline HTML with a custom compiler that combines Markdown, JSX, and JavaScript. This new architecture allows models to generate bespoke, interactive interfaces and charts on the fly while maintaining high token efficiency for users.</p><p>The system relies on a server-side compiler, a client-side runtime, and sandboxed execution to safely render components as responses stream in. Although server CPU overhead initially doubled during testing, optimization reduced it to single-digit percentages, and OpenAI currently limits the feature to its consumer ChatGPT platform.</p>
-<p>Dec 18 · <a href="https://thenewstack.io/chatgpt-intelligent-ui-compiler/">thenewstack.io</a> | <a href="https://openai.com/index/how-we-built-intelligent-ui/">openai.com</a></p>
 <br clear="all" />
 
 ---
