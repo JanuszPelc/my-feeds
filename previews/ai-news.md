@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Andreessen Horowitz Partner Martin Casado Builds Persistent AI Virtual World and Smart Home</h2>
+<a name="story-30829"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2087779232147787776%2Fimg%2FMJODX5TtMkJxYyLa%3Fformat%3Dwebp%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Andreessen Horowitz general partner Martin Casado is developing two personal AI projects, including a retro pixel-art persistent virtual world and an agent-run smart home. Despite massive venture capital success backing artificial intelligence companies, Casado argues current AI agents remain unreliable and struggle with basic tasks outside coding.</p><p>His experimental projects are designed to test the real-world limits of autonomous language models and persistent systems. Encountering frequent technical flaws like context rot and erratic hardware behavior, Casado argues that hands-on building provides a practical antidote to the existential anxieties surrounding artificial intelligence capabilities.</p>
+<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Chan Zuckerberg Biohub Releases Open-Source Protein World Model to Advance AI Medical Research</h2>
 <a name="story-30823"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKHybkDb0AArJC3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Chan Zuckerberg Initiative's Biohub released an open-source world model of protein biology designed to accelerate artificial intelligence-driven medical research. The framework includes models and resources aimed at transforming how scientists understand protein structures and accelerate drug discovery processes.</p><p>This release reflects a broader strategic shift in the organization's philanthropic focus toward leveraging advanced artificial intelligence to prevent, manage, and cure diseases. While experts note that translating such computational models into clinically approved drugs remains challenging, the open-source release provides researchers worldwide with powerful new tools for biological exploration.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30734"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.neowin.com%2Fnews%2Fimages%2Fuploaded%2F2026%2F09%2F1790073535_muse_story.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta has released Muse Glimmer 1.5, a 30-billion-parameter open-weight dense model designed for coding and agentic tasks. Available under the Apache 2.0 license, the multimodal model matches the performance of models like Claude Haiku 5.5 while running locally on consumer hardware like a single GPU or 32GB Mac.</p><p>The model introduces significant improvements over its predecessor, achieving a score of 74.1 on the DeepSWE benchmark and supporting a context window of up to a million tokens. Meta is also releasing a new muse-inference engine and speculative decoding draft models to optimize local execution speeds across Apple Silicon and Nvidia GPUs.</p>
 <p>Dec 19 · <a href="https://thenewstack.io/meta-muse-glimmer-1-5-local/">thenewstack.io</a> | <a href="https://research.meta.ai/blog/muse-glimmer-1-5">research.meta.ai</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yo6cp1/museglimmer15/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=50957517">hacker news</a></p>
-<br clear="all" />
-
-<h2>Hamel Husain and Antaripa Saha Analyze Flaws in Public AI Benchmarks</h2>
-<a name="story-30732"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhamel.dev%2Fblog%2Fposts%2Fbenchmarks%2Fimages%2Faa-index.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hamel Husain and Antaripa Saha examine public artificial intelligence benchmarks, arguing that widely cited metrics often suffer from severe flaws including faulty graders, incorrect answer keys, and misaligned incentives. They demonstrate that these issues can mislead companies and researchers into selecting suboptimal models based on inflated scores.</p><p>To uncover these discrepancies, the authors recommend inspecting agent traces rather than trusting aggregate leaderboards at face value. They urge organizations to develop internal product evaluations tailored to specific use cases instead of relying on flawed third-party testing frameworks that encourage gaming the system.</p>
-<p>Dec 19 · <a href="https://hamel.dev/blog/posts/benchmarks/">hamel.dev</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yo0dmy/lies_damned_lies_and_ai_benchmarks/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=50948647">hacker news</a></p>
 <br clear="all" />
 
 ---
