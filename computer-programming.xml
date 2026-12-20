@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>TechCrunch Evaluates Notable Internet Radio Models</title>
+    <link href="https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/::v242</id>
+    <published>2026-12-20T18:35:00+00:00</published>
+    <updated>2026-12-20T18:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/">techcrunch.com</a></small></p><hr/><p>Internet radios offer a screenless, passive listening experience that serves as an antidote to digital burnout and constant content choices on modern apps. Despite operating as a legacy format, devices connected via Wi-Fi provide access to tens of thousands of global broadcasts while maintaining simple, low-maintenance upkeep.</p><p>Several hardware models cater to different user preferences, ranging from the compact and stylish Ruark R1s and the vintage-styled Choyong LC100—which includes an integrated AI assistant—to the durable wood-and-metal REVO Superconnect Stereo and the feature-rich, remote-controlled Ocean Digital WR-393 equipped with a built-in podcast search capability.</p><hr/><small>20 Dec 2026, 23:47 UTC | #30837</small>]]></content>
+  </entry>
+  <entry>
     <title>TypeScript 7.1 Introduces Content Mapper API Plugin System</title>
     <link href="https://colinhacks.com/essays/typescript-content-mappers" rel="alternate" />
     <id>https://colinhacks.com/essays/typescript-content-mappers::v242</id>

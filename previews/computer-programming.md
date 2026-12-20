@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>TechCrunch Evaluates Notable Internet Radio Models</h2>
+<p>Internet radios offer a screenless, passive listening experience that serves as an antidote to digital burnout and constant content choices on modern apps. Despite operating as a legacy format, devices connected via Wi-Fi provide access to tens of thousands of global broadcasts while maintaining simple, low-maintenance upkeep.</p><p>Several hardware models cater to different user preferences, ranging from the compact and stylish Ruark R1s and the vintage-styled Choyong LC100—which includes an integrated AI assistant—to the durable wood-and-metal REVO Superconnect Stereo and the feature-rich, remote-controlled Ocean Digital WR-393 equipped with a built-in podcast search capability.</p>
+<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>TypeScript 7.1 Introduces Content Mapper API Plugin System</h2>
 <a name="story-30853"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TypeScript 7.1 introduces Content Mappers, a first-party plugin system built directly into the compiler. The feature enables developers to import non-TypeScript files like SQL, TOML, and Vue templates directly into `.ts` files, delivering native type checking and editor integration without separate code generation watchers or wrapper tooling.</p><p>Operating via a JSON-RPC protocol over stdio, content mappers allow external tools to supply virtual TypeScript modules, diagnostics, and span mappings. Although runtime compilation requires separate bundler integration or loaders, this mechanism simplifies development across formats such as CSS modules, GraphQL queries, and custom configurations.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30771"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F4ETgAMYxRAA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A completely blind software developer details their daily programming workflow, explaining how screen readers like NVDA read code aloud at high speeds with customized punctuation rules and pitch-based audio cues that indicate line indentation levels without cluttering the audio stream.</p><p>Rather than visualizing standard text or ASCII, the author mentally processes code using a hybrid of six-dot braille systems, combining English Braille, Unified English Braille, and Nemeth math codes, while relying on lightweight editors and command-line search tools rather than modern autocomplete environments.</p>
 <p>Dec 19 · <a href="https://quin.fyi/posts/what-code-looks-like.html">quin.fyi</a> | <a href="https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50965110">hacker news</a></p>
-<br clear="all" />
-
-<h2>EFF Calls on Google to Let Everyone Turn Off AI in Search and Releases Blocker Extension</h2>
-<a name="story-30736"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fjust-the-lynx-banner-2_1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Following a settlement in which Google agreed to let schools disable AI features in search, the Electronic Frontier Foundation urged the company to extend that option to all users. The organization criticized Google's AI integration as self-preferencing and released a browser extension that blocks AI overviews on Google and Bing.</p><p>The open-source extension, named Just the Links, operates across multiple browsers on desktop and mobile devices without collecting or sharing user data. While the EFF views the tool as a helpful stopgap measure, it maintains that Google should provide a built-in, account-independent setting for universal control over search features.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/">techcrunch.com</a> | <a href="https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search">eff.org</a></p>
 <br clear="all" />
 
 ---
