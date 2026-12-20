@@ -19,6 +19,11 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;UK Ministry of Defence Partners with Valarian on Secure AI Infrastructure</h2>
+<p>The UK Ministry of Defence has partnered with London-based artificial intelligence startup Valarian to develop a secure system for storing and sharing sensitive military information. This new agreement addresses growing government concerns regarding over-reliance on foreign technology suppliers and enhances national capabilities for modern conflict preparation.</p><p>Valarian specializes in sovereign infrastructure solutions designed to deploy artificial intelligence applications without moving sensitive data outside customer perimeters. The partnership aligns with wider British government initiatives aimed at bolstering domestic technology capabilities and securing critical defense networks against complex geopolitical risks.</p>
+<p>Dec 20 · <a href="https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc">ft.com</a></p>
+<br clear="all" />
+
 <h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;Russian National Artem Revenskii Sentenced in US for ICS Hacking Spree</h2>
 <p>A US court sentenced 31-year-old Russian national Artem Revenskii to over eight years in prison for conspiring with the government-backed Sector16 hacking group. Revenskii admitted to targeting industrial control and SCADA systems at oil and gas facilities across the United States, Ukraine, and several European countries.</p><p>Arrested in the Dominican Republic in November 2025, Revenskii pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft. Prosecutors noted he funded SCADA intrusions, helped sell the group's malicious services, and operated a separate travel-site malware and hotel reservation fraud scheme.</p>
 <p>Dec 20 · <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">securityweek.com</a> | <a href="https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yo8bwp/russian_governmentbacked_hacker_sentenced_to_100/">r/technology</a></p>
@@ -97,12 +102,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="images/tech-industry.png" width="28" align="texttop" /> &nbsp;Huawei Targets Over 2 Million AI Chip Shipments in 2027 Amid HBM Shortage, Sources Say</h2>
 <p>Huawei has told suppliers it plans to more than double its AI chip shipments in 2027 to over 2 million units, according to three people familiar with the matter, as it seeks to take share from Nvidia in China. The previously unreported target is threatened by a shortage of high-bandwidth memory in China, which could constrain output.</p><p>The company has reportedly asked some customers to secure their own HBM supply so Huawei can build chips around it, and may use older HBM2/HBM2E or LPDDR5 memory that is easier to obtain. Huawei said it shipped more than 1 million Ascend products in 2026 and has projected tenfold Ascend growth over five years; US export controls have limited Chinese access to Nvidia's top-end accelerators.</p>
 <p>Dec 18 · <a href="https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/">reuters.com</a></p>
-<br clear="all" />
-
-<h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;Mistral Releases Mistral Nano and Flash 5 Open-Weight Models</h2>
-<a name="story-30607"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-22.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>French artificial intelligence startup Mistral AI has released two open-weight models, Mistral Nano and Mistral Flash 5, developed in collaboration with Nvidia. The company positions the new models to compete directly with leading open-source offerings from Chinese developers, emphasizing high efficiency and strong performance across long-context and agentic tasks.</p><p>Mistral Flash 5 offers performance comparable to DeepSeek’s V4.1 Flash while featuring a significantly smaller parameter count, making it more cost-effective for enterprise deployment. Meanwhile, Mistral Nano delivers high token-generation speeds suitable for on-premise document analysis, supporting Mistral's broader strategy to expand its European data infrastructure.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">techcrunch.com</a> | <a href="https://news.ycombinator.com/item?id=50940325">hacker news</a></p>
 <br clear="all" />
 
 ---

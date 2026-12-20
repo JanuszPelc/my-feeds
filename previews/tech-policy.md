@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>UK Ministry of Defence Partners with Valarian on Secure AI Infrastructure</h2>
+<p>The UK Ministry of Defence has partnered with London-based artificial intelligence startup Valarian to develop a secure system for storing and sharing sensitive military information. This new agreement addresses growing government concerns regarding over-reliance on foreign technology suppliers and enhances national capabilities for modern conflict preparation.</p><p>Valarian specializes in sovereign infrastructure solutions designed to deploy artificial intelligence applications without moving sensitive data outside customer perimeters. The partnership aligns with wider British government initiatives aimed at bolstering domestic technology capabilities and securing critical defense networks against complex geopolitical risks.</p>
+<p>Dec 20 · <a href="https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc">ft.com</a></p>
+<br clear="all" />
+
 <h2>Russian National Artem Revenskii Sentenced in US for ICS Hacking Spree</h2>
 <p>A US court sentenced 31-year-old Russian national Artem Revenskii to over eight years in prison for conspiring with the government-backed Sector16 hacking group. Revenskii admitted to targeting industrial control and SCADA systems at oil and gas facilities across the United States, Ukraine, and several European countries.</p><p>Arrested in the Dominican Republic in November 2025, Revenskii pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft. Prosecutors noted he funded SCADA intrusions, helped sell the group's malicious services, and operated a separate travel-site malware and hotel reservation fraud scheme.</p>
 <p>Dec 20 · <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">securityweek.com</a> | <a href="https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yo8bwp/russian_governmentbacked_hacker_sentenced_to_100/">r/technology</a></p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30671"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHH-1gMsXcAAAkpM.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Canarics, a small voice-agent startup based in Riga, experienced a complete Google Cloud Platform project suspension due to an alleged violation of Gemini service terms. The sudden shutdown disabled critical infrastructure including databases, authentication, and storage, leaving their automated parking and garage phone services temporarily nonfunctional.</p><p>The founders migrated core operations to Azure within hours while appealing the decision. After the incident gained traction on Hacker News, a Google human reviewer restored the project later that evening. The event highlighted risks associated with single-provider cloud reliance and the vulnerability of cloud-based user authentication systems during outages.</p>
 <p>Dec 18 · <a href="https://canarics.com/blog/google-suspended-our-gcp-project">canarics.com</a> | <a href="https://news.ycombinator.com/item?id=50938539">hacker news</a></p>
-<br clear="all" />
-
-<h2>Block Agrees to $964 Million Settlement with DOJ Over Cash App Anti-Money Laundering Probe</h2>
-<a name="story-30638"><img src="https://wsrv.nl/?url=https%3A%2F%2Fliterasihukum.com%2Fstorage%2Fcovers%2Fdeferred-prosecution-agreement-pemidanaan-bernuansa-efisiensi-20260511-114813-hfms.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Payments firm Block has agreed to a $964 million settlement with the United States Department of Justice to resolve an investigation into anti-money laundering and Bank Secrecy Act violations. The probe alleged that Jack Dorsey's company failed to effectively police transactions on its Cash App platform.</p><p>The resolution includes a substantial monetary penalty and addresses long-standing regulatory scrutiny regarding compliance shortcomings. Block previously accrued funds for the expected agreement, which aims to resolve the federal probe into risk management practices within its popular consumer financial services business.</p>
-<p>Dec 18 · <a href="https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/">reuters.com</a></p>
 <br clear="all" />
 
 ---

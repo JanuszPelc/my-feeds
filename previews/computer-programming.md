@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Ruby 4.1 Introduces Major Memory Efficiency Improvements</h2>
+<a name="story-30828"><img src="https://wsrv.nl/?url=https%3A%2F%2Frailsatscale.com%2F2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby%2Frailsbench.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ruby 4.1.0-preview2 achieves significant memory reductions, making it the most memory-efficient version of the language in recent years. Benchmarks like railsbench demonstrate notable memory savings compared to previous releases, driven by core interpreter optimizations, garbage collection updates, and structural adjustments.</p><p>Key contributors include finer garbage collector slot sizes expanding from five to twelve tiers, dynamically sized hashes that shrink storage for small elements, tightly packed instruction sequence local variable states, node ID optimizations using LEB128 and delta zigzag encoding, and removing unnecessary call caches for cold methods.</p>
+<p>Dec 20 · <a href="https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/">railsatscale.com</a> | <a href="https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version">lobsters</a></p>
+<br clear="all" />
+
 <h2>Ken Shirriff Examines Navajo Weaver Marilou Schultz&#x27;s LM100 Microchip Rug</h2>
 <a name="story-30821"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.righto.com%2Fimages%2Fnavaho-lm100%2Fschultz-chip.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Navajo weaver Marilou Schultz has created a new textile work entitled "Brilliant Computer Chip Diné Weaving," depicting the layout of the 1967 LM100 voltage regulator chip magnified one thousand times. Blogger Ken Shirriff explores the intricate weaving techniques, aniline dyes, and historical background behind the piece, comparing its patterns directly to an opened vintage integrated circuit.</p><p>The LM100 holds historical significance as the first single-chip voltage regulator, designed by prolific analog semiconductor engineer Robert Widlar. Schultz, a fourth-generation weaver and former math teacher, combines traditional upright loom methods with microchip circuitry, following her celebrated 1994 Intel Pentium commission and continuing a long legacy of Navajo participation in the electronics industry.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Peter Saxton Reflects on Eight Years with the Gleam Programming Language</h2>
 <p>Developer Peter Saxton reflects on eight years of working with the Gleam programming language, highlighting its growing adoption in production and commercial environments. The retrospective follows the inaugural Gleam Gathering conference held earlier this year in Bristol and looks ahead to the next event planned for London.</p><p>The piece notes that Gleam has achieved high rankings among developers in the Stack Overflow survey, sharing top positions for admired languages with Rust. Additionally, Saxton discusses ongoing community growth, weekly newsletter expansion, and his own work building the EYG programming language entirely in Gleam.</p>
 <p>Dec 18 · <a href="https://crowdhailer.me/2026-12-17/8-years-with-gleam/">crowdhailer.me</a> | <a href="https://lobste.rs/s/rhejhq/8_years_with_gleam">lobsters</a></p>
-<br clear="all" />
-
-<h2>NoModem Runs a Software-Defined LTE Stack on a $5 ESP32-S3</h2>
-<a name="story-30726"><img src="https://wsrv.nl/?url=https%3A%2F%2Fssdielect.com%2F27153-large_default%2Ft-a7670x-s3-standard-gps.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The NoModem GitHub project turns the ESP32-S3's Wi-Fi radio into a software-defined radio that speaks standard 4G LTE, with no modem chip or SIM card. Built on parts of srsRAN and esp-sdr, it implements PHY through NAS plus Milenage SIM authentication and encryption, authenticates with a file-based SoftSIM profile, and exposes a normal ESP-IDF esp_netif interface with real IP, DNS, UDP and TCP sockets.</p><p>The developers report 24 of 24 test runs signed in to a lab cell connected to an operator's core network and exchanged DNS, UDP and TCP traffic, with 20 MHz cells still experimental. A receive-only cell scanner, flashable from the browser, needs no SIM at all. Transmission on licensed spectrum is off by default and documented as shielded-lab-only.</p>
-<p>Dec 18 · <a href="https://github.com/jonathanmuller/NoModem">github.com</a> | <a href="https://news.ycombinator.com/item?id=50947421">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <h2>Hbomberguy Releases Video Essay Examining Adobe&#x27;s Impact on Creative Software</h2>
 <a name="story-30824"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fcdn.freshdesk.com%2Fdata%2Fhelpdesk%2Fattachments%2Fproduction%2F65002281971%2Foriginal%2F9cgQmXYSP2eq3zwZZa3Zc4-T7eFyjOIwqg.png%3F1602857051&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Video essayist Hbomberguy explores the history and cultural impact of Adobe Flash Player, detailing how its widespread adoption shaped early internet animation and web gaming. The video examines Adobe's decision to discontinue support for Flash in 2020 and the subsequent obsolescence of tools relied upon by digital creators.</p><p>The discussion expands into a broader critique of corporate consolidation within the creative software industry. It highlights how companies like Adobe leverage subscription models, algorithmic tutorials, and proprietary formats to maintain dominance, leaving independent artists vulnerable to sudden changes in essential software tools.</p>
-<p>Dec 20 · <a href="https://www.youtube.com/watch?v=5Xhs11FMI0w">youtube.com</a> | <a href="https://lobste.rs/s/r0swnt/adobe_must_die">lobsters</a></p>
+<p>Dec 20 · <a href="https://www.youtube.com/watch?v=5Xhs11FMI0w">youtube.com</a> | <a href="https://lobste.rs/s/r0swnt/adobe_must_die">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50973035">hacker news</a></p>
 <br clear="all" />
 
 <h2>Essay Examines Tech Consumerism and Smartphone Longevity</h2>
