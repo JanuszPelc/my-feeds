@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>A.O.M. Updates Plug-Ins to Version 1.18.11</h2>
+<a name="story-30813"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Finvisible-limiter-g2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A.O.M. has released version 1.18.11 of its audio plug-in suite, introducing important platform-specific improvements and bug fixes. Notable changes include a workaround for macOS host applications like Logic Pro and GarageBand where secondary pop-up menus became unresponsive, alongside enhanced compliance for the CLAP Validator tool.</p><p>Additional updates include reduced CPU load during undo history recording across all plug-ins, a fix for an Attack Time parameter bug in Invisible Limiter G2, and a Windows installer correction that resolves an issue where VCRedist components were accidentally deselected during setup.</p>
+<p>Dec 20 · <a href="https://www.kvraudio.com/news/a-o-m-updates-its-plug-ins-to-v1-18-11-70712?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70712">kvraudio.com</a> | <a href="https://support.aom-factory.jp/en/doc/000005/">support.aom-factory.jp</a></p>
+<br clear="all" />
+
 <h2>rncbc.org Updates Qtractor to v1.7.1 and Vee One Suite to v1.5.3 for Linux</h2>
 <p>rncbc.org has released Qtractor version 1.7.1 and Vee One Suite version 1.5.3 for GNU/Linux systems. The updates introduce several bug fixes, enhanced audio and MIDI editing capabilities, VST3 and CLAP plugin compliance improvements, and new preset and slot management options.</p><p>Both applications are free, open-source software distributed under the GNU General Public License. Qtractor adds a local thumbnail view, improved MP3 length estimation, and an updated CLAP library, while the Vee One Suite features preset improvements and bug fixes for its software instruments.</p>
 <p>Dec 19 · <a href="https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70700">kvraudio.com</a> | <a href="https://www.rncbc.org/drupal/node/2999">rncbc.org</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30688"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.sweetwater.com%2Fm%2Fproducts%2Fimage%2Fbd65129c10DaluL1Pb8SIUazAGCfIDhTHPA5gBmY.png%3Fquality%3D1%26ha%3Dbd65129c1055d7a2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Digital Digger is a free standalone desktop sample editor and library manager for macOS and Windows developed by Tomasz Bread. It allows users to isolate audio into six distinct stems—drums, bass, vocals, guitar, piano, and other elements—while keeping all audio processing locally on the disk.</p><p>Designed to streamline the sampling workflow, the application also includes features for looping specific sections of audio. Distributed as freeware with an optional donation model, it provides producers with an efficient, privacy-focused tool for slicing and preparing audio material directly on their computers.</p>
 <p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/digital-digger-free/">bedroomproducersblog.com</a> | <a href="https://digitaldigger.app">digitaldigger.app</a></p>
-<br clear="all" />
-
-<h2>Mercurial Tones Offers Audio-to-MIDI Plugin Blink Free Until December 25</h2>
-<a name="story-30689"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FhcF6_U3r1tY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Mercurial Tones is giving away Blink, its new audio-to-MIDI conversion plugin, through December 25 via a free checkout that delivers download links and a serial number by email. After the promotion ends, the plugin will cost €49. It runs standalone or as VST3, AAX, or AU (macOS only), on macOS 11+ and 64-bit Windows 10+.</p><p>In Multi mode, Blink splits a stereo mix into three MIDI lanes labeled Vocals, Music, and Bass, with a Single mode for isolated instrument recordings. Its piano roll resembles that of Siren, the developer's free vocal tuner; notes can be drawn in, with adjustable length and velocity, then dragged into a DAW.</p>
-<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/mercurial-tones-blink-free/">bedroomproducersblog.com</a> | <a href="https://shop.mercurialtones.com/products/blink">shop.mercurialtones.com</a></p>
 <br clear="all" />
 
 ---

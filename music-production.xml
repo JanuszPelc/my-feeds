@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-19T20:01:00+00:00</updated>
+  <updated>2026-12-20T04:32:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>A.O.M. Updates Plug-Ins to Version 1.18.11</title>
+    <link href="https://www.kvraudio.com/news/a-o-m-updates-its-plug-ins-to-v1-18-11-70712?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70712" rel="alternate" />
+    <id>https://www.kvraudio.com/news/a-o-m-updates-its-plug-ins-to-v1-18-11-70712?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70712::v242</id>
+    <published>2026-12-20T04:32:00+00:00</published>
+    <updated>2026-12-20T04:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Finvisible-limiter-g2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/a-o-m-updates-its-plug-ins-to-v1-18-11-70712?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70712">kvraudio.com</a> | <a href="https://support.aom-factory.jp/en/doc/000005/">support.aom-factory.jp</a></small></p><hr/><p>A.O.M. has released version 1.18.11 of its audio plug-in suite, introducing important platform-specific improvements and bug fixes. Notable changes include a workaround for macOS host applications like Logic Pro and GarageBand where secondary pop-up menus became unresponsive, alongside enhanced compliance for the CLAP Validator tool.</p><p>Additional updates include reduced CPU load during undo history recording across all plug-ins, a fix for an Attack Time parameter bug in Invisible Limiter G2, and a Windows installer correction that resolves an issue where VCRedist components were accidentally deselected during setup.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Finvisible-limiter-g2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 09:41 UTC | #30813</small>]]></content>
+  </entry>
   <entry>
     <title>rncbc.org Updates Qtractor to v1.7.1 and Vee One Suite to v1.5.3 for Linux</title>
     <link href="https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70700" rel="alternate" />
