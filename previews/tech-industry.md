@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Antonin Argues Tech Workers Share Responsibility for AI Project Consequences</h2>
+<a name="story-30850"><img src="https://wsrv.nl/?url=https%3A%2F%2Finoday.com%2Fwp-content%2Fuploads%2F2024%2F09%2FAi-marketing.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a recent blog post, author Antonin argues that technology workers and AI developers who embrace the success and financial rewards of their projects must also accept full accountability when those systems cause harm, instead of resigning only after public safety scandals emerge.</p><p>The piece highlights numerous historical and recent corporate misconduct examples across major firms like OpenAI, Anthropic, and Meta. It contends that because these ethical concerns are publicly known prior to hiring, employees who willingly join these companies remain morally aligned with their missions.</p>
+<p>Dec 20 · <a href="https://carette.xyz/posts/one_project_all_responsible/">carette.xyz</a> | <a href="https://lobste.rs/s/dqpj18/built_it_own_it">lobsters</a></p>
+<br clear="all" />
+
 <h2>Kioxia to Acquire Toshiba&#x27;s Philippine SSD Assembly Plant</h2>
 <a name="story-30815"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%252Fimages%252F3%252F5%252F1%252F3%252F13633153-3-eng-GB%252Fc68c51b95375-photo_SXM2026121700013372.jpg%3Ffit%3Dcover%26gravity%3Dfaces%26dpr%3D2%26quality%3Dmedium%26source%3Dnar-cms%26format%3Dauto%26width%3D780&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for approximately 30 billion yen or more. The transaction brings previously outsourced production in-house as the memory maker looks to strengthen its supply capacity and capture accelerating market growth driven by artificial intelligence demand.</p><p>The deal involves acquiring a newly established company taking over the solid-state drive manufacturing business of Toshiba Information Equipment in the Philippines, with completion targeted for November 2027. The acquisition aligns with Kioxia's broader strategy to aggressively pursue mergers and acquisitions amid surging earnings and high demand for advanced storage solutions.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30727"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.slashgear.com%2Fimg%2Fgallery%2F5-amazon-features-that-will-change-the-way-you-shop-online%2Fl-intro-1678234875.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon has signed an agreement with rival drone delivery company Zipline to handle orders for its ultrafast Amazon Now service and select same-day sites beginning next year. The partnership marks a notable shift for the e-commerce giant, which has previously relied exclusively on its proprietary Prime Air drone fleet.</p><p>Zipline will complement Amazon's existing operations by providing additional delivery capacity. Founded in 2014, Zipline has completed millions of commercial deliveries and recently closed a large funding round. Meanwhile, Amazon's Prime Air continues its own expansion across multiple U.S. states despite prior regulatory hurdles and technological challenges.</p>
 <p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html">cnbc.com</a> | <a href="https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement">aboutamazon.com</a></p>
-<br clear="all" />
-
-<h2>AMD Zen 6 Retains Memory-Level Parallelism Lead in Benchmark</h2>
-<a name="story-30761"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.scientecheasy.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ftypes-of-primary-memory.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Daniel Lemire evaluated memory-level parallelism using a pointer-chase benchmark across various modern processor architectures, including an AMD EPYC 9996 featuring Zen 6c cores. The benchmark measured how many independent cache line requests a single processor core can maintain in flight simultaneously.</p><p>The Zen 6c processor reached a peak bandwidth of 29.5 GiB/s with 54 cache misses in flight and a 109-nanosecond latency. This performance outperforms prior-generation Zen 5 chips as well as competing Intel Xeon and AWS Graviton hardware, reinforcing AMD's standing as the industry leader in memory-level parallelism.</p>
-<p>Dec 18 · <a href="https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/">lemire.me</a> | <a href="https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level">lobsters</a></p>
 <br clear="all" />
 
 ---

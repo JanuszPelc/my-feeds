@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;LEXUGE Releases Robotic Repository to Block Anthropic Source Networks</h2>
+<a name="story-30842"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1X3hCS.img%3Fw%3D1920%26h%3D1080%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>LEXUGE has published a GitHub repository named robotic, which provides network configurations and rules designed to block known source networks associated with Anthropic. The open-source project has quickly garnered significant attention from system administrators and developers looking for automated network-level blocking solutions against specific AI scrapers.</p><p>The repository highlights a growing interest in network-level traffic management as website operators seek alternatives to standard robots.txt configurations. By targeting underlying source networks directly, tools like robotic offer more stringent controls over web crawlers and automated systems compared to traditional application-layer restrictions alone.</p>
+<p>Dec 20 · <a href="https://github.com/LEXUGE/robotic">github.com</a> | <a href="https://news.ycombinator.com/item?id=50976255">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;UK Ministry of Defence Partners with Valarian on Secure AI Infrastructure</h2>
 <p>The UK Ministry of Defence has partnered with London-based artificial intelligence startup Valarian to develop a secure system for storing and sharing sensitive military information. This new agreement addresses growing government concerns regarding over-reliance on foreign technology suppliers and enhances national capabilities for modern conflict preparation.</p><p>Valarian specializes in sovereign infrastructure solutions designed to deploy artificial intelligence applications without moving sensitive data outside customer perimeters. The partnership aligns with wider British government initiatives aimed at bolstering domestic technology capabilities and securing critical defense networks against complex geopolitical risks.</p>
 <p>Dec 20 · <a href="https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc">ft.com</a></p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30651"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.seroundtable.com%2Fgoogle-login-hero-vkBytAhd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google Search now prompts signed-out users with "Sign in to verify you're a human and see more results" when navigating past page three, cutting off access beyond the top 30 organic results on desktop. Mobile search is unaffected. SEO tracking tools that monitor rankings past position 30 are losing data depth.</p><p>Accuranker and Keyword.com keep fresh top-30 data but carry stale ranks for positions 31–100; Semrush paused Organic Research and Domain Analytics refreshes before restoring 15 databases on December 17; DataForSEO now returns at most three SERP pages, and SerpApi reports intermittent API failures. The change lands during Google's December 2026 core update.</p>
 <p>Dec 18 · <a href="https://www.seroundtable.com/google-search-login-30-results-42783.html">seroundtable.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yn6yx1/google_search_now_requires_you_to_sign_in_to_see/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50928360">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Huawei Targets Over 2 Million AI Chip Shipments in 2027 Amid HBM Shortage, Sources Say</h2>
-<p>Huawei has told suppliers it plans to more than double its AI chip shipments in 2027 to over 2 million units, according to three people familiar with the matter, as it seeks to take share from Nvidia in China. The previously unreported target is threatened by a shortage of high-bandwidth memory in China, which could constrain output.</p><p>The company has reportedly asked some customers to secure their own HBM supply so Huawei can build chips around it, and may use older HBM2/HBM2E or LPDDR5 memory that is easier to obtain. Huawei said it shipped more than 1 million Ascend products in 2026 and has projected tenfold Ascend growth over five years; US export controls have limited Chinese access to Nvidia's top-end accelerators.</p>
-<p>Dec 18 · <a href="https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/">reuters.com</a></p>
 <br clear="all" />
 
 ---

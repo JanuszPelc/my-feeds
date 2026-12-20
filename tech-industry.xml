@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-20T06:16:00+00:00</updated>
+  <updated>2026-12-20T16:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Antonin Argues Tech Workers Share Responsibility for AI Project Consequences</title>
+    <link href="https://carette.xyz/posts/one_project_all_responsible/" rel="alternate" />
+    <id>https://carette.xyz/posts/one_project_all_responsible/::v242</id>
+    <published>2026-12-20T16:15:00+00:00</published>
+    <updated>2026-12-20T16:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Finoday.com%2Fwp-content%2Fuploads%2F2024%2F09%2FAi-marketing.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://carette.xyz/posts/one_project_all_responsible/">carette.xyz</a> | <a href="https://lobste.rs/s/dqpj18/built_it_own_it">lobsters</a></small></p><hr/><p>In a recent blog post, author Antonin argues that technology workers and AI developers who embrace the success and financial rewards of their projects must also accept full accountability when those systems cause harm, instead of resigning only after public safety scandals emerge.</p><p>The piece highlights numerous historical and recent corporate misconduct examples across major firms like OpenAI, Anthropic, and Meta. It contends that because these ethical concerns are publicly known prior to hiring, employees who willingly join these companies remain morally aligned with their missions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Finoday.com%2Fwp-content%2Fuploads%2F2024%2F09%2FAi-marketing.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 22:06 UTC | #30850</small>]]></content>
+  </entry>
   <entry>
     <title>Kioxia to Acquire Toshiba's Philippine SSD Assembly Plant</title>
     <link href="https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom" rel="alternate" />

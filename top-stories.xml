@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-20T18:37:00+00:00</updated>
+  <updated>2026-12-20T22:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>LEXUGE Releases Robotic Repository to Block Anthropic Source Networks</title>
+    <link href="https://github.com/LEXUGE/robotic" rel="alternate" />
+    <id>https://github.com/LEXUGE/robotic::v242</id>
+    <published>2026-12-20T22:03:00+00:00</published>
+    <updated>2026-12-20T22:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1X3hCS.img%3Fw%3D1920%26h%3D1080%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/LEXUGE/robotic">github.com</a> | <a href="https://news.ycombinator.com/item?id=50976255">hacker news</a></small></p><hr/><p>LEXUGE has published a GitHub repository named robotic, which provides network configurations and rules designed to block known source networks associated with Anthropic. The open-source project has quickly garnered significant attention from system administrators and developers looking for automated network-level blocking solutions against specific AI scrapers.</p><p>The repository highlights a growing interest in network-level traffic management as website operators seek alternatives to standard robots.txt configurations. By targeting underlying source networks directly, tools like robotic offer more stringent controls over web crawlers and automated systems compared to traditional application-layer restrictions alone.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1X3hCS.img%3Fw%3D1920%26h%3D1080%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 20:39 UTC | #30842 | h75</small>]]></content>
+  </entry>
   <entry>
     <title>UK Ministry of Defence Partners with Valarian on Secure AI Infrastructure</title>
     <link href="https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc" rel="alternate" />
