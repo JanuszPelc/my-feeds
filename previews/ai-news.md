@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Noetra Develops Sovereign Physical AI Models for Japan</h2>
+<a name="story-30816"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%252Fimages%252F7%252F6%252F0%252F5%252F13635067-2-eng-GB%252F06122da7a348-photo_SXM2026121800007457.jpg%3Ffit%3Dcover%26gravity%3Dfaces%26dpr%3D2%26quality%3Dmedium%26source%3Dnar-cms%26format%3Dauto%26width%3D780&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Japanese sovereign AI consortium Noetra has developed foundation models for robots and other physical artificial intelligence applications. Rolled out ahead of schedule, the initiative aims to provide widely usable domestic options rather than competing directly with frontier artificial intelligence systems in the United States and China.</p><p>Backed by companies such as SoftBank and Sony, the consortium focuses on practical, domestic implementations to support local industries. The newly released models are designed for quick iteration and broad integration, marking a significant milestone for Japan's collaborative push toward technological self-reliance in the robotics sector.</p>
+<p>Dec 20 · <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan">asia.nikkei.com</a></p>
+<br clear="all" />
+
 <h2>Compute Cheap Publishes API Pricing for Uncensored DeepSeek V4.1 Flash Model</h2>
 <a name="story-30826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fdeepseek-41-flash-senza-censura-abliterated-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Compute Cheap has published API pricing for the uncensored, abliterated variant of the DeepSeek V4.1 Flash model. The service supports a one-million-token context window with text input, providing developers an alternative access point for the latest base model release.</p><p>List prices are set at $0.0938 per million input tokens and $0.375 per million output tokens, with cached input billed at $0.003. The platform estimates a blended real cost of $0.0094 based on a typical traffic mix, ranking its rates below several competing uncensored providers.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>OpenAI Develops Intelligent UI Compiler for ChatGPT Responses</h2>
 <p>OpenAI developed an Intelligent UI system for ChatGPT, replacing traditional Markdown and slow inline HTML with a custom compiler that combines Markdown, JSX, and JavaScript. This new architecture allows models to generate bespoke, interactive interfaces and charts on the fly while maintaining high token efficiency for users.</p><p>The system relies on a server-side compiler, a client-side runtime, and sandboxed execution to safely render components as responses stream in. Although server CPU overhead initially doubled during testing, optimization reduced it to single-digit percentages, and OpenAI currently limits the feature to its consumer ChatGPT platform.</p>
 <p>Dec 18 · <a href="https://thenewstack.io/chatgpt-intelligent-ui-compiler/">thenewstack.io</a> | <a href="https://openai.com/index/how-we-built-intelligent-ui/">openai.com</a></p>
-<br clear="all" />
-
-<h2>Google Releases Gemini Helium AI Model for High-Volume Coding</h2>
-<a name="story-30703"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FkhFPxsQnHBMwjXkGCXtWB8.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google has released Gemini Helium, a new artificial intelligence model designed for high-volume tasks such as fixing bugs and managing multi-step workflows. The company states that the model operates up to twice as fast as its predecessor, Gemini Hydrogen, while reducing coding task costs by 20% to 30%.</p><p>Priced 25% lower than comparable models from OpenAI and Anthropic, Helium is rolling out across the Gemini app, Google Search, and Workspace. The release follows recent product launches aimed at developer markets and reflects Google's efforts to regain ground in agentic coding platforms.</p>
-<p>Dec 18 · <a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">cnbc.com</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ynzupz/gemini_helium_is_out/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50953587">hacker news</a></p>
 <br clear="all" />
 
 ---
