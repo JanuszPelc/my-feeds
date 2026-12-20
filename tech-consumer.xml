@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-19T18:01:00+00:00</updated>
+  <updated>2026-12-20T04:36:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Essay Examines Tech Consumerism and Smartphone Longevity</title>
+    <link href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/" rel="alternate" />
+    <id>https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/::v242</id>
+    <published>2026-12-20T04:36:00+00:00</published>
+    <updated>2026-12-20T04:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fiphone%2Fcompare%2Fak%2Fimages%2Fmeta%2Fcompare__duu5jgjx6fue_og.png%3F202510061603&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">tadaima.bearblog.dev</a> | <a href="https://news.ycombinator.com/item?id=50964784">hacker news</a></small></p><hr/><p>A personal essay examines American consumer culture by reflecting on the author's long-term use of an aging iPhone 8. Despite frequent drops and social pressure to upgrade, the device continues to function for basic communication, highlighting pervasive cultural expectations around constant technology replacement.</p><p>The author contrasts this consumerism with practices focused on keeping necessities until failure. Although resistant to high replacement costs, the author notes that an upgrade will soon become necessary due to impending security vulnerabilities and the termination of software support for older devices.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fiphone%2Fcompare%2Fak%2Fimages%2Fmeta%2Fcompare__duu5jgjx6fue_og.png%3F202510061603&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 11:14 UTC | #30822 | h22</small>]]></content>
+  </entry>
   <entry>
     <title>Xteink X4 Classic Pocket E-Reader Reviewed</title>
     <link href="https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/" rel="alternate" />

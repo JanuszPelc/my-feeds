@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Essay Examines Tech Consumerism and Smartphone Longevity</h2>
+<a name="story-30822"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fiphone%2Fcompare%2Fak%2Fimages%2Fmeta%2Fcompare__duu5jgjx6fue_og.png%3F202510061603&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A personal essay examines American consumer culture by reflecting on the author's long-term use of an aging iPhone 8. Despite frequent drops and social pressure to upgrade, the device continues to function for basic communication, highlighting pervasive cultural expectations around constant technology replacement.</p><p>The author contrasts this consumerism with practices focused on keeping necessities until failure. Although resistant to high replacement costs, the author notes that an upgrade will soon become necessary due to impending security vulnerabilities and the termination of software support for older devices.</p>
+<p>Dec 20 · <a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">tadaima.bearblog.dev</a> | <a href="https://news.ycombinator.com/item?id=50964784">hacker news</a></p>
+<br clear="all" />
+
 <h2>Xteink X4 Classic Pocket E-Reader Reviewed</h2>
 <a name="story-30787"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fxteink-in-the-hand.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Xteink X4 Classic is a 4.3-inch pocket-sized e-reader featuring a 920mAh battery and physical navigation buttons. Priced affordably, it offers a highly portable reading experience with clear text, though it lacks a front-light, a touchscreen, and a traditional USB-C port, relying instead on a magnetic Pogo connector.</p><p>While marketed as a distraction-free device, its open firmware ecosystem and expansive app store enable extensive customization, including games, widgets, and custom wallpapers. This versatility makes the compact device engaging, though reviewers note it frequently functions more as a customizable second screen than a pure reading tool.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30612"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F07402cb2a1b09028b8f681586d8fea0b290b2c601eb0c44de4ff09a6da3d0e7e%2Flightyear_networkapi%2Fresizefill_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F120935f6ca1bcb5c7ee0dddaee87afcb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cyan Worlds co-founder Rand Miller is retiring after nearly forty years leading the studio. Famous for co-creating the 1993 PC blockbuster Myst alongside his brother Robyn, Miller leaves behind a legacy that shaped adventure gaming. Co-studio head Hannah Gamiel will step in as the company's new chief executive officer.</p><p>Gamiel, who has managed daily studio operations as co-head, takes leadership during a transitional period for the independent developer. Cyan Worlds recently slimmed down its workforce to a skeleton crew following earlier project cycles, while continuing its historic presence in interactive puzzle exploration and virtual reality development.</p>
 <p>Dec 17 · <a href="https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo">gamedeveloper.com</a> | <a href="https://variety.com/2026/gaming/news/myst-creator-rand-miller-retires-cyan-worlds-new-ceo-1236975857/">variety.com</a></p>
-<br clear="all" />
-
-<h2>Circana Reports Record US Video Game Spending in November Driven by Grand Theft Auto VI</h2>
-<a name="story-30578"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimfounder.com%2Fwp-content%2Fuploads%2F2026%2F06%2FGTA6-sales-record-imfounder.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>US video game spending rose 31% year-over-year to a record $7.13 billion in November, according to data from market research firm Circana. The surge was primarily driven by the launch of Grand Theft Auto VI alongside the Ocarina of Time remake.</p><p>Grand Theft Auto VI delivered the largest entertainment debut in history, fueling massive hardware and software sales for the month. The record-breaking figures highlight the profound commercial impact of major franchise releases on the broader gaming industry.</p>
-<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending">bloomberg.com</a> | <a href="https://www.reddit.com/r/pcgaming/comments/1yn5ekd/witcher_iv_makers_say_theyre_in_awe_of_gta_vi_top/">r/pcgaming</a></p>
 <br clear="all" />
 
 ---
