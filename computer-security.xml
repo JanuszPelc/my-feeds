@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Nitrokey Releases Nitrokey 3 Firmware v2.0 with FIDO2 Level 2 Certification</title>
+    <link href="https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20" rel="alternate" />
+    <id>https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20::v242</id>
+    <published>2026-12-19T21:34:00+00:00</published>
+    <updated>2026-12-19T21:34:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20">nitrokey.com</a> | <a href="https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified">lobsters</a></small></p><hr/><p>Nitrokey has released firmware version 2.0 for the Nitrokey 3, marking the achievement of FIDO2 Authenticator Level 2 certification for the Nitrokey 3A Mini. This makes it the first open-source security key to reach L2, providing hardware-isolated protection against simple and scalable attacks required by many government and corporate environments.</p><p>The update introduces CTAP 2.3 support, administrative options like minimum PIN lengths, and a transition to AES-256-GCM encryption for passkeys. Implementing the new storage format requires an optional factory reset. Additionally, OpenPGP and PIV bug fixes are included, alongside a new device verification website to confirm authenticity.</p><hr/><small>20 Dec 2026, 04:58 UTC | #30809</small>]]></content>
+  </entry>
+  <entry>
     <title>Network Engineer Deploys Nortel Millennium Payphone on Norfolk Island</title>
     <link href="https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/" rel="alternate" />
     <id>https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/::v242</id>

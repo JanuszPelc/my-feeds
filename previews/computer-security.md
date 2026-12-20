@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Nitrokey Releases Nitrokey 3 Firmware v2.0 with FIDO2 Level 2 Certification</h2>
+<p>Nitrokey has released firmware version 2.0 for the Nitrokey 3, marking the achievement of FIDO2 Authenticator Level 2 certification for the Nitrokey 3A Mini. This makes it the first open-source security key to reach L2, providing hardware-isolated protection against simple and scalable attacks required by many government and corporate environments.</p><p>The update introduces CTAP 2.3 support, administrative options like minimum PIN lengths, and a transition to AES-256-GCM encryption for passkeys. Implementing the new storage format requires an optional factory reset. Additionally, OpenPGP and PIV bug fixes are included, alongside a new device verification website to confirm authenticity.</p>
+<p>Dec 19 · <a href="https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20">nitrokey.com</a> | <a href="https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified">lobsters</a></p>
+<br clear="all" />
+
 <h2>Network Engineer Deploys Nortel Millennium Payphone on Norfolk Island</h2>
 <a name="story-30807"><img src="https://wsrv.nl/?url=https%3A%2F%2Fphiltel.org%2Fassets%2Fimg%2F2023-09-24-resurrecting-a-nortel-millennium%2Fmillennium-01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A network engineer has deployed a vintage Nortel Millennium payphone on Norfolk Island, establishing a local free-calling service modeled after Australian holiday campaigns. The installation connects to the local mobile network's IMS via an ATA, allowing free on-net calls for residents and visitors.</p><p>The project features an automated Santa Bridge destination using the OpenAI API to handle holiday calls, custom branding plates, and integration with the Payphone Tag street game. Modifications were made to the open-source mm_manager configuration tool to support non-North American numbering plans, with additional hardware shipped to even more remote islands.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Australian Retailers Including Kathmandu Link Data Breaches to Yotpo Hack</h2>
 <p>More than a dozen Australian retailers, including outdoor outfitter Kathmandu, have disclosed data leaks they attribute to a hack of Yotpo Ltd., a little-known third-party review, ratings and loyalty management platform serving roughly 35,000 brands in 100 countries. Bloomberg's reporting traces a spiraling number of Australian business breaches back to this single vendor.</p><p>Yotpo told merchants on Dec. 10 that it had become aware of claims from a third party that data had been accessed via an internal system; it disabled the access, rotated credentials and API keys, engaged outside cybersecurity experts, and warned customers about suspicious phishing messages. U.S. bookseller Barnes &amp; Noble also confirmed customer data exposure in the Yotpo-linked breach.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands">bloomberg.com</a> | <a href="https://www.yotpo.com/blog/notice-of-security-incident.md">yotpo.com</a></p>
-<br clear="all" />
-
-<h2>macOS securityd System Keychain Master Key Extraction Flaw Disclosed</h2>
-<a name="story-30681"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuploads-us-west-2.insided.com%2Fjamf-en%2Fattachment%2F10641iCBEEE37B9BF70FB0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security researcher Nicolas Seriot disclosed a vulnerability in macOS securityd where local processes could extract the System keychain master key without authorization. By calling the legacy CSSM keychain API with null credentials, callers could bypass access checks and retrieve the master key, enabling offline decryption of sensitive credential items.</p><p>The flaw stemmed from an unvalidated credential argument in the keychain database extraction logic and an improper client-supplied path check that automatically unlocked the system keychain. Apple addressed the issue in macOS 27.3 following disclosure, preventing unauthorized extraction of enterprise tokens, Wi-Fi passwords, and device management private keys.</p>
-<p>Dec 18 · <a href="https://seriot.ch/security/macos_securityd_system.html">seriot.ch</a> | <a href="https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50943225">hacker news</a></p>
 <br clear="all" />
 
 ---
