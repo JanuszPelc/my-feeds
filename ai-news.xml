@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Chan Zuckerberg Biohub Releases Open-Source Protein World Model to Advance AI Medical Research</title>
+    <link href="https://www.fastcompany.com/91659687/chan-zuckerberg-biohub" rel="alternate" />
+    <id>https://www.fastcompany.com/91659687/chan-zuckerberg-biohub::v242</id>
+    <published>2026-12-20T12:39:00+00:00</published>
+    <updated>2026-12-20T12:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKHybkDb0AArJC3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.fastcompany.com/91659687/chan-zuckerberg-biohub">fastcompany.com</a> | <a href="https://info.biohub.org/launching-a-world-model-of-protein-biology-esmf">info.biohub.org</a></small></p><hr/><p>The Chan Zuckerberg Initiative's Biohub released an open-source world model of protein biology designed to accelerate artificial intelligence-driven medical research. The framework includes models and resources aimed at transforming how scientists understand protein structures and accelerate drug discovery processes.</p><p>This release reflects a broader strategic shift in the organization's philanthropic focus toward leveraging advanced artificial intelligence to prevent, manage, and cure diseases. While experts note that translating such computational models into clinically approved drugs remains challenging, the open-source release provides researchers worldwide with powerful new tools for biological exploration.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKHybkDb0AArJC3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 21:03 UTC | #30823 | t82</small>]]></content>
+  </entry>
+  <entry>
     <title>LEXUGE Releases Robotic Repository to Block Anthropic Source Networks</title>
     <link href="https://github.com/LEXUGE/robotic" rel="alternate" />
     <id>https://github.com/LEXUGE/robotic::v242</id>

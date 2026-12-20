@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Chan Zuckerberg Biohub Releases Open-Source Protein World Model to Advance AI Medical Research</h2>
+<a name="story-30823"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKHybkDb0AArJC3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Chan Zuckerberg Initiative's Biohub released an open-source world model of protein biology designed to accelerate artificial intelligence-driven medical research. The framework includes models and resources aimed at transforming how scientists understand protein structures and accelerate drug discovery processes.</p><p>This release reflects a broader strategic shift in the organization's philanthropic focus toward leveraging advanced artificial intelligence to prevent, manage, and cure diseases. While experts note that translating such computational models into clinically approved drugs remains challenging, the open-source release provides researchers worldwide with powerful new tools for biological exploration.</p>
+<p>Dec 20 · <a href="https://www.fastcompany.com/91659687/chan-zuckerberg-biohub">fastcompany.com</a> | <a href="https://info.biohub.org/launching-a-world-model-of-protein-biology-esmf">info.biohub.org</a></p>
+<br clear="all" />
+
 <h2>LEXUGE Releases Robotic Repository to Block Anthropic Source Networks</h2>
 <a name="story-30842"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1X3hCS.img%3Fw%3D1920%26h%3D1080%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>LEXUGE has published a GitHub repository named robotic, which provides network configurations and rules designed to block known source networks associated with Anthropic. The open-source project has quickly garnered significant attention from system administrators and developers looking for automated network-level blocking solutions against specific AI scrapers.</p><p>The repository highlights a growing interest in network-level traffic management as website operators seek alternatives to standard robots.txt configurations. By targeting underlying source networks directly, tools like robotic offer more stringent controls over web crawlers and automated systems compared to traditional application-layer restrictions alone.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30732"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhamel.dev%2Fblog%2Fposts%2Fbenchmarks%2Fimages%2Faa-index.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hamel Husain and Antaripa Saha examine public artificial intelligence benchmarks, arguing that widely cited metrics often suffer from severe flaws including faulty graders, incorrect answer keys, and misaligned incentives. They demonstrate that these issues can mislead companies and researchers into selecting suboptimal models based on inflated scores.</p><p>To uncover these discrepancies, the authors recommend inspecting agent traces rather than trusting aggregate leaderboards at face value. They urge organizations to develop internal product evaluations tailored to specific use cases instead of relying on flawed third-party testing frameworks that encourage gaming the system.</p>
 <p>Dec 19 · <a href="https://hamel.dev/blog/posts/benchmarks/">hamel.dev</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yo0dmy/lies_damned_lies_and_ai_benchmarks/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=50948647">hacker news</a></p>
-<br clear="all" />
-
-<h2>Robinhood Launches Trading Integration for ChatGPT, Muse, and Grok Bot Plugins</h2>
-<p>Robinhood has introduced new plugins enabling its roughly 30 million US customers to trade equities, options, and cryptocurrencies directly through artificial intelligence assistants including ChatGPT, Muse, and Grok Bot. The system connects external AI agents to Robinhood's trading infrastructure using a Model Context Protocol server.</p><p>While trades executed via Muse and ChatGPT require manual human confirmation, Grok Bot users are given the option to bypass human approval for transactions. The integration allows users to conduct asset research, review portfolios, and place trades using dedicated sub-accounts funded separately from their main balances.</p>
-<p>Dec 18 · <a href="https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725">ft.com</a> | <a href="https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/">robinhood.com</a></p>
 <br clear="all" />
 
 ---
