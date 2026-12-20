@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Ken Shirriff Examines Navajo Weaver Marilou Schultz&#x27;s LM100 Microchip Rug</h2>
+<a name="story-30821"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.righto.com%2Fimages%2Fnavaho-lm100%2Fschultz-chip.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Navajo weaver Marilou Schultz has created a new textile work entitled "Brilliant Computer Chip Diné Weaving," depicting the layout of the 1967 LM100 voltage regulator chip magnified one thousand times. Blogger Ken Shirriff explores the intricate weaving techniques, aniline dyes, and historical background behind the piece, comparing its patterns directly to an opened vintage integrated circuit.</p><p>The LM100 holds historical significance as the first single-chip voltage regulator, designed by prolific analog semiconductor engineer Robert Widlar. Schultz, a fourth-generation weaver and former math teacher, combines traditional upright loom methods with microchip circuitry, following her celebrated 1994 Intel Pentium commission and continuing a long legacy of Navajo participation in the electronics industry.</p>
+<p>Dec 20 · <a href="https://www.righto.com/2026/12/navajo-chip-weaving-lm100.html">righto.com</a> | <a href="https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50967977">hacker news</a></p>
+<br clear="all" />
+
 <h2>Max Bernstein Explores Linear Scan Register Allocation in Datalog</h2>
 <p>Max Bernstein and Yannis Smaragdakis implement a full linear scan register allocator in Datalog. The project demonstrates how declarative programming handles tasks like basic block computation and liveness analysis in few lines, while mapping complex imperative sequential steps—such as expiring intervals and spill victim selection—into declarative rules.</p><p>The implementation relies on a forall-emulation pattern using an underlying ordering of values to iterate over predetermined sets and select spill victims. This technique allows Datalog to encode complex polynomial-time algorithms that typically require imperative logic, showcasing advanced logic programming patterns for compiler optimization tasks.</p>
 <p>Dec 19 · <a href="https://bernsteinbear.com/blog/lsra-datalog/">bernsteinbear.com</a> | <a href="https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog">lobsters</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30726"><img src="https://wsrv.nl/?url=https%3A%2F%2Fssdielect.com%2F27153-large_default%2Ft-a7670x-s3-standard-gps.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The NoModem GitHub project turns the ESP32-S3's Wi-Fi radio into a software-defined radio that speaks standard 4G LTE, with no modem chip or SIM card. Built on parts of srsRAN and esp-sdr, it implements PHY through NAS plus Milenage SIM authentication and encryption, authenticates with a file-based SoftSIM profile, and exposes a normal ESP-IDF esp_netif interface with real IP, DNS, UDP and TCP sockets.</p><p>The developers report 24 of 24 test runs signed in to a lab cell connected to an operator's core network and exchanged DNS, UDP and TCP traffic, with 20 MHz cells still experimental. A receive-only cell scanner, flashable from the browser, needs no SIM at all. Transmission on licensed spectrum is off by default and documented as shielded-lab-only.</p>
 <p>Dec 18 · <a href="https://github.com/jonathanmuller/NoModem">github.com</a> | <a href="https://news.ycombinator.com/item?id=50947421">hacker news</a></p>
-<br clear="all" />
-
-<h2>Systemd Shell Integration and OSC 3008 Reveal Machine Information on Older Terminals</h2>
-<a name="story-30722"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F12%2Falpha-systemd-boot-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>When connecting a 1983 ADDS Viewpoint/3A+ serial terminal to a modern Debian system, a developer discovered that systemd injects scripts into bash to implement the UAPI.15 OSC 3008 hierarchical context signaling specification, causing unhandled escape sequences to corrupt the terminal display.</p><p>The feature emits unauthenticated operating system commands during boots, logins, and command executions, rendering raw control codes visible on hardware lacking modern emulation. This behavior exposes confidential details like machine identifiers to unverified terminal emulators and script logs, raising both compatibility and security concerns.</p>
-<p>Dec 18 · <a href="https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information">changelog.complete.org</a> | <a href="https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me">lobsters</a></p>
 <br clear="all" />
 
 ---
