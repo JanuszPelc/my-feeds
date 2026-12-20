@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Compiler Explorer Publishes Postmortem on December 2026 Security Breach</h2>
+<a name="story-30855"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.conan.io%2Fassets%2Fpost_images%2F2025-03-19%2Fcona-audit-scan-html.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Compiler Explorer suffered a multi-day security breach between December 17 and 19, 2026, driven by automated attackers using kernel exploits and a Conan package manager vulnerability. The attackers gained root access, stole administrative credentials, and deployed an unauthorized GPU node to run external workloads.</p><p>The incident caused temporary user-facing outages for libraries and the Claude Explain feature, alongside roughly $1,500 in total financial costs. In response, maintainers rotated internal credentials, locked down infrastructure, restricted network sockets for user programs, and implemented extensive security hardening across compile nodes.</p>
+<p>Dec 20 · <a href="https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593">patreon.com</a> | <a href="https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks">lobsters</a></p>
+<br clear="all" />
+
 <h2>Nitrokey Releases Nitrokey 3 Firmware v2.0 with FIDO2 Level 2 Certification</h2>
 <p>Nitrokey has released firmware version 2.0 for the Nitrokey 3, marking the achievement of FIDO2 Authenticator Level 2 certification for the Nitrokey 3A Mini. This makes it the first open-source security key to reach L2, providing hardware-isolated protection against simple and scalable attacks required by many government and corporate environments.</p><p>The update introduces CTAP 2.3 support, administrative options like minimum PIN lengths, and a transition to AES-256-GCM encryption for passkeys. Implementing the new storage format requires an optional factory reset. Additionally, OpenPGP and PIV bug fixes are included, alongside a new device verification website to confirm authenticity.</p>
 <p>Dec 19 · <a href="https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20">nitrokey.com</a> | <a href="https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified">lobsters</a></p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30669"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.guim.co.uk%2Fimg%2Fmedia%2F818bb54ca983e646b9053b27fcef01bdf19a7cb8%2F944_0_6880_5504%2Fmaster%2F6880.jpg%3Fwidth%3D445%26dpr%3D1%26s%3Dnone%26crop%3Dnone&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The UK Information Commissioner’s Office has reported that the country faces over 100 cyber-attacks weekly involving personal information, with 3,270 incidents logged in the first nine months of 2026. This surge follows high-profile breaches at major retailers, investment platforms, and public sector services.</p><p>Watchdog officials warn that organisations must strengthen their data security measures or face substantial fines as AI-enabled attacks escalate. The agency also urges consumers to adopt rigorous security habits, including unique passwords, password managers, and two-step verification, especially when setting up new connected devices over the holidays.</p>
 <p>Dec 18 · <a href="https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week">theguardian.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1ynx8vw/how_one_ai_tool_is_fuelling_the_chaos_phase_of/">r/cybersecurity</a></p>
-<br clear="all" />
-
-<h2>Australian Retailers Including Kathmandu Link Data Breaches to Yotpo Hack</h2>
-<p>More than a dozen Australian retailers, including outdoor outfitter Kathmandu, have disclosed data leaks they attribute to a hack of Yotpo Ltd., a little-known third-party review, ratings and loyalty management platform serving roughly 35,000 brands in 100 countries. Bloomberg's reporting traces a spiraling number of Australian business breaches back to this single vendor.</p><p>Yotpo told merchants on Dec. 10 that it had become aware of claims from a third party that data had been accessed via an internal system; it disabled the access, rotated credentials and API keys, engaged outside cybersecurity experts, and warned customers about suspicious phishing messages. U.S. bookseller Barnes &amp; Noble also confirmed customer data exposure in the Yotpo-linked breach.</p>
-<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands">bloomberg.com</a> | <a href="https://www.yotpo.com/blog/notice-of-security-incident.md">yotpo.com</a></p>
 <br clear="all" />
 
 ---
