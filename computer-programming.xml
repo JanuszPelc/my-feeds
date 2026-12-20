@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-20T06:39:00+00:00</updated>
+  <updated>2026-12-20T08:50:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Contentbomb Heap Overflow Exploit Detailed for Wii System Menu</title>
+    <link href="https://layle.me/posts/contentbomb/" rel="alternate" />
+    <id>https://layle.me/posts/contentbomb/::v242</id>
+    <published>2026-12-20T08:50:00+00:00</published>
+    <updated>2026-12-20T08:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flayle.me%2Fimages%2Fcontentbomb%2Fsd-card.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://layle.me/posts/contentbomb/">layle.me</a> | <a href="https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb">lobsters</a></small></p><hr/><p>Developer Layle detailed Contentbomb, a heap overflow vulnerability in the Nintendo Wii System Menu's SD Card channel page. Triggered by a crafted Yaz0-compressed channel icon, the vulnerability allows arbitrary code execution and launching of boot.elf directly from the SD card across all Wii System Menu versions from 2.0 through 4.3.</p><p>The attack leverages flaws in the System Menu's decompression wrapper and backreference handling to overwrite heap headers and return slots. By using fifteen sequential custom channel icons, the exploit achieves precise heap manipulation and redirects execution to a custom loader, bypassing the need for game saves or external exploits.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flayle.me%2Fimages%2Fcontentbomb%2Fsd-card.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 16:33 UTC | #30830</small>]]></content>
+  </entry>
   <entry>
     <title>Ruby 4.1 Introduces Major Memory Efficiency Improvements</title>
     <link href="https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/" rel="alternate" />

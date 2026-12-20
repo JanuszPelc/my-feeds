@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Sterling Raises $30M Seed at $125M Valuation for AI Stock Research for Retail Investors</h2>
+<a name="story-30814"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffindfahim.com%2Fwp-content%2Fuploads%2F2025%2F04%2F2-2-1024x597.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sterling, a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors, raised a $30 million seed at a $125 million post-money valuation, co-led by Lightspeed and Ribbit Capital. CEO Alek Safarov confirmed the round exclusively to Axios, with DRW and Motive Partners also participating.</p><p>A seed round of that size is unusual for a consumer subscription product, and the valuation implies investors are betting AI can deliver near-advisor-grade portfolio analysis at a fraction of traditional costs. Coverage is currently limited to the Axios exclusive and secondary aggregations; no official company announcement or Sterling product page has been identified.</p>
+<p>Dec 20 · <a href="https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing">axios.com</a></p>
+<br clear="all" />
+
 <h2>Palo Alto Networks to Acquire Clutch Security for AI Identity Management</h2>
 <a name="story-30812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2024%2F07%2F30%2FS111kB9NIYC%2FS111kB9NIYC_0_0_2500_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Palo Alto Networks has announced a definitive agreement to acquire Israeli cybersecurity startup Clutch Security, a developer of specialized technology for discovering, mapping, and securing non-human identities used by artificial intelligence agents, in a transaction valued at approximately $500 million that is slated to close in fiscal 2027.</p><p>Founded in late 2023, Clutch specializes in tracking API keys, tokens, and machine credentials across cloud and software-as-a-service environments. Palo Alto plans to natively integrate Clutch's proprietary Identity Lineage Graph into its Prisma AIRS and Idira platforms to help enterprises address emerging shadow AI and access permission risks.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Crux Raises $100 Million Series C to Finance Energy Infrastructure</h2>
 <p>Energy financing platform Crux has raised $100 million in a Series C funding round led by G2 Venture Partners and the California State Teachers’ Retirement System. The capital will help expand the company’s software platform, which connects project developers and manufacturers with diverse financial backers to support growing power infrastructure demand.</p><p>As data center construction and the broader electrification of the economy drive surging electricity demand, tech companies and developers are increasingly looking beyond traditional financing toward newer energy sources like geothermal and nuclear. Crux’s AI-native platform uses automated agents and risk scoring to accelerate deal execution and attract broader private capital.</p>
 <p>Dec 17 · <a href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Teamworks Raises $390 Million and Acquires Synergy Sports</h2>
-<a name="story-30550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gaming.net%2Fwp-content%2Fuploads%2F2026%2F10%2Fsportradar-to-sell-synergy-sports-coaching-and-scouting-unit-to-teamworks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Teamworks has secured $390 million in a new primary and secondary funding round, bringing the sports operations software maker's valuation to $2.1 billion. Alongside the financing, the company officially closed its acquisition of Synergy Sports from Sportradar, expanding its technology portfolio for athletic organizations globally.</p><p>The newly acquired Synergy Sports assets, previously part of Sportradar's coaching and scouting division, integrate directly into Teamworks' existing platform. This significant expansion strengthens the company's market position as a comprehensive operational hub and technology infrastructure provider for professional and collegiate sports teams worldwide.</p>
-<p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/teamworks-value-tops-2-billion-after-390-million-funding-round">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
