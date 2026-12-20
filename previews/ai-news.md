@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Benchmark Analysis Argues Anthropic&#x27;s Claude API Is Poor Value Per Task</h2>
+<a name="story-30817"><img src="https://wsrv.nl/?url=https%3A%2F%2Flukasschwab.me%2Fblog%2Fimg%2Fdont-pay-claude-api-rates%2Fintelligence-index-cost.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A blog post analyzing Artificial Analysis's Intelligence Index concludes that Anthropic's API pricing is uncompetitive: only Claude Fable 5.2 sits on the cost-intelligence Pareto frontier, and every other Claude model is beaten on both cost and intelligence. The author dropped Claude from his own benchmarking work over cost and found cheaper, higher-scoring alternatives.</p><p>The author argues the standard log-scale cost axis hides the gap; on a linear per-task cost plot, OpenAI models lead intelligence-per-dollar between $0.25 and $25 per task, with Fable 5.2 adding 0.74 index points at 4.3× the price of GPT-6.3 Astra despite identical per-token rates. A table lists cheaper configurations, e.g. GPT-6.3 Sol (max) beating Sonnet 5.5 (high) by 20 points at 38% lower cost. Caveats: other indexes like Vals rank Claude more favorably, and rival pricing may be subsidized.</p>
+<p>Dec 19 · <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">lukasschwab.me</a> | <a href="https://news.ycombinator.com/item?id=50971112">hacker news</a></p>
+<br clear="all" />
+
 <h2>Federal Aviation Administration Explores Artificial Intelligence for High-Altitude Air Traffic Management</h2>
 <a name="story-30762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.nasa.gov%2Fwp-content%2Fuploads%2F2026%2F02%2Facd25-0110-018.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Federal Aviation Administration officials are reportedly planning to introduce artificial intelligence tools to directly manage high-altitude aircraft. According to recent reports, a senior agency official outlined initiatives at a November meeting to shift certain air traffic control responsibilities to autonomous software systems.</p><p>The initiative expands upon ongoing airspace modernization efforts, such as the SMART airspace tool developed by Air Space Intelligence. While regulatory leaders maintain that human oversight remains central to aviation safety, these developments signal a significant shift toward integrating machine intelligence into critical traffic management operations.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30663"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F6pool-sign-in-with-photos.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Pool has launched a new developer toolkit called "Sign in with Photos," which allows third-party applications to access specific images on a user's camera roll rather than requiring full library permissions. The SDK processes photos on-device to help apps understand user preferences, habits, and context.</p><p>Powered by the Swift-based PoolKit engine, the tool addresses limitations in Apple's PhotoKit by providing built-in AI indexing without requiring developers to bundle their own models. Pool offers the SDK for free up to 100,000 monthly active users and has filed provisional patents for its broader verification capabilities.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/">techcrunch.com</a> | <a href="https://pool.day/developers">pool.day</a></p>
-<br clear="all" />
-
-<h2>Perplexity Launches Perplexity for Engineering Coding Agent Workspace</h2>
-<a name="story-30630"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.eigent.ai%2Fblog%2Feigent-open-source-cowork-vs-perplexity-computer%2Fassets%2Fperplexity-orchestration-overview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Perplexity has launched Perplexity for Engineering, a model-agnostic coding agent workspace designed to let developers orchestrate multiple frontier models from a single interface. Available on Mac and CLI, the tool enables engineers to switch between models mid-task while maintaining context and code history.</p><p>The platform includes Connected Devices for distributing tasks across local hardware and remote servers, alongside persistent Teammates agents for long-running workflows. It is available on Pro and Max plans, offering enterprise controls and integration with existing development tools and remote environments.</p>
-<p>Dec 18 · <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">perplexity.ai</a></p>
 <br clear="all" />
 
 ---
