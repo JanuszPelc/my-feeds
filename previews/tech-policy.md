@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>New York Governor Kathy Hochul Vetoes Statewide Surveillance Pricing Bill</h2>
+<a name="story-30798"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2FGettyImages-1234626394.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>New York Governor Kathy Hochul announced plans to veto a statewide bill banning surveillance pricing, a practice where companies use personal data to charge consumers varying rates. Hochul contended that while consumers need protection, honest businesses should still be permitted to offer genuine discounts.</p><p>This decision removes a major hurdle for New York City’s municipal surveillance pricing ban, enacted in December and set to take effect in late 2027. A statewide prohibition would have preempted local rules, but negotiations over the governor's proposed legislative amendments ultimately collapsed.</p>
+<p>Dec 19 · <a href="https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>MIT + NO CLAUDE License (MITNC-1.0) Released</h2>
 <a name="story-30802"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUMIG4KnM8xw%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The MIT + NO CLAUDE License (MITNC-1.0) is a new source-available license that provides MIT-style permissive terms for everyone while explicitly excluding Anthropic, PBC. Created in response to Anthropic's restrictions on public AI pretraining research, the license prohibits the company and its affiliates from using covered code, research, and datasets.</p><p>Independent developers and third-party companies retain full freedom to use, modify, and distribute licensed works. Because the Open Source Definition forbids restrictions targeting specific organizations, MITNC-1.0 is classified as source-available rather than official open source. The repository provides instructions for adopting the license and blocking Anthropic crawlers on self-hosted sites.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30636"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b21add56a13df8526f5422b%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The New York City Council approved the contentious Delivery Protection Act, a measure championed by Mayor Zohran Mamdani to regulate last-mile e-commerce logistics. The legislation establishes new safety, training, and worker-protection standards for third-party delivery providers, following a fierce political battle and heavy lobbying efforts.</p><p>Amazon fiercely opposed the bill, funding a multi-million-dollar lobbying campaign and warning that the regulations could eliminate thousands of jobs and increase delivery fees. Although amended to remove a direct-hiring mandate, the law gives the company roughly one year to adjust its operational strategies in the city.</p>
 <p>Dec 18 · <a href="https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12">businessinsider.com</a> | <a href="https://council.nyc.gov/press/2026/12/17/3448/">council.nyc.gov</a></p>
-<br clear="all" />
-
-<h2>Canadian Parliament Passes Bill C-22 Lawful Access Legislation</h2>
-<p>The Canadian House of Commons passed Bill C-22, the Lawful Access Act, after rejecting several Senate privacy amendments. The legislation permits the government to issue secret ministerial orders requiring digital service providers to build surveillance capabilities and retain user metadata for up to six months.</p><p>Advocacy groups like OpenMedia criticized the passage as a major threat to digital privacy, warning that the lack of transparency and encryption safeguards will lead to systemic security risks. Legal experts anticipate potential constitutional challenges under the Canadian Charter of Rights and Freedoms regarding metadata collection.</p>
-<p>Dec 18 · <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">openmedia.org</a> | <a href="https://news.ycombinator.com/item?id=50936183">hacker news</a></p>
 <br clear="all" />
 
 ---
