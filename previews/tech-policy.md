@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>MIT + NO CLAUDE License (MITNC-1.0) Released</h2>
+<a name="story-30802"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUMIG4KnM8xw%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The MIT + NO CLAUDE License (MITNC-1.0) is a new source-available license that provides MIT-style permissive terms for everyone while explicitly excluding Anthropic, PBC. Created in response to Anthropic's restrictions on public AI pretraining research, the license prohibits the company and its affiliates from using covered code, research, and datasets.</p><p>Independent developers and third-party companies retain full freedom to use, modify, and distribute licensed works. Because the Open Source Definition forbids restrictions targeting specific organizations, MITNC-1.0 is classified as source-available rather than official open source. The repository provides instructions for adopting the license and blocking Anthropic crawlers on self-hosted sites.</p>
+<p>Dec 19 · <a href="https://github.com/the-shop/mitnc">github.com</a> | <a href="https://news.ycombinator.com/item?id=50966598">hacker news</a></p>
+<br clear="all" />
+
 <h2>Gannon Ken Van Dyke Convicted of Wire Fraud in Polymarket Insider Trading Trial</h2>
 <p>A federal jury convicted US special forces soldier Gannon Ken Van Dyke of wire fraud after he used classified military information about the capture of Venezuelan president Nicolás Maduro to profit on Polymarket. However, the jury acquitted him on commodities fraud and other charges in a split verdict.</p><p>The outcome deals a blow to federal efforts to apply existing financial laws to prediction markets. While the wire fraud conviction is a significant win, the acquittals on commodities charges complicate regulatory disputes over whether these rapidly growing online betting platforms should be overseen by federal financial regulators or treated strictly as gambling.</p>
 <p>Dec 19 · <a href="https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/">wired.com</a> | <a href="https://www.justice.gov/usao-sdny/pr/statement-deputy-us-attorney-sean-s-buckley-conviction-gannon-ken-van-dyke">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yol6ux/soldier_acquitted_of_insider_trading_charges_in/">r/technology</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Canadian Parliament Passes Bill C-22 Lawful Access Legislation</h2>
 <p>The Canadian House of Commons passed Bill C-22, the Lawful Access Act, after rejecting several Senate privacy amendments. The legislation permits the government to issue secret ministerial orders requiring digital service providers to build surveillance capabilities and retain user metadata for up to six months.</p><p>Advocacy groups like OpenMedia criticized the passage as a major threat to digital privacy, warning that the lack of transparency and encryption safeguards will lead to systemic security risks. Legal experts anticipate potential constitutional challenges under the Canadian Charter of Rights and Freedoms regarding metadata collection.</p>
 <p>Dec 18 · <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">openmedia.org</a> | <a href="https://news.ycombinator.com/item?id=50936183">hacker news</a></p>
-<br clear="all" />
-
-<h2>AT&amp;T Agrees to $59 Million Settlement With State Attorneys General Over Data Breaches</h2>
-<a name="story-30616"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F642f23e5f54b794300ac12a6%2F68911f90b69728dcc9b5db99_ZMVCbl1hW7aIKUPNL1dmPrvkmEDb_Z6_JWt9ZOzkFIM.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>AT&amp;T has agreed to pay $59 million to settle allegations from 43 state attorneys general that it failed to adequately protect customer data. The multistate investigation focused on a massive 2019–2020 security breach affecting over 70 million records, as well as a subsequent breach that occurred in 2024.</p><p>Under the terms of the agreement, the telecommunications company must also significantly strengthen its internal data-security practices, including enhanced incident response and data-loss prevention protocols. The settlement resolves claims regarding how the company handled consumer information and delayed notifications during the major cyber incidents.</p>
-<p>Dec 18 · <a href="https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254">wsj.com</a> | <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-59-million-settlement-att-over-data-breaches">oag.ca.gov</a></p>
 <br clear="all" />
 
 ---

@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Blind Programmer Quin Explains How Code Sounds and Appears in Braille</h2>
 <a name="story-30771"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F4ETgAMYxRAA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A completely blind software developer details their daily programming workflow, explaining how screen readers like NVDA read code aloud at high speeds with customized punctuation rules and pitch-based audio cues that indicate line indentation levels without cluttering the audio stream.</p><p>Rather than visualizing standard text or ASCII, the author mentally processes code using a hybrid of six-dot braille systems, combining English Braille, Unified English Braille, and Nemeth math codes, while relying on lightweight editors and command-line search tools rather than modern autocomplete environments.</p>
-<p>Dec 19 · <a href="https://quin.fyi/posts/what-code-looks-like.html">quin.fyi</a> | <a href="https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind">lobsters</a></p>
+<p>Dec 19 · <a href="https://quin.fyi/posts/what-code-looks-like.html">quin.fyi</a> | <a href="https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50965110">hacker news</a></p>
 <br clear="all" />
 
 <h2>EFF Calls on Google to Let Everyone Turn Off AI in Search and Releases Blocker Extension</h2>
