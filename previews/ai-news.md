@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Compute Cheap Publishes API Pricing for Uncensored DeepSeek V4.1 Flash Model</h2>
+<a name="story-30826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fdeepseek-41-flash-senza-censura-abliterated-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Compute Cheap has published API pricing for the uncensored, abliterated variant of the DeepSeek V4.1 Flash model. The service supports a one-million-token context window with text input, providing developers an alternative access point for the latest base model release.</p><p>List prices are set at $0.0938 per million input tokens and $0.375 per million output tokens, with cached input billed at $0.003. The platform estimates a blended real cost of $0.0094 based on a typical traffic mix, ranking its rates below several competing uncensored providers.</p>
+<p>Dec 20 · <a href="https://compute.cheap/models/deepseek-v4-1-flash">compute.cheap</a> | <a href="https://news.ycombinator.com/item?id=50972876">hacker news</a></p>
+<br clear="all" />
+
 <h2>John Lian Develops WingDex Bird-ID App and WingCLIP-0.3 Model</h2>
 <a name="story-30825"><img src="https://wsrv.nl/?url=https%3A%2F%2Fyourbirdbuddy.com%2Fwp-content%2Fuploads%2F2025%2F05%2FA-bird-identification-app-open-on-a-smartphone-with-a-detailed-close-up-view-of-the-devices-585x1024.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer John Lian created WingDex, a web and iOS application designed for "reverse birding," allowing users to batch-process unlabelled bird photographs using EXIF data and AI. The application automates life list updates by clustering photo shoots and identifying bird species efficiently.</p><p>To eliminate API costs and enable offline functionality, Lian trained WingCLIP-0.3, a compact 38.7 million-parameter vision model. Using distilled training data from millions of iNaturalist images on home hardware, the open-weight model achieved competitive accuracy on bird identification benchmarks while running locally within standard browser and mobile resource limits.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30703"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FkhFPxsQnHBMwjXkGCXtWB8.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google has released Gemini Helium, a new artificial intelligence model designed for high-volume tasks such as fixing bugs and managing multi-step workflows. The company states that the model operates up to twice as fast as its predecessor, Gemini Hydrogen, while reducing coding task costs by 20% to 30%.</p><p>Priced 25% lower than comparable models from OpenAI and Anthropic, Helium is rolling out across the Gemini app, Google Search, and Workspace. The release follows recent product launches aimed at developer markets and reflects Google's efforts to regain ground in agentic coding platforms.</p>
 <p>Dec 18 · <a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">cnbc.com</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ynzupz/gemini_helium_is_out/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50953587">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI Adds Live Video Chat to ChatGPT</h2>
-<a name="story-30697"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsamequizy.pl%2Fwp-content%2Fuploads%2F2026%2F12%2F14%2Fimages_302daeb09720f.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has launched GPT-Live-1.2, a new full-duplex model that enables ChatGPT to process live video input from phone cameras. Users can show their surroundings, share screens, and interact in real time for tasks like translation, appliance troubleshooting, and assembly guidance.</p><p>The update serves as the default voice mode for paid tiers, while a lighter variant powers free accounts. OpenAI has also introduced 15 new international voices and made the model accessible to developers via an API, positioning the assistant alongside competitors like Google's Gemini Live.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">techcrunch.com</a> | <a href="https://openai.com/index/introducing-gpt-live-1-2/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1ynz48j/gptlive12_with_fullduplex_video/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50953208">hacker news</a></p>
 <br clear="all" />
 
 ---
