@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Essay Examines Artificial Intelligence, Art, and Human Adaptation</h2>
+<p>An essay explores how artificial intelligence replicates finished artifacts across text, image, and music, yet fails to capture genuine embodied experience, live performance, or interactive art. The piece argues that fears of indistinguishable synthetic media overlook how humans adapt their own behavior to help machines pass the Turing test.</p><p>Drawing historical parallels to how photography obsolesced traditional portrait painting and sparked modernism, the text applies Marshall McLuhan’s media tetrad to AI film. It emphasizes that physical constraints and human bodily presence remain fundamental gaps that distinguish authentic artistic expression from automated generation.</p>
+<p>Dec 20 · <a href="https://asciipr0n.com/bonnie/art.html">asciipr0n.com</a> | <a href="https://lobste.rs/s/x1sqit/you_can_tell">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50977413">hacker news</a></p>
+<br clear="all" />
+
 <h2>Sean Goedecke Essay Argues Internet Nostalgia Stems From Aging</h2>
 <a name="story-30790"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgs.xkcd.com%2Fcomics%2Fballoon_internet.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sean Goedecke’s essay argues that people who lament the decline of the early internet are confusing structural changes with the experience of aging. He suggests that the excitement, niche communities, and intense subcultures people remember fondly are simply characteristic of being a teenager, not a superior bygone era.</p><p>The author notes that the pre-2005 internet was frequently plagued by severe gatekeeping, misogyny, and toxic contempt culture, aspects often erased by rose-tinted recollections. Furthermore, he contends that true niche communities and open spaces remain readily available today for anyone willing to look past mainstream platforms.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30608"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftoursinamsterdam.com%2Fwp-content%2Fuploads%2F2019%2F11%2Fwallen-amsterdam.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researcher and artist Merel Noorlander reflects on growing up in Amsterdam’s red-light district within a queer community, detailing how her early experiences shaped her academic focus on pleasure, consent, and bodily autonomy. Her work intersects sexuality studies, community design, and activist movements advocating for sex workers' rights.</p><p>Noorlander’s current doctoral research investigates self-made queer sex technology and pleasure activism, incorporating participatory workshops and handmade devices that challenge normative expectations around bodies and desire. Drawing from historical sex-positive spaces and local advocacy, her practice emphasizes how marginalized communities collectively build alternative tools for self-expression.</p>
 <p>Dec 17 · <a href="https://theconversation.com/in-amsterdams-red-light-district-i-found-my-chosen-family-and-my-lifes-research-on-pleasure-consent-and-home-made-sex-toys-298216">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Aaron Adair Study Finds No Natural Astronomical Object Matches Star of Bethlehem</h2>
-<a name="story-30606"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-0444181b-870f-4b4a-a349-d48060c95b09-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>MIT research affiliate Aaron Adair modeled 529 million possible astronomical orbits between 12 and 1 BCE, alongside a detailed linguistic analysis of ancient Greek texts. The published study concluded that no natural celestial object matches the unique biblical description of the Star of Bethlehem.</p><p>The research indicates that the biblical account in the Gospel of Matthew is best explained as a legendary narrative rather than a historical astronomical event. Adair notes that modern attempts to fit the star into known astronomy reflect contemporary scientific interests rather than traditional pre-modern interpretations.</p>
-<p>Dec 17 · <a href="https://www.404media.co/christmas-story-astronomical-objects-study/">404media.co</a> | <a href="https://www.nature.com/articles/s40494-026-03127-w">nature.com</a></p>
 <br clear="all" />
 
 ---

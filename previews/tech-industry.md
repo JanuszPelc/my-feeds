@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>TechCrunch Mobility Discusses Kodiak AI Driverless Trucks and Industry Milestones</h2>
+<a name="story-30832"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwwd.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkodiakikea.png%3Fw%3D1000%26h%3D563%26crop%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TechCrunch Mobility features an interview with Kodiak AI founder and CEO Don Burnette following the company's recent milestone of launching commercial driverless freight deliveries for Ikea. Burnette discusses the immense challenges of validating vehicle safety and navigating the competitive landscape for autonomous trucking.</p><p>The weekly industry newsletter also highlights broader transportation developments, including Rivian's expanding autonomy applications beyond robotaxis, Faraday Future's regulatory filing to sell its automotive business to pursue physical AI, and new federal legislation banning Chinese-manufactured cars from the United States.</p>
+<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Antonin Argues Tech Workers Share Responsibility for AI Project Consequences</h2>
 <a name="story-30850"><img src="https://wsrv.nl/?url=https%3A%2F%2Finoday.com%2Fwp-content%2Fuploads%2F2024%2F09%2FAi-marketing.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a recent blog post, author Antonin argues that technology workers and AI developers who embrace the success and financial rewards of their projects must also accept full accountability when those systems cause harm, instead of resigning only after public safety scandals emerge.</p><p>The piece highlights numerous historical and recent corporate misconduct examples across major firms like OpenAI, Anthropic, and Meta. It contends that because these ethical concerns are publicly known prior to hiring, employees who willingly join these companies remain morally aligned with their missions.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30733"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2024%2F06%2FCNBC.-OpenAI-Safety.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI Chief Research Officer Mark Chen is reassuming direct oversight of the company's safety teams. This move reverses a summer restructuring that merged safety divisions into research following the departure of the previous safety head, a change that sparked internal clashes over model safeguards and third-party assessments.</p><p>The prior shake-up and subsequent friction highlighted ongoing tensions within the artificial intelligence lab regarding how to balance rapid product development with rigorous risk evaluation. By restoring Chen's direct management, leadership hopes to stabilize the safety apparatus and address researcher concerns regarding upcoming frontier models.</p>
 <p>Dec 19 · <a href="https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=Vg3AQX&reflink=desktopwebshare_permalink">wsj.com</a></p>
-<br clear="all" />
-
-<h2>Amazon Signs Deal With Zipline to Boost Drone Deliveries</h2>
-<a name="story-30727"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.slashgear.com%2Fimg%2Fgallery%2F5-amazon-features-that-will-change-the-way-you-shop-online%2Fl-intro-1678234875.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon has signed an agreement with rival drone delivery company Zipline to handle orders for its ultrafast Amazon Now service and select same-day sites beginning next year. The partnership marks a notable shift for the e-commerce giant, which has previously relied exclusively on its proprietary Prime Air drone fleet.</p><p>Zipline will complement Amazon's existing operations by providing additional delivery capacity. Founded in 2014, Zipline has completed millions of commercial deliveries and recently closed a large funding round. Meanwhile, Amazon's Prime Air continues its own expansion across multiple U.S. states despite prior regulatory hurdles and technological challenges.</p>
-<p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html">cnbc.com</a> | <a href="https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement">aboutamazon.com</a></p>
 <br clear="all" />
 
 ---
