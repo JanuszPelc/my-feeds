@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Palo Alto Networks to Acquire Clutch Security for AI Identity Management</h2>
+<a name="story-30812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2024%2F07%2F30%2FS111kB9NIYC%2FS111kB9NIYC_0_0_2500_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Palo Alto Networks has announced a definitive agreement to acquire Israeli cybersecurity startup Clutch Security, a developer of specialized technology for discovering, mapping, and securing non-human identities used by artificial intelligence agents, in a transaction valued at approximately $500 million that is slated to close in fiscal 2027.</p><p>Founded in late 2023, Clutch specializes in tracking API keys, tokens, and machine credentials across cloud and software-as-a-service environments. Palo Alto plans to natively integrate Clutch's proprietary Identity Lineage Graph into its Prisma AIRS and Idira platforms to help enterprises address emerging shadow AI and access permission risks.</p>
+<p>Dec 20 · <a href="https://www.calcalistech.com/ctechnews/article/46krmv61s">calcalistech.com</a> | <a href="https://www.paloaltonetworks.com/blog/ai-security/prisma-airs-clutch-security/">paloaltonetworks.com</a></p>
+<br clear="all" />
+
 <h2>Haveli Investments to Acquire Tecsys in $897-Million Deal</h2>
 <a name="story-30768"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2Fc43977169cb51427441d9f5234d7836aac7376ced596cebe52c99b58f87ca045.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Montréal-based supply chain software provider Tecsys has agreed to be acquired by Austin-based private equity firm Haveli Investments in an all-cash deal valued at $897 million CAD. Under the agreement, Tecsys shareholders will receive $60 per share, representing a significant premium over recent trading prices.</p><p>Founded in 1983 and public since 1998, Tecsys plans to delist from the Toronto Stock Exchange once the transaction closes in the first half of 2027. Management noted that private ownership will provide greater flexibility to pursue long-term strategy and strategic acquisitions without quarterly reporting pressures.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gaming.net%2Fwp-content%2Fuploads%2F2026%2F10%2Fsportradar-to-sell-synergy-sports-coaching-and-scouting-unit-to-teamworks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Teamworks has secured $390 million in a new primary and secondary funding round, bringing the sports operations software maker's valuation to $2.1 billion. Alongside the financing, the company officially closed its acquisition of Synergy Sports from Sportradar, expanding its technology portfolio for athletic organizations globally.</p><p>The newly acquired Synergy Sports assets, previously part of Sportradar's coaching and scouting division, integrate directly into Teamworks' existing platform. This significant expansion strengthens the company's market position as a comprehensive operational hub and technology infrastructure provider for professional and collegiate sports teams worldwide.</p>
 <p>Dec 17 · <a href="https://www.bloomberg.com/news/articles/2026-12-16/teamworks-value-tops-2-billion-after-390-million-funding-round">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Coinflow Raises $42 Million in Funding Round to Expand Stablecoin Payments</h2>
-<a name="story-30523"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkeyrock.com%2Fassets%2Fuploads%2F2025%2F08%2FScreenshot-2025-08-12-at-15.04.16.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Stablecoin payments startup Coinflow has raised $42 million in a strategic funding round led by venture firm HSG, bringing its total capital raised to more than $70 million at a valuation exceeding $500 million. The company's platform connects traditional merchant payment rails with stablecoin infrastructure to enable near-instant transaction settlements.</p><p>Founded in 2023 by former gaming startup operators, Coinflow aims to address multi-day payment delays exacerbated by the rapid growth of automated AI shopping agents. With the new capital, the Chicago-based firm plans to expand its international operations into Europe and Asia while developing additional cross-border financial tools.</p>
-<p>Dec 17 · <a href="https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/">fortune.com</a> | <a href="https://coinflow.cash/blog/42m-strategic-round/">coinflow.cash</a></p>
 <br clear="all" />
 
 ---

@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-20T13:37:00+00:00</updated>
+  <updated>2026-12-20T16:18:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -29,9 +29,9 @@
     <link href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" rel="alternate" />
     <id>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html::v242</id>
     <published>2026-12-19T22:48:00+00:00</published>
-    <updated>2026-12-20T13:26:00+00:00</updated>
+    <updated>2026-12-20T16:18:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flukasschwab.me%2Fblog%2Fimg%2Fdont-pay-claude-api-rates%2Fintelligence-index-cost.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">lukasschwab.me</a> | <a href="https://news.ycombinator.com/item?id=50971112">hacker news</a></small></p><hr/><p>A blog post analyzing Artificial Analysis's Intelligence Index concludes that Anthropic's API pricing is uncompetitive: only Claude Fable 5.2 sits on the cost-intelligence Pareto frontier, and every other Claude model is beaten on both cost and intelligence. The author dropped Claude from his own benchmarking work over cost and found cheaper, higher-scoring alternatives.</p><p>The author argues the standard log-scale cost axis hides the gap; on a linear per-task cost plot, OpenAI models lead intelligence-per-dollar between $0.25 and $25 per task, with Fable 5.2 adding 0.74 index points at 4.3× the price of GPT-6.3 Astra despite identical per-token rates. A table lists cheaper configurations, e.g. GPT-6.3 Sol (max) beating Sonnet 5.5 (high) by 20 points at 38% lower cost. Caveats: other indexes like Vals rank Claude more favorably, and rival pricing may be subsidized.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flukasschwab.me%2Fblog%2Fimg%2Fdont-pay-claude-api-rates%2Fintelligence-index-cost.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 06:52 UTC | #30817 | h55</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">lukasschwab.me</a> | <a href="https://news.ycombinator.com/item?id=50971112">hacker news</a></small></p><hr/><p>A blog post analyzing Artificial Analysis's Intelligence Index concludes that Anthropic's API pricing is uncompetitive: only Claude Fable 5.2 sits on the cost-intelligence Pareto frontier, and every other Claude model is beaten on both cost and intelligence. The author dropped Claude from his own benchmarking work over cost and found cheaper, higher-scoring alternatives.</p><p>The author argues the standard log-scale cost axis hides the gap; on a linear per-task cost plot, OpenAI models lead intelligence-per-dollar between $0.25 and $25 per task, with Fable 5.2 adding 0.74 index points at 4.3× the price of GPT-6.3 Astra despite identical per-token rates. A table lists cheaper configurations, e.g. GPT-6.3 Sol (max) beating Sonnet 5.5 (high) by 20 points at 38% lower cost. Caveats: other indexes like Vals rank Claude more favorably, and rival pricing may be subsidized.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flukasschwab.me%2Fblog%2Fimg%2Fdont-pay-claude-api-rates%2Fintelligence-index-cost.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 06:52 UTC | #30817 | h60</small>]]></content>
   </entry>
   <entry>
     <title>Federal Aviation Administration Explores Artificial Intelligence for High-Altitude Air Traffic Management</title>

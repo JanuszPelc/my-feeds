@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-20T00:33:00+00:00</updated>
+  <updated>2026-12-20T06:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Palo Alto Networks to Acquire Clutch Security for AI Identity Management</title>
+    <link href="https://www.calcalistech.com/ctechnews/article/46krmv61s" rel="alternate" />
+    <id>https://www.calcalistech.com/ctechnews/article/46krmv61s::v242</id>
+    <published>2026-12-20T06:06:00+00:00</published>
+    <updated>2026-12-20T06:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2024%2F07%2F30%2FS111kB9NIYC%2FS111kB9NIYC_0_0_2500_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.calcalistech.com/ctechnews/article/46krmv61s">calcalistech.com</a> | <a href="https://www.paloaltonetworks.com/blog/ai-security/prisma-airs-clutch-security/">paloaltonetworks.com</a></small></p><hr/><p>Palo Alto Networks has announced a definitive agreement to acquire Israeli cybersecurity startup Clutch Security, a developer of specialized technology for discovering, mapping, and securing non-human identities used by artificial intelligence agents, in a transaction valued at approximately $500 million that is slated to close in fiscal 2027.</p><p>Founded in late 2023, Clutch specializes in tracking API keys, tokens, and machine credentials across cloud and software-as-a-service environments. Palo Alto plans to natively integrate Clutch's proprietary Identity Lineage Graph into its Prisma AIRS and Idira platforms to help enterprises address emerging shadow AI and access permission risks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2024%2F07%2F30%2FS111kB9NIYC%2FS111kB9NIYC_0_0_2500_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 16:15 UTC | #30812 | t12</small>]]></content>
+  </entry>
   <entry>
     <title>Haveli Investments to Acquire Tecsys in $897-Million Deal</title>
     <link href="https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/" rel="alternate" />
