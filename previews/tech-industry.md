@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Axa CEO Thomas Buberl Says Using Chinese AI Models May Become Unavoidable</h2>
+<a name="story-30783"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeepseekai.guide%2Fwp-content%2Fuploads%2F2026%2F04%2Fchinese-models-lineup-card-mpl-1-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Axa chief executive Thomas Buberl stated that adopting Chinese artificial intelligence models could become unavoidable for the French insurer due to lower usage fees and rapid development. He noted that while the company currently uses no such models and prefers keeping data within Europe, cost factors make openness necessary.</p><p>Buberl also argued that artificial intelligence will likely increase rather than reduce demand for human workers across the insurance industry. He projected substantial net savings from digital transformation while highlighting new commercial growth opportunities tied to the expanding infrastructure buildout for data centers.</p>
+<p>Dec 19 · <a href="https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e">ft.com</a></p>
+<br clear="all" />
+
 <h2>Micron Advances $100 Billion AI Chip Megafab Project in Upstate New York</h2>
 <p>Micron is advancing a $100 billion megafab project in Clay, New York, to manufacture advanced memory chips for artificial intelligence. Supported by federal and state subsidies, the multi-decade undertaking aims to revitalize a Rust Belt region historically impacted by industrial closures and economic decline.</p><p>While local officials anticipate thousands of permanent jobs and significant economic growth, the rapid development has triggered concerns regarding soaring housing costs, increased water consumption, and strains on local infrastructure. Economists also caution against overreliance on the memory industry's notoriously volatile boom-and-bust cycles.</p>
 <p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html">cnbc.com</a> | <a href="https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory">micron.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Anthropic UK Workers Averaged £1.2 Million in Pay in 2025 Driven by Stock Awards</h2>
 <p>Anthropic PBC's UK workers earned an average of approximately £1.2 million, or $1.5 million, in 2025. This figure represents more than double the average compensation from the previous year, driven predominantly by substantial stock-based payments and share awards distributed to the expanding workforce.</p><p>During the same period, the company's UK headcount increased from 43 to 103 employees, while total staff costs reached £120.8 million. The filing highlights the lucrative compensation packages common among top artificial intelligence firms competing for specialized engineering and research talent in London.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>London High Court Rejects Meta Challenge to Ofcom Fine Calculations</h2>
-<a name="story-30677"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_xLMnaZuAj0%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>London's High Court dismissed a legal challenge brought by Meta against the UK media regulator Ofcom. Meta had contested the method Ofcom used to calculate potential fines under the Online Safety Act, specifically arguing that the regulator applied an excessively broad definition of qualifying worldwide revenue.</p><p>The Online Safety Act grants Ofcom powers to penalise major tech platforms for regulatory breaches with fines reaching up to ten percent of their global turnover. Meta's judicial review sought to narrow the financial scope of these potential regulatory penalties before enforcement fully takes effect.</p>
-<p>Dec 18 · <a href="https://www.reuters.com/world/meta-legal-challenge-against-uk-media-regulator-fails-2026-12-18/">reuters.com</a> | <a href="https://www.judiciary.uk/judgments/meta-platforms-v-ofcom/">judiciary.uk</a></p>
 <br clear="all" />
 
 ---

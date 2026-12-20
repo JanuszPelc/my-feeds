@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Are We Over Electron Yet Tracker Details Desktop App Framework Migrations</h2>
+<p>The Are We Over Electron Yet tracker monitors desktop applications transitioning away from the Electron framework, showing that approximately 31.6 percent of tracked apps have migrated. Major software projects either continue utilizing Electron for cross-platform consistency or gradually adopt native technologies like Rust, GPUI, and Webview2 to improve performance and reduce resource consumption.</p><p>While prominent tools such as Visual Studio Code, Slack, and Obsidian maintain their Electron architectures for shared web components and rapid feature deployment, others like WhatsApp, Xbox, and Unity Hub have successfully shifted to native frameworks. These migrations highlight ongoing industry debates balancing development speed against memory efficiency and startup times.</p>
+<p>Dec 19 · <a href="https://areweoverelectronyet.com">areweoverelectronyet.com</a> | <a href="https://lobste.rs/s/pxroda/are_we_over_electron_yet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50967898">hacker news</a></p>
+<br clear="all" />
+
 <h2>Linebender Outlines Progress on Fearless SIMD Since Version 1.0</h2>
 <p>Linebender details the development progress of its fearless_simd Rust crate since version 1.0, highlighting a significant adoption surge to 150 direct dependents and 2,700 total dependents. Driven largely by user contributions, recent updates span expanded portable operations, performance optimizations across architectures, and enhancements to the core macro.</p><p>New features include comprehensive mask APIs, float classification, rounding, and integer widening operations. Performance gains feature faster fused multiply-add operations on SSE2 and WebAssembly, explicit SIMD implementations for floating-point rounding, and expanded support for lifetimes and const generics within the core kernel macro.</p>
 <p>Dec 19 · <a href="https://linebender.org/blog/progress-since-fearless-simd-1-0/">linebender.org</a> | <a href="https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0">lobsters</a></p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30651"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.seroundtable.com%2Fgoogle-login-hero-vkBytAhd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google Search now prompts signed-out users with "Sign in to verify you're a human and see more results" when navigating past page three, cutting off access beyond the top 30 organic results on desktop. Mobile search is unaffected. SEO tracking tools that monitor rankings past position 30 are losing data depth.</p><p>Accuranker and Keyword.com keep fresh top-30 data but carry stale ranks for positions 31–100; Semrush paused Organic Research and Domain Analytics refreshes before restoring 15 databases on December 17; DataForSEO now returns at most three SERP pages, and SerpApi reports intermittent API failures. The change lands during Google's December 2026 core update.</p>
 <p>Dec 18 · <a href="https://www.seroundtable.com/google-search-login-30-results-42783.html">seroundtable.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yn6yx1/google_search_now_requires_you_to_sign_in_to_see/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50928360">hacker news</a></p>
-<br clear="all" />
-
-<h2>Go Updates Toolchains and TLS Defaults for Post-Quantum Cryptography</h2>
-<a name="story-30684"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fpqcbrieframeshnagappan-181014230801%2F75%2FPost-Quantum-Cryptography-Technical-Overview-17-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Go project has released Go 1.27.5 and Go 1.26.12 to advance post-quantum cryptography support across its toolchain. These updates introduce new ML-DSA-44 signatures for the Go Checksum Database, modify TLS and SSH key exchange defaults, and incorporate the validated Go Cryptographic Module v1.26.0 for FIPS 140-3 compliance.</p><p>The changes follow a recent U.S. National Security Agency advisory urging a transition to post-quantum standards. While enhancing resistance against harvest-now-decrypt-later attacks, the cryptographic shifts increase client-side CPU usage and introduce new GODEBUG settings allowing developers to enforce stricter post-quantum policies for TLS and SSH connections.</p>
-<p>Dec 18 · <a href="https://go.dev/blog/go-256ecc-pqc">go.dev</a> | <a href="https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography">lobsters</a></p>
 <br clear="all" />
 
 ---

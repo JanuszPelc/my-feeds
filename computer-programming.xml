@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Are We Over Electron Yet Tracker Details Desktop App Framework Migrations</title>
+    <link href="https://areweoverelectronyet.com" rel="alternate" />
+    <id>https://areweoverelectronyet.com::v242</id>
+    <published>2026-12-19T20:09:00+00:00</published>
+    <updated>2026-12-19T20:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://areweoverelectronyet.com">areweoverelectronyet.com</a> | <a href="https://lobste.rs/s/pxroda/are_we_over_electron_yet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50967898">hacker news</a></small></p><hr/><p>The Are We Over Electron Yet tracker monitors desktop applications transitioning away from the Electron framework, showing that approximately 31.6 percent of tracked apps have migrated. Major software projects either continue utilizing Electron for cross-platform consistency or gradually adopt native technologies like Rust, GPUI, and Webview2 to improve performance and reduce resource consumption.</p><p>While prominent tools such as Visual Studio Code, Slack, and Obsidian maintain their Electron architectures for shared web components and rapid feature deployment, others like WhatsApp, Xbox, and Unity Hub have successfully shifted to native frameworks. These migrations highlight ongoing industry debates balancing development speed against memory efficiency and startup times.</p><hr/><small>20 Dec 2026, 01:45 UTC | #30804</small>]]></content>
+  </entry>
+  <entry>
     <title>Linebender Outlines Progress on Fearless SIMD Since Version 1.0</title>
     <link href="https://linebender.org/blog/progress-since-fearless-simd-1-0/" rel="alternate" />
     <id>https://linebender.org/blog/progress-since-fearless-simd-1-0/::v242</id>
