@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-20T16:34:00+00:00</updated>
+  <updated>2026-12-20T17:44:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -20,9 +20,9 @@
     <link href="https://compute.cheap/models/deepseek-v4-1-flash" rel="alternate" />
     <id>https://compute.cheap/models/deepseek-v4-1-flash::v242</id>
     <published>2026-12-20T04:43:00+00:00</published>
-    <updated>2026-12-20T16:34:00+00:00</updated>
+    <updated>2026-12-20T17:44:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fdeepseek-41-flash-senza-censura-abliterated-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://compute.cheap/models/deepseek-v4-1-flash">compute.cheap</a> | <a href="https://news.ycombinator.com/item?id=50972876">hacker news</a></small></p><hr/><p>Compute Cheap has published API pricing for the uncensored, abliterated variant of the DeepSeek V4.1 Flash model. The service supports a one-million-token context window with text input, providing developers an alternative access point for the latest base model release.</p><p>List prices are set at $0.0938 per million input tokens and $0.375 per million output tokens, with cached input billed at $0.003. The platform estimates a blended real cost of $0.0094 based on a typical traffic mix, ranking its rates below several competing uncensored providers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fdeepseek-41-flash-senza-censura-abliterated-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 13:51 UTC | #30826 | h33</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://compute.cheap/models/deepseek-v4-1-flash">compute.cheap</a> | <a href="https://news.ycombinator.com/item?id=50972876">hacker news</a></small></p><hr/><p>Compute Cheap has published API pricing for the uncensored, abliterated variant of the DeepSeek V4.1 Flash model. The service supports a one-million-token context window with text input, providing developers an alternative access point for the latest base model release.</p><p>List prices are set at $0.0938 per million input tokens and $0.375 per million output tokens, with cached input billed at $0.003. The platform estimates a blended real cost of $0.0094 based on a typical traffic mix, ranking its rates below several competing uncensored providers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fdeepseek-41-flash-senza-censura-abliterated-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 13:51 UTC | #30826 | h35</small>]]></content>
   </entry>
   <entry>
     <title>John Lian Develops WingDex Bird-ID App and WingCLIP-0.3 Model</title>
