@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Nokogiri Maintainer Mike Dalessio to Abandon Semantic Versioning</h2>
+<a name="story-30805"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fapi-development%2Fsemantic-versioning-major-minor-patch.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nokogiri maintainer Mike Dalessio argues that Semantic Versioning is unsustainable in the age of AI and security vulnerabilities. He announces that Nokogiri and other libraries he helps maintain will abandon SemVer in favor of monotonically increasing version numbers, shipping all changes directly from the main branch without backports.</p><p>Dalessio explains that AI agents make frequent dependency updates cheap, while zero-day exploits make delayed updates an existential risk, inverting the traditional economics of software versioning. He emphasizes that developers must invest in rapid upgrade capabilities instead of relying on maintainers to manage complex release branches and breaking changes.</p>
+<p>Dec 19 · <a href="https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html">mike.daless.io</a> | <a href="https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50966255">hacker news</a></p>
+<br clear="all" />
+
 <h2>Are We Over Electron Yet Tracker Details Desktop App Framework Migrations</h2>
 <p>The Are We Over Electron Yet tracker monitors desktop applications transitioning away from the Electron framework, showing that approximately 31.6 percent of tracked apps have migrated. Major software projects either continue utilizing Electron for cross-platform consistency or gradually adopt native technologies like Rust, GPUI, and Webview2 to improve performance and reduce resource consumption.</p><p>While prominent tools such as Visual Studio Code, Slack, and Obsidian maintain their Electron architectures for shared web components and rapid feature deployment, others like WhatsApp, Xbox, and Unity Hub have successfully shifted to native frameworks. These migrations highlight ongoing industry debates balancing development speed against memory efficiency and startup times.</p>
 <p>Dec 19 · <a href="https://areweoverelectronyet.com">areweoverelectronyet.com</a> | <a href="https://lobste.rs/s/pxroda/are_we_over_electron_yet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50967898">hacker news</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>meet.hn Maps Hacker News Users for In-Person Meetups by City</h2>
 <p>meet.hn is a site by @borisfyi that lets Hacker News readers list themselves on a map to find other HN users in their city. Visitors click map icons to see hackers from a particular location, then fill out a form, paste generated text into their HN profile's "about" section, and press "Join" to appear on the map. The site also offers a delete link for removal.</p><p>The project encourages offline meetups and asks participants who gather in real life to share photos on X by tagging @meet_hn, the account's operator says he will retweet them. It is a lightweight, self-listing directory rather than an event platform: participation depends entirely on users choosing to advertise their city and HN handle themselves.</p>
 <p>Dec 18 · <a href="https://meet.hn">meet.hn</a> | <a href="https://news.ycombinator.com/item?id=50947153">hacker news</a></p>
-<br clear="all" />
-
-<h2>Google Search Requires Sign-In Beyond 30 Results, Disrupting SEO Rank Tracking Tools</h2>
-<a name="story-30651"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.seroundtable.com%2Fgoogle-login-hero-vkBytAhd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google Search now prompts signed-out users with "Sign in to verify you're a human and see more results" when navigating past page three, cutting off access beyond the top 30 organic results on desktop. Mobile search is unaffected. SEO tracking tools that monitor rankings past position 30 are losing data depth.</p><p>Accuranker and Keyword.com keep fresh top-30 data but carry stale ranks for positions 31–100; Semrush paused Organic Research and Domain Analytics refreshes before restoring 15 databases on December 17; DataForSEO now returns at most three SERP pages, and SerpApi reports intermittent API failures. The change lands during Google's December 2026 core update.</p>
-<p>Dec 18 · <a href="https://www.seroundtable.com/google-search-login-30-results-42783.html">seroundtable.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yn6yx1/google_search_now_requires_you_to_sign_in_to_see/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50928360">hacker news</a></p>
 <br clear="all" />
 
 ---
