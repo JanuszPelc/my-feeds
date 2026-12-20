@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Max Bernstein Explores Linear Scan Register Allocation in Datalog</h2>
+<p>Max Bernstein and Yannis Smaragdakis implement a full linear scan register allocator in Datalog. The project demonstrates how declarative programming handles tasks like basic block computation and liveness analysis in few lines, while mapping complex imperative sequential steps—such as expiring intervals and spill victim selection—into declarative rules.</p><p>The implementation relies on a forall-emulation pattern using an underlying ordering of values to iterate over predetermined sets and select spill victims. This technique allows Datalog to encode complex polynomial-time algorithms that typically require imperative logic, showcasing advanced logic programming patterns for compiler optimization tasks.</p>
+<p>Dec 19 · <a href="https://bernsteinbear.com/blog/lsra-datalog/">bernsteinbear.com</a> | <a href="https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog">lobsters</a></p>
+<br clear="all" />
+
 <h2>Nokogiri Maintainer Mike Dalessio to Abandon Semantic Versioning</h2>
 <a name="story-30805"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fapi-development%2Fsemantic-versioning-major-minor-patch.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nokogiri maintainer Mike Dalessio argues that Semantic Versioning is unsustainable in the age of AI and security vulnerabilities. He announces that Nokogiri and other libraries he helps maintain will abandon SemVer in favor of monotonically increasing version numbers, shipping all changes directly from the main branch without backports.</p><p>Dalessio explains that AI agents make frequent dependency updates cheap, while zero-day exploits make delayed updates an existential risk, inverting the traditional economics of software versioning. He emphasizes that developers must invest in rapid upgrade capabilities instead of relying on maintainers to manage complex release branches and breaking changes.</p>
@@ -87,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30722"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F12%2Falpha-systemd-boot-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>When connecting a 1983 ADDS Viewpoint/3A+ serial terminal to a modern Debian system, a developer discovered that systemd injects scripts into bash to implement the UAPI.15 OSC 3008 hierarchical context signaling specification, causing unhandled escape sequences to corrupt the terminal display.</p><p>The feature emits unauthenticated operating system commands during boots, logins, and command executions, rendering raw control codes visible on hardware lacking modern emulation. This behavior exposes confidential details like machine identifiers to unverified terminal emulators and script logs, raising both compatibility and security concerns.</p>
 <p>Dec 18 · <a href="https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information">changelog.complete.org</a> | <a href="https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me">lobsters</a></p>
-<br clear="all" />
-
-<h2>meet.hn Maps Hacker News Users for In-Person Meetups by City</h2>
-<p>meet.hn is a site by @borisfyi that lets Hacker News readers list themselves on a map to find other HN users in their city. Visitors click map icons to see hackers from a particular location, then fill out a form, paste generated text into their HN profile's "about" section, and press "Join" to appear on the map. The site also offers a delete link for removal.</p><p>The project encourages offline meetups and asks participants who gather in real life to share photos on X by tagging @meet_hn, the account's operator says he will retweet them. It is a lightweight, self-listing directory rather than an event platform: participation depends entirely on users choosing to advertise their city and HN handle themselves.</p>
-<p>Dec 18 · <a href="https://meet.hn">meet.hn</a> | <a href="https://news.ycombinator.com/item?id=50947153">hacker news</a></p>
 <br clear="all" />
 
 ---

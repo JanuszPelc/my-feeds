@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Max Bernstein Explores Linear Scan Register Allocation in Datalog</title>
+    <link href="https://bernsteinbear.com/blog/lsra-datalog/" rel="alternate" />
+    <id>https://bernsteinbear.com/blog/lsra-datalog/::v242</id>
+    <published>2026-12-19T21:29:00+00:00</published>
+    <updated>2026-12-19T21:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bernsteinbear.com/blog/lsra-datalog/">bernsteinbear.com</a> | <a href="https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog">lobsters</a></small></p><hr/><p>Max Bernstein and Yannis Smaragdakis implement a full linear scan register allocator in Datalog. The project demonstrates how declarative programming handles tasks like basic block computation and liveness analysis in few lines, while mapping complex imperative sequential steps—such as expiring intervals and spill victim selection—into declarative rules.</p><p>The implementation relies on a forall-emulation pattern using an underlying ordering of values to iterate over predetermined sets and select spill victims. This technique allows Datalog to encode complex polynomial-time algorithms that typically require imperative logic, showcasing advanced logic programming patterns for compiler optimization tasks.</p><hr/><small>20 Dec 2026, 02:50 UTC | #30806</small>]]></content>
+  </entry>
+  <entry>
     <title>Nokogiri Maintainer Mike Dalessio to Abandon Semantic Versioning</title>
     <link href="https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html" rel="alternate" />
     <id>https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html::v242</id>

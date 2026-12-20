@@ -3,7 +3,7 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-20T02:37:00+00:00</updated>
+  <updated>2026-12-20T02:50:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
@@ -90,9 +90,9 @@
     <link href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328" rel="alternate" />
     <id>https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328::v242</id>
     <published>2026-12-18T18:49:00+00:00</published>
-    <updated>2026-12-19T16:27:00+00:00</updated>
+    <updated>2026-12-20T02:50:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.pandasecurity.com%2Fen%2Fmediacenter%2Fsrc%2Fuploads%2F2022%2F11%2Fip-address.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">bundestag.de</a> | <a href="https://news.ycombinator.com/item?id=50950000">hacker news</a></small></p><hr/><p>The German Bundestag passed a government bill requiring internet access providers to store users' IP addresses and associated names for three months. Supported by the CDU/CSU and SPD coalition, the legislation aims to assist police and judicial authorities in prosecuting serious crimes and combating digital abuse.</p><p>Opposition parties including the AfD, Greens, and The Linke strongly criticized the measure as unconstitutional mass surveillance with significant abuse potential. The legislative package also introduces safeguards for professional secrecy holders and exempts non-commercial networks like community Wi-Fi from the storage obligation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pandasecurity.com%2Fen%2Fmediacenter%2Fsrc%2Fuploads%2F2022%2F11%2Fip-address.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 00:26 UTC | #30749 | h25</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">bundestag.de</a> | <a href="https://news.ycombinator.com/item?id=50950000">hacker news</a></small></p><hr/><p>The German Bundestag passed a government bill requiring internet access providers to store users' IP addresses and associated names for three months. Supported by the CDU/CSU and SPD coalition, the legislation aims to assist police and judicial authorities in prosecuting serious crimes and combating digital abuse.</p><p>Opposition parties including the AfD, Greens, and The Linke strongly criticized the measure as unconstitutional mass surveillance with significant abuse potential. The legislative package also introduces safeguards for professional secrecy holders and exempts non-commercial networks like community Wi-Fi from the storage obligation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pandasecurity.com%2Fen%2Fmediacenter%2Fsrc%2Fuploads%2F2022%2F11%2Fip-address.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 00:26 UTC | #30749 | h30</small>]]></content>
   </entry>
   <entry>
     <title>Nvidia Requires AI Cloud Providers to Vet Downstream Customers Under New Compliance Rules</title>
