@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Timothée Chalamet Calls for AI Guardrails During Saturday Night Live Appearance</h2>
+<a name="story-30834"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.net%2Feng%2Fwp-content%2Fmezha-og-r205%2Fkd_image_generate%2Feng%2F3769960-2f59124397e0.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Actor Timothée Chalamet used the closing moments of his hosting stint on Saturday Night Live to deliver an unscripted plea for artificial intelligence guardrails. Speaking alongside his Dune Part 3 castmates, he urged industry experts and powerful figures to implement safety measures, warning the audience of existential risks.</p><p>The unexpected remarks highlight how mainstream the debate over AI safety has become, moving beyond tech industry circles into popular culture. Chalamet’s comments drew a mixed reaction from the live audience and coincided with a season where sketch comedy frequently satirized prominent artificial intelligence leaders.</p>
+<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Andreessen Horowitz Partner Martin Casado Builds Persistent AI Virtual World and Smart Home</h2>
 <a name="story-30829"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2087779232147787776%2Fimg%2FMJODX5TtMkJxYyLa%3Fformat%3Dwebp%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Andreessen Horowitz general partner Martin Casado is developing two personal AI projects, including a retro pixel-art persistent virtual world and an agent-run smart home. Despite massive venture capital success backing artificial intelligence companies, Casado argues current AI agents remain unreliable and struggle with basic tasks outside coding.</p><p>His experimental projects are designed to test the real-world limits of autonomous language models and persistent systems. Encountering frequent technical flaws like context rot and erratic hardware behavior, Casado argues that hands-on building provides a practical antidote to the existential anxieties surrounding artificial intelligence capabilities.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Google AI Researcher Neel Nanda Resigns Over Safety Concerns</h2>
 <p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p>
 <p>Dec 19 · <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Meta Releases Muse Glimmer 1.5 Open-Weight Coding Model</h2>
-<a name="story-30734"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.neowin.com%2Fnews%2Fimages%2Fuploaded%2F2026%2F09%2F1790073535_muse_story.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Meta has released Muse Glimmer 1.5, a 30-billion-parameter open-weight dense model designed for coding and agentic tasks. Available under the Apache 2.0 license, the multimodal model matches the performance of models like Claude Haiku 5.5 while running locally on consumer hardware like a single GPU or 32GB Mac.</p><p>The model introduces significant improvements over its predecessor, achieving a score of 74.1 on the DeepSWE benchmark and supporting a context window of up to a million tokens. Meta is also releasing a new muse-inference engine and speculative decoding draft models to optimize local execution speeds across Apple Silicon and Nvidia GPUs.</p>
-<p>Dec 19 · <a href="https://thenewstack.io/meta-muse-glimmer-1-5-local/">thenewstack.io</a> | <a href="https://research.meta.ai/blog/muse-glimmer-1-5">research.meta.ai</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yo6cp1/museglimmer15/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=50957517">hacker news</a></p>
 <br clear="all" />
 
 ---
