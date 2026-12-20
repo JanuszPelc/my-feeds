@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>TypeScript 7.1 Introduces Content Mapper API Plugin System</h2>
+<a name="story-30853"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TypeScript 7.1 introduces Content Mappers, a first-party plugin system built directly into the compiler. The feature enables developers to import non-TypeScript files like SQL, TOML, and Vue templates directly into `.ts` files, delivering native type checking and editor integration without separate code generation watchers or wrapper tooling.</p><p>Operating via a JSON-RPC protocol over stdio, content mappers allow external tools to supply virtual TypeScript modules, diagnostics, and span mappings. Although runtime compilation requires separate bundler integration or loaders, this mechanism simplifies development across formats such as CSS modules, GraphQL queries, and custom configurations.</p>
+<p>Dec 20 · <a href="https://colinhacks.com/essays/typescript-content-mappers">colinhacks.com</a> | <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/#content-mappers">devblogs.microsoft.com</a> | <a href="https://news.ycombinator.com/item?id=50974454">hacker news</a></p>
+<br clear="all" />
+
 <h2>Panic Audion and the Classic Mac OS Transparency Hack</h2>
 <a name="story-30848"><img src="https://wsrv.nl/?url=https%3A%2F%2Funsung.aresluna.org%2F_media%2Fthe-idea-was-so-cool-i-just-had-to-try-it%2F1.1088w.avif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>During the late 1990s, software developer Panic created the MP3 player Audion for Classic Mac OS, successfully incorporating custom non-rectangular window shapes and soft drop shadows despite the operating system lacking native alpha channel support for individual windows at the time.</p><p>To achieve this visual effect, developer Steve Frank engineered a clever workaround that captured the desktop area beneath the application, composited the custom skin offscreen, and continuously updated the display as the window moved, effectively functioning as an early custom compositor.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30736"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fjust-the-lynx-banner-2_1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following a settlement in which Google agreed to let schools disable AI features in search, the Electronic Frontier Foundation urged the company to extend that option to all users. The organization criticized Google's AI integration as self-preferencing and released a browser extension that blocks AI overviews on Google and Bing.</p><p>The open-source extension, named Just the Links, operates across multiple browsers on desktop and mobile devices without collecting or sharing user data. While the EFF views the tool as a helpful stopgap measure, it maintains that Google should provide a built-in, account-independent setting for universal control over search features.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/">techcrunch.com</a> | <a href="https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search">eff.org</a></p>
-<br clear="all" />
-
-<h2>Git Prepares for Version 3.0 Release</h2>
-<a name="story-30758"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fe9lnsKot_SQ%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Git version control project has released the second release candidate for version 2.98, marking an antepenultimate step toward the long-anticipated Git 3.0 release. Version 2.99 is planned as a long-term support release for users not yet ready to adopt the breaking changes introduced in version 3.0.</p><p>A major focus of the upcoming major version is transitioning default object hashes from SHA-1 to SHA-256 to mitigate collision risks. Developers are actively working on interoperability tools and pluggable storage backends to ease the transition for large repositories, submodules, and existing workflows before the final release.</p>
-<p>Dec 18 · <a href="https://lwn.net/SubscriberLink/1113183/274435b7696666a2/">lwn.net</a> | <a href="https://git-scm.com/docs/BreakingChanges">git-scm.com</a> | <a href="https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release">lobsters</a></p>
 <br clear="all" />
 
 ---
