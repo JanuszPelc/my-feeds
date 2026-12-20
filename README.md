@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/computer-programming.png" width="28" align="texttop" /> &nbsp;Anthropic Releases Rattle Dependently-Typed Programming Language Research Preview</h2>
+<a name="story-30755"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20261219%2Fv2_844dc9b30ffd479ba9078994b64ef26e%40000000_oswg199011oswg1080oswg407_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has released Rattle, a Rust-like, dependently-typed programming language designed for end-to-end formal verification of general-purpose software. Released as a research preview, the language combines memory safety with functional correctness proofs, targeting low-level systems programming and high-performance applications while explicitly stating its environmental assumptions.</p><p>The open-source repository contains the Rattle compiler, the AnTT dependent type theory and proof assistant, and a formal x86 processor model capable of running Linux and user-space tools like GCC. Anthropic built the framework to scale verification alongside increasing model intelligence, assisting with complex implementation proofs.</p>
+<p>Dec 20 · <a href="https://github.com/anthropics/rattle">github.com</a> | <a href="https://www.reddit.com/r/accelerate/comments/1ynz4zt/anthropic_created_a_new_programming_language_with/">r/accelerate</a> | <a href="https://news.ycombinator.com/item?id=50953345">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;MIT + NO CLAUDE License (MITNC-1.0) Released</h2>
 <a name="story-30802"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUMIG4KnM8xw%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The MIT + NO CLAUDE License (MITNC-1.0) is a new source-available license that provides MIT-style permissive terms for everyone while explicitly excluding Anthropic, PBC. Created in response to Anthropic's restrictions on public AI pretraining research, the license prohibits the company and its affiliates from using covered code, research, and datasets.</p><p>Independent developers and third-party companies retain full freedom to use, modify, and distribute licensed works. Because the Open Source Definition forbids restrictions targeting specific organizations, MITNC-1.0 is classified as source-available rather than official open source. The repository provides instructions for adopting the license and blocking Anthropic crawlers on self-hosted sites.</p>
@@ -96,12 +102,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;Canadian Parliament Passes Bill C-22 Lawful Access Legislation</h2>
 <p>The Canadian House of Commons passed Bill C-22, the Lawful Access Act, after rejecting several Senate privacy amendments. The legislation permits the government to issue secret ministerial orders requiring digital service providers to build surveillance capabilities and retain user metadata for up to six months.</p><p>Advocacy groups like OpenMedia criticized the passage as a major threat to digital privacy, warning that the lack of transparency and encryption safeguards will lead to systemic security risks. Legal experts anticipate potential constitutional challenges under the Canadian Charter of Rights and Freedoms regarding metadata collection.</p>
 <p>Dec 18 · <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">openmedia.org</a> | <a href="https://news.ycombinator.com/item?id=50936183">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;Anthropic Updates Claude with Voice-Triggered Tasks and Dictation</h2>
-<a name="story-30605"><img src="https://wsrv.nl/?url=https%3A%2F%2Fvoicedash.ai%2Fwp-content%2Fuploads%2F2026%2F07%2Fclaud-voice-input.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic has updated its Claude assistant with enhanced voice capabilities, allowing users to trigger complex tasks like document creation, spreadsheet updates, and presentations using voice commands. The update also introduces a dictation feature, a Quick Write mode for drafting and refining messages, and live translation across dozens of languages.</p><p>The release arrives amid a broader industry push for real-time voice AI features among major tech competitors. Anthropic confirmed that audio data is not stored or used for model training, with the new dictation and task features rolled out across various pricing tiers on mobile and desktop platforms.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
