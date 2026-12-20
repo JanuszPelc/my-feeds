@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>rncbc.org Updates Qtractor to v1.7.1 and Vee One Suite to v1.5.3 for Linux</h2>
+<p>rncbc.org has released Qtractor version 1.7.1 and Vee One Suite version 1.5.3 for GNU/Linux systems. The updates introduce several bug fixes, enhanced audio and MIDI editing capabilities, VST3 and CLAP plugin compliance improvements, and new preset and slot management options.</p><p>Both applications are free, open-source software distributed under the GNU General Public License. Qtractor adds a local thumbnail view, improved MP3 length estimation, and an updated CLAP library, while the Vee One Suite features preset improvements and bug fixes for its software instruments.</p>
+<p>Dec 19 · <a href="https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70700">kvraudio.com</a> | <a href="https://www.rncbc.org/drupal/node/2999">rncbc.org</a></p>
+<br clear="all" />
+
 <h2>Bedroom Producers Blog Publishes 2026 Free Reverb Plugin Roundup</h2>
 <p>Tomislav Zlatic has published a curated roundup detailing eight free reverb plugins available for music producers in 2026. The selection highlights various software tools designed to offer professional-grade spatial effects and ambient processing without any financial cost to the user.</p><p>The featured software includes major updates like Valhalla Supermassive 6.0, Variety of Sound epicVerb mkII, Sweet Audio Scintillate, and the author's proprietary BPB Microspace plugin. These tools provide producers with a diverse array of digital and algorithmic acoustic simulation options for modern mixing workflows.</p>
 <p>Dec 19 · <a href="https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/">bedroomproducersblog.com</a></p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30689"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FhcF6_U3r1tY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mercurial Tones is giving away Blink, its new audio-to-MIDI conversion plugin, through December 25 via a free checkout that delivers download links and a serial number by email. After the promotion ends, the plugin will cost €49. It runs standalone or as VST3, AAX, or AU (macOS only), on macOS 11+ and 64-bit Windows 10+.</p><p>In Multi mode, Blink splits a stereo mix into three MIDI lanes labeled Vocals, Music, and Bass, with a Single mode for isolated instrument recordings. Its piano roll resembles that of Siren, the developer's free vocal tuner; notes can be drawn in, with adjustable length and velocity, then dragged into a DAW.</p>
 <p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/mercurial-tones-blink-free/">bedroomproducersblog.com</a> | <a href="https://shop.mercurialtones.com/products/blink">shop.mercurialtones.com</a></p>
-<br clear="all" />
-
-<h2>Aphex Twin&#x27;s First Authorized Biography Announced for 2027</h2>
-<a name="story-30676"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2023%2F07%2FAphex-Twin%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Richard D. James has authorized the first biography of Aphex Twin, written by The Quietus co-founder John Doran and published by Astra House in autumn 2027 under the title Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words. It is billed as the first full account of the producer's four-decade career.</p><p>The publisher's synopsis frames the book as the story of how affordable synthesizers, home computers and Detroit techno and Chicago house influenced a generation of British bedroom producers, while rooting James in Cornish history, folklore and mythology. The book is written with the approval of James and Warp Records; no cover art or firm date has been revealed. James has not issued a full studio album since 2014's Syro.</p>
-<p>Dec 18 · <a href="https://musictech.com/news/music/aphex-twin-biography/">musictech.com</a> | <a href="https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/">pitchfork.com</a></p>
 <br clear="all" />
 
 ---
