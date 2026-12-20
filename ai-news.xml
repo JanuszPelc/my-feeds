@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>John Lian Develops WingDex Bird-ID App and WingCLIP-0.3 Model</title>
+    <link href="https://johnlian.net/posts/wingdex/" rel="alternate" />
+    <id>https://johnlian.net/posts/wingdex/::v242</id>
+    <published>2026-12-20T04:40:00+00:00</published>
+    <updated>2026-12-20T04:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fyourbirdbuddy.com%2Fwp-content%2Fuploads%2F2025%2F05%2FA-bird-identification-app-open-on-a-smartphone-with-a-detailed-close-up-view-of-the-devices-585x1024.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://johnlian.net/posts/wingdex/">johnlian.net</a> | <a href="https://lobste.rs/s/4ipnyn/is_this_pigeon_x300">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50923654">hacker news</a></small></p><hr/><p>Developer John Lian created WingDex, a web and iOS application designed for "reverse birding," allowing users to batch-process unlabelled bird photographs using EXIF data and AI. The application automates life list updates by clustering photo shoots and identifying bird species efficiently.</p><p>To eliminate API costs and enable offline functionality, Lian trained WingCLIP-0.3, a compact 38.7 million-parameter vision model. Using distilled training data from millions of iNaturalist images on home hardware, the open-weight model achieved competitive accuracy on bird identification benchmarks while running locally within standard browser and mobile resource limits.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fyourbirdbuddy.com%2Fwp-content%2Fuploads%2F2025%2F05%2FA-bird-identification-app-open-on-a-smartphone-with-a-detailed-close-up-view-of-the-devices-585x1024.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 12:19 UTC | #30825</small>]]></content>
+  </entry>
+  <entry>
     <title>Benchmark Analysis Argues Anthropic's Claude API Is Poor Value Per Task</title>
     <link href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" rel="alternate" />
     <id>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html::v242</id>
