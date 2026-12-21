@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Freight Company Raises $20M Seed Led by Eclipse for Broker-Free Shipper-Carrier Booking</h2>
+<p>San Francisco startup Freight Company emerged from stealth Dec. 15 with $20 million in seed funding led by Eclipse, joined by Khosla Ventures, Autotech, Avid Ventures and Play Time Ventures. Its platform lets shippers contract directly with trucking companies, handling carrier vetting, tendering, tracking and payments. Shippers pay nothing; carriers pay a percentage plus processing fee only on booked loads.</p><p>Founder and CEO Bill Driegert is a former Coyote Logistics employee, early Amazon freight brokerage hire, Uber Freight co-founder and Convoy Platform leader at Flexport and DAT. The release links the launch to higher 2026 freight rates and the Supreme Court's unanimous Montgomery ruling on broker liability, which WTW says raises shipper litigation risk. FreightWaves notes Knight-Swift's brokerage posted an 18.9% third-quarter gross margin; the company named no customers.</p>
+<p>Dec 21 · <a href="https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse">freightwaves.com</a></p>
+<br clear="all" />
+
 <h2>QphoX Raises €25 Million Series A to Advance Quantum Connectivity</h2>
 <p>Quantum interconnect developer QphoX has secured €25 million in a Series A funding round co-led by Wind Capital and Santander Climate Fund. The company builds optical transducer technology and modems designed to link multiple standalone quantum processors together, facilitating the transition toward scalable and distributed quantum computing networks.</p><p>The newly acquired capital will be used to accelerate research and development, expand production capacity, and strengthen commercial partnerships. QphoX's technology is already utilized by organizations like IBM and the US Air Force Research Laboratory, while the firm also develops optical control products to help scale individual quantum systems.</p>
 <p>Dec 21 · <a href="https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/">tech.eu</a></p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30768"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2Fc43977169cb51427441d9f5234d7836aac7376ced596cebe52c99b58f87ca045.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Montréal-based supply chain software provider Tecsys has agreed to be acquired by Austin-based private equity firm Haveli Investments in an all-cash deal valued at $897 million CAD. Under the agreement, Tecsys shareholders will receive $60 per share, representing a significant premium over recent trading prices.</p><p>Founded in 1983 and public since 1998, Tecsys plans to delist from the Toronto Stock Exchange once the transaction closes in the first half of 2027. Management noted that private ownership will provide greater flexibility to pursue long-term strategy and strategic acquisitions without quarterly reporting pressures.</p>
 <p>Dec 19 · <a href="https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/">betakit.com</a></p>
-<br clear="all" />
-
-<h2>J.P. Morgan Chase Institute Report Shows AI Stocks Comprise 34% of US Retail Portfolios</h2>
-<a name="story-30765"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jpmorganchase.com%2Fcontent%2Fdam%2Fjpmorganchase%2Fimages%2Finstitute%2Fretail-investors-exposure-to-ai-stocks%2Fbanner-retail-investors-exposure-to-ai-stocks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A report from the J.P. Morgan Chase Institute reveals that artificial intelligence-related equities constitute 34% of the average US retail investor's portfolio, representing 37% of all invested capital and 48% excluding fixed income, which elevates concerns that an industry downturn could impact consumers.</p><p>Examining nearly 450,000 self-directed accounts, the study indicates that younger demographics maintain much higher concentrations, with investors aged 18 to 29 dedicating 39% of their portfolios to artificial intelligence holdings, contrasted with 25% among individuals aged 60 and older.</p>
-<p>Dec 19 · <a href="https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b">ft.com</a> | <a href="https://www.jpmorganchase.com/institute/all-topics/household-financial-health/retail-investors-exposure-to-ai-stocks">jpmorganchase.com</a> | <a href="https://news.ycombinator.com/item?id=50968446">hacker news</a></p>
 <br clear="all" />
 
 ---
