@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Mastering The Mix Offers BASSROOM Low-End EQ Plugin for Free</h2>
+<a name="story-30843"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0970%2F0050%2Ffiles%2FFeature_Slider_1_1_1dab6a58-6e0c-488e-b831-58110bbc6fc1_530x_crop_top%402x.png%3Fv%3D1610543399&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Mastering The Mix has made its BASSROOM low-end equalization plugin temporarily available at no cost. The software, normally retailed at £59, is designed to assist music producers and audio engineers in achieving balanced low frequencies during the mixing and mastering stages.</p><p>The plugin utilizes an intelligent interface with genre-specific targets to guide users in making precise, sonically informed adjustments to their tracks' low end. This temporary promotion provides another opportunity for producers to acquire the professional mastering tool without charge.</p>
+<p>Dec 20 · <a href="https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
 <h2>NovoNotes Updates SnapClip Standard Plugin</h2>
 <a name="story-30839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsnapclip-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>NovoNotes has released an update for the standard version of its SnapClip audio plugin, introducing several technical and interface improvements designed to streamline the clipping workflow.</p><p>The update incorporates a new Gain Link feature that automatically adjusts output gain in the opposite direction of input gain, maintaining consistent volume levels during clipping adjustments. Additionally, the plugin now supports 64-bit processing precision when matched with compatible Digital Audio Workstations and features a redesigned graphical user interface with an updated color scheme.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30687"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZLWDpKwOXrM%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Noiz Audio has released Micrograph, a free real-time time-stretching and granular effect plugin for Windows. Designed for sound design and music production, the VST3 plugin allows users to stretch audio up to 32 times its original length without altering its pitch, utilizing a circular interface and adjustable grain parameters.</p><p>The plugin features automatable time controls and supports grain length adjustments for custom textures, though it can lag up to 87 seconds behind the input at standard sample rates. While currently limited to Windows 10 and 11, the developer is considering a macOS port depending on user support.</p>
 <p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/">bedroomproducersblog.com</a> | <a href="https://noizaudio.com/plugins/micrograph/">noizaudio.com</a></p>
-<br clear="all" />
-
-<h2>W.A. Production Offers Bass House Burst Sample Pack Free with Coupon Code</h2>
-<a name="story-30686"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F362kN82g3F8%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>W.A. Production is offering its Bass House Burst sample pack for free using a promotional coupon code shared by a community reader. Normally priced at $29.90, the 312 MB download includes 250 audio samples and loops, 60 MIDI loops, and 50 Serum synth presets tailored for electronic music production.</p><p>The royalty-free collection features a variety of drum loops, individual percussion hits, bass sounds, and sound effects designed for house music producers. Users need a W.A. Production account to claim the promotion, ensuring the specific pack is the only item in their cart before applying the discount code.</p>
-<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/wa-bass-house-burst/">bedroomproducersblog.com</a> | <a href="https://www.waproduction.com/sounds/view/bass-house-burst">waproduction.com</a></p>
 <br clear="all" />
 
 ---
