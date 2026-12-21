@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-21T01:28:00+00:00</updated>
+  <updated>2026-12-21T02:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -28,9 +28,9 @@
     <link href="https://colinhacks.com/essays/typescript-content-mappers" rel="alternate" />
     <id>https://colinhacks.com/essays/typescript-content-mappers::v242</id>
     <published>2026-12-20T17:29:00+00:00</published>
-    <updated>2026-12-20T23:58:00+00:00</updated>
+    <updated>2026-12-21T02:05:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://colinhacks.com/essays/typescript-content-mappers">colinhacks.com</a> | <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/#content-mappers">devblogs.microsoft.com</a> | <a href="https://news.ycombinator.com/item?id=50974454">hacker news</a></small></p><hr/><p>TypeScript 7.1 introduces Content Mappers, a first-party plugin system built directly into the compiler. The feature enables developers to import non-TypeScript files like SQL, TOML, and Vue templates directly into `.ts` files, delivering native type checking and editor integration without separate code generation watchers or wrapper tooling.</p><p>Operating via a JSON-RPC protocol over stdio, content mappers allow external tools to supply virtual TypeScript modules, diagnostics, and span mappings. Although runtime compilation requires separate bundler integration or loaders, this mechanism simplifies development across formats such as CSS modules, GraphQL queries, and custom configurations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 23:07 UTC | #30853 | h40</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://colinhacks.com/essays/typescript-content-mappers">colinhacks.com</a> | <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/#content-mappers">devblogs.microsoft.com</a> | <a href="https://news.ycombinator.com/item?id=50974454">hacker news</a></small></p><hr/><p>TypeScript 7.1 introduces Content Mappers, a first-party plugin system built directly into the compiler. The feature enables developers to import non-TypeScript files like SQL, TOML, and Vue templates directly into `.ts` files, delivering native type checking and editor integration without separate code generation watchers or wrapper tooling.</p><p>Operating via a JSON-RPC protocol over stdio, content mappers allow external tools to supply virtual TypeScript modules, diagnostics, and span mappings. Although runtime compilation requires separate bundler integration or loaders, this mechanism simplifies development across formats such as CSS modules, GraphQL queries, and custom configurations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 23:07 UTC | #30853 | h45</small>]]></content>
   </entry>
   <entry>
     <title>Panic Audion and the Classic Mac OS Transparency Hack</title>
