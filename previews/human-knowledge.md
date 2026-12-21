@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Ezra Klein Examines Artificial Intelligence Progress and Societal Bureaucracy</h2>
+<p>Ezra Klein examines why rapid advancements in artificial intelligence have not translated into broader societal transformation. He argues that most structural problems persist not due to a lack of technological intelligence, but because of rigid laws, bureaucratic hurdles, and political friction.</p><p>Drawing on insights from Sebastian Mallaby’s book on DeepMind co-founder Demis Hassabis, Klein explores how technological breakthroughs collide with real-world institutional constraints. The analysis highlights the gap between computational capability and the governance structures required to implement systemic change.</p>
+<p>Dec 21 · <a href="https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Astrology Apps Surpass Dating Apps in India Driven by AI Growth</h2>
 <p>Astrology apps surpassed dating apps in downloads in India for the first time, recording over 190 million downloads between January and November, according to a report by market intelligence firm Sensor Tower. The growth has been significantly propelled by new artificial intelligence-powered astrology platforms entering the market.</p><p>While established players like Astrotalk and AstroSage continue to maintain steady active user bases, newer AI applications such as Astro99 and Reva accounted for more than half of the sector's third-quarter growth. Despite higher download volumes, traditional dating apps still generate substantially higher in-app purchase revenue in the country.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/">techcrunch.com</a> | <a href="https://sensortower.com/blog/india-astrology-app-market-2026">sensortower.com</a></p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30634"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778298%2Foriginal%2Ffile-20261214-62-2nkkd5.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Gaia collaboration published its fourth data release, precisely mapping the locations and motions of roughly two billion stars across the Milky Way. Utilizing this unprecedented dataset, astronomers identified approximately 4,000 new exoplanet candidates through transit and astrometry detection methods, significantly expanding the existing planetary census.</p><p>Astrometry detected thousands of massive companions via gravitational stellar wobbles, while transit methods caught periodic drops in starlight. Although these candidates require independent confirmation and largely represent massive gas giants, the dataset provides critical new insights into galactic evolution and planetary system formation.</p>
 <p>Dec 17 · <a href="https://theconversation.com/thousands-of-new-potential-planets-outside-the-solar-system-announced-with-one-huge-data-drop-from-the-gaia-telescope-299042">theconversation.com</a> | <a href="https://www.cosmos.esa.int/web/gaia/data-release-4">cosmos.esa.int</a></p>
-<br clear="all" />
-
-<h2>Why Equivalent Big and Small Ratios Feel Different in Statistical Communication</h2>
-<a name="story-30628"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777861%2Foriginal%2Ffile-20261210-62-83smht.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Two statistical ratios with identical mathematical meanings can create vastly different psychological impressions depending on how they are framed. Research shows that numbers expressed as big ratios greater than one feel significantly more extreme than their reciprocal small ratios bounded between zero and one.</p><p>In experiments examining ratio interpretation and spatial estimation, participants consistently judged big ratios as representing larger differences and compressed them on a mental scale. This framing effect impacts public understanding in fields like health and politics, suggesting communicators should provide both perspectives or raw data.</p>
-<p>Dec 17 · <a href="https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597">theconversation.com</a></p>
 <br clear="all" />
 
 ---

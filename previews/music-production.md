@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>AlphaTheta DJM-A7 Four-Channel Mixer Reviewed</h2>
+<a name="story-30904"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Falphatheta-djm-a7-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The AlphaTheta DJM-A7 is a four-channel DJ mixer designed as a more compact and affordable alternative to the flagship DJM-A9. Priced at £1,369, it features a familiar professional layout that is roughly 19 percent smaller and significantly lighter than its larger sibling, targeting DJs who need space-saving booth setups.</p><p>Key additions include Master Texture tonal controls, a new Split Filter effect, and built-in SonicLink wireless technology. However, the mixer streamlines several features by reducing the onboard BEAT FX selection to six options, removing analogue send and return connections, and routing microphones through standard channels instead of a dedicated strip.</p>
+<p>Dec 21 · <a href="https://musictech.com/reviews/dj/alphatheta-djm-a7/">musictech.com</a> | <a href="https://alphatheta.com/en/information/djm-a7-4-channel-mixer-introduction/">alphatheta.com</a></p>
+<br clear="all" />
+
 <h2>Decomposer Releases Sitala Drum Sampler v3.0 for macOS, Windows and Linux</h2>
 <a name="story-30891"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsitala-3-dirt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sitala 3.0 adds up to four velocity layers and up to four takes (round robins) per layer to the 16-pad drum sampler, moving it beyond its electronic-drum roots toward more realistic acoustic performance. Other additions include the Dirt control, spanning overdrive, distortion, bitcrushing and wavefolding, waveform zoom, multi-selection pad editing, and returning Linux support.</p><p>Seven new acoustic factory kits — Brushes, Crate Digger, Indie Garage, Jazz, Metal, Vintage Rock and World Percussion — bring the total to ten. Sitala 3.0 costs $25, with $15 upgrades from Sitala 2 that are free for purchases in the past year. Formats cover VST, VST3, AU and AAX, plus a macOS/Windows standalone; REAPER integration lets users slice audio items onto pads.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30782"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fp1-copy.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>sonicLAB has released StarWaves 3, an advanced audiovisual instrument that transforms three-dimensional scenes into playable environments constructed from audio samples. Moving emitters project laser beams and particles onto customizable sample platforms, triggering specific audio slices upon impact to create dynamic, interactive electronic soundscapes.</p><p>The updated software introduces comprehensive 3D editing tools, signal routing via portals, waveform editing with manual slice markers, and expanded collision behaviors. It also features binaural headphone monitoring, MIDI and OSC output for external hardware control, and a redesigned remote application for digital audio workstations.</p>
 <p>Dec 19 · <a href="https://www.kvraudio.com/news/soniclab-releases-starwaves-3-70701?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70701">kvraudio.com</a> | <a href="https://www.sonic-lab.com/starwaves">sonic-lab.com</a></p>
-<br clear="all" />
-
-<h2>Universal Audio Offers Topline Vocal Tune for Free Through December 31</h2>
-<p>Universal Audio is offering its Topline Vocal Tune real-time pitch-correction plugin for free through December 31. The software runs natively on computers without requiring specialized hardware and provides automatic pitch correction, formant controls, and MIDI harmony generation capabilities similar to Antares Auto-Tune.</p><p>The plugin features customizable correction settings, including an expressive mode for subtle adjustments and an elastic mode for smooth pitch slides. Compatible with major digital audio workstations on macOS and Windows, installation requires UA Connect and a free iLok account for activation.</p>
-<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/">bedroomproducersblog.com</a> | <a href="https://www.uaudio.com/products/topline-vocal-tune">uaudio.com</a></p>
 <br clear="all" />
 
 ---
