@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-21T21:03:00+00:00</updated>
+  <updated>2026-12-21T23:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>OpenAI Launches Voyager Program for Unreleased GPT-Ada Model</title>
+    <link href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/::v242</id>
+    <published>2026-12-21T23:57:00+00:00</published>
+    <updated>2026-12-21T23:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fkanerika.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHow-To-Build-Powerful-GPT-Models-04.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/">techcrunch.com</a> | <a href="https://openai.com/index/voyager/">openai.com</a> | <a href="https://www.reddit.com/r/accelerate/comments/1yq7vcg/introducing_openai_voyager_and_gptada_for_select/">r/accelerate</a> | <a href="https://news.ycombinator.com/item?id=50990681">hacker news</a></small></p><hr/><p>OpenAI has launched a new program called Voyager, granting selected enterprise clients and research organizations early access to an unreleased frontier AI model named GPT-Ada. The initiative aims to tackle complex, resource-intensive problems across fields like semiconductor design and kernel programming.</p><p>Early partners include companies like AMD, Shopify, and Epic Games. GPT-Ada demonstrates advanced capabilities in AI research and simulation, achieving high scores on internal and external evaluation benchmarks, though safety and alignment evaluations remain managed internally by OpenAI.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fkanerika.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHow-To-Build-Powerful-GPT-Models-04.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 23:19 UTC | #30933 | t99</small>]]></content>
+  </entry>
   <entry>
     <title>Democratic Lawmakers Praise Timothée Chalamet's SNL Plea for AI Guardrails</title>
     <link href="https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716" rel="alternate" />
