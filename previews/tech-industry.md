@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon and Nvidia Compete to Hire Energy Experts for AI Data Centers</h2>
+<p>Major technology companies including Amazon, Nvidia, Microsoft, and OpenAI are actively recruiting energy traders, natural gas specialists, and power engineers. This aggressive hiring push aims to secure the massive amounts of electricity required to power expanding artificial intelligence data centers amid widespread grid capacity constraints.</p><p>Because securing traditional utility connections can take several years, multiple firms are exploring developing dedicated power plants and establishing in-house energy desks. This strategy reflects a broader corporate shift treating electricity sourcing as a core operational priority rather than leaving power procurement entirely to external utilities.</p>
+<p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Nscale Suffered Structural Collapse at West Virginia Data Center Before Pause</h2>
 <p>Nscale experienced a structural collapse of a steel frame at its Monarch Compute Campus data center in West Virginia, occurring just days before the company paused construction on the site. The halted development, intended to support Anthropic, has faced setbacks due to financing and environmental challenges.</p><p>Drone footage and sources revealed that high winds caused beams to fall onto equipment during the incident, though no workers were injured. The temporary work stoppage highlights broader capital constraints in AI infrastructure projects, with Nscale anticipating project financing to resume in early 2027.</p>
 <p>Dec 21 · <a href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509">ft.com</a></p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2bw95mh2ee04s.cloudfront.net%2Fprod%2Fcontent%2Fwp-content%2Fuploads%2F2025%2F09%2F19075825%2Ftemu-sales-vs-amazon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon is deploying artificial intelligence-powered smart glasses to help delivery drivers reduce navigational errors, capture hands-free proof-of-delivery photos, and receive automated warnings about nearby dogs. The company has already deployed thousands of pairs and plans to expand the rollout significantly.</p><p>The wearable device aims to shave seconds off individual stops and streamline the delivery workflow during peak holiday rushes. By integrating turn-by-turn directions directly into the driver's field of view, the technology represents a major step in Amazon's ongoing automation push across its logistics network.</p>
 <p>Dec 19 · <a href="https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://aboutamazon.com/news/transportation/smart-glasses-amazon-delivery-drivers">aboutamazon.com</a></p>
-<br clear="all" />
-
-<h2>Axa CEO Thomas Buberl Says Using Chinese AI Models May Become Unavoidable</h2>
-<a name="story-30783"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeepseekai.guide%2Fwp-content%2Fuploads%2F2026%2F04%2Fchinese-models-lineup-card-mpl-1-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Axa chief executive Thomas Buberl stated that adopting Chinese artificial intelligence models could become unavoidable for the French insurer due to lower usage fees and rapid development. He noted that while the company currently uses no such models and prefers keeping data within Europe, cost factors make openness necessary.</p><p>Buberl also argued that artificial intelligence will likely increase rather than reduce demand for human workers across the insurance industry. He projected substantial net savings from digital transformation while highlighting new commercial growth opportunities tied to the expanding infrastructure buildout for data centers.</p>
-<p>Dec 19 · <a href="https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e">ft.com</a></p>
 <br clear="all" />
 
 ---

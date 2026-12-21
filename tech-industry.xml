@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-21T14:58:00+00:00</updated>
+  <updated>2026-12-21T17:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Amazon and Nvidia Compete to Hire Energy Experts for AI Data Centers</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom::v242</id>
+    <published>2026-12-21T17:08:00+00:00</published>
+    <updated>2026-12-21T17:08:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom">bloomberg.com</a></small></p><hr/><p>Major technology companies including Amazon, Nvidia, Microsoft, and OpenAI are actively recruiting energy traders, natural gas specialists, and power engineers. This aggressive hiring push aims to secure the massive amounts of electricity required to power expanding artificial intelligence data centers amid widespread grid capacity constraints.</p><p>Because securing traditional utility connections can take several years, multiple firms are exploring developing dedicated power plants and establishing in-house energy desks. This strategy reflects a broader corporate shift treating electricity sourcing as a core operational priority rather than leaving power procurement entirely to external utilities.</p><hr/><small>21 Dec 2026, 22:44 UTC | #30901 | t59</small>]]></content>
+  </entry>
   <entry>
     <title>Nscale Suffered Structural Collapse at West Virginia Data Center Before Pause</title>
     <link href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509" rel="alternate" />
