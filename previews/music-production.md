@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>accSone Releases Free crusher-X 12.34 Update</h2>
+<a name="story-30892"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcx12poster.1791722469.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The free maintenance update corrects the Reset Program, which previously played new Programs as if key G3 were held; it now plays at the sound's own pitch. It also fixes the 7.1.4 Atmos (Logic) surround mode, where the left top rear speaker played the wrong side of grains, and a DCO Tab that kept showing an audio file name when switched to Noise.</p><p>VST3 effect and instrument versions no longer accumulate memory and background activity in hosts that close and reopen instances, a common cause of growing CPU load on long projects. On Windows, crusher-X's custom mouse pointers for rotate, zoom, scroll and help now match the system pointer size on high-dpi screens and follow the Pointer size setting.</p>
+<p>Dec 21 · <a href="https://www.kvraudio.com/news/accsone-updates-crusher-x-to-v12-34-70733?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70733">kvraudio.com</a> | <a href="https://accsone.com/crusherx/whatsnewincrusherx12">accsone.com</a></p>
+<br clear="all" />
+
 <h2>BLEASS Releases Spectral Gate Free Plug-in</h2>
 <a name="story-30881"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbleass-spectral-gate.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio software developer BLEASS has released Spectral Gate, a free audio plug-in designed to split input sound into thousands of individual frequency bands. The processor filters these bands based on adjustable thresholds, enabling precise audio cleanup as well as experimental, robotic sonic textures.</p><p>The plug-in features controls for block size, hop factor, tilt slope, sharpness, attack, and release times. It supports global or mid/side processing, energy compensation, and freeze modes. Compatible with macOS, Windows, Linux, and iOS, the software operates in VST3, AU, AAX, and CLAP formats.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30698"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsameset-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SameSet is a new real-time collaboration tool currently in open beta for Mac and Windows that allows multiple users to edit the same Ableton Live project simultaneously. Operating as multiplayer functionality for the digital audio workstation, changes made by one collaborator instantly appear across other connected copies over the internet.</p><p>The software syncs clips, notes, knobs, and samples across sessions while letting each user hear the project locally in full audio quality. Only the host is required to pay, with tiered subscription pricing available alongside a free tier, clearly distinguishing it from traditional local network tools like Ableton Link.</p>
 <p>Dec 18 · <a href="https://musictech.com/news/gear/sameset-ableton-live/">musictech.com</a> | <a href="https://sameset.app/">sameset.app</a></p>
-<br clear="all" />
-
-<h2>IK Multimedia LO-FI Punch Plugin Offered Free With Newsletter Signup</h2>
-<a name="story-30700"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2025%2F09%2FIK-ReSing%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>IK Multimedia is currently offering its LO-FI Punch audio texture plugin for free as part of a promotional newsletter subscription. Normally priced at $99.99, the processor is designed to add grit, saturation, and vintage character to individual tracks, instrument buses, or complete mixes.</p><p>The plugin operates within the T-RackS 6 mixing and mastering ecosystem, where it is already included for users who own higher-tier Pro or Max bundles. This limited-time giveaway provides an accessible option for producers seeking hardware-emulated lo-fi processing without purchasing the broader suite.</p>
-<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/">bedroomproducersblog.com</a> | <a href="https://ikmultimedia.com/en-us/products/trlofipunch">ikmultimedia.com</a></p>
 <br clear="all" />
 
 ---
