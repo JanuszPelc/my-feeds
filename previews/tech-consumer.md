@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Outersloth Shares Indie Game Funding Lessons and Contract Terms</h2>
+<a name="story-30927"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi1.ytimg.com%2Fvi%2FxsOHDYdvl1Y%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Innersloth co-founder Forest Willard and communications director Victoria Tran shared insights into indie game funding and publishing contracts during a conference presentation. They discussed how typical publishing agreements heavily favor publishers through high recoup thresholds and perpetual revenue shares, urging developers to arm themselves with knowledge during negotiations.</p><p>The speakers also detailed the operations of Outersloth, the indie game fund established using revenue from Among Us. Outersloth operates with a lean team and a fixed budget, partnering with other developers to fund multiple smaller titles while keeping contract terms simple and transparent for creators.</p>
+<p>Dec 21 · <a href="https://www.youtube.com/watch?v=xsOHDYdvl1Y">youtube.com</a> | <a href="https://www.innersloth.com/outersloth/">innersloth.com</a></p>
+<br clear="all" />
+
 <h2>AlphaTheta HDJ-F5 and HDJ-C5 DJ Headphones Review</h2>
 <a name="story-30899"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fhdj-f5-hdj-c5-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MusicTech's review of AlphaTheta's two new DJ headphones finds both sonically capable — 40mm drivers, punchy and clear, robust builds, comfortable fit — but held back by design and pricing choices. The HDJ-F5 adds SonicLink low-latency wireless plus Bluetooth 5.3; the HDJ-C5 is a £99 wired-only model with the same sound and 249g build.</p><p>Context: neither model has reversible ear cups or folding, and both ship with a 2.5mm-to-3.5mm straight cable only. The F5's sub-£200 price understates cost, since the HP-TX01 transmitter needed for non-SonicLink gear pushes it past £300, competing with OneOdio and AIAIAI wireless options.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30645"><img src="https://wsrv.nl/?url=https%3A%2F%2Fzambianbusinesstimes.com%2Fwp-content%2Fuploads%2F2024%2F08%2F273373829_341494114651331_1576343540924868899_n.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese gaming studios are increasingly establishing operations across several African countries, including Kenya, Nigeria, and Madagascar, to hire local youth for video game gold farming. These workers spend long hours playing titles like Delta Force to collect rare in-game items for customers in China.</p><p>Driven by significantly lower labor costs compared to China, studio owners utilize local talent to bypass intense domestic market competition and reduce expenses. While some participants view the work as a viable income source, industry reports indicate that certain operators engage in exploitative practices and derogatory marketing.</p>
 <p>Dec 18 · <a href="https://www.bbc.com/news/articles/c6eq4d5x02y2o">bbc.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yn5tj5/chinese_gamers_hire_young_africans_to_grind_video/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Readwise Launches All-in-One Book Reader and Tracker Readwise Books</h2>
-<a name="story-30664"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F03-audible.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Readwise has officially launched Readwise Books, a new application that combines e-reader and book-tracking features to compete with Amazon's Kindle and Goodreads. Exiting its beta phase, the app integrates multiple platforms by allowing users to read EPUBs, track Kindle reading sessions via Cloud Reader, and upload offline reading logs.</p><p>The public release introduces features such as audiobook library syncing with Audible, imports from StoryGraph, Goodreads cross-posting, custom shelves, and detailed metrics on reading habits. While the app is free, an optional annual subscription offers advanced tools, and it is included at no extra cost for existing Readwise subscribers.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/">techcrunch.com</a> | <a href="https://blog.readwise.io/readwise-books-launched/">blog.readwise.io</a></p>
 <br clear="all" />
 
 ---
