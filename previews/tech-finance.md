@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>BVIO Raises $22M Seed Led by Lanchi Ventures for Violoop AI Device</h2>
+<p>BVIO Technology, which makes Violoop X, a palm-sized device that plugs into a user's existing computer and lets AI agents operate its software, has raised $22 million in seed funding led by Lanchi Ventures. Four other investors participated, including Zero2IPO Capital, Genesis Capital, CICC Porsche Fund and Qifu Capital.</p><p>The round follows a Kickstarter campaign that raised more than $3.4 million for Violoop. BVIO says the capital will go toward scaling production and delivery of the device, building out its computing platform and expanding its product lineup ahead of CES 2027, as the company pursues what it calls personal agentic computing built on hardware it controls vertically rather than cloud-based software alone.</p>
+<p>Dec 21 · <a href="https://techfundingnews.com/bvio-raises-22m-to-turn-the-computer-you-already-own-into-an-ai-agent-workspace/">techfundingnews.com</a></p>
+<br clear="all" />
+
 <h2>SuperDial Raises $38.5 Million in Series B Funding to Scale Healthcare RCM AI Agents</h2>
 <a name="story-30874"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.knowledgenile.com%2Fwp-content%2Fuploads%2F2026%2F03%2FKN-FT-IMGS0-2026-03-04T190658.117.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Healthcare technology startup SuperDial has secured $38.5 million in a Series B funding round. The new capital will be used to scale the company's artificial intelligence voice agents across insurance providers and healthcare networks.</p><p>The funding addresses the significant administrative burden and high costs associated with prior authorizations and insurance billing. SuperDial's AI platform automates payer communications to help healthcare revenue cycle teams navigate complex claims and administrative workflows more efficiently.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30654"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fmerlion-official-mascot-singapore_1170530-6772.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Singapore’s largest banks have experienced a $44 billion market value reduction following tighter United States chip export restrictions introduced in mid-November. The downturn reflects growing investor anxiety regarding potential defaults and exposures within Southeast Asian data center financing tied to restricted artificial intelligence hardware.</p><p>Lenders across the region are facing heightened scrutiny regarding which corporate clients utilize advanced artificial intelligence chips, causing billions of dollars in data center deals to pause. Market analysts note that these developments threaten a previously booming sector critical to regional economic growth and financial institution loan portfolios.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Renesas to Buy Aras Corp. for $2.25 Billion in Cash</h2>
-<a name="story-30649"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engineering.com%2Fwp-content%2Fuploads%2F2025%2F03%2FRenesas-365-powered-by-Altium-unveiled-for-software-defined-products-768x432.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Renesas Electronics has agreed to acquire US product lifecycle management software company Aras Corp. from private equity firm GI Partners for $2.25 billion in cash, the Japanese chipmaker's latest move to expand into higher-margin software and better tie together hardware design and software. Renesas confirmed the definitive agreement in an announcement dated December 17-18, 2026.</p><p>The deal targets Aras's PLM and digital thread technology, which links product requirements, bills of materials, approvals and engineering changes across design, manufacturing and retirement. Renesas plans to fold Aras into its Renesas 365 ecosystem, building on earlier software purchases including Altium for about $5.9 billion, Pictorus and Dialog. Closing is expected around the first half of 2027.</p>
-<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion">bloomberg.com</a> | <a href="https://www.morningstar.com/news/business-wire/20261217172695/renesas-to-acquire-aras-to-connect-product-data-from-design-to-manufacturing-through-digital-thread">morningstar.com</a></p>
 <br clear="all" />
 
 ---
