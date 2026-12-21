@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Numerical Audio Releases DAWless Clip Launcher and AUv3 Host for iPad</h2>
+<a name="story-30894"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdawless-product-image-square.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Numerical Audio has released DAWless, a clip launcher for iPad that combines an AUv3 host, clip grid and full mixer in place of a traditional DAW timeline. Each channel can host an AUv3 plug-in, one of nine built-in instruments, or external hardware, letting users run a complete live setup from a single app. It requires iPadOS 17 or later.</p><p>Seven sequencer types include dedicated drum, melody and chord sequencers, a note matrix and piano roll, plus three XY-pad pattern generators for beats, bass lines and chords. The mixer offers inserts, sends, sidechain and automation, with Ableton Link, MIDI clock, pad controller support, MPE keyboards, hardware audio inputs and 24-bit WAV master and stem recording. Intro price is $12.99, normally $24.99.</p>
+<p>Dec 21 · <a href="https://www.kvraudio.com/news/numerical-releases-dawless---clip-launcher-and-auv3-host-for-ipad-70729?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70729">kvraudio.com</a> | <a href="https://numericalaudio.com/dawless">numericalaudio.com</a></p>
+<br clear="all" />
+
 <h2>accSone Releases Free crusher-X 12.34 Update</h2>
 <a name="story-30892"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcx12poster.1791722469.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The free maintenance update corrects the Reset Program, which previously played new Programs as if key G3 were held; it now plays at the sound's own pitch. It also fixes the 7.1.4 Atmos (Logic) surround mode, where the left top rear speaker played the wrong side of grains, and a DCO Tab that kept showing an audio file name when switched to Noise.</p><p>VST3 effect and instrument versions no longer accumulate memory and background activity in hosts that close and reopen instances, a common cause of growing CPU load on long projects. On Windows, crusher-X's custom mouse pointers for rotate, zoom, scroll and help now match the system pointer size on high-dpi screens and follow the Pointer size setting.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30742"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftraveler-hero2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>KeySolutions Sounds has released Traveler version 1.3, adding MIDI Polyphonic Expression support, new wavetables, and delay and reverb algorithms to its software synthesizer. Additionally, the company introduced KeyView, an audio metering and visualization plug-in designed for analyzing individual tracks and full mixes.</p><p>Traveler 1.3 introduces independent per-note expression control, new presets, and features like MIDI Thru and arpeggiator output. KeyView combines an oscilloscope, true-peak level metering, stereo analysis tools, and analog-style VU meters. KeyView is free for existing customers and available for new users at twenty dollars.</p>
 <p>Dec 18 · <a href="https://www.kvraudio.com/news/keysolutions-sounds-adds-mpe-to-traveler-1-3-and-releases-keyview-metering-plug-in-70668?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70668">kvraudio.com</a> | <a href="https://www.keysolutionssounds.com/">keysolutionssounds.com</a></p>
-<br clear="all" />
-
-<h2>SameSet Real-Time Collaboration Tool Released in Open Beta for Ableton Live</h2>
-<a name="story-30698"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsameset-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SameSet is a new real-time collaboration tool currently in open beta for Mac and Windows that allows multiple users to edit the same Ableton Live project simultaneously. Operating as multiplayer functionality for the digital audio workstation, changes made by one collaborator instantly appear across other connected copies over the internet.</p><p>The software syncs clips, notes, knobs, and samples across sessions while letting each user hear the project locally in full audio quality. Only the host is required to pay, with tiered subscription pricing available alongside a free tier, clearly distinguishing it from traditional local network tools like Ableton Link.</p>
-<p>Dec 18 · <a href="https://musictech.com/news/gear/sameset-ableton-live/">musictech.com</a> | <a href="https://sameset.app/">sameset.app</a></p>
 <br clear="all" />
 
 ---
