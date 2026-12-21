@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Anthropic Strategy Combines Legal AI Guardrails and Cryptographic Verification</h2>
+<p>Recent announcements from Anthropic reveal a coordinated strategy uniting government oversight, independent safety auditors, and cryptographic tools like FlashProve to regulate advanced artificial intelligence. The approach seeks to establish verifiable checks on frontier models while protecting proprietary weights and commercial secrets.</p><p>The timeline highlights growing momentum behind legal speed limits, embedded evaluations, and cryptographic proof of safety compliance. While technical and operational gaps remain, these initiatives indicate a shift toward standardized compliance frameworks and restricted access structures for future frontier systems.</p>
+<p>Dec 21 · <a href="https://danclark.org/blog/anthropic-verified-ai-guardrails">danclark.org</a> | <a href="https://news.ycombinator.com/item?id=50983657">hacker news</a></p>
+<br clear="all" />
+
 <h2>US Senate Passes New Chip Export Controls</h2>
 <a name="story-30845"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQHNjBF6M85LwA%2Ffeedshare-shrink_1280%2FB4EZa5VsEzHwAk-%2F0%2F1746866193642%3Fe%3D2147483647%26v%3Dbeta%26t%3DurI6YeOQNbF8olbv0BiVqaqkpkkZITn6Xx_cgo2LZjk&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. Senate unanimously passed a legislative package establishing new export controls on advanced artificial intelligence chips. The bill incorporates provisions from the AI Overwatch Act, the Chip Security Act, and the Match Act following their removal from a broader defense spending measure.</p><p>The legislation aims to block high-performance AI processors and manufacturing equipment from reaching nations like China and Iran, while requiring companies to track advanced hardware locations. The bill now proceeds to the House of Representatives, where it could receive a vote soon.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30683"><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn-more.supermicro.com%2Fhs-fs%2Fhubfs%2Fundefined-1.gif%3Fwidth%3D624%26height%3D352%26name%3Dundefined-1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following new U.S. export restrictions targeting remote access to advanced artificial intelligence chips, Nvidia is requiring neocloud providers to police their downstream users. Internal compliance documents show the chipmaker is asking compute providers to report suspected export violations, vet secondary clients, and supply detailed verification records upon request.</p><p>The measures reflect mounting regulatory scrutiny following revelations that advanced Nvidia hardware reached restricted markets like China through multi-layered supply chains. Industry participants report that the heightened due diligence, alongside required government licenses, is significantly extending equipment procurement timelines and complicating sales across overseas data center markets.</p>
 <p>Dec 18 · <a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">cnbc.com</a></p>
-<br clear="all" />
-
-<h2>Spartanburg County Council Approves Three New Data Centers Despite Moratorium</h2>
-<a name="story-30691"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fmedia%2F2026%2F12%2F---Twas-the-month-before-a-new-county-council-would-be-cast._thumb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Spartanburg County Council in South Carolina unanimously approved the construction of three new data centers during a heated December meeting. The council previously enacted a data center moratorium that included broad exemptions for projects under 65 megawatts, allowing these new developments to proceed along a highway.</p><p>The approvals sparked intense public backlash from local residents and officials who accused the council of circumventing its own rules. Protesters voiced their frustration through anti-data center poetry and sharp criticism before police escorted an outraged citizen from the chambers following the final vote.</p>
-<p>Dec 18 · <a href="https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/">404media.co</a></p>
 <br clear="all" />
 
 ---
