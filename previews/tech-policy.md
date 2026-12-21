@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>China Warns US Against Silicon Curtain as Export Controls Advance</h2>
+<p>China warned the United States against creating a silicon curtain regarding artificial intelligence as Washington moves closer to implementing strict semiconductor export controls. The warning comes as the US Senate advances a sweeping package of legislation aimed at restricting Chinese access to advanced processors and chipmaking equipment.</p><p>The legislative push gained momentum following a controversy involving Nvidia Corp. Chief Executive Officer Jensen Huang. The impending restrictions threaten to strain trade relations further and could provoke retaliation from Beijing as both nations compete for dominance in advanced technology.</p>
+<p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Democratic Lawmakers Praise Timothée Chalamet&#x27;s SNL Plea for AI Guardrails</h2>
 <a name="story-30896"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F67966d94eb4be2fff9a22bc9%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Democratic lawmakers, including incoming Senate Majority Leader Chuck Schumer and Senator Elizabeth Warren, praised actor Timothée Chalamet following his appeal on "Saturday Night Live" for government-imposed artificial intelligence guardrails. The lawmakers echoed his concerns, arguing that the technology poses significant safety risks and requires urgent federal oversight.</p><p>The bipartisan endorsement follows recent legislative efforts in Congress to establish artificial intelligence safeguards and comes amid growing public anxiety over tech industry practices, security vulnerabilities, and existential threats. Lawmakers emphasized that technology companies cannot be trusted to self-regulate, signaling a push for new statutory measures.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30747"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fcms.ipressroom.com%2F219%2Ffiles%2F20237%2Fnvidia-gh200-platform.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New accounts reveal that Nvidia Chief Executive Jensen Huang aggressively campaigned against the Biden administration’s export controls, including a January 2025 call pushing back against the proposed AI diffusion rule. Nvidia general counsel Tim Teter also criticized the regulatory plan as policy malpractice during the dispute.</p><p>The disclosures highlight intense lobbying efforts by the chipmaker against sweeping last-minute restrictions designed to curb advanced artificial intelligence technology exports. These regulatory battles underscore ongoing tensions between major technology companies and federal authorities regarding global trade policies for critical semiconductor hardware.</p>
 <p>Dec 19 · <a href="https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html?unlocked_article_code=1.Y1E.DI8v.9zy6fKveK0Qe&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Board Tells Senator Scott Bessent and Jay Clayton Discussed National Security During Jensen Huang&#x27;s Return</h2>
-<a name="story-30743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.isbtech.pl%2Fwp-content%2Fuploads%2F2024%2F07%2FNVIDIA-AI-Enterprise.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia Corp.'s board informed Senator Cory Booker that Treasury Secretary Scott Bessent and Director of National Intelligence Jay Clayton spoke with directors about national security considerations. The discussions took place while the company was weighing the reinstatement of Jensen Huang as its chief executive officer.</p><p>The disclosure came in response to congressional inquiries regarding federal communications and potential administration intervention surrounding leadership changes at the chipmaker. The board previously stated it moved to reinstate Huang because no clear successor was available to lead the company.</p>
-<p>Dec 19 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzYzNDg1NiwiZXhwIjoxNzk4MjM5NjU2LCJhcnRpY2xlSWQiOiJUUTk3Sk5UOTZPU08wMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.OGay902D1TsWDR_yb7T19-xlNGwoEoAdlUOE8uL8eR0">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

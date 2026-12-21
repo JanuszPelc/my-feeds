@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>DNSimple Migrates Infrastructure from HCP Terraform to OpenTofu</h2>
+<a name="story-30949"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fhcp-terraform-sospeso-accesso-non-autorizzato-hashicorp-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>DNSimple migrated its entire infrastructure as code, spanning over 3,000 resources, from HCP Terraform to OpenTofu following HashiCorp's service suspension in December 2026. The company utilized Amazon S3 for state storage with KMS and native OpenTofu encryption, Semaphore UI for plan execution, and GitHub Actions for static checks.</p><p>The migration followed two distinct paths depending on state file accessibility during the outage. Initial repositories required rebuilding state from scratch using configuration import blocks and resolving API discrepancies, while remaining repositories were migrated directly by transferring state files once HCP Terraform access was restored.</p>
+<p>Dec 21 · <a href="https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/">blog.dnsimple.com</a> | <a href="https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu">lobsters</a></p>
+<br clear="all" />
+
 <h2>Native Instruments Discloses Data Incident Affecting Customer Account Information</h2>
 <a name="story-30915"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fnative-instruments-logo-gear-simon-vinall%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Native Instruments disclosed a data incident occurring on December 1, 2026, after a technical access credential belonging to a related party was unauthorizedly used to copy a limited set of customer account information. The company stated that potentially affected individuals are being notified via email.</p><p>The breached data did not include sensitive banking details, passwords, or login credentials, and core user accounts, products, and licenses remain unaffected. Native Instruments has requested the deletion of the copied information, is verifying its removal, and has urged customers to remain cautious regarding unexpected account messages.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30729"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthequantuminsider.com%2Fwp-content%2Fuploads%2F2025%2F08%2FQSP-Roadmap-1024x483.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft has accelerated its timeline to transition critical products and services to post-quantum cryptography to the end of 2027. The company cited an AI-accelerated threat landscape where artificial intelligence can discover new mathematical attacks on current encryption algorithms, pushing the tech industry toward faster adoption of quantum-resistant standards.</p><p>Alongside the timeline shift, Microsoft joined the Linux Foundation’s Post-Quantum Cryptography Alliance and a joint statement with major technology firms backing rapid implementation. The migration will utilize hybrid cryptography, combining classical and post-quantum algorithms to maintain security and flexibility as industry standards continue to evolve.</p>
 <p>Dec 19 · <a href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/">cyberscoop.com</a> | <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">microsoft.com</a></p>
-<br clear="all" />
-
-<h2>Binance and FBI Link CITA Lab to Record $6.3 Billion Crypto Heist</h2>
-<a name="story-30720"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.disruptionbanking.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcita-lab.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Binance has identified CITA Lab as the startup that used a fake job interview to target a staffer ahead of its record $6.3 billion cryptocurrency heist. Concurrently, federal investigators and the FBI have classified CITA Lab as a front operation for North Korea's TraderTraitor hacking collective.</p><p>The elaborate recruitment scheme involved fictitious company representatives who tricked software engineers into executing malicious code disguised as routine coding assessments. This sophisticated operation highlights how state-sponsored threat actors increasingly weaponize professional networking and employment processes to infiltrate high-value financial institutions and execute massive digital asset thefts.</p>
-<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
