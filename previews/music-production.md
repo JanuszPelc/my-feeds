@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>James H Ball Releases osci-motion for Oscilloscope Motion Graphics and Music Videos</h2>
+<a name="story-30934"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fosci-motion_interface.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>osci-motion is a new standalone app by James H Ball for Windows, macOS and Linux that creates motion graphics and music videos drawn on an oscilloscope by sound. Users build scenes from shapes, text, SVGs, images, videos and 3D models, animate them on a tempo-synced timeline, and the app renders the scene as stereo audio that draws the picture on an oscilloscope.</p><p>A software oscilloscope simulation — the same one used in the developer's sosci — is built in, so no hardware is required, though output can also drive a real oscilloscope or RGB laser via an audio interface, or export video and WAV. Features include solid objects, shadow-casting lights, mirrors, modulators, GIF/Lottie/Lua import, and live video from Syphon, Spout or Blender. Priced at $79, with a $59 launch sale until 8 January.</p>
+<p>Dec 21 · <a href="https://www.kvraudio.com/news/james-h-ball-releases-osci-motion---motion-graphics-and-music-videos-for-oscilloscopes-70736?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70736">kvraudio.com</a> | <a href="https://osci-render.com/motion">osci-render.com</a></p>
+<br clear="all" />
+
 <h2>Aurora DSP Releases DriveThru FREE Modular Guitar Rig Plugin</h2>
 <a name="story-30928"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FryvmeRo3PFQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aurora DSP has released DriveThru FREE, a modular guitar and bass rig plugin featuring twenty-three blocks, including an amplifier, three cabinets, and a Neural Amp Modeler player. Users can load custom amp captures, apply various boosts and effects, and process audio with impulse responses.</p><p>The software shares an installer with the Pro version and operates standalone or as a plugin across VST3, AU, AAX, LV2, and CLAP formats on macOS, Windows, and Linux. Although the free tier never expires, unowned blocks are bypassed after the seven-day trial of the Pro version ends.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>Bedroom Producers Blog Publishes 2026 Free Reverb Plugin Roundup</h2>
 <p>Tomislav Zlatic has published a curated roundup detailing eight free reverb plugins available for music producers in 2026. The selection highlights various software tools designed to offer professional-grade spatial effects and ambient processing without any financial cost to the user.</p><p>The featured software includes major updates like Valhalla Supermassive 6.0, Variety of Sound epicVerb mkII, Sweet Audio Scintillate, and the author's proprietary BPB Microspace plugin. These tools provide producers with a diverse array of digital and algorithmic acoustic simulation options for modern mixing workflows.</p>
 <p>Dec 19 · <a href="https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>Rast Sound Releases Mad Filter 2 With Step Sequencer</h2>
-<a name="story-30788"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fssz8V46Lso0%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Rast Sound has released Mad Filter 2, introducing a built-in step sequencer and five modulation modes to transform sustained audio into rhythmic patterns. The plugin features two analog-style filter models, a vowel morphing mode, and a low-frequency pass filter designed to preserve kick drum frequencies.</p><p>Normally priced at €79, the full software version is available for free as a limited-time holiday promotion for three weeks. It supports VST3, AU, and AAX formats across Windows and macOS operating systems, requiring online license activation via the developer's website.</p>
-<p>Dec 19 · <a href="https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/">bedroomproducersblog.com</a> | <a href="https://rastsound.com/downloads/mad-filter/">rastsound.com</a></p>
 <br clear="all" />
 
 ---
