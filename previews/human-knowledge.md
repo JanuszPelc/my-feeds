@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Five Science-Backed Positive Psychology Strategies for Parenting Resilient Children</h2>
+<a name="story-30911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778500%2Foriginal%2Ffile-20261214-62-xhxhvl.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Kai Zhuang Shum outlines five positive psychology strategies designed to help parents raise happy and resilient children. Rather than solving every problem for kids, parents can focus on recognizing strengths, practicing gratitude, nurturing positive relationships, finding meaning, and savoring experiences.</p><p>These science-backed approaches encourage mindfulness and help shift focus from fixing problems to amplifying what is going well. Research indicates that fostering positive emotions and well-being enhances children's academic performance, social engagement, and mental health outcomes while reducing bullying and depression symptoms.</p>
+<p>Dec 21 · <a href="https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Ezra Klein Examines Artificial Intelligence Progress and Societal Bureaucracy</h2>
 <p>Ezra Klein examines why rapid advancements in artificial intelligence have not translated into broader societal transformation. He argues that most structural problems persist not due to a lack of technological intelligence, but because of rigid laws, bureaucratic hurdles, and political friction.</p><p>Drawing on insights from Sebastian Mallaby’s book on DeepMind co-founder Demis Hassabis, Klein explores how technological breakthroughs collide with real-world institutional constraints. The analysis highlights the gap between computational capability and the governance structures required to implement systemic change.</p>
 <p>Dec 21 · <a href="https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5&smid=url-share">nytimes.com</a></p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>Marathon Fusion Raises $25M to Make Cancer-Treatment Isotopes Before Fusion Power</h2>
 <p>Marathon Fusion, which drew attention in October for proposing that fusion plants transmute mercury into gold, has raised a $25 million Series A, disclosed exclusively to TechCrunch. The startup will build kilowatt-scale fusion devices that bombard elements with neutrons to produce medical isotopes, starting with actinium-225 used in targeted alpha cancer therapies. Investors include Collaborative Fund, Breakthrough Energy Discovery, Long Journey, Übermorgen Ventures, Rosecliff, and Drumbeat.</p><p>The pivot replaces Marathon's original mission of supplying tritium fusion fuel with an intermediate revenue market; CEO Kyle Schiller says actinium-225 shortages have stalled patient enrollment in clinical trials, and he estimates a few hundred million dollar isotope market within a broader $10 billion sector. Revenue would fund a move into full power-plant construction, with gold co-production potentially offsetting $40–$80 per megawatt-hour.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/">techcrunch.com</a> | <a href="https://www.marathonfusion.com/">marathonfusion.com</a></p>
-<br clear="all" />
-
-<h2>Gaia Space Telescope Publishes Fourth Data Release With Thousands of Exoplanet Candidates</h2>
-<a name="story-30634"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778298%2Foriginal%2Ffile-20261214-62-2nkkd5.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Gaia collaboration published its fourth data release, precisely mapping the locations and motions of roughly two billion stars across the Milky Way. Utilizing this unprecedented dataset, astronomers identified approximately 4,000 new exoplanet candidates through transit and astrometry detection methods, significantly expanding the existing planetary census.</p><p>Astrometry detected thousands of massive companions via gravitational stellar wobbles, while transit methods caught periodic drops in starlight. Although these candidates require independent confirmation and largely represent massive gas giants, the dataset provides critical new insights into galactic evolution and planetary system formation.</p>
-<p>Dec 17 · <a href="https://theconversation.com/thousands-of-new-potential-planets-outside-the-solar-system-announced-with-one-huge-data-drop-from-the-gaia-telescope-299042">theconversation.com</a> | <a href="https://www.cosmos.esa.int/web/gaia/data-release-4">cosmos.esa.int</a></p>
 <br clear="all" />
 
 ---
