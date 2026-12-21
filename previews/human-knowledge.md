@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Astrology Apps Surpass Dating Apps in India Driven by AI Growth</h2>
+<p>Astrology apps surpassed dating apps in downloads in India for the first time, recording over 190 million downloads between January and November, according to a report by market intelligence firm Sensor Tower. The growth has been significantly propelled by new artificial intelligence-powered astrology platforms entering the market.</p><p>While established players like Astrotalk and AstroSage continue to maintain steady active user bases, newer AI applications such as Astro99 and Reva accounted for more than half of the sector's third-quarter growth. Despite higher download volumes, traditional dating apps still generate substantially higher in-app purchase revenue in the country.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/">techcrunch.com</a> | <a href="https://sensortower.com/blog/india-astrology-app-market-2026">sensortower.com</a></p>
+<br clear="all" />
+
 <h2>George Hotz Publishes Essay on AI and the Decline of Intellectual Property</h2>
 <p>Programmer George Hotz argues that artificial intelligence will reduce the cost of digital goods and intellectual property to zero. In a recent blog post, he criticizes tech companies like Anthropic for restricting public access to advanced models while exempting their internal systems, claiming these measures are designed to generate outrage rather than security.</p><p>Hotz contends that the ongoing automation of software engineering, creative work, and professional services will dismantle asset-light, IP-heavy business models. He suggests that the United States economy, heavily reliant on complex intellectual property moats, faces severe deflationary pressures as advanced AI capabilities become universally accessible.</p>
 <p>Dec 20 · <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">geohot.github.io</a> | <a href="https://news.ycombinator.com/item?id=50978627">hacker news</a></p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30628"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777861%2Foriginal%2Ffile-20261210-62-83smht.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Two statistical ratios with identical mathematical meanings can create vastly different psychological impressions depending on how they are framed. Research shows that numbers expressed as big ratios greater than one feel significantly more extreme than their reciprocal small ratios bounded between zero and one.</p><p>In experiments examining ratio interpretation and spatial estimation, participants consistently judged big ratios as representing larger differences and compressed them on a mental scale. This framing effect impacts public understanding in fields like health and politics, suggesting communicators should provide both perspectives or raw data.</p>
 <p>Dec 17 · <a href="https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Study Traces Early Human Migration and Disappearance in Southern Arabia</h2>
-<a name="story-30614"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F769397%2Foriginal%2Ffile-20261101-64-64kh3b.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A new study published in Science uses advanced luminescence dating to analyze undisturbed Nubian stone tools found in southern Oman. The researchers determined that modern humans occupied the region between 109,000 and 95,000 years ago, representing an early, stalled migration out of Africa.</p><p>As the regional climate dried out and grasslands vanished, these isolated populations disappeared without leaving genetic ancestry in modern humans, though some interbred with Neanderthals. The findings highlight how early human expansions required sustained access to water and reliable stone sources to endure.</p>
-<p>Dec 17 · <a href="https://theconversation.com/some-early-humans-left-africa-100-000-years-ago-then-they-suddenly-disappeared-295630">theconversation.com</a> | <a href="https://doi.org/10.1126/science.aeg9511">doi.org</a></p>
 <br clear="all" />
 
 ---
