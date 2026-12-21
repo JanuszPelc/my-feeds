@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
+    <title>Proton Releases Privacy-Focused Translation Service</title>
+    <link href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/::v242</id>
+    <published>2026-12-21T17:43:00+00:00</published>
+    <updated>2026-12-21T17:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdownload-1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/">techcrunch.com</a> | <a href="https://proton.me/blog/proton-translate">proton.me</a></small></p><hr/><p>Proton has released Proton Translate, a privacy-focused online translation service supporting 75 languages. The tool translates text, images, and documents including PDFs and Word files while utilizing browser-side encryption to ensure user data is not stored or used for training AI models.</p><p>The service features multiple translation modes and styles, a developer API, and usage limits ranging from 2,000 to 10,000 characters based on account types. Proton built the platform to handle sensitive internal documents securely without relying on conventional third-party translation providers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdownload-1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 22:55 UTC | #30932</small>]]></content>
+  </entry>
+  <entry>
     <title>Texas Data Center Developers Advance Projects Despite Governor-Elect Gina Hinojosa's Moratorium Pledge</title>
     <link href="https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html?unlocked_article_code=1.ZlE.EOoO.lnByvIDKr8aT&amp;smid=url-share" rel="alternate" />
     <id>https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html?unlocked_article_code=1.ZlE.EOoO.lnByvIDKr8aT&amp;smid=url-share::v242</id>

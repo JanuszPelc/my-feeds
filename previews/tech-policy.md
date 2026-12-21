@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Proton Releases Privacy-Focused Translation Service</h2>
+<a name="story-30932"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdownload-1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Proton has released Proton Translate, a privacy-focused online translation service supporting 75 languages. The tool translates text, images, and documents including PDFs and Word files while utilizing browser-side encryption to ensure user data is not stored or used for training AI models.</p><p>The service features multiple translation modes and styles, a developer API, and usage limits ranging from 2,000 to 10,000 characters based on account types. Proton built the platform to handle sensitive internal documents securely without relying on conventional third-party translation providers.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/">techcrunch.com</a> | <a href="https://proton.me/blog/proton-translate">proton.me</a></p>
+<br clear="all" />
+
 <h2>Texas Data Center Developers Advance Projects Despite Governor-Elect Gina Hinojosa&#x27;s Moratorium Pledge</h2>
 <p>Texas data center developers are continuing to advance their construction projects despite a pledge by Governor-elect Gina Hinojosa to implement a permitting moratorium. According to industry data from Cleanview, Texas hosts roughly a quarter of all planned data center capacity nationwide as regional power demand surges.</p><p>Hinojosa's proposed pause aims to protect the state's power grid and water resources until the Texas Legislature can enact formal oversight regulations. However, regulatory uncertainty has done little to dissuade developers eager to secure grid interconnections and real estate in the booming regional market.</p>
 <p>Dec 21 · <a href="https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html?unlocked_article_code=1.ZlE.EOoO.lnByvIDKr8aT&smid=url-share">nytimes.com</a></p>
@@ -84,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30802"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUMIG4KnM8xw%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The MIT + NO CLAUDE License (MITNC-1.0) is a new source-available license that provides MIT-style permissive terms for everyone while explicitly excluding Anthropic, PBC. Created in response to Anthropic's restrictions on public AI pretraining research, the license prohibits the company and its affiliates from using covered code, research, and datasets.</p><p>Independent developers and third-party companies retain full freedom to use, modify, and distribute licensed works. Because the Open Source Definition forbids restrictions targeting specific organizations, MITNC-1.0 is classified as source-available rather than official open source. The repository provides instructions for adopting the license and blocking Anthropic crawlers on self-hosted sites.</p>
 <p>Dec 19 · <a href="https://github.com/the-shop/mitnc">github.com</a> | <a href="https://news.ycombinator.com/item?id=50966598">hacker news</a></p>
-<br clear="all" />
-
-<h2>Gannon Ken Van Dyke Convicted of Wire Fraud in Polymarket Insider Trading Trial</h2>
-<p>A federal jury convicted US special forces soldier Gannon Ken Van Dyke of wire fraud after he used classified military information about the capture of Venezuelan president Nicolás Maduro to profit on Polymarket. However, the jury acquitted him on commodities fraud and other charges in a split verdict.</p><p>The outcome deals a blow to federal efforts to apply existing financial laws to prediction markets. While the wire fraud conviction is a significant win, the acquittals on commodities charges complicate regulatory disputes over whether these rapidly growing online betting platforms should be overseen by federal financial regulators or treated strictly as gambling.</p>
-<p>Dec 19 · <a href="https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/">wired.com</a> | <a href="https://www.justice.gov/usao-sdny/pr/statement-deputy-us-attorney-sean-s-buckley-conviction-gannon-ken-van-dyke">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yol6ux/soldier_acquitted_of_insider_trading_charges_in/">r/technology</a></p>
 <br clear="all" />
 
 ---
