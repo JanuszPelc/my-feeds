@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-20T19:33:00+00:00</updated>
+  <updated>2026-12-20T21:50:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>OpenAI Faces Shorter Terms on Chip-Backed Debt Amid Ballooning Losses</title>
+    <link href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f" rel="alternate" />
+    <id>https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f::v242</id>
+    <published>2026-12-20T21:50:00+00:00</published>
+    <updated>2026-12-20T21:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2024%2F11%2FGettyImages-2153474303-e.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f">ft.com</a></small></p><hr/><p>Lenders are tightening conditions on OpenAI's chip-backed debt financing, shortening loan repayment tenors from five years to three years. These stricter terms reflect growing lender caution regarding the artificial intelligence company's ballooning financial losses and heavy capital expenditures dedicated to custom hardware development.</p><p>The financing pressures coincide with Broadcom stepping in to backstop OpenAI's Jalapeño inference chip project. Additionally, smaller neocloud providers participating in these massive infrastructure buildouts may require direct backing from Nvidia to successfully secure debt deals tied to OpenAI's hardware expansion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2024%2F11%2FGettyImages-2153474303-e.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 03:09 UTC | #30833 | t73</small>]]></content>
+  </entry>
   <entry>
     <title>European Governments Urged to Prepare for Labor Tax Revenue Shortfalls from AI Automation</title>
     <link href="https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&amp;sharetype=gift&amp;token=aa4f5591-b068-4573-808c-a487b3d58aab" rel="alternate" />

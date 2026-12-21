@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Faces Shorter Terms on Chip-Backed Debt Amid Ballooning Losses</h2>
+<a name="story-30833"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2024%2F11%2FGettyImages-2153474303-e.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Lenders are tightening conditions on OpenAI's chip-backed debt financing, shortening loan repayment tenors from five years to three years. These stricter terms reflect growing lender caution regarding the artificial intelligence company's ballooning financial losses and heavy capital expenditures dedicated to custom hardware development.</p><p>The financing pressures coincide with Broadcom stepping in to backstop OpenAI's Jalapeño inference chip project. Additionally, smaller neocloud providers participating in these massive infrastructure buildouts may require direct backing from Nvidia to successfully secure debt deals tied to OpenAI's hardware expansion.</p>
+<p>Dec 20 · <a href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f">ft.com</a></p>
+<br clear="all" />
+
 <h2>European Governments Urged to Prepare for Labor Tax Revenue Shortfalls from AI Automation</h2>
 <a name="story-30827"><img src="https://wsrv.nl/?url=https%3A%2F%2Fxyz.pl%2Fwp-content%2Fuploads%2F2025%2F07%2FGettyImages-2022975324-1920x1280.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Policy experts are warning European governments that the rapid advancement of artificial intelligence and subsequent labor automation could severely diminish traditional income tax revenues. As jobs shift and human labor is replaced by automated systems, states heavily reliant on wage-based taxation face significant fiscal pressures and widening budget deficits.</p><p>Analysts suggest that nations must proactively develop strategies to offset these losses, potentially by shifting tax burdens toward capital income or corporate profits. Without advance planning, governments may struggle to fund essential public services and welfare systems as the broader employment landscape fundamentally transforms.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30750"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.tradersunion.com%2Fimages%2Fregional-news%2Fcustom-by-date%2F2026%2F12%2F19%2F4781753.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta is introducing an optional feature called Interests that allows its Muse AI agent to share summaries of user conversations and shopping preferences with Facebook and Instagram. The new connector aims to integrate personal AI interactions into the company's core advertising and ad personalization systems.</p><p>The feature is enabled by default for new accounts, while existing users can opt in, with sensitive topics like politics excluded. Although Meta committed to keeping the tool optional, executives have not ruled out potential future pricing or feature tiering for privacy-conscious users who disable data sharing.</p>
 <p>Dec 19 · <a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy">axios.com</a></p>
-<br clear="all" />
-
-<h2>Cybersecurity Leaders Face Severe Burnout Amid Surge in AI-Driven Attacks</h2>
-<a name="story-30756"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsupermarket-hack-2309357844.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cybersecurity leaders across corporate, government, and defense sectors are experiencing severe burnout and exhaustion due to an unprecedented surge in AI-driven cyberattacks. These automated threats are rapidly overwhelming security teams, draining corporate resources, and exposing long-standing technological vulnerabilities across a wide range of global networks.</p><p>The rapid proliferation of open-source autonomous hacking frameworks has drastically accelerated the frequency and scale of incidents, leaving organizations struggling with severe talent shortages, delayed patches, and structural limitations that industry experts warn will continue to worsen throughout the coming year.</p>
-<p>Dec 19 · <a href="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
