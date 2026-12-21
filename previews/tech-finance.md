@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Spectral Labs Raises $27 Million and Launches Quartz AI CAD Software</h2>
+<a name="story-30865"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2007bf4fa8f1b815ac24ce%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Spectral Labs has raised $27 million in total funding, including a $20 million Series A led by Khosla Ventures, to advance physical engineering design with artificial intelligence. The San Francisco-based startup simultaneously launched Quartz, a computer-aided design environment built specifically for multiple AI agents to collaboratively edit hardware components in parallel.</p><p>Coordinated by founders Rahul Iyer, Rohan Iyer, and Pranav Parthasarathy, the 15-person startup aims to modernize mechanical engineering workflows and bolster domestic manufacturing. While targeting early-stage tech companies to overcome traditional industry inertia, the company plans to allocate its fresh capital toward expanding its research, development, and engineering teams.</p>
+<p>Dec 21 · <a href="https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12">businessinsider.com</a> | <a href="https://www.webwire.com/ViewPressRel.asp?aId=365461">webwire.com</a></p>
+<br clear="all" />
+
 <h2>QuamCore Raises $34 Million Series A Extension for Quantum Computing</h2>
 <a name="story-30863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F953525674%2Fphoto%2Fbusinessmen-shaking-hands.jpg%3Fs%3D612x612%26w%3Dgi%26k%3D20%26c%3DHbF0cthh5EgIA-2xlTsUfWpZxZRXn80VT_eTNvA-W6A%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Superconducting quantum computer developer QuamCore has secured a $34 million Series A-1 funding extension led by Aleph, bringing its total capital raised to $69 million. The Israeli startup aims to scale quantum systems by reducing the number of cables between qubits and their control hardware.</p><p>The fresh capital accelerates QuamCore's timeline for a working 128-qubit system by three years to the end of 2027. Co-founder and CEO Alon Cohen noted that the company currently generates revenue through partnerships and may pursue a Series B funding round in the third quarter of 2027.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30641"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstartupnewswire.in%2Fwp-content%2Fuploads%2F2026%2F03%2FChatGPT-Image-Mar-16-2026-at-05_43_14-PM-683x1024.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>India's deep tech sector raised a record $3.1 billion in 2026, yet the number of funding rounds dropped significantly and early-stage deals plunged. Founders and industry leaders attribute the decline to a shortage of domestic venture capitalists with the technical expertise and risk appetite required to evaluate complex technologies.</p><p>This capital mismatch has forced early-stage startups like Bengaluru-based Copperhead to pursue incorporation and funding opportunities overseas. Although coalitions like the India Deep Tech Alliance have launched initiatives to support domestic hard-tech companies, experts emphasize that developing a mature, patient local investment ecosystem remains a gradual process.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>US Stocks Rally Following Senate Hearing on Commerce Secretary Howard Lutnick and Nvidia</h2>
-<a name="story-30619"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F5ff75f7e9e061a25f62352cec7b2a14e4be00b271c1a972115dda9ca1cf59afb%2Flightyear_networkapi%2Fresizefill_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F632f5e54359159473d64ee5c4c6a520b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>US stocks surged Thursday, led by a 12% jump in Nvidia, after investors concluded that Commerce Secretary Howard Lutnick’s Senate Banking Committee testimony revealed no major new revelations in the ongoing Nvidia scandal. The Dow Jones Industrial Average climbed 1,058 points, while the S&amp;P 500 and Nasdaq posted strong gains.</p><p>The market reaction signaled confidence that Nvidia CEO Jensen Huang remains secure in his position for now, reversing some recent losses driven by regulatory concerns. However, market strategists cautioned that broader economic and market uncertainties persist, warning investors that a sustained market recovery is not yet fully guaranteed to last.</p>
-<p>Dec 17 · <a href="https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks">cnn.com</a></p>
 <br clear="all" />
 
 ---
