@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Meta Restricted 5.4 Million Facebook and Instagram Posts in India in H1 2026 Under Amended IT Rules</h2>
+<a name="story-30876"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.medianama.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fmeta-local-law-2026-06-india-indonesia-global-1-1536x1024.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meta's biannual content restrictions report shows the company limited access to more than 5.4 million posts and accounts on Facebook and Instagram in India between January and June 2026, up from roughly 53,000 in the comparable period of 2025 — a roughly 131-fold increase tied to India's amended IT Rules and their sharply shortened takedown deadlines. Critics argue Meta has helped suppress opposition voices.</p><p>The surge follows an October 2025 amendment that formalized the Sahyog portal as a centralized channel for government takedown notices and cut the compliance window from 36 hours to three hours, pushing platforms toward automated restriction of content, including identical copies of previously blocked material. Meta says most actions were legally obligated restrictions covering gaming, deepfakes and enmity cases. The volume has drawn protests, lawsuits and challenges from opposition figures, with India now second globally only to Indonesia.</p>
+<p>Dec 21 · <a href="https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html?unlocked_article_code=1.ZlE.7Gmc.UhTMCYFzR7r8&smid=url-share">nytimes.com</a> | <a href="https://transparency.meta.com/reports/content-restrictions/country/IN/">transparency.meta.com</a></p>
+<br clear="all" />
+
 <h2>Taiwan&#x27;s Record AI-Driven Fundraising Boom Faces a Tougher Outlook</h2>
 <a name="story-30856"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmyassets.theedgemalaysia.com%2Fpics%2F2026%2Ftaiwanese-22042026_bloomberg_20260422104745_jw9stn.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Taiwanese hardware makers raised more than $27.6 billion this year through convertible bonds and global depositary receipts — nearly six times 2025's level and a record that made the island one of Asia's busiest deal hubs. Bloomberg reports the fundraising boom now faces widening cracks as concerns grow over the AI buildout and retreating markets.</p><p>The record followed a record first quarter, when local firms sold $4.4 billion of convertible bonds, the most ever to start a year. Analysts warn an AI investment bubble burst could seriously hurt the economy, and a heavier financing burden across the AI supply chain is weighing on sentiment; the benchmark index has slid on AI funding fears.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Indeed Data Shows Rise in US and UK Software Job Postings Mentioning Agentic AI</h2>
 <p>Recruitment data from Indeed shows that software job postings in the United States and the United Kingdom mentioning agentic artificial intelligence rose sharply from approximately 5% in January to roughly 12.5% by November, reflecting rapid adoption and shifting technical requirements across the technology sector.</p><p>Professionals capable of deploying AI agents can command substantially higher compensation packages across multiple industries. This trend highlights how specialized technical expertise in automation is becoming a significant factor in wage growth and employment opportunities even as broader labor markets experience fluctuations.</p>
 <p>Dec 19 · <a href="https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da">ft.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Staff Discuss Moral Rights and Welfare for Sentient AI</h2>
-<a name="story-30767"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pymnts.com%2Fwp-content%2Fuploads%2F2023%2F10%2FAnthropic-AI-Artificial-Intelligence.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Staff members at artificial intelligence company Anthropic have held internal discussions regarding whether a future sentient AI system might be entitled to moral rights and welfare considerations. The informal debates touched on hypothetical scenarios involving artificial intelligence rights, though the company emphasized these conversations were speculative.</p><p>The discussions highlight growing philosophical and ethical questions within leading AI labs regarding model welfare and consciousness. While Anthropic has previously published research acknowledging that machine consciousness remains an open question without scientific consensus, the company maintains it does not currently treat AI models as human equivalents.</p>
-<p>Dec 19 · <a href="https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd">ft.com</a></p>
 <br clear="all" />
 
 ---
