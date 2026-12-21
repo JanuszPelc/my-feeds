@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>QphoX Raises €25 Million Series A to Advance Quantum Connectivity</h2>
+<p>Quantum interconnect developer QphoX has secured €25 million in a Series A funding round co-led by Wind Capital and Santander Climate Fund. The company builds optical transducer technology and modems designed to link multiple standalone quantum processors together, facilitating the transition toward scalable and distributed quantum computing networks.</p><p>The newly acquired capital will be used to accelerate research and development, expand production capacity, and strengthen commercial partnerships. QphoX's technology is already utilized by organizations like IBM and the US Air Force Research Laboratory, while the firm also develops optical control products to help scale individual quantum systems.</p>
+<p>Dec 21 · <a href="https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/">tech.eu</a></p>
+<br clear="all" />
+
 <h2>Tinder Co-Founder Justin Mateen Amasses Billion-Dollar Startup Investment Portfolio</h2>
 <a name="story-30879"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FDN6TMD%2Flos-angeles-california-usa-4th-dec-2013-co-founder-justin-mateen-of-DN6TMD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Documents indicate Tinder co-founder Justin Mateen has accumulated a net worth exceeding one billion dollars, driven largely by early-stage seed investments in more than 130 startups. His portfolio includes high-profile companies such as prediction market Kalshi, payroll platform Deel, and e-commerce firm Whop.</p><p>Operating primarily through his vehicle Jam Fund, Mateen has built a network of prominent tech confidants while maintaining a low profile compared to traditional Silicon Valley venture capitalists. His early bets on disruptive technology and fintech ventures have positioned him as a major behind-the-scenes financial force in the industry.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30765"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jpmorganchase.com%2Fcontent%2Fdam%2Fjpmorganchase%2Fimages%2Finstitute%2Fretail-investors-exposure-to-ai-stocks%2Fbanner-retail-investors-exposure-to-ai-stocks.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A report from the J.P. Morgan Chase Institute reveals that artificial intelligence-related equities constitute 34% of the average US retail investor's portfolio, representing 37% of all invested capital and 48% excluding fixed income, which elevates concerns that an industry downturn could impact consumers.</p><p>Examining nearly 450,000 self-directed accounts, the study indicates that younger demographics maintain much higher concentrations, with investors aged 18 to 29 dedicating 39% of their portfolios to artificial intelligence holdings, contrasted with 25% among individuals aged 60 and older.</p>
 <p>Dec 19 · <a href="https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b">ft.com</a> | <a href="https://www.jpmorganchase.com/institute/all-topics/household-financial-health/retail-investors-exposure-to-ai-stocks">jpmorganchase.com</a> | <a href="https://news.ycombinator.com/item?id=50968446">hacker news</a></p>
-<br clear="all" />
-
-<h2>Anthropic Market Capitalization Exceeds $2 Trillion Following 12% Stock Gain</h2>
-<a name="story-30735"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.time.com%2Fv3%2Fassets%2Fbltea6093859af6183b%2Fblt13016fdd3984a3a5%2F6ab1aae2d5c34f3013bc33e2%2FGettyImages-2278736579.jpg%3Fbranch%3Dproduction%26width%3D1080%26quality%3D75%26auto%3Dwebp%26crop%3D3%3A2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic shares surged 12% to close above a $2 trillion market capitalization for the first time. This milestone follows a broader rebound in investor confidence regarding the artificial intelligence sector and precedes the company's scheduled entry into the Nasdaq-100 index.</p><p>Piper Sandler recently initiated coverage of the stock with an overweight rating and a $170 price target, highlighting strong enterprise market positioning and future monetization potential. The artificial intelligence firm previously completed a record initial public offering in November.</p>
-<p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html">cnbc.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yoisvr/anthropic_soars_12_to_close_above_2_trillion/">r/technology</a></p>
 <br clear="all" />
 
 ---
