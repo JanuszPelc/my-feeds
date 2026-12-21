@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Tencent-Backed WeDoctor Revives Hong Kong IPO Plan to Raise Up to US$1 Billion</h2>
+<p>Digital healthcare platform WeDoctor, backed by Tencent Holdings, is reportedly reviving plans for a Hong Kong initial public offering. Sources indicate the Hangzhou-based company could raise as much as US$1 billion through the share sale, aiming for a listing in the second half of next year.</p><p>To prepare for the renewed listing attempt, WeDoctor has appointed new sponsors and financial advisers. The company has already held preliminary discussions regarding a fresh application, marking its latest effort to go public following previous attempts that faced significant delays in regional markets.</p>
+<p>Dec 21 · <a href="https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources">scmp.com</a></p>
+<br clear="all" />
+
 <h2>AI Clearing Raises $32 Million in Series B Funding</h2>
 <a name="story-30866"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fdrone-equipped-with-advanced-sensors-flying-construction-site-capturing-data-realtime-with-workers-using-tablets-monitor-progress-make-adjustments_1282204-9373.jpg%3Fw%3D996&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI Clearing, a technology firm that utilizes artificial intelligence to track and verify construction progress on large-scale energy and infrastructure projects, has successfully secured $32 million in Series B funding to expand its operations and software platform globally amid rapidly rising sector demand.</p><p>As utilities and technology giants invest heavily in new power and grid infrastructure, early detection of construction delays and operational bottlenecks helps keep massive capital projects on schedule and within budget, driving the rapid adoption of automated site-monitoring tools across the industry.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30643"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.velaw.com%2Fwp-content%2Fuploads%2F2024%2F10%2FFTCFinalizesMajorOverhaul.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Federal Trade Commission and the Department of Justice issued a joint policy statement declaring that reverse acquihires—transactions where a company acquires key talent and technology without buying the entire firm—are subject to mandatory antitrust review. Regulators emphasized that these arrangements must satisfy premerger notification requirements under federal law.</p><p>The guidance targets deals designed to bypass regulatory oversight by structuring acquisitions around hiring sprees and technology licensing rather than traditional corporate buyouts. Enforcement agencies argue that such arrangements can still eliminate competition and consolidate market power in technology and other sectors, warranting closer scrutiny.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say">bloomberg.com</a> | <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires">ftc.gov</a></p>
-<br clear="all" />
-
-<h2>Micron Technology Reports Fiscal First-Quarter 2027 Earnings and Revenue That Beat Expectations</h2>
-<a name="story-30629"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F09%2FScreenshot-2025-09-24-115903.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Micron Technology reported fiscal first-quarter 2027 revenue of $63.61 billion and adjusted earnings of $39.93 per share, surpassing analyst consensus estimates. Revenue more than quadrupled compared to the same period last year, driven by soaring demand for high-bandwidth memory chips used in artificial intelligence infrastructure.</p><p>Despite record financial results and a second-quarter revenue forecast of approximately $68 billion, Micron's stock declined in extended trading. Company executives cited ongoing supply constraints and tight market conditions expected to persist through calendar 2028, alongside major domestic manufacturing investments and long-term customer commitments.</p>
-<p>Dec 18 · <a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html">cnbc.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---
