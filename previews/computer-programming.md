@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Igalia Updates HTML Specification and Servo Engine Focus Behavior</h2>
+<p>During a performance investigation of the Speedometer benchmark in the Servo web engine, developers discovered that redundant focus calls were triggering unnecessary layouts and scrolling. While other browsers skip these calls for already-focused elements, Servo strictly followed the HTML specification, which mandated running full focusing and scrolling steps every time.</p><p>To resolve this, Igalia updated Servo and submitted a pull request to the WHATWG HTML specification to skip scrolling and focus indication when an element is already focused. This change reduced benchmark iteration times significantly, while a separate WebKit interop bug involving focus and scrollTo was also identified and fixed.</p>
+<p>Dec 21 · <a href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/">blogs.igalia.com</a> | <a href="https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50988234">hacker news</a></p>
+<br clear="all" />
+
 <h2>Michael Park Details Pattern Matching Proposal for C++29</h2>
 <p>Michael Park has detailed the latest revision of his pattern matching proposal, designated P2688R6, targeting inclusion in C++29. Following positive feedback at the C++ committee meeting in Búzios, where the Evolution Working Group reached a strong consensus poll, the design introduces context-sensitive syntax, pattern composition, and exhaustiveness checking to simplify complex control flows.</p><p>The proposal addresses verbose boilerplate found in C++ codebases when working with variants, optionals, and custom types, replacing cumbersome visitor lambdas and type traits with flat match expressions. Park plans to present formal wording at the upcoming committee meeting in Istanbul scheduled for March 2027, aiming to secure adoption after pattern matching missed C++26.</p>
 <p>Dec 21 · <a href="https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/">mpark.github.io</a> | <a href="https://lobste.rs/s/v42p9p/pattern_matching_for_c_29">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50948672">hacker news</a></p>
@@ -86,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Are We Over Electron Yet Tracker Details Desktop App Framework Migrations</h2>
 <p>The Are We Over Electron Yet tracker monitors desktop applications transitioning away from the Electron framework, showing that approximately 31.6 percent of tracked apps have migrated. Major software projects either continue utilizing Electron for cross-platform consistency or gradually adopt native technologies like Rust, GPUI, and Webview2 to improve performance and reduce resource consumption.</p><p>While prominent tools such as Visual Studio Code, Slack, and Obsidian maintain their Electron architectures for shared web components and rapid feature deployment, others like WhatsApp, Xbox, and Unity Hub have successfully shifted to native frameworks. These migrations highlight ongoing industry debates balancing development speed against memory efficiency and startup times.</p>
 <p>Dec 19 · <a href="https://areweoverelectronyet.com">areweoverelectronyet.com</a> | <a href="https://lobste.rs/s/pxroda/are_we_over_electron_yet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50967898">hacker news</a></p>
-<br clear="all" />
-
-<h2>Linebender Outlines Progress on Fearless SIMD Since Version 1.0</h2>
-<p>Linebender details the development progress of its fearless_simd Rust crate since version 1.0, highlighting a significant adoption surge to 150 direct dependents and 2,700 total dependents. Driven largely by user contributions, recent updates span expanded portable operations, performance optimizations across architectures, and enhancements to the core macro.</p><p>New features include comprehensive mask APIs, float classification, rounding, and integer widening operations. Performance gains feature faster fused multiply-add operations on SSE2 and WebAssembly, explicit SIMD implementations for floating-point rounding, and expanded support for lifetimes and const generics within the core kernel macro.</p>
-<p>Dec 19 · <a href="https://linebender.org/blog/progress-since-fearless-simd-1-0/">linebender.org</a> | <a href="https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0">lobsters</a></p>
 <br clear="all" />
 
 ---

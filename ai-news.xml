@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>OpenAI Proposal to Pace AI Development Using Perplexity Draws Researcher Scrutiny</title>
+    <link href="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/::v242</id>
+    <published>2026-12-21T14:35:00+00:00</published>
+    <updated>2026-12-21T14:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.mbrenndoerfer.com%2Fnotebooks%2F1_gpt_1_files%2Fgpt1-loss-perplexity-training.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/">techcrunch.com</a> | <a href="https://openai.com/index/perplexity-and-intelligence/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50601525">hacker news</a></small></p><hr/><p>OpenAI chief scientist Jakub Pachocki proposed using perplexity—a measure of how well base models predict text—as a shared yardstick to pace artificial intelligence development. While OpenAI and Anthropic have disclosed internal metrics to explore collective limits, researchers note significant discrepancies between pre-training scores and actual model capabilities.</p><p>Critics highlight major blind spots, including post-training advancements like reinforcement learning, which allow models to improve significantly even at fixed perplexity levels. Furthermore, researchers warn that labs could easily manipulate or game perplexity metrics to circumvent industry-wide research speed limits while continuing to develop more powerful capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.mbrenndoerfer.com%2Fnotebooks%2F1_gpt_1_files%2Fgpt1-loss-perplexity-training.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 19:50 UTC | #30909</small>]]></content>
+  </entry>
+  <entry>
     <title>Verne Cancels Claude Subscriptions Following Anthropic Policy Announcement</title>
     <link href="https://verne.sh/goodbye-anthropic/" rel="alternate" />
     <id>https://verne.sh/goodbye-anthropic/::v242</id>
@@ -431,23 +440,5 @@
     <updated>2026-12-18T11:45:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.assettype.com%2Fgulfnews%2F2026-06-23%2Feor1fjsg%2FHLgVnYbkAAk5i2.jpg%3Fw%3D1200%26ar%3D40%3A21%26auto%3Dformat%2Ccompress%26ogImage%3Dtrue%26mode%3Dcrop%26enlarge%3Dtrue%26overlay%3Dfalse%26overlay_position%3Dbottom%26overlay_width%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/">techcrunch.com</a></small></p><hr/><p>Meta is rolling out its personal AI agent, Muse, to its smart glasses in a U.S. beta test. Users can interact with the agent using natural voice commands activated by a custom wake word. Muse integrates cross-device conversation histories and connects to third-party services for hands-free assistance.</p><p>The integration allows wearers to perform tasks like logging meals or querying about their surroundings using the glasses' camera and microphone. While the expansion enhances accessibility, the eyewear continues to face intense public scrutiny regarding privacy concerns, unauthorized recording, and the handling of sensitive training data by third-party contractors.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.assettype.com%2Fgulfnews%2F2026-06-23%2Feor1fjsg%2FHLgVnYbkAAk5i2.jpg%3Fw%3D1200%26ar%3D40%3A21%26auto%3Dformat%2Ccompress%26ogImage%3Dtrue%26mode%3Dcrop%26enlarge%3Dtrue%26overlay%3Dfalse%26overlay_position%3Dbottom%26overlay_width%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 02:03 UTC | #30501 | t55</small>]]></content>
-  </entry>
-  <entry>
-    <title>Replit Acquires Open-Source Coding Startup Cline</title>
-    <link href="https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee" rel="alternate" />
-    <id>https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee::v242</id>
-    <published>2026-12-16T19:43:00+00:00</published>
-    <updated>2026-12-16T19:43:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOa51RukJJjA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee">theinformation.com</a></small></p><hr/><p>Replit has acquired open-source AI coding startup Cline in an all-stock deal reportedly valued near $110 million. The transaction brings Cline's entire team of 17 staffers to Replit while keeping the popular coding agent project open source under the Apache 2.0 license.</p><p>The acquisition serves as Replit's largest purchase to date as competition intensifies within the AI coding sector. Cline's technology enables developers to execute complex coding tasks locally or in the cloud using various AI models, bolstering Replit's enterprise software development capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOa51RukJJjA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 01:30 UTC | #30460</small>]]></content>
-  </entry>
-  <entry>
-    <title>OpenAI Reports Significant Reduction in Website Bot-Blocking Rates for ChatGPT Agents</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents" rel="alternate" />
-    <id>https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents::v242</id>
-    <published>2026-12-16T19:41:00+00:00</published>
-    <updated>2026-12-16T19:41:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fai-bot.cn%2Fwp-content%2Fuploads%2F2025%2F07%2FChatGPT-Agent-website.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents">bloomberg.com</a></small></p><hr/><p>OpenAI announced it reduced bot-blocking rates by more than half across the top one thousand websites over a two-week period in November. The company stated it has successfully persuaded a growing number of website owners to grant access to its ChatGPT artificial intelligence agents.</p><p>Despite these accessibility gains, major platforms such as Amazon, eBay, and United Airlines continue to fully block third-party agent access. Meanwhile, OpenAI is actively developing agent verification solutions to help manage site interactions and address ongoing security and control concerns raised by digital publishers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fai-bot.cn%2Fwp-content%2Fuploads%2F2025%2F07%2FChatGPT-Agent-website.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 01:17 UTC | #30461 | t13</small>]]></content>
   </entry>
 </feed>

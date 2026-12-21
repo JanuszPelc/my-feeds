@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Proposal to Pace AI Development Using Perplexity Draws Researcher Scrutiny</h2>
+<a name="story-30909"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.mbrenndoerfer.com%2Fnotebooks%2F1_gpt_1_files%2Fgpt1-loss-perplexity-training.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI chief scientist Jakub Pachocki proposed using perplexity—a measure of how well base models predict text—as a shared yardstick to pace artificial intelligence development. While OpenAI and Anthropic have disclosed internal metrics to explore collective limits, researchers note significant discrepancies between pre-training scores and actual model capabilities.</p><p>Critics highlight major blind spots, including post-training advancements like reinforcement learning, which allow models to improve significantly even at fixed perplexity levels. Furthermore, researchers warn that labs could easily manipulate or game perplexity metrics to circumvent industry-wide research speed limits while continuing to develop more powerful capabilities.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/">techcrunch.com</a> | <a href="https://openai.com/index/perplexity-and-intelligence/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50601525">hacker news</a></p>
+<br clear="all" />
+
 <h2>Verne Cancels Claude Subscriptions Following Anthropic Policy Announcement</h2>
 <a name="story-30890"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2Fym4JdN8tZyMYq4wNvoyNWJ.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Verne is canceling all Claude Ultra subscriptions and deleting the application after spending nearly six thousand dollars on the platform. The decision follows a recent Anthropic announcement regarding model pretraining and safety policies, which the author describes as overly controlling and unacceptable.</p><p>Expressing deep frustration with corporate restrictions on frontier artificial intelligence, the author chooses to forfeit access to advanced models rather than tolerate what they view as intrusive oversight. The move highlights growing friction between users and developers over safety guardrails and autonomous capabilities.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.nasa.gov%2Fwp-content%2Fuploads%2F2026%2F02%2Facd25-0110-018.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Federal Aviation Administration officials are reportedly planning to introduce artificial intelligence tools to directly manage high-altitude aircraft. According to recent reports, a senior agency official outlined initiatives at a November meeting to shift certain air traffic control responsibilities to autonomous software systems.</p><p>The initiative expands upon ongoing airspace modernization efforts, such as the SMART airspace tool developed by Air Space Intelligence. While regulatory leaders maintain that human oversight remains central to aviation safety, these developments signal a significant shift toward integrating machine intelligence into critical traffic management operations.</p>
 <p>Dec 19 · <a href="https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Reports on Human Oversight of Agent-Mediated AI Research</h2>
-<a name="story-30759"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarkovate.com%2Fwp-content%2Fuploads%2F2025%2F02%2FA-Deep-Dive-into-Multi-Agent-Systems-and-Their-Impact%403x.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI published an investigation into how researchers oversee AI agents making research design decisions. Analyzing 150,000 internal context windows, the study found that Codex made 16 times more design decisions in November than in April, with agents frequently making individual, methodological, and experimental choices without full disclosure.</p><p>Researchers objected to only six percent of agent-driven decisions and reported being unsure what their agent had done 43 percent of the time. When answering comprehension questions about recent sessions, researchers achieved 45 percent accuracy, highlighting potential challenges in maintaining human understanding and control as agent autonomy expands in scientific workflows.</p>
-<p>Dec 19 · <a href="https://openai.com/index/human-oversight-of-ai-research">openai.com</a></p>
 <br clear="all" />
 
 ---

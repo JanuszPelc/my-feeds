@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-21T08:06:00+00:00</updated>
+  <updated>2026-12-21T14:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Igalia Updates HTML Specification and Servo Engine Focus Behavior</title>
+    <link href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/" rel="alternate" />
+    <id>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/::v242</id>
+    <published>2026-12-21T14:15:00+00:00</published>
+    <updated>2026-12-21T14:15:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/">blogs.igalia.com</a> | <a href="https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50988234">hacker news</a></small></p><hr/><p>During a performance investigation of the Speedometer benchmark in the Servo web engine, developers discovered that redundant focus calls were triggering unnecessary layouts and scrolling. While other browsers skip these calls for already-focused elements, Servo strictly followed the HTML specification, which mandated running full focusing and scrolling steps every time.</p><p>To resolve this, Igalia updated Servo and submitted a pull request to the WHATWG HTML specification to skip scrolling and focus indication when an element is already focused. This change reduced benchmark iteration times significantly, while a separate WebKit interop bug involving focus and scrollTo was also identified and fixed.</p><hr/><small>21 Dec 2026, 19:41 UTC | #30940</small>]]></content>
+  </entry>
   <entry>
     <title>Michael Park Details Pattern Matching Proposal for C++29</title>
     <link href="https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/" rel="alternate" />

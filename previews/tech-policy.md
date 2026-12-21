@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>China AI Industry Faces Widening Performance Gap and Stock Declines After US Curbs</h2>
+<a name="story-30886"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiwiki.com%2Fforum%2Fattachments%2F1770648237418-png.4183%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>China's artificial intelligence sector is experiencing a severe downturn as United States export controls on advanced chips and model distillation begin to widen the technological performance gap. The restrictions have significantly hindered domestic developers' ability to keep pace with increasingly powerful American AI models, dampening industry growth.</p><p>Market confidence has plummeted correspondingly, with shares of prominent Chinese AI startups such as Z.ai and MiniMax falling roughly 80 percent from their peak valuations. These setbacks highlight the deepening impact of foreign trade restrictions on China's high-tech ambitions and its long-term competitiveness in foundational AI development.</p>
+<p>Dec 21 · <a href="https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd">ft.com</a> | <a href="https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/">rhg.com</a></p>
+<br clear="all" />
+
 <h2>WSJ: Nvidia Urged Southeast Asian Customers to Remove Chinese Executives and Investors</h2>
 <a name="story-30870"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcellularstockpile.com%2Fwp-content%2Fuploads%2F2024%2F02%2FNVIDIA-Surpasses-Intel-in-Revenue-for-the-First-Time-in-History-Thanks-to-Its-AI-GPUs-img.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Wall Street Journal reporting says Nvidia, since last year, asked Southeast Asian customers to remove Chinese nationals from senior management and push out Chinese investors to lower the profile of ties to China, even as the company expanded regional sales through buyers with barely concealed China connections. Former global sales chief Jay Puri told his team Nvidia was "like a gun maker," not responsible for where its chips ended up.</p><p>The findings deepen scrutiny of a roughly $12 billion diversion case in which US prosecutors allege restricted AI chips reached China via front companies in Southeast Asia. The episode has drawn Puri, an Indian-American executive who joined Nvidia in Beijing visits signaling market commitment, into focus. Nvidia says the executive changes reflected one customer's long-term business plan; Singapore has since placed an inspector at Megaspeed, and shipments to the region were paused.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>US Judge Cuts Apple Patent Infringement Verdict to $2 in TOT Power Control Case</h2>
 <p>A US federal judge reduced a $110.7 million jury verdict against Apple for infringing a 3G wireless communications patent held by Spain's TOT Power Control down to just $2. The judge ruled that the original damages award was speculative and relied heavily on value from patents Apple did not infringe.</p><p>The jury's underlying finding that Apple infringed the 3G patent remains in place despite the dramatic reduction in financial penalties. This ruling highlights ongoing legal battles over telecommunications intellectual property and the stringent evidentiary standards required to substantiate complex financial damages in federal patent infringement disputes.</p>
 <p>Dec 18 · <a href="https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/">reuters.com</a> | <a href="https://news.ycombinator.com/item?id=50957183">hacker news</a></p>
-<br clear="all" />
-
-<h2>US Commerce Department Adds 47 Entities to Trade Blacklist Over Chip Diversion</h2>
-<a name="story-30712"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjdsupra-html-images.s3-us-west-1.amazonaws.com%2F5e5cb3bd-b5cf-46b6-ac86-d5b5403ab3a4-image_1759334141_1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The United States Commerce Department has placed 47 entities across China and other countries, including Megaspeed Indonesia, onto its trade blacklist. The action addresses growing concerns regarding the illicit diversion of critical semiconductor chips.</p><p>The additions follow broader regulatory efforts and federal investigations into networks suspected of funneling restricted high-tech components, such as advanced artificial intelligence chips, into unauthorized jurisdictions.</p>
-<p>Dec 18 · <a href="https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/">reuters.com</a></p>
 <br clear="all" />
 
 ---
