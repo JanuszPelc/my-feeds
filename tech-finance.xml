@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-21T08:02:00+00:00</updated>
+  <updated>2026-12-21T08:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>AI Clearing Raises $32 Million in Series B Funding</title>
+    <link href="https://www.axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction" rel="alternate" />
+    <id>https://www.axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction::v242</id>
+    <published>2026-12-21T08:07:00+00:00</published>
+    <updated>2026-12-21T08:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fdrone-equipped-with-advanced-sensors-flying-construction-site-capturing-data-realtime-with-workers-using-tablets-monitor-progress-make-adjustments_1282204-9373.jpg%3Fw%3D996&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction">axios.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/15/3421795/0/en/ai-clearing-raises-32-million-series-b-to-scale-its-ai-native-platform-for-the-global-infrastructure-buildout.html">globenewswire.com</a></small></p><hr/><p>AI Clearing, a technology firm that utilizes artificial intelligence to track and verify construction progress on large-scale energy and infrastructure projects, has successfully secured $32 million in Series B funding to expand its operations and software platform globally amid rapidly rising sector demand.</p><p>As utilities and technology giants invest heavily in new power and grid infrastructure, early detection of construction delays and operational bottlenecks helps keep massive capital projects on schedule and within budget, driving the rapid adoption of automated site-monitoring tools across the industry.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fdrone-equipped-with-advanced-sensors-flying-construction-site-capturing-data-realtime-with-workers-using-tablets-monitor-progress-make-adjustments_1282204-9373.jpg%3Fw%3D996&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 13:57 UTC | #30866</small>]]></content>
+  </entry>
   <entry>
     <title>Spectral Labs Raises $27 Million and Launches Quartz AI CAD Software</title>
     <link href="https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12" rel="alternate" />

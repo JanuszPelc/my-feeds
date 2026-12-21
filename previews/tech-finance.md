@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>AI Clearing Raises $32 Million in Series B Funding</h2>
+<a name="story-30866"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fdrone-equipped-with-advanced-sensors-flying-construction-site-capturing-data-realtime-with-workers-using-tablets-monitor-progress-make-adjustments_1282204-9373.jpg%3Fw%3D996&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI Clearing, a technology firm that utilizes artificial intelligence to track and verify construction progress on large-scale energy and infrastructure projects, has successfully secured $32 million in Series B funding to expand its operations and software platform globally amid rapidly rising sector demand.</p><p>As utilities and technology giants invest heavily in new power and grid infrastructure, early detection of construction delays and operational bottlenecks helps keep massive capital projects on schedule and within budget, driving the rapid adoption of automated site-monitoring tools across the industry.</p>
+<p>Dec 21 · <a href="https://www.axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction">axios.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/15/3421795/0/en/ai-clearing-raises-32-million-series-b-to-scale-its-ai-native-platform-for-the-global-infrastructure-buildout.html">globenewswire.com</a></p>
+<br clear="all" />
+
 <h2>Spectral Labs Raises $27 Million and Launches Quartz AI CAD Software</h2>
 <a name="story-30865"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2007bf4fa8f1b815ac24ce%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Spectral Labs has raised $27 million in total funding, including a $20 million Series A led by Khosla Ventures, to advance physical engineering design with artificial intelligence. The San Francisco-based startup simultaneously launched Quartz, a computer-aided design environment built specifically for multiple AI agents to collaboratively edit hardware components in parallel.</p><p>Coordinated by founders Rahul Iyer, Rohan Iyer, and Pranav Parthasarathy, the 15-person startup aims to modernize mechanical engineering workflows and bolster domestic manufacturing. While targeting early-stage tech companies to overcome traditional industry inertia, the company plans to allocate its fresh capital toward expanding its research, development, and engineering teams.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30629"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmoneycheck.com%2Fwp-content%2Fuploads%2F2025%2F09%2FScreenshot-2025-09-24-115903.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Micron Technology reported fiscal first-quarter 2027 revenue of $63.61 billion and adjusted earnings of $39.93 per share, surpassing analyst consensus estimates. Revenue more than quadrupled compared to the same period last year, driven by soaring demand for high-bandwidth memory chips used in artificial intelligence infrastructure.</p><p>Despite record financial results and a second-quarter revenue forecast of approximately $68 billion, Micron's stock declined in extended trading. Company executives cited ongoing supply constraints and tight market conditions expected to persist through calendar 2028, alongside major domestic manufacturing investments and long-term customer commitments.</p>
 <p>Dec 18 · <a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html">cnbc.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm">sec.gov</a></p>
-<br clear="all" />
-
-<h2>India&#x27;s Deep Tech Startups Face Venture Capital Funding Challenges</h2>
-<a name="story-30641"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstartupnewswire.in%2Fwp-content%2Fuploads%2F2026%2F03%2FChatGPT-Image-Mar-16-2026-at-05_43_14-PM-683x1024.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>India's deep tech sector raised a record $3.1 billion in 2026, yet the number of funding rounds dropped significantly and early-stage deals plunged. Founders and industry leaders attribute the decline to a shortage of domestic venture capitalists with the technical expertise and risk appetite required to evaluate complex technologies.</p><p>This capital mismatch has forced early-stage startups like Bengaluru-based Copperhead to pursue incorporation and funding opportunities overseas. Although coalitions like the India Deep Tech Alliance have launched initiatives to support domestic hard-tech companies, experts emphasize that developing a mature, patient local investment ecosystem remains a gradual process.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
