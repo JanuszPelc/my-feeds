@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-21T07:20:00+00:00</updated>
+  <updated>2026-12-21T08:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Michael Park Details Pattern Matching Proposal for C++29</title>
+    <link href="https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/" rel="alternate" />
+    <id>https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/::v242</id>
+    <published>2026-12-21T08:06:00+00:00</published>
+    <updated>2026-12-21T08:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/">mpark.github.io</a> | <a href="https://lobste.rs/s/v42p9p/pattern_matching_for_c_29">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50948672">hacker news</a></small></p><hr/><p>Michael Park has detailed the latest revision of his pattern matching proposal, designated P2688R6, targeting inclusion in C++29. Following positive feedback at the C++ committee meeting in Búzios, where the Evolution Working Group reached a strong consensus poll, the design introduces context-sensitive syntax, pattern composition, and exhaustiveness checking to simplify complex control flows.</p><p>The proposal addresses verbose boilerplate found in C++ codebases when working with variants, optionals, and custom types, replacing cumbersome visitor lambdas and type traits with flat match expressions. Park plans to present formal wording at the upcoming committee meeting in Istanbul scheduled for March 2027, aiming to secure adoption after pattern matching missed C++26.</p><hr/><small>21 Dec 2026, 13:43 UTC | #30903</small>]]></content>
+  </entry>
   <entry>
     <title>Linkdd Details Custom C23 Network Serialization Code Generator</title>
     <link href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/" rel="alternate" />

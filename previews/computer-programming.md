@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Michael Park Details Pattern Matching Proposal for C++29</h2>
+<p>Michael Park has detailed the latest revision of his pattern matching proposal, designated P2688R6, targeting inclusion in C++29. Following positive feedback at the C++ committee meeting in Búzios, where the Evolution Working Group reached a strong consensus poll, the design introduces context-sensitive syntax, pattern composition, and exhaustiveness checking to simplify complex control flows.</p><p>The proposal addresses verbose boilerplate found in C++ codebases when working with variants, optionals, and custom types, replacing cumbersome visitor lambdas and type traits with flat match expressions. Park plans to present formal wording at the upcoming committee meeting in Istanbul scheduled for March 2027, aiming to secure adoption after pattern matching missed C++26.</p>
+<p>Dec 21 · <a href="https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/">mpark.github.io</a> | <a href="https://lobste.rs/s/v42p9p/pattern_matching_for_c_29">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50948672">hacker news</a></p>
+<br clear="all" />
+
 <h2>Linkdd Details Custom C23 Network Serialization Code Generator</h2>
 <a name="story-30873"><img src="https://wsrv.nl/?url=https%3A%2F%2Flinkdd.github.io%2Fblog%2Fimg%2Fimage-b8j6qe.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Linkdd details the creation of a custom C23 code generator designed to handle network message serialization for a revived game engine project. Instead of external protocol buffer libraries, the tool parses annotated C23 structures using Tree Sitter and Jinja2 to automatically generate type-safe serializers and deserializers.</p><p>The system leverages implementation-defined C23 attributes like proto::request and proto::response directly within header files, ensuring compatibility without triggering compiler warnings. By combining these struct annotations with a custom binary serialization format called simplepack, the build pipeline efficiently manages network message routing while strictly avoiding external software dependencies.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Linebender Outlines Progress on Fearless SIMD Since Version 1.0</h2>
 <p>Linebender details the development progress of its fearless_simd Rust crate since version 1.0, highlighting a significant adoption surge to 150 direct dependents and 2,700 total dependents. Driven largely by user contributions, recent updates span expanded portable operations, performance optimizations across architectures, and enhancements to the core macro.</p><p>New features include comprehensive mask APIs, float classification, rounding, and integer widening operations. Performance gains feature faster fused multiply-add operations on SSE2 and WebAssembly, explicit SIMD implementations for floating-point rounding, and expanded support for lifetimes and const generics within the core kernel macro.</p>
 <p>Dec 19 · <a href="https://linebender.org/blog/progress-since-fearless-simd-1-0/">linebender.org</a> | <a href="https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0">lobsters</a></p>
-<br clear="all" />
-
-<h2>Flatpak STF Finalizes Terminal Intent Specification</h2>
-<a name="story-30792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogs.gnome.org%2Fignapk%2Ffiles%2F2026%2F12%2Ffinal-settings-default-terminal-825x510.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ignacy Kuchciński’s update details the finalization and acceptance of the freedesktop.org Terminal Intent specification under the Flatpak STF initiative. GLib 2.91.0 has merged support for the standard, enabling system-wide default terminal changes and integration across various GNOME components including Settings, Shell, and Ptyxis.</p><p>Additional implementations for GNOME Console and Files remain under review. The project provides a custom GNOME OS testing image and nightly app builds to help developers and users test terminal switching. As this phase concludes, developers plan to expand intent-based workflows to other desktop components.</p>
-<p>Dec 19 · <a href="https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/">blogs.gnome.org</a> | <a href="https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal">lobsters</a></p>
 <br clear="all" />
 
 ---
