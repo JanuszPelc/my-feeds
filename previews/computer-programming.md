@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>KDE Oxygen Labs Experiments With New Desktop Styling Concepts</h2>
+<a name="story-30869"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FO5Cv0z0dqfk%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Oxygen Labs is a new KDE umbrella project hosting experimental desktop work, exploring design concepts such as increased window translucency, expanded gradients, and revamped settings interfaces. The initiative serves as an open testing ground for early styling prototypes and collaborative community feedback on future themes.</p><p>KDE contributor Filip Fila recently showcased early design mockups from the project, highlighting visual features like drop shadows, vertical tabs, textured backgrounds, and a default beige light background color. These rough prototypes are meant to evaluate interface ideas rather than represent finalized software designs.</p>
+<p>Dec 20 · <a href="https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling">phoronix.com</a> | <a href="https://filipfila.wordpress.com/2026/12/20/oxygen-labs-new-experiments-with-styling/">filipfila.wordpress.com</a> | <a href="https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with">lobsters</a></p>
+<br clear="all" />
+
 <h2>Seventeen-Year-Old macOS Bug Causes HFS-Compressed Files to Appear Empty</h2>
 <a name="story-30862"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.yossarian.net%2Fassets%2Fssl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An investigation into a longstanding macOS bug reveals that using the install -C command or modifying file flags via system APIs can inadvertently strip the UF_COMPRESSED flag from HFS-compressed files. This leaves their data forks empty and causes applications reading them to encounter critical errors.</p><p>The issue surfaced during CI/CD maintenance when automated security patches for the eMudhra certificate compromise repeatedly corrupted the system certificate bundle at /etc/ssl/cert.pem. Because Apple's own system updates applied identical patches, the routine install -C operation triggered the flaw, breaking command-line tools relying on LibreSSL.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30778"><img src="https://wsrv.nl/?url=https%3A%2F%2Fweirdgloop.org%2Fimages%2Fposts%2Fcity-wikis-dumpster-diving.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jonathan Lee of Weird Gloop has proposed the widespread adoption of city wikis, modeled after the successful DavisWiki project from Davis, California. He argues that community-run local wikis can capture hyper-niche neighborhood knowledge, local legends, hobbies, and practical resources that fail to meet mainstream encyclopedia notability standards.</p><p>Lee plans to spend 2027 developing a dedicated wiki for New York City to test whether modern internet users will engage with cozy, decentralized local spaces. By shifting away from algorithmic feeds toward collaborative documentation, city wikis could recreate the high participation rates seen in historical local web experiments.</p>
 <p>Dec 19 · <a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">weirdgloop.org</a> | <a href="https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50955613">hacker news</a></p>
-<br clear="all" />
-
-<h2>Modestas Valauskas Identifies Three Syntax Bugs in Anthropic Verified Rattle Parser</h2>
-<a name="story-30772"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage3.slideserve.com%2F5825229%2Fexample-parsing-process-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Modestas Valauskas identified three syntax bugs in Rattle, a Rust-like programming language recently released as a research preview by Anthropic. Despite Rattle featuring a formally verified parser, these issues cause valid code constructs to be incorrectly rejected due to discrepancies in the underlying specification.</p><p>The flaws involve a compiler hint placed before a character literal, a trait named after the contract keyword spec, and a target clause following generic bounds. These errors demonstrate that formal verification guarantees adherence to a specification, but cannot ensure the specification accurately reflects author intent.</p>
-<p>Dec 19 · <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">modulovalue.com</a> | <a href="https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50958822">hacker news</a></p>
 <br clear="all" />
 
 ---
