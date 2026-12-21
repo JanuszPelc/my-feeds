@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>AlphaTheta HDJ-F9 Headphones Reviewed</h2>
+<a name="story-30846"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Falphatheta-hdj-f9-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The AlphaTheta HDJ-F9 headphones combine professional performance with lifestyle features, retailing for £329. Built around low-latency SonicLink wireless technology and Bluetooth, they offer robust aluminium and silicone construction, fast charging, and powerful 40mm drivers designed for energetic, punchy monitoring in busy club environments.</p><p>However, drawbacks include a lack of active noise cancellation, limited earcup flexibility, and a 2.5mm wired connection. Furthermore, users lacking native SonicLink gear must purchase a separate transmitter, making an already expensive system difficult to recommend universally until compatibility widens and prices decrease.</p>
+<p>Dec 20 · <a href="https://musictech.com/reviews/dj/alphatheta-hdj-f9-headphones/">musictech.com</a> | <a href="https://alphatheta.com/en/information/hdj-f9-professional-on-ear-wireless-dj-headphones/">alphatheta.com</a></p>
+<br clear="all" />
+
 <h2>Hbomberguy Releases Video Essay Examining Adobe&#x27;s Impact on Creative Software</h2>
 <a name="story-30824"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fcdn.freshdesk.com%2Fdata%2Fhelpdesk%2Fattachments%2Fproduction%2F65002281971%2Foriginal%2F9cgQmXYSP2eq3zwZZa3Zc4-T7eFyjOIwqg.png%3F1602857051&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Video essayist Hbomberguy explores the history and cultural impact of Adobe Flash Player, detailing how its widespread adoption shaped early internet animation and web gaming. The video examines Adobe's decision to discontinue support for Flash in 2020 and the subsequent obsolescence of tools relied upon by digital creators.</p><p>The discussion expands into a broader critique of corporate consolidation within the creative software industry. It highlights how companies like Adobe leverage subscription models, algorithmic tutorials, and proprietary formats to maintain dominance, leaving independent artists vulnerable to sudden changes in essential software tools.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30587"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20260807%2Fv2_af453c611bc94481a598e7b72369ea09%406100851_oswg584822oswg1053oswg495_img_png%3Fx-oss-process%3Dimage%2Fresize%2Cm_mfit%2Cw_600%2Ch_400%2Climit_0%2Fcrop%2Cw_600%2Ch_400%2Cg_center&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI's timeline for its first consumer hardware device has slipped from February 2027 to at least March or April, according to reporting by The Information. The device is expected to be a donut-shaped smart speaker priced above $300. Sam Altman and Greg Brockman are working to stem delays on the long-awaited product.</p><p>The slip extends a schedule that has already moved once: OpenAI abandoned plans for a 2026 reveal, pushing the device to 2027, a change Altman attributed partly to the risk of leaks. The project, designed with Jony Ive, also has the company reportedly exploring corporate uses as it searches for a stronger pitch to business buyers.</p>
 <p>Dec 17 · <a href="https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Pierre Hintze Departs as Head of Halo Studios</h2>
-<a name="story-30611"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1Zo0Xb.img%3Fw%3D768%26h%3D432%26m%3D6%26x%3D124%26y%3D220%26s%3D276%26d%3D276&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Pierre Hintze has stepped down as head of Halo Studios, according to industry reports. Executive producer Damon Conn and director of operations Angela Hession will jointly take over leadership of the Xbox subsidiary, which manages the flagship Halo franchise following its recent transition from 343 Industries.</p><p>Hintze's departure follows recent allegations of workplace misconduct and mismanagement made by former employees, though it remains unconfirmed whether these complaints influenced his exit. His tenure included steering multiplayer improvements for The Master Chief Collection and overseeing subsequent franchise developments amid broader restructuring across Microsoft's Xbox division.</p>
-<p>Dec 17 · <a href="https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company">gamedeveloper.com</a> | <a href="https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/">variety.com</a></p>
 <br clear="all" />
 
 ---

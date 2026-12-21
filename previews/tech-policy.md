@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Senate Passes New Chip Export Controls</h2>
+<a name="story-30845"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQHNjBF6M85LwA%2Ffeedshare-shrink_1280%2FB4EZa5VsEzHwAk-%2F0%2F1746866193642%3Fe%3D2147483647%26v%3Dbeta%26t%3DurI6YeOQNbF8olbv0BiVqaqkpkkZITn6Xx_cgo2LZjk&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The U.S. Senate unanimously passed a legislative package establishing new export controls on advanced artificial intelligence chips. The bill incorporates provisions from the AI Overwatch Act, the Chip Security Act, and the Match Act following their removal from a broader defense spending measure.</p><p>The legislation aims to block high-performance AI processors and manufacturing equipment from reaching nations like China and Iran, while requiring companies to track advanced hardware locations. The bill now proceeds to the House of Representatives, where it could receive a vote soon.</p>
+<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">techcrunch.com</a> | <a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088/titles">congress.gov</a></p>
+<br clear="all" />
+
 <h2>UK Ministry of Defence Partners with Valarian on Secure AI Infrastructure</h2>
 <p>The UK Ministry of Defence has partnered with London-based artificial intelligence startup Valarian to develop a secure system for storing and sharing sensitive military information. This new agreement addresses growing government concerns regarding over-reliance on foreign technology suppliers and enhances national capabilities for modern conflict preparation.</p><p>Valarian specializes in sovereign infrastructure solutions designed to deploy artificial intelligence applications without moving sensitive data outside customer perimeters. The partnership aligns with wider British government initiatives aimed at bolstering domestic technology capabilities and securing critical defense networks against complex geopolitical risks.</p>
 <p>Dec 20 · <a href="https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc">ft.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30691"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fmedia%2F2026%2F12%2F---Twas-the-month-before-a-new-county-council-would-be-cast._thumb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Spartanburg County Council in South Carolina unanimously approved the construction of three new data centers during a heated December meeting. The council previously enacted a data center moratorium that included broad exemptions for projects under 65 megawatts, allowing these new developments to proceed along a highway.</p><p>The approvals sparked intense public backlash from local residents and officials who accused the council of circumventing its own rules. Protesters voiced their frustration through anti-data center poetry and sharp criticism before police escorted an outraged citizen from the chambers following the final vote.</p>
 <p>Dec 18 · <a href="https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Canarics GCP Project Temporarily Suspended by Google Over Gemini Terms Violation</h2>
-<a name="story-30671"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHH-1gMsXcAAAkpM.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Canarics, a small voice-agent startup based in Riga, experienced a complete Google Cloud Platform project suspension due to an alleged violation of Gemini service terms. The sudden shutdown disabled critical infrastructure including databases, authentication, and storage, leaving their automated parking and garage phone services temporarily nonfunctional.</p><p>The founders migrated core operations to Azure within hours while appealing the decision. After the incident gained traction on Hacker News, a Google human reviewer restored the project later that evening. The event highlighted risks associated with single-provider cloud reliance and the vulnerability of cloud-based user authentication systems during outages.</p>
-<p>Dec 18 · <a href="https://canarics.com/blog/google-suspended-our-gcp-project">canarics.com</a> | <a href="https://news.ycombinator.com/item?id=50938539">hacker news</a></p>
 <br clear="all" />
 
 ---
