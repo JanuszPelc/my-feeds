@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Chris Siebenmann Argues FOSS &#x27;Stable Versions&#x27; Are Becoming Unviable</h2>
+<p>Chris Siebenmann argues that the system administration model of long-lived stable software versions is collapsing. A flood of security discoveries, funded by corporate bug-hunting investments but not matched by fixing effort, is pushing upstream FOSS maintainers to stop supporting old versions and backports, leaving distributions unable to compensate.</p><p>He predicts administrators will effectively be forced into rolling-release-style upgrades to current versions, with more breakage since organizations have a speed limit on fully tested upgrades. Paying commercial vendors won't help, since fixing vulnerabilities already costs more than finding them; BSDs fare better only by keeping small core systems.</p>
+<p>Dec 21 · <a href="https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore">utcc.utoronto.ca</a> | <a href="https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running">lobsters</a></p>
+<br clear="all" />
+
 <h2>yubikey-agent v0.2.0 Adds Post-Quantum SSH Keys for YubiKeys</h2>
 <a name="story-30887"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.buttondown.email%2Fimages%2Feb72d8b7-dcc5-4526-82f6-ca696f633e4d.jpeg%3Fw%3D960%26fit%3Dmax&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>yubikey-agent v0.2.0 generates small sets of SSH keys instead of a single NIST P-256 key, letting users pick the most secure key each server supports: ssh-mldsa87-p384, ssh-mldsa44-ed25519, or ecdsa-sha2-nistp384. It works with YubiKey 4/5 and the upcoming YubiKey 6, configurable via 'yubikey-agent -setup'. Filippo Valsorda also drafted a spec for storing hybrid keys on PIV applets, sealing per-slot data under a PIN-protected wrapping key, proposed for C2SP inclusion. OpenSSH 10.6 added ssh-mldsa44-ed25519 in October 2026, while ssh-mldsa87-p384 is only on master.</p>
@@ -89,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30745"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rapid7.com%2Fcdn%2Fimages%2Fblt6336edc1ca2cf125%2F6a037034ec3f1be526b1e586%2Ftypes-of-ai-cyberattacks.png%3Fwidth%3D3840%26quality%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Andreessen Horowitz partner and computer scientist Martin Casado argues that the tech industry is well-equipped to handle AI-powered cybersecurity threats, downplaying fears of an impending AI security apocalypse. He contends that while artificial intelligence lowers the barrier for attackers, it simultaneously empowers defenders with equal capabilities to secure systems.</p><p>Drawing on historical parallels to the early internet and the 1988 Morris Worm, Casado views current AI-driven cyber incidents as short-term growing pains similar to Y2K patching. However, he acknowledges that distinct, severe risks remain outside traditional computing, such as the potential development of autonomous AI-powered bioweapons.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>ATor Torrent Swarm Triage Dashboard Launches for Anna&#x27;s Archive</h2>
-<p>ATor is a live health dashboard designed to monitor the torrent swarm of Anna's Archive. The tool tracks torrent states across categories such as dead, critical, endangered, and healthy, providing real-time data to help users identify vulnerable files and support archive preservation efforts.</p><p>The platform includes a seed generator that calculates the most critical torrents fitting a user's available disk space. Users can copy magnet links directly from the interface to seed files in clients like qBittorrent, while contributors can update swarm data by running the open-source Python scraper script.</p>
-<p>Dec 18 · <a href="https://project-elyx.github.io/ATor/">project-elyx.github.io</a> | <a href="https://news.ycombinator.com/item?id=50955002">hacker news</a></p>
 <br clear="all" />
 
 ---
