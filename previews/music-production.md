@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>BLEASS Releases Spectral Gate Free Plug-in</h2>
+<a name="story-30881"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbleass-spectral-gate.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Audio software developer BLEASS has released Spectral Gate, a free audio plug-in designed to split input sound into thousands of individual frequency bands. The processor filters these bands based on adjustable thresholds, enabling precise audio cleanup as well as experimental, robotic sonic textures.</p><p>The plug-in features controls for block size, hop factor, tilt slope, sharpness, attack, and release times. It supports global or mid/side processing, energy compensation, and freeze modes. Compatible with macOS, Windows, Linux, and iOS, the software operates in VST3, AU, AAX, and CLAP formats.</p>
+<p>Dec 21 · <a href="https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70652">kvraudio.com</a> | <a href="https://www.bleass.com/spectral-gate/">bleass.com</a></p>
+<br clear="all" />
+
 <h2>Mastering The Mix Offers BASSROOM Low-End EQ Plugin for Free</h2>
 <a name="story-30843"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0970%2F0050%2Ffiles%2FFeature_Slider_1_1_1dab6a58-6e0c-488e-b831-58110bbc6fc1_530x_crop_top%402x.png%3Fv%3D1610543399&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mastering The Mix has made its BASSROOM low-end equalization plugin temporarily available at no cost. The software, normally retailed at £59, is designed to assist music producers and audio engineers in achieving balanced low frequencies during the mixing and mastering stages.</p><p>The plugin utilizes an intelligent interface with genre-specific targets to guide users in making precise, sonically informed adjustments to their tracks' low end. This temporary promotion provides another opportunity for producers to acquire the professional mastering tool without charge.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30700"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2025%2F09%2FIK-ReSing%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>IK Multimedia is currently offering its LO-FI Punch audio texture plugin for free as part of a promotional newsletter subscription. Normally priced at $99.99, the processor is designed to add grit, saturation, and vintage character to individual tracks, instrument buses, or complete mixes.</p><p>The plugin operates within the T-RackS 6 mixing and mastering ecosystem, where it is already included for users who own higher-tier Pro or Max bundles. This limited-time giveaway provides an accessible option for producers seeking hardware-emulated lo-fi processing without purchasing the broader suite.</p>
 <p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/">bedroomproducersblog.com</a> | <a href="https://ikmultimedia.com/en-us/products/trlofipunch">ikmultimedia.com</a></p>
-<br clear="all" />
-
-<h2>Noiz Audio Releases Free Micrograph Real-Time Time-Stretching Plugin</h2>
-<a name="story-30687"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZLWDpKwOXrM%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Noiz Audio has released Micrograph, a free real-time time-stretching and granular effect plugin for Windows. Designed for sound design and music production, the VST3 plugin allows users to stretch audio up to 32 times its original length without altering its pitch, utilizing a circular interface and adjustable grain parameters.</p><p>The plugin features automatable time controls and supports grain length adjustments for custom textures, though it can lag up to 87 seconds behind the input at standard sample rates. While currently limited to Windows 10 and 11, the developer is considering a macOS port depending on user support.</p>
-<p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/">bedroomproducersblog.com</a> | <a href="https://noizaudio.com/plugins/micrograph/">noizaudio.com</a></p>
 <br clear="all" />
 
 ---
