@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Bun 1.5 Released with Stable Ahead-of-Time Compiler</h2>
+<a name="story-30838"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.devclass.com%2F121002.webp%3FimageId%3D121002%26width%3D960%26height%3D448%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bun 1.5 is now available, introducing a stable ahead-of-time (AOT) compiler that lets developers convert JavaScript and TypeScript applications directly into native machine code. The release incorporates the same compiling technology that substantially reduced memory and CPU usage for Anthropic's Claude Code.</p><p>The update also expands Bun's all-in-one toolset by adding an integrated type checker, linter, formatter, and Vitest-compatible test runner. While AOT compilation delivers significantly faster startup times and lower resource consumption, it comes with minor trade-offs in peak request throughput compared to just-in-time compilation.</p>
+<p>Dec 20 · <a href="https://thenewstack.io/bun-javascript-aot-compiler/">thenewstack.io</a> | <a href="https://bun.com/blog/bun-v1.5">bun.com</a> | <a href="https://news.ycombinator.com/item?id=50967900">hacker news</a></p>
+<br clear="all" />
+
 <h2>KDE Oxygen Labs Experiments With New Desktop Styling Concepts</h2>
 <a name="story-30869"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FO5Cv0z0dqfk%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Oxygen Labs is a new KDE umbrella project hosting experimental desktop work, exploring design concepts such as increased window translucency, expanded gradients, and revamped settings interfaces. The initiative serves as an open testing ground for early styling prototypes and collaborative community feedback on future themes.</p><p>KDE contributor Filip Fila recently showcased early design mockups from the project, highlighting visual features like drop shadows, vertical tabs, textured backgrounds, and a default beige light background color. These rough prototypes are meant to evaluate interface ideas rather than represent finalized software designs.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30786"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.xlwings.org%2F_astro%2Flanding-page.BWhbOI0O_Zuq5je.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Felix Zumstein has released xlwings Studio, an Office.js add-in that allows users to run Python directly inside Excel using WebAssembly and Pyodide. Designed as a modern successor to Excel VBA, the tool combines Python script automation, custom user-defined functions, and event handling within standard workbook files.</p><p>Developed over thirteen years through earlier iterations like classic xlwings and server-side setups, the tool leverages browser sandboxing for security while integrating advanced features like an AI coding assistant, a pytest runner, and static type checking. It aims to match VBA's core strengths while providing modern developer workflows.</p>
 <p>Dec 19 · <a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor">xlwings.org</a> | <a href="https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel">lobsters</a></p>
-<br clear="all" />
-
-<h2>Jonathan Lee Proposes City Wikis to Revive Local Internet Culture</h2>
-<a name="story-30778"><img src="https://wsrv.nl/?url=https%3A%2F%2Fweirdgloop.org%2Fimages%2Fposts%2Fcity-wikis-dumpster-diving.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Jonathan Lee of Weird Gloop has proposed the widespread adoption of city wikis, modeled after the successful DavisWiki project from Davis, California. He argues that community-run local wikis can capture hyper-niche neighborhood knowledge, local legends, hobbies, and practical resources that fail to meet mainstream encyclopedia notability standards.</p><p>Lee plans to spend 2027 developing a dedicated wiki for New York City to test whether modern internet users will engage with cozy, decentralized local spaces. By shifting away from algorithmic feeds toward collaborative documentation, city wikis could recreate the high participation rates seen in historical local web experiments.</p>
-<p>Dec 19 · <a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">weirdgloop.org</a> | <a href="https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50955613">hacker news</a></p>
 <br clear="all" />
 
 ---

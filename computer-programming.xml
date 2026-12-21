@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Bun 1.5 Released with Stable Ahead-of-Time Compiler</title>
+    <link href="https://thenewstack.io/bun-javascript-aot-compiler/" rel="alternate" />
+    <id>https://thenewstack.io/bun-javascript-aot-compiler/::v242</id>
+    <published>2026-12-20T21:55:00+00:00</published>
+    <updated>2026-12-20T21:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.devclass.com%2F121002.webp%3FimageId%3D121002%26width%3D960%26height%3D448%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://thenewstack.io/bun-javascript-aot-compiler/">thenewstack.io</a> | <a href="https://bun.com/blog/bun-v1.5">bun.com</a> | <a href="https://news.ycombinator.com/item?id=50967900">hacker news</a></small></p><hr/><p>Bun 1.5 is now available, introducing a stable ahead-of-time (AOT) compiler that lets developers convert JavaScript and TypeScript applications directly into native machine code. The release incorporates the same compiling technology that substantially reduced memory and CPU usage for Anthropic's Claude Code.</p><p>The update also expands Bun's all-in-one toolset by adding an integrated type checker, linter, formatter, and Vitest-compatible test runner. While AOT compilation delivers significantly faster startup times and lower resource consumption, it comes with minor trade-offs in peak request throughput compared to just-in-time compilation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.devclass.com%2F121002.webp%3FimageId%3D121002%26width%3D960%26height%3D448%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 05:01 UTC | #30838 | t84</small>]]></content>
+  </entry>
+  <entry>
     <title>KDE Oxygen Labs Experiments With New Desktop Styling Concepts</title>
     <link href="https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling" rel="alternate" />
     <id>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling::v242</id>
