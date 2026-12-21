@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Satya Nadella Publishes Essay on AI Cybersecurity Asymmetry and Defense</h2>
+<a name="story-30852"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecuberesearch.com%2Fwp-content%2Fuploads%2FScreenshot-2025-10-01-at-12.31.15%E2%80%AFAM-1024x562.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In an essay examining the intersection of artificial intelligence and cybersecurity, Microsoft executive Satya Nadella argues that rapid AI-driven vulnerability discovery creates a dangerous asymmetry favoring attackers. He warns that automated exploits severely outpace traditional patching cycles, introducing unprecedented fragility across critical digital infrastructures.</p><p>To rebalance offense and defense, Nadella proposes granting defenders trusted early access to advanced AI models, establishing cost-of-compute cyber model systems to prevent an escalating defense tax, and engineering self-healing digital estates. He stresses that society must build these protective structures while managing active technological threats.</p>
+<p>Dec 21 · <a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">snscratchpad.com</a></p>
+<br clear="all" />
+
 <h2>Google Gemini Flaw Exposed Live Chat Titles Across Accounts</h2>
 <a name="story-30872"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2025%2F11%2Fgemini_3_lm_arena_leaderboard-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Paul Koeck discovered a vulnerability in Google Gemini allowing unauthorized users to stream live chat titles and pseudonymous user IDs across accounts. By registering a Punctual subscription watch without authentication, a signed-out browser could access per-user task updates because notifications were incorrectly marked with public ownership.</p><p>Although the data stream did not expose full conversation text or user names, the unauthenticated feed revealed real-time task titles and stable identifiers as prompts were processed. Google acknowledged the report, implemented a fix, and awarded a bounty through its Vulnerability Reward Program following confirmation by the researcher.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30694"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2Fxu.kVDcsxDmeAKpIhk5aKA--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwpri-providence%2F775fb374c4c4f439c01a1bda9da12416&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Accounting firm Deloitte disclosed that a September cyberattack exposed the payroll records of nearly 390,000 U.S. employees. The unauthorized access was detected on September 21, and the company began notifying affected individuals, stating that no client systems or external operations were impacted by the security incident.</p><p>The compromised data includes names, Social Security numbers, dates of birth, compensation details, and banking information or corporate credit card numbers. Deloitte reported the breach to law enforcement and regulatory authorities, while noting that no ransomware group or extortion operation has claimed responsibility for the attack.</p>
 <p>Dec 18 · <a href="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/">bleepingcomputer.com</a></p>
-<br clear="all" />
-
-<h2>AdvancedMD Takes Healthcare Software Offline Over Security Concern</h2>
-<p>Cloud-based healthcare software provider AdvancedMD has taken its systems offline for multiple days following a security concern. The unexpected outage has disrupted electronic health records, e-prescribing, scheduling, and telehealth services for approximately 65,000 practitioners across more than 14,000 medical practices in the United States.</p><p>The incident began when errors emerged during reporting, prompting the company to pause sign-ins as a protective precaution. Third-party integration platforms like Redox temporarily disabled their connections, while affected clinicians relied on manual workarounds, paper schedules, and alternative documentation tools to maintain patient care.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/">techcrunch.com</a> | <a href="https://status.advancedmd.com/">status.advancedmd.com</a></p>
 <br clear="all" />
 
 ---

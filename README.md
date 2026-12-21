@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;Satya Nadella Publishes Essay on AI Cybersecurity Asymmetry and Defense</h2>
+<a name="story-30852"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecuberesearch.com%2Fwp-content%2Fuploads%2FScreenshot-2025-10-01-at-12.31.15%E2%80%AFAM-1024x562.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In an essay examining the intersection of artificial intelligence and cybersecurity, Microsoft executive Satya Nadella argues that rapid AI-driven vulnerability discovery creates a dangerous asymmetry favoring attackers. He warns that automated exploits severely outpace traditional patching cycles, introducing unprecedented fragility across critical digital infrastructures.</p><p>To rebalance offense and defense, Nadella proposes granting defenders trusted early access to advanced AI models, establishing cost-of-compute cyber model systems to prevent an escalating defense tax, and engineering self-healing digital estates. He stresses that society must build these protective structures while managing active technological threats.</p>
+<p>Dec 21 · <a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">snscratchpad.com</a></p>
+<br clear="all" />
+
 <h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;US Senate Passes New Chip Export Controls</h2>
 <a name="story-30845"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQHNjBF6M85LwA%2Ffeedshare-shrink_1280%2FB4EZa5VsEzHwAk-%2F0%2F1746866193642%3Fe%3D2147483647%26v%3Dbeta%26t%3DurI6YeOQNbF8olbv0BiVqaqkpkkZITn6Xx_cgo2LZjk&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. Senate unanimously passed a legislative package establishing new export controls on advanced artificial intelligence chips. The bill incorporates provisions from the AI Overwatch Act, the Chip Security Act, and the Match Act following their removal from a broader defense spending measure.</p><p>The legislation aims to block high-performance AI processors and manufacturing equipment from reaching nations like China and Iran, while requiring companies to track advanced hardware locations. The bill now proceeds to the House of Representatives, where it could receive a vote soon.</p>
@@ -97,12 +103,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;Google AI Researcher Neel Nanda Resigns Over Safety Concerns</h2>
 <p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p>
 <p>Dec 19 · <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></p>
-<br clear="all" />
-
-<h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;Timeline of Nvidia CEO Jensen Huang Affair and Congressional Inquiries</h2>
-<a name="story-30500"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.khoahocdoisong.vn%2Fimages%2F8ac35c26b9ee34ca8e0cd1041be7c18a65a05f284a660115194ea261381b790718cdce39736a23a05df25276552fc8fc%2Fg23g-f4acaayrtk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia co-founder and CEO Jensen Huang faced intense scrutiny, a temporary ouster, and multiple congressional hearings following admissions of extramarital affairs, including one with an executive at Megaspeed, an AI infrastructure firm under federal investigation for illegally diverting advanced U.S. chips to China.</p><p>Despite initial board resistance and national security probes, Huang was reinstated as CEO following high-level political advocacy, prompting Nvidia to overhaul its internal compliance programs and require strict software tracking for foreign cloud customers amid an ongoing U.S.-China technological arms race.</p>
-<p>Dec 19 · <a href="https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/">techcrunch.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo1xzo/nvidias_board_tells_congress_it_had_to_bring/">r/technology</a></p>
 <br clear="all" />
 
 ---
