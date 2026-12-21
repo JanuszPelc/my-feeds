@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Miguel Dorta Details Custom Game Engine Development for Satelital</h2>
+<p>Solo developer Miguel Dorta details the seven-year process of building a custom C++ game engine from scratch for his rule-discovery puzzle game, Satelital. Driven by a desire to understand computer graphics and game technology fundamentals, he constructed his own platform layer, integrated OpenGL and Vulkan, and developed custom level editors.</p><p>Throughout development, Dorta replaced standard library components to improve compile times, implemented live shader reloading to accelerate iteration, and utilized ray marching to achieve a 3D aesthetic using 2D assets. Facing hardware compatibility challenges and performance bottlenecks on integrated GPUs, he optimized his shaders to target the Steam Deck at stable frame rates.</p>
+<p>Dec 21 · <a href="https://www.youtube.com/watch?v=vgLJN18-FWI">youtube.com</a> | <a href="https://spectralorbit.com/blog/satelital_game_engine">spectralorbit.com</a> | <a href="https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my">lobsters</a></p>
+<br clear="all" />
+
 <h2>AlphaTheta HDJ-F9 Headphones Reviewed</h2>
 <a name="story-30846"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Falphatheta-hdj-f9-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The AlphaTheta HDJ-F9 headphones combine professional performance with lifestyle features, retailing for £329. Built around low-latency SonicLink wireless technology and Bluetooth, they offer robust aluminium and silicone construction, fast charging, and powerful 40mm drivers designed for energetic, punchy monitoring in busy club environments.</p><p>However, drawbacks include a lack of active noise cancellation, limited earcup flexibility, and a 2.5mm wired connection. Furthermore, users lacking native SonicLink gear must purchase a separate transmitter, making an already expensive system difficult to recommend universally until compatibility widens and prices decrease.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30661"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.futura-sciences.com%2Fsources%2Fimages%2Factu%2Fgoogle-definition.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google's Google Finance app is now available globally on iPhone, adding AI-powered financial research to the platform. Users can ask finance questions and receive AI-generated answers with links to relevant web sources, such as comparing stocks or getting context on a portfolio. The iOS release follows the standalone Android app that launched in June.</p><p>The app supports portfolio creation and modification synced between mobile and web, insights on asset allocation, concentration risk, and daily performance, plus custom watchlists, breaking news, and interactive charts highlighting key events behind stock moves. The launch positions Google against consumer finance services like Yahoo Finance and trading apps such as Robinhood.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/">blog.google</a></p>
-<br clear="all" />
-
-<h2>OpenAI&#x27;s First Hardware Device Launch Slips to March or April 2027</h2>
-<a name="story-30587"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20260807%2Fv2_af453c611bc94481a598e7b72369ea09%406100851_oswg584822oswg1053oswg495_img_png%3Fx-oss-process%3Dimage%2Fresize%2Cm_mfit%2Cw_600%2Ch_400%2Climit_0%2Fcrop%2Cw_600%2Ch_400%2Cg_center&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI's timeline for its first consumer hardware device has slipped from February 2027 to at least March or April, according to reporting by The Information. The device is expected to be a donut-shaped smart speaker priced above $300. Sam Altman and Greg Brockman are working to stem delays on the long-awaited product.</p><p>The slip extends a schedule that has already moved once: OpenAI abandoned plans for a 2026 reveal, pushing the device to 2027, a change Altman attributed partly to the risk of leaks. The project, designed with Jony Ive, also has the company reportedly exploring corporate uses as it searches for a stronger pitch to business buyers.</p>
-<p>Dec 17 · <a href="https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses">theinformation.com</a></p>
 <br clear="all" />
 
 ---
