@@ -3,7 +3,7 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-21T03:34:00+00:00</updated>
+  <updated>2026-12-21T12:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
@@ -20,8 +20,8 @@
     <link href="https://danclark.org/blog/anthropic-verified-ai-guardrails" rel="alternate" />
     <id>https://danclark.org/blog/anthropic-verified-ai-guardrails::v242</id>
     <published>2026-12-21T02:19:00+00:00</published>
-    <updated>2026-12-21T02:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://danclark.org/blog/anthropic-verified-ai-guardrails">danclark.org</a> | <a href="https://news.ycombinator.com/item?id=50983657">hacker news</a></small></p><hr/><p>Recent announcements from Anthropic reveal a coordinated strategy uniting government oversight, independent safety auditors, and cryptographic tools like FlashProve to regulate advanced artificial intelligence. The approach seeks to establish verifiable checks on frontier models while protecting proprietary weights and commercial secrets.</p><p>The timeline highlights growing momentum behind legal speed limits, embedded evaluations, and cryptographic proof of safety compliance. While technical and operational gaps remain, these initiatives indicate a shift toward standardized compliance frameworks and restricted access structures for future frontier systems.</p><hr/><small>21 Dec 2026, 10:54 UTC | #30893</small>]]></content>
+    <updated>2026-12-21T12:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://danclark.org/blog/anthropic-verified-ai-guardrails">danclark.org</a> | <a href="https://news.ycombinator.com/item?id=50983657">hacker news</a></small></p><hr/><p>Recent announcements from Anthropic reveal a coordinated strategy uniting government oversight, independent safety auditors, and cryptographic tools like FlashProve to regulate advanced artificial intelligence. The approach seeks to establish verifiable checks on frontier models while protecting proprietary weights and commercial secrets.</p><p>The timeline highlights growing momentum behind legal speed limits, embedded evaluations, and cryptographic proof of safety compliance. While technical and operational gaps remain, these initiatives indicate a shift toward standardized compliance frameworks and restricted access structures for future frontier systems.</p><hr/><small>21 Dec 2026, 10:54 UTC | #30893 | h50</small>]]></content>
   </entry>
   <entry>
     <title>US Senate Passes New Chip Export Controls</title>
