@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Epic Games Updates Terms of Service to Prohibit AI Training on Game Data</h2>
+<a name="story-30895"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZ-LH6RXgAAdvMb%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Epic Games has updated its terms of service to explicitly prohibit users from utilizing game content from titles like Fortnite and Rocket League for generative artificial intelligence training. The revised agreement, which takes effect on January 21, 2027, bars both direct code extraction and prompt-based input methods for AI models.</p><p>The policy update contrasts with recent statements from company executives who expressed strong support for adopting generative AI in game development. Additionally, the revised terms hold parents and legal guardians fully responsible for all account activities, purchases, and redemptions conducted by minors on the platform.</p>
+<p>Dec 21 · <a href="https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data">pcmag.com</a> | <a href="https://legal.epicgames.com/epicgames/tos/preview?eulaKey=preview_epicgames_tos">legal.epicgames.com</a> | <a href="https://www.reddit.com/r/Games/comments/1yq6j40/epic_games_set_to_ban_ai_training_on_its_products/">r/Games</a></p>
+<br clear="all" />
+
 <h2>China AI Industry Faces Widening Performance Gap and Stock Declines After US Curbs</h2>
 <a name="story-30886"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiwiki.com%2Fforum%2Fattachments%2F1770648237418-png.4183%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>China's artificial intelligence sector is experiencing a severe downturn as United States export controls on advanced chips and model distillation begin to widen the technological performance gap. The restrictions have significantly hindered domestic developers' ability to keep pace with increasingly powerful American AI models, dampening industry growth.</p><p>Market confidence has plummeted correspondingly, with shares of prominent Chinese AI startups such as Z.ai and MiniMax falling roughly 80 percent from their peak valuations. These setbacks highlight the deepening impact of foreign trade restrictions on China's high-tech ambitions and its long-term competitiveness in foundational AI development.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30724"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgagadget.com%2Fmedia%2Fpost_big2%2Fgenerated_27yQ2xF.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An air traffic controller whistleblower has warned Congress that the Federal Aviation Administration's rapid nationwide rollout of a new artificial intelligence routing tool is confusing controllers and introducing significant flight safety risks. The disclosure highlights growing tensions over the integration of automated aviation technologies.</p><p>The system, known as SMART, is designed to reduce delays by optimizing airspace management. However, critics argue the accelerated deployment bypassed necessary safety validations, leaving personnel struggling to manage system conflicts and prompting calls for federal oversight and enhanced scrutiny.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>US Judge Cuts Apple Patent Infringement Verdict to $2 in TOT Power Control Case</h2>
-<p>A US federal judge reduced a $110.7 million jury verdict against Apple for infringing a 3G wireless communications patent held by Spain's TOT Power Control down to just $2. The judge ruled that the original damages award was speculative and relied heavily on value from patents Apple did not infringe.</p><p>The jury's underlying finding that Apple infringed the 3G patent remains in place despite the dramatic reduction in financial penalties. This ruling highlights ongoing legal battles over telecommunications intellectual property and the stringent evidentiary standards required to substantiate complex financial damages in federal patent infringement disputes.</p>
-<p>Dec 18 · <a href="https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/">reuters.com</a> | <a href="https://news.ycombinator.com/item?id=50957183">hacker news</a></p>
 <br clear="all" />
 
 ---
