@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>RiverFlux Audio Releases Magnetic Matter Free Saturation Plugin</h2>
+<a name="story-30929"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FuoEO0pWJYqQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>RiverFlux Audio has released Magnetic Matter, a free saturation plugin that simulates the physical properties of magnetic recording media. Users can control parameters like low-end saturation capacity, magnetic field drive, remanence memory effects, and multi-pass cassette dubbing simulations to shape their audio tracks creatively.</p><p>The plugin includes 40 built-in presets, an auto-gain matching function, and a delta monitoring button for precise signal comparison. It is available for Windows, macOS, and Linux across VST3, CLAP, AAX, and AU formats, requiring users to enter a zero-price amount at checkout.</p>
+<p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/">bedroomproducersblog.com</a> | <a href="https://shop.riverfluxaudio.com/l/magnetic-matter">shop.riverfluxaudio.com</a></p>
+<br clear="all" />
+
+<h2>Hooktheory Releases Hookpad 3 Songwriting Plugin for Windows and macOS</h2>
+<a name="story-30930"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fw_Vq_AmUGuY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hookpad 3 adds a DAW plugin to Hooktheory's browser-based songwriting app, letting users write chord progressions with the number keys and route audio into the plugin's sidechain. Chords stay tied to scale degrees, so transposing from C major to A major keeps the same numbers and colors. Audio to Notes turns a solo vocal into an editable melody.</p><p>The By Notes tool suggests chords containing a chosen pitch with hover preview, and TheoryTab offers over 80,000 song analyses playable at project tempo and key. The plugin syncs to DAW tempo, sends MIDI to virtual instruments, and exports finished progressions as MIDI. Creator costs $99; Producer, needed for plugin and MIDI, is $149 with a seven-day trial. VST3 on Windows, VST3/AU on macOS.</p>
+<p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/">bedroomproducersblog.com</a> | <a href="https://hooktheory.com/hookpad-3">hooktheory.com</a></p>
+<br clear="all" />
+
 <h2>Waves Offers Curves Equator Resonance Suppressor Free for 72 Hours</h2>
 <a name="story-30920"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhzmusiclatin.com%2Fwp-content%2Fuploads%2F2025%2F10%2FWaves-Curves-Equator-600x600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Waves is offering its Curves Equator resonance suppressor plugin for free over a 72-hour promotional period. Normally priced at $79, the plugin is designed to tame harsh frequencies in vocal recordings or clear space in dense mixes by analyzing audio sections and automatically lowering problematic peaks using a threshold curve.</p><p>The software includes a learn function and a sidechain routing option that lets users unmask instruments like guitars against a lead vocal. Available in VST3, AAX, and AU formats alongside a zero-latency live version, the plugin requires a Waves user account and the Waves Central installation application to claim and activate.</p>
@@ -82,18 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30781"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fnaturalpiano-screenshot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>HoRNet has released Natural Piano, a virtual instrument that generates sound using a real-time physical model rather than recorded samples. It features a 320-mode soundboard, sympathetic resonance, and twelve physical behaviour and timbre controls across upright, medium grand, and concert grand model families.</p><p>The plugin includes 21 factory presets, a ray-traced room stage powered by the Spaces MK2 engine, and a four-band stereo parametric EQ. Priced at €35.99, it is available for macOS and Windows in VST3, AUv2, and AAX formats, with a 40% discount offered to Complete Bundle owners.</p>
 <p>Dec 19 · <a href="https://www.kvraudio.com/news/hornet-releases-natural-piano---physically-modelled-piano-instrument-70699?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70699">kvraudio.com</a> | <a href="https://www.hornetplugins.com/plugins/hornet-natural-piano/">hornetplugins.com</a></p>
-<br clear="all" />
-
-<h2>W. A. Production Releases Monstrum Bass Growler Plugin</h2>
-<a name="story-30780"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fmonstrum_1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>W. A. Production has released Monstrum, a bass growl effect processor designed for macOS and Windows. The plugin combines FM synthesis, resonant formant filtering, and character controls into an intuitive interface featuring an XY pad to shape aggressive bass sounds quickly.</p><p>Monstrum includes five formant filters, eight character parameters, and pitch-tracked FM to transform simple waveforms into complex, talkative bass textures. Available in VST2, VST3, AU, and AAX formats, the processor is offered at an introductory price through January 7, 2027.</p>
-<p>Dec 19 · <a href="https://www.kvraudio.com/news/w-a-production-releases-monstrum-bass-growler-plug-in-70694?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70694">kvraudio.com</a> | <a href="https://www.waproduction.com/plugins/view/monstrum">waproduction.com</a></p>
-<br clear="all" />
-
-<h2>Algoriffix Updates Transkr to v4.3 with MIDI CC Output</h2>
-<a name="story-30779"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.algoriffix.com%2Fassets%2Fpiano_roll-chords-BlFGZCgP.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Algoriffix has released version 4.3 of Transkr, its real-time audio-to-MIDI plug-in and standalone application. The update introduces the ability to transmit detected tempo, key, and chord information as MIDI CC messages, allowing external hardware and software to dynamically follow incoming musical performances.</p><p>Additional improvements in version 4.3 include automatic listening resumption upon project launch, dynamic vocal expression tracking for sung notes, enhanced chord and key detection stability, and slightly reduced latency. These refinements aim to provide more reliable real-time tracking for generative systems and live backing tracks.</p>
-<p>Dec 19 · <a href="https://www.kvraudio.com/news/algoriffix-updates-transkr-to-v4-3-with-midi-cc-output-70697?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70697">kvraudio.com</a> | <a href="https://www.algoriffix.com/transkr">algoriffix.com</a></p>
 <br clear="all" />
 
 ---

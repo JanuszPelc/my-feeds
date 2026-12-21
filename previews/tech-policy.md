@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Democratic Lawmakers Praise Timothée Chalamet&#x27;s SNL Plea for AI Guardrails</h2>
+<a name="story-30896"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F67966d94eb4be2fff9a22bc9%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Democratic lawmakers, including incoming Senate Majority Leader Chuck Schumer and Senator Elizabeth Warren, praised actor Timothée Chalamet following his appeal on "Saturday Night Live" for government-imposed artificial intelligence guardrails. The lawmakers echoed his concerns, arguing that the technology poses significant safety risks and requires urgent federal oversight.</p><p>The bipartisan endorsement follows recent legislative efforts in Congress to establish artificial intelligence safeguards and comes amid growing public anxiety over tech industry practices, security vulnerabilities, and existential threats. Lawmakers emphasized that technology companies cannot be trusted to self-regulate, signaling a push for new statutory measures.</p>
+<p>Dec 21 · <a href="https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716">nbcnews.com</a></p>
+<br clear="all" />
+
 <h2>Epic Games Updates Terms of Service to Prohibit AI Training on Game Data</h2>
 <a name="story-30895"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZ-LH6RXgAAdvMb%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Epic Games has updated its terms of service to explicitly prohibit users from utilizing game content from titles like Fortnite and Rocket League for generative artificial intelligence training. The revised agreement, which takes effect on January 21, 2027, bars both direct code extraction and prompt-based input methods for AI models.</p><p>The policy update contrasts with recent statements from company executives who expressed strong support for adopting generative AI in game development. Additionally, the revised terms hold parents and legal guardians fully responsible for all account activities, purchases, and redemptions conducted by minors on the platform.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30743"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.isbtech.pl%2Fwp-content%2Fuploads%2F2024%2F07%2FNVIDIA-AI-Enterprise.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Corp.'s board informed Senator Cory Booker that Treasury Secretary Scott Bessent and Director of National Intelligence Jay Clayton spoke with directors about national security considerations. The discussions took place while the company was weighing the reinstatement of Jensen Huang as its chief executive officer.</p><p>The disclosure came in response to congressional inquiries regarding federal communications and potential administration intervention surrounding leadership changes at the chipmaker. The board previously stated it moved to reinstate Huang because no clear successor was available to lead the company.</p>
 <p>Dec 19 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzYzNDg1NiwiZXhwIjoxNzk4MjM5NjU2LCJhcnRpY2xlSWQiOiJUUTk3Sk5UOTZPU08wMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.OGay902D1TsWDR_yb7T19-xlNGwoEoAdlUOE8uL8eR0">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Whistleblower Alleges FAA&#x27;s SMART AI Tool Jeopardizes Flight Safety</h2>
-<a name="story-30724"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgagadget.com%2Fmedia%2Fpost_big2%2Fgenerated_27yQ2xF.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An air traffic controller whistleblower has warned Congress that the Federal Aviation Administration's rapid nationwide rollout of a new artificial intelligence routing tool is confusing controllers and introducing significant flight safety risks. The disclosure highlights growing tensions over the integration of automated aviation technologies.</p><p>The system, known as SMART, is designed to reduce delays by optimizing airspace management. However, critics argue the accelerated deployment bypassed necessary safety validations, leaving personnel struggling to manage system conflicts and prompting calls for federal oversight and enhanced scrutiny.</p>
-<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

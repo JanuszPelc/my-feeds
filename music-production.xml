@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-21T14:39:00+00:00</updated>
+  <updated>2026-12-21T15:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>RiverFlux Audio Releases Magnetic Matter Free Saturation Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/::v242</id>
+    <published>2026-12-21T15:56:00+00:00</published>
+    <updated>2026-12-21T15:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FuoEO0pWJYqQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/">bedroomproducersblog.com</a> | <a href="https://shop.riverfluxaudio.com/l/magnetic-matter">shop.riverfluxaudio.com</a></small></p><hr/><p>RiverFlux Audio has released Magnetic Matter, a free saturation plugin that simulates the physical properties of magnetic recording media. Users can control parameters like low-end saturation capacity, magnetic field drive, remanence memory effects, and multi-pass cassette dubbing simulations to shape their audio tracks creatively.</p><p>The plugin includes 40 built-in presets, an auto-gain matching function, and a delta monitoring button for precise signal comparison. It is available for Windows, macOS, and Linux across VST3, CLAP, AAX, and AU formats, requiring users to enter a zero-price amount at checkout.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FuoEO0pWJYqQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 21:14 UTC | #30929</small>]]></content>
+  </entry>
+  <entry>
+    <title>Hooktheory Releases Hookpad 3 Songwriting Plugin for Windows and macOS</title>
+    <link href="https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/::v242</id>
+    <published>2026-12-21T15:50:00+00:00</published>
+    <updated>2026-12-21T15:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fw_Vq_AmUGuY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/">bedroomproducersblog.com</a> | <a href="https://hooktheory.com/hookpad-3">hooktheory.com</a></small></p><hr/><p>Hookpad 3 adds a DAW plugin to Hooktheory's browser-based songwriting app, letting users write chord progressions with the number keys and route audio into the plugin's sidechain. Chords stay tied to scale degrees, so transposing from C major to A major keeps the same numbers and colors. Audio to Notes turns a solo vocal into an editable melody.</p><p>The By Notes tool suggests chords containing a chosen pitch with hover preview, and TheoryTab offers over 80,000 song analyses playable at project tempo and key. The plugin syncs to DAW tempo, sends MIDI to virtual instruments, and exports finished progressions as MIDI. Creator costs $99; Producer, needed for plugin and MIDI, is $149 with a seven-day trial. VST3 on Windows, VST3/AU on macOS.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fw_Vq_AmUGuY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 21:11 UTC | #30930</small>]]></content>
+  </entry>
   <entry>
     <title>Waves Offers Curves Equator Resonance Suppressor Free for 72 Hours</title>
     <link href="https://bedroomproducersblog.com/2026/12/21/waves-79-curves-equator-free/" rel="alternate" />

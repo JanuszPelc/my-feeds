@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Democratic Lawmakers Praise Timothée Chalamet&#x27;s SNL Plea for AI Guardrails</h2>
+<a name="story-30896"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F67966d94eb4be2fff9a22bc9%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Democratic lawmakers, including incoming Senate Majority Leader Chuck Schumer and Senator Elizabeth Warren, praised actor Timothée Chalamet following his appeal on "Saturday Night Live" for government-imposed artificial intelligence guardrails. The lawmakers echoed his concerns, arguing that the technology poses significant safety risks and requires urgent federal oversight.</p><p>The bipartisan endorsement follows recent legislative efforts in Congress to establish artificial intelligence safeguards and comes amid growing public anxiety over tech industry practices, security vulnerabilities, and existential threats. Lawmakers emphasized that technology companies cannot be trusted to self-regulate, signaling a push for new statutory measures.</p>
+<p>Dec 21 · <a href="https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716">nbcnews.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Nscale Suffered Structural Collapse at West Virginia Data Center Before Pause</h2>
 <p>Nscale experienced a structural collapse of a steel frame at its Monarch Compute Campus data center in West Virginia, occurring just days before the company paused construction on the site. The halted development, intended to support Anthropic, has faced setbacks due to financing and environmental challenges.</p><p>Drone footage and sources revealed that high winds caused beams to fall onto equipment during the incident, though no workers were injured. The temporary work stoppage highlights broader capital constraints in AI infrastructure projects, with Nscale anticipating project financing to resume in early 2027.</p>
 <p>Dec 21 · <a href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509">ft.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30802"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUMIG4KnM8xw%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The MIT + NO CLAUDE License (MITNC-1.0) is a new source-available license that provides MIT-style permissive terms for everyone while explicitly excluding Anthropic, PBC. Created in response to Anthropic's restrictions on public AI pretraining research, the license prohibits the company and its affiliates from using covered code, research, and datasets.</p><p>Independent developers and third-party companies retain full freedom to use, modify, and distribute licensed works. Because the Open Source Definition forbids restrictions targeting specific organizations, MITNC-1.0 is classified as source-available rather than official open source. The repository provides instructions for adopting the license and blocking Anthropic crawlers on self-hosted sites.</p>
 <p>Dec 20 · <a href="https://github.com/the-shop/mitnc">github.com</a> | <a href="https://news.ycombinator.com/item?id=50966598">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;Federal Aviation Administration Explores Artificial Intelligence for High-Altitude Air Traffic Management</h2>
-<a name="story-30762"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.nasa.gov%2Fwp-content%2Fuploads%2F2026%2F02%2Facd25-0110-018.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Federal Aviation Administration officials are reportedly planning to introduce artificial intelligence tools to directly manage high-altitude aircraft. According to recent reports, a senior agency official outlined initiatives at a November meeting to shift certain air traffic control responsibilities to autonomous software systems.</p><p>The initiative expands upon ongoing airspace modernization efforts, such as the SMART airspace tool developed by Air Space Intelligence. While regulatory leaders maintain that human oversight remains central to aviation safety, these developments signal a significant shift toward integrating machine intelligence into critical traffic management operations.</p>
-<p>Dec 19 · <a href="https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
