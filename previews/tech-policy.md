@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>SchoolDash Analysis Shows 32 Percent of English Secondary Schools Have Substantive AI Policies</h2>
+<a name="story-30861"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.twinkl.co.uk%2Ftw1n%2Fimage%2Fprivate%2Ft_630_eco%2Fimage_repo%2F70%2F5c%2Ft-i-1706529732-ai-school-policy_ver_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An analysis by education data firm SchoolDash of over 6,300 secondary schools and colleges in England revealed that only 32% published substantive artificial intelligence policies on their websites. While 88% mentioned AI in some capacity, most of these online references focused on safeguarding warnings or exam regulations rather than comprehensive everyday classroom guidance.</p><p>Fewer than 1% of the examined institutions reported implementing an outright ban on artificial intelligence tools. Educators and analysts emphasize a persistent gap between students rapidly adopting generative AI and the lack of robust institutional frameworks, prompting urgent calls for clearer direction from educational authorities.</p>
+<p>Dec 21 · <a href="https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee">ft.com</a> | <a href="https://www.schooldash.com/blog-2612.html">schooldash.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Strategy Combines Legal AI Guardrails and Cryptographic Verification</h2>
 <p>Recent announcements from Anthropic reveal a coordinated strategy uniting government oversight, independent safety auditors, and cryptographic tools like FlashProve to regulate advanced artificial intelligence. The approach seeks to establish verifiable checks on frontier models while protecting proprietary weights and commercial secrets.</p><p>The timeline highlights growing momentum behind legal speed limits, embedded evaluations, and cryptographic proof of safety compliance. While technical and operational gaps remain, these initiatives indicate a shift toward standardized compliance frameworks and restricted access structures for future frontier systems.</p>
 <p>Dec 21 · <a href="https://danclark.org/blog/anthropic-verified-ai-guardrails">danclark.org</a> | <a href="https://news.ycombinator.com/item?id=50983657">hacker news</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30749"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pandasecurity.com%2Fen%2Fmediacenter%2Fsrc%2Fuploads%2F2022%2F11%2Fip-address.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The German Bundestag passed a government bill requiring internet access providers to store users' IP addresses and associated names for three months. Supported by the CDU/CSU and SPD coalition, the legislation aims to assist police and judicial authorities in prosecuting serious crimes and combating digital abuse.</p><p>Opposition parties including the AfD, Greens, and The Linke strongly criticized the measure as unconstitutional mass surveillance with significant abuse potential. The legislative package also introduces safeguards for professional secrecy holders and exempts non-commercial networks like community Wi-Fi from the storage obligation.</p>
 <p>Dec 18 · <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">bundestag.de</a> | <a href="https://news.ycombinator.com/item?id=50950000">hacker news</a></p>
-<br clear="all" />
-
-<h2>Nvidia Requires AI Cloud Providers to Vet Downstream Customers Under New Compliance Rules</h2>
-<a name="story-30683"><img src="https://wsrv.nl/?url=https%3A%2F%2Flearn-more.supermicro.com%2Fhs-fs%2Fhubfs%2Fundefined-1.gif%3Fwidth%3D624%26height%3D352%26name%3Dundefined-1.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Following new U.S. export restrictions targeting remote access to advanced artificial intelligence chips, Nvidia is requiring neocloud providers to police their downstream users. Internal compliance documents show the chipmaker is asking compute providers to report suspected export violations, vet secondary clients, and supply detailed verification records upon request.</p><p>The measures reflect mounting regulatory scrutiny following revelations that advanced Nvidia hardware reached restricted markets like China through multi-layered supply chains. Industry participants report that the heightened due diligence, alongside required government licenses, is significantly extending equipment procurement timelines and complicating sales across overseas data center markets.</p>
-<p>Dec 18 · <a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">cnbc.com</a></p>
 <br clear="all" />
 
 ---
