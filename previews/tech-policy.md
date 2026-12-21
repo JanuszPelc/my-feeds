@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Singapore to Take Further Action Against Megaspeed; Inspector Appointed to Examine Chip Firms, Says Shanmugam</h2>
+<p>Senior Minister K Shanmugam said the Attorney-General's Chambers has found a legal basis for potentially further action against cloud computing firm Megaspeed, which may be announced within days. He also confirmed the government will appoint a Companies Act inspector to examine Megaspeed and several related chip-industry companies, with powers going "well beyond" a criminal investigation.</p><p>Second Minister for Finance Indranee Rajah appointed veteran liquidator Nicky Tan Ng Kuang on Sunday to investigate Megaspeed and three related firms — Monster Investment, Aurica and Luxuriate Your Life — reporting findings to her. Shanmugam said possible new legislation against chip transshipment remains "work in progress", rejected claims that chips illegally transit Singapore, and noted Megaspeed operates no data centre locally.</p>
+<p>Dec 21 · <a href="https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761">channelnewsasia.com</a></p>
+<br clear="all" />
+
 <h2>SchoolDash Analysis Shows 32 Percent of English Secondary Schools Have Substantive AI Policies</h2>
 <a name="story-30861"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.twinkl.co.uk%2Ftw1n%2Fimage%2Fprivate%2Ft_630_eco%2Fimage_repo%2F70%2F5c%2Ft-i-1706529732-ai-school-policy_ver_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis by education data firm SchoolDash of over 6,300 secondary schools and colleges in England revealed that only 32% published substantive artificial intelligence policies on their websites. While 88% mentioned AI in some capacity, most of these online references focused on safeguarding warnings or exam regulations rather than comprehensive everyday classroom guidance.</p><p>Fewer than 1% of the examined institutions reported implementing an outright ban on artificial intelligence tools. Educators and analysts emphasize a persistent gap between students rapidly adopting generative AI and the lack of robust institutional frameworks, prompting urgent calls for clearer direction from educational authorities.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30723"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets1.cbsnewsstatic.com%2Fhub%2Fi%2Fr%2F2026%2F02%2F28%2F0e8c7a14-bbe3-43f1-a548-31320a7f2239%2Fthumbnail%2F1240x698%2F24ca5e52b271db206f612c56931ce963%2Fflock-automatic-license-plate-reader.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Flock Safety announced it will permanently delete automatic license plate reader audit logs dating before January 1, 2025, starting on January 1, 2027. The company is changing its default data retention policy to a two-year limit, citing varying state legal requirements regarding police search records.</p><p>These audit logs have previously allowed journalists and researchers to expose instances of police misusing the camera network for personal stalking, tracking abortions, or unauthorized lookups for federal immigration enforcement. While law enforcement can use bulk export tools to save records, critics warn the deletion hampers oversight.</p>
 <p>Dec 18 · <a href="https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/">404media.co</a> | <a href="https://www.flocksafety.com/blog/updating-lpr-and-video-audit-log-retention?ref=404media.co">flocksafety.com</a></p>
-<br clear="all" />
-
-<h2>Deutscher Bundestag Passes IP Address Storage Law</h2>
-<a name="story-30749"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pandasecurity.com%2Fen%2Fmediacenter%2Fsrc%2Fuploads%2F2022%2F11%2Fip-address.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The German Bundestag passed a government bill requiring internet access providers to store users' IP addresses and associated names for three months. Supported by the CDU/CSU and SPD coalition, the legislation aims to assist police and judicial authorities in prosecuting serious crimes and combating digital abuse.</p><p>Opposition parties including the AfD, Greens, and The Linke strongly criticized the measure as unconstitutional mass surveillance with significant abuse potential. The legislative package also introduces safeguards for professional secrecy holders and exempts non-commercial networks like community Wi-Fi from the storage obligation.</p>
-<p>Dec 18 · <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">bundestag.de</a> | <a href="https://news.ycombinator.com/item?id=50950000">hacker news</a></p>
 <br clear="all" />
 
 ---
