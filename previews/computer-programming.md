@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>GNU Guix Deployed on Top-500 Supercomputer Adastra</h2>
+<a name="story-30943"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhpc.guix.info%2Fstatic%2Fimages%2Fblog%2Fwith-or-without-guix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>GNU Guix is now available on Adastra, a 100 PFlop/s supercomputer operated by CINES in France. This deployment was made possible by the introduction of the rootless daemon in Guix 1.5.0, meeting stringent security requirements for running without root privileges.</p><p>The integration relies on a collaborative effort between CINES and NumPEx engineers to support Adastra's AMD CPUs, AMD GPUs, and Slingshot interconnect. Users can now leverage Guix tools like `guix shell` and `guix time-machine` alongside traditional module commands to manage reproducible software stacks.</p>
+<p>Dec 21 · <a href="https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/">hpc.guix.info</a> | <a href="https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer">lobsters</a></p>
+<br clear="all" />
+
 <h2>Igalia Updates HTML Specification and Servo Engine Focus Behavior</h2>
 <p>During a performance investigation of the Speedometer benchmark in the Servo web engine, developers discovered that redundant focus calls were triggering unnecessary layouts and scrolling. While other browsers skip these calls for already-focused elements, Servo strictly followed the HTML specification, which mandated running full focusing and scrolling steps every time.</p><p>To resolve this, Igalia updated Servo and submitted a pull request to the WHATWG HTML specification to skip scrolling and focus indication when an element is already focused. This change reduced benchmark iteration times significantly, while a separate WebKit interop bug involving focus and scrollTo was also identified and fixed.</p>
 <p>Dec 21 · <a href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/">blogs.igalia.com</a> | <a href="https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50988234">hacker news</a></p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30805"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fapi-development%2Fsemantic-versioning-major-minor-patch.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nokogiri maintainer Mike Dalessio argues that Semantic Versioning is unsustainable in the age of AI and security vulnerabilities. He announces that Nokogiri and other libraries he helps maintain will abandon SemVer in favor of monotonically increasing version numbers, shipping all changes directly from the main branch without backports.</p><p>Dalessio explains that AI agents make frequent dependency updates cheap, while zero-day exploits make delayed updates an existential risk, inverting the traditional economics of software versioning. He emphasizes that developers must invest in rapid upgrade capabilities instead of relying on maintainers to manage complex release branches and breaking changes.</p>
 <p>Dec 19 · <a href="https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html">mike.daless.io</a> | <a href="https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50966255">hacker news</a></p>
-<br clear="all" />
-
-<h2>Are We Over Electron Yet Tracker Details Desktop App Framework Migrations</h2>
-<p>The Are We Over Electron Yet tracker monitors desktop applications transitioning away from the Electron framework, showing that approximately 31.6 percent of tracked apps have migrated. Major software projects either continue utilizing Electron for cross-platform consistency or gradually adopt native technologies like Rust, GPUI, and Webview2 to improve performance and reduce resource consumption.</p><p>While prominent tools such as Visual Studio Code, Slack, and Obsidian maintain their Electron architectures for shared web components and rapid feature deployment, others like WhatsApp, Xbox, and Unity Hub have successfully shifted to native frameworks. These migrations highlight ongoing industry debates balancing development speed against memory efficiency and startup times.</p>
-<p>Dec 19 · <a href="https://areweoverelectronyet.com">areweoverelectronyet.com</a> | <a href="https://lobste.rs/s/pxroda/are_we_over_electron_yet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50967898">hacker news</a></p>
 <br clear="all" />
 
 ---

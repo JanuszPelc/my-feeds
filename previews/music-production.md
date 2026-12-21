@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Waves Offers Curves Equator Resonance Suppressor Free for 72 Hours</h2>
+<a name="story-30920"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhzmusiclatin.com%2Fwp-content%2Fuploads%2F2025%2F10%2FWaves-Curves-Equator-600x600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Waves is offering its Curves Equator resonance suppressor plugin for free over a 72-hour promotional period. Normally priced at $79, the plugin is designed to tame harsh frequencies in vocal recordings or clear space in dense mixes by analyzing audio sections and automatically lowering problematic peaks using a threshold curve.</p><p>The software includes a learn function and a sidechain routing option that lets users unmask instruments like guitars against a lead vocal. Available in VST3, AAX, and AU formats alongside a zero-latency live version, the plugin requires a Waves user account and the Waves Central installation application to claim and activate.</p>
+<p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/waves-79-curves-equator-free/">bedroomproducersblog.com</a> | <a href="https://www.waves.com/account/free-curves-equator">waves.com</a></p>
+<br clear="all" />
+
 <h2>AlphaTheta DJM-A7 Four-Channel Mixer Reviewed</h2>
 <a name="story-30904"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Falphatheta-djm-a7-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The AlphaTheta DJM-A7 is a four-channel DJ mixer designed as a more compact and affordable alternative to the flagship DJM-A9. Priced at £1,369, it features a familiar professional layout that is roughly 19 percent smaller and significantly lighter than its larger sibling, targeting DJs who need space-saving booth setups.</p><p>Key additions include Master Texture tonal controls, a new Split Filter effect, and built-in SonicLink wireless technology. However, the mixer streamlines several features by reducing the onboard BEAT FX selection to six options, removing analogue send and return connections, and routing microphones through standard channels instead of a dedicated strip.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30779"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.algoriffix.com%2Fassets%2Fpiano_roll-chords-BlFGZCgP.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Algoriffix has released version 4.3 of Transkr, its real-time audio-to-MIDI plug-in and standalone application. The update introduces the ability to transmit detected tempo, key, and chord information as MIDI CC messages, allowing external hardware and software to dynamically follow incoming musical performances.</p><p>Additional improvements in version 4.3 include automatic listening resumption upon project launch, dynamic vocal expression tracking for sung notes, enhanced chord and key detection stability, and slightly reduced latency. These refinements aim to provide more reliable real-time tracking for generative systems and live backing tracks.</p>
 <p>Dec 19 · <a href="https://www.kvraudio.com/news/algoriffix-updates-transkr-to-v4-3-with-midi-cc-output-70697?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70697">kvraudio.com</a> | <a href="https://www.algoriffix.com/transkr">algoriffix.com</a></p>
-<br clear="all" />
-
-<h2>sonicLAB Releases StarWaves 3</h2>
-<a name="story-30782"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fp1-copy.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>sonicLAB has released StarWaves 3, an advanced audiovisual instrument that transforms three-dimensional scenes into playable environments constructed from audio samples. Moving emitters project laser beams and particles onto customizable sample platforms, triggering specific audio slices upon impact to create dynamic, interactive electronic soundscapes.</p><p>The updated software introduces comprehensive 3D editing tools, signal routing via portals, waveform editing with manual slice markers, and expanded collision behaviors. It also features binaural headphone monitoring, MIDI and OSC output for external hardware control, and a redesigned remote application for digital audio workstations.</p>
-<p>Dec 19 · <a href="https://www.kvraudio.com/news/soniclab-releases-starwaves-3-70701?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70701">kvraudio.com</a> | <a href="https://www.sonic-lab.com/starwaves">sonic-lab.com</a></p>
 <br clear="all" />
 
 ---

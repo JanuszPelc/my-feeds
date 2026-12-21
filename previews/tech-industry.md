@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon Partners with AI Agent Instinct for Product Browsing via Alexa for Shopping</h2>
+<a name="story-30913"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdownload-1.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon has reached a partnership agreement with AI agent developer Instinct, allowing the assistant to browse Amazon's extensive product catalog and provide personalized recommendations to users across the United States via messaging platforms like iMessage and RCS without requiring a prior account login.</p><p>Although the integration uses Amazon's Shopping Model Context Protocol to drive lead generation, users cannot complete purchases directly through Instinct. When checking out, individuals receive a link directing them to transition their conversation over to Alexa for Shopping on Amazon to finalize transactions.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/">techcrunch.com</a> | <a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping?utm_source=rss">aboutamazon.com</a></p>
+<br clear="all" />
+
 <h2>Kira Raises $35 Million Series B to Build an AI Operating System for Schools</h2>
 <a name="story-30878"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffortune.com%2Fimg-assets%2Fwp-content%2Fuploads%2F2026%2F12%2Fkira-cofounders-agrawal-pasinetti.jpg%3Fformat%3Dwebp%26w%3D1440%26quality%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Kira, the education startup cofounded in 2022 by Stanford MBA Andrea Pasinetti and Jagriti Agrawal, has raised a $35 million Series B led by NEA and Solari Capital, with Pearson Ventures, ECMC, AI Fund, Alumni Ventures and Deborah Quazzo participating. Total funding reaches $57.5 million.</p><p>Pasinetti says ARR grew fivefold in eight months to eight figures, with net revenue retention near 300% and about 80% of rostered students active on a typical weekday. His thesis: AI should calibrate schoolwork difficulty per student, not replace teachers. El Salvador's ministry scaled a 20,000-learner pilot to roughly 1,500 schools, though President Nayib Bukele disputes the PISA results' framing. Founding board chair Andrew Ng calls chatbots 'terrible for learning.'</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Micron Advances $100 Billion AI Chip Megafab Project in Upstate New York</h2>
 <p>Micron is advancing a $100 billion megafab project in Clay, New York, to manufacture advanced memory chips for artificial intelligence. Supported by federal and state subsidies, the multi-decade undertaking aims to revitalize a Rust Belt region historically impacted by industrial closures and economic decline.</p><p>While local officials anticipate thousands of permanent jobs and significant economic growth, the rapid development has triggered concerns regarding soaring housing costs, increased water consumption, and strains on local infrastructure. Economists also caution against overreliance on the memory industry's notoriously volatile boom-and-bust cycles.</p>
 <p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html">cnbc.com</a> | <a href="https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory">micron.com</a></p>
-<br clear="all" />
-
-<h2>New York Times Profile Details CoreWeave Financial Profile and Debt Risks</h2>
-<a name="story-30770"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHHvnJhbbUAAfbUi.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A profile published by The New York Times examines the financial standing of cloud provider CoreWeave, highlighting heavy debt obligations, substantial quarterly losses, and massive capital expenditures that significantly outpace its projected revenue as the company scales operations for artificial intelligence infrastructure.</p><p>The company's aggressive approach to funding and building out massive data centers has driven up quarterly interest payments and net deficits, offering a close look at the high financial stakes and risks associated with the rapid expansion of the generative artificial intelligence market.</p>
-<p>Dec 19 · <a href="https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html?unlocked_article_code=1.ZFE.LwMm.x94OvLSedHTu&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---

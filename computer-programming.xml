@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-21T14:15:00+00:00</updated>
+  <updated>2026-12-21T14:40:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>GNU Guix Deployed on Top-500 Supercomputer Adastra</title>
+    <link href="https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/" rel="alternate" />
+    <id>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/::v242</id>
+    <published>2026-12-21T14:40:00+00:00</published>
+    <updated>2026-12-21T14:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fhpc.guix.info%2Fstatic%2Fimages%2Fblog%2Fwith-or-without-guix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/">hpc.guix.info</a> | <a href="https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer">lobsters</a></small></p><hr/><p>GNU Guix is now available on Adastra, a 100 PFlop/s supercomputer operated by CINES in France. This deployment was made possible by the introduction of the rootless daemon in Guix 1.5.0, meeting stringent security requirements for running without root privileges.</p><p>The integration relies on a collaborative effort between CINES and NumPEx engineers to support Adastra's AMD CPUs, AMD GPUs, and Slingshot interconnect. Users can now leverage Guix tools like `guix shell` and `guix time-machine` alongside traditional module commands to manage reproducible software stacks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fhpc.guix.info%2Fstatic%2Fimages%2Fblog%2Fwith-or-without-guix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 20:09 UTC | #30943</small>]]></content>
+  </entry>
   <entry>
     <title>Igalia Updates HTML Specification and Servo Engine Focus Behavior</title>
     <link href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/" rel="alternate" />
