@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-21T14:53:00+00:00</updated>
+  <updated>2026-12-21T14:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nscale Suffered Structural Collapse at West Virginia Data Center Before Pause</title>
+    <link href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509" rel="alternate" />
+    <id>https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509::v242</id>
+    <published>2026-12-21T14:58:00+00:00</published>
+    <updated>2026-12-21T14:58:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509">ft.com</a></small></p><hr/><p>Nscale experienced a structural collapse of a steel frame at its Monarch Compute Campus data center in West Virginia, occurring just days before the company paused construction on the site. The halted development, intended to support Anthropic, has faced setbacks due to financing and environmental challenges.</p><p>Drone footage and sources revealed that high winds caused beams to fall onto equipment during the incident, though no workers were injured. The temporary work stoppage highlights broader capital constraints in AI infrastructure projects, with Nscale anticipating project financing to resume in early 2027.</p><hr/><small>21 Dec 2026, 20:32 UTC | #30889 | t87</small>]]></content>
+  </entry>
   <entry>
     <title>Amazon Partners with AI Agent Instinct for Product Browsing via Alexa for Shopping</title>
     <link href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" rel="alternate" />

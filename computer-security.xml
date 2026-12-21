@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-21T14:36:00+00:00</updated>
+  <updated>2026-12-21T15:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Native Instruments Discloses Data Incident Affecting Customer Account Information</title>
+    <link href="https://musictech.com/news/gear/native-instruments-data-incident-december-2026/" rel="alternate" />
+    <id>https://musictech.com/news/gear/native-instruments-data-incident-december-2026/::v242</id>
+    <published>2026-12-21T15:19:00+00:00</published>
+    <updated>2026-12-21T15:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fnative-instruments-logo-gear-simon-vinall%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/news/gear/native-instruments-data-incident-december-2026/">musictech.com</a> | <a href="https://www.native-instruments.com/blogs/blog/information-regarding-a-recent-data-incident?lid=w0y6qhsbaqx5">native-instruments.com</a></small></p><hr/><p>Native Instruments disclosed a data incident occurring on December 1, 2026, after a technical access credential belonging to a related party was unauthorizedly used to copy a limited set of customer account information. The company stated that potentially affected individuals are being notified via email.</p><p>The breached data did not include sensitive banking details, passwords, or login credentials, and core user accounts, products, and licenses remain unaffected. Native Instruments has requested the deletion of the copied information, is verifying its removal, and has urged customers to remain cautious regarding unexpected account messages.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fnative-instruments-logo-gear-simon-vinall%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 20:33 UTC | #30915</small>]]></content>
+  </entry>
   <entry>
     <title>Chris Siebenmann Argues FOSS 'Stable Versions' Are Becoming Unviable</title>
     <link href="https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore" rel="alternate" />

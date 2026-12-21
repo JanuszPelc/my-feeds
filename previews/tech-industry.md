@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nscale Suffered Structural Collapse at West Virginia Data Center Before Pause</h2>
+<p>Nscale experienced a structural collapse of a steel frame at its Monarch Compute Campus data center in West Virginia, occurring just days before the company paused construction on the site. The halted development, intended to support Anthropic, has faced setbacks due to financing and environmental challenges.</p><p>Drone footage and sources revealed that high winds caused beams to fall onto equipment during the incident, though no workers were injured. The temporary work stoppage highlights broader capital constraints in AI infrastructure projects, with Nscale anticipating project financing to resume in early 2027.</p>
+<p>Dec 21 · <a href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509">ft.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Partners with AI Agent Instinct for Product Browsing via Alexa for Shopping</h2>
 <a name="story-30913"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdownload-1.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon has reached a partnership agreement with AI agent developer Instinct, allowing the assistant to browse Amazon's extensive product catalog and provide personalized recommendations to users across the United States via messaging platforms like iMessage and RCS without requiring a prior account login.</p><p>Although the integration uses Amazon's Shopping Model Context Protocol to drive lead generation, users cannot complete purchases directly through Instinct. When checking out, individuals receive a link directing them to transition their conversation over to Alexa for Shopping on Amazon to finalize transactions.</p>
@@ -89,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30783"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdeepseekai.guide%2Fwp-content%2Fuploads%2F2026%2F04%2Fchinese-models-lineup-card-mpl-1-1024x683.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Axa chief executive Thomas Buberl stated that adopting Chinese artificial intelligence models could become unavoidable for the French insurer due to lower usage fees and rapid development. He noted that while the company currently uses no such models and prefers keeping data within Europe, cost factors make openness necessary.</p><p>Buberl also argued that artificial intelligence will likely increase rather than reduce demand for human workers across the insurance industry. He projected substantial net savings from digital transformation while highlighting new commercial growth opportunities tied to the expanding infrastructure buildout for data centers.</p>
 <p>Dec 19 · <a href="https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e">ft.com</a></p>
-<br clear="all" />
-
-<h2>Micron Advances $100 Billion AI Chip Megafab Project in Upstate New York</h2>
-<p>Micron is advancing a $100 billion megafab project in Clay, New York, to manufacture advanced memory chips for artificial intelligence. Supported by federal and state subsidies, the multi-decade undertaking aims to revitalize a Rust Belt region historically impacted by industrial closures and economic decline.</p><p>While local officials anticipate thousands of permanent jobs and significant economic growth, the rapid development has triggered concerns regarding soaring housing costs, increased water consumption, and strains on local infrastructure. Economists also caution against overreliance on the memory industry's notoriously volatile boom-and-bust cycles.</p>
-<p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html">cnbc.com</a> | <a href="https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory">micron.com</a></p>
 <br clear="all" />
 
 ---

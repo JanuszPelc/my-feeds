@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Native Instruments Discloses Data Incident Affecting Customer Account Information</h2>
+<a name="story-30915"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fnative-instruments-logo-gear-simon-vinall%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Native Instruments disclosed a data incident occurring on December 1, 2026, after a technical access credential belonging to a related party was unauthorizedly used to copy a limited set of customer account information. The company stated that potentially affected individuals are being notified via email.</p><p>The breached data did not include sensitive banking details, passwords, or login credentials, and core user accounts, products, and licenses remain unaffected. Native Instruments has requested the deletion of the copied information, is verifying its removal, and has urged customers to remain cautious regarding unexpected account messages.</p>
+<p>Dec 21 · <a href="https://musictech.com/news/gear/native-instruments-data-incident-december-2026/">musictech.com</a> | <a href="https://www.native-instruments.com/blogs/blog/information-regarding-a-recent-data-incident?lid=w0y6qhsbaqx5">native-instruments.com</a></p>
+<br clear="all" />
+
 <h2>Chris Siebenmann Argues FOSS &#x27;Stable Versions&#x27; Are Becoming Unviable</h2>
 <p>Chris Siebenmann argues that the system administration model of long-lived stable software versions is collapsing. A flood of security discoveries, funded by corporate bug-hunting investments but not matched by fixing effort, is pushing upstream FOSS maintainers to stop supporting old versions and backports, leaving distributions unable to compensate.</p><p>He predicts administrators will effectively be forced into rolling-release-style upgrades to current versions, with more breakage since organizations have a speed limit on fully tested upgrades. Paying commercial vendors won't help, since fixing vulnerabilities already costs more than finding them; BSDs fare better only by keeping small core systems.</p>
 <p>Dec 21 · <a href="https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore">utcc.utoronto.ca</a> | <a href="https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30720"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.disruptionbanking.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcita-lab.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Binance has identified CITA Lab as the startup that used a fake job interview to target a staffer ahead of its record $6.3 billion cryptocurrency heist. Concurrently, federal investigators and the FBI have classified CITA Lab as a front operation for North Korea's TraderTraitor hacking collective.</p><p>The elaborate recruitment scheme involved fictitious company representatives who tricked software engineers into executing malicious code disguised as routine coding assessments. This sophisticated operation highlights how state-sponsored threat actors increasingly weaponize professional networking and employment processes to infiltrate high-value financial institutions and execute massive digital asset thefts.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Andreessen Horowitz Investor Martin Casado Argues AI Cybersecurity Risks Are Manageable</h2>
-<a name="story-30745"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rapid7.com%2Fcdn%2Fimages%2Fblt6336edc1ca2cf125%2F6a037034ec3f1be526b1e586%2Ftypes-of-ai-cyberattacks.png%3Fwidth%3D3840%26quality%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Andreessen Horowitz partner and computer scientist Martin Casado argues that the tech industry is well-equipped to handle AI-powered cybersecurity threats, downplaying fears of an impending AI security apocalypse. He contends that while artificial intelligence lowers the barrier for attackers, it simultaneously empowers defenders with equal capabilities to secure systems.</p><p>Drawing on historical parallels to the early internet and the 1988 Morris Worm, Casado views current AI-driven cyber incidents as short-term growing pains similar to Y2K patching. However, he acknowledges that distinct, severe risks remain outside traditional computing, such as the potential development of autonomous AI-powered bioweapons.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
