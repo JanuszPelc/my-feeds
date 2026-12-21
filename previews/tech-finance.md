@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>QuamCore Raises $34 Million Series A Extension for Quantum Computing</h2>
+<a name="story-30863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F953525674%2Fphoto%2Fbusinessmen-shaking-hands.jpg%3Fs%3D612x612%26w%3Dgi%26k%3D20%26c%3DHbF0cthh5EgIA-2xlTsUfWpZxZRXn80VT_eTNvA-W6A%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Superconducting quantum computer developer QuamCore has secured a $34 million Series A-1 funding extension led by Aleph, bringing its total capital raised to $69 million. The Israeli startup aims to scale quantum systems by reducing the number of cables between qubits and their control hardware.</p><p>The fresh capital accelerates QuamCore's timeline for a working 128-qubit system by three years to the end of 2027. Co-founder and CEO Alon Cohen noted that the company currently generates revenue through partnerships and may pursue a Series B funding round in the third quarter of 2027.</p>
+<p>Dec 21 · <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph">axios.com</a></p>
+<br clear="all" />
+
 <h2>Terray Therapeutics Raises $157 Million in Series C Funding for AI Drug Discovery</h2>
 <p>Terray Therapeutics has secured $157 million in an oversubscribed series C financing round led by Apandion, with participation from Nvidia and other investors. The Los Angeles-based biotech intends to use the capital to scale its agentic artificial intelligence platform and advance its pipeline of small-molecule drug candidates.</p><p>The company utilizes proprietary molecular chemistry datasets and its EMMI screening tool to identify chemical starting points across biological targets. While its internal pipeline remains in preclinical development, Terray has established major research collaborations with pharmaceutical partners including Bristol Myers Squibb, Gilead Sciences, and Calico.</p>
 <p>Dec 20 · <a href="https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts">fiercebiotech.com</a> | <a href="https://www.businesswire.com/news/home/20261216436959/en/Terray-Therapeutics-Announces-%24157-Million-Oversubscribed-Series-C-Financing-to-Advance-Agentic-AI-Empowered-Small-Molecule-Drug-Discovery">businesswire.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30619"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F5ff75f7e9e061a25f62352cec7b2a14e4be00b271c1a972115dda9ca1cf59afb%2Flightyear_networkapi%2Fresizefill_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F632f5e54359159473d64ee5c4c6a520b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US stocks surged Thursday, led by a 12% jump in Nvidia, after investors concluded that Commerce Secretary Howard Lutnick’s Senate Banking Committee testimony revealed no major new revelations in the ongoing Nvidia scandal. The Dow Jones Industrial Average climbed 1,058 points, while the S&amp;P 500 and Nasdaq posted strong gains.</p><p>The market reaction signaled confidence that Nvidia CEO Jensen Huang remains secure in his position for now, reversing some recent losses driven by regulatory concerns. However, market strategists cautioned that broader economic and market uncertainties persist, warning investors that a sustained market recovery is not yet fully guaranteed to last.</p>
 <p>Dec 17 · <a href="https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks">cnn.com</a></p>
-<br clear="all" />
-
-<h2>Ellipsis Health Raises $70M Series B for AI Voice Agent Sage</h2>
-<a name="story-30596"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsg-imgs.dealroom.co%2Fcbec9449cc9019402da71f55e5c4d29e.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ellipsis Health has secured $70 million in a Series B funding round co-led by CVS Health Ventures and Salesforce. The new capital will support the expansion of the company's AI voice agent, Sage, which conducts automated health check-ins and care management tasks between scheduled doctor visits.</p><p>Sage operates as an intelligent clinical assistant designed to bridge gaps in patient care by monitoring health status and assisting with routine triage. With the fresh funding, Ellipsis Health plans to scale the technology into additional clinical specialties, deepen electronic health record integrations, and enhance safety infrastructure.</p>
-<p>Dec 17 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/17/ellipsis-70m-series-b">axios.com</a> | <a href="https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-$70-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care">businesswire.com</a></p>
 <br clear="all" />
 
 ---
