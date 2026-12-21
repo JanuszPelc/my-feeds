@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Denis Villeneuve Confirms Dune Part Three Contains No Artificial Intelligence</h2>
+<a name="story-30849"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdune-part-3.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Filmmaker Denis Villeneuve stated that his recently released film, "Dune Part Three," contains no artificial intelligence, distinguishing the production's use of computer-generated imagery from generative AI tools. In a recent interview, he emphasized that while CGI was heavily utilized, the creative process relied entirely on human effort.</p><p>Villeneuve clarified that he does not judge filmmakers who incorporate AI, provided it serves as a supplement to human creativity rather than a replacement. The remarks coincide with a record-breaking box office weekend and follow broader industry discussions regarding artificial intelligence, including recent commentary from cast member Timothée Chalamet.</p>
+<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/">techcrunch.com</a> | <a href="https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three">latimes.com</a></p>
+<br clear="all" />
+
 <h2>Daniel Litt Releases Claudn&#x27;t Satirical AI Chatbot Mock-Up</h2>
 <a name="story-30859"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabsolutenews.com%2Fwp-content%2Fuploads%2F2024%2F02%2F1707564170.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Daniel Litt has published a satirical artificial intelligence chat interface mock-up named Claudn't, which greets users with the question, "How can I not help you today?" The project humorously critiques overly restrictive safety guardrails and frequent refusal behaviors implemented in contemporary commercial language models.</p><p>The interface features satirical model selectors like "Fable 4" and "Opus 4 for complex refusals," accompanied by a disclaimer noting that the system can make mistakes and that actually helping the user would be one of them. The page offers playful commentary on user frustration with excessive AI limitations.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>OpenAI Brings ChatGPT Skydive Voice Control to Windows</h2>
 <p>OpenAI has expanded its Skydive voice-controlled computer use tool to the ChatGPT desktop application for Windows, following its recent macOS release. Additionally, the company is temporarily offering limited free access to the feature for ChatGPT Plus and Business Standard subscribers through early January.</p><p>Skydive enables users to control their desktop environments entirely using voice commands with notable processing speed. Operating the feature requires granting permissions to record audio and capture screen contents, though OpenAI states that it does not permanently store the captured screen images or audio recordings.</p>
 <p>Dec 19 · <a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">theverge.com</a> | <a href="https://openai.com/index/meet-skydive/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50895017">hacker news</a></p>
-<br clear="all" />
-
-<h2>Unsloth Adds Support for Meta Muse Glimmer 1.5 with Faster Inference and GRPO Training</h2>
-<p>Unsloth's latest beta release (v0.1.938-beta) adds support for Meta's Muse Glimmer 1.5, a 30B dense vision model that runs in 18 GB of RAM at up to 170 tokens/s on a single RTX 5090, with over 1 million tokens of context. The update also lists speedups of 2× for DeepSeek V4 and Qwen4, 1.4× for Mistral 5 and 1.3× for Muse.</p><p>Other changes include GRPO training on the Train page with built-in rewards, and 250+ bug fixes across training, inference, model reloading and the interface. Mistral 5 Nano NemoChonk activates 6.7B of its 95B parameters per token at 172 tokens/s. Independent testing has put Muse Glimmer's VRAM floor nearer 24 GB than Unsloth's 18 GB figure.</p>
-<p>Dec 19 · <a href="https://unsloth.ai/docs/new/changelog#meta-muse-glimmer">unsloth.ai</a></p>
 <br clear="all" />
 
 ---
