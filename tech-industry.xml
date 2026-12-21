@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-21T10:28:00+00:00</updated>
+  <updated>2026-12-21T11:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Kira Raises $35 Million Series B to Build an AI Operating System for Schools</title>
+    <link href="https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/" rel="alternate" />
+    <id>https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/::v242</id>
+    <published>2026-12-21T11:33:00+00:00</published>
+    <updated>2026-12-21T11:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffortune.com%2Fimg-assets%2Fwp-content%2Fuploads%2F2026%2F12%2Fkira-cofounders-agrawal-pasinetti.jpg%3Fformat%3Dwebp%26w%3D1440%26quality%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/">fortune.com</a> | <a href="https://www.businesswire.com/news/home/20261217343069/en/Kira-Raises-$35M-in-New-Funding-With-Series-B-Led-by-NEA-and-Solari-Capital-as-AI-Adoption-in-Education-Accelerates">businesswire.com</a></small></p><hr/><p>Kira, the education startup cofounded in 2022 by Stanford MBA Andrea Pasinetti and Jagriti Agrawal, has raised a $35 million Series B led by NEA and Solari Capital, with Pearson Ventures, ECMC, AI Fund, Alumni Ventures and Deborah Quazzo participating. Total funding reaches $57.5 million.</p><p>Pasinetti says ARR grew fivefold in eight months to eight figures, with net revenue retention near 300% and about 80% of rostered students active on a typical weekday. His thesis: AI should calibrate schoolwork difficulty per student, not replace teachers. El Salvador's ministry scaled a 20,000-learner pilot to roughly 1,500 schools, though President Nayib Bukele disputes the PISA results' framing. Founding board chair Andrew Ng calls chatbots 'terrible for learning.'</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffortune.com%2Fimg-assets%2Fwp-content%2Fuploads%2F2026%2F12%2Fkira-cofounders-agrawal-pasinetti.jpg%3Fformat%3Dwebp%26w%3D1440%26quality%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 17:11 UTC | #30878</small>]]></content>
+  </entry>
   <entry>
     <title>Meta Restricted 5.4 Million Facebook and Instagram Posts in India in H1 2026 Under Amended IT Rules</title>
     <link href="https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html?unlocked_article_code=1.ZlE.7Gmc.UhTMCYFzR7r8&amp;smid=url-share" rel="alternate" />
@@ -555,14 +564,5 @@
     <updated>2026-12-16T17:42:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.abcotvs.com%2Fdip%2Fimages%2F20167060_121626-KABC-NVIDIA-CHIPS-BUST-FONTANA-TN-IMG.jpg%3Fw%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html?unlocked_article_code=1.YVE.fVdn.C18O4ua-NDQM&smid=url-share">nytimes.com</a></small></p><hr/><p>California law enforcement recovered more than $200 million worth of stolen Nvidia chips from two tractor-trailers in Southern California. Authorities arrested two men in connection with the heist, describing the operation as the work of a sophisticated criminal syndicate targeting high-value technology cargo.</p><p>Police stopped one fleeing truck on a freeway while recovering the second trailer in Palmdale. The massive seizure highlights ongoing vulnerabilities and organized criminal threats facing the transportation of valuable artificial intelligence hardware and semiconductor supply chains across the region.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.abcotvs.com%2Fdip%2Fimages%2F20167060_121626-KABC-NVIDIA-CHIPS-BUST-FONTANA-TN-IMG.jpg%3Fw%3D1600&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 23:02 UTC | #30439 | t13</small>]]></content>
-  </entry>
-  <entry>
-    <title>Mira Murati Discusses Thinking Machines, Open-Weight AI, and Her Portrayal in Artificial</title>
-    <link href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/" rel="alternate" />
-    <id>https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/::v242</id>
-    <published>2026-12-16T17:12:00+00:00</published>
-    <updated>2026-12-16T17:12:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b21d7ad870c429530d98523%2Fmaster%2Fw_2560%252Cc_limit%2FWATT_MiraMurati_2537.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/">wired.com</a></small></p><hr/><p>In an interview, Thinking Machines cofounder Mira Murati discusses her startup's mission to build safe open-weight AI models that offer an alternative to centralized industry giants like OpenAI and Anthropic. She outlines the company's progress, including the release of the Inkling models and strong commercial traction.</p><p>Murati also addresses the internal turmoil surrounding her departure from OpenAI and her depiction in the film Artificial. She defends her actions during the leadership crisis, emphasizes the need for distributed decision-making in artificial intelligence development, and reflects on the challenges of maintaining idealistic startup values.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.wired.com%2Fphotos%2F6b21d7ad870c429530d98523%2Fmaster%2Fw_2560%252Cc_limit%2FWATT_MiraMurati_2537.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>16 Dec 2026, 22:39 UTC | #30432 | t56</small>]]></content>
   </entry>
 </feed>
