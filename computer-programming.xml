@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-21T05:43:00+00:00</updated>
+  <updated>2026-12-21T06:53:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -142,9 +142,9 @@
     <link href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor" rel="alternate" />
     <id>https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor::v242</id>
     <published>2026-12-19T12:06:00+00:00</published>
-    <updated>2026-12-19T12:06:00+00:00</updated>
+    <updated>2026-12-21T06:53:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.xlwings.org%2F_astro%2Flanding-page.BWhbOI0O_Zuq5je.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor">xlwings.org</a> | <a href="https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel">lobsters</a></small></p><hr/><p>Felix Zumstein has released xlwings Studio, an Office.js add-in that allows users to run Python directly inside Excel using WebAssembly and Pyodide. Designed as a modern successor to Excel VBA, the tool combines Python script automation, custom user-defined functions, and event handling within standard workbook files.</p><p>Developed over thirteen years through earlier iterations like classic xlwings and server-side setups, the tool leverages browser sandboxing for security while integrating advanced features like an AI coding assistant, a pytest runner, and static type checking. It aims to match VBA's core strengths while providing modern developer workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.xlwings.org%2F_astro%2Flanding-page.BWhbOI0O_Zuq5je.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 17:41 UTC | #30786</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor">xlwings.org</a> | <a href="https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50950956">hacker news</a></small></p><hr/><p>Felix Zumstein has released xlwings Studio, an Office.js add-in that allows users to run Python directly inside Excel using WebAssembly and Pyodide. Designed as a modern successor to Excel VBA, the tool combines Python script automation, custom user-defined functions, and event handling within standard workbook files.</p><p>Developed over thirteen years through earlier iterations like classic xlwings and server-side setups, the tool leverages browser sandboxing for security while integrating advanced features like an AI coding assistant, a pytest runner, and static type checking. It aims to match VBA's core strengths while providing modern developer workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.xlwings.org%2F_astro%2Flanding-page.BWhbOI0O_Zuq5je.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 17:41 UTC | #30786</small>]]></content>
   </entry>
   <entry>
     <title>Jonathan Lee Proposes City Wikis to Revive Local Internet Culture</title>
