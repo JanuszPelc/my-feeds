@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Linkdd Details Custom C23 Network Serialization Code Generator</h2>
+<a name="story-30873"><img src="https://wsrv.nl/?url=https%3A%2F%2Flinkdd.github.io%2Fblog%2Fimg%2Fimage-b8j6qe.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Linkdd details the creation of a custom C23 code generator designed to handle network message serialization for a revived game engine project. Instead of external protocol buffer libraries, the tool parses annotated C23 structures using Tree Sitter and Jinja2 to automatically generate type-safe serializers and deserializers.</p><p>The system leverages implementation-defined C23 attributes like proto::request and proto::response directly within header files, ensuring compatibility without triggering compiler warnings. By combining these struct annotations with a custom binary serialization format called simplepack, the build pipeline efficiently manages network message routing while strictly avoiding external software dependencies.</p>
+<p>Dec 20 · <a href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/">linkdd.github.io</a> | <a href="https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home">lobsters</a></p>
+<br clear="all" />
+
 <h2>Bun 1.5 Released with Stable Ahead-of-Time Compiler</h2>
 <a name="story-30838"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.devclass.com%2F121002.webp%3FimageId%3D121002%26width%3D960%26height%3D448%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bun 1.5 is now available, introducing a stable ahead-of-time (AOT) compiler that lets developers convert JavaScript and TypeScript applications directly into native machine code. The release incorporates the same compiling technology that substantially reduced memory and CPU usage for Anthropic's Claude Code.</p><p>The update also expands Bun's all-in-one toolset by adding an integrated type checker, linter, formatter, and Vitest-compatible test runner. While AOT compilation delivers significantly faster startup times and lower resource consumption, it comes with minor trade-offs in peak request throughput compared to just-in-time compilation.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30792"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogs.gnome.org%2Fignapk%2Ffiles%2F2026%2F12%2Ffinal-settings-default-terminal-825x510.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ignacy Kuchciński’s update details the finalization and acceptance of the freedesktop.org Terminal Intent specification under the Flatpak STF initiative. GLib 2.91.0 has merged support for the standard, enabling system-wide default terminal changes and integration across various GNOME components including Settings, Shell, and Ptyxis.</p><p>Additional implementations for GNOME Console and Files remain under review. The project provides a custom GNOME OS testing image and nightly app builds to help developers and users test terminal switching. As this phase concludes, developers plan to expand intent-based workflows to other desktop components.</p>
 <p>Dec 19 · <a href="https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/">blogs.gnome.org</a> | <a href="https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal">lobsters</a></p>
-<br clear="all" />
-
-<h2>Felix Zumstein Releases xlwings Studio as a Python Successor to Excel VBA</h2>
-<a name="story-30786"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.xlwings.org%2F_astro%2Flanding-page.BWhbOI0O_Zuq5je.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Felix Zumstein has released xlwings Studio, an Office.js add-in that allows users to run Python directly inside Excel using WebAssembly and Pyodide. Designed as a modern successor to Excel VBA, the tool combines Python script automation, custom user-defined functions, and event handling within standard workbook files.</p><p>Developed over thirteen years through earlier iterations like classic xlwings and server-side setups, the tool leverages browser sandboxing for security while integrating advanced features like an AI coding assistant, a pytest runner, and static type checking. It aims to match VBA's core strengths while providing modern developer workflows.</p>
-<p>Dec 19 · <a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor">xlwings.org</a> | <a href="https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel">lobsters</a></p>
 <br clear="all" />
 
 ---

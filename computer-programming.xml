@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-21T02:05:00+00:00</updated>
+  <updated>2026-12-21T05:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Linkdd Details Custom C23 Network Serialization Code Generator</title>
+    <link href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/" rel="alternate" />
+    <id>https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/::v242</id>
+    <published>2026-12-20T21:59:00+00:00</published>
+    <updated>2026-12-20T21:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flinkdd.github.io%2Fblog%2Fimg%2Fimage-b8j6qe.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/">linkdd.github.io</a> | <a href="https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home">lobsters</a></small></p><hr/><p>Developer Linkdd details the creation of a custom C23 code generator designed to handle network message serialization for a revived game engine project. Instead of external protocol buffer libraries, the tool parses annotated C23 structures using Tree Sitter and Jinja2 to automatically generate type-safe serializers and deserializers.</p><p>The system leverages implementation-defined C23 attributes like proto::request and proto::response directly within header files, ensuring compatibility without triggering compiler warnings. By combining these struct annotations with a custom binary serialization format called simplepack, the build pipeline efficiently manages network message routing while strictly avoiding external software dependencies.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flinkdd.github.io%2Fblog%2Fimg%2Fimage-b8j6qe.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 05:42 UTC | #30873</small>]]></content>
+  </entry>
   <entry>
     <title>Bun 1.5 Released with Stable Ahead-of-Time Compiler</title>
     <link href="https://thenewstack.io/bun-javascript-aot-compiler/" rel="alternate" />
@@ -46,9 +55,9 @@
     <link href="https://colinhacks.com/essays/typescript-content-mappers" rel="alternate" />
     <id>https://colinhacks.com/essays/typescript-content-mappers::v242</id>
     <published>2026-12-20T17:29:00+00:00</published>
-    <updated>2026-12-21T02:05:00+00:00</updated>
+    <updated>2026-12-21T05:43:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://colinhacks.com/essays/typescript-content-mappers">colinhacks.com</a> | <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/#content-mappers">devblogs.microsoft.com</a> | <a href="https://news.ycombinator.com/item?id=50974454">hacker news</a></small></p><hr/><p>TypeScript 7.1 introduces Content Mappers, a first-party plugin system built directly into the compiler. The feature enables developers to import non-TypeScript files like SQL, TOML, and Vue templates directly into `.ts` files, delivering native type checking and editor integration without separate code generation watchers or wrapper tooling.</p><p>Operating via a JSON-RPC protocol over stdio, content mappers allow external tools to supply virtual TypeScript modules, diagnostics, and span mappings. Although runtime compilation requires separate bundler integration or loaders, this mechanism simplifies development across formats such as CSS modules, GraphQL queries, and custom configurations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 23:07 UTC | #30853 | h45</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://colinhacks.com/essays/typescript-content-mappers">colinhacks.com</a> | <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/#content-mappers">devblogs.microsoft.com</a> | <a href="https://news.ycombinator.com/item?id=50974454">hacker news</a></small></p><hr/><p>TypeScript 7.1 introduces Content Mappers, a first-party plugin system built directly into the compiler. The feature enables developers to import non-TypeScript files like SQL, TOML, and Vue templates directly into `.ts` files, delivering native type checking and editor integration without separate code generation watchers or wrapper tooling.</p><p>Operating via a JSON-RPC protocol over stdio, content mappers allow external tools to supply virtual TypeScript modules, diagnostics, and span mappings. Although runtime compilation requires separate bundler integration or loaders, this mechanism simplifies development across formats such as CSS modules, GraphQL queries, and custom configurations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 23:07 UTC | #30853 | h50</small>]]></content>
   </entry>
   <entry>
     <title>Panic Audion and the Classic Mac OS Transparency Hack</title>
