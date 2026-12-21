@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Earendil Releases Pi Roam Open-Source Agentic Operating System</h2>
+<p>Vienna-based start-up Earendil has released Pi Roam, an open-source agentic operating system that allows multiple users to collaboratively build, share, and run long-running AI agents. Alongside the platform's launch, the company announced a $25 million seed funding round led by Union Square Ventures, Accel, and Balderton Capital.</p><p>Pi Roam builds on the success of Pi, a minimal open-source AI model harness widely adopted by enterprises and developers for its customizability and cost efficiency. Earendil plans to monetize its infrastructure through paid services like Radius, while maintaining a public benefit corporation model focused on open-source sustainability.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">techcrunch.com</a> | <a href="https://pi.dev/roam">pi.dev</a> | <a href="https://news.ycombinator.com/item?id=50993391">hacker news</a></p>
+<br clear="all" />
+
 <h2>Freight Company Raises $20M Seed Led by Eclipse for Broker-Free Shipper-Carrier Booking</h2>
 <p>San Francisco startup Freight Company emerged from stealth Dec. 15 with $20 million in seed funding led by Eclipse, joined by Khosla Ventures, Autotech, Avid Ventures and Play Time Ventures. Its platform lets shippers contract directly with trucking companies, handling carrier vetting, tendering, tracking and payments. Shippers pay nothing; carriers pay a percentage plus processing fee only on booked loads.</p><p>Founder and CEO Bill Driegert is a former Coyote Logistics employee, early Amazon freight brokerage hire, Uber Freight co-founder and Convoy Platform leader at Flexport and DAT. The release links the launch to higher 2026 freight rates and the Supreme Court's unanimous Montgomery ruling on broker liability, which WTW says raises shipper litigation risk. FreightWaves notes Knight-Swift's brokerage posted an 18.9% third-quarter gross margin; the company named no customers.</p>
 <p>Dec 21 · <a href="https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse">freightwaves.com</a></p>
@@ -84,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2024%2F07%2F30%2FS111kB9NIYC%2FS111kB9NIYC_0_0_2500_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Palo Alto Networks has announced a definitive agreement to acquire Israeli cybersecurity startup Clutch Security, a developer of specialized technology for discovering, mapping, and securing non-human identities used by artificial intelligence agents, in a transaction valued at approximately $500 million that is slated to close in fiscal 2027.</p><p>Founded in late 2023, Clutch specializes in tracking API keys, tokens, and machine credentials across cloud and software-as-a-service environments. Palo Alto plans to natively integrate Clutch's proprietary Identity Lineage Graph into its Prisma AIRS and Idira platforms to help enterprises address emerging shadow AI and access permission risks.</p>
 <p>Dec 20 · <a href="https://www.calcalistech.com/ctechnews/article/46krmv61s">calcalistech.com</a> | <a href="https://www.paloaltonetworks.com/blog/ai-security/prisma-airs-clutch-security/">paloaltonetworks.com</a></p>
-<br clear="all" />
-
-<h2>Haveli Investments to Acquire Tecsys in $897-Million Deal</h2>
-<a name="story-30768"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcsv-storage.forexpros.com%2Fslides%2Fc43977169cb51427441d9f5234d7836aac7376ced596cebe52c99b58f87ca045.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Montréal-based supply chain software provider Tecsys has agreed to be acquired by Austin-based private equity firm Haveli Investments in an all-cash deal valued at $897 million CAD. Under the agreement, Tecsys shareholders will receive $60 per share, representing a significant premium over recent trading prices.</p><p>Founded in 1983 and public since 1998, Tecsys plans to delist from the Toronto Stock Exchange once the transaction closes in the first half of 2027. Management noted that private ownership will provide greater flexibility to pursue long-term strategy and strategic acquisitions without quarterly reporting pressures.</p>
-<p>Dec 19 · <a href="https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/">betakit.com</a></p>
 <br clear="all" />
 
 ---

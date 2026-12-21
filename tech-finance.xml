@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-21T11:36:00+00:00</updated>
+  <updated>2026-12-21T17:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Earendil Releases Pi Roam Open-Source Agentic Operating System</title>
+    <link href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/::v242</id>
+    <published>2026-12-21T17:01:00+00:00</published>
+    <updated>2026-12-21T17:01:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">techcrunch.com</a> | <a href="https://pi.dev/roam">pi.dev</a> | <a href="https://news.ycombinator.com/item?id=50993391">hacker news</a></small></p><hr/><p>Vienna-based start-up Earendil has released Pi Roam, an open-source agentic operating system that allows multiple users to collaboratively build, share, and run long-running AI agents. Alongside the platform's launch, the company announced a $25 million seed funding round led by Union Square Ventures, Accel, and Balderton Capital.</p><p>Pi Roam builds on the success of Pi, a minimal open-source AI model harness widely adopted by enterprises and developers for its customizability and cost efficiency. Earendil plans to monetize its infrastructure through paid services like Radius, while maintaining a public benefit corporation model focused on open-source sustainability.</p><hr/><small>21 Dec 2026, 22:05 UTC | #30925 | t11</small>]]></content>
+  </entry>
   <entry>
     <title>Freight Company Raises $20M Seed Led by Eclipse for Broker-Free Shipper-Carrier Booking</title>
     <link href="https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse" rel="alternate" />
