@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>SuperDial Raises $38.5 Million in Series B Funding to Scale Healthcare RCM AI Agents</h2>
+<a name="story-30874"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.knowledgenile.com%2Fwp-content%2Fuploads%2F2026%2F03%2FKN-FT-IMGS0-2026-03-04T190658.117.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Healthcare technology startup SuperDial has secured $38.5 million in a Series B funding round. The new capital will be used to scale the company's artificial intelligence voice agents across insurance providers and healthcare networks.</p><p>The funding addresses the significant administrative burden and high costs associated with prior authorizations and insurance billing. SuperDial's AI platform automates payer communications to help healthcare revenue cycle teams navigate complex claims and administrative workflows more efficiently.</p>
+<p>Dec 21 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/16/superdial-38m-series-b">axios.com</a> | <a href="https://thenextweb.com/news/superdial-38-5m-series-b-ai-healthcare-revenue-cycle">thenextweb.com</a></p>
+<br clear="all" />
+
 <h2>Tencent-Backed WeDoctor Revives Hong Kong IPO Plan to Raise Up to US$1 Billion</h2>
 <p>Digital healthcare platform WeDoctor, backed by Tencent Holdings, is reportedly reviving plans for a Hong Kong initial public offering. Sources indicate the Hangzhou-based company could raise as much as US$1 billion through the share sale, aiming for a listing in the second half of next year.</p><p>To prepare for the renewed listing attempt, WeDoctor has appointed new sponsors and financial advisers. The company has already held preliminary discussions regarding a fresh application, marking its latest effort to go public following previous attempts that faced significant delays in regional markets.</p>
 <p>Dec 21 · <a href="https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources">scmp.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30649"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.engineering.com%2Fwp-content%2Fuploads%2F2025%2F03%2FRenesas-365-powered-by-Altium-unveiled-for-software-defined-products-768x432.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Renesas Electronics has agreed to acquire US product lifecycle management software company Aras Corp. from private equity firm GI Partners for $2.25 billion in cash, the Japanese chipmaker's latest move to expand into higher-margin software and better tie together hardware design and software. Renesas confirmed the definitive agreement in an announcement dated December 17-18, 2026.</p><p>The deal targets Aras's PLM and digital thread technology, which links product requirements, bills of materials, approvals and engineering changes across design, manufacturing and retirement. Renesas plans to fold Aras into its Renesas 365 ecosystem, building on earlier software purchases including Altium for about $5.9 billion, Pictorus and Dialog. Closing is expected around the first half of 2027.</p>
 <p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion">bloomberg.com</a> | <a href="https://www.morningstar.com/news/business-wire/20261217172695/renesas-to-acquire-aras-to-connect-product-data-from-design-to-manufacturing-through-digital-thread">morningstar.com</a></p>
-<br clear="all" />
-
-<h2>FTC and DOJ Issue Antitrust Policy Statement on Reverse Acquihires</h2>
-<a name="story-30643"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.velaw.com%2Fwp-content%2Fuploads%2F2024%2F10%2FFTCFinalizesMajorOverhaul.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Federal Trade Commission and the Department of Justice issued a joint policy statement declaring that reverse acquihires—transactions where a company acquires key talent and technology without buying the entire firm—are subject to mandatory antitrust review. Regulators emphasized that these arrangements must satisfy premerger notification requirements under federal law.</p><p>The guidance targets deals designed to bypass regulatory oversight by structuring acquisitions around hiring sprees and technology licensing rather than traditional corporate buyouts. Enforcement agencies argue that such arrangements can still eliminate competition and consolidate market power in technology and other sectors, warranting closer scrutiny.</p>
-<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say">bloomberg.com</a> | <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires">ftc.gov</a></p>
 <br clear="all" />
 
 ---

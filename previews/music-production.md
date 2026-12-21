@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Decomposer Releases Sitala Drum Sampler v3.0 for macOS, Windows and Linux</h2>
+<a name="story-30891"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsitala-3-dirt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sitala 3.0 adds up to four velocity layers and up to four takes (round robins) per layer to the 16-pad drum sampler, moving it beyond its electronic-drum roots toward more realistic acoustic performance. Other additions include the Dirt control, spanning overdrive, distortion, bitcrushing and wavefolding, waveform zoom, multi-selection pad editing, and returning Linux support.</p><p>Seven new acoustic factory kits — Brushes, Crate Digger, Indie Garage, Jazz, Metal, Vintage Rock and World Percussion — bring the total to ten. Sitala 3.0 costs $25, with $15 upgrades from Sitala 2 that are free for purchases in the past year. Formats cover VST, VST3, AU and AAX, plus a macOS/Windows standalone; REAPER integration lets users slice audio items onto pads.</p>
+<p>Dec 21 · <a href="https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70730">kvraudio.com</a> | <a href="https://decomposer.de/sitala">decomposer.de</a></p>
+<br clear="all" />
+
 <h2>Numerical Audio Releases DAWless Clip Launcher and AUv3 Host for iPad</h2>
 <a name="story-30894"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdawless-product-image-square.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Numerical Audio has released DAWless, a clip launcher for iPad that combines an AUv3 host, clip grid and full mixer in place of a traditional DAW timeline. Each channel can host an AUv3 plug-in, one of nine built-in instruments, or external hardware, letting users run a complete live setup from a single app. It requires iPadOS 17 or later.</p><p>Seven sequencer types include dedicated drum, melody and chord sequencers, a note matrix and piano roll, plus three XY-pad pattern generators for beats, bass lines and chords. The mixer offers inserts, sends, sidechain and automation, with Ableton Link, MIDI clock, pad controller support, MPE keyboards, hardware audio inputs and 24-bit WAV master and stem recording. Intro price is $12.99, normally $24.99.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>Universal Audio Offers Topline Vocal Tune for Free Through December 31</h2>
 <p>Universal Audio is offering its Topline Vocal Tune real-time pitch-correction plugin for free through December 31. The software runs natively on computers without requiring specialized hardware and provides automatic pitch correction, formant controls, and MIDI harmony generation capabilities similar to Antares Auto-Tune.</p><p>The plugin features customizable correction settings, including an expressive mode for subtle adjustments and an elastic mode for smooth pitch slides. Compatible with major digital audio workstations on macOS and Windows, installation requires UA Connect and a free iLok account for activation.</p>
 <p>Dec 18 · <a href="https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/">bedroomproducersblog.com</a> | <a href="https://www.uaudio.com/products/topline-vocal-tune">uaudio.com</a></p>
-<br clear="all" />
-
-<h2>KeySolutions Sounds Updates Traveler Synth to 1.3 and Releases KeyView Metering Plug-in</h2>
-<a name="story-30742"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ftraveler-hero2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>KeySolutions Sounds has released Traveler version 1.3, adding MIDI Polyphonic Expression support, new wavetables, and delay and reverb algorithms to its software synthesizer. Additionally, the company introduced KeyView, an audio metering and visualization plug-in designed for analyzing individual tracks and full mixes.</p><p>Traveler 1.3 introduces independent per-note expression control, new presets, and features like MIDI Thru and arpeggiator output. KeyView combines an oscilloscope, true-peak level metering, stereo analysis tools, and analog-style VU meters. KeyView is free for existing customers and available for new users at twenty dollars.</p>
-<p>Dec 18 · <a href="https://www.kvraudio.com/news/keysolutions-sounds-adds-mpe-to-traveler-1-3-and-releases-keyview-metering-plug-in-70668?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70668">kvraudio.com</a> | <a href="https://www.keysolutionssounds.com/">keysolutionssounds.com</a></p>
 <br clear="all" />
 
 ---

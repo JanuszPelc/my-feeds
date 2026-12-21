@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-21T10:11:00+00:00</updated>
+  <updated>2026-12-21T10:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Decomposer Releases Sitala Drum Sampler v3.0 for macOS, Windows and Linux</title>
+    <link href="https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70730" rel="alternate" />
+    <id>https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70730::v242</id>
+    <published>2026-12-21T10:26:00+00:00</published>
+    <updated>2026-12-21T10:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsitala-3-dirt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70730">kvraudio.com</a> | <a href="https://decomposer.de/sitala">decomposer.de</a></small></p><hr/><p>Sitala 3.0 adds up to four velocity layers and up to four takes (round robins) per layer to the 16-pad drum sampler, moving it beyond its electronic-drum roots toward more realistic acoustic performance. Other additions include the Dirt control, spanning overdrive, distortion, bitcrushing and wavefolding, waveform zoom, multi-selection pad editing, and returning Linux support.</p><p>Seven new acoustic factory kits — Brushes, Crate Digger, Indie Garage, Jazz, Metal, Vintage Rock and World Percussion — bring the total to ten. Sitala 3.0 costs $25, with $15 upgrades from Sitala 2 that are free for purchases in the past year. Formats cover VST, VST3, AU and AAX, plus a macOS/Windows standalone; REAPER integration lets users slice audio items onto pads.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsitala-3-dirt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 15:42 UTC | #30891</small>]]></content>
+  </entry>
   <entry>
     <title>Numerical Audio Releases DAWless Clip Launcher and AUv3 Host for iPad</title>
     <link href="https://www.kvraudio.com/news/numerical-releases-dawless---clip-launcher-and-auv3-host-for-ipad-70729?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70729" rel="alternate" />
