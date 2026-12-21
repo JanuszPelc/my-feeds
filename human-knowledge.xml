@@ -3,9 +3,17 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-20T16:17:00+00:00</updated>
+  <updated>2026-12-20T19:31:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>George Hotz Publishes Essay on AI and the Decline of Intellectual Property</title>
+    <link href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html" rel="alternate" />
+    <id>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html::v242</id>
+    <published>2026-12-20T19:31:00+00:00</published>
+    <updated>2026-12-20T19:31:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">geohot.github.io</a> | <a href="https://news.ycombinator.com/item?id=50978627">hacker news</a></small></p><hr/><p>Programmer George Hotz argues that artificial intelligence will reduce the cost of digital goods and intellectual property to zero. In a recent blog post, he criticizes tech companies like Anthropic for restricting public access to advanced models while exempting their internal systems, claiming these measures are designed to generate outrage rather than security.</p><p>Hotz contends that the ongoing automation of software engineering, creative work, and professional services will dismantle asset-light, IP-heavy business models. He suggests that the United States economy, heavily reliant on complex intellectual property moats, faces severe deflationary pressures as advanced AI capabilities become universally accessible.</p><hr/><small>21 Dec 2026, 00:58 UTC | #30858</small>]]></content>
+  </entry>
   <entry>
     <title>Essay Examines Artificial Intelligence, Art, and Human Adaptation</title>
     <link href="https://asciipr0n.com/bonnie/art.html" rel="alternate" />

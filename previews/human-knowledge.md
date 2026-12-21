@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>George Hotz Publishes Essay on AI and the Decline of Intellectual Property</h2>
+<p>Programmer George Hotz argues that artificial intelligence will reduce the cost of digital goods and intellectual property to zero. In a recent blog post, he criticizes tech companies like Anthropic for restricting public access to advanced models while exempting their internal systems, claiming these measures are designed to generate outrage rather than security.</p><p>Hotz contends that the ongoing automation of software engineering, creative work, and professional services will dismantle asset-light, IP-heavy business models. He suggests that the United States economy, heavily reliant on complex intellectual property moats, faces severe deflationary pressures as advanced AI capabilities become universally accessible.</p>
+<p>Dec 20 · <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">geohot.github.io</a> | <a href="https://news.ycombinator.com/item?id=50978627">hacker news</a></p>
+<br clear="all" />
+
 <h2>Essay Examines Artificial Intelligence, Art, and Human Adaptation</h2>
 <p>An essay explores how artificial intelligence replicates finished artifacts across text, image, and music, yet fails to capture genuine embodied experience, live performance, or interactive art. The piece argues that fears of indistinguishable synthetic media overlook how humans adapt their own behavior to help machines pass the Turing test.</p><p>Drawing historical parallels to how photography obsolesced traditional portrait painting and sparked modernism, the text applies Marshall McLuhan’s media tetrad to AI film. It emphasizes that physical constraints and human bodily presence remain fundamental gaps that distinguish authentic artistic expression from automated generation.</p>
 <p>Dec 20 · <a href="https://asciipr0n.com/bonnie/art.html">asciipr0n.com</a> | <a href="https://lobste.rs/s/x1sqit/you_can_tell">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50977413">hacker news</a></p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30614"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F769397%2Foriginal%2Ffile-20261101-64-64kh3b.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A new study published in Science uses advanced luminescence dating to analyze undisturbed Nubian stone tools found in southern Oman. The researchers determined that modern humans occupied the region between 109,000 and 95,000 years ago, representing an early, stalled migration out of Africa.</p><p>As the regional climate dried out and grasslands vanished, these isolated populations disappeared without leaving genetic ancestry in modern humans, though some interbred with Neanderthals. The findings highlight how early human expansions required sustained access to water and reliable stone sources to endure.</p>
 <p>Dec 17 · <a href="https://theconversation.com/some-early-humans-left-africa-100-000-years-ago-then-they-suddenly-disappeared-295630">theconversation.com</a> | <a href="https://doi.org/10.1126/science.aeg9511">doi.org</a></p>
-<br clear="all" />
-
-<h2>Merel Noorlander on Growing Up in Amsterdam’s Red-Light District and Sex-Tech Research</h2>
-<a name="story-30608"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftoursinamsterdam.com%2Fwp-content%2Fuploads%2F2019%2F11%2Fwallen-amsterdam.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researcher and artist Merel Noorlander reflects on growing up in Amsterdam’s red-light district within a queer community, detailing how her early experiences shaped her academic focus on pleasure, consent, and bodily autonomy. Her work intersects sexuality studies, community design, and activist movements advocating for sex workers' rights.</p><p>Noorlander’s current doctoral research investigates self-made queer sex technology and pleasure activism, incorporating participatory workshops and handmade devices that challenge normative expectations around bodies and desire. Drawing from historical sex-positive spaces and local advocacy, her practice emphasizes how marginalized communities collectively build alternative tools for self-expression.</p>
-<p>Dec 17 · <a href="https://theconversation.com/in-amsterdams-red-light-district-i-found-my-chosen-family-and-my-lifes-research-on-pleasure-consent-and-home-made-sex-toys-298216">theconversation.com</a></p>
 <br clear="all" />
 
 ---

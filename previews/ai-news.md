@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Daniel Litt Releases Claudn&#x27;t Satirical AI Chatbot Mock-Up</h2>
+<a name="story-30859"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabsolutenews.com%2Fwp-content%2Fuploads%2F2024%2F02%2F1707564170.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Daniel Litt has published a satirical artificial intelligence chat interface mock-up named Claudn't, which greets users with the question, "How can I not help you today?" The project humorously critiques overly restrictive safety guardrails and frequent refusal behaviors implemented in contemporary commercial language models.</p><p>The interface features satirical model selectors like "Fable 4" and "Opus 4 for complex refusals," accompanied by a disclaimer noting that the system can make mistakes and that actually helping the user would be one of them. The page offers playful commentary on user frustration with excessive AI limitations.</p>
+<p>Dec 20 · <a href="https://www.daniellitt.com/research-preview/">daniellitt.com</a> | <a href="https://news.ycombinator.com/item?id=50972693">hacker news</a></p>
+<br clear="all" />
+
 <h2>Timothée Chalamet Calls for AI Guardrails During Saturday Night Live Appearance</h2>
 <a name="story-30834"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.net%2Feng%2Fwp-content%2Fmezha-og-r205%2Fkd_image_generate%2Feng%2F3769960-2f59124397e0.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Actor Timothée Chalamet used the closing moments of his hosting stint on Saturday Night Live to deliver an unscripted plea for artificial intelligence guardrails. Speaking alongside his Dune Part 3 castmates, he urged industry experts and powerful figures to implement safety measures, warning the audience of existential risks.</p><p>The unexpected remarks highlight how mainstream the debate over AI safety has become, moving beyond tech industry circles into popular culture. Chalamet’s comments drew a mixed reaction from the live audience and coincided with a season where sketch comedy frequently satirized prominent artificial intelligence leaders.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Unsloth Adds Support for Meta Muse Glimmer 1.5 with Faster Inference and GRPO Training</h2>
 <p>Unsloth's latest beta release (v0.1.938-beta) adds support for Meta's Muse Glimmer 1.5, a 30B dense vision model that runs in 18 GB of RAM at up to 170 tokens/s on a single RTX 5090, with over 1 million tokens of context. The update also lists speedups of 2× for DeepSeek V4 and Qwen4, 1.4× for Mistral 5 and 1.3× for Muse.</p><p>Other changes include GRPO training on the Train page with built-in rewards, and 250+ bug fixes across training, inference, model reloading and the interface. Mistral 5 Nano NemoChonk activates 6.7B of its 95B parameters per token at 172 tokens/s. Independent testing has put Muse Glimmer's VRAM floor nearer 24 GB than Unsloth's 18 GB figure.</p>
 <p>Dec 19 · <a href="https://unsloth.ai/docs/new/changelog#meta-muse-glimmer">unsloth.ai</a></p>
-<br clear="all" />
-
-<h2>Google AI Researcher Neel Nanda Resigns Over Safety Concerns</h2>
-<p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p>
-<p>Dec 19 · <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></p>
 <br clear="all" />
 
 ---
