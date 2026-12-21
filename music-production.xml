@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-21T15:56:00+00:00</updated>
+  <updated>2026-12-21T16:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Aurora DSP Releases DriveThru FREE Modular Guitar Rig Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/::v242</id>
+    <published>2026-12-21T16:38:00+00:00</published>
+    <updated>2026-12-21T16:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FryvmeRo3PFQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/">bedroomproducersblog.com</a> | <a href="https://auroradsp.com/plugins/drivethru">auroradsp.com</a></small></p><hr/><p>Aurora DSP has released DriveThru FREE, a modular guitar and bass rig plugin featuring twenty-three blocks, including an amplifier, three cabinets, and a Neural Amp Modeler player. Users can load custom amp captures, apply various boosts and effects, and process audio with impulse responses.</p><p>The software shares an installer with the Pro version and operates standalone or as a plugin across VST3, AU, AAX, LV2, and CLAP formats on macOS, Windows, and Linux. Although the free tier never expires, unowned blocks are bypassed after the seven-day trial of the Pro version ends.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FryvmeRo3PFQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 21:48 UTC | #30928</small>]]></content>
+  </entry>
   <entry>
     <title>RiverFlux Audio Releases Magnetic Matter Free Saturation Plugin</title>
     <link href="https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/" rel="alternate" />

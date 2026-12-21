@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Aurora DSP Releases DriveThru FREE Modular Guitar Rig Plugin</h2>
+<a name="story-30928"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FryvmeRo3PFQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Aurora DSP has released DriveThru FREE, a modular guitar and bass rig plugin featuring twenty-three blocks, including an amplifier, three cabinets, and a Neural Amp Modeler player. Users can load custom amp captures, apply various boosts and effects, and process audio with impulse responses.</p><p>The software shares an installer with the Pro version and operates standalone or as a plugin across VST3, AU, AAX, LV2, and CLAP formats on macOS, Windows, and Linux. Although the free tier never expires, unowned blocks are bypassed after the seven-day trial of the Pro version ends.</p>
+<p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/">bedroomproducersblog.com</a> | <a href="https://auroradsp.com/plugins/drivethru">auroradsp.com</a></p>
+<br clear="all" />
+
 <h2>RiverFlux Audio Releases Magnetic Matter Free Saturation Plugin</h2>
 <a name="story-30929"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FuoEO0pWJYqQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>RiverFlux Audio has released Magnetic Matter, a free saturation plugin that simulates the physical properties of magnetic recording media. Users can control parameters like low-end saturation capacity, magnetic field drive, remanence memory effects, and multi-pass cassette dubbing simulations to shape their audio tracks creatively.</p><p>The plugin includes 40 built-in presets, an auto-gain matching function, and a delta monitoring button for precise signal comparison. It is available for Windows, macOS, and Linux across VST3, CLAP, AAX, and AU formats, requiring users to enter a zero-price amount at checkout.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30788"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fssz8V46Lso0%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Rast Sound has released Mad Filter 2, introducing a built-in step sequencer and five modulation modes to transform sustained audio into rhythmic patterns. The plugin features two analog-style filter models, a vowel morphing mode, and a low-frequency pass filter designed to preserve kick drum frequencies.</p><p>Normally priced at €79, the full software version is available for free as a limited-time holiday promotion for three weeks. It supports VST3, AU, and AAX formats across Windows and macOS operating systems, requiring online license activation via the developer's website.</p>
 <p>Dec 19 · <a href="https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/">bedroomproducersblog.com</a> | <a href="https://rastsound.com/downloads/mad-filter/">rastsound.com</a></p>
-<br clear="all" />
-
-<h2>HoRNet Releases Natural Piano Physically Modelled Plugin</h2>
-<a name="story-30781"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fnaturalpiano-screenshot.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>HoRNet has released Natural Piano, a virtual instrument that generates sound using a real-time physical model rather than recorded samples. It features a 320-mode soundboard, sympathetic resonance, and twelve physical behaviour and timbre controls across upright, medium grand, and concert grand model families.</p><p>The plugin includes 21 factory presets, a ray-traced room stage powered by the Spaces MK2 engine, and a four-band stereo parametric EQ. Priced at €35.99, it is available for macOS and Windows in VST3, AUv2, and AAX formats, with a 40% discount offered to Complete Bundle owners.</p>
-<p>Dec 19 · <a href="https://www.kvraudio.com/news/hornet-releases-natural-piano---physically-modelled-piano-instrument-70699?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70699">kvraudio.com</a> | <a href="https://www.hornetplugins.com/plugins/hornet-natural-piano/">hornetplugins.com</a></p>
 <br clear="all" />
 
 ---
