@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Tinder Co-Founder Justin Mateen Amasses Billion-Dollar Startup Investment Portfolio</h2>
+<a name="story-30879"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FDN6TMD%2Flos-angeles-california-usa-4th-dec-2013-co-founder-justin-mateen-of-DN6TMD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Documents indicate Tinder co-founder Justin Mateen has accumulated a net worth exceeding one billion dollars, driven largely by early-stage seed investments in more than 130 startups. His portfolio includes high-profile companies such as prediction market Kalshi, payroll platform Deel, and e-commerce firm Whop.</p><p>Operating primarily through his vehicle Jam Fund, Mateen has built a network of prominent tech confidants while maintaining a low profile compared to traditional Silicon Valley venture capitalists. His early bets on disruptive technology and fintech ventures have positioned him as a major behind-the-scenes financial force in the industry.</p>
+<p>Dec 21 · <a href="https://www.forbes.com/sites/aliciapark/2026/12/14/how-tinder-cofounder-justin-mateen-became-silicon-valleys-secret-billionaire-kingmaker/">forbes.com</a></p>
+<br clear="all" />
+
 <h2>ORCA Computing Raises £32M Series B to Expand Photonic Quantum Accelerators in Data Centres</h2>
 <p>London photonic quantum computing firm ORCA Computing has raised £32 million (€38.22 million) in a Series B led by Quantonation and Moulton Goodies, with participation from the National Security Strategic Investment Fund, Verve Ventures, Paeonia and TISI. The company plans to use the capital to deploy more of its PT-3 systems in enterprise data centres.</p><p>The Oxford spinout, founded in 2019, says it has deployed 12 systems worldwide with over 35 enterprise and public sector partners, and launched the PT-3 in October 2026 — the first unit is running alongside NVIDIA systems in London's Digital Realty Innovation Lab. It also recently won a £11.8m UK government ProQure contract and appointed former Sharp Devices Europe MD Graham Cairns as CTO.</p>
 <p>Dec 21 · <a href="https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/">eu-startups.com</a> | <a href="https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/">orcacomputing.com</a></p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30735"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.time.com%2Fv3%2Fassets%2Fbltea6093859af6183b%2Fblt13016fdd3984a3a5%2F6ab1aae2d5c34f3013bc33e2%2FGettyImages-2278736579.jpg%3Fbranch%3Dproduction%26width%3D1080%26quality%3D75%26auto%3Dwebp%26crop%3D3%3A2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic shares surged 12% to close above a $2 trillion market capitalization for the first time. This milestone follows a broader rebound in investor confidence regarding the artificial intelligence sector and precedes the company's scheduled entry into the Nasdaq-100 index.</p><p>Piper Sandler recently initiated coverage of the stock with an overweight rating and a $170 price target, highlighting strong enterprise market positioning and future monetization potential. The artificial intelligence firm previously completed a record initial public offering in November.</p>
 <p>Dec 19 · <a href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html">cnbc.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yoisvr/anthropic_soars_12_to_close_above_2_trillion/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Current Research Labs in Talks to Raise $200 Million at $2.5 Billion Valuation</h2>
-<p>Artificial intelligence startup Current Research Labs, founded by researchers from institutions including Harvard, Stanford, and Carnegie Mellon, is reportedly in discussions to secure over $200 million in a new funding round. The financing talks place the company's valuation at approximately $2.5 billion.</p><p>The startup features founders who previously helped pioneer technology aimed at reducing the costs associated with building AI chatbots. This fundraising effort highlights continued investor appetite for high-value artificial intelligence ventures founded by academic and industry researchers, amidst a broader wave of capital deployments into specialized labs.</p>
-<p>Dec 18 · <a href="https://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/">forbes.com</a></p>
 <br clear="all" />
 
 ---
