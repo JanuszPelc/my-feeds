@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>AlphaTheta HDJ-F5 and HDJ-C5 DJ Headphones Review</h2>
+<a name="story-30899"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fhdj-f5-hdj-c5-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MusicTech's review of AlphaTheta's two new DJ headphones finds both sonically capable — 40mm drivers, punchy and clear, robust builds, comfortable fit — but held back by design and pricing choices. The HDJ-F5 adds SonicLink low-latency wireless plus Bluetooth 5.3; the HDJ-C5 is a £99 wired-only model with the same sound and 249g build.</p><p>Context: neither model has reversible ear cups or folding, and both ship with a 2.5mm-to-3.5mm straight cable only. The F5's sub-£200 price understates cost, since the HP-TX01 transmitter needed for non-SonicLink gear pushes it past £300, competing with OneOdio and AIAIAI wireless options.</p>
+<p>Dec 21 · <a href="https://musictech.com/reviews/dj/alphatheta-hdj-f5-and-hdj-c5-headphones/">musictech.com</a> | <a href="https://alphatheta.com/en/information/introducing-the-hdj-f5-over-ear-wireless-dj-headphones/">alphatheta.com</a></p>
+<br clear="all" />
+
 <h2>Miguel Dorta Details Custom Game Engine Development for Satelital</h2>
 <p>Solo developer Miguel Dorta details the seven-year process of building a custom C++ game engine from scratch for his rule-discovery puzzle game, Satelital. Driven by a desire to understand computer graphics and game technology fundamentals, he constructed his own platform layer, integrated OpenGL and Vulkan, and developed custom level editors.</p><p>Throughout development, Dorta replaced standard library components to improve compile times, implemented live shader reloading to accelerate iteration, and utilized ray marching to achieve a 3D aesthetic using 2D assets. Facing hardware compatibility challenges and performance bottlenecks on integrated GPUs, he optimized his shaders to target the Steam Deck at stable frame rates.</p>
 <p>Dec 21 · <a href="https://www.youtube.com/watch?v=vgLJN18-FWI">youtube.com</a> | <a href="https://spectralorbit.com/blog/satelital_game_engine">spectralorbit.com</a> | <a href="https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30664"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F03-audible.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Readwise has officially launched Readwise Books, a new application that combines e-reader and book-tracking features to compete with Amazon's Kindle and Goodreads. Exiting its beta phase, the app integrates multiple platforms by allowing users to read EPUBs, track Kindle reading sessions via Cloud Reader, and upload offline reading logs.</p><p>The public release introduces features such as audiobook library syncing with Audible, imports from StoryGraph, Goodreads cross-posting, custom shelves, and detailed metrics on reading habits. While the app is free, an optional annual subscription offers advanced tools, and it is included at no extra cost for existing Readwise subscribers.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/">techcrunch.com</a> | <a href="https://blog.readwise.io/readwise-books-launched/">blog.readwise.io</a></p>
-<br clear="all" />
-
-<h2>Google Launches Dedicated iOS App for Google Finance</h2>
-<a name="story-30661"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.futura-sciences.com%2Fsources%2Fimages%2Factu%2Fgoogle-definition.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google's Google Finance app is now available globally on iPhone, adding AI-powered financial research to the platform. Users can ask finance questions and receive AI-generated answers with links to relevant web sources, such as comparing stocks or getting context on a portfolio. The iOS release follows the standalone Android app that launched in June.</p><p>The app supports portfolio creation and modification synced between mobile and web, insights on asset allocation, concentration risk, and daily performance, plus custom watchlists, breaking news, and interactive charts highlighting key events behind stock moves. The launch positions Google against consumer finance services like Yahoo Finance and trading apps such as Robinhood.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/">techcrunch.com</a> | <a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/">blog.google</a></p>
 <br clear="all" />
 
 ---

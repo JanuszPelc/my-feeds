@@ -3,9 +3,17 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-21T10:27:00+00:00</updated>
+  <updated>2026-12-21T10:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>ORCA Computing Raises £32M Series B to Expand Photonic Quantum Accelerators in Data Centres</title>
+    <link href="https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/" rel="alternate" />
+    <id>https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/::v242</id>
+    <published>2026-12-21T10:29:00+00:00</published>
+    <updated>2026-12-21T10:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/">eu-startups.com</a> | <a href="https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/">orcacomputing.com</a></small></p><hr/><p>London photonic quantum computing firm ORCA Computing has raised £32 million (€38.22 million) in a Series B led by Quantonation and Moulton Goodies, with participation from the National Security Strategic Investment Fund, Verve Ventures, Paeonia and TISI. The company plans to use the capital to deploy more of its PT-3 systems in enterprise data centres.</p><p>The Oxford spinout, founded in 2019, says it has deployed 12 systems worldwide with over 35 enterprise and public sector partners, and launched the PT-3 in October 2026 — the first unit is running alongside NVIDIA systems in London's Digital Realty Innovation Lab. It also recently won a £11.8m UK government ProQure contract and appointed former Sharp Devices Europe MD Graham Cairns as CTO.</p><hr/><small>21 Dec 2026, 16:52 UTC | #30877 | t11</small>]]></content>
+  </entry>
   <entry>
     <title>BVIO Raises $22M Seed Led by Lanchi Ventures for Violoop AI Device</title>
     <link href="https://techfundingnews.com/bvio-raises-22m-to-turn-the-computer-you-already-own-into-an-ai-agent-workspace/" rel="alternate" />

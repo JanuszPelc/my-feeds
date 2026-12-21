@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>ORCA Computing Raises £32M Series B to Expand Photonic Quantum Accelerators in Data Centres</h2>
+<p>London photonic quantum computing firm ORCA Computing has raised £32 million (€38.22 million) in a Series B led by Quantonation and Moulton Goodies, with participation from the National Security Strategic Investment Fund, Verve Ventures, Paeonia and TISI. The company plans to use the capital to deploy more of its PT-3 systems in enterprise data centres.</p><p>The Oxford spinout, founded in 2019, says it has deployed 12 systems worldwide with over 35 enterprise and public sector partners, and launched the PT-3 in October 2026 — the first unit is running alongside NVIDIA systems in London's Digital Realty Innovation Lab. It also recently won a £11.8m UK government ProQure contract and appointed former Sharp Devices Europe MD Graham Cairns as CTO.</p>
+<p>Dec 21 · <a href="https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/">eu-startups.com</a> | <a href="https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/">orcacomputing.com</a></p>
+<br clear="all" />
+
 <h2>BVIO Raises $22M Seed Led by Lanchi Ventures for Violoop AI Device</h2>
 <p>BVIO Technology, which makes Violoop X, a palm-sized device that plugs into a user's existing computer and lets AI agents operate its software, has raised $22 million in seed funding led by Lanchi Ventures. Four other investors participated, including Zero2IPO Capital, Genesis Capital, CICC Porsche Fund and Qifu Capital.</p><p>The round follows a Kickstarter campaign that raised more than $3.4 million for Violoop. BVIO says the capital will go toward scaling production and delivery of the device, building out its computing platform and expanding its product lineup ahead of CES 2027, as the company pursues what it calls personal agentic computing built on hardware it controls vertically rather than cloud-based software alone.</p>
 <p>Dec 21 · <a href="https://techfundingnews.com/bvio-raises-22m-to-turn-the-computer-you-already-own-into-an-ai-agent-workspace/">techfundingnews.com</a></p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Current Research Labs in Talks to Raise $200 Million at $2.5 Billion Valuation</h2>
 <p>Artificial intelligence startup Current Research Labs, founded by researchers from institutions including Harvard, Stanford, and Carnegie Mellon, is reportedly in discussions to secure over $200 million in a new funding round. The financing talks place the company's valuation at approximately $2.5 billion.</p><p>The startup features founders who previously helped pioneer technology aimed at reducing the costs associated with building AI chatbots. This fundraising effort highlights continued investor appetite for high-value artificial intelligence ventures founded by academic and industry researchers, amidst a broader wave of capital deployments into specialized labs.</p>
 <p>Dec 18 · <a href="https://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/">forbes.com</a></p>
-<br clear="all" />
-
-<h2>Singapore&#x27;s Top Banks Lose $44 Billion in Market Value Amid AI Lending Concerns</h2>
-<a name="story-30654"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fmerlion-official-mascot-singapore_1170530-6772.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Singapore’s largest banks have experienced a $44 billion market value reduction following tighter United States chip export restrictions introduced in mid-November. The downturn reflects growing investor anxiety regarding potential defaults and exposures within Southeast Asian data center financing tied to restricted artificial intelligence hardware.</p><p>Lenders across the region are facing heightened scrutiny regarding which corporate clients utilize advanced artificial intelligence chips, causing billions of dollars in data center deals to pause. Market analysts note that these developments threaten a previously booming sector critical to regional economic growth and financial institution loan portfolios.</p>
-<p>Dec 18 · <a href="https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
