@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Google Gemini Flaw Exposed Live Chat Titles Across Accounts</h2>
+<a name="story-30872"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2025%2F11%2Fgemini_3_lm_arena_leaderboard-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Security researcher Paul Koeck discovered a vulnerability in Google Gemini allowing unauthorized users to stream live chat titles and pseudonymous user IDs across accounts. By registering a Punctual subscription watch without authentication, a signed-out browser could access per-user task updates because notifications were incorrectly marked with public ownership.</p><p>Although the data stream did not expose full conversation text or user names, the unauthenticated feed revealed real-time task titles and stable identifiers as prompts were processed. Google acknowledged the report, implemented a fix, and awarded a bounty through its Vulnerability Reward Program following confirmation by the researcher.</p>
+<p>Dec 20 · <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">paul.koeck.dev</a> | <a href="https://news.ycombinator.com/item?id=50980867">hacker news</a></p>
+<br clear="all" />
+
 <h2>Quest Diagnostics Data Breach Exposes Health Records of 2.45 Million Patients</h2>
 <a name="story-30831"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fhl-images%2F2026%2F10%2F23%2Fquest.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Clinical laboratory giant Quest Diagnostics confirmed that an unauthorized access incident discovered in October 2026 exposed the personal and medical information of approximately 2.45 million individuals. The breach affected the company’s Quanum Lab Services Manager system, which healthcare providers use to order tests and manage patient services.</p><p>According to a Form 8-K filing with the U.S. Securities and Exchange Commission, compromised data includes names, Social Security numbers, diagnosis codes, test results, and health insurance details. Quest Diagnostics is notifying affected individuals directly and providing complimentary identity monitoring services through Kroll while stating operations remain undisrupted.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>AdvancedMD Takes Healthcare Software Offline Over Security Concern</h2>
 <p>Cloud-based healthcare software provider AdvancedMD has taken its systems offline for multiple days following a security concern. The unexpected outage has disrupted electronic health records, e-prescribing, scheduling, and telehealth services for approximately 65,000 practitioners across more than 14,000 medical practices in the United States.</p><p>The incident began when errors emerged during reporting, prompting the company to pause sign-ins as a protective precaution. Third-party integration platforms like Redox temporarily disabled their connections, while affected clinicians relied on manual workarounds, paper schedules, and alternative documentation tools to maintain patient care.</p>
 <p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/">techcrunch.com</a> | <a href="https://status.advancedmd.com/">status.advancedmd.com</a></p>
-<br clear="all" />
-
-<h2>Canada Adopts New Action Plan and Guidance to Address Evolving AI Cybersecurity Threats</h2>
-<a name="story-30707"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.publicsafety.gc.ca%2Fcnt%2Frsrcs%2Fpblctns%2F2016-fndmntls-cybr-scrty-cmmnty%2F_mgs%2F2016-fndmntls-cybr-scrty-cmmnty-02-en.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Canada’s federal government has introduced a new cybersecurity action plan and household preparedness checklist to address rising digital disruption risks. The measures urge citizens to maintain emergency supplies and offline backups, while targeting critical infrastructure sectors like finance, energy, and telecommunications for enhanced defense upgrades.</p><p>Experts note that while foundational cyber hygiene and personal precautions are prudent, individual preparedness cannot compensate for historical institutional neglect. As artificial intelligence enables attackers to operate with unprecedented speed and scale, organizations across both regulated and unregulated sectors face urgent pressure to prioritize security investments.</p>
-<p>Dec 18 · <a href="https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420">theconversation.com</a> | <a href="https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/ctn-pln-strngthn-cybr-rslnc-en.aspx">publicsafety.gc.ca</a></p>
 <br clear="all" />
 
 ---

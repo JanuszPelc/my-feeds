@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-20T21:10:00+00:00</updated>
+  <updated>2026-12-20T21:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Google Gemini Flaw Exposed Live Chat Titles Across Accounts</title>
+    <link href="https://paul.koeck.dev/writeups/gemini-chat-titles" rel="alternate" />
+    <id>https://paul.koeck.dev/writeups/gemini-chat-titles::v242</id>
+    <published>2026-12-20T21:57:00+00:00</published>
+    <updated>2026-12-20T21:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2025%2F11%2Fgemini_3_lm_arena_leaderboard-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">paul.koeck.dev</a> | <a href="https://news.ycombinator.com/item?id=50980867">hacker news</a></small></p><hr/><p>Security researcher Paul Koeck discovered a vulnerability in Google Gemini allowing unauthorized users to stream live chat titles and pseudonymous user IDs across accounts. By registering a Punctual subscription watch without authentication, a signed-out browser could access per-user task updates because notifications were incorrectly marked with public ownership.</p><p>Although the data stream did not expose full conversation text or user names, the unauthenticated feed revealed real-time task titles and stable identifiers as prompts were processed. Google acknowledged the report, implemented a fix, and awarded a bounty through its Vulnerability Reward Program following confirmation by the researcher.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2025%2F11%2Fgemini_3_lm_arena_leaderboard-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 05:27 UTC | #30872</small>]]></content>
+  </entry>
   <entry>
     <title>Quest Diagnostics Data Breach Exposes Health Records of 2.45 Million Patients</title>
     <link href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/" rel="alternate" />
