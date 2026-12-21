@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-20T17:31:00+00:00</updated>
+  <updated>2026-12-20T21:10:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Quest Diagnostics Data Breach Exposes Health Records of 2.45 Million Patients</title>
+    <link href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/" rel="alternate" />
+    <id>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/::v242</id>
+    <published>2026-12-20T21:10:00+00:00</published>
+    <updated>2026-12-20T21:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fhl-images%2F2026%2F10%2F23%2Fquest.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/">bleepingcomputer.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm">sec.gov</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1ypecn3/quest_diagnostics_breach_exposes_health_data_of/">r/cybersecurity</a></small></p><hr/><p>Clinical laboratory giant Quest Diagnostics confirmed that an unauthorized access incident discovered in October 2026 exposed the personal and medical information of approximately 2.45 million individuals. The breach affected the company’s Quanum Lab Services Manager system, which healthcare providers use to order tests and manage patient services.</p><p>According to a Form 8-K filing with the U.S. Securities and Exchange Commission, compromised data includes names, Social Security numbers, diagnosis codes, test results, and health insurance details. Quest Diagnostics is notifying affected individuals directly and providing complimentary identity monitoring services through Kroll while stating operations remain undisrupted.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fhl-images%2F2026%2F10%2F23%2Fquest.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 02:43 UTC | #30831 | t88</small>]]></content>
+  </entry>
   <entry>
     <title>Compiler Explorer Publishes Postmortem on December 2026 Security Breach</title>
     <link href="https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593" rel="alternate" />
