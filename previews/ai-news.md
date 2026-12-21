@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>SpaceX Sees Declining Usage Share for Grok Build AI Coding Tool</h2>
+<a name="story-30836"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQGVkKzhI1XD1g%2Farticle-cover_image-shrink_600_2000%2FB56ZUdCp6yGsAQ-%2F0%2F1739948990942%3Fe%3D2147483647%26v%3Dbeta%26t%3DVTnLvCD7vTcg-dcOSfNt2oQWZh1LEYnd096mbSgyddw&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Usage share for xAI's Grok AI model within the Grok Build coding tool, formerly known as Cursor, has declined significantly following its acquisition by SpaceX. According to data from Jellyfish, Grok's share of usage dropped from approximately 39% in August to about 19% in November.</p><p>The decline highlights challenges in retaining users after SpaceX integrated its proprietary models into the popular coding platform following a multi-billion-dollar deal. Many developers have increasingly opted for alternative models like Anthropic's Claude, pointing to ongoing competition and user preference shifts within AI-assisted development tools.</p>
+<p>Dec 20 · <a href="https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Denis Villeneuve Confirms Dune Part Three Contains No Artificial Intelligence</h2>
 <a name="story-30849"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdune-part-3.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Filmmaker Denis Villeneuve stated that his recently released film, "Dune Part Three," contains no artificial intelligence, distinguishing the production's use of computer-generated imagery from generative AI tools. In a recent interview, he emphasized that while CGI was heavily utilized, the creative process relied entirely on human effort.</p><p>Villeneuve clarified that he does not judge filmmakers who incorporate AI, provided it serves as a supplement to human creativity rather than a replacement. The remarks coincide with a record-breaking box office weekend and follow broader industry discussions regarding artificial intelligence, including recent commentary from cast member Timothée Chalamet.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>OpenAI and Etched Collaborate to Accelerate Model Inference on New Silicon</h2>
 <p>OpenAI and Etched collaborated to demonstrate how artificial intelligence models can automatically develop and optimize inference software for new hardware architectures. Given documentation for Etched's programming model, OpenAI's models created a numerically accurate Gated MLA kernel and optimized it to 97 percent of roofline performance within 28 hours.</p><p>The models also improved prefill and decode performance for already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware. These results highlight the potential for AI models to generalize across heterogeneous compute platforms, accelerating software development cycles from months to hours without prior training data on the target hardware.</p>
 <p>Dec 19 · <a href="https://openai.com/index/faster-inference-with-etched/">openai.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Brings ChatGPT Skydive Voice Control to Windows</h2>
-<p>OpenAI has expanded its Skydive voice-controlled computer use tool to the ChatGPT desktop application for Windows, following its recent macOS release. Additionally, the company is temporarily offering limited free access to the feature for ChatGPT Plus and Business Standard subscribers through early January.</p><p>Skydive enables users to control their desktop environments entirely using voice commands with notable processing speed. Operating the feature requires granting permissions to record audio and capture screen contents, though OpenAI states that it does not permanently store the captured screen images or audio recordings.</p>
-<p>Dec 19 · <a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">theverge.com</a> | <a href="https://openai.com/index/meet-skydive/">openai.com</a> | <a href="https://news.ycombinator.com/item?id=50895017">hacker news</a></p>
 <br clear="all" />
 
 ---
