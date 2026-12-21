@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-20T21:50:00+00:00</updated>
+  <updated>2026-12-21T01:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>SemiAnalysis Reports Inner Mongolia Datacenter Market Reaches 34GW Committed Capacity</title>
+    <link href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias" rel="alternate" />
+    <id>https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias::v242</id>
+    <published>2026-12-21T01:02:00+00:00</published>
+    <updated>2026-12-21T01:02:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias">newsletter.semianalysis.com</a></small></p><hr/><p>SemiAnalysis reports that committed datacenter capacity in China's Inner Mongolia region has reached approximately 34 gigawatts, driven by rapid expansions in Ulanqab and Horinger. The region serves as a major national computing hub, benefiting from abundant coal, extensive renewable energy, and cool climate conditions.</p><p>While live capacity is projected to triple between 2026 and 2028, power infrastructure constraints and land quotas pose near-term challenges. Local hubs like the Chahar High-Tech Zone and Horinger Cloud Valley host major campuses for hyperscalers and state carriers deploying large-scale artificial intelligence workloads.</p><hr/><small>21 Dec 2026, 06:21 UTC | #30841 | t77</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Faces Shorter Terms on Chip-Backed Debt Amid Ballooning Losses</title>
     <link href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f" rel="alternate" />
