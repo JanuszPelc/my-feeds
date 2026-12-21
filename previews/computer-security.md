@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>yubikey-agent v0.2.0 Adds Post-Quantum SSH Keys for YubiKeys</h2>
+<a name="story-30887"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.buttondown.email%2Fimages%2Feb72d8b7-dcc5-4526-82f6-ca696f633e4d.jpeg%3Fw%3D960%26fit%3Dmax&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>yubikey-agent v0.2.0 generates small sets of SSH keys instead of a single NIST P-256 key, letting users pick the most secure key each server supports: ssh-mldsa87-p384, ssh-mldsa44-ed25519, or ecdsa-sha2-nistp384. It works with YubiKey 4/5 and the upcoming YubiKey 6, configurable via 'yubikey-agent -setup'. Filippo Valsorda also drafted a spec for storing hybrid keys on PIV applets, sealing per-slot data under a PIN-protected wrapping key, proposed for C2SP inclusion. OpenSSH 10.6 added ssh-mldsa44-ed25519 in October 2026, while ssh-mldsa87-p384 is only on master.</p>
+<p>Dec 21 · <a href="https://words.filippo.io/yubikey-agent-pqc/">words.filippo.io</a> | <a href="https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50984249">hacker news</a></p>
+<br clear="all" />
+
 <h2>Satya Nadella Publishes Essay on AI Cybersecurity Asymmetry and Defense</h2>
 <a name="story-30852"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecuberesearch.com%2Fwp-content%2Fuploads%2FScreenshot-2025-10-01-at-12.31.15%E2%80%AFAM-1024x562.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In an essay examining the intersection of artificial intelligence and cybersecurity, Microsoft executive Satya Nadella argues that rapid AI-driven vulnerability discovery creates a dangerous asymmetry favoring attackers. He warns that automated exploits severely outpace traditional patching cycles, introducing unprecedented fragility across critical digital infrastructures.</p><p>To rebalance offense and defense, Nadella proposes granting defenders trusted early access to advanced AI models, establishing cost-of-compute cyber model systems to prevent an escalating defense tax, and engineering self-healing digital estates. He stresses that society must build these protective structures while managing active technological threats.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>ATor Torrent Swarm Triage Dashboard Launches for Anna&#x27;s Archive</h2>
 <p>ATor is a live health dashboard designed to monitor the torrent swarm of Anna's Archive. The tool tracks torrent states across categories such as dead, critical, endangered, and healthy, providing real-time data to help users identify vulnerable files and support archive preservation efforts.</p><p>The platform includes a seed generator that calculates the most critical torrents fitting a user's available disk space. Users can copy magnet links directly from the interface to seed files in clients like qBittorrent, while contributors can update swarm data by running the open-source Python scraper script.</p>
 <p>Dec 18 · <a href="https://project-elyx.github.io/ATor/">project-elyx.github.io</a> | <a href="https://news.ycombinator.com/item?id=50955002">hacker news</a></p>
-<br clear="all" />
-
-<h2>Deloitte Data Breach Exposes Payroll Data of Nearly 390,000 Employees</h2>
-<a name="story-30694"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2Fxu.kVDcsxDmeAKpIhk5aKA--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwpri-providence%2F775fb374c4c4f439c01a1bda9da12416&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Accounting firm Deloitte disclosed that a September cyberattack exposed the payroll records of nearly 390,000 U.S. employees. The unauthorized access was detected on September 21, and the company began notifying affected individuals, stating that no client systems or external operations were impacted by the security incident.</p><p>The compromised data includes names, Social Security numbers, dates of birth, compensation details, and banking information or corporate credit card numbers. Deloitte reported the breach to law enforcement and regulatory authorities, while noting that no ransomware group or extortion operation has claimed responsibility for the attack.</p>
-<p>Dec 18 · <a href="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/">bleepingcomputer.com</a></p>
 <br clear="all" />
 
 ---

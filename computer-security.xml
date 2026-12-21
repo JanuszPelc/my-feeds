@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>yubikey-agent v0.2.0 Adds Post-Quantum SSH Keys for YubiKeys</title>
+    <link href="https://words.filippo.io/yubikey-agent-pqc/" rel="alternate" />
+    <id>https://words.filippo.io/yubikey-agent-pqc/::v242</id>
+    <published>2026-12-21T01:57:00+00:00</published>
+    <updated>2026-12-21T01:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.buttondown.email%2Fimages%2Feb72d8b7-dcc5-4526-82f6-ca696f633e4d.jpeg%3Fw%3D960%26fit%3Dmax&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://words.filippo.io/yubikey-agent-pqc/">words.filippo.io</a> | <a href="https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50984249">hacker news</a></small></p><hr/><p>yubikey-agent v0.2.0 generates small sets of SSH keys instead of a single NIST P-256 key, letting users pick the most secure key each server supports: ssh-mldsa87-p384, ssh-mldsa44-ed25519, or ecdsa-sha2-nistp384. It works with YubiKey 4/5 and the upcoming YubiKey 6, configurable via 'yubikey-agent -setup'. Filippo Valsorda also drafted a spec for storing hybrid keys on PIV applets, sealing per-slot data under a PIN-protected wrapping key, proposed for C2SP inclusion. OpenSSH 10.6 added ssh-mldsa44-ed25519 in October 2026, while ssh-mldsa87-p384 is only on master.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.buttondown.email%2Fimages%2Feb72d8b7-dcc5-4526-82f6-ca696f633e4d.jpeg%3Fw%3D960%26fit%3Dmax&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 10:00 UTC | #30887</small>]]></content>
+  </entry>
+  <entry>
     <title>Satya Nadella Publishes Essay on AI Cybersecurity Asymmetry and Defense</title>
     <link href="https://snscratchpad.com/posts/the-asymmetry-of-fire/" rel="alternate" />
     <id>https://snscratchpad.com/posts/the-asymmetry-of-fire/::v242</id>
