@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Seventeen-Year-Old macOS Bug Causes HFS-Compressed Files to Appear Empty</h2>
+<a name="story-30862"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.yossarian.net%2Fassets%2Fssl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An investigation into a longstanding macOS bug reveals that using the install -C command or modifying file flags via system APIs can inadvertently strip the UF_COMPRESSED flag from HFS-compressed files. This leaves their data forks empty and causes applications reading them to encounter critical errors.</p><p>The issue surfaced during CI/CD maintenance when automated security patches for the eMudhra certificate compromise repeatedly corrupted the system certificate bundle at /etc/ssl/cert.pem. Because Apple's own system updates applied identical patches, the routine install -C operation triggered the flaw, breaking command-line tools relying on LibreSSL.</p>
+<p>Dec 20 · <a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">blog.yossarian.net</a> | <a href="https://lobste.rs/s/prxzq7/17_year_old_macos_bug">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50979750">hacker news</a></p>
+<br clear="all" />
+
 <h2>TechCrunch Evaluates Notable Internet Radio Models</h2>
 <p>Internet radios offer a screenless, passive listening experience that serves as an antidote to digital burnout and constant content choices on modern apps. Despite operating as a legacy format, devices connected via Wi-Fi provide access to tens of thousands of global broadcasts while maintaining simple, low-maintenance upkeep.</p><p>Several hardware models cater to different user preferences, ranging from the compact and stylish Ruark R1s and the vintage-styled Choyong LC100—which includes an integrated AI assistant—to the durable wood-and-metal REVO Superconnect Stereo and the feature-rich, remote-controlled Ocean Digital WR-393 equipped with a built-in podcast search capability.</p>
 <p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/">techcrunch.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30772"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage3.slideserve.com%2F5825229%2Fexample-parsing-process-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Modestas Valauskas identified three syntax bugs in Rattle, a Rust-like programming language recently released as a research preview by Anthropic. Despite Rattle featuring a formally verified parser, these issues cause valid code constructs to be incorrectly rejected due to discrepancies in the underlying specification.</p><p>The flaws involve a compiler hint placed before a character literal, a trait named after the contract keyword spec, and a target clause following generic bounds. These errors demonstrate that formal verification guarantees adherence to a specification, but cannot ensure the specification accurately reflects author intent.</p>
 <p>Dec 19 · <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">modulovalue.com</a> | <a href="https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50958822">hacker news</a></p>
-<br clear="all" />
-
-<h2>Blind Programmer Quin Explains How Code Sounds and Appears in Braille</h2>
-<a name="story-30771"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F4ETgAMYxRAA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A completely blind software developer details their daily programming workflow, explaining how screen readers like NVDA read code aloud at high speeds with customized punctuation rules and pitch-based audio cues that indicate line indentation levels without cluttering the audio stream.</p><p>Rather than visualizing standard text or ASCII, the author mentally processes code using a hybrid of six-dot braille systems, combining English Braille, Unified English Braille, and Nemeth math codes, while relying on lightweight editors and command-line search tools rather than modern autocomplete environments.</p>
-<p>Dec 19 · <a href="https://quin.fyi/posts/what-code-looks-like.html">quin.fyi</a> | <a href="https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50965110">hacker news</a></p>
 <br clear="all" />
 
 ---

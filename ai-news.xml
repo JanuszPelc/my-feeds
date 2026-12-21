@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-20T22:22:00+00:00</updated>
+  <updated>2026-12-21T01:54:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -11,9 +11,9 @@
     <link href="https://www.daniellitt.com/research-preview/" rel="alternate" />
     <id>https://www.daniellitt.com/research-preview/::v242</id>
     <published>2026-12-20T19:32:00+00:00</published>
-    <updated>2026-12-20T19:32:00+00:00</updated>
+    <updated>2026-12-21T01:54:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fabsolutenews.com%2Fwp-content%2Fuploads%2F2024%2F02%2F1707564170.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.daniellitt.com/research-preview/">daniellitt.com</a> | <a href="https://news.ycombinator.com/item?id=50972693">hacker news</a></small></p><hr/><p>Daniel Litt has published a satirical artificial intelligence chat interface mock-up named Claudn't, which greets users with the question, "How can I not help you today?" The project humorously critiques overly restrictive safety guardrails and frequent refusal behaviors implemented in contemporary commercial language models.</p><p>The interface features satirical model selectors like "Fable 4" and "Opus 4 for complex refusals," accompanied by a disclaimer noting that the system can make mistakes and that actually helping the user would be one of them. The page offers playful commentary on user frustration with excessive AI limitations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fabsolutenews.com%2Fwp-content%2Fuploads%2F2024%2F02%2F1707564170.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 01:01 UTC | #30859 | h14</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.daniellitt.com/research-preview/">daniellitt.com</a> | <a href="https://news.ycombinator.com/item?id=50972693">hacker news</a></small></p><hr/><p>Daniel Litt has published a satirical artificial intelligence chat interface mock-up named Claudn't, which greets users with the question, "How can I not help you today?" The project humorously critiques overly restrictive safety guardrails and frequent refusal behaviors implemented in contemporary commercial language models.</p><p>The interface features satirical model selectors like "Fable 4" and "Opus 4 for complex refusals," accompanied by a disclaimer noting that the system can make mistakes and that actually helping the user would be one of them. The page offers playful commentary on user frustration with excessive AI limitations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fabsolutenews.com%2Fwp-content%2Fuploads%2F2024%2F02%2F1707564170.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 01:01 UTC | #30859 | h15</small>]]></content>
   </entry>
   <entry>
     <title>Timothée Chalamet Calls for AI Guardrails During Saturday Night Live Appearance</title>
