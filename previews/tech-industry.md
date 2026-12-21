@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>European Governments Urged to Prepare for Labor Tax Revenue Shortfalls from AI Automation</h2>
+<a name="story-30827"><img src="https://wsrv.nl/?url=https%3A%2F%2Fxyz.pl%2Fwp-content%2Fuploads%2F2025%2F07%2FGettyImages-2022975324-1920x1280.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Policy experts are warning European governments that the rapid advancement of artificial intelligence and subsequent labor automation could severely diminish traditional income tax revenues. As jobs shift and human labor is replaced by automated systems, states heavily reliant on wage-based taxation face significant fiscal pressures and widening budget deficits.</p><p>Analysts suggest that nations must proactively develop strategies to offset these losses, potentially by shifting tax burdens toward capital income or corporate profits. Without advance planning, governments may struggle to fund essential public services and welfare systems as the broader employment landscape fundamentally transforms.</p>
+<p>Dec 20 · <a href="https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab">ft.com</a></p>
+<br clear="all" />
+
 <h2>TechCrunch Mobility Discusses Kodiak AI Driverless Trucks and Industry Milestones</h2>
 <a name="story-30832"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwwd.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkodiakikea.png%3Fw%3D1000%26h%3D563%26crop%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch Mobility features an interview with Kodiak AI founder and CEO Don Burnette following the company's recent milestone of launching commercial driverless freight deliveries for Ikea. Burnette discusses the immense challenges of validating vehicle safety and navigating the competitive landscape for autonomous trucking.</p><p>The weekly industry newsletter also highlights broader transportation developments, including Rivian's expanding autonomy applications beyond robotaxis, Faraday Future's regulatory filing to sell its automotive business to pursue physical AI, and new federal legislation banning Chinese-manufactured cars from the United States.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30756"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsupermarket-hack-2309357844.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cybersecurity leaders across corporate, government, and defense sectors are experiencing severe burnout and exhaustion due to an unprecedented surge in AI-driven cyberattacks. These automated threats are rapidly overwhelming security teams, draining corporate resources, and exposing long-standing technological vulnerabilities across a wide range of global networks.</p><p>The rapid proliferation of open-source autonomous hacking frameworks has drastically accelerated the frequency and scale of incidents, leaving organizations struggling with severe talent shortages, delayed patches, and structural limitations that industry experts warn will continue to worsen throughout the coming year.</p>
 <p>Dec 19 · <a href="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Reverses Safety Team Reorganization and Restores Mark Chen&#x27;s Oversight</h2>
-<a name="story-30733"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.biocomm.ai%2Fwp-content%2Fuploads%2F2024%2F06%2FCNBC.-OpenAI-Safety.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI Chief Research Officer Mark Chen is reassuming direct oversight of the company's safety teams. This move reverses a summer restructuring that merged safety divisions into research following the departure of the previous safety head, a change that sparked internal clashes over model safeguards and third-party assessments.</p><p>The prior shake-up and subsequent friction highlighted ongoing tensions within the artificial intelligence lab regarding how to balance rapid product development with rigorous risk evaluation. By restoring Chen's direct management, leadership hopes to stabilize the safety apparatus and address researcher concerns regarding upcoming frontier models.</p>
-<p>Dec 19 · <a href="https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=Vg3AQX&reflink=desktopwebshare_permalink">wsj.com</a></p>
 <br clear="all" />
 
 ---
