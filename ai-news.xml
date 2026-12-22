@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-22T09:06:00+00:00</updated>
+  <updated>2026-12-22T09:34:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -82,9 +82,9 @@
     <link href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/::v242</id>
     <published>2026-12-21T19:31:00+00:00</published>
-    <updated>2026-12-22T06:40:00+00:00</updated>
+    <updated>2026-12-22T09:34:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2F261218052.jpg%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">techcrunch.com</a> | <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yqffmq/system_card_claude_opus_56_and_sonnet_56/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50995718">hacker news</a></small></p><hr/><p>Anthropic updated its Sonnet and Opus AI models to version 5.6, introducing enhanced benchmarks for business tasks like coding and legal work alongside stricter safeguards. The update also adds a new 3D Build artifact, enabling users to generate, edit, and export 3D models directly from chat prompts.</p><p>The 3D Build feature provides a structured framework for complex design requests, letting users create assets for 3D printing or game development. Early testing included a real-time model of a corporate office built with Unity Technologies, raising questions about potential impacts on traditional CAD software.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2F261218052.jpg%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 00:56 UTC | #30941 | h78,t99</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">techcrunch.com</a> | <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yqffmq/system_card_claude_opus_56_and_sonnet_56/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50995718">hacker news</a></small></p><hr/><p>Anthropic updated its Sonnet and Opus AI models to version 5.6, introducing enhanced benchmarks for business tasks like coding and legal work alongside stricter safeguards. The update also adds a new 3D Build artifact, enabling users to generate, edit, and export 3D models directly from chat prompts.</p><p>The 3D Build feature provides a structured framework for complex design requests, letting users create assets for 3D printing or game development. Early testing included a real-time model of a corporate office built with Unity Technologies, raising questions about potential impacts on traditional CAD software.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2F261218052.jpg%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 00:56 UTC | #30941 | h80,t99</small>]]></content>
   </entry>
   <entry>
     <title>OpenAI Launches Voyager Program for Unreleased GPT-Ada Model</title>

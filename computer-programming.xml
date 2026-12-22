@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Web Developer Essay Argues Web Standards Community, Not Steve Jobs, Killed Adobe Flash</title>
+    <link href="https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/" rel="alternate" />
+    <id>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/::v242</id>
+    <published>2026-12-22T00:56:00+00:00</published>
+    <updated>2026-12-22T00:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fswarajya.gumlet.io%2Fswarajya%2F2021-01%2Fbb97da8c-1426-42df-9965-48ac8dd97538%2FAdobe_Flash_no_more.png%3Fw%3D600%26h%3D315%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/">selfawaresoup.com</a> | <a href="https://lobste.rs/s/e5wpnr/death_flash">lobsters</a></small></p><hr/><p>Esther Weidauer argues that attributing the ultimate demise of Adobe Flash entirely to Steve Jobs and Apple ignores the extensive, grueling work performed by web developers throughout the 2000s to build modern browser standards and eliminate severe security vulnerabilities that plagued the proprietary platform.</p><p>While Jobs famously blocked Flash on the iPhone, the technology was already widely considered unsustainable and was being actively phased out by developers who adopted emerging JavaScript libraries and native browser APIs. Crediting corporate figures alone promotes oversimplified historical narratives that erase collective grassroots technical labor.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fswarajya.gumlet.io%2Fswarajya%2F2021-01%2Fbb97da8c-1426-42df-9965-48ac8dd97538%2FAdobe_Flash_no_more.png%3Fw%3D600%26h%3D315%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 09:33 UTC | #30986</small>]]></content>
+  </entry>
+  <entry>
     <title>Lockfree Programming: A Mental Model</title>
     <link href="https://xorvoid.com/lockfree_programming_a_mental_model.html" rel="alternate" />
     <id>https://xorvoid.com/lockfree_programming_a_mental_model.html::v242</id>

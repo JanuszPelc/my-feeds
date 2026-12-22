@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Web Developer Essay Argues Web Standards Community, Not Steve Jobs, Killed Adobe Flash</h2>
+<a name="story-30986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswarajya.gumlet.io%2Fswarajya%2F2021-01%2Fbb97da8c-1426-42df-9965-48ac8dd97538%2FAdobe_Flash_no_more.png%3Fw%3D600%26h%3D315%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Esther Weidauer argues that attributing the ultimate demise of Adobe Flash entirely to Steve Jobs and Apple ignores the extensive, grueling work performed by web developers throughout the 2000s to build modern browser standards and eliminate severe security vulnerabilities that plagued the proprietary platform.</p><p>While Jobs famously blocked Flash on the iPhone, the technology was already widely considered unsustainable and was being actively phased out by developers who adopted emerging JavaScript libraries and native browser APIs. Crediting corporate figures alone promotes oversimplified historical narratives that erase collective grassroots technical labor.</p>
+<p>Dec 22 · <a href="https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/">selfawaresoup.com</a> | <a href="https://lobste.rs/s/e5wpnr/death_flash">lobsters</a></p>
+<br clear="all" />
+
 <h2>Lockfree Programming: A Mental Model</h2>
 <p>The article proposes a mental model for lock-free programming by reframing modern multi-core processors as networked supercomputers. It compares CPU cores to cluster nodes, CPU caches to local memory, and cache lines to message packets, helping developers intuitively understand underlying hardware complexities and asynchronous behaviors.</p><p>This framing clarifies why loads are frequently stale, why stores take time to propagate, and how memory reordering occurs across cores. Furthermore, it details how acquire-release semantics and full memory fences function as vital synchronization mechanisms to enforce causality and order across asynchronous hardware operations.</p>
 <p>Dec 21 · <a href="https://xorvoid.com/lockfree_programming_a_mental_model.html">xorvoid.com</a> | <a href="https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023">lobsters</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30830"><img src="https://wsrv.nl/?url=https%3A%2F%2Flayle.me%2Fimages%2Fcontentbomb%2Fsd-card.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Layle detailed Contentbomb, a heap overflow vulnerability in the Nintendo Wii System Menu's SD Card channel page. Triggered by a crafted Yaz0-compressed channel icon, the vulnerability allows arbitrary code execution and launching of boot.elf directly from the SD card across all Wii System Menu versions from 2.0 through 4.3.</p><p>The attack leverages flaws in the System Menu's decompression wrapper and backreference handling to overwrite heap headers and return slots. By using fifteen sequential custom channel icons, the exploit achieves precise heap manipulation and redirects execution to a custom loader, bypassing the need for game saves or external exploits.</p>
 <p>Dec 20 · <a href="https://layle.me/posts/contentbomb/">layle.me</a> | <a href="https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb">lobsters</a></p>
-<br clear="all" />
-
-<h2>Ruby 4.1 Introduces Major Memory Efficiency Improvements</h2>
-<a name="story-30828"><img src="https://wsrv.nl/?url=https%3A%2F%2Frailsatscale.com%2F2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby%2Frailsbench.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ruby 4.1.0-preview2 achieves significant memory reductions, making it the most memory-efficient version of the language in recent years. Benchmarks like railsbench demonstrate notable memory savings compared to previous releases, driven by core interpreter optimizations, garbage collection updates, and structural adjustments.</p><p>Key contributors include finer garbage collector slot sizes expanding from five to twelve tiers, dynamically sized hashes that shrink storage for small elements, tightly packed instruction sequence local variable states, node ID optimizations using LEB128 and delta zigzag encoding, and removing unnecessary call caches for cold methods.</p>
-<p>Dec 20 · <a href="https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/">railsatscale.com</a> | <a href="https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version">lobsters</a></p>
 <br clear="all" />
 
 ---
