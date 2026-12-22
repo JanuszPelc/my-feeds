@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Capital One Agrees to Acquire Cars.com for $993 Million</h2>
+<p>Capital One has agreed to acquire online automotive marketplace Cars.com in an all-cash transaction valued at approximately $993 million, or $17 per share. The acquisition aims to expand Capital One's automotive portfolio, which currently features digital tools like Auto Navigator and Dealer Navigator for car buyers and dealerships.</p><p>Cars.com connects roughly 24 million monthly users with nearly 20,000 dealerships. Following the transaction, CEO Tobi Hartmann is expected to continue leading the platform. The deal, which triggered a significant surge in Cars.com shares, remains subject to customary closing conditions and is anticipated to finalize in early 2027.</p>
+<p>Dec 21 · <a href="https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html">cnbc.com</a> | <a href="https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom">investor.capitalone.com</a></p>
+<br clear="all" />
+
 <h2>Earendil Releases Pi Roam Open-Source Agentic Operating System</h2>
 <p>Vienna-based start-up Earendil has released Pi Roam, an open-source agentic operating system that allows multiple users to collaboratively build, share, and run long-running AI agents. Alongside the platform's launch, the company announced a $25 million seed funding round led by Union Square Ventures, Accel, and Balderton Capital.</p><p>Pi Roam builds on the success of Pi, a minimal open-source AI model harness widely adopted by enterprises and developers for its customizability and cost efficiency. Earendil plans to monetize its infrastructure through paid services like Radius, while maintaining a public benefit corporation model focused on open-source sustainability.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">techcrunch.com</a> | <a href="https://pi.dev/roam">pi.dev</a> | <a href="https://news.ycombinator.com/item?id=50993391">hacker news</a></p>
@@ -83,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30814"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffindfahim.com%2Fwp-content%2Fuploads%2F2025%2F04%2F2-2-1024x597.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sterling, a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors, raised a $30 million seed at a $125 million post-money valuation, co-led by Lightspeed and Ribbit Capital. CEO Alek Safarov confirmed the round exclusively to Axios, with DRW and Motive Partners also participating.</p><p>A seed round of that size is unusual for a consumer subscription product, and the valuation implies investors are betting AI can deliver near-advisor-grade portfolio analysis at a fraction of traditional costs. Coverage is currently limited to the Axios exclusive and secondary aggregations; no official company announcement or Sterling product page has been identified.</p>
 <p>Dec 20 · <a href="https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing">axios.com</a></p>
-<br clear="all" />
-
-<h2>Palo Alto Networks to Acquire Clutch Security for AI Identity Management</h2>
-<a name="story-30812"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpic1.calcalist.co.il%2Fpicserver3%2Fcrop_images%2F2024%2F07%2F30%2FS111kB9NIYC%2FS111kB9NIYC_0_0_2500_2000_0_x-large.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Palo Alto Networks has announced a definitive agreement to acquire Israeli cybersecurity startup Clutch Security, a developer of specialized technology for discovering, mapping, and securing non-human identities used by artificial intelligence agents, in a transaction valued at approximately $500 million that is slated to close in fiscal 2027.</p><p>Founded in late 2023, Clutch specializes in tracking API keys, tokens, and machine credentials across cloud and software-as-a-service environments. Palo Alto plans to natively integrate Clutch's proprietary Identity Lineage Graph into its Prisma AIRS and Idira platforms to help enterprises address emerging shadow AI and access permission risks.</p>
-<p>Dec 20 · <a href="https://www.calcalistech.com/ctechnews/article/46krmv61s">calcalistech.com</a> | <a href="https://www.paloaltonetworks.com/blog/ai-security/prisma-airs-clutch-security/">paloaltonetworks.com</a></p>
 <br clear="all" />
 
 ---
