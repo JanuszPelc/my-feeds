@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Cognition Releases Devin AI Coding Agent App for iPhone and iPad</h2>
+<a name="story-31027"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.boardmix.com%2Fimages%2Farticles%2Fcognition-lab-devin-software-engineer.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cognition has launched its AI coding assistant Devin on the iPhone and iPad, allowing developers to monitor and manage coding sessions remotely. The mobile app sends push notifications when human input is required, letting users review pull requests, approve merges, and interact via live voice sessions while away from their computers.</p><p>The iOS release follows a waitlisted beta period and operates in the cloud to maintain continuous background tasks. The app is free to download with in-app subscriptions for Devin Pro and Max plans, priced higher than web purchases to account for App Store commission fees.</p>
+<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Reports Results of Its 14-Day Waiting Period on AI Self-Improvement Research</h2>
 <a name="story-30984"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.ainvest.com%2Fnews%2Fvisual%2Fvisual_components%2Fimg_b56c438243e438a5-a75ee47630b9.png%3Fformat%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic completed its first pilot waiting period, delaying use of its newly trained Model 8 for 14 days for capabilities research while permitting safety work. The company estimates only 0.3% of Model 8's compute usage went to paused capabilities work, versus roughly 12% for Model 7 in its first 14 days — a reduction of about 98%. Violations found were minor and unintentional.</p><p>The policy barred Model 8 from compute-multiplier research, training speedups like kernel writing, new RL environments and datasets, and directing other models to such work, enforced mainly by staff attestations, AI agent checks and a small adjudication team. Lessons covered distinguishing frontier-advancing models, keeping allowed research out of training data, and possible compartment-based rules and red-teaming. A redacted policy is published; future waits or stricter rules may follow.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30953"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkanerika.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHow-To-Build-Powerful-GPT-Models-04.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI released GPT-6.2 Cyber, a specialized cybersecurity model for vetted security teams participating in its Daybreak Red program. The model is designed to assist with automated red-teaming and vulnerability discovery, scoring significantly higher on benchmarks like ExploitBench Plus than competing frontier AI systems.</p><p>Alongside the new model, OpenAI is relaxing guardrails that previously limited security professionals from using its systems for defense. The company also announced plans to expand the Daybreak Blue tier and launch a specialized cryptography pilot program to address growing industry concerns over AI-driven exploits.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/">techcrunch.com</a> | <a href="https://openai.com/index/introducing-gpt-6-2-cyber/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yqhq90/introducing_gpt62_cyber_and_cybercritical_models/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>Google Blames Editorial Lapse for Deleted Cloud Blog Post on AI Search Traffic</h2>
-<a name="story-30945"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-cloudblog-publish%2Fimages%2FCloud_CDN_Sketchnote.max-2000x2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Google apologized for an editorial lapse after deleting a Google Cloud blog post that admitted AI search features lead to far fewer click-throughs to original sources. The post, aimed at marketing cloud services to website owners, contradicted Google Search’s official messaging that organic traffic remains stable.</p><p>The deleted post pitched Google Cloud CDN as a cost-effective way to serve stripped-down text to AI crawlers. This messaging clashed with Google’s public stance and legal defense in recent publisher lawsuits, which argued that traditional crawl-for-traffic contracts do not exist, even as slowing ad growth prompts increased AI monetization.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

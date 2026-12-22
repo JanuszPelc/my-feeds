@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Cybersecurity Incident Response Firms Hit Capacity Amid Surge in AI-Powered Attacks</h2>
+<a name="story-31002"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Cybersecurity incident response firms, including Palo Alto Networks, LevelBlue, and TeamT5, are reaching maximum operational capacity and turning away new clients. The surge in demand is driven by a rapid increase in AI-powered cyberattacks that have transformed the speed, scale, and cost of digital breaches.</p><p>Recent surveys and reports indicate that incident volumes have risen sharply, leaving many hacking victims without timely professional assistance. While some firms attribute the capacity crunch directly to agentic AI tools enabling threat actors, industry experts continue to evaluate the exact catalysts behind the unprecedented demand.</p>
+<p>Dec 22 · <a href="https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Frontier AI Pacing Pledge Criticized by Industry Sources</h2>
 <p>Industry sources close to Anthropic claim the company's recent pledge to delay frontier AI pre-training and pace development is largely hollow and meaningless. Critics point out that internal recursive self-improvement research continues despite public commitments to slow down development speeds amidst intense competitive and regulatory pressures.</p><p>The debate follows chief executive Dario Amodei's essay advocating for speed limits on advanced artificial intelligence to manage existential safety risks. While the organization announced procedural measures including training delays and mandatory waiting periods, skepticism persists regarding whether these steps materially alter underlying development trajectories.</p>
 <p>Dec 22 · <a href="https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research">axios.com</a> | <a href="https://darioamodei.com/post/we-must-pace-the-frontier">darioamodei.com</a> | <a href="https://news.ycombinator.com/item?id=50699609">hacker news</a></p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30856"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmyassets.theedgemalaysia.com%2Fpics%2F2026%2Ftaiwanese-22042026_bloomberg_20260422104745_jw9stn.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Taiwanese hardware makers raised more than $27.6 billion this year through convertible bonds and global depositary receipts — nearly six times 2025's level and a record that made the island one of Asia's busiest deal hubs. Bloomberg reports the fundraising boom now faces widening cracks as concerns grow over the AI buildout and retreating markets.</p><p>The record followed a record first quarter, when local firms sold $4.4 billion of convertible bonds, the most ever to start a year. Analysts warn an AI investment bubble burst could seriously hurt the economy, and a heavier financing burden across the AI supply chain is weighing on sentiment; the benchmark index has slid on AI funding fears.</p>
 <p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>SemiAnalysis Reports Inner Mongolia Datacenter Market Reaches 34GW Committed Capacity</h2>
-<p>SemiAnalysis reports that committed datacenter capacity in China's Inner Mongolia region has reached approximately 34 gigawatts, driven by rapid expansions in Ulanqab and Horinger. The region serves as a major national computing hub, benefiting from abundant coal, extensive renewable energy, and cool climate conditions.</p><p>While live capacity is projected to triple between 2026 and 2028, power infrastructure constraints and land quotas pose near-term challenges. Local hubs like the Chahar High-Tech Zone and Horinger Cloud Valley host major campuses for hyperscalers and state carriers deploying large-scale artificial intelligence workloads.</p>
-<p>Dec 21 · <a href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias">newsletter.semianalysis.com</a></p>
 <br clear="all" />
 
 ---

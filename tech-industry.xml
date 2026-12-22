@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-22T15:55:00+00:00</updated>
+  <updated>2026-12-22T15:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Cybersecurity Incident Response Firms Hit Capacity Amid Surge in AI-Powered Attacks</title>
+    <link href="https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms" rel="alternate" />
+    <id>https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms::v242</id>
+    <published>2026-12-22T15:56:00+00:00</published>
+    <updated>2026-12-22T15:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms">bloomberg.com</a></small></p><hr/><p>Cybersecurity incident response firms, including Palo Alto Networks, LevelBlue, and TeamT5, are reaching maximum operational capacity and turning away new clients. The surge in demand is driven by a rapid increase in AI-powered cyberattacks that have transformed the speed, scale, and cost of digital breaches.</p><p>Recent surveys and reports indicate that incident volumes have risen sharply, leaving many hacking victims without timely professional assistance. While some firms attribute the capacity crunch directly to agentic AI tools enabling threat actors, industry experts continue to evaluate the exact catalysts behind the unprecedented demand.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 22:08 UTC | #31002</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Frontier AI Pacing Pledge Criticized by Industry Sources</title>
     <link href="https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research" rel="alternate" />

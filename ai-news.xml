@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Cognition Releases Devin AI Coding Agent App for iPhone and iPad</title>
+    <link href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/::v242</id>
+    <published>2026-12-22T16:42:00+00:00</published>
+    <updated>2026-12-22T16:42:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcms.boardmix.com%2Fimages%2Farticles%2Fcognition-lab-devin-software-engineer.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">techcrunch.com</a></small></p><hr/><p>Cognition has launched its AI coding assistant Devin on the iPhone and iPad, allowing developers to monitor and manage coding sessions remotely. The mobile app sends push notifications when human input is required, letting users review pull requests, approve merges, and interact via live voice sessions while away from their computers.</p><p>The iOS release follows a waitlisted beta period and operates in the cloud to maintain continuous background tasks. The app is free to download with in-app subscriptions for Devin Pro and Max plans, priced higher than web purchases to account for App Store commission fees.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.boardmix.com%2Fimages%2Farticles%2Fcognition-lab-devin-software-engineer.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 22:15 UTC | #31027</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Reports Results of Its 14-Day Waiting Period on AI Self-Improvement Research</title>
     <link href="https://www.anthropic.com/news/piloting-a-speed-limit" rel="alternate" />
     <id>https://www.anthropic.com/news/piloting-a-speed-limit::v242</id>
