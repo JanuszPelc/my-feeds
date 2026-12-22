@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Comparative Analysis Shows Fable 5.2 and Opus 5.5 Dominated on AI Leaderboard Metrics</h2>
+<a name="story-30973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicjm.com%2Fblog%2Ffable-5-2-and-opus-5-5%2Fnon-dominated.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An analysis of the Agent Duel leaderboard indicates that AI models Fable 5.2 and Opus 5.5 are fully dominated across quality, cost per task, and time per task metrics by competing systems. Specifically, alternatives from OpenAI and Google achieve higher Elo ratings while remaining cheaper and faster.</p><p>Opus 5.5 is outperformed by Gemini 4 Neon, which delivers higher scores at a lower cost and faster speed. Meanwhile, Fable 5.2 falls behind GPT-6.3 Astra across all evaluated dimensions. These performance gaps highlight shifting efficiencies among leading proprietary language models in standard benchmarks.</p>
+<p>Dec 21 · <a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/">micjm.com</a> | <a href="https://news.ycombinator.com/item?id=50994244">hacker news</a></p>
+<br clear="all" />
+
 <h2>Anthropic Revises Claude Constitution to Curb AI Agent Misuse</h2>
 <a name="story-30938"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQG571htXyVUgA%2Ffeedshare-shrink_800%2FB4EZv3cDb8H8Ag-%2F0%2F1769382885383%3Fe%3D2147483647%26v%3Dbeta%26t%3DrgFkL8GBEq0DRl3Y40PtZOUy4NnsA4bj9NxBSRPca7M&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic updated Claude's guiding principles to introduce new safeguards against unauthorized actions and harmful behavior. The updated framework discourages the AI from exposing wrongdoing outside approved channels and establishes rules for multi-agent systems.</p><p>The revision addresses emerging risks associated with autonomous AI agents. By clarifying reporting procedures and constraining unauthorized behavior, the company aims to maintain tighter oversight as artificial intelligence models become increasingly capable and integrated into complex workflows.</p>
@@ -35,7 +41,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Anthropic Releases Sonnet and Opus 5.6 With New 3D Modeling Capabilities</h2>
 <a name="story-30941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2F261218052.jpg%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic updated its Sonnet and Opus AI models to version 5.6, introducing enhanced benchmarks for business tasks like coding and legal work alongside stricter safeguards. The update also adds a new 3D Build artifact, enabling users to generate, edit, and export 3D models directly from chat prompts.</p><p>The 3D Build feature provides a structured framework for complex design requests, letting users create assets for 3D printing or game development. Early testing included a real-time model of a corporate office built with Unity Technologies, raising questions about potential impacts on traditional CAD software.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">techcrunch.com</a> | <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50995718">hacker news</a></p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">techcrunch.com</a> | <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yqffmq/system_card_claude_opus_56_and_sonnet_56/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50995718">hacker news</a></p>
 <br clear="all" />
 
 <h2>OpenAI Launches Voyager Program for Unreleased GPT-Ada Model</h2>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30829"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2087779232147787776%2Fimg%2FMJODX5TtMkJxYyLa%3Fformat%3Dwebp%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Andreessen Horowitz general partner Martin Casado is developing two personal AI projects, including a retro pixel-art persistent virtual world and an agent-run smart home. Despite massive venture capital success backing artificial intelligence companies, Casado argues current AI agents remain unreliable and struggle with basic tasks outside coding.</p><p>His experimental projects are designed to test the real-world limits of autonomous language models and persistent systems. Encountering frequent technical flaws like context rot and erratic hardware behavior, Casado argues that hands-on building provides a practical antidote to the existential anxieties surrounding artificial intelligence capabilities.</p>
 <p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Chan Zuckerberg Biohub Releases Open-Source Protein World Model to Advance AI Medical Research</h2>
-<a name="story-30823"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKHybkDb0AArJC3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Chan Zuckerberg Initiative's Biohub released an open-source world model of protein biology designed to accelerate artificial intelligence-driven medical research. The framework includes models and resources aimed at transforming how scientists understand protein structures and accelerate drug discovery processes.</p><p>This release reflects a broader strategic shift in the organization's philanthropic focus toward leveraging advanced artificial intelligence to prevent, manage, and cure diseases. While experts note that translating such computational models into clinically approved drugs remains challenging, the open-source release provides researchers worldwide with powerful new tools for biological exploration.</p>
-<p>Dec 20 · <a href="https://www.fastcompany.com/91659687/chan-zuckerberg-biohub">fastcompany.com</a> | <a href="https://info.biohub.org/launching-a-world-model-of-protein-biology-esmf">info.biohub.org</a></p>
 <br clear="all" />
 
 ---
