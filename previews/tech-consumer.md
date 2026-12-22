@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Syitren N200 Retro Bluetooth Speaker</h2>
+<p>The Syitren N200 is a portable retro-styled Bluetooth speaker featuring a 10-watt output, a distinct dot-matrix display, and a prominent orange control dial. Designed for desktop use, it supports both wireless Bluetooth connectivity and wired USB audio connections, offering a compact footprint suitable for small workspaces.</p><p>Part of a growing market for nostalgic home office electronics, the N200 includes an adjustable metal stand and a standard 33-foot Bluetooth radius. While audio volume is limited, the device has gained traction among tech enthusiasts alongside other retro offerings from Syitren, such as their recent physical media players.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/">techcrunch.com</a> | <a href="https://www.syitren.com/product/n200-portable-bluetooth-speaker/">syitren.com</a></p>
+<br clear="all" />
+
 <h2>Outersloth Shares Indie Game Funding Lessons and Contract Terms</h2>
 <a name="story-30927"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi1.ytimg.com%2Fvi%2FxsOHDYdvl1Y%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Innersloth co-founder Forest Willard and communications director Victoria Tran shared insights into indie game funding and publishing contracts during a conference presentation. They discussed how typical publishing agreements heavily favor publishers through high recoup thresholds and perpetual revenue shares, urging developers to arm themselves with knowledge during negotiations.</p><p>The speakers also detailed the operations of Outersloth, the indie game fund established using revenue from Among Us. Outersloth operates with a lean team and a fixed budget, partnering with other developers to fund multiple smaller titles while keeping contract terms simple and transparent for creators.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30699"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQEMidyIkYwIOw%2Ffeedshare-shrink_800%2FB56Zy4PCeAHsAg-%2F0%2F1772617476234%3Fe%3D2147483647%26v%3Dbeta%26t%3D8m7GYPlgDk9egQ4Bnbw5yco3s590MX5Dg0o0aM78_Uc&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Game Developers Conference has published a free report titled GDC Insights: Anti-Cheat, exploring the complex threat landscapes facing modern live-service games. Built from expert interviews and conference sessions, the report examines multi-layered anti-cheat ecosystems, artificial intelligence in fair play, and operational strategies used across the industry.</p><p>Alongside the report, GDC interviewed executives from cybersecurity talent program The Hacking Games about bridging the gap between gaming communities and professional security roles. The discussion highlights how young hackers leverage gaming instincts for threat modeling, offering studios actionable pathways to recruit skilled talent directly from player bases.</p>
 <p>Dec 18 · <a href="https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report">gamedeveloper.com</a> | <a href="https://reg.gdconf.com/2026-game-security-report">reg.gdconf.com</a></p>
-<br clear="all" />
-
-<h2>Chinese Gaming Studios Hire Young Africans to Farm Gold in Delta Force</h2>
-<a name="story-30645"><img src="https://wsrv.nl/?url=https%3A%2F%2Fzambianbusinesstimes.com%2Fwp-content%2Fuploads%2F2024%2F08%2F273373829_341494114651331_1576343540924868899_n.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese gaming studios are increasingly establishing operations across several African countries, including Kenya, Nigeria, and Madagascar, to hire local youth for video game gold farming. These workers spend long hours playing titles like Delta Force to collect rare in-game items for customers in China.</p><p>Driven by significantly lower labor costs compared to China, studio owners utilize local talent to bypass intense domestic market competition and reduce expenses. While some participants view the work as a viable income source, industry reports indicate that certain operators engage in exploitative practices and derogatory marketing.</p>
-<p>Dec 18 · <a href="https://www.bbc.com/news/articles/c6eq4d5x02y2o">bbc.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yn5tj5/chinese_gamers_hire_young_africans_to_grind_video/">r/technology</a></p>
 <br clear="all" />
 
 ---

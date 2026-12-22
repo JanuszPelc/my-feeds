@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Stanford Study Finds Venture Capitalists Move Faster and Take Smaller Stakes</h2>
+<a name="story-30952"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FRelaxed-Lounge-Chair-Break.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A new study tracking institutional venture capitalists reveals that investment firms now move significantly faster, conduct less due diligence, and target smaller ownership stakes than they did a decade ago. The follow-up survey polled over 1,200 investors to measure how industry practices have shifted since 2016.</p><p>The average deal now closes in 55 days with 70 hours of due diligence, compared to 83 days and 118 hours previously, while target ownership has dropped from 23% to 13%. Despite these smaller initial stakes, shifts in startup longevity mean individual positions can still generate massive financial returns.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/">techcrunch.com</a> | <a href="https://www.nber.org/papers/w36114">nber.org</a></p>
+<br clear="all" />
+
 <h2>Joe Reeve Reflects on Historical Milestones Enabling Artificial Intelligence</h2>
 <a name="story-30966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsimmsreeve.com%2Fjoe-reeve.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Joe Reeve’s essay reflects on the historical contingencies and public funding structures that enabled the development of large language models and artificial intelligence. He argues that humanity is fortunate that decades of technological, legal, and cultural milestones aligned to make thinking computers possible.</p><p>The author highlights critical factors such as public scientific research sharing, GPU advancements driven by computer games, and open-source collaboration. He concludes by expressing concern over potential industry decisions that could jeopardize future progress.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30751"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.siliconhillsnews.com%2Fwp-content%2Fuploads%2F2025%2F04%2FBenLamm_DW-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent New York Times investigation challenges Colossal Biosciences' claims regarding its debut of three "dire wolves" last year. Patent filings indicate that two of the animals contain only five genetic edits derived from domestic dogs rather than ancient dire wolf DNA, contradicting the startup's narrative of species revival.</p><p>The report also reveals health complications in a third cloned wolf and a previously undisclosed sibling that died shortly after birth. Meanwhile, Colossal recently sued a former co-inventor for alleged trade secret theft and unveiled a separate venture, Warhound, focused on engineering enhanced working dogs for military and police use.</p>
 <p>Dec 19 · <a href="https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/">techcrunch.com</a> | <a href="https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>University of California Portfolio Data Indicates Strong Sequoia Capital Returns Amid Wider Venture Slump</h2>
-<a name="story-30739"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2Ff_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fca9e53db-e411-4b61-8a7e-ef3a4421e07d_1216x1790.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Data from the University of California’s private equity portfolio reveals that Sequoia Capital's historical venture funds have delivered strong returns, contrasting with a broader venture capital landscape where many peer firms underperform public market benchmarks. Sequoia's early-stage and select growth funds significantly outpaced median vintages, despite recent structural pullbacks at the firm.</p><p>The disclosure highlights the persistent challenges institutional investors face in selecting consistently top-performing venture managers and beating simple index funds like the S&amp;P 500. While top-tier funds yield exceptional profits, median vintage returns frequently lag behind public equities, prompting ongoing questions about why institutional backers continue committing capital to illiquid assets.</p>
-<p>Dec 18 · <a href="https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/">techcrunch.com</a> | <a href="https://www.ucop.edu/investment-office/investment-reports/private-equity-holdings-disclosure-06-30-2026-vf.pdf">ucop.edu</a></p>
 <br clear="all" />
 
 ---
