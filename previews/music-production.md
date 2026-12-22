@@ -8,6 +8,16 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>909Volts Releases Industrial Blast Free Hard Techno Sample Pack</h2>
+<p>909Volts has released Industrial Blast, a complimentary sample pack tailored specifically for hard techno and industrial music production. Distributed through the Gumroad platform, the collection includes 150 royalty-free WAV files designed for producers crafting fast and aggressive electronic tracks structured uniformly at 160 BPM.</p><p>The 49-megabyte download comprises 100 drum one-shots—encompassing kicks, percussion hits, claps, hats, snares, and cymbals—alongside 50 loops. The loop selection offers rumbles, acid lines, basses, stabs, leads, screeches, and tops, providing modular elements to help producers build dense, complex electronic arrangements.</p>
+<p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/industrial-blast-free/">bedroomproducersblog.com</a> | <a href="https://909volts.gumroad.com/l/industrial-blast">909volts.gumroad.com</a></p>
+<br clear="all" />
+
+<h2>Riffle Browser-Based Music Studio Features Infinite Canvas and AI Tools</h2>
+<p>Riffle is a browser-based multiplayer music studio featuring an infinite canvas interface that allows musicians to record ideas, layer sounds, and collaborate live in real time without requiring software installation. The platform provides an expansive, flexible workspace designed to move far beyond traditional linear music production timelines.</p><p>The environment incorporates integrated features such as an AI co-producer called Sous Chef, built-in samplers, stem management, and MIDI support. These specialized tools assist creators in structuring, editing, and expanding short musical loops into complete, polished arrangements directly within standard web browsers.</p>
+<p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/riffle-music-studio/">bedroomproducersblog.com</a> | <a href="https://www.riffle.studio/">riffle.studio</a></p>
+<br clear="all" />
+
 <h2>Cableguys Releases PDC AutoFix for Ableton Live</h2>
 <a name="story-31021"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpdcautofix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cableguys has released PDC AutoFix, a free Max for Live device designed to resolve Ableton Live's longstanding plugin delay compensation timing bug. The utility automatically corrects incorrect song position data sent to timeline-synced effects plugins that are placed after latency-inducing devices on an audio track.</p><p>The tool supports several Cableguys and partnered products, including ShaperBox 3, Nicky Romero Kickstart 2, and HalfTime in Live 11 and higher. Alongside the software release, the company has launched a seasonal winter sale offering discounts across its catalog of audio production plugins and bundles.</p>
@@ -84,18 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30881"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbleass-spectral-gate.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Audio software developer BLEASS has released Spectral Gate, a free audio plug-in designed to split input sound into thousands of individual frequency bands. The processor filters these bands based on adjustable thresholds, enabling precise audio cleanup as well as experimental, robotic sonic textures.</p><p>The plug-in features controls for block size, hop factor, tilt slope, sharpness, attack, and release times. It supports global or mid/side processing, energy compensation, and freeze modes. Compatible with macOS, Windows, Linux, and iOS, the software operates in VST3, AU, AAX, and CLAP formats.</p>
 <p>Dec 21 · <a href="https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70652">kvraudio.com</a> | <a href="https://www.bleass.com/spectral-gate/">bleass.com</a></p>
-<br clear="all" />
-
-<h2>Mastering The Mix Offers BASSROOM Low-End EQ Plugin for Free</h2>
-<a name="story-30843"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0970%2F0050%2Ffiles%2FFeature_Slider_1_1_1dab6a58-6e0c-488e-b831-58110bbc6fc1_530x_crop_top%402x.png%3Fv%3D1610543399&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Mastering The Mix has made its BASSROOM low-end equalization plugin temporarily available at no cost. The software, normally retailed at £59, is designed to assist music producers and audio engineers in achieving balanced low frequencies during the mixing and mastering stages.</p><p>The plugin utilizes an intelligent interface with genre-specific targets to guide users in making precise, sonically informed adjustments to their tracks' low end. This temporary promotion provides another opportunity for producers to acquire the professional mastering tool without charge.</p>
-<p>Dec 20 · <a href="https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>NovoNotes Updates SnapClip Standard Plugin</h2>
-<a name="story-30839"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsnapclip-1.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>NovoNotes has released an update for the standard version of its SnapClip audio plugin, introducing several technical and interface improvements designed to streamline the clipping workflow.</p><p>The update incorporates a new Gain Link feature that automatically adjusts output gain in the opposite direction of input gain, maintaining consistent volume levels during clipping adjustments. Additionally, the plugin now supports 64-bit processing precision when matched with compatible Digital Audio Workstations and features a redesigned graphical user interface with an updated color scheme.</p>
-<p>Dec 20 · <a href="https://www.kvraudio.com/news/novonotes-updates-snapclip-with-gain-link-64-bit-processing-and-a-redesigned-gui-70705?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70705">kvraudio.com</a> | <a href="https://novo-notes.com/en/snapclip-pro">novo-notes.com</a></p>
 <br clear="all" />
 
 ---
