@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 
 <h2>US FTC Sues Roblox and CEO Over Child Safety Claims</h2>
 <p>The US Federal Trade Commission has filed a lawsuit against Roblox Corporation and its chief executive officer. The regulatory agency alleges that the video game platform operator systematically misled parents regarding the true safety of its online environment, specifically targeting text and voice communication features used by minors.</p><p>The legal action marks a significant escalation in scrutiny over child safety practices within popular digital gaming spaces. Regulators are increasingly scrutinizing how companies market protective measures and parental controls to families, potentially setting important compliance precedents for interactive platforms hosting millions of young users globally.</p>
-<p>Dec 22 · <a href="https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/">reuters.com</a></p>
+<p>Dec 22 · <a href="https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/">reuters.com</a> | <a href="https://www.reddit.com/r/pcgaming/comments/1yr18tf/ftc_sues_roblox_and_its_ceo_for_empty_promises/">r/pcgaming</a></p>
 <br clear="all" />
 
 <h2>US Congress Passes Death Bets Act to Ban Prediction Market Wagers on Death and War</h2>
