@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Pepijn van der Stap Accused of Ordering Murder of Google Researcher in ShinyHunters Case</h2>
+<a name="story-30993"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.reasonary.ai%2Fcdn-cgi%2Fimage%2Ffit%3Dcover%2Cgravity%3Dauto%2Cwidth%3D1600%2Cheight%3D900%2Farticles%2F98bbd299-0f3a-4b5f-ba7e-2ee70017185d.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Dutch prosecutors have accused Pepijn van der Stap, an alleged leader of the ShinyHunters cybercriminal group, of attempting to hire a hitman to murder two individuals. The targets reportedly included a former member of the hacking collective and Austin Larsen, a prominent Google security researcher who tracked the group's activities.</p><p>The allegations highlight a dangerous escalation in tactics by members of The Com, a loose cybercriminal network known for intense personal vendettas and death threats against investigators. While some dismiss these groups as juvenile cybervandals, security experts warn that their willingness to employ lethal violence presents a severe counterintelligence threat.</p>
+<p>Dec 22 · <a href="https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/">wired.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Cyber Verification Program Requirements Affect Independent Security Audits</h2>
 <a name="story-31026"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagazine.pl%2Fwp-content%2Fuploads%2F2024%2F05%2FClaude.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An independent website developer recently reported that Anthropic's Claude assistant declined to assist with a cross-site scripting audit, pointing instead toward requirements for specialized security access. The interaction highlighted access hurdles faced by solo developers seeking to perform basic vulnerability assessments on their own web properties.</p><p>Anthropic administers a Cyber Verification Program designed to govern advanced security work, featuring tiers like Defense Access for defensive tasks such as vulnerability analysis. While intended to manage security capabilities responsibly, the framework's application forms and verification standards can present compliance challenges for single-person operations.</p>
@@ -58,7 +64,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Satya Nadella Publishes Essay on AI Cybersecurity Asymmetry and Defense</h2>
 <a name="story-30852"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecuberesearch.com%2Fwp-content%2Fuploads%2FScreenshot-2025-10-01-at-12.31.15%E2%80%AFAM-1024x562.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In an essay examining the intersection of artificial intelligence and cybersecurity, Microsoft executive Satya Nadella argues that rapid AI-driven vulnerability discovery creates a dangerous asymmetry favoring attackers. He warns that automated exploits severely outpace traditional patching cycles, introducing unprecedented fragility across critical digital infrastructures.</p><p>To rebalance offense and defense, Nadella proposes granting defenders trusted early access to advanced AI models, establishing cost-of-compute cyber model systems to prevent an escalating defense tax, and engineering self-healing digital estates. He stresses that society must build these protective structures while managing active technological threats.</p>
-<p>Dec 21 · <a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">snscratchpad.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yq62ab/microsofts_nadella_warns_ai_is_making/">r/technology</a></p>
+<p>Dec 21 · <a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">snscratchpad.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yq62ab/microsofts_nadella_warns_ai_is_making/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=51012497">hacker news</a></p>
 <br clear="all" />
 
 <h2>Google Gemini Flaw Exposed Live Chat Titles Across Accounts</h2>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30807"><img src="https://wsrv.nl/?url=https%3A%2F%2Fphiltel.org%2Fassets%2Fimg%2F2023-09-24-resurrecting-a-nortel-millennium%2Fmillennium-01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A network engineer has deployed a vintage Nortel Millennium payphone on Norfolk Island, establishing a local free-calling service modeled after Australian holiday campaigns. The installation connects to the local mobile network's IMS via an ATA, allowing free on-net calls for residents and visitors.</p><p>The project features an automated Santa Bridge destination using the OpenAI API to handle holiday calls, custom branding plates, and integration with the Payphone Tag street game. Modifications were made to the open-source mm_manager configuration tool to support non-North American numbering plans, with additional hardware shipped to even more remote islands.</p>
 <p>Dec 19 · <a href="https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/">nickvsnetworking.com</a> | <a href="https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50648323">hacker news</a></p>
-<br clear="all" />
-
-<h2>Chainalysis Reports Record $10 Billion in Crypto Theft for 2026</h2>
-<a name="story-30777"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.chainalysis.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcombined-recorded-hack-and-personal-wallet-losses-by-year.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Crypto theft surpassed a record $10 billion in 2026, more than doubling from the previous year, according to a report by Chainalysis. The surge was driven by over 350 service hacks, led by the $6.4 billion Binance breach, alongside a rising volume of personal wallet compromises.</p><p>Attackers backed by North Korea accounted for approximately 86 percent of total stolen funds, orchestrating sophisticated exploits despite being linked to a small fraction of incidents. Meanwhile, the proliferation of open-weight artificial intelligence models coincided with a sustained rise in the baseline frequency of code-related security exploits.</p>
-<p>Dec 19 · <a href="https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/">chainalysis.com</a></p>
 <br clear="all" />
 
 ---

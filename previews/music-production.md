@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Klubnacht ID Launches Filterable Database of Berghain Track IDs</h2>
+<a name="story-31022"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fberghain%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An independent online archive named Klubnacht ID has compiled thousands of track identifications from Berlin’s Berghain and Panorama Bar. The searchable database aggregates over 5,200 tracks across more than 200 weekend events, drawing data primarily from community discussions on the Reddit forum r/Berghain_Community since 2016.</p><p>Users can filter entries by year, month, weekend, or specific club floor, viewing details like artist, label, and Spotify availability. Because Berghain enforces a strict photography and recording ban, the crowd-sourced archive provides a unique, community-driven record of music played during the club's long weekend events.</p>
+<p>Dec 22 · <a href="https://musictech.com/news/music/the-id-hunt-just-became-far-easier-for-berghain-attendees/">musictech.com</a> | <a href="https://klubnacht-id.com/">klubnacht-id.com</a></p>
+<br clear="all" />
+
 <h2>Manifest Audio Releases Free Filtra Filter Plugin</h2>
 <a name="story-31024"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1cmwnF-JgmU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Manifest Audio has released Filtra, a free filter plugin for macOS, Windows, and Linux that allows users to play non-melodic audio sources like snare samples as melodic instruments via MIDI. The plugin operates in Comb, Filter, and Vowel modes, offering self-oscillation, vowel shifting, and real-time scale snapping.</p><p>Filtra includes 75 built-in scales and supports custom Scala tuning files, allowing users to synchronize keys and tunings with other Manifest Audio sonification tools. Additionally, producers can control filter parameters using external MIDI, OSC messages, or the iOS-based Data Tap application for motion-controlled live manipulation.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30891"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsitala-3-dirt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sitala 3.0 adds up to four velocity layers and up to four takes (round robins) per layer to the 16-pad drum sampler, moving it beyond its electronic-drum roots toward more realistic acoustic performance. Other additions include the Dirt control, spanning overdrive, distortion, bitcrushing and wavefolding, waveform zoom, multi-selection pad editing, and returning Linux support.</p><p>Seven new acoustic factory kits — Brushes, Crate Digger, Indie Garage, Jazz, Metal, Vintage Rock and World Percussion — bring the total to ten. Sitala 3.0 costs $25, with $15 upgrades from Sitala 2 that are free for purchases in the past year. Formats cover VST, VST3, AU and AAX, plus a macOS/Windows standalone; REAPER integration lets users slice audio items onto pads.</p>
 <p>Dec 21 · <a href="https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70730">kvraudio.com</a> | <a href="https://decomposer.de/sitala">decomposer.de</a></p>
-<br clear="all" />
-
-<h2>Numerical Audio Releases DAWless Clip Launcher and AUv3 Host for iPad</h2>
-<a name="story-30894"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdawless-product-image-square.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Numerical Audio has released DAWless, a clip launcher for iPad that combines an AUv3 host, clip grid and full mixer in place of a traditional DAW timeline. Each channel can host an AUv3 plug-in, one of nine built-in instruments, or external hardware, letting users run a complete live setup from a single app. It requires iPadOS 17 or later.</p><p>Seven sequencer types include dedicated drum, melody and chord sequencers, a note matrix and piano roll, plus three XY-pad pattern generators for beats, bass lines and chords. The mixer offers inserts, sends, sidechain and automation, with Ableton Link, MIDI clock, pad controller support, MPE keyboards, hardware audio inputs and 24-bit WAV master and stem recording. Intro price is $12.99, normally $24.99.</p>
-<p>Dec 21 · <a href="https://www.kvraudio.com/news/numerical-releases-dawless---clip-launcher-and-auv3-host-for-ipad-70729?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70729">kvraudio.com</a> | <a href="https://numericalaudio.com/dawless">numericalaudio.com</a></p>
 <br clear="all" />
 
 ---

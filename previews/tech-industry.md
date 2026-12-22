@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Google Tests New Ad Placements in AI Overviews and AI Mode</h2>
+<a name="story-30996"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tabletowo.pl%2Fwp-content%2Fuploads%2F2025%2F02%2Fgoogle-budynek-hero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google is testing changes to its AI Overviews and AI Mode features to increase ad click-through rates. The company is actively experimenting with placing advertisements directly inside AI-generated search answers as it seeks to protect its core advertising revenue amid a broader overhaul of its search engine.</p><p>This monetization push comes as traditional search traffic patterns shift toward AI-powered summaries, which can reduce visits to standard web links and threaten the company's traditional cash-cow ad business. Testing new advertising products allows Google to adapt its financial model to changing user search habits.</p>
+<p>Dec 22 · <a href="https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=wFYd59&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
+<h2>SAP Agrees to Buy AI Business Planning Startup Pigment</h2>
+<a name="story-30990"><img src="https://wsrv.nl/?url=https%3A%2F%2Flearning.sap-press.com%2Fhs-fs%2Fhubfs%2F04_012.jpg%3Fwidth%3D3143%26name%3D04_012.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software giant SAP has entered exclusive negotiations to acquire Pigment, an AI-native business planning platform, for an estimated $3 billion. The transaction aims to enhance SAP's artificial intelligence capabilities and integrate advanced data analysis tools into its enterprise portfolio, with the acquisition expected to close in the first half of 2027.</p><p>Founded in 2019, Paris-based Pigment provides finance teams with automated dashboards and AI agents that connect with corporate data systems. The startup recently secured a $250 million funding round at a $2.3 billion valuation. SAP intends to combine its existing planning products with Pigment's technology to expand autonomous enterprise planning.</p>
+<p>Dec 22 · <a href="https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html">cnbc.com</a> | <a href="https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html">prnewswire.com</a></p>
+<br clear="all" />
+
 <h2>Intel Secures Major China AI Chip Commitments from Tech Giants</h2>
 <a name="story-30983"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.servethehome.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhot-chips-2026-intel-crescent-island-slide-10.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>ByteDance, Alibaba, Tencent, and other major Chinese technology companies have committed to purchasing over two million Intel Crescent Island artificial intelligence chips. The potential agreements could be valued at more than $20 billion, though the firms have not yet placed formal, binding orders for the hardware.</p><p>The developments highlight a shift in China's AI hardware market as Nvidia encounters headwinds. Intel's upcoming inference-focused accelerators utilize advanced Xe3P architecture and extensive LPDDR5X memory configurations, positioning the semiconductor manufacturer to capture substantial regional market share if the preliminary purchase commitments convert into confirmed sales.</p>
@@ -80,18 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30833"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2024%2F11%2FGettyImages-2153474303-e.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Lenders are tightening conditions on OpenAI's chip-backed debt financing, shortening loan repayment tenors from five years to three years. These stricter terms reflect growing lender caution regarding the artificial intelligence company's ballooning financial losses and heavy capital expenditures dedicated to custom hardware development.</p><p>The financing pressures coincide with Broadcom stepping in to backstop OpenAI's Jalapeño inference chip project. Additionally, smaller neocloud providers participating in these massive infrastructure buildouts may require direct backing from Nvidia to successfully secure debt deals tied to OpenAI's hardware expansion.</p>
 <p>Dec 20 · <a href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f">ft.com</a></p>
-<br clear="all" />
-
-<h2>European Governments Urged to Prepare for Labor Tax Revenue Shortfalls from AI Automation</h2>
-<a name="story-30827"><img src="https://wsrv.nl/?url=https%3A%2F%2Fxyz.pl%2Fwp-content%2Fuploads%2F2025%2F07%2FGettyImages-2022975324-1920x1280.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Policy experts are warning European governments that the rapid advancement of artificial intelligence and subsequent labor automation could severely diminish traditional income tax revenues. As jobs shift and human labor is replaced by automated systems, states heavily reliant on wage-based taxation face significant fiscal pressures and widening budget deficits.</p><p>Analysts suggest that nations must proactively develop strategies to offset these losses, potentially by shifting tax burdens toward capital income or corporate profits. Without advance planning, governments may struggle to fund essential public services and welfare systems as the broader employment landscape fundamentally transforms.</p>
-<p>Dec 20 · <a href="https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab">ft.com</a></p>
-<br clear="all" />
-
-<h2>TechCrunch Mobility Discusses Kodiak AI Driverless Trucks and Industry Milestones</h2>
-<a name="story-30832"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwwd.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkodiakikea.png%3Fw%3D1000%26h%3D563%26crop%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TechCrunch Mobility features an interview with Kodiak AI founder and CEO Don Burnette following the company's recent milestone of launching commercial driverless freight deliveries for Ikea. Burnette discusses the immense challenges of validating vehicle safety and navigating the competitive landscape for autonomous trucking.</p><p>The weekly industry newsletter also highlights broader transportation developments, including Rivian's expanding autonomy applications beyond robotaxis, Faraday Future's regulatory filing to sell its automotive business to pursue physical AI, and new federal legislation banning Chinese-manufactured cars from the United States.</p>
-<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

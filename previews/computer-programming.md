@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Zig Programming Language Details Recent Updates in 2026 Devlog</h2>
+<a name="story-31045"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmvolkmann.github.io%2Fblog%2Fassets%2Fzig-inline-function.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Zig programming language development log details several updates to its main branch, including a more permissive assignment expression grammar that allows single assignment operations inside nested control flow statements. Additional changes feature new package conflict management tools, build system documentation enhancements, and partial operator precedence rules requiring explicit parentheses for ambiguous expressions.</p><p>These modifications aim to reduce common programmer errors and improve dependency resolution across complex software project trees. Contributors implemented long-standing proposals alongside new command-line options like package tree printing and upgrade assistance to help maintainers migrate existing codebases smoothly through recent language specification revisions.</p>
+<p>Dec 22 · <a href="https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21">ziglang.org</a> | <a href="https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression">lobsters</a></p>
+<br clear="all" />
+
 <h2>Marginalia Examines Small Website Discoverability Crisis and Proposes Federated Bookmarking</h2>
 <p>Small independent websites face a severe discoverability crisis, as major search engines and automated link aggregators consistently fail to surface them effectively. Centralized platforms and algorithms quickly succumb to manipulation, spam, and clickbait across the HTTP web, leaving independent creators struggling for any meaningful organic traffic.</p><p>To counteract this dead-sea effect, the creator of Marginalia proposes simple federated bookmarking. By encouraging individuals to publish curated personal bookmark lists that can recursively reference other lists, the web can organically rebuild community connections and traffic without relying on algorithmic feeds or resource-heavy directories.</p>
 <p>Dec 22 · <a href="https://www.marginalia.nu/log/19-website-discoverability-crisis">marginalia.nu</a> | <a href="https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis">lobsters</a></p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30862"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.yossarian.net%2Fassets%2Fssl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An investigation into a longstanding macOS bug reveals that using the install -C command or modifying file flags via system APIs can inadvertently strip the UF_COMPRESSED flag from HFS-compressed files. This leaves their data forks empty and causes applications reading them to encounter critical errors.</p><p>The issue surfaced during CI/CD maintenance when automated security patches for the eMudhra certificate compromise repeatedly corrupted the system certificate bundle at /etc/ssl/cert.pem. Because Apple's own system updates applied identical patches, the routine install -C operation triggered the flaw, breaking command-line tools relying on LibreSSL.</p>
 <p>Dec 20 · <a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">blog.yossarian.net</a> | <a href="https://lobste.rs/s/prxzq7/17_year_old_macos_bug">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50979750">hacker news</a></p>
-<br clear="all" />
-
-<h2>TechCrunch Evaluates Notable Internet Radio Models</h2>
-<p>Internet radios offer a screenless, passive listening experience that serves as an antidote to digital burnout and constant content choices on modern apps. Despite operating as a legacy format, devices connected via Wi-Fi provide access to tens of thousands of global broadcasts while maintaining simple, low-maintenance upkeep.</p><p>Several hardware models cater to different user preferences, ranging from the compact and stylish Ruark R1s and the vintage-styled Choyong LC100—which includes an integrated AI assistant—to the durable wood-and-metal REVO Superconnect Stereo and the feature-rich, remote-controlled Ocean Digital WR-393 equipped with a built-in podcast search capability.</p>
-<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
