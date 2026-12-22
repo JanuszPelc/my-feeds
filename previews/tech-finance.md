@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Desert Ant Labs Raises $23 Million in Seed Funding for On-Device AI Models</h2>
+<p>Amsterdam-based startup Desert Ant Labs has raised €21 million, approximately $23 million, in a seed round co-led by Plural and Relentless. The company develops compact, specialized artificial intelligence models designed to run locally on personal devices like phones and laptops rather than relying on cloud data centers.</p><p>Spun out from video editing software maker Detail Technologies, Desert Ant offers eighteen specialized models and its proprietary Ant Kernels execution engine. The startup plans to use the funding to expand its engineering team, increase computing capacity, and scale its device-based flat-fee pricing model for developers.</p>
+<p>Dec 21 · <a href="https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/">fortune.com</a></p>
+<br clear="all" />
+
 <h2>Capital One Agrees to Acquire Cars.com for $993 Million</h2>
 <p>Capital One has agreed to acquire online automotive marketplace Cars.com in an all-cash transaction valued at approximately $993 million, or $17 per share. The acquisition aims to expand Capital One's automotive portfolio, which currently features digital tools like Auto Navigator and Dealer Navigator for car buyers and dealerships.</p><p>Cars.com connects roughly 24 million monthly users with nearly 20,000 dealerships. Following the transaction, CEO Tobi Hartmann is expected to continue leading the platform. The deal, which triggered a significant surge in Cars.com shares, remains subject to customary closing conditions and is anticipated to finalize in early 2027.</p>
 <p>Dec 21 · <a href="https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html">cnbc.com</a> | <a href="https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom">investor.capitalone.com</a></p>
@@ -82,12 +87,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30819"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQE5RxpFykff3w%2Ffeedshare-shrink_800%2FB56ZorRbg_I0Bo-%2F0%2F1761662581865%3Fe%3D2147483647%26v%3Dbeta%26t%3D-6Lx3rjDv8sxwSuAH34V9OgZR157w5gIfd0LDTEWvoE&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Investment firm Sixth Street has led a €75 million equity investment in Enmacc, a prominent digital trading platform specializing in European energy and environmental commodities. The strategic funding round aims to accelerate the company's multi-commodity expansion and the development of advanced digital tools.</p><p>Based in Munich, Enmacc currently serves more than 2,600 traders across over 740 companies as an alternative to traditional voice brokers. The platform allows market participants in gas, power, and carbon sectors to execute direct transactions and utilize artificial intelligence-driven tools to facilitate trading.</p>
 <p>Dec 20 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc">bloomberg.com</a> | <a href="https://enmacc.com/news/series-c/">enmacc.com</a></p>
-<br clear="all" />
-
-<h2>Sterling Raises $30M Seed at $125M Valuation for AI Stock Research for Retail Investors</h2>
-<a name="story-30814"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffindfahim.com%2Fwp-content%2Fuploads%2F2025%2F04%2F2-2-1024x597.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sterling, a San Francisco startup selling $30-per-month AI stock research subscriptions to retail investors, raised a $30 million seed at a $125 million post-money valuation, co-led by Lightspeed and Ribbit Capital. CEO Alek Safarov confirmed the round exclusively to Axios, with DRW and Motive Partners also participating.</p><p>A seed round of that size is unusual for a consumer subscription product, and the valuation implies investors are betting AI can deliver near-advisor-grade portfolio analysis at a fraction of traditional costs. Coverage is currently limited to the Axios exclusive and secondary aggregations; no official company announcement or Sterling product page has been identified.</p>
-<p>Dec 20 · <a href="https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing">axios.com</a></p>
 <br clear="all" />
 
 ---
