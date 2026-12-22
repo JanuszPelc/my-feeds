@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Stacey Henderson Analyzes Prospects for New Zealand National Astronaut Program</h2>
+<a name="story-30946"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkete-ta-rnz.vercel.app%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--w3H3rZKR--%2F4KSYPTU_NZ_team_launch_jpg%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Legal scholar Stacey Henderson examines whether New Zealand should establish a national astronaut program as commercial human spaceflight expands. While private space companies provide new pathways to orbit, the author argues that sending nationally sponsored astronauts requires clear scientific objectives rather than serving merely as expensive national branding.</p><p>The piece highlights significant financial hurdles, strict medical and technical requirements, and gaps in New Zealand's legal framework regarding human spaceflight. Henderson suggests the government commission a feasibility study to determine if crewed missions deliver superior outcomes compared to satellites or Earth-based research before committing public funds.</p>
+<p>Dec 21 · <a href="https://theconversation.com/kiwis-in-space-is-it-time-new-zealand-had-its-own-astronauts-297388">theconversation.com</a></p>
+<br clear="all" />
+
+<h2>Why White Clothing Does Not Always Keep Us Cooler in Summer</h2>
+<a name="story-30947"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777121%2Foriginal%2Ffile-20261209-62-wv3ag7.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>While light-colored clothing reflects more solar radiation than dark fabrics, color is only one factor determining thermal comfort in summer. Airflow, fit, and the specific material of a garment play critical roles in how heat and sweat are managed by the body.</p><p>Different fibers react uniquely to moisture and ventilation. For example, loose weaves and materials like linen or fine wool enhance breathability and evaporation. Ultimately, factors such as garment fit and moisture-wicking properties often matter more for staying cool during hot weather than fabric color alone.</p>
+<p>Dec 21 · <a href="https://theconversation.com/do-white-clothes-actually-keep-us-cooler-in-summer-not-always-280804">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Scientific Debate Examines 1910 Fossil Tooth Report Regarding Megalodon Range in the Arctic</h2>
 <a name="story-30917"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F770605%2Foriginal%2Ffile-20261107-64-z9xcgy.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent scientific debate has reexamined a 1910 report by German pathologist David von Hansemann describing a massive fossil tooth allegedly found in Spitsbergen, sparking questions about whether the prehistoric shark Megalodon inhabited Arctic waters. Most substantiated remains are from lower latitudes, such as Denmark and Nova Scotia.</p><p>While geochemical isotopes suggest Megalodon could maintain a higher body temperature through gigantothermy, the lost Spitsbergen specimen lacks physical descriptions or museum records, making verification impossible. Researchers emphasize that melting permafrost on Svalbard threatens other fossil sites that could clarify the extinct apex predator's true global distribution.</p>
@@ -79,18 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>Straits Times Publishes Interactive ADHD Simulator</h2>
 <p>The Straits Times has published an interactive digital feature designed to simulate the daily experiences of living with ADHD. Created by a team of journalists, including individuals with the condition, the project illustrates common challenges like task paralysis, rejection sensitivity, and the difficulty of directing attention.</p><p>Informed by interviews with individuals in Singapore and research from experts such as Russell Barkley and William Dodson, the simulator aims to bridge the gap between public perception and the internal reality of ADHD, highlighting how cognitive differences also foster creativity and resilience.</p>
 <p>Dec 18 · <a href="https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html">straitstimes.com</a> | <a href="https://lobste.rs/s/2epvs0/adhd_simulator">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50918178">hacker news</a></p>
-<br clear="all" />
-
-<h2>Atlantic Bluefin Tuna Return to British Waters After Decades</h2>
-<a name="story-30695"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F603%2Fcpsprodpb%2F15EB3%2Fproduction%2F_131897798_tunalarryhartwell2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Atlantic bluefin tuna have returned to British and Irish waters after disappearing in the 1960s due to overfishing. This population recovery has enabled limited commercial and recreational fishing under strict UK and Welsh quotas, representing a notable milestone for regional marine conservation and local fisheries.</p><p>Despite this comeback, environmental experts warn that rising international catch limits and industrial purse-seine fishing pressures in Mediterranean spawning grounds threaten long-term stability. Furthermore, climate change alters migration patterns and prey availability, requiring careful management to prevent a recurrence of past overexploitation.</p>
-<p>Dec 18 · <a href="https://theconversation.com/one-of-the-largest-ocean-fish-is-returning-to-british-waters-after-decades-an-expert-explains-why-297709">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>NASA Advances Lunar Exploration Through Artemis Program Milestones in 2026</h2>
-<a name="story-30693"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F773355%2Foriginal%2Ffile-20261120-76-e1wbsv.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Artemis program experienced a transformative year in 2026, highlighted by the crewed Artemis II mission around the Moon and major structural updates to NASA's lunar exploration roadmap. NASA restructured upcoming missions, shifting crewed surface landings to Artemis IV while designating Artemis III for critical Earth-orbit system testing.</p><p>Alongside these programmatic shifts, NASA unveiled the all-male Artemis III astronaut crew and announced ambitious long-term plans to establish a permanent lunar base by the 2030s. These developments reflect a broader U.S. strategy prioritizing sustained presence and international competition, particularly against China's space program, as commercial partners develop landers.</p>
-<p>Dec 18 · <a href="https://theconversation.com/2026-was-a-landmark-year-for-nasas-return-to-the-moon-5-essential-reads-on-why-297016">theconversation.com</a></p>
 <br clear="all" />
 
 ---
