@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>OpenWrt Releases Version 25.12.7 Service Release</h2>
+<p>OpenWrt has released version 25.12.7 as a new service release for its custom Linux distribution designed for embedded devices. This routine update introduces crucial security fixes, expanded device support, and various network and wireless improvements to enhance overall system stability and performance across supported hardware configurations.</p><p>Users are advised to review the official upgrade guidance before installing the updated software packages. The release is currently accessible for download through the project's official distribution channels, providing the latest stable features and maintenance patches for compatible routers and network equipment worldwide.</p>
+<p>Dec 21 · <a href="https://openwrt.org/releases/25.12/notes-25.12.7">openwrt.org</a> | <a href="https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release">lobsters</a></p>
+<br clear="all" />
+
 <h2>Phil Eaton Tests How Major Databases Simplify WHERE Filters</h2>
 <a name="story-30964"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mssqltips.com%2Fwp-content%2Fimages-tips%2F7654_filter-sql-server-audit.004.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Phil Eaton tests how major databases statically simplify WHERE filters, revealing that even popular systems miss basic simplifications and fail when rules compose. While analytics engines perform better on certain scenarios, most databases rely on predetermined syntax rewrite patterns that struggle with complex or contradictory boolean expressions.</p><p>The research accompanies Delphi, an open-source repository featuring a reference implementation of the DPLL(T) algorithm for SQL filter simplification. The testing uncovered various planner bugs and quadratic plan behaviors across several database implementations, pointing to potential alternative approaches for query optimization beyond traditional syntax rewrites.</p>
@@ -87,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30821"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.righto.com%2Fimages%2Fnavaho-lm100%2Fschultz-chip.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Navajo weaver Marilou Schultz has created a new textile work entitled "Brilliant Computer Chip Diné Weaving," depicting the layout of the 1967 LM100 voltage regulator chip magnified one thousand times. Blogger Ken Shirriff explores the intricate weaving techniques, aniline dyes, and historical background behind the piece, comparing its patterns directly to an opened vintage integrated circuit.</p><p>The LM100 holds historical significance as the first single-chip voltage regulator, designed by prolific analog semiconductor engineer Robert Widlar. Schultz, a fourth-generation weaver and former math teacher, combines traditional upright loom methods with microchip circuitry, following her celebrated 1994 Intel Pentium commission and continuing a long legacy of Navajo participation in the electronics industry.</p>
 <p>Dec 20 · <a href="https://www.righto.com/2026/12/navajo-chip-weaving-lm100.html">righto.com</a> | <a href="https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50967977">hacker news</a></p>
-<br clear="all" />
-
-<h2>Max Bernstein Explores Linear Scan Register Allocation in Datalog</h2>
-<p>Max Bernstein and Yannis Smaragdakis implement a full linear scan register allocator in Datalog. The project demonstrates how declarative programming handles tasks like basic block computation and liveness analysis in few lines, while mapping complex imperative sequential steps—such as expiring intervals and spill victim selection—into declarative rules.</p><p>The implementation relies on a forall-emulation pattern using an underlying ordering of values to iterate over predetermined sets and select spill victims. This technique allows Datalog to encode complex polynomial-time algorithms that typically require imperative logic, showcasing advanced logic programming patterns for compiler optimization tasks.</p>
-<p>Dec 19 · <a href="https://bernsteinbear.com/blog/lsra-datalog/">bernsteinbear.com</a> | <a href="https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog">lobsters</a></p>
 <br clear="all" />
 
 ---

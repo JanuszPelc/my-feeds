@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Stefano Marinelli Explores NetBSD Virtualization with Xen, NVMM, and ZFS</title>
+    <link href="https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/" rel="alternate" />
+    <id>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/::v242</id>
+    <published>2026-12-21T22:09:00+00:00</published>
+    <updated>2026-12-21T22:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fm00nbsd.net%2FQemuNetBSD.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/">it-notes.dragas.net</a> | <a href="https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs">lobsters</a></small></p><hr/><p>Stefano Marinelli outlines how to use NetBSD as a virtualization host by combining QEMU with the native NVMM accelerator or by running NetBSD as a Xen dom0. The guide explores setting up guest environments and managing virtual machine disk storage.</p><p>The article demonstrates using ZFS volumes for guest disks, enabling snapshots, replication, and backup workflows via zfs send and receive. Marinelli details practical configuration steps for both virtualization approaches on NetBSD 11.1.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fm00nbsd.net%2FQemuNetBSD.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 05:29 UTC | #30972</small>]]></content>
+  </entry>
+  <entry>
     <title>AT&amp;T Agrees to $75 Million Cybersecurity Investment to Resolve FCC Probe Into 2024 Data Breach</title>
     <link href="https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/" rel="alternate" />
     <id>https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/::v242</id>
@@ -304,14 +313,5 @@
     <updated>2026-12-17T11:00:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fquantum-cyber-ai.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fai-assisted-hacking-header.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&smid=nytcore-ios-share">nytimes.com</a></small></p><hr/><p>Reporters for The New York Times interviewed representatives of 21 hacking groups, and representatives of 14 confirmed they used artificial intelligence in their operations. The groups describe using AI to identify easy targets, extract compromising information on victims, and pressure patients and consumers into paying ransoms, with automation handling many previously manual steps of the attack chain.</p><p>The interviews offer direct testimony from cybercriminals rather than security-vendor telemetry, a rarer source for this topic. Related reporting in the same period — including Anthropic's account of a single AI-automated extortion campaign against at least 17 companies and a CrowdStrike finding on AI-assisted groups — points to the same trend of lower-skill, higher-volume AI-enabled extortion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fquantum-cyber-ai.com%2Fwp-content%2Fuploads%2F2025%2F02%2Fai-assisted-hacking-header.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 17:46 UTC | #30546 | t14</small>]]></content>
-  </entry>
-  <entry>
-    <title>Resy Platform Suffers Outage Following Detection of Suspicious Activity</title>
-    <link href="https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html" rel="alternate" />
-    <id>https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html::v242</id>
-    <published>2026-12-17T05:16:00+00:00</published>
-    <updated>2026-12-17T05:16:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fposts%2F2026%2F12%2F16%2FResy-app-outage.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html">nytimes.com</a></small></p><hr/><p>Restaurant reservation platform Resy experienced widespread service disruptions across its app, website, and management software after detecting suspicious activity on its systems. The platform was taken offline as a proactive security measure, impacting thousands of clients and diners attempting to manage or book reservations.</p><p>The company began gradually restoring service following the security incident. The outage disrupted operations for numerous restaurants that rely on the system for daily seating, highlighting vulnerabilities in widely used digital hospitality infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fposts%2F2026%2F12%2F16%2FResy-app-outage.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 13:12 UTC | #30522 | t13</small>]]></content>
   </entry>
 </feed>

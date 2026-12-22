@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Stefano Marinelli Explores NetBSD Virtualization with Xen, NVMM, and ZFS</h2>
+<a name="story-30972"><img src="https://wsrv.nl/?url=https%3A%2F%2Fm00nbsd.net%2FQemuNetBSD.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Stefano Marinelli outlines how to use NetBSD as a virtualization host by combining QEMU with the native NVMM accelerator or by running NetBSD as a Xen dom0. The guide explores setting up guest environments and managing virtual machine disk storage.</p><p>The article demonstrates using ZFS volumes for guest disks, enabling snapshots, replication, and backup workflows via zfs send and receive. Marinelli details practical configuration steps for both virtualization approaches on NetBSD 11.1.</p>
+<p>Dec 21 · <a href="https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/">it-notes.dragas.net</a> | <a href="https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs">lobsters</a></p>
+<br clear="all" />
+
 <h2>AT&amp;T Agrees to $75 Million Cybersecurity Investment to Resolve FCC Probe Into 2024 Data Breach</h2>
 <a name="story-30926"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwirelessconsultant.net%2Fwp-content%2Fuploads%2F2025%2F10%2Fgenerated-image-e1759601812175.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AT&amp;T has agreed to invest at least $75 million in new cybersecurity and data security enhancements and pay a $15 million voluntary contribution to the U.S. Treasury. The agreement resolves an FCC investigation into AT&amp;T's massive 2024 data breach, which exposed customer proprietary network information.</p><p>In addition to the financial penalties and cybersecurity upgrades, the consent decree requires AT&amp;T to implement a rigorous compliance plan. The settlement addresses one of the largest known customer data exposures in the agency's history, aiming to significantly strengthen network protections against future breaches.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30763"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techbuzz.ai%2Fcdn-cgi%2Fimage%2Fwidth%3D1200%2Cheight%3D1200%2Cquality%3D80%2Cformat%3Dauto%2Cfit%3Dcover%2Fhttps%3A%2F%2Fcharming-card-d91ad3487b.media.strapiapp.com%2Ffile_3bc0039545.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amid a sharp increase in cyberattacks, corporate executives are adopting unconventional defensive measures, including hiring professional negotiators and printing critical company records on physical paper. According to cybersecurity firm CrowdStrike, AI-assisted intrusions surged significantly between July and November, reflecting a dramatic escalation in automated digital threats.</p><p>The findings highlight growing concern among corporate leadership regarding sophisticated threat actors and autonomous attack frameworks. Security experts note that the volume of such incidents far exceeds public disclosures, prompting businesses to reassess their operational security and contingency planning against modern cyber risks.</p>
 <p>Dec 19 · <a href="https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?st=oiByEH&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yoyjky/wsj_says_ceos_are_panicking_over_the_spike_in/">r/cybersecurity</a></p>
-<br clear="all" />
-
-<h2>Marsh Logs 141 US Cyber Insurance Claims in a Week Amid Surge in AI-Driven Attacks</h2>
-<a name="story-30764"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatasmithnetworks.com%2Fwp-content%2Fuploads%2F2025%2F05%2FAI_driven_Cyberattaks-2048x1152.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Insurance broker Marsh reported receiving 141 US cyber insurance claims during a single week, more than ten times its 2025 weekly average of 13. Industry representatives attribute the dramatic surge to a widespread increase in automated, artificial intelligence-driven cyberattacks targeting American companies and straining corporate defense systems.</p><p>The sudden influx highlights growing vulnerabilities as malicious actors leverage advanced technologies to launch faster and more complex intrusions. Insurers warn that the mounting frequency of incidents threatens to drive up premiums and test the capacity of underwriting markets to absorb rising cyber risk across North America.</p>
-<p>Dec 19 · <a href="https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94">ft.com</a></p>
 <br clear="all" />
 
 ---
