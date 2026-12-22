@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Anthropic Frontier AI Pacing Pledge Criticized by Industry Sources</h2>
+<p>Industry sources close to Anthropic claim the company's recent pledge to delay frontier AI pre-training and pace development is largely hollow and meaningless. Critics point out that internal recursive self-improvement research continues despite public commitments to slow down development speeds amidst intense competitive and regulatory pressures.</p><p>The debate follows chief executive Dario Amodei's essay advocating for speed limits on advanced artificial intelligence to manage existential safety risks. While the organization announced procedural measures including training delays and mandatory waiting periods, skepticism persists regarding whether these steps materially alter underlying development trajectories.</p>
+<p>Dec 22 · <a href="https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research">axios.com</a> | <a href="https://darioamodei.com/post/we-must-pace-the-frontier">darioamodei.com</a> | <a href="https://news.ycombinator.com/item?id=50699609">hacker news</a></p>
+<br clear="all" />
+
 <h2>Google Tests New Ad Placements in AI Overviews and AI Mode</h2>
 <a name="story-30996"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tabletowo.pl%2Fwp-content%2Fuploads%2F2025%2F02%2Fgoogle-budynek-hero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google is testing changes to its AI Overviews and AI Mode features to increase ad click-through rates. The company is actively experimenting with placing advertisements directly inside AI-generated search answers as it seeks to protect its core advertising revenue amid a broader overhaul of its search engine.</p><p>This monetization push comes as traditional search traffic patterns shift toward AI-powered summaries, which can reduce visits to standard web links and threaten the company's traditional cash-cow ad business. Testing new advertising products allows Google to adapt its financial model to changing user search habits.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>SemiAnalysis Reports Inner Mongolia Datacenter Market Reaches 34GW Committed Capacity</h2>
 <p>SemiAnalysis reports that committed datacenter capacity in China's Inner Mongolia region has reached approximately 34 gigawatts, driven by rapid expansions in Ulanqab and Horinger. The region serves as a major national computing hub, benefiting from abundant coal, extensive renewable energy, and cool climate conditions.</p><p>While live capacity is projected to triple between 2026 and 2028, power infrastructure constraints and land quotas pose near-term challenges. Local hubs like the Chahar High-Tech Zone and Horinger Cloud Valley host major campuses for hyperscalers and state carriers deploying large-scale artificial intelligence workloads.</p>
 <p>Dec 21 · <a href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias">newsletter.semianalysis.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Faces Shorter Terms on Chip-Backed Debt Amid Ballooning Losses</h2>
-<a name="story-30833"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2024%2F11%2FGettyImages-2153474303-e.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Lenders are tightening conditions on OpenAI's chip-backed debt financing, shortening loan repayment tenors from five years to three years. These stricter terms reflect growing lender caution regarding the artificial intelligence company's ballooning financial losses and heavy capital expenditures dedicated to custom hardware development.</p><p>The financing pressures coincide with Broadcom stepping in to backstop OpenAI's Jalapeño inference chip project. Additionally, smaller neocloud providers participating in these massive infrastructure buildouts may require direct backing from Nvidia to successfully secure debt deals tied to OpenAI's hardware expansion.</p>
-<p>Dec 20 · <a href="https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f">ft.com</a></p>
 <br clear="all" />
 
 ---

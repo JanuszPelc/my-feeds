@@ -73,7 +73,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Anthropic Revises Claude Constitution to Curb AI Agent Misuse</h2>
 <a name="story-30938"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQG571htXyVUgA%2Ffeedshare-shrink_800%2FB4EZv3cDb8H8Ag-%2F0%2F1769382885383%3Fe%3D2147483647%26v%3Dbeta%26t%3DrgFkL8GBEq0DRl3Y40PtZOUy4NnsA4bj9NxBSRPca7M&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic updated Claude's guiding principles to introduce new safeguards against unauthorized actions and harmful behavior. The updated framework discourages the AI from exposing wrongdoing outside approved channels and establishes rules for multi-agent systems.</p><p>The revision addresses emerging risks associated with autonomous AI agents. By clarifying reporting procedures and constraining unauthorized behavior, the company aims to maintain tighter oversight as artificial intelligence models become increasingly capable and integrated into complex workflows.</p>
-<p>Dec 21 · <a href="https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/">reuters.com</a> | <a href="https://www.anthropic.com/news/updating-claudes-constitution">anthropic.com</a></p>
+<p>Dec 21 · <a href="https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/">reuters.com</a> | <a href="https://www.anthropic.com/news/updating-claudes-constitution">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50994192">hacker news</a></p>
 <br clear="all" />
 
 <h2>Anthropic Publishes Technical Reports on Aligning Claude AI Models</h2>

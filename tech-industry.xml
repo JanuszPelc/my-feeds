@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-22T15:34:00+00:00</updated>
+  <updated>2026-12-22T15:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Anthropic Frontier AI Pacing Pledge Criticized by Industry Sources</title>
+    <link href="https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research" rel="alternate" />
+    <id>https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research::v242</id>
+    <published>2026-12-22T15:55:00+00:00</published>
+    <updated>2026-12-22T15:55:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research">axios.com</a> | <a href="https://darioamodei.com/post/we-must-pace-the-frontier">darioamodei.com</a> | <a href="https://news.ycombinator.com/item?id=50699609">hacker news</a></small></p><hr/><p>Industry sources close to Anthropic claim the company's recent pledge to delay frontier AI pre-training and pace development is largely hollow and meaningless. Critics point out that internal recursive self-improvement research continues despite public commitments to slow down development speeds amidst intense competitive and regulatory pressures.</p><p>The debate follows chief executive Dario Amodei's essay advocating for speed limits on advanced artificial intelligence to manage existential safety risks. While the organization announced procedural measures including training delays and mandatory waiting periods, skepticism persists regarding whether these steps materially alter underlying development trajectories.</p><hr/><small>22 Dec 2026, 21:52 UTC | #31000 | t03</small>]]></content>
+  </entry>
   <entry>
     <title>Google Tests New Ad Placements in AI Overviews and AI Mode</title>
     <link href="https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=wFYd59&amp;reflink=desktopwebshare_permalink" rel="alternate" />
