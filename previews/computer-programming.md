@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Arc Browser Officially Shuts Down as Successors and Clones Emerge</h2>
+<a name="story-31007"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsupasidebar.com%2Fblogs%2Farc-replacement-and-successors-2026%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Arc web browser has officially shut down after more than five years in development, following a pivot by its creator, The Browser Company, toward an AI-focused browser called Dia. CEO Josh Miller cited escalating security and maintenance challenges in the AI era as the primary driver behind the shutdown.</p><p>Despite its niche user base and complex interface, Arc's design elements like vertical sidebars and flexible tab organization have heavily influenced mainstream browsers like Chrome and Safari. Its closure has also sparked a wave of community-driven open-source alternatives and clones aiming to replicate its unique workflow features.</p>
+<p>Dec 22 · <a href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy">theverge.com</a> | <a href="https://arc.net/">arc.net</a></p>
+<br clear="all" />
+
 <h2>Zig Programming Language Details Recent Updates in 2026 Devlog</h2>
 <a name="story-31045"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmvolkmann.github.io%2Fblog%2Fassets%2Fzig-inline-function.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Zig programming language development log details several updates to its main branch, including a more permissive assignment expression grammar that allows single assignment operations inside nested control flow statements. Additional changes feature new package conflict management tools, build system documentation enhancements, and partial operator precedence rules requiring explicit parentheses for ambiguous expressions.</p><p>These modifications aim to reduce common programmer errors and improve dependency resolution across complex software project trees. Contributors implemented long-standing proposals alongside new command-line options like package tree printing and upgrade assistance to help maintainers migrate existing codebases smoothly through recent language specification revisions.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30869"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FO5Cv0z0dqfk%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Oxygen Labs is a new KDE umbrella project hosting experimental desktop work, exploring design concepts such as increased window translucency, expanded gradients, and revamped settings interfaces. The initiative serves as an open testing ground for early styling prototypes and collaborative community feedback on future themes.</p><p>KDE contributor Filip Fila recently showcased early design mockups from the project, highlighting visual features like drop shadows, vertical tabs, textured backgrounds, and a default beige light background color. These rough prototypes are meant to evaluate interface ideas rather than represent finalized software designs.</p>
 <p>Dec 20 · <a href="https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling">phoronix.com</a> | <a href="https://filipfila.wordpress.com/2026/12/20/oxygen-labs-new-experiments-with-styling/">filipfila.wordpress.com</a> | <a href="https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with">lobsters</a></p>
-<br clear="all" />
-
-<h2>Seventeen-Year-Old macOS Bug Causes HFS-Compressed Files to Appear Empty</h2>
-<a name="story-30862"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.yossarian.net%2Fassets%2Fssl.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An investigation into a longstanding macOS bug reveals that using the install -C command or modifying file flags via system APIs can inadvertently strip the UF_COMPRESSED flag from HFS-compressed files. This leaves their data forks empty and causes applications reading them to encounter critical errors.</p><p>The issue surfaced during CI/CD maintenance when automated security patches for the eMudhra certificate compromise repeatedly corrupted the system certificate bundle at /etc/ssl/cert.pem. Because Apple's own system updates applied identical patches, the routine install -C operation triggered the flaw, breaking command-line tools relying on LibreSSL.</p>
-<p>Dec 20 · <a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">blog.yossarian.net</a> | <a href="https://lobste.rs/s/prxzq7/17_year_old_macos_bug">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50979750">hacker news</a></p>
 <br clear="all" />
 
 ---
