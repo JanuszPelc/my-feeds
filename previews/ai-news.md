@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Jonathan Li Argues for Sharing Coding-Agent Traces Over Cancelling Anthropic Subscriptions</h2>
+<a name="story-30979"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.aiplusinfo.com%2Fwp-content%2Fuploads%2F2026%2F02%2FAnthropic-Unveils-Autonomous-AI-Agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>After Anthropic announced safeguards blocking use of its models to pretrain new LLMs — covering pretraining data, tokenizers, architectures, optimizers and scaling starting with its next Opus model — some users cancelled their plans. Jonathan Li argues the pragmatic move is to keep the subscription and publish coding-agent traces, which he contends narrows the frontier labs' lead more than cancelling, by closing the real-world data gap with open labs.</p><p>Li says Anthropic is not obligated to permit every use or release its models, but considers concentrating control over what frontier intelligence can be used for in a few people's hands dangerous, arguing consolidation of intelligence will affect livelihoods more than prior corporate consolidations. As a concrete step he launched commontraces, a site for uploading coding traces under a CC0 license.</p>
+<p>Dec 21 · <a href="https://www.jonat.li/writing/share-your-traces">jonat.li</a> | <a href="https://news.ycombinator.com/item?id=50997088">hacker news</a></p>
+<br clear="all" />
+
 <h2>Meta Announces Muse Network for AI Agent Collaboration</h2>
 <p>Meta has announced Muse Network, a new feature allowing individual personal AI agents, known as Muses, to communicate directly with the Muses of trusted contacts. The system is designed to handle coordination tasks such as comparing calendars, relaying information, and planning events across family members, friends, and colleagues.</p><p>Alongside agent communication, the update introduces shareable interactive spaces within the Muse app and WhatsApp integration. Built with encrypted channels and user-controlled sharing limits, the platform ensures individuals retain control over permissions and can review all automated conversations in real-time before details are shared beyond default settings.</p>
 <p>Dec 21 · <a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">about.fb.com</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30849"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdune-part-3.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Filmmaker Denis Villeneuve stated that his recently released film, "Dune Part Three," contains no artificial intelligence, distinguishing the production's use of computer-generated imagery from generative AI tools. In a recent interview, he emphasized that while CGI was heavily utilized, the creative process relied entirely on human effort.</p><p>Villeneuve clarified that he does not judge filmmakers who incorporate AI, provided it serves as a supplement to human creativity rather than a replacement. The remarks coincide with a record-breaking box office weekend and follow broader industry discussions regarding artificial intelligence, including recent commentary from cast member Timothée Chalamet.</p>
 <p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/">techcrunch.com</a> | <a href="https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three">latimes.com</a></p>
-<br clear="all" />
-
-<h2>Daniel Litt Releases Claudn&#x27;t Satirical AI Chatbot Mock-Up</h2>
-<a name="story-30859"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabsolutenews.com%2Fwp-content%2Fuploads%2F2024%2F02%2F1707564170.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Daniel Litt has published a satirical artificial intelligence chat interface mock-up named Claudn't, which greets users with the question, "How can I not help you today?" The project humorously critiques overly restrictive safety guardrails and frequent refusal behaviors implemented in contemporary commercial language models.</p><p>The interface features satirical model selectors like "Fable 4" and "Opus 4 for complex refusals," accompanied by a disclaimer noting that the system can make mistakes and that actually helping the user would be one of them. The page offers playful commentary on user frustration with excessive AI limitations.</p>
-<p>Dec 20 · <a href="https://www.daniellitt.com/research-preview/">daniellitt.com</a> | <a href="https://news.ycombinator.com/item?id=50972693">hacker news</a></p>
 <br clear="all" />
 
 ---

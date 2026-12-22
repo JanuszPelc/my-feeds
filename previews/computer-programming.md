@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Lockfree Programming: A Mental Model</h2>
+<p>The article proposes a mental model for lock-free programming by reframing modern multi-core processors as networked supercomputers. It compares CPU cores to cluster nodes, CPU caches to local memory, and cache lines to message packets, helping developers intuitively understand underlying hardware complexities and asynchronous behaviors.</p><p>This framing clarifies why loads are frequently stale, why stores take time to propagate, and how memory reordering occurs across cores. Furthermore, it details how acquire-release semantics and full memory fences function as vital synchronization mechanisms to enforce causality and order across asynchronous hardware operations.</p>
+<p>Dec 21 · <a href="https://xorvoid.com/lockfree_programming_a_mental_model.html">xorvoid.com</a> | <a href="https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023">lobsters</a></p>
+<br clear="all" />
+
 <h2>OpenWrt Releases Version 25.12.7 Service Release</h2>
 <p>OpenWrt has released version 25.12.7 as a new service release for its custom Linux distribution designed for embedded devices. This routine update introduces crucial security fixes, expanded device support, and various network and wireless improvements to enhance overall system stability and performance across supported hardware configurations.</p><p>Users are advised to review the official upgrade guidance before installing the updated software packages. The release is currently accessible for download through the project's official distribution channels, providing the latest stable features and maintenance patches for compatible routers and network equipment worldwide.</p>
 <p>Dec 21 · <a href="https://openwrt.org/releases/25.12/notes-25.12.7">openwrt.org</a> | <a href="https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release">lobsters</a></p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30828"><img src="https://wsrv.nl/?url=https%3A%2F%2Frailsatscale.com%2F2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby%2Frailsbench.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ruby 4.1.0-preview2 achieves significant memory reductions, making it the most memory-efficient version of the language in recent years. Benchmarks like railsbench demonstrate notable memory savings compared to previous releases, driven by core interpreter optimizations, garbage collection updates, and structural adjustments.</p><p>Key contributors include finer garbage collector slot sizes expanding from five to twelve tiers, dynamically sized hashes that shrink storage for small elements, tightly packed instruction sequence local variable states, node ID optimizations using LEB128 and delta zigzag encoding, and removing unnecessary call caches for cold methods.</p>
 <p>Dec 20 · <a href="https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/">railsatscale.com</a> | <a href="https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version">lobsters</a></p>
-<br clear="all" />
-
-<h2>Ken Shirriff Examines Navajo Weaver Marilou Schultz&#x27;s LM100 Microchip Rug</h2>
-<a name="story-30821"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.righto.com%2Fimages%2Fnavaho-lm100%2Fschultz-chip.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Navajo weaver Marilou Schultz has created a new textile work entitled "Brilliant Computer Chip Diné Weaving," depicting the layout of the 1967 LM100 voltage regulator chip magnified one thousand times. Blogger Ken Shirriff explores the intricate weaving techniques, aniline dyes, and historical background behind the piece, comparing its patterns directly to an opened vintage integrated circuit.</p><p>The LM100 holds historical significance as the first single-chip voltage regulator, designed by prolific analog semiconductor engineer Robert Widlar. Schultz, a fourth-generation weaver and former math teacher, combines traditional upright loom methods with microchip circuitry, following her celebrated 1994 Intel Pentium commission and continuing a long legacy of Navajo participation in the electronics industry.</p>
-<p>Dec 20 · <a href="https://www.righto.com/2026/12/navajo-chip-weaving-lm100.html">righto.com</a> | <a href="https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50967977">hacker news</a></p>
 <br clear="all" />
 
 ---
