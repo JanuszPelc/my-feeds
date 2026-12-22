@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Manifest Audio Releases Free Filtra Filter Plugin</h2>
+<a name="story-31024"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1cmwnF-JgmU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Manifest Audio has released Filtra, a free filter plugin for macOS, Windows, and Linux that allows users to play non-melodic audio sources like snare samples as melodic instruments via MIDI. The plugin operates in Comb, Filter, and Vowel modes, offering self-oscillation, vowel shifting, and real-time scale snapping.</p><p>Filtra includes 75 built-in scales and supports custom Scala tuning files, allowing users to synchronize keys and tunings with other Manifest Audio sonification tools. Additionally, producers can control filter parameters using external MIDI, OSC messages, or the iOS-based Data Tap application for motion-controlled live manipulation.</p>
+<p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/">bedroomproducersblog.com</a> | <a href="https://manifest.audio/filtra">manifest.audio</a></p>
+<br clear="all" />
+
 <h2>Seven Free Audio Plugins Available Over Christmas 2026</h2>
 <p>Bedroom Producers Blog's December 22 roundup lists seven plugins still free for the holidays, each with an offer end date and a link to the developer's page: Waves Curves Equator (until December 23), Mercurial Tones Blink (December 25), Universal Audio Topline Vocal Tune (December 31), Rast Sound Mad Filter 2 (about three weeks), GForce OB-EZ (until January 12, 2027), and Mastering The Mix BASSROOM and Nail The Mix FreqSniper, both without stated end dates.</p><p>Several offers expire within days of publication, so Curves Equator and Blink are the most time-sensitive. BASSROOM is tied to a Seidl collaboration page, while FreqSniper's undated availability makes it a candidate to keep after the holidays. A related BPB post from December 17 covers formerly paid plugins that went free during 2026.</p>
 <p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/christmas-freebies-2026/">bedroomproducersblog.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30894"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdawless-product-image-square.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Numerical Audio has released DAWless, a clip launcher for iPad that combines an AUv3 host, clip grid and full mixer in place of a traditional DAW timeline. Each channel can host an AUv3 plug-in, one of nine built-in instruments, or external hardware, letting users run a complete live setup from a single app. It requires iPadOS 17 or later.</p><p>Seven sequencer types include dedicated drum, melody and chord sequencers, a note matrix and piano roll, plus three XY-pad pattern generators for beats, bass lines and chords. The mixer offers inserts, sends, sidechain and automation, with Ableton Link, MIDI clock, pad controller support, MPE keyboards, hardware audio inputs and 24-bit WAV master and stem recording. Intro price is $12.99, normally $24.99.</p>
 <p>Dec 21 · <a href="https://www.kvraudio.com/news/numerical-releases-dawless---clip-launcher-and-auv3-host-for-ipad-70729?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70729">kvraudio.com</a> | <a href="https://numericalaudio.com/dawless">numericalaudio.com</a></p>
-<br clear="all" />
-
-<h2>accSone Releases Free crusher-X 12.34 Update</h2>
-<a name="story-30892"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcx12poster.1791722469.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The free maintenance update corrects the Reset Program, which previously played new Programs as if key G3 were held; it now plays at the sound's own pitch. It also fixes the 7.1.4 Atmos (Logic) surround mode, where the left top rear speaker played the wrong side of grains, and a DCO Tab that kept showing an audio file name when switched to Noise.</p><p>VST3 effect and instrument versions no longer accumulate memory and background activity in hosts that close and reopen instances, a common cause of growing CPU load on long projects. On Windows, crusher-X's custom mouse pointers for rotate, zoom, scroll and help now match the system pointer size on high-dpi screens and follow the Pointer size setting.</p>
-<p>Dec 21 · <a href="https://www.kvraudio.com/news/accsone-updates-crusher-x-to-v12-34-70733?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70733">kvraudio.com</a> | <a href="https://accsone.com/crusherx/whatsnewincrusherx12">accsone.com</a></p>
 <br clear="all" />
 
 ---

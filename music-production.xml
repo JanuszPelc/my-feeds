@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-22T14:16:00+00:00</updated>
+  <updated>2026-12-22T15:28:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Manifest Audio Releases Free Filtra Filter Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/::v242</id>
+    <published>2026-12-22T15:28:00+00:00</published>
+    <updated>2026-12-22T15:28:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1cmwnF-JgmU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/">bedroomproducersblog.com</a> | <a href="https://manifest.audio/filtra">manifest.audio</a></small></p><hr/><p>Manifest Audio has released Filtra, a free filter plugin for macOS, Windows, and Linux that allows users to play non-melodic audio sources like snare samples as melodic instruments via MIDI. The plugin operates in Comb, Filter, and Vowel modes, offering self-oscillation, vowel shifting, and real-time scale snapping.</p><p>Filtra includes 75 built-in scales and supports custom Scala tuning files, allowing users to synchronize keys and tunings with other Manifest Audio sonification tools. Additionally, producers can control filter parameters using external MIDI, OSC messages, or the iOS-based Data Tap application for motion-controlled live manipulation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1cmwnF-JgmU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 20:32 UTC | #31024</small>]]></content>
+  </entry>
   <entry>
     <title>Seven Free Audio Plugins Available Over Christmas 2026</title>
     <link href="https://bedroomproducersblog.com/2026/12/22/christmas-freebies-2026/" rel="alternate" />
