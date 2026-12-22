@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Indian Nonprofit Asks Antitrust Regulator to Block Meta&#x27;s Muse on WhatsApp</h2>
+<p>An Indian nonprofit, Together We Fight Society, has asked the Competition Commission of India to block Meta's AI assistant Muse on WhatsApp. The organization argues that Meta is abusing its dominant messaging position by promoting its own AI tool while restricting access for third-party AI agents on the platform.</p><p>The antitrust complaint follows Meta's recent launch of Muse in India, where WhatsApp has over 500 million users. Similar restrictions by Meta have drawn regulatory scrutiny and interim orders from authorities in the United Kingdom, the European Union, and Brazil over fair competition concerns in the emerging AI market.</p>
+<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>SpaceX and Elon Musk Begin Donating Shares to Trump Accounts</h2>
 <a name="story-30960"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2j25rD.img%3Fw%3D2000%26h%3D1333%26m%3D4%26q%3D98&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elon Musk and SpaceX have begun donating company shares to Trump Accounts for children, initiating a pledge that could ultimately exceed twenty billion dollars. According to SpaceX, approximately 9.2 million active accounts have each received two shares as part of the initial distribution rollout.</p><p>The initiative follows prior announcements regarding investments in the next generation of Americans through children's savings programs. While the overall valuation of the multi-billion-dollar gift remains subject to market dynamics and ongoing distributions, the program represents one of the largest charitable stock transfers undertaken.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30850"><img src="https://wsrv.nl/?url=https%3A%2F%2Finoday.com%2Fwp-content%2Fuploads%2F2024%2F09%2FAi-marketing.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a recent blog post, author Antonin argues that technology workers and AI developers who embrace the success and financial rewards of their projects must also accept full accountability when those systems cause harm, instead of resigning only after public safety scandals emerge.</p><p>The piece highlights numerous historical and recent corporate misconduct examples across major firms like OpenAI, Anthropic, and Meta. It contends that because these ethical concerns are publicly known prior to hiring, employees who willingly join these companies remain morally aligned with their missions.</p>
 <p>Dec 20 · <a href="https://carette.xyz/posts/one_project_all_responsible/">carette.xyz</a> | <a href="https://lobste.rs/s/dqpj18/built_it_own_it">lobsters</a></p>
-<br clear="all" />
-
-<h2>Kioxia to Acquire Toshiba&#x27;s Philippine SSD Assembly Plant</h2>
-<a name="story-30815"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%252Fimages%252F3%252F5%252F1%252F3%252F13633153-3-eng-GB%252Fc68c51b95375-photo_SXM2026121700013372.jpg%3Ffit%3Dcover%26gravity%3Dfaces%26dpr%3D2%26quality%3Dmedium%26source%3Dnar-cms%26format%3Dauto%26width%3D780&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for approximately 30 billion yen or more. The transaction brings previously outsourced production in-house as the memory maker looks to strengthen its supply capacity and capture accelerating market growth driven by artificial intelligence demand.</p><p>The deal involves acquiring a newly established company taking over the solid-state drive manufacturing business of Toshiba Information Equipment in the Philippines, with completion targeted for November 2027. The acquisition aligns with Kioxia's broader strategy to aggressively pursue mergers and acquisitions amid surging earnings and high demand for advanced storage solutions.</p>
-<p>Dec 20 · <a href="https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom">asia.nikkei.com</a> | <a href="https://www.businesswire.com/news/home/20261217768265/en/Kioxia-to-Strengthen-SSD-Manufacturing-and-Supply-Capabilities-to-Capture-Accelerating-AI-Market-Growth">businesswire.com</a></p>
 <br clear="all" />
 
 ---

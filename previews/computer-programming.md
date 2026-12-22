@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Marginalia Examines Small Website Discoverability Crisis and Proposes Federated Bookmarking</h2>
+<p>Small independent websites face a severe discoverability crisis, as major search engines and automated link aggregators consistently fail to surface them effectively. Centralized platforms and algorithms quickly succumb to manipulation, spam, and clickbait across the HTTP web, leaving independent creators struggling for any meaningful organic traffic.</p><p>To counteract this dead-sea effect, the creator of Marginalia proposes simple federated bookmarking. By encouraging individuals to publish curated personal bookmark lists that can recursively reference other lists, the web can organically rebuild community connections and traffic without relying on algorithmic feeds or resource-heavy directories.</p>
+<p>Dec 22 · <a href="https://www.marginalia.nu/log/19-website-discoverability-crisis">marginalia.nu</a> | <a href="https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis">lobsters</a></p>
+<br clear="all" />
+
 <h2>curl Project Review of 2026: Record Commits, AI-Driven Vulnerability Reports and New Contributor Growth</h2>
 <a name="story-31008"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdaniel.haxx.se%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Fcake.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Daniel Stenberg's year-end review of curl uses the project's status dashboard charts to summarize 2026, the project's 30th year. Highlights include seven releases with no quick follow-up patches after adopting three scheduled release candidates, a record number of merged commits, and an estimated 30 billion installations across 112 operating systems.</p><p>The biggest shift is security: after the bug bounty ended in February, vulnerability reports surged, increasingly AI-assisted and mostly low severity, prompting the team to handle low and medium findings in public. A new performance test infrastructure drove speed and memory gains, while newcomer authorship spiked and Open Collective funding stood at about $124,000.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>TechCrunch Evaluates Notable Internet Radio Models</h2>
 <p>Internet radios offer a screenless, passive listening experience that serves as an antidote to digital burnout and constant content choices on modern apps. Despite operating as a legacy format, devices connected via Wi-Fi provide access to tens of thousands of global broadcasts while maintaining simple, low-maintenance upkeep.</p><p>Several hardware models cater to different user preferences, ranging from the compact and stylish Ruark R1s and the vintage-styled Choyong LC100—which includes an integrated AI assistant—to the durable wood-and-metal REVO Superconnect Stereo and the feature-rich, remote-controlled Ocean Digital WR-393 equipped with a built-in podcast search capability.</p>
 <p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>TypeScript 7.1 Introduces Content Mapper API Plugin System</h2>
-<a name="story-30853"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TypeScript 7.1 introduces Content Mappers, a first-party plugin system built directly into the compiler. The feature enables developers to import non-TypeScript files like SQL, TOML, and Vue templates directly into `.ts` files, delivering native type checking and editor integration without separate code generation watchers or wrapper tooling.</p><p>Operating via a JSON-RPC protocol over stdio, content mappers allow external tools to supply virtual TypeScript modules, diagnostics, and span mappings. Although runtime compilation requires separate bundler integration or loaders, this mechanism simplifies development across formats such as CSS modules, GraphQL queries, and custom configurations.</p>
-<p>Dec 20 · <a href="https://colinhacks.com/essays/typescript-content-mappers">colinhacks.com</a> | <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/#content-mappers">devblogs.microsoft.com</a> | <a href="https://news.ycombinator.com/item?id=50974454">hacker news</a></p>
 <br clear="all" />
 
 ---

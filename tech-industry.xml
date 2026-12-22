@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-22T00:13:00+00:00</updated>
+  <updated>2026-12-22T13:34:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Indian Nonprofit Asks Antitrust Regulator to Block Meta's Muse on WhatsApp</title>
+    <link href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/::v242</id>
+    <published>2026-12-22T13:34:00+00:00</published>
+    <updated>2026-12-22T13:34:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">techcrunch.com</a></small></p><hr/><p>An Indian nonprofit, Together We Fight Society, has asked the Competition Commission of India to block Meta's AI assistant Muse on WhatsApp. The organization argues that Meta is abusing its dominant messaging position by promoting its own AI tool while restricting access for third-party AI agents on the platform.</p><p>The antitrust complaint follows Meta's recent launch of Muse in India, where WhatsApp has over 500 million users. Similar restrictions by Meta have drawn regulatory scrutiny and interim orders from authorities in the United Kingdom, the European Union, and Brazil over fair competition concerns in the emerging AI market.</p><hr/><small>22 Dec 2026, 18:40 UTC | #31009</small>]]></content>
+  </entry>
   <entry>
     <title>SpaceX and Elon Musk Begin Donating Shares to Trump Accounts</title>
     <link href="https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html?unlocked_article_code=1.ZlE.55_a.GHYTpEZTSzOL&amp;smid=url-share" rel="alternate" />
