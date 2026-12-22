@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Apple Includes Private CSS Property for Liquid Glass Effects in WebKit</h2>
+<a name="story-30989"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsocial.news.hada.io%2Ftopic%2F21762&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Alastair Coote has discovered a private WebKit CSS property named -apple-visual-effect that enables Apple's Liquid Glass interface materials. While functional in customized environments, the feature relies on restricted preference settings, preventing its use on the open web or standard iOS application webviews.</p><p>The existence of this undocumented property suggests that Apple utilizes embedded webviews across its own software ecosystem. By integrating these visual effects seamlessly, Apple achieves native-like parity, illustrating how web technologies can operate invisibly within modern operating system interfaces.</p>
+<p>Dec 22 · <a href="https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/">alastair.is</a> | <a href="https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid">lobsters</a></p>
+<br clear="all" />
+
 <h2>Web Developer Essay Argues Web Standards Community, Not Steve Jobs, Killed Adobe Flash</h2>
 <a name="story-30986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswarajya.gumlet.io%2Fswarajya%2F2021-01%2Fbb97da8c-1426-42df-9965-48ac8dd97538%2FAdobe_Flash_no_more.png%3Fw%3D600%26h%3D315%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Esther Weidauer argues that attributing the ultimate demise of Adobe Flash entirely to Steve Jobs and Apple ignores the extensive, grueling work performed by web developers throughout the 2000s to build modern browser standards and eliminate severe security vulnerabilities that plagued the proprietary platform.</p><p>While Jobs famously blocked Flash on the iPhone, the technology was already widely considered unsustainable and was being actively phased out by developers who adopted emerging JavaScript libraries and native browser APIs. Crediting corporate figures alone promotes oversimplified historical narratives that erase collective grassroots technical labor.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30848"><img src="https://wsrv.nl/?url=https%3A%2F%2Funsung.aresluna.org%2F_media%2Fthe-idea-was-so-cool-i-just-had-to-try-it%2F1.1088w.avif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>During the late 1990s, software developer Panic created the MP3 player Audion for Classic Mac OS, successfully incorporating custom non-rectangular window shapes and soft drop shadows despite the operating system lacking native alpha channel support for individual windows at the time.</p><p>To achieve this visual effect, developer Steve Frank engineered a clever workaround that captured the desktop area beneath the application, composited the custom skin offscreen, and continuously updated the display as the window moved, effectively functioning as an early custom compositor.</p>
 <p>Dec 20 · <a href="https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/">unsung.aresluna.org</a> | <a href="https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50935372">hacker news</a></p>
-<br clear="all" />
-
-<h2>Contentbomb Heap Overflow Exploit Detailed for Wii System Menu</h2>
-<a name="story-30830"><img src="https://wsrv.nl/?url=https%3A%2F%2Flayle.me%2Fimages%2Fcontentbomb%2Fsd-card.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Layle detailed Contentbomb, a heap overflow vulnerability in the Nintendo Wii System Menu's SD Card channel page. Triggered by a crafted Yaz0-compressed channel icon, the vulnerability allows arbitrary code execution and launching of boot.elf directly from the SD card across all Wii System Menu versions from 2.0 through 4.3.</p><p>The attack leverages flaws in the System Menu's decompression wrapper and backreference handling to overwrite heap headers and return slots. By using fifteen sequential custom channel icons, the exploit achieves precise heap manipulation and redirects execution to a custom loader, bypassing the need for game saves or external exploits.</p>
-<p>Dec 20 · <a href="https://layle.me/posts/contentbomb/">layle.me</a> | <a href="https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb">lobsters</a></p>
 <br clear="all" />
 
 ---

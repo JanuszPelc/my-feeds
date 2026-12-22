@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Apple Includes Private CSS Property for Liquid Glass Effects in WebKit</title>
+    <link href="https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/" rel="alternate" />
+    <id>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/::v242</id>
+    <published>2026-12-22T01:01:00+00:00</published>
+    <updated>2026-12-22T01:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsocial.news.hada.io%2Ftopic%2F21762&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/">alastair.is</a> | <a href="https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid">lobsters</a></small></p><hr/><p>Developer Alastair Coote has discovered a private WebKit CSS property named -apple-visual-effect that enables Apple's Liquid Glass interface materials. While functional in customized environments, the feature relies on restricted preference settings, preventing its use on the open web or standard iOS application webviews.</p><p>The existence of this undocumented property suggests that Apple utilizes embedded webviews across its own software ecosystem. By integrating these visual effects seamlessly, Apple achieves native-like parity, illustrating how web technologies can operate invisibly within modern operating system interfaces.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsocial.news.hada.io%2Ftopic%2F21762&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 10:40 UTC | #30989</small>]]></content>
+  </entry>
+  <entry>
     <title>Web Developer Essay Argues Web Standards Community, Not Steve Jobs, Killed Adobe Flash</title>
     <link href="https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/" rel="alternate" />
     <id>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/::v242</id>
