@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Vals AI Publishes Research on Hand-Built Language Model</title>
+    <link href="https://www.vals.ai/research/hand-built-language-model" rel="alternate" />
+    <id>https://www.vals.ai/research/hand-built-language-model::v242</id>
+    <published>2026-12-22T17:24:00+00:00</published>
+    <updated>2026-12-22T17:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.vals.ai%2Fblogs%2F2026-12-13-hand-built-language-model%2Fclimb.93be99b7.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.vals.ai/research/hand-built-language-model">vals.ai</a> | <a href="https://news.ycombinator.com/item?id=51005287">hacker news</a></small></p><hr/><p>Researchers at Vals AI constructed a 100-million-parameter transformer language model entirely by hand without gradient descent, training data fitting, or automated optimizers. Over a 73-hour run, a team of agents manually designed the network's weights, incorporating custom arithmetic circuits and price tables.</p><p>The resulting model, named Loch Ericht, achieved a score of 1.54 bits per byte on the enwik8 dataset, outperforming standard compression tools like PPMd and gzip. It also demonstrated high accuracy on arithmetic and reasoning benchmarks, highlighting the capabilities of manually engineered neural network architectures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vals.ai%2Fblogs%2F2026-12-13-hand-built-language-model%2Fclimb.93be99b7.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 22:55 UTC | #31005 | t12</small>]]></content>
+  </entry>
+  <entry>
     <title>Cognition Releases Devin AI Coding Agent App for iPhone and iPad</title>
     <link href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/::v242</id>

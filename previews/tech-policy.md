@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Court Dismisses Lawsuit Seeking Tariff Refunds From Sony</h2>
+<a name="story-31032"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fbltaf4636cf2bec4c65%2F6ac545181ba7959435dbc244%2Fps5profeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A U.S. district judge has dismissed a class-action lawsuit that sought to compel Sony to distribute federal tariff refunds to consumers who purchased PlayStation 5 consoles during periods of increased pricing. The plaintiffs argued that buyers absorbed the tariff costs that the government later refunded.</p><p>Judge Charles Breyer ruled that consumers possess no legal entitlement to a share of the roughly $500 million in federal refunds owed to Sony. This dismissal sets a significant precedent for similar ongoing lawsuits targeting other major console makers like Nintendo and Microsoft over past tariff-related price hikes.</p>
+<p>Dec 22 · <a href="https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers">gamedeveloper.com</a> | <a href="https://docs.justia.com/cases/federal/district-courts/california/candce/3:2026cv04121/469489/37">docs.justia.com</a></p>
+<br clear="all" />
+
 <h2>China&#x27;s Commerce Ministry Condemns Newly Passed US Chip Export Curbs, Vows Countermeasures</h2>
 <p>China's Commerce Ministry accused Washington of unleashing a "frenzy of restrictions and roadblocks" on technology cooperation after the US Congress passed expansive new curbs on advanced chip exports, including provisions bundled in the FY2027 defense bill such as the AI Overwatch and Chip Security Acts. A spokesperson said Beijing would "resolutely take countermeasures" if the US persists.</p><p>The Export Controls Modernization Act of 2026 cleared the House 331-0 after unanimous Senate approval and still requires President Trump's signature. Beijing also objected to the bills' use of "long-arm jurisdiction," arguing they overgeneralize national security to compel allies to align with US export controls and coerce other countries, threatening the international economic and trade order.</p>
 <p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty">bloomberg.com</a></p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Singapore to Take Further Action Against Megaspeed; Inspector Appointed to Examine Chip Firms, Says Shanmugam</h2>
 <p>Senior Minister K Shanmugam said the Attorney-General's Chambers has found a legal basis for potentially further action against cloud computing firm Megaspeed, which may be announced within days. He also confirmed the government will appoint a Companies Act inspector to examine Megaspeed and several related chip-industry companies, with powers going "well beyond" a criminal investigation.</p><p>Second Minister for Finance Indranee Rajah appointed veteran liquidator Nicky Tan Ng Kuang on Sunday to investigate Megaspeed and three related firms — Monster Investment, Aurica and Luxuriate Your Life — reporting findings to her. Shanmugam said possible new legislation against chip transshipment remains "work in progress", rejected claims that chips illegally transit Singapore, and noted Megaspeed operates no data centre locally.</p>
 <p>Dec 21 · <a href="https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761">channelnewsasia.com</a></p>
-<br clear="all" />
-
-<h2>SchoolDash Analysis Shows 32 Percent of English Secondary Schools Have Substantive AI Policies</h2>
-<a name="story-30861"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.twinkl.co.uk%2Ftw1n%2Fimage%2Fprivate%2Ft_630_eco%2Fimage_repo%2F70%2F5c%2Ft-i-1706529732-ai-school-policy_ver_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An analysis by education data firm SchoolDash of over 6,300 secondary schools and colleges in England revealed that only 32% published substantive artificial intelligence policies on their websites. While 88% mentioned AI in some capacity, most of these online references focused on safeguarding warnings or exam regulations rather than comprehensive everyday classroom guidance.</p><p>Fewer than 1% of the examined institutions reported implementing an outright ban on artificial intelligence tools. Educators and analysts emphasize a persistent gap between students rapidly adopting generative AI and the lack of robust institutional frameworks, prompting urgent calls for clearer direction from educational authorities.</p>
-<p>Dec 21 · <a href="https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee">ft.com</a> | <a href="https://www.schooldash.com/blog-2612.html">schooldash.com</a></p>
 <br clear="all" />
 
 ---

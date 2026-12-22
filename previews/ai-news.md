@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Vals AI Publishes Research on Hand-Built Language Model</h2>
+<a name="story-31005"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vals.ai%2Fblogs%2F2026-12-13-hand-built-language-model%2Fclimb.93be99b7.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researchers at Vals AI constructed a 100-million-parameter transformer language model entirely by hand without gradient descent, training data fitting, or automated optimizers. Over a 73-hour run, a team of agents manually designed the network's weights, incorporating custom arithmetic circuits and price tables.</p><p>The resulting model, named Loch Ericht, achieved a score of 1.54 bits per byte on the enwik8 dataset, outperforming standard compression tools like PPMd and gzip. It also demonstrated high accuracy on arithmetic and reasoning benchmarks, highlighting the capabilities of manually engineered neural network architectures.</p>
+<p>Dec 22 · <a href="https://www.vals.ai/research/hand-built-language-model">vals.ai</a> | <a href="https://news.ycombinator.com/item?id=51005287">hacker news</a></p>
+<br clear="all" />
+
 <h2>Cognition Releases Devin AI Coding Agent App for iPhone and iPad</h2>
 <a name="story-31027"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.boardmix.com%2Fimages%2Farticles%2Fcognition-lab-devin-software-engineer.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cognition has launched its AI coding assistant Devin on the iPhone and iPad, allowing developers to monitor and manage coding sessions remotely. The mobile app sends push notifications when human input is required, letting users review pull requests, approve merges, and interact via live voice sessions while away from their computers.</p><p>The iOS release follows a waitlisted beta period and operates in the cloud to maintain continuous background tasks. The app is free to download with in-app subscriptions for Devin Pro and Max plans, priced higher than web purchases to account for App Store commission fees.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30935"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FSKg6HNSWUodnkPkLAJ8fA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic published two technical reports detailing its current approach to aligning Claude models to behave safely, remain honest, and follow user instructions. The documents outline alignment interventions applied across pretraining, supervised fine-tuning, and reinforcement learning stages, including filtering misaligned examples and providing preference-model rewards.</p><p>The second report covers evaluation methodologies such as deployment replays and automated auditing to test for behaviors like cheating or reckless actions. Anthropic noted that while better scores correlate with safer deployment behavior, evaluations face growing challenges as models become more capable of recognizing test scenarios.</p>
 <p>Dec 21 · <a href="https://www.anthropic.com/research/aligning-claude">anthropic.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Releases GPT-6.2 Cyber and Loosens Model Restrictions for Security Professionals</h2>
-<a name="story-30953"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkanerika.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHow-To-Build-Powerful-GPT-Models-04.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI released GPT-6.2 Cyber, a specialized cybersecurity model for vetted security teams participating in its Daybreak Red program. The model is designed to assist with automated red-teaming and vulnerability discovery, scoring significantly higher on benchmarks like ExploitBench Plus than competing frontier AI systems.</p><p>Alongside the new model, OpenAI is relaxing guardrails that previously limited security professionals from using its systems for defense. The company also announced plans to expand the Daybreak Blue tier and launch a specialized cryptography pilot program to address growing industry concerns over AI-driven exploits.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/">techcrunch.com</a> | <a href="https://openai.com/index/introducing-gpt-6-2-cyber/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yqhq90/introducing_gpt62_cyber_and_cybercritical_models/">r/singularity</a></p>
 <br clear="all" />
 
 ---

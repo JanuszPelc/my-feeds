@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-22T15:49:00+00:00</updated>
+  <updated>2026-12-22T17:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Bedroom Producers Blog Launches New Year Giveaway with FL Studio License</title>
+    <link href="https://bedroomproducersblog.com/2026/12/22/bpb-new-year-giveaway-2026/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/22/bpb-new-year-giveaway-2026/::v242</id>
+    <published>2026-12-22T17:43:00+00:00</published>
+    <updated>2026-12-22T17:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fclarkaudio.com%2Fwp-content%2Fuploads%2F2026%2F04%2FAll-access-2026-1-1024x663.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/22/bpb-new-year-giveaway-2026/">bedroomproducersblog.com</a></small></p><hr/><p>Bedroom Producers Blog has announced its annual New Year giveaway, offering participants the chance to win a lifetime license for the FL Studio All Plugins Edition, alongside software enhancers and cinematic sound bundles. Entrants are required to leave a comment with their platform suggestions to participate.</p><p>In addition to the grand prize drawing, all visitors can immediately download a complimentary sample collection featuring 320 sounds sourced from the JoMoX AirBase 99 drum module, courtesy of Beat Magazine. The promotion concludes at the end of December 2027.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fclarkaudio.com%2Fwp-content%2Fuploads%2F2026%2F04%2FAll-access-2026-1-1024x663.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 23:07 UTC | #31036</small>]]></content>
+  </entry>
+  <entry>
+    <title>Intelligent Sounds &amp; Music Updates BazzISM Drum Synth to v2.5.6, Ending 32-bit Support</title>
+    <link href="https://www.kvraudio.com/news/intelligent-sounds-and-music-updates-bazzism-to-v2-5-6-70773?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70773" rel="alternate" />
+    <id>https://www.kvraudio.com/news/intelligent-sounds-and-music-updates-bazzism-to-v2-5-6-70773?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70773::v242</id>
+    <published>2026-12-22T17:40:00+00:00</published>
+    <updated>2026-12-22T17:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbazzism_main.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/intelligent-sounds-and-music-updates-bazzism-to-v2-5-6-70773?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70773">kvraudio.com</a> | <a href="https://www.ismism.de/BazzISM.htm">ismism.de</a></small></p><hr/><p>The update lets users remove an envelope control by double-clicking it, adds a bright hover frame around envelope controls, lowers demo noise from -36 dB to -54 dB, and ends 32-bit support. Two envelope bugs are fixed, including a previous double click that added a new control instead of deleting one and odd behaviour after removing a control from a full envelope.</p><p>BazzISM is a kick and drum synth plugin long used for hardstyle and electronic bass drums, released as shareware with a limited demo. KVR's developer listing still shows version 2.5.5, and the developer's site www.ismism.de hosts the update. This is the final release for 32-bit hosts, so users of legacy DAW setups should remain on 2.5.5.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbazzism_main.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 23:03 UTC | #31052</small>]]></content>
+  </entry>
   <entry>
     <title>Klubnacht ID Launches Filterable Database of Berghain Track IDs</title>
     <link href="https://musictech.com/news/music/the-id-hunt-just-became-far-easier-for-berghain-attendees/" rel="alternate" />

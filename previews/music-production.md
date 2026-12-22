@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Bedroom Producers Blog Launches New Year Giveaway with FL Studio License</h2>
+<a name="story-31036"><img src="https://wsrv.nl/?url=https%3A%2F%2Fclarkaudio.com%2Fwp-content%2Fuploads%2F2026%2F04%2FAll-access-2026-1-1024x663.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bedroom Producers Blog has announced its annual New Year giveaway, offering participants the chance to win a lifetime license for the FL Studio All Plugins Edition, alongside software enhancers and cinematic sound bundles. Entrants are required to leave a comment with their platform suggestions to participate.</p><p>In addition to the grand prize drawing, all visitors can immediately download a complimentary sample collection featuring 320 sounds sourced from the JoMoX AirBase 99 drum module, courtesy of Beat Magazine. The promotion concludes at the end of December 2027.</p>
+<p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/bpb-new-year-giveaway-2026/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
+<h2>Intelligent Sounds &amp; Music Updates BazzISM Drum Synth to v2.5.6, Ending 32-bit Support</h2>
+<a name="story-31052"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbazzism_main.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The update lets users remove an envelope control by double-clicking it, adds a bright hover frame around envelope controls, lowers demo noise from -36 dB to -54 dB, and ends 32-bit support. Two envelope bugs are fixed, including a previous double click that added a new control instead of deleting one and odd behaviour after removing a control from a full envelope.</p><p>BazzISM is a kick and drum synth plugin long used for hardstyle and electronic bass drums, released as shareware with a limited demo. KVR's developer listing still shows version 2.5.5, and the developer's site www.ismism.de hosts the update. This is the final release for 32-bit hosts, so users of legacy DAW setups should remain on 2.5.5.</p>
+<p>Dec 22 · <a href="https://www.kvraudio.com/news/intelligent-sounds-and-music-updates-bazzism-to-v2-5-6-70773?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70773">kvraudio.com</a> | <a href="https://www.ismism.de/BazzISM.htm">ismism.de</a></p>
+<br clear="all" />
+
 <h2>Klubnacht ID Launches Filterable Database of Berghain Track IDs</h2>
 <a name="story-31022"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fberghain%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An independent online archive named Klubnacht ID has compiled thousands of track identifications from Berlin’s Berghain and Panorama Bar. The searchable database aggregates over 5,200 tracks across more than 200 weekend events, drawing data primarily from community discussions on the Reddit forum r/Berghain_Community since 2016.</p><p>Users can filter entries by year, month, weekend, or specific club floor, viewing details like artist, label, and Spotify availability. Because Berghain enforces a strict photography and recording ban, the crowd-sourced archive provides a unique, community-driven record of music played during the club's long weekend events.</p>
@@ -81,18 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30920"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhzmusiclatin.com%2Fwp-content%2Fuploads%2F2025%2F10%2FWaves-Curves-Equator-600x600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Waves is offering its Curves Equator resonance suppressor plugin for free over a 72-hour promotional period. Normally priced at $79, the plugin is designed to tame harsh frequencies in vocal recordings or clear space in dense mixes by analyzing audio sections and automatically lowering problematic peaks using a threshold curve.</p><p>The software includes a learn function and a sidechain routing option that lets users unmask instruments like guitars against a lead vocal. Available in VST3, AAX, and AU formats alongside a zero-latency live version, the plugin requires a Waves user account and the Waves Central installation application to claim and activate.</p>
 <p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/waves-79-curves-equator-free/">bedroomproducersblog.com</a> | <a href="https://www.waves.com/account/free-curves-equator">waves.com</a></p>
-<br clear="all" />
-
-<h2>AlphaTheta DJM-A7 Four-Channel Mixer Reviewed</h2>
-<a name="story-30904"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Falphatheta-djm-a7-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The AlphaTheta DJM-A7 is a four-channel DJ mixer designed as a more compact and affordable alternative to the flagship DJM-A9. Priced at £1,369, it features a familiar professional layout that is roughly 19 percent smaller and significantly lighter than its larger sibling, targeting DJs who need space-saving booth setups.</p><p>Key additions include Master Texture tonal controls, a new Split Filter effect, and built-in SonicLink wireless technology. However, the mixer streamlines several features by reducing the onboard BEAT FX selection to six options, removing analogue send and return connections, and routing microphones through standard channels instead of a dedicated strip.</p>
-<p>Dec 21 · <a href="https://musictech.com/reviews/dj/alphatheta-djm-a7/">musictech.com</a> | <a href="https://alphatheta.com/en/information/djm-a7-4-channel-mixer-introduction/">alphatheta.com</a></p>
-<br clear="all" />
-
-<h2>Decomposer Releases Sitala Drum Sampler v3.0 for macOS, Windows and Linux</h2>
-<a name="story-30891"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsitala-3-dirt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sitala 3.0 adds up to four velocity layers and up to four takes (round robins) per layer to the 16-pad drum sampler, moving it beyond its electronic-drum roots toward more realistic acoustic performance. Other additions include the Dirt control, spanning overdrive, distortion, bitcrushing and wavefolding, waveform zoom, multi-selection pad editing, and returning Linux support.</p><p>Seven new acoustic factory kits — Brushes, Crate Digger, Indie Garage, Jazz, Metal, Vintage Rock and World Percussion — bring the total to ten. Sitala 3.0 costs $25, with $15 upgrades from Sitala 2 that are free for purchases in the past year. Formats cover VST, VST3, AU and AAX, plus a macOS/Windows standalone; REAPER integration lets users slice audio items onto pads.</p>
-<p>Dec 21 · <a href="https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70730">kvraudio.com</a> | <a href="https://decomposer.de/sitala">decomposer.de</a></p>
 <br clear="all" />
 
 ---
