@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Phil Eaton Tests How Major Databases Simplify WHERE Filters</h2>
+<a name="story-30964"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mssqltips.com%2Fwp-content%2Fimages-tips%2F7654_filter-sql-server-audit.004.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Phil Eaton tests how major databases statically simplify WHERE filters, revealing that even popular systems miss basic simplifications and fail when rules compose. While analytics engines perform better on certain scenarios, most databases rely on predetermined syntax rewrite patterns that struggle with complex or contradictory boolean expressions.</p><p>The research accompanies Delphi, an open-source repository featuring a reference implementation of the DPLL(T) algorithm for SQL filter simplification. The testing uncovered various planner bugs and quadratic plan behaviors across several database implementations, pointing to potential alternative approaches for query optimization beyond traditional syntax rewrites.</p>
+<p>Dec 21 · <a href="https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1">theconsensus.dev</a> | <a href="https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database">lobsters</a></p>
+<br clear="all" />
+
 <h2>GNU Guix Deployed on Top-500 Supercomputer Adastra</h2>
 <a name="story-30943"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhpc.guix.info%2Fstatic%2Fimages%2Fblog%2Fwith-or-without-guix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GNU Guix is now available on Adastra, a 100 PFlop/s supercomputer operated by CINES in France. This deployment was made possible by the introduction of the rootless daemon in Guix 1.5.0, meeting stringent security requirements for running without root privileges.</p><p>The integration relies on a collaborative effort between CINES and NumPEx engineers to support Adastra's AMD CPUs, AMD GPUs, and Slingshot interconnect. Users can now leverage Guix tools like `guix shell` and `guix time-machine` alongside traditional module commands to manage reproducible software stacks.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Max Bernstein Explores Linear Scan Register Allocation in Datalog</h2>
 <p>Max Bernstein and Yannis Smaragdakis implement a full linear scan register allocator in Datalog. The project demonstrates how declarative programming handles tasks like basic block computation and liveness analysis in few lines, while mapping complex imperative sequential steps—such as expiring intervals and spill victim selection—into declarative rules.</p><p>The implementation relies on a forall-emulation pattern using an underlying ordering of values to iterate over predetermined sets and select spill victims. This technique allows Datalog to encode complex polynomial-time algorithms that typically require imperative logic, showcasing advanced logic programming patterns for compiler optimization tasks.</p>
 <p>Dec 19 · <a href="https://bernsteinbear.com/blog/lsra-datalog/">bernsteinbear.com</a> | <a href="https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog">lobsters</a></p>
-<br clear="all" />
-
-<h2>Nokogiri Maintainer Mike Dalessio to Abandon Semantic Versioning</h2>
-<a name="story-30805"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fapi-development%2Fsemantic-versioning-major-minor-patch.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nokogiri maintainer Mike Dalessio argues that Semantic Versioning is unsustainable in the age of AI and security vulnerabilities. He announces that Nokogiri and other libraries he helps maintain will abandon SemVer in favor of monotonically increasing version numbers, shipping all changes directly from the main branch without backports.</p><p>Dalessio explains that AI agents make frequent dependency updates cheap, while zero-day exploits make delayed updates an existential risk, inverting the traditional economics of software versioning. He emphasizes that developers must invest in rapid upgrade capabilities instead of relying on maintainers to manage complex release branches and breaking changes.</p>
-<p>Dec 19 · <a href="https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html">mike.daless.io</a> | <a href="https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50966255">hacker news</a></p>
 <br clear="all" />
 
 ---

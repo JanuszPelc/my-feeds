@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Releases Sonnet and Opus 5.6 With New 3D Modeling Capabilities</h2>
+<a name="story-30941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2F261218052.jpg%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic updated its Sonnet and Opus AI models to version 5.6, introducing enhanced benchmarks for business tasks like coding and legal work alongside stricter safeguards. The update also adds a new 3D Build artifact, enabling users to generate, edit, and export 3D models directly from chat prompts.</p><p>The 3D Build feature provides a structured framework for complex design requests, letting users create assets for 3D printing or game development. Early testing included a real-time model of a corporate office built with Unity Technologies, raising questions about potential impacts on traditional CAD software.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">techcrunch.com</a> | <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50995718">hacker news</a></p>
+<br clear="all" />
+
 <h2>OpenAI Launches Voyager Program for Unreleased GPT-Ada Model</h2>
 <a name="story-30933"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkanerika.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHow-To-Build-Powerful-GPT-Models-04.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has launched a new program called Voyager, granting selected enterprise clients and research organizations early access to an unreleased frontier AI model named GPT-Ada. The initiative aims to tackle complex, resource-intensive problems across fields like semiconductor design and kernel programming.</p><p>Early partners include companies like AMD, Shopify, and Epic Games. GPT-Ada demonstrates advanced capabilities in AI research and simulation, achieving high scores on internal and external evaluation benchmarks, though safety and alignment evaluations remain managed internally by OpenAI.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30825"><img src="https://wsrv.nl/?url=https%3A%2F%2Fyourbirdbuddy.com%2Fwp-content%2Fuploads%2F2025%2F05%2FA-bird-identification-app-open-on-a-smartphone-with-a-detailed-close-up-view-of-the-devices-585x1024.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer John Lian created WingDex, a web and iOS application designed for "reverse birding," allowing users to batch-process unlabelled bird photographs using EXIF data and AI. The application automates life list updates by clustering photo shoots and identifying bird species efficiently.</p><p>To eliminate API costs and enable offline functionality, Lian trained WingCLIP-0.3, a compact 38.7 million-parameter vision model. Using distilled training data from millions of iNaturalist images on home hardware, the open-weight model achieved competitive accuracy on bird identification benchmarks while running locally within standard browser and mobile resource limits.</p>
 <p>Dec 20 · <a href="https://johnlian.net/posts/wingdex/">johnlian.net</a> | <a href="https://lobste.rs/s/4ipnyn/is_this_pigeon_x300">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50923654">hacker news</a></p>
-<br clear="all" />
-
-<h2>Benchmark Analysis Argues Anthropic&#x27;s Claude API Is Poor Value Per Task</h2>
-<a name="story-30817"><img src="https://wsrv.nl/?url=https%3A%2F%2Flukasschwab.me%2Fblog%2Fimg%2Fdont-pay-claude-api-rates%2Fintelligence-index-cost.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A blog post analyzing Artificial Analysis's Intelligence Index concludes that Anthropic's API pricing is uncompetitive: only Claude Fable 5.2 sits on the cost-intelligence Pareto frontier, and every other Claude model is beaten on both cost and intelligence. The author dropped Claude from his own benchmarking work over cost and found cheaper, higher-scoring alternatives.</p><p>The author argues the standard log-scale cost axis hides the gap; on a linear per-task cost plot, OpenAI models lead intelligence-per-dollar between $0.25 and $25 per task, with Fable 5.2 adding 0.74 index points at 4.3× the price of GPT-6.3 Astra despite identical per-token rates. A table lists cheaper configurations, e.g. GPT-6.3 Sol (max) beating Sonnet 5.5 (high) by 20 points at 38% lower cost. Caveats: other indexes like Vals rank Claude more favorably, and rival pricing may be subsidized.</p>
-<p>Dec 19 · <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">lukasschwab.me</a> | <a href="https://news.ycombinator.com/item?id=50971112">hacker news</a></p>
 <br clear="all" />
 
 ---

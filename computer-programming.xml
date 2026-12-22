@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Phil Eaton Tests How Major Databases Simplify WHERE Filters</title>
+    <link href="https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1" rel="alternate" />
+    <id>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1::v242</id>
+    <published>2026-12-21T19:15:00+00:00</published>
+    <updated>2026-12-21T19:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.mssqltips.com%2Fwp-content%2Fimages-tips%2F7654_filter-sql-server-audit.004.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1">theconsensus.dev</a> | <a href="https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database">lobsters</a></small></p><hr/><p>Phil Eaton tests how major databases statically simplify WHERE filters, revealing that even popular systems miss basic simplifications and fail when rules compose. While analytics engines perform better on certain scenarios, most databases rely on predetermined syntax rewrite patterns that struggle with complex or contradictory boolean expressions.</p><p>The research accompanies Delphi, an open-source repository featuring a reference implementation of the DPLL(T) algorithm for SQL filter simplification. The testing uncovered various planner bugs and quadratic plan behaviors across several database implementations, pointing to potential alternative approaches for query optimization beyond traditional syntax rewrites.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mssqltips.com%2Fwp-content%2Fimages-tips%2F7654_filter-sql-server-audit.004.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 00:51 UTC | #30964</small>]]></content>
+  </entry>
+  <entry>
     <title>GNU Guix Deployed on Top-500 Supercomputer Adastra</title>
     <link href="https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/" rel="alternate" />
     <id>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/::v242</id>
