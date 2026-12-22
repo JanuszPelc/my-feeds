@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Releases GPT-6.2 Cyber and Loosens Model Restrictions for Security Professionals</h2>
+<a name="story-30953"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkanerika.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHow-To-Build-Powerful-GPT-Models-04.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI released GPT-6.2 Cyber, a specialized cybersecurity model for vetted security teams participating in its Daybreak Red program. The model is designed to assist with automated red-teaming and vulnerability discovery, scoring significantly higher on benchmarks like ExploitBench Plus than competing frontier AI systems.</p><p>Alongside the new model, OpenAI is relaxing guardrails that previously limited security professionals from using its systems for defense. The company also announced plans to expand the Daybreak Blue tier and launch a specialized cryptography pilot program to address growing industry concerns over AI-driven exploits.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/">techcrunch.com</a> | <a href="https://openai.com/index/introducing-gpt-6-2-cyber/">openai.com</a></p>
+<br clear="all" />
+
 <h2>Google Blames Editorial Lapse for Deleted Cloud Blog Post on AI Search Traffic</h2>
 <a name="story-30945"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-cloudblog-publish%2Fimages%2FCloud_CDN_Sketchnote.max-2000x2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google apologized for an editorial lapse after deleting a Google Cloud blog post that admitted AI search features lead to far fewer click-throughs to original sources. The post, aimed at marketing cloud services to website owners, contradicted Google Search’s official messaging that organic traffic remains stable.</p><p>The deleted post pitched Google Cloud CDN as a cost-effective way to serve stripped-down text to AI crawlers. This messaging clashed with Google’s public stance and legal defense in recent publisher lawsuits, which argued that traditional crawl-for-traffic contracts do not exist, even as slowing ad growth prompts increased AI monetization.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30816"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%252Fimages%252F7%252F6%252F0%252F5%252F13635067-2-eng-GB%252F06122da7a348-photo_SXM2026121800007457.jpg%3Ffit%3Dcover%26gravity%3Dfaces%26dpr%3D2%26quality%3Dmedium%26source%3Dnar-cms%26format%3Dauto%26width%3D780&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Japanese sovereign AI consortium Noetra has developed foundation models for robots and other physical artificial intelligence applications. Rolled out ahead of schedule, the initiative aims to provide widely usable domestic options rather than competing directly with frontier artificial intelligence systems in the United States and China.</p><p>Backed by companies such as SoftBank and Sony, the consortium focuses on practical, domestic implementations to support local industries. The newly released models are designed for quick iteration and broad integration, marking a significant milestone for Japan's collaborative push toward technological self-reliance in the robotics sector.</p>
 <p>Dec 20 · <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan">asia.nikkei.com</a></p>
-<br clear="all" />
-
-<h2>Compute Cheap Publishes API Pricing for Uncensored DeepSeek V4.1 Flash Model</h2>
-<a name="story-30826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fdeepseek-41-flash-senza-censura-abliterated-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Compute Cheap has published API pricing for the uncensored, abliterated variant of the DeepSeek V4.1 Flash model. The service supports a one-million-token context window with text input, providing developers an alternative access point for the latest base model release.</p><p>List prices are set at $0.0938 per million input tokens and $0.375 per million output tokens, with cached input billed at $0.003. The platform estimates a blended real cost of $0.0094 based on a typical traffic mix, ranking its rates below several competing uncensored providers.</p>
-<p>Dec 20 · <a href="https://compute.cheap/models/deepseek-v4-1-flash">compute.cheap</a> | <a href="https://news.ycombinator.com/item?id=50972876">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Slate Auto Starts Production of Low-Cost Analog EV Pickup Truck</h2>
+<a name="story-30954"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.carbuzzimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F04%2F2026-slate-truck-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>EV startup Slate Auto has begun production of its minimalist, low-cost electric pickup truck at a former printing facility in Indiana. Backed by high-profile investors including Jeff Bezos, the company aims to offer a customizable, stripped-down vehicle starting at $24,950 without standard features like power windows or a central infotainment screen.</p><p>The truck utilizes a simplified design featuring around 800 parts and customizable vinyl wraps instead of a traditional paint shop. Slate Auto is targeting an annual production capacity of 150,000 vehicles by late 2027, though the timeline for initial customer deliveries remains unconfirmed as production ramps up in Warsaw.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/">techcrunch.com</a> | <a href="https://www.slate.auto/en/blog/a-new-chapter">slate.auto</a></p>
+<br clear="all" />
+
 <h2>Amazon and Nvidia Compete to Hire Energy Experts for AI Data Centers</h2>
 <p>Major technology companies including Amazon, Nvidia, Microsoft, and OpenAI are actively recruiting energy traders, natural gas specialists, and power engineers. This aggressive hiring push aims to secure the massive amounts of electricity required to power expanding artificial intelligence data centers amid widespread grid capacity constraints.</p><p>Because securing traditional utility connections can take several years, multiple firms are exploring developing dedicated power plants and establishing in-house energy desks. This strategy reflects a broader corporate shift treating electricity sourcing as a core operational priority rather than leaving power procurement entirely to external utilities.</p>
 <p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom">bloomberg.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30801"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9ePxXvB6JJg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Shenzhen features a fully automated underground wastewater plant capable of treating 100,000 tons of sewage daily while operating with a staff of just seven on-site workers. The facility highlights significant advancements in water technology and automation across China.</p><p>Similar high-tech installations are rolling out nationwide as part of a broader push into digital utilities and smart infrastructure. These facilities leverage artificial intelligence and robotics to optimize operations and reduce manpower requirements in municipal services.</p>
 <p>Dec 20 · <a href="https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471">ft.com</a></p>
-<br clear="all" />
-
-<h2>Amazon Deploys AI Smart Glasses to Assist Delivery Drivers</h2>
-<a name="story-30797"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2bw95mh2ee04s.cloudfront.net%2Fprod%2Fcontent%2Fwp-content%2Fuploads%2F2025%2F09%2F19075825%2Ftemu-sales-vs-amazon.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon is deploying artificial intelligence-powered smart glasses to help delivery drivers reduce navigational errors, capture hands-free proof-of-delivery photos, and receive automated warnings about nearby dogs. The company has already deployed thousands of pairs and plans to expand the rollout significantly.</p><p>The wearable device aims to shave seconds off individual stops and streamline the delivery workflow during peak holiday rushes. By integrating turn-by-turn directions directly into the driver's field of view, the technology represents a major step in Amazon's ongoing automation push across its logistics network.</p>
-<p>Dec 19 · <a href="https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://aboutamazon.com/news/transportation/smart-glasses-amazon-delivery-drivers">aboutamazon.com</a></p>
 <br clear="all" />
 
 ---
