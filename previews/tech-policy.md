@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>China&#x27;s Commerce Ministry Condemns Newly Passed US Chip Export Curbs, Vows Countermeasures</h2>
+<p>China's Commerce Ministry accused Washington of unleashing a "frenzy of restrictions and roadblocks" on technology cooperation after the US Congress passed expansive new curbs on advanced chip exports, including provisions bundled in the FY2027 defense bill such as the AI Overwatch and Chip Security Acts. A spokesperson said Beijing would "resolutely take countermeasures" if the US persists.</p><p>The Export Controls Modernization Act of 2026 cleared the House 331-0 after unanimous Senate approval and still requires President Trump's signature. Beijing also objected to the bills' use of "long-arm jurisdiction," arguing they overgeneralize national security to compel allies to align with US export controls and coerce other countries, threatening the international economic and trade order.</p>
+<p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>ASML Says MATCH Act Triggers No Immediate Changes but Risks China Servicing</h2>
 <p>ASML acknowledged the US Congressional vote on the MATCH Act, saying the Dutch chip equipment maker is reviewing the legislation and assessing its potential implications for customers. The company indicated the bill does not trigger immediate operational changes, but could restrict its ability to service installed tools in China.</p><p>The concern centers on older DUV systems and technical services, where ASML argues restrictions would create intellectual property and supply chain risks. JPMorgan has estimated a worst-case revenue exposure of roughly $8.5 billion, and the Dutch government has publicly pushed back on the bill's extraterritorial reach. The statement adds little new detail, so coverage is best judged by the underlying legislation.</p>
 <p>Dec 22 · <a href="https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act">investor.asml.com</a> | <a href="https://news.ycombinator.com/item?id=51002999">hacker news</a></p>
@@ -84,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30861"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.twinkl.co.uk%2Ftw1n%2Fimage%2Fprivate%2Ft_630_eco%2Fimage_repo%2F70%2F5c%2Ft-i-1706529732-ai-school-policy_ver_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis by education data firm SchoolDash of over 6,300 secondary schools and colleges in England revealed that only 32% published substantive artificial intelligence policies on their websites. While 88% mentioned AI in some capacity, most of these online references focused on safeguarding warnings or exam regulations rather than comprehensive everyday classroom guidance.</p><p>Fewer than 1% of the examined institutions reported implementing an outright ban on artificial intelligence tools. Educators and analysts emphasize a persistent gap between students rapidly adopting generative AI and the lack of robust institutional frameworks, prompting urgent calls for clearer direction from educational authorities.</p>
 <p>Dec 21 · <a href="https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee">ft.com</a> | <a href="https://www.schooldash.com/blog-2612.html">schooldash.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Strategy Combines Legal AI Guardrails and Cryptographic Verification</h2>
-<p>Recent announcements from Anthropic reveal a coordinated strategy uniting government oversight, independent safety auditors, and cryptographic tools like FlashProve to regulate advanced artificial intelligence. The approach seeks to establish verifiable checks on frontier models while protecting proprietary weights and commercial secrets.</p><p>The timeline highlights growing momentum behind legal speed limits, embedded evaluations, and cryptographic proof of safety compliance. While technical and operational gaps remain, these initiatives indicate a shift toward standardized compliance frameworks and restricted access structures for future frontier systems.</p>
-<p>Dec 21 · <a href="https://danclark.org/blog/anthropic-verified-ai-guardrails">danclark.org</a> | <a href="https://news.ycombinator.com/item?id=50983657">hacker news</a></p>
 <br clear="all" />
 
 ---

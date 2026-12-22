@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-22T20:07:00+00:00</updated>
+  <updated>2026-12-22T20:51:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -46,9 +46,9 @@
     <link href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" rel="alternate" />
     <id>https://mutable.cc/blog/deepseek-is-crushing-anthropic/::v242</id>
     <published>2026-12-22T04:39:00+00:00</published>
-    <updated>2026-12-22T17:12:00+00:00</updated>
+    <updated>2026-12-22T20:51:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.gartner.com%2Fngw%2Fglobalassets%2Fen%2Farticles%2Finfographics%2Fevaluate-llms-amid-disruptions-like-deepseek-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">mutable.cc</a> | <a href="https://news.ycombinator.com/item?id=51000839">hacker news</a></small></p><hr/><p>An analysis of artificial intelligence inference costs highlights how low-priced open models like DeepSeek provide a much cheaper alternative to Anthropic's Claude. The piece argues that because these economical models undercut standard subscription and API rates, Anthropic faces intense competition that may affect its market share.</p><p>To counter this pressure, the article suggests that Anthropic relies on policy lobbying and regulatory measures to shape market conditions around frontier artificial intelligence development. It contends that increased regulatory requirements could disadvantage smaller competitors and shift the competitive landscape in favor of heavily capitalized firms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gartner.com%2Fngw%2Fglobalassets%2Fen%2Farticles%2Finfographics%2Fevaluate-llms-amid-disruptions-like-deepseek-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 14:50 UTC | #31012 | h55</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">mutable.cc</a> | <a href="https://news.ycombinator.com/item?id=51000839">hacker news</a></small></p><hr/><p>An analysis of artificial intelligence inference costs highlights how low-priced open models like DeepSeek provide a much cheaper alternative to Anthropic's Claude. The piece argues that because these economical models undercut standard subscription and API rates, Anthropic faces intense competition that may affect its market share.</p><p>To counter this pressure, the article suggests that Anthropic relies on policy lobbying and regulatory measures to shape market conditions around frontier artificial intelligence development. It contends that increased regulatory requirements could disadvantage smaller competitors and shift the competitive landscape in favor of heavily capitalized firms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gartner.com%2Fngw%2Fglobalassets%2Fen%2Farticles%2Finfographics%2Fevaluate-llms-amid-disruptions-like-deepseek-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 14:50 UTC | #31012 | h60</small>]]></content>
   </entry>
   <entry>
     <title>Moonshot AI Launches Kimi K3.2 Flash Model</title>
