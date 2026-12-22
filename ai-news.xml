@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Meta Announces Muse Network for AI Agent Collaboration</title>
+    <link href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/" rel="alternate" />
+    <id>https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/::v242</id>
+    <published>2026-12-21T22:14:00+00:00</published>
+    <updated>2026-12-21T22:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">about.fb.com</a></small></p><hr/><p>Meta has announced Muse Network, a new feature allowing individual personal AI agents, known as Muses, to communicate directly with the Muses of trusted contacts. The system is designed to handle coordination tasks such as comparing calendars, relaying information, and planning events across family members, friends, and colleagues.</p><p>Alongside agent communication, the update introduces shareable interactive spaces within the Muse app and WhatsApp integration. Built with encrypted channels and user-controlled sharing limits, the platform ensures individuals retain control over permissions and can review all automated conversations in real-time before details are shared beyond default settings.</p><hr/><small>22 Dec 2026, 07:02 UTC | #30951 | t93</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Details Claude Holiday 2026 Usage Promotion and Limit Resets</title>
     <link href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" rel="alternate" />
     <id>https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion::v242</id>

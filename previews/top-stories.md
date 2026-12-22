@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;Meta Announces Muse Network for AI Agent Collaboration</h2>
+<p>Meta has announced Muse Network, a new feature allowing individual personal AI agents, known as Muses, to communicate directly with the Muses of trusted contacts. The system is designed to handle coordination tasks such as comparing calendars, relaying information, and planning events across family members, friends, and colleagues.</p><p>Alongside agent communication, the update introduces shareable interactive spaces within the Muse app and WhatsApp integration. Built with encrypted channels and user-controlled sharing limits, the platform ensures individuals retain control over permissions and can review all automated conversations in real-time before details are shared beyond default settings.</p>
+<p>Dec 22 · <a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">about.fb.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;Anthropic Releases Sonnet and Opus 5.6 With New 3D Modeling Capabilities</h2>
 <a name="story-30941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2F261218052.jpg%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic updated its Sonnet and Opus AI models to version 5.6, introducing enhanced benchmarks for business tasks like coding and legal work alongside stricter safeguards. The update also adds a new 3D Build artifact, enabling users to generate, edit, and export 3D models directly from chat prompts.</p><p>The 3D Build feature provides a structured framework for complex design requests, letting users create assets for 3D printing or game development. Early testing included a real-time model of a corporate office built with Unity Technologies, raising questions about potential impacts on traditional CAD software.</p>
@@ -87,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;UK Ministry of Defence Partners with Valarian on Secure AI Infrastructure</h2>
 <p>The UK Ministry of Defence has partnered with London-based artificial intelligence startup Valarian to develop a secure system for storing and sharing sensitive military information. This new agreement addresses growing government concerns regarding over-reliance on foreign technology suppliers and enhances national capabilities for modern conflict preparation.</p><p>Valarian specializes in sovereign infrastructure solutions designed to deploy artificial intelligence applications without moving sensitive data outside customer perimeters. The partnership aligns with wider British government initiatives aimed at bolstering domestic technology capabilities and securing critical defense networks against complex geopolitical risks.</p>
 <p>Dec 20 · <a href="https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc">ft.com</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Russian National Artem Revenskii Sentenced in US for ICS Hacking Spree</h2>
-<p>A US court sentenced 31-year-old Russian national Artem Revenskii to over eight years in prison for conspiring with the government-backed Sector16 hacking group. Revenskii admitted to targeting industrial control and SCADA systems at oil and gas facilities across the United States, Ukraine, and several European countries.</p><p>Arrested in the Dominican Republic in November 2025, Revenskii pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft. Prosecutors noted he funded SCADA intrusions, helped sell the group's malicious services, and operated a separate travel-site malware and hotel reservation fraud scheme.</p>
-<p>Dec 20 · <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">securityweek.com</a> | <a href="https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yo8bwp/russian_governmentbacked_hacker_sentenced_to_100/">r/technology</a></p>
 <br clear="all" />
 
 ---

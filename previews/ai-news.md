@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Meta Announces Muse Network for AI Agent Collaboration</h2>
+<p>Meta has announced Muse Network, a new feature allowing individual personal AI agents, known as Muses, to communicate directly with the Muses of trusted contacts. The system is designed to handle coordination tasks such as comparing calendars, relaying information, and planning events across family members, friends, and colleagues.</p><p>Alongside agent communication, the update introduces shareable interactive spaces within the Muse app and WhatsApp integration. Built with encrypted channels and user-controlled sharing limits, the platform ensures individuals retain control over permissions and can review all automated conversations in real-time before details are shared beyond default settings.</p>
+<p>Dec 21 · <a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">about.fb.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Details Claude Holiday 2026 Usage Promotion and Limit Resets</h2>
 <a name="story-30948"><img src="https://wsrv.nl/?url=https%3A%2F%2Fusagebar.com%2F_next%2Fimage%3Furl%3D%2Fscreenshots%2Fss-raw-1.png%26w%3D1080%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has launched a holiday usage promotion for eligible Claude subscribers, allowing user activity to count half as much toward five-hour and weekly limits. Running from December 21, 2026, through January 3, 2027, the promotion applies to Pro, Max, Ultra, Team, and seat-based Enterprise plans.</p><p>In addition to doubled usage capacity, qualifying accounts receive a one-time limit reset and tiered extra guest passes for higher-tier subscribers. Certain exceptions apply, including exclusions for API usage, usage-based Enterprise accounts, and interactions through third-party cloud platforms like Amazon Bedrock and Google Cloud.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30859"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabsolutenews.com%2Fwp-content%2Fuploads%2F2024%2F02%2F1707564170.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Daniel Litt has published a satirical artificial intelligence chat interface mock-up named Claudn't, which greets users with the question, "How can I not help you today?" The project humorously critiques overly restrictive safety guardrails and frequent refusal behaviors implemented in contemporary commercial language models.</p><p>The interface features satirical model selectors like "Fable 4" and "Opus 4 for complex refusals," accompanied by a disclaimer noting that the system can make mistakes and that actually helping the user would be one of them. The page offers playful commentary on user frustration with excessive AI limitations.</p>
 <p>Dec 20 · <a href="https://www.daniellitt.com/research-preview/">daniellitt.com</a> | <a href="https://news.ycombinator.com/item?id=50972693">hacker news</a></p>
-<br clear="all" />
-
-<h2>Timothée Chalamet Calls for AI Guardrails During Saturday Night Live Appearance</h2>
-<a name="story-30834"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.net%2Feng%2Fwp-content%2Fmezha-og-r205%2Fkd_image_generate%2Feng%2F3769960-2f59124397e0.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Actor Timothée Chalamet used the closing moments of his hosting stint on Saturday Night Live to deliver an unscripted plea for artificial intelligence guardrails. Speaking alongside his Dune Part 3 castmates, he urged industry experts and powerful figures to implement safety measures, warning the audience of existential risks.</p><p>The unexpected remarks highlight how mainstream the debate over AI safety has become, moving beyond tech industry circles into popular culture. Chalamet’s comments drew a mixed reaction from the live audience and coincided with a season where sketch comedy frequently satirized prominent artificial intelligence leaders.</p>
-<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

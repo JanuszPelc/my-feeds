@@ -3,9 +3,17 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-22T06:40:00+00:00</updated>
+  <updated>2026-12-22T07:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Meta Announces Muse Network for AI Agent Collaboration</title>
+    <link href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/" rel="alternate" />
+    <id>https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/::v242</id>
+    <published>2026-12-22T07:02:00+00:00</published>
+    <updated>2026-12-22T07:02:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">about.fb.com</a></small></p><hr/><p>Meta has announced Muse Network, a new feature allowing individual personal AI agents, known as Muses, to communicate directly with the Muses of trusted contacts. The system is designed to handle coordination tasks such as comparing calendars, relaying information, and planning events across family members, friends, and colleagues.</p><p>Alongside agent communication, the update introduces shareable interactive spaces within the Muse app and WhatsApp integration. Built with encrypted channels and user-controlled sharing limits, the platform ensures individuals retain control over permissions and can review all automated conversations in real-time before details are shared beyond default settings.</p><hr/><small>22 Dec 2026, 07:02 UTC | #30951 | t93</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Releases Sonnet and Opus 5.6 With New 3D Modeling Capabilities</title>
     <link href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" rel="alternate" />
