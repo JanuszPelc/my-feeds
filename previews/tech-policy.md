@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US FTC Sues Roblox and CEO Over Child Safety Claims</h2>
+<p>The US Federal Trade Commission has filed a lawsuit against Roblox Corporation and its chief executive officer. The regulatory agency alleges that the video game platform operator systematically misled parents regarding the true safety of its online environment, specifically targeting text and voice communication features used by minors.</p><p>The legal action marks a significant escalation in scrutiny over child safety practices within popular digital gaming spaces. Regulators are increasingly scrutinizing how companies market protective measures and parental controls to families, potentially setting important compliance precedents for interactive platforms hosting millions of young users globally.</p>
+<p>Dec 22 · <a href="https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>US Congress Passes Death Bets Act to Ban Prediction Market Wagers on Death and War</h2>
 <a name="story-30967"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2026%2F03%2FIMG_4280-1024x747.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The United States Congress approved the Death Bets Act, legislation designed to prohibit federally regulated prediction markets from offering wagers related to death, war, terrorism, and military operations. The measure targets platforms such as Kalshi and Polymarket following heightened scrutiny over controversial contracts tied to global conflicts.</p><p>The bill follows growing concern over insider trading and speculative betting on sensitive geopolitical events, including military actions involving Venezuela and Iran. Lawmakers and prosecutors have increasingly scrutinized users exploiting confidential government information for financial gain on prediction markets, prompting bipartisan support for strict federal prohibitions on such contracts.</p>
@@ -84,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>UK Ministry of Defence Partners with Valarian on Secure AI Infrastructure</h2>
 <p>The UK Ministry of Defence has partnered with London-based artificial intelligence startup Valarian to develop a secure system for storing and sharing sensitive military information. This new agreement addresses growing government concerns regarding over-reliance on foreign technology suppliers and enhances national capabilities for modern conflict preparation.</p><p>Valarian specializes in sovereign infrastructure solutions designed to deploy artificial intelligence applications without moving sensitive data outside customer perimeters. The partnership aligns with wider British government initiatives aimed at bolstering domestic technology capabilities and securing critical defense networks against complex geopolitical risks.</p>
 <p>Dec 20 · <a href="https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc">ft.com</a></p>
-<br clear="all" />
-
-<h2>Russian National Artem Revenskii Sentenced in US for ICS Hacking Spree</h2>
-<p>A US court sentenced 31-year-old Russian national Artem Revenskii to over eight years in prison for conspiring with the government-backed Sector16 hacking group. Revenskii admitted to targeting industrial control and SCADA systems at oil and gas facilities across the United States, Ukraine, and several European countries.</p><p>Arrested in the Dominican Republic in November 2025, Revenskii pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft. Prosecutors noted he funded SCADA intrusions, helped sell the group's malicious services, and operated a separate travel-site malware and hotel reservation fraud scheme.</p>
-<p>Dec 20 · <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">securityweek.com</a> | <a href="https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yo8bwp/russian_governmentbacked_hacker_sentenced_to_100/">r/technology</a></p>
 <br clear="all" />
 
 ---
