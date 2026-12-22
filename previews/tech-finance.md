@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Anthropic Stock Falls in First Nasdaq 100 Session</h2>
+<p>Anthropic shares fell sharply during the company's first trading session as an official member of the Nasdaq 100 Index. The artificial intelligence lab's stock retreated significantly, snapping a robust six-day winning streak that had driven substantial gains in the weeks following its public debut.</p><p>The shares dropped as much as 11% to $138.35, marking their largest intraday decline since late November and potentially setting the worst trading day since the company's initial public offering. Despite the pullback, the stock remains substantially higher overall following recent optimism surrounding upcoming artificial intelligence models.</p>
+<p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Desert Ant Labs Raises $23 Million in Seed Funding for On-Device AI Models</h2>
 <p>Amsterdam-based startup Desert Ant Labs has raised €21 million, approximately $23 million, in a seed round co-led by Plural and Relentless. The company develops compact, specialized artificial intelligence models designed to run locally on personal devices like phones and laptops rather than relying on cloud data centers.</p><p>Spun out from video editing software maker Detail Technologies, Desert Ant offers eighteen specialized models and its proprietary Ant Kernels execution engine. The startup plans to use the funding to expand its engineering team, increase computing capacity, and scale its device-based flat-fee pricing model for developers.</p>
 <p>Dec 21 · <a href="https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/">fortune.com</a></p>
@@ -81,12 +86,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Terray Therapeutics Raises $157 Million in Series C Funding for AI Drug Discovery</h2>
 <p>Terray Therapeutics has secured $157 million in an oversubscribed series C financing round led by Apandion, with participation from Nvidia and other investors. The Los Angeles-based biotech intends to use the capital to scale its agentic artificial intelligence platform and advance its pipeline of small-molecule drug candidates.</p><p>The company utilizes proprietary molecular chemistry datasets and its EMMI screening tool to identify chemical starting points across biological targets. While its internal pipeline remains in preclinical development, Terray has established major research collaborations with pharmaceutical partners including Bristol Myers Squibb, Gilead Sciences, and Calico.</p>
 <p>Dec 20 · <a href="https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts">fiercebiotech.com</a> | <a href="https://www.businesswire.com/news/home/20261216436959/en/Terray-Therapeutics-Announces-%24157-Million-Oversubscribed-Series-C-Financing-to-Advance-Agentic-AI-Empowered-Small-Molecule-Drug-Discovery">businesswire.com</a></p>
-<br clear="all" />
-
-<h2>Sixth Street Leads €75 Million Investment in Energy Marketplace Enmacc</h2>
-<a name="story-30819"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQE5RxpFykff3w%2Ffeedshare-shrink_800%2FB56ZorRbg_I0Bo-%2F0%2F1761662581865%3Fe%3D2147483647%26v%3Dbeta%26t%3D-6Lx3rjDv8sxwSuAH34V9OgZR157w5gIfd0LDTEWvoE&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Investment firm Sixth Street has led a €75 million equity investment in Enmacc, a prominent digital trading platform specializing in European energy and environmental commodities. The strategic funding round aims to accelerate the company's multi-commodity expansion and the development of advanced digital tools.</p><p>Based in Munich, Enmacc currently serves more than 2,600 traders across over 740 companies as an alternative to traditional voice brokers. The platform allows market participants in gas, power, and carbon sectors to execute direct transactions and utilize artificial intelligence-driven tools to facilitate trading.</p>
-<p>Dec 20 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc">bloomberg.com</a> | <a href="https://enmacc.com/news/series-c/">enmacc.com</a></p>
 <br clear="all" />
 
 ---
