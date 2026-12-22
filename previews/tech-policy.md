@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>ASML Says MATCH Act Triggers No Immediate Changes but Risks China Servicing</h2>
+<p>ASML acknowledged the US Congressional vote on the MATCH Act, saying the Dutch chip equipment maker is reviewing the legislation and assessing its potential implications for customers. The company indicated the bill does not trigger immediate operational changes, but could restrict its ability to service installed tools in China.</p><p>The concern centers on older DUV systems and technical services, where ASML argues restrictions would create intellectual property and supply chain risks. JPMorgan has estimated a worst-case revenue exposure of roughly $8.5 billion, and the Dutch government has publicly pushed back on the bill's extraterritorial reach. The statement adds little new detail, so coverage is best judged by the underlying legislation.</p>
+<p>Dec 22 · <a href="https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act">investor.asml.com</a> | <a href="https://news.ycombinator.com/item?id=51002999">hacker news</a></p>
+<br clear="all" />
+
 <h2>China State Planner Summons CXMT and YMTC to Assess DUV Equipment Reserves</h2>
 <a name="story-30977"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2024%2F01%2FASML-DUV-machinery.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>China's state economic planner recently summoned major domestic memory chipmakers CXMT and YMTC to report on their existing inventories of deep ultraviolet lithography equipment and spare parts. The meetings were convened as Washington advances stricter export controls targeting advanced semiconductor manufacturing and tool servicing within China.</p><p>Both companies have reportedly stockpiled significant quantities of ASML machinery to insulate their long-term expansion plans from anticipated foreign restrictions. Assessing these localized reserves allows Beijing to gauge domestic vulnerabilities as US lawmakers and regulators push for comprehensive blocks on critical chipmaking tools and technical support.</p>
@@ -84,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Anthropic Strategy Combines Legal AI Guardrails and Cryptographic Verification</h2>
 <p>Recent announcements from Anthropic reveal a coordinated strategy uniting government oversight, independent safety auditors, and cryptographic tools like FlashProve to regulate advanced artificial intelligence. The approach seeks to establish verifiable checks on frontier models while protecting proprietary weights and commercial secrets.</p><p>The timeline highlights growing momentum behind legal speed limits, embedded evaluations, and cryptographic proof of safety compliance. While technical and operational gaps remain, these initiatives indicate a shift toward standardized compliance frameworks and restricted access structures for future frontier systems.</p>
 <p>Dec 21 · <a href="https://danclark.org/blog/anthropic-verified-ai-guardrails">danclark.org</a> | <a href="https://news.ycombinator.com/item?id=50983657">hacker news</a></p>
-<br clear="all" />
-
-<h2>US Senate Passes New Chip Export Controls</h2>
-<a name="story-30845"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQHNjBF6M85LwA%2Ffeedshare-shrink_1280%2FB4EZa5VsEzHwAk-%2F0%2F1746866193642%3Fe%3D2147483647%26v%3Dbeta%26t%3DurI6YeOQNbF8olbv0BiVqaqkpkkZITn6Xx_cgo2LZjk&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The U.S. Senate unanimously passed a legislative package establishing new export controls on advanced artificial intelligence chips. The bill incorporates provisions from the AI Overwatch Act, the Chip Security Act, and the Match Act following their removal from a broader defense spending measure.</p><p>The legislation aims to block high-performance AI processors and manufacturing equipment from reaching nations like China and Iran, while requiring companies to track advanced hardware locations. The bill now proceeds to the House of Representatives, where it could receive a vote soon.</p>
-<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">techcrunch.com</a> | <a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088/titles">congress.gov</a></p>
 <br clear="all" />
 
 ---
