@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>curl Project Review of 2026: Record Commits, AI-Driven Vulnerability Reports and New Contributor Growth</h2>
+<a name="story-31008"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdaniel.haxx.se%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Fcake.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Daniel Stenberg's year-end review of curl uses the project's status dashboard charts to summarize 2026, the project's 30th year. Highlights include seven releases with no quick follow-up patches after adopting three scheduled release candidates, a record number of merged commits, and an estimated 30 billion installations across 112 operating systems.</p><p>The biggest shift is security: after the bug bounty ended in February, vulnerability reports surged, increasingly AI-assisted and mostly low severity, prompting the team to handle low and medium findings in public. A new performance test infrastructure drove speed and memory gains, while newcomer authorship spiked and Open Collective funding stood at about $124,000.</p>
+<p>Dec 22 · <a href="https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/">daniel.haxx.se</a> | <a href="https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs">lobsters</a></p>
+<br clear="all" />
+
 <h2>Apple Includes Private CSS Property for Liquid Glass Effects in WebKit</h2>
 <a name="story-30989"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsocial.news.hada.io%2Ftopic%2F21762&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Alastair Coote has discovered a private WebKit CSS property named -apple-visual-effect that enables Apple's Liquid Glass interface materials. While functional in customized environments, the feature relies on restricted preference settings, preventing its use on the open web or standard iOS application webviews.</p><p>The existence of this undocumented property suggests that Apple utilizes embedded webviews across its own software ecosystem. By integrating these visual effects seamlessly, Apple achieves native-like parity, illustrating how web technologies can operate invisibly within modern operating system interfaces.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30853"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcolinhacks.com%2Fcontent-mappers%2Fdiagnostics.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TypeScript 7.1 introduces Content Mappers, a first-party plugin system built directly into the compiler. The feature enables developers to import non-TypeScript files like SQL, TOML, and Vue templates directly into `.ts` files, delivering native type checking and editor integration without separate code generation watchers or wrapper tooling.</p><p>Operating via a JSON-RPC protocol over stdio, content mappers allow external tools to supply virtual TypeScript modules, diagnostics, and span mappings. Although runtime compilation requires separate bundler integration or loaders, this mechanism simplifies development across formats such as CSS modules, GraphQL queries, and custom configurations.</p>
 <p>Dec 20 · <a href="https://colinhacks.com/essays/typescript-content-mappers">colinhacks.com</a> | <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/#content-mappers">devblogs.microsoft.com</a> | <a href="https://news.ycombinator.com/item?id=50974454">hacker news</a></p>
-<br clear="all" />
-
-<h2>Panic Audion and the Classic Mac OS Transparency Hack</h2>
-<a name="story-30848"><img src="https://wsrv.nl/?url=https%3A%2F%2Funsung.aresluna.org%2F_media%2Fthe-idea-was-so-cool-i-just-had-to-try-it%2F1.1088w.avif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>During the late 1990s, software developer Panic created the MP3 player Audion for Classic Mac OS, successfully incorporating custom non-rectangular window shapes and soft drop shadows despite the operating system lacking native alpha channel support for individual windows at the time.</p><p>To achieve this visual effect, developer Steve Frank engineered a clever workaround that captured the desktop area beneath the application, composited the custom skin offscreen, and continuously updated the display as the window moved, effectively functioning as an early custom compositor.</p>
-<p>Dec 20 · <a href="https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/">unsung.aresluna.org</a> | <a href="https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50935372">hacker news</a></p>
 <br clear="all" />
 
 ---

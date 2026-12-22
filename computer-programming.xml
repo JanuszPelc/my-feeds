@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-22T01:31:00+00:00</updated>
+  <updated>2026-12-22T04:36:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>curl Project Review of 2026: Record Commits, AI-Driven Vulnerability Reports and New Contributor Growth</title>
+    <link href="https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/" rel="alternate" />
+    <id>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/::v242</id>
+    <published>2026-12-22T04:36:00+00:00</published>
+    <updated>2026-12-22T04:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdaniel.haxx.se%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Fcake.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/">daniel.haxx.se</a> | <a href="https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs">lobsters</a></small></p><hr/><p>Daniel Stenberg's year-end review of curl uses the project's status dashboard charts to summarize 2026, the project's 30th year. Highlights include seven releases with no quick follow-up patches after adopting three scheduled release candidates, a record number of merged commits, and an estimated 30 billion installations across 112 operating systems.</p><p>The biggest shift is security: after the bug bounty ended in February, vulnerability reports surged, increasingly AI-assisted and mostly low severity, prompting the team to handle low and medium findings in public. A new performance test infrastructure drove speed and memory gains, while newcomer authorship spiked and Open Collective funding stood at about $124,000.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdaniel.haxx.se%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Fcake.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 13:46 UTC | #31008</small>]]></content>
+  </entry>
   <entry>
     <title>Apple Includes Private CSS Property for Liquid Glass Effects in WebKit</title>
     <link href="https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/" rel="alternate" />
