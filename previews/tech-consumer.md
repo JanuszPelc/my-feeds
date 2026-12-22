@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Grand Theft Auto VI Relationship Mechanics and Female Protagonist Challenge Franchise Tropes</h2>
+<a name="story-31023"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.gamerantimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F05%2Fgta-6-cover-art.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Grand Theft Auto VI features dual protagonists Jason and Lucia, incorporating collaborative crime missions and relationship-driven mechanics that actively subvert the series' long history of unbridled hypermasculinity. Players must manage shared financial resources for a family savings account while navigating cooperative gameplay that consistently rewards mutual support.</p><p>These design choices introduce elements of procedural feminism into a traditionally male-dominated franchise. By replacing older, controversial activities with mechanics focused on romance, communication, and mutual respect, the game demonstrates how virtual relationships can enrich storytelling and appeal to a broader demographic of players.</p>
+<p>Dec 22 · <a href="https://theconversation.com/worried-about-losing-your-partner-to-gta6-over-the-holiday-break-heres-why-its-fun-for-women-too-298957">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Syitren N200 Retro Bluetooth Speaker</h2>
 <p>The Syitren N200 is a portable retro-styled Bluetooth speaker featuring a 10-watt output, a distinct dot-matrix display, and a prominent orange control dial. Designed for desktop use, it supports both wireless Bluetooth connectivity and wired USB audio connections, offering a compact footprint suitable for small workspaces.</p><p>Part of a growing market for nostalgic home office electronics, the N200 includes an adjustable metal stand and a standard 33-foot Bluetooth radius. While audio volume is limited, the device has gained traction among tech enthusiasts alongside other retro offerings from Syitren, such as their recent physical media players.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/">techcrunch.com</a> | <a href="https://www.syitren.com/product/n200-portable-bluetooth-speaker/">syitren.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30704"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblteea59a9ed415677f%2F6b25574b0f6dde296f47dc18%2Fstrangerthanheavensteam.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sega's Ryu Ga Gotoku Studio head Masayoshi Yokoyama faced criticism after stating during an ABEMA TV livestream appearance that he would be fine if the growing demographic of female fans for the Like a Dragon series left the fandom, provided male players continued playing and sales figures remained stable.</p><p>While Yokoyama previously acknowledged the rising proportion of female players in a 2024 internal interview while maintaining that game content would not change to pander to specific groups, his recent blunt remarks sparked widespread surprise and discussion online regarding the studio's audience engagement approach.</p>
 <p>Dec 18 · <a href="https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance">gamedeveloper.com</a></p>
-<br clear="all" />
-
-<h2>GDC Publishes Anti-Cheat Report on Game Security and Talent Pipelines</h2>
-<a name="story-30699"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5622AQEMidyIkYwIOw%2Ffeedshare-shrink_800%2FB56Zy4PCeAHsAg-%2F0%2F1772617476234%3Fe%3D2147483647%26v%3Dbeta%26t%3D8m7GYPlgDk9egQ4Bnbw5yco3s590MX5Dg0o0aM78_Uc&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Game Developers Conference has published a free report titled GDC Insights: Anti-Cheat, exploring the complex threat landscapes facing modern live-service games. Built from expert interviews and conference sessions, the report examines multi-layered anti-cheat ecosystems, artificial intelligence in fair play, and operational strategies used across the industry.</p><p>Alongside the report, GDC interviewed executives from cybersecurity talent program The Hacking Games about bridging the gap between gaming communities and professional security roles. The discussion highlights how young hackers leverage gaming instincts for threat modeling, offering studios actionable pathways to recruit skilled talent directly from player bases.</p>
-<p>Dec 18 · <a href="https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report">gamedeveloper.com</a> | <a href="https://reg.gdconf.com/2026-game-security-report">reg.gdconf.com</a></p>
 <br clear="all" />
 
 ---
