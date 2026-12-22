@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Blames Editorial Lapse for Deleted Cloud Blog Post on AI Search Traffic</h2>
+<a name="story-30945"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-cloudblog-publish%2Fimages%2FCloud_CDN_Sketchnote.max-2000x2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google apologized for an editorial lapse after deleting a Google Cloud blog post that admitted AI search features lead to far fewer click-throughs to original sources. The post, aimed at marketing cloud services to website owners, contradicted Google Search’s official messaging that organic traffic remains stable.</p><p>The deleted post pitched Google Cloud CDN as a cost-effective way to serve stripped-down text to AI crawlers. This messaging clashed with Google’s public stance and legal defense in recent publisher lawsuits, which argued that traditional crawl-for-traffic contracts do not exist, even as slowing ad growth prompts increased AI monetization.</p>
+<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Releases Sonnet and Opus 5.6 With New 3D Modeling Capabilities</h2>
 <a name="story-30941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2F261218052.jpg%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic updated its Sonnet and Opus AI models to version 5.6, introducing enhanced benchmarks for business tasks like coding and legal work alongside stricter safeguards. The update also adds a new 3D Build artifact, enabling users to generate, edit, and export 3D models directly from chat prompts.</p><p>The 3D Build feature provides a structured framework for complex design requests, letting users create assets for 3D printing or game development. Early testing included a real-time model of a corporate office built with Unity Technologies, raising questions about potential impacts on traditional CAD software.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30826"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fdeepseek-41-flash-senza-censura-abliterated-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Compute Cheap has published API pricing for the uncensored, abliterated variant of the DeepSeek V4.1 Flash model. The service supports a one-million-token context window with text input, providing developers an alternative access point for the latest base model release.</p><p>List prices are set at $0.0938 per million input tokens and $0.375 per million output tokens, with cached input billed at $0.003. The platform estimates a blended real cost of $0.0094 based on a typical traffic mix, ranking its rates below several competing uncensored providers.</p>
 <p>Dec 20 · <a href="https://compute.cheap/models/deepseek-v4-1-flash">compute.cheap</a> | <a href="https://news.ycombinator.com/item?id=50972876">hacker news</a></p>
-<br clear="all" />
-
-<h2>John Lian Develops WingDex Bird-ID App and WingCLIP-0.3 Model</h2>
-<a name="story-30825"><img src="https://wsrv.nl/?url=https%3A%2F%2Fyourbirdbuddy.com%2Fwp-content%2Fuploads%2F2025%2F05%2FA-bird-identification-app-open-on-a-smartphone-with-a-detailed-close-up-view-of-the-devices-585x1024.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer John Lian created WingDex, a web and iOS application designed for "reverse birding," allowing users to batch-process unlabelled bird photographs using EXIF data and AI. The application automates life list updates by clustering photo shoots and identifying bird species efficiently.</p><p>To eliminate API costs and enable offline functionality, Lian trained WingCLIP-0.3, a compact 38.7 million-parameter vision model. Using distilled training data from millions of iNaturalist images on home hardware, the open-weight model achieved competitive accuracy on bird identification benchmarks while running locally within standard browser and mobile resource limits.</p>
-<p>Dec 20 · <a href="https://johnlian.net/posts/wingdex/">johnlian.net</a> | <a href="https://lobste.rs/s/4ipnyn/is_this_pigeon_x300">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50923654">hacker news</a></p>
 <br clear="all" />
 
 ---

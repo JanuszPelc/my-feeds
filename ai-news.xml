@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Google Blames Editorial Lapse for Deleted Cloud Blog Post on AI Search Traffic</title>
+    <link href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/::v242</id>
+    <published>2026-12-21T20:15:00+00:00</published>
+    <updated>2026-12-21T20:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-cloudblog-publish%2Fimages%2FCloud_CDN_Sketchnote.max-2000x2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">techcrunch.com</a></small></p><hr/><p>Google apologized for an editorial lapse after deleting a Google Cloud blog post that admitted AI search features lead to far fewer click-throughs to original sources. The post, aimed at marketing cloud services to website owners, contradicted Google Search’s official messaging that organic traffic remains stable.</p><p>The deleted post pitched Google Cloud CDN as a cost-effective way to serve stripped-down text to AI crawlers. This messaging clashed with Google’s public stance and legal defense in recent publisher lawsuits, which argued that traditional crawl-for-traffic contracts do not exist, even as slowing ad growth prompts increased AI monetization.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-cloudblog-publish%2Fimages%2FCloud_CDN_Sketchnote.max-2000x2000.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 01:30 UTC | #30945</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Releases Sonnet and Opus 5.6 With New 3D Modeling Capabilities</title>
     <link href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/::v242</id>
@@ -386,14 +395,5 @@
     <updated>2026-12-17T01:58:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-live-duplex-1-vs-fish-audio-live-3-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://x.com/artificialanlys/status/2133291149771334036">x.com</a> | <a href="https://artificialanalysis.ai/speech-to-speech">artificialanalysis.ai</a></small></p><hr/><p>Google's Gemini Live Duplex 1 has claimed the top spot on the Artificial Analysis Speech-to-Speech Index with a score of 90.9. The model leads the benchmark for real-time voice interaction, outperforming other prominent conversational AI systems evaluated on the platform.</p><p>The evaluation highlights competitive positioning among modern voice models, with Phonic 1.1 securing the second position at 90.2 and Gemini Live 1 (High) following closely in third place with 89.6. These scores reflect ongoing advancements in latency, natural dialogue handling, and speech synthesis capabilities across leading AI providers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-live-duplex-1-vs-fish-audio-live-3-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 07:19 UTC | #30503 | t00</small>]]></content>
-  </entry>
-  <entry>
-    <title>Google Announces Gemini Live 1 and Gemini Live Duplex 1 Models</title>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" rel="alternate" />
-    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/::v242</id>
-    <published>2026-12-17T01:13:00+00:00</published>
-    <updated>2026-12-18T11:45:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2133285917540376576%2Fimg%2FzhGRE6fqmqd7J9pc%3Fformat%3Djpg%26name%3Dmedium&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">blog.google</a> | <a href="https://www.reddit.com/r/singularity/comments/1ymoe5n/announcing_gemini_live_1_and_gemini_live_duplex_1/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50925298">hacker news</a></small></p><hr/><p>Google has announced Gemini Live 1 and Gemini Live Duplex 1, a pair of real-time conversational AI models designed for audio-visual dialogue. Built on low-latency infrastructure, Gemini Live Duplex 1 is a full-duplex model capable of seeing, listening, and talking simultaneously, while Gemini Live 1 scales production voice agents globally across over seventy languages.</p><p>Gemini Live Duplex 1 introduces active listening cues, bidirectional interruptions, and continuous video streaming comprehension, allowing users to collaborate and brainstorm fluidly. Both models are available now in Google AI Studio and via the Live Interactions API, with Gemini Live 1 also powering updates within the mobile Gemini application.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2133285917540376576%2Fimg%2FzhGRE6fqmqd7J9pc%3Fformat%3Djpg%26name%3Dmedium&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>17 Dec 2026, 06:45 UTC | #30502 | t80</small>]]></content>
   </entry>
 </feed>
