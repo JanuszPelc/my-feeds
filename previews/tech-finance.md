@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Prozo Raises Rs 330 Crore in Series C Funding Led by L Catterton</h2>
+<p>Gurugram-based supply chain and logistics startup Prozo has raised Rs 330 crore in a Series C funding round led by global consumer-focused investment firm L Catterton, with participation from Oister Global. The company plans to use the fresh capital to expand its operations and strengthen its integrated fulfillment solutions.</p><p>Founded by Ashvini Jakhar, Prozo operates a network of over 70 fulfillment centers across India, offering warehousing, inventory management, and logistics aggregation through a proprietary full-stack platform. The investment highlights growing demand among consumer brands and retailers for omnichannel distribution and third-party fulfillment services.</p>
+<p>Dec 21 · <a href="https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489">entrackr.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Stock Falls in First Nasdaq 100 Session</h2>
 <p>Anthropic shares fell sharply during the company's first trading session as an official member of the Nasdaq 100 Index. The artificial intelligence lab's stock retreated significantly, snapping a robust six-day winning streak that had driven substantial gains in the weeks following its public debut.</p><p>The shares dropped as much as 11% to $138.35, marking their largest intraday decline since late November and potentially setting the worst trading day since the company's initial public offering. Despite the pullback, the stock remains substantially higher overall following recent optimism surrounding upcoming artificial intelligence models.</p>
 <p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak">bloomberg.com</a></p>
@@ -81,11 +86,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F953525674%2Fphoto%2Fbusinessmen-shaking-hands.jpg%3Fs%3D612x612%26w%3Dgi%26k%3D20%26c%3DHbF0cthh5EgIA-2xlTsUfWpZxZRXn80VT_eTNvA-W6A%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Superconducting quantum computer developer QuamCore has secured a $34 million Series A-1 funding extension led by Aleph, bringing its total capital raised to $69 million. The Israeli startup aims to scale quantum systems by reducing the number of cables between qubits and their control hardware.</p><p>The fresh capital accelerates QuamCore's timeline for a working 128-qubit system by three years to the end of 2027. Co-founder and CEO Alon Cohen noted that the company currently generates revenue through partnerships and may pursue a Series B funding round in the third quarter of 2027.</p>
 <p>Dec 21 · <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph">axios.com</a></p>
-<br clear="all" />
-
-<h2>Terray Therapeutics Raises $157 Million in Series C Funding for AI Drug Discovery</h2>
-<p>Terray Therapeutics has secured $157 million in an oversubscribed series C financing round led by Apandion, with participation from Nvidia and other investors. The Los Angeles-based biotech intends to use the capital to scale its agentic artificial intelligence platform and advance its pipeline of small-molecule drug candidates.</p><p>The company utilizes proprietary molecular chemistry datasets and its EMMI screening tool to identify chemical starting points across biological targets. While its internal pipeline remains in preclinical development, Terray has established major research collaborations with pharmaceutical partners including Bristol Myers Squibb, Gilead Sciences, and Calico.</p>
-<p>Dec 20 · <a href="https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts">fiercebiotech.com</a> | <a href="https://www.businesswire.com/news/home/20261216436959/en/Terray-Therapeutics-Announces-%24157-Million-Oversubscribed-Series-C-Financing-to-Advance-Agentic-AI-Empowered-Small-Molecule-Drug-Discovery">businesswire.com</a></p>
 <br clear="all" />
 
 ---

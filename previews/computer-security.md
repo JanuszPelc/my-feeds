@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>AT&amp;T Agrees to $75 Million Cybersecurity Investment to Resolve FCC Probe Into 2024 Data Breach</h2>
+<a name="story-30926"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwirelessconsultant.net%2Fwp-content%2Fuploads%2F2025%2F10%2Fgenerated-image-e1759601812175.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AT&amp;T has agreed to invest at least $75 million in new cybersecurity and data security enhancements and pay a $15 million voluntary contribution to the U.S. Treasury. The agreement resolves an FCC investigation into AT&amp;T's massive 2024 data breach, which exposed customer proprietary network information.</p><p>In addition to the financial penalties and cybersecurity upgrades, the consent decree requires AT&amp;T to implement a rigorous compliance plan. The settlement addresses one of the largest known customer data exposures in the agency's history, aiming to significantly strengthen network protections against future breaches.</p>
+<p>Dec 21 · <a href="https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/">reuters.com</a> | <a href="https://www.fcc.gov/document/fcc-announces-consent-decree-att-data-breach-violations">fcc.gov</a></p>
+<br clear="all" />
+
 <h2>DNSimple Migrates Infrastructure from HCP Terraform to OpenTofu</h2>
 <a name="story-30949"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fhcp-terraform-sospeso-accesso-non-autorizzato-hashicorp-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>DNSimple migrated its entire infrastructure as code, spanning over 3,000 resources, from HCP Terraform to OpenTofu following HashiCorp's service suspension in December 2026. The company utilized Amazon S3 for state storage with KMS and native OpenTofu encryption, Semaphore UI for plan execution, and GitHub Actions for static checks.</p><p>The migration followed two distinct paths depending on state file accessibility during the outage. Initial repositories required rebuilding state from scratch using configuration import blocks and resolving API discrepancies, while remaining repositories were migrated directly by transferring state files once HCP Terraform access was restored.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30764"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatasmithnetworks.com%2Fwp-content%2Fuploads%2F2025%2F05%2FAI_driven_Cyberattaks-2048x1152.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Insurance broker Marsh reported receiving 141 US cyber insurance claims during a single week, more than ten times its 2025 weekly average of 13. Industry representatives attribute the dramatic surge to a widespread increase in automated, artificial intelligence-driven cyberattacks targeting American companies and straining corporate defense systems.</p><p>The sudden influx highlights growing vulnerabilities as malicious actors leverage advanced technologies to launch faster and more complex intrusions. Insurers warn that the mounting frequency of incidents threatens to drive up premiums and test the capacity of underwriting markets to absorb rising cyber risk across North America.</p>
 <p>Dec 19 · <a href="https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94">ft.com</a></p>
-<br clear="all" />
-
-<h2>Microsoft Accelerates Post-Quantum Cryptography Timeline to 2027</h2>
-<a name="story-30729"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthequantuminsider.com%2Fwp-content%2Fuploads%2F2025%2F08%2FQSP-Roadmap-1024x483.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Microsoft has accelerated its timeline to transition critical products and services to post-quantum cryptography to the end of 2027. The company cited an AI-accelerated threat landscape where artificial intelligence can discover new mathematical attacks on current encryption algorithms, pushing the tech industry toward faster adoption of quantum-resistant standards.</p><p>Alongside the timeline shift, Microsoft joined the Linux Foundation’s Post-Quantum Cryptography Alliance and a joint statement with major technology firms backing rapid implementation. The migration will utilize hybrid cryptography, combining classical and post-quantum algorithms to maintain security and flexibility as industry standards continue to evolve.</p>
-<p>Dec 19 · <a href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/">cyberscoop.com</a> | <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">microsoft.com</a></p>
 <br clear="all" />
 
 ---
