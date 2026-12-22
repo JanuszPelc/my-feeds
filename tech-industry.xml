@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-22T13:34:00+00:00</updated>
+  <updated>2026-12-22T14:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Intel Secures Major China AI Chip Commitments from Tech Giants</title>
+    <link href="https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/" rel="alternate" />
+    <id>https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/::v242</id>
+    <published>2026-12-22T14:02:00+00:00</published>
+    <updated>2026-12-22T14:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.servethehome.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhot-chips-2026-intel-crescent-island-slide-10.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/">reuters.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1yr3097/intel_wins_major_china_ai_chip_commitments_as/">r/hardware</a></small></p><hr/><p>ByteDance, Alibaba, Tencent, and other major Chinese technology companies have committed to purchasing over two million Intel Crescent Island artificial intelligence chips. The potential agreements could be valued at more than $20 billion, though the firms have not yet placed formal, binding orders for the hardware.</p><p>The developments highlight a shift in China's AI hardware market as Nvidia encounters headwinds. Intel's upcoming inference-focused accelerators utilize advanced Xe3P architecture and extensive LPDDR5X memory configurations, positioning the semiconductor manufacturer to capture substantial regional market share if the preliminary purchase commitments convert into confirmed sales.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.servethehome.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhot-chips-2026-intel-crescent-island-slide-10.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 19:28 UTC | #30983 | t12</small>]]></content>
+  </entry>
   <entry>
     <title>Indian Nonprofit Asks Antitrust Regulator to Block Meta's Muse on WhatsApp</title>
     <link href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" rel="alternate" />
@@ -399,14 +408,5 @@
     <updated>2026-12-18T03:11:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.syracuse.com%2Fresizer%2Fv2%2F5BFHGIAJP5GRDN74WKJ2OI5Y5E.png%3Fauth%3D3a7c60f3764fa746e7a416a8f534331a835795c8449e4f0d24c3f81fb3f21543%26width%3D1280%26smart%3Dtrue&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/">reuters.com</a> | <a href="https://www.globenewswire.com/news-release/2026/12/17/3423625/14450/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html">globenewswire.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1yn8bte/micron_unveiled_a_25_billion_investment_in_a_new/">r/hardware</a></small></p><hr/><p>Micron Technology announced plans to invest $25 billion to build its first U.S. advanced packaging facility for high-bandwidth memory chips in Marcy, New York. The project is expected to begin production by 2031, aiming to support growing domestic semiconductor manufacturing demands.</p><p>The initiative includes a partnership to lease cleanroom space at Wolfspeed's adjacent facility for a low-volume pilot line by 2028. The development benefits from state tax credits and federal manufacturing incentives designed to expand critical high-tech supply chains domestically.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.syracuse.com%2Fresizer%2Fv2%2F5BFHGIAJP5GRDN74WKJ2OI5Y5E.png%3Fauth%3D3a7c60f3764fa746e7a416a8f534331a835795c8449e4f0d24c3f81fb3f21543%26width%3D1280%26smart%3Dtrue&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 01:59 UTC | #30588 | t09</small>]]></content>
-  </entry>
-  <entry>
-    <title>Autofac Emerges from Stealth with $4.5 Million to Automate Fluid Line Manufacturing</title>
-    <link href="https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/::v242</id>
-    <published>2026-12-17T19:31:00+00:00</published>
-    <updated>2026-12-17T19:31:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Faircraftfluidlinesandfittingsrigid-210425184222%2F85%2FAircraft-fluid-lines-and-fittings-Rigid-tubing-15-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/">techcrunch.com</a></small></p><hr/><p>Startup Autofac has emerged from stealth with a $4.5 million seed round led by Root Ventures to build an automated fluid line factory. Founded by former SpaceX and Tesla engineers Blake Mouser and Patrick Manser, the company aims to disrupt the fragmented supply chain for critical piping used in aerospace, defense, and energy sectors.</p><p>While cutting and bending pipes are largely automated, Autofac focuses on accelerating quality inspection processes, which account for roughly 80% of production cycle time. The company is currently designing its factory and anticipates receiving initial industrial certifications early next year, with potential partners including small nuclear reactor developer Oklo.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Faircraftfluidlinesandfittingsrigid-210425184222%2F85%2FAircraft-fluid-lines-and-fittings-Rigid-tubing-15-638.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 01:23 UTC | #30610</small>]]></content>
   </entry>
 </feed>

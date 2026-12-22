@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Seven Free Audio Plugins Available Over Christmas 2026</h2>
+<p>Bedroom Producers Blog's December 22 roundup lists seven plugins still free for the holidays, each with an offer end date and a link to the developer's page: Waves Curves Equator (until December 23), Mercurial Tones Blink (December 25), Universal Audio Topline Vocal Tune (December 31), Rast Sound Mad Filter 2 (about three weeks), GForce OB-EZ (until January 12, 2027), and Mastering The Mix BASSROOM and Nail The Mix FreqSniper, both without stated end dates.</p><p>Several offers expire within days of publication, so Curves Equator and Blink are the most time-sensitive. BASSROOM is tied to a Seidl collaboration page, while FreqSniper's undated availability makes it a candidate to keep after the holidays. A related BPB post from December 17 covers formerly paid plugins that went free during 2026.</p>
+<p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/christmas-freebies-2026/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
 <h2>909Volts Releases Industrial Blast Free Hard Techno Sample Pack</h2>
 <p>909Volts has released Industrial Blast, a complimentary sample pack tailored specifically for hard techno and industrial music production. Distributed through the Gumroad platform, the collection includes 150 royalty-free WAV files designed for producers crafting fast and aggressive electronic tracks structured uniformly at 160 BPM.</p><p>The 49-megabyte download comprises 100 drum one-shots—encompassing kicks, percussion hits, claps, hats, snares, and cymbals—alongside 50 loops. The loop selection offers rumbles, acid lines, basses, stabs, leads, screeches, and tops, providing modular elements to help producers build dense, complex electronic arrangements.</p>
 <p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/industrial-blast-free/">bedroomproducersblog.com</a> | <a href="https://909volts.gumroad.com/l/industrial-blast">909volts.gumroad.com</a></p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30892"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcx12poster.1791722469.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The free maintenance update corrects the Reset Program, which previously played new Programs as if key G3 were held; it now plays at the sound's own pitch. It also fixes the 7.1.4 Atmos (Logic) surround mode, where the left top rear speaker played the wrong side of grains, and a DCO Tab that kept showing an audio file name when switched to Noise.</p><p>VST3 effect and instrument versions no longer accumulate memory and background activity in hosts that close and reopen instances, a common cause of growing CPU load on long projects. On Windows, crusher-X's custom mouse pointers for rotate, zoom, scroll and help now match the system pointer size on high-dpi screens and follow the Pointer size setting.</p>
 <p>Dec 21 · <a href="https://www.kvraudio.com/news/accsone-updates-crusher-x-to-v12-34-70733?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70733">kvraudio.com</a> | <a href="https://accsone.com/crusherx/whatsnewincrusherx12">accsone.com</a></p>
-<br clear="all" />
-
-<h2>BLEASS Releases Spectral Gate Free Plug-in</h2>
-<a name="story-30881"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbleass-spectral-gate.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Audio software developer BLEASS has released Spectral Gate, a free audio plug-in designed to split input sound into thousands of individual frequency bands. The processor filters these bands based on adjustable thresholds, enabling precise audio cleanup as well as experimental, robotic sonic textures.</p><p>The plug-in features controls for block size, hop factor, tilt slope, sharpness, attack, and release times. It supports global or mid/side processing, energy compensation, and freeze modes. Compatible with macOS, Windows, Linux, and iOS, the software operates in VST3, AU, AAX, and CLAP formats.</p>
-<p>Dec 21 · <a href="https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70652">kvraudio.com</a> | <a href="https://www.bleass.com/spectral-gate/">bleass.com</a></p>
 <br clear="all" />
 
 ---

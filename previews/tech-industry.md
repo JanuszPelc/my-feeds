@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Intel Secures Major China AI Chip Commitments from Tech Giants</h2>
+<a name="story-30983"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.servethehome.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhot-chips-2026-intel-crescent-island-slide-10.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>ByteDance, Alibaba, Tencent, and other major Chinese technology companies have committed to purchasing over two million Intel Crescent Island artificial intelligence chips. The potential agreements could be valued at more than $20 billion, though the firms have not yet placed formal, binding orders for the hardware.</p><p>The developments highlight a shift in China's AI hardware market as Nvidia encounters headwinds. Intel's upcoming inference-focused accelerators utilize advanced Xe3P architecture and extensive LPDDR5X memory configurations, positioning the semiconductor manufacturer to capture substantial regional market share if the preliminary purchase commitments convert into confirmed sales.</p>
+<p>Dec 22 · <a href="https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/">reuters.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1yr3097/intel_wins_major_china_ai_chip_commitments_as/">r/hardware</a></p>
+<br clear="all" />
+
 <h2>Indian Nonprofit Asks Antitrust Regulator to Block Meta&#x27;s Muse on WhatsApp</h2>
 <p>An Indian nonprofit, Together We Fight Society, has asked the Competition Commission of India to block Meta's AI assistant Muse on WhatsApp. The organization argues that Meta is abusing its dominant messaging position by promoting its own AI tool while restricting access for third-party AI agents on the platform.</p><p>The antitrust complaint follows Meta's recent launch of Muse in India, where WhatsApp has over 500 million users. Similar restrictions by Meta have drawn regulatory scrutiny and interim orders from authorities in the United Kingdom, the European Union, and Brazil over fair competition concerns in the emerging AI market.</p>
 <p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">techcrunch.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30832"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwwd.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fkodiakikea.png%3Fw%3D1000%26h%3D563%26crop%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch Mobility features an interview with Kodiak AI founder and CEO Don Burnette following the company's recent milestone of launching commercial driverless freight deliveries for Ikea. Burnette discusses the immense challenges of validating vehicle safety and navigating the competitive landscape for autonomous trucking.</p><p>The weekly industry newsletter also highlights broader transportation developments, including Rivian's expanding autonomy applications beyond robotaxis, Faraday Future's regulatory filing to sell its automotive business to pursue physical AI, and new federal legislation banning Chinese-manufactured cars from the United States.</p>
 <p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Antonin Argues Tech Workers Share Responsibility for AI Project Consequences</h2>
-<a name="story-30850"><img src="https://wsrv.nl/?url=https%3A%2F%2Finoday.com%2Fwp-content%2Fuploads%2F2024%2F09%2FAi-marketing.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In a recent blog post, author Antonin argues that technology workers and AI developers who embrace the success and financial rewards of their projects must also accept full accountability when those systems cause harm, instead of resigning only after public safety scandals emerge.</p><p>The piece highlights numerous historical and recent corporate misconduct examples across major firms like OpenAI, Anthropic, and Meta. It contends that because these ethical concerns are publicly known prior to hiring, employees who willingly join these companies remain morally aligned with their missions.</p>
-<p>Dec 20 · <a href="https://carette.xyz/posts/one_project_all_responsible/">carette.xyz</a> | <a href="https://lobste.rs/s/dqpj18/built_it_own_it">lobsters</a></p>
 <br clear="all" />
 
 ---
