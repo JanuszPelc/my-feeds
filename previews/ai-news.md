@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Details Claude Holiday 2026 Usage Promotion and Limit Resets</h2>
+<a name="story-30948"><img src="https://wsrv.nl/?url=https%3A%2F%2Fusagebar.com%2F_next%2Fimage%3Furl%3D%2Fscreenshots%2Fss-raw-1.png%26w%3D1080%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has launched a holiday usage promotion for eligible Claude subscribers, allowing user activity to count half as much toward five-hour and weekly limits. Running from December 21, 2026, through January 3, 2027, the promotion applies to Pro, Max, Ultra, Team, and seat-based Enterprise plans.</p><p>In addition to doubled usage capacity, qualifying accounts receive a one-time limit reset and tiered extra guest passes for higher-tier subscribers. Certain exceptions apply, including exclusions for API usage, usage-based Enterprise accounts, and interactions through third-party cloud platforms like Amazon Bedrock and Google Cloud.</p>
+<p>Dec 21 · <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion">support.claude.com</a></p>
+<br clear="all" />
+
 <h2>Comparative Analysis Shows Fable 5.2 and Opus 5.5 Dominated on AI Leaderboard Metrics</h2>
 <a name="story-30973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicjm.com%2Fblog%2Ffable-5-2-and-opus-5-5%2Fnon-dominated.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of the Agent Duel leaderboard indicates that AI models Fable 5.2 and Opus 5.5 are fully dominated across quality, cost per task, and time per task metrics by competing systems. Specifically, alternatives from OpenAI and Google achieve higher Elo ratings while remaining cheaper and faster.</p><p>Opus 5.5 is outperformed by Gemini 4 Neon, which delivers higher scores at a lower cost and faster speed. Meanwhile, Fable 5.2 falls behind GPT-6.3 Astra across all evaluated dimensions. These performance gaps highlight shifting efficiencies among leading proprietary language models in standard benchmarks.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30834"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmezha.net%2Feng%2Fwp-content%2Fmezha-og-r205%2Fkd_image_generate%2Feng%2F3769960-2f59124397e0.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Actor Timothée Chalamet used the closing moments of his hosting stint on Saturday Night Live to deliver an unscripted plea for artificial intelligence guardrails. Speaking alongside his Dune Part 3 castmates, he urged industry experts and powerful figures to implement safety measures, warning the audience of existential risks.</p><p>The unexpected remarks highlight how mainstream the debate over AI safety has become, moving beyond tech industry circles into popular culture. Chalamet’s comments drew a mixed reaction from the live audience and coincided with a season where sketch comedy frequently satirized prominent artificial intelligence leaders.</p>
 <p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Andreessen Horowitz Partner Martin Casado Builds Persistent AI Virtual World and Smart Home</h2>
-<a name="story-30829"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Famplify_video_thumb%2F2087779232147787776%2Fimg%2FMJODX5TtMkJxYyLa%3Fformat%3Dwebp%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Andreessen Horowitz general partner Martin Casado is developing two personal AI projects, including a retro pixel-art persistent virtual world and an agent-run smart home. Despite massive venture capital success backing artificial intelligence companies, Casado argues current AI agents remain unreliable and struggle with basic tasks outside coding.</p><p>His experimental projects are designed to test the real-world limits of autonomous language models and persistent systems. Encountering frequent technical flaws like context rot and erratic hardware behavior, Casado argues that hands-on building provides a practical antidote to the existential anxieties surrounding artificial intelligence capabilities.</p>
-<p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
