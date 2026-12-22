@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Anthropic Cyber Verification Program Requirements Affect Independent Security Audits</h2>
+<a name="story-31026"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagazine.pl%2Fwp-content%2Fuploads%2F2024%2F05%2FClaude.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An independent website developer recently reported that Anthropic's Claude assistant declined to assist with a cross-site scripting audit, pointing instead toward requirements for specialized security access. The interaction highlighted access hurdles faced by solo developers seeking to perform basic vulnerability assessments on their own web properties.</p><p>Anthropic administers a Cyber Verification Program designed to govern advanced security work, featuring tiers like Defense Access for defensive tasks such as vulnerability analysis. While intended to manage security capabilities responsibly, the framework's application forms and verification standards can present compliance challenges for single-person operations.</p>
+<p>Dec 22 · <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">comentr.com</a> | <a href="https://www.anthropic.com/news/cyber-verification-program">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=51002442">hacker news</a></p>
+<br clear="all" />
+
 <h2>Hewa Network Investigation Links Chinese Operatives to Compromised Intercept Tip Line</h2>
 <a name="story-30965"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-cloudblog-publish%2Fimages%2Fstealth-mode-china-fig1_ktdz.max-1600x1600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An investigation by the Hewa Network revealed that Chinese state-affiliated operatives compromised the confidential Signal tip line of U.S. news outlet The Intercept for several months. Posing as whistleblowers, researchers tracked the perpetrators to a base in London using custom network tools and a GPS-bugged hard drive.</p><p>The operation relied on Simplified Chinese system languages, specific timezones, and tactics designed to obtain U.S. intelligence documents. Drop Site News previously reported on the tip line hijacking in July, but the new findings provide detailed technical and physical attribution linking the breach to Chinese intelligence activities.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30777"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.chainalysis.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcombined-recorded-hack-and-personal-wallet-losses-by-year.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Crypto theft surpassed a record $10 billion in 2026, more than doubling from the previous year, according to a report by Chainalysis. The surge was driven by over 350 service hacks, led by the $6.4 billion Binance breach, alongside a rising volume of personal wallet compromises.</p><p>Attackers backed by North Korea accounted for approximately 86 percent of total stolen funds, orchestrating sophisticated exploits despite being linked to a small fraction of incidents. Meanwhile, the proliferation of open-weight artificial intelligence models coincided with a sustained rise in the baseline frequency of code-related security exploits.</p>
 <p>Dec 19 · <a href="https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/">chainalysis.com</a></p>
-<br clear="all" />
-
-<h2>Prosody Explains XMPP Channel Binding and Security Updates</h2>
-<a name="story-30795"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fq%2Fquoll00%2F20220812%2F20220812065541.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Prosody Team published an informational guide regarding channel binding, a security feature that cryptographically ties authentication to a TLS connection to detect man-in-the-middle attacks. Recent updates to clients like Conversations have enabled channel binding by default, prompting users and operators to understand its requirements and operational constraints.</p><p>Channel binding functions automatically in Prosody 13.0 and later under default configurations, provided TLS termination and credential verification occur directly within the server rather than via external services. While it provides robust protection against certificate compromises, deployments utilizing external authentication or proxy offloading may require configuration adjustments or disabling the requirement in client applications.</p>
-<p>Dec 19 · <a href="https://blog.prosody.im/channel-binding/">blog.prosody.im</a> | <a href="https://lobste.rs/s/vvvp9q/xmpp_channel_binding">lobsters</a></p>
 <br clear="all" />
 
 ---

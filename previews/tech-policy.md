@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>China State Planner Summons CXMT and YMTC to Assess DUV Equipment Reserves</h2>
+<a name="story-30977"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2024%2F01%2FASML-DUV-machinery.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>China's state economic planner recently summoned major domestic memory chipmakers CXMT and YMTC to report on their existing inventories of deep ultraviolet lithography equipment and spare parts. The meetings were convened as Washington advances stricter export controls targeting advanced semiconductor manufacturing and tool servicing within China.</p><p>Both companies have reportedly stockpiled significant quantities of ASML machinery to insulate their long-term expansion plans from anticipated foreign restrictions. Assessing these localized reserves allows Beijing to gauge domestic vulnerabilities as US lawmakers and regulators push for comprehensive blocks on critical chipmaking tools and technical support.</p>
+<p>Dec 22 · <a href="https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2">ft.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yqs31d/chinas_memorychip_makers_will_take_on_the_world/">r/LocalLLaMA</a></p>
+<br clear="all" />
+
 <h2>US FTC Sues Roblox and CEO Over Child Safety Claims</h2>
 <p>The US Federal Trade Commission has filed a lawsuit against Roblox Corporation and its chief executive officer. The regulatory agency alleges that the video game platform operator systematically misled parents regarding the true safety of its online environment, specifically targeting text and voice communication features used by minors.</p><p>The legal action marks a significant escalation in scrutiny over child safety practices within popular digital gaming spaces. Regulators are increasingly scrutinizing how companies market protective measures and parental controls to families, potentially setting important compliance precedents for interactive platforms hosting millions of young users globally.</p>
 <p>Dec 22 · <a href="https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/">reuters.com</a> | <a href="https://www.reddit.com/r/pcgaming/comments/1yr18tf/ftc_sues_roblox_and_its_ceo_for_empty_promises/">r/pcgaming</a></p>
@@ -84,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30845"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQHNjBF6M85LwA%2Ffeedshare-shrink_1280%2FB4EZa5VsEzHwAk-%2F0%2F1746866193642%3Fe%3D2147483647%26v%3Dbeta%26t%3DurI6YeOQNbF8olbv0BiVqaqkpkkZITn6Xx_cgo2LZjk&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. Senate unanimously passed a legislative package establishing new export controls on advanced artificial intelligence chips. The bill incorporates provisions from the AI Overwatch Act, the Chip Security Act, and the Match Act following their removal from a broader defense spending measure.</p><p>The legislation aims to block high-performance AI processors and manufacturing equipment from reaching nations like China and Iran, while requiring companies to track advanced hardware locations. The bill now proceeds to the House of Representatives, where it could receive a vote soon.</p>
 <p>Dec 20 · <a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">techcrunch.com</a> | <a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088/titles">congress.gov</a></p>
-<br clear="all" />
-
-<h2>UK Ministry of Defence Partners with Valarian on Secure AI Infrastructure</h2>
-<p>The UK Ministry of Defence has partnered with London-based artificial intelligence startup Valarian to develop a secure system for storing and sharing sensitive military information. This new agreement addresses growing government concerns regarding over-reliance on foreign technology suppliers and enhances national capabilities for modern conflict preparation.</p><p>Valarian specializes in sovereign infrastructure solutions designed to deploy artificial intelligence applications without moving sensitive data outside customer perimeters. The partnership aligns with wider British government initiatives aimed at bolstering domestic technology capabilities and securing critical defense networks against complex geopolitical risks.</p>
-<p>Dec 20 · <a href="https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc">ft.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Artificial Analysis Evaluates Kimi K3.2 Flash AI Model</h2>
+<p>Artificial Analysis evaluated Moonshot AI's Kimi K3.2 Flash model, highlighting performance improvements in physics and coding compared to its K3.1 Pro predecessor. The model achieved a score of 43 on the Artificial Analysis Intelligence Index, demonstrating strong competitive capabilities across multiple technical benchmarks.</p><p>This evaluation places Kimi K3.2 Flash on par with the MiniMax-M4 model while scoring five points ahead of DeepSeek V4.1 Flash. The benchmark results illustrate the model's advanced proficiency in handling complex agentic knowledge work and specialized technical reasoning tasks.</p>
+<p>Dec 22 · <a href="https://x.com/artificialanlys/status/2135204301094150176">x.com</a></p>
+<br clear="all" />
+
 <h2>Reflection AI Opens Beam 2.0 Base Weight Access to Vetted Enterprises</h2>
 <a name="story-30975"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2FVXCy27mV7j09OdOmDc33u%2Fe6c033c200aebbba9cbccda2a673fcb9%2FCyber_Security_News_Blog_SEO.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Reflection AI's 839B-parameter Mixture-of-Experts Beam 2.0 Base model will not be released openly. Instead, the New York-based lab will give approved companies access to the pretrained weights through its Trusted Access Program, letting them post-train and own their own derivative models. Reflection cites safety risks for withholding an open release.</p><p>Access requires a safety review, and distribution can be blocked if it fails. The program previously released Laser Investigate, a cyber incident-analysis tool. Reflection says it does not claim ownership of a customer's specialized derivative model, though the full Beam 2.0 release is still expected early next year.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30941"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.klix.ba%2Fmedia%2Fimages%2Fvijesti%2F261218052.jpg%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic updated its Sonnet and Opus AI models to version 5.6, introducing enhanced benchmarks for business tasks like coding and legal work alongside stricter safeguards. The update also adds a new 3D Build artifact, enabling users to generate, edit, and export 3D models directly from chat prompts.</p><p>The 3D Build feature provides a structured framework for complex design requests, letting users create assets for 3D printing or game development. Early testing included a real-time model of a corporate office built with Unity Technologies, raising questions about potential impacts on traditional CAD software.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">techcrunch.com</a> | <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yqffmq/system_card_claude_opus_56_and_sonnet_56/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50995718">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI Launches Voyager Program for Unreleased GPT-Ada Model</h2>
-<a name="story-30933"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkanerika.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHow-To-Build-Powerful-GPT-Models-04.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has launched a new program called Voyager, granting selected enterprise clients and research organizations early access to an unreleased frontier AI model named GPT-Ada. The initiative aims to tackle complex, resource-intensive problems across fields like semiconductor design and kernel programming.</p><p>Early partners include companies like AMD, Shopify, and Epic Games. GPT-Ada demonstrates advanced capabilities in AI research and simulation, achieving high scores on internal and external evaluation benchmarks, though safety and alignment evaluations remain managed internally by OpenAI.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/">techcrunch.com</a> | <a href="https://openai.com/index/voyager/">openai.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yq7ndh/permanent_underclass_here_we_come/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=50990681">hacker news</a></p>
 <br clear="all" />
 
 ---
