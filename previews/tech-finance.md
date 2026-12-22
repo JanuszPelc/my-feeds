@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Micro1 Acquires Coding Company OpenHands for $100 Million</h2>
+<p>Micro1 is acquiring open-source coding agent startup OpenHands for more than $100 million, primarily through stock that values Micro1 at $8 billion. The transaction integrates OpenHands' coding tools with Micro1's data sales operations to supply valuable training data to frontier artificial intelligence developers.</p><p>Co-founded in 2024, OpenHands will offer subsidized or free access to its coding products and tokens for users who opt in to sharing their interaction data. OpenHands co-founders Robert Brennan and Graham Neubig will join Micro1 following the acquisition, which includes retention packages and performance bonuses.</p>
+<p>Dec 21 · <a href="https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12">businessinsider.com</a></p>
+<br clear="all" />
+
 <h2>Prozo Raises Rs 330 Crore in Series C Funding Led by L Catterton</h2>
 <p>Gurugram-based supply chain and logistics startup Prozo has raised Rs 330 crore in a Series C funding round led by global consumer-focused investment firm L Catterton, with participation from Oister Global. The company plans to use the fresh capital to expand its operations and strengthen its integrated fulfillment solutions.</p><p>Founded by Ashvini Jakhar, Prozo operates a network of over 70 fulfillment centers across India, offering warehousing, inventory management, and logistics aggregation through a proprietary full-stack platform. The investment highlights growing demand among consumer brands and retailers for omnichannel distribution and third-party fulfillment services.</p>
 <p>Dec 21 · <a href="https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489">entrackr.com</a></p>
@@ -80,12 +85,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30865"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2007bf4fa8f1b815ac24ce%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Spectral Labs has raised $27 million in total funding, including a $20 million Series A led by Khosla Ventures, to advance physical engineering design with artificial intelligence. The San Francisco-based startup simultaneously launched Quartz, a computer-aided design environment built specifically for multiple AI agents to collaboratively edit hardware components in parallel.</p><p>Coordinated by founders Rahul Iyer, Rohan Iyer, and Pranav Parthasarathy, the 15-person startup aims to modernize mechanical engineering workflows and bolster domestic manufacturing. While targeting early-stage tech companies to overcome traditional industry inertia, the company plans to allocate its fresh capital toward expanding its research, development, and engineering teams.</p>
 <p>Dec 21 · <a href="https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12">businessinsider.com</a> | <a href="https://www.webwire.com/ViewPressRel.asp?aId=365461">webwire.com</a></p>
-<br clear="all" />
-
-<h2>QuamCore Raises $34 Million Series A Extension for Quantum Computing</h2>
-<a name="story-30863"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F953525674%2Fphoto%2Fbusinessmen-shaking-hands.jpg%3Fs%3D612x612%26w%3Dgi%26k%3D20%26c%3DHbF0cthh5EgIA-2xlTsUfWpZxZRXn80VT_eTNvA-W6A%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Superconducting quantum computer developer QuamCore has secured a $34 million Series A-1 funding extension led by Aleph, bringing its total capital raised to $69 million. The Israeli startup aims to scale quantum systems by reducing the number of cables between qubits and their control hardware.</p><p>The fresh capital accelerates QuamCore's timeline for a working 128-qubit system by three years to the end of 2027. Co-founder and CEO Alon Cohen noted that the company currently generates revenue through partnerships and may pursue a Series B funding round in the third quarter of 2027.</p>
-<p>Dec 21 · <a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph">axios.com</a></p>
 <br clear="all" />
 
 ---
