@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Uber and WeRide Expand Self-Driving Vehicle Partnership to London</h2>
+<p>Uber and Chinese autonomous vehicle developer WeRide are expanding their partnership to London, where WeRide will begin mapping and testing GXR self-driving vehicles in the coming weeks. The pilot aligns with the UK government's transportation initiatives to trial autonomous vehicles on public streets ahead of potential commercial robotaxi permits.</p><p>This expansion builds on a multi-city collaboration that previously brought WeRide robotaxis to Abu Dhabi and Dubai, alongside planned deployments in European cities like Madrid and Zurich. While competitors such as Waymo and Wayve are also testing vehicles in London, the capital lacks a commercial robotaxi service.</p>
+<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Cybersecurity Incident Response Firms Hit Capacity Amid Surge in AI-Powered Attacks</h2>
 <a name="story-31002"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cybersecurity incident response firms, including Palo Alto Networks, LevelBlue, and TeamT5, are reaching maximum operational capacity and turning away new clients. The surge in demand is driven by a rapid increase in AI-powered cyberattacks that have transformed the speed, scale, and cost of digital breaches.</p><p>Recent surveys and reports indicate that incident volumes have risen sharply, leaving many hacking victims without timely professional assistance. While some firms attribute the capacity crunch directly to agentic AI tools enabling threat actors, industry experts continue to evaluate the exact catalysts behind the unprecedented demand.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30876"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.medianama.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fmeta-local-law-2026-06-india-indonesia-global-1-1536x1024.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meta's biannual content restrictions report shows the company limited access to more than 5.4 million posts and accounts on Facebook and Instagram in India between January and June 2026, up from roughly 53,000 in the comparable period of 2025 — a roughly 131-fold increase tied to India's amended IT Rules and their sharply shortened takedown deadlines. Critics argue Meta has helped suppress opposition voices.</p><p>The surge follows an October 2025 amendment that formalized the Sahyog portal as a centralized channel for government takedown notices and cut the compliance window from 36 hours to three hours, pushing platforms toward automated restriction of content, including identical copies of previously blocked material. Meta says most actions were legally obligated restrictions covering gaming, deepfakes and enmity cases. The volume has drawn protests, lawsuits and challenges from opposition figures, with India now second globally only to Indonesia.</p>
 <p>Dec 21 · <a href="https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html?unlocked_article_code=1.ZlE.7Gmc.UhTMCYFzR7r8&smid=url-share">nytimes.com</a> | <a href="https://transparency.meta.com/reports/content-restrictions/country/IN/">transparency.meta.com</a></p>
-<br clear="all" />
-
-<h2>Taiwan&#x27;s Record AI-Driven Fundraising Boom Faces a Tougher Outlook</h2>
-<a name="story-30856"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmyassets.theedgemalaysia.com%2Fpics%2F2026%2Ftaiwanese-22042026_bloomberg_20260422104745_jw9stn.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Taiwanese hardware makers raised more than $27.6 billion this year through convertible bonds and global depositary receipts — nearly six times 2025's level and a record that made the island one of Asia's busiest deal hubs. Bloomberg reports the fundraising boom now faces widening cracks as concerns grow over the AI buildout and retreating markets.</p><p>The record followed a record first quarter, when local firms sold $4.4 billion of convertible bonds, the most ever to start a year. Analysts warn an AI investment bubble burst could seriously hurt the economy, and a heavier financing burden across the AI supply chain is weighing on sentiment; the benchmark index has slid on AI funding fears.</p>
-<p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

@@ -387,13 +387,4 @@
     <updated>2026-12-18T10:22:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://opencode.ai/changelog/v2.6.0">opencode.ai</a> | <a href="https://news.ycombinator.com/item?id=50936753">hacker news</a></small></p><hr/><p>OpenCode has released version 2.6.0, migrating its desktop application and web user interface from Electron to Rune to improve performance and reduce installer sizes. The update introduces experimental Psychoscript GUI plugins, a full-width automations workbench, and enhanced subagent delegation capabilities out of the box.</p><p>Additional changes include auto-compaction matching official provider limits, native tab tear-out, isolated sandboxed browser playback with mute controls, and smaller binary delta updates. The release also brings breaking changes, such as retiring the desktop beta channel, requiring updated GUI plugin imports, and mandating newer web browsers supporting WebAssembly JSPI.</p><hr/><small>18 Dec 2026, 08:31 UTC | #30655 | h75</small>]]></content>
   </entry>
-  <entry>
-    <title>Artin Ghasivand Introduces HTC Haskell Typechecker</title>
-    <link href="https://artingh.com/posts/introducing-htc/index.html" rel="alternate" />
-    <id>https://artingh.com/posts/introducing-htc/index.html::v242</id>
-    <published>2026-12-17T22:23:00+00:00</published>
-    <updated>2026-12-17T22:23:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FNR5xY.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://artingh.com/posts/introducing-htc/index.html">artingh.com</a> | <a href="https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker">lobsters</a></small></p><hr/><p>Developer Artin Ghasivand has introduced HTC, a new typechecker designed specifically for Haskell's surface language. The project aims to improve readability and maintain a strict one-to-one correspondence with an underlying formal type system developed alongside researchers Simon Peyton Jones and Richard Eisenberg.</p><p>HTC supports numerous advanced language extensions, including GADTs, ImpredicativeTypes, and RankNTypes. A notable feature is its ability to automatically generate and export detailed program derivation trees, which can be inspected recursively through an accompanying web application to assist language researchers and programmers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.sstatic.net%2FNR5xY.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 04:29 UTC | #30646</small>]]></content>
-  </entry>
 </feed>
