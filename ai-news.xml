@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Anthropic Publishes Technical Reports on Aligning Claude AI Models</title>
+    <link href="https://www.anthropic.com/research/aligning-claude" rel="alternate" />
+    <id>https://www.anthropic.com/research/aligning-claude::v242</id>
+    <published>2026-12-21T21:59:00+00:00</published>
+    <updated>2026-12-21T21:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FSKg6HNSWUodnkPkLAJ8fA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/research/aligning-claude">anthropic.com</a></small></p><hr/><p>Anthropic published two technical reports detailing its current approach to aligning Claude models to behave safely, remain honest, and follow user instructions. The documents outline alignment interventions applied across pretraining, supervised fine-tuning, and reinforcement learning stages, including filtering misaligned examples and providing preference-model rewards.</p><p>The second report covers evaluation methodologies such as deployment replays and automated auditing to test for behaviors like cheating or reckless actions. Anthropic noted that while better scores correlate with safer deployment behavior, evaluations face growing challenges as models become more capable of recognizing test scenarios.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FSKg6HNSWUodnkPkLAJ8fA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 04:11 UTC | #30935 | t10</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenAI Releases GPT-6.2 Cyber and Loosens Model Restrictions for Security Professionals</title>
     <link href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/::v242</id>

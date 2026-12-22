@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Publishes Technical Reports on Aligning Claude AI Models</h2>
+<a name="story-30935"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FSKg6HNSWUodnkPkLAJ8fA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic published two technical reports detailing its current approach to aligning Claude models to behave safely, remain honest, and follow user instructions. The documents outline alignment interventions applied across pretraining, supervised fine-tuning, and reinforcement learning stages, including filtering misaligned examples and providing preference-model rewards.</p><p>The second report covers evaluation methodologies such as deployment replays and automated auditing to test for behaviors like cheating or reckless actions. Anthropic noted that while better scores correlate with safer deployment behavior, evaluations face growing challenges as models become more capable of recognizing test scenarios.</p>
+<p>Dec 21 · <a href="https://www.anthropic.com/research/aligning-claude">anthropic.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Releases GPT-6.2 Cyber and Loosens Model Restrictions for Security Professionals</h2>
 <a name="story-30953"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkanerika.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHow-To-Build-Powerful-GPT-Models-04.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI released GPT-6.2 Cyber, a specialized cybersecurity model for vetted security teams participating in its Daybreak Red program. The model is designed to assist with automated red-teaming and vulnerability discovery, scoring significantly higher on benchmarks like ExploitBench Plus than competing frontier AI systems.</p><p>Alongside the new model, OpenAI is relaxing guardrails that previously limited security professionals from using its systems for defense. The company also announced plans to expand the Daybreak Blue tier and launch a specialized cryptography pilot program to address growing industry concerns over AI-driven exploits.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30842"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1X3hCS.img%3Fw%3D1920%26h%3D1080%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>LEXUGE has published a GitHub repository named robotic, which provides network configurations and rules designed to block known source networks associated with Anthropic. The open-source project has quickly garnered significant attention from system administrators and developers looking for automated network-level blocking solutions against specific AI scrapers.</p><p>The repository highlights a growing interest in network-level traffic management as website operators seek alternatives to standard robots.txt configurations. By targeting underlying source networks directly, tools like robotic offer more stringent controls over web crawlers and automated systems compared to traditional application-layer restrictions alone.</p>
 <p>Dec 20 · <a href="https://github.com/LEXUGE/robotic">github.com</a> | <a href="https://news.ycombinator.com/item?id=50976255">hacker news</a></p>
-<br clear="all" />
-
-<h2>Noetra Develops Sovereign Physical AI Models for Japan</h2>
-<a name="story-30816"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%252Fimages%252F7%252F6%252F0%252F5%252F13635067-2-eng-GB%252F06122da7a348-photo_SXM2026121800007457.jpg%3Ffit%3Dcover%26gravity%3Dfaces%26dpr%3D2%26quality%3Dmedium%26source%3Dnar-cms%26format%3Dauto%26width%3D780&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Japanese sovereign AI consortium Noetra has developed foundation models for robots and other physical artificial intelligence applications. Rolled out ahead of schedule, the initiative aims to provide widely usable domestic options rather than competing directly with frontier artificial intelligence systems in the United States and China.</p><p>Backed by companies such as SoftBank and Sony, the consortium focuses on practical, domestic implementations to support local industries. The newly released models are designed for quick iteration and broad integration, marking a significant milestone for Japan's collaborative push toward technological self-reliance in the robotics sector.</p>
-<p>Dec 20 · <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan">asia.nikkei.com</a></p>
 <br clear="all" />
 
 ---
