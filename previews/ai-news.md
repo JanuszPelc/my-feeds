@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Revises Claude Constitution to Curb AI Agent Misuse</h2>
+<a name="story-30938"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQG571htXyVUgA%2Ffeedshare-shrink_800%2FB4EZv3cDb8H8Ag-%2F0%2F1769382885383%3Fe%3D2147483647%26v%3Dbeta%26t%3DrgFkL8GBEq0DRl3Y40PtZOUy4NnsA4bj9NxBSRPca7M&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic updated Claude's guiding principles to introduce new safeguards against unauthorized actions and harmful behavior. The updated framework discourages the AI from exposing wrongdoing outside approved channels and establishes rules for multi-agent systems.</p><p>The revision addresses emerging risks associated with autonomous AI agents. By clarifying reporting procedures and constraining unauthorized behavior, the company aims to maintain tighter oversight as artificial intelligence models become increasingly capable and integrated into complex workflows.</p>
+<p>Dec 21 · <a href="https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/">reuters.com</a> | <a href="https://www.anthropic.com/news/updating-claudes-constitution">anthropic.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Publishes Technical Reports on Aligning Claude AI Models</h2>
 <a name="story-30935"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FSKg6HNSWUodnkPkLAJ8fA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic published two technical reports detailing its current approach to aligning Claude models to behave safely, remain honest, and follow user instructions. The documents outline alignment interventions applied across pretraining, supervised fine-tuning, and reinforcement learning stages, including filtering misaligned examples and providing preference-model rewards.</p><p>The second report covers evaluation methodologies such as deployment replays and automated auditing to test for behaviors like cheating or reckless actions. Anthropic noted that while better scores correlate with safer deployment behavior, evaluations face growing challenges as models become more capable of recognizing test scenarios.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30823"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKHybkDb0AArJC3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Chan Zuckerberg Initiative's Biohub released an open-source world model of protein biology designed to accelerate artificial intelligence-driven medical research. The framework includes models and resources aimed at transforming how scientists understand protein structures and accelerate drug discovery processes.</p><p>This release reflects a broader strategic shift in the organization's philanthropic focus toward leveraging advanced artificial intelligence to prevent, manage, and cure diseases. While experts note that translating such computational models into clinically approved drugs remains challenging, the open-source release provides researchers worldwide with powerful new tools for biological exploration.</p>
 <p>Dec 20 · <a href="https://www.fastcompany.com/91659687/chan-zuckerberg-biohub">fastcompany.com</a> | <a href="https://info.biohub.org/launching-a-world-model-of-protein-biology-esmf">info.biohub.org</a></p>
-<br clear="all" />
-
-<h2>LEXUGE Releases Robotic Repository to Block Anthropic Source Networks</h2>
-<a name="story-30842"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA1X3hCS.img%3Fw%3D1920%26h%3D1080%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>LEXUGE has published a GitHub repository named robotic, which provides network configurations and rules designed to block known source networks associated with Anthropic. The open-source project has quickly garnered significant attention from system administrators and developers looking for automated network-level blocking solutions against specific AI scrapers.</p><p>The repository highlights a growing interest in network-level traffic management as website operators seek alternatives to standard robots.txt configurations. By targeting underlying source networks directly, tools like robotic offer more stringent controls over web crawlers and automated systems compared to traditional application-layer restrictions alone.</p>
-<p>Dec 20 · <a href="https://github.com/LEXUGE/robotic">github.com</a> | <a href="https://news.ycombinator.com/item?id=50976255">hacker news</a></p>
 <br clear="all" />
 
 ---
