@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-22T00:52:00+00:00</updated>
+  <updated>2026-12-22T11:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Native Instruments Massive XL Review</title>
+    <link href="https://musictech.com/reviews/plug-ins/native-instruments-massive-xl/" rel="alternate" />
+    <id>https://musictech.com/reviews/plug-ins/native-instruments-massive-xl/::v242</id>
+    <published>2026-12-22T11:49:00+00:00</published>
+    <updated>2026-12-22T11:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fnative-instruments-massive-xl-revew-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/reviews/plug-ins/native-instruments-massive-xl/">musictech.com</a> | <a href="https://www.native-instruments.com/products/massive-xl">native-instruments.com</a></small></p><hr/><p>MusicTech reviews Massive XL, Native Instruments' successor to Massive X, judging it a strong contender in the crowded super-synth field alongside Serum 2, Pigments and Phase Plant. The synth's rich, room-shaking sound is praised, though the bundled 1000-plus presets skew towards grandiose rather than blendable tones.</p><p>New features include a Morpher grid and Animator with a Freeze mode, a redesigned single-oscillator page with waterfall wavetable display, custom wavetable import (without Serum-style editing), 100+ new wavetables, tidier modulation assignment, Mutate/Randomize tools, and a Generate function that analyses up to 30 seconds of audio plus stem separation to build presets — impressive but rarely matching the source. Full backwards compatibility with Massive X presets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fnative-instruments-massive-xl-revew-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 17:12 UTC | #31001</small>]]></content>
+  </entry>
   <entry>
     <title>Monocle Instruments Releases Sors Four-Voice West Coast Synthesizer Plugin</title>
     <link href="https://www.kvraudio.com/news/monocle-instruments-releases-sors---a-four-voice-west-coast-synthesiser-70757?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70757" rel="alternate" />

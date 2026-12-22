@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Native Instruments Massive XL Review</h2>
+<a name="story-31001"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fnative-instruments-massive-xl-revew-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MusicTech reviews Massive XL, Native Instruments' successor to Massive X, judging it a strong contender in the crowded super-synth field alongside Serum 2, Pigments and Phase Plant. The synth's rich, room-shaking sound is praised, though the bundled 1000-plus presets skew towards grandiose rather than blendable tones.</p><p>New features include a Morpher grid and Animator with a Freeze mode, a redesigned single-oscillator page with waterfall wavetable display, custom wavetable import (without Serum-style editing), 100+ new wavetables, tidier modulation assignment, Mutate/Randomize tools, and a Generate function that analyses up to 30 seconds of audio plus stem separation to build presets — impressive but rarely matching the source. Full backwards compatibility with Massive X presets.</p>
+<p>Dec 22 · <a href="https://musictech.com/reviews/plug-ins/native-instruments-massive-xl/">musictech.com</a> | <a href="https://www.native-instruments.com/products/massive-xl">native-instruments.com</a></p>
+<br clear="all" />
+
 <h2>Monocle Instruments Releases Sors Four-Voice West Coast Synthesizer Plugin</h2>
 <a name="story-30982"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsors-4-gated-grinds-cobalt-fx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Monocle Instruments has released Sors, a four-voice West Coast synthesizer plug-in for macOS and Windows. It combines component-level modeling of classic West Coast circuitry with a modular-style patch bay, offering a complex oscillator, dual low-pass gates with vactrol response, and an interactive waveform display functioning as an XY macro controller.</p><p>The plug-in features up to four voices with MPE support, multiple sequencers, drag-and-drop modulators, spring reverb, and various effects slots. It is available as a VST3, CLAP, and AU format with an introductory pricing offer through January 4, 2027, alongside a free demo and seven-day trial.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30813"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Finvisible-limiter-g2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A.O.M. has released version 1.18.11 of its audio plug-in suite, introducing important platform-specific improvements and bug fixes. Notable changes include a workaround for macOS host applications like Logic Pro and GarageBand where secondary pop-up menus became unresponsive, alongside enhanced compliance for the CLAP Validator tool.</p><p>Additional updates include reduced CPU load during undo history recording across all plug-ins, a fix for an Attack Time parameter bug in Invisible Limiter G2, and a Windows installer correction that resolves an issue where VCRedist components were accidentally deselected during setup.</p>
 <p>Dec 20 · <a href="https://www.kvraudio.com/news/a-o-m-updates-its-plug-ins-to-v1-18-11-70712?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70712">kvraudio.com</a> | <a href="https://support.aom-factory.jp/en/doc/000005/">support.aom-factory.jp</a></p>
-<br clear="all" />
-
-<h2>rncbc.org Updates Qtractor to v1.7.1 and Vee One Suite to v1.5.3 for Linux</h2>
-<p>rncbc.org has released Qtractor version 1.7.1 and Vee One Suite version 1.5.3 for GNU/Linux systems. The updates introduce several bug fixes, enhanced audio and MIDI editing capabilities, VST3 and CLAP plugin compliance improvements, and new preset and slot management options.</p><p>Both applications are free, open-source software distributed under the GNU General Public License. Qtractor adds a local thumbnail view, improved MP3 length estimation, and an updated CLAP library, while the Vee One Suite features preset improvements and bug fixes for its software instruments.</p>
-<p>Dec 19 · <a href="https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70700">kvraudio.com</a> | <a href="https://www.rncbc.org/drupal/node/2999">rncbc.org</a></p>
 <br clear="all" />
 
 ---
