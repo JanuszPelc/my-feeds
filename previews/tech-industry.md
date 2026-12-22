@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>X Removes Post View Counts from Main Feed and Plans Further Metric Reductions</h2>
+<a name="story-30959"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.entrepreneur.com%2Fcontent%2F3x2%2F2000%2F1696343761-X-Rebrand-Lawsuit-Elon-Musk.jpg%3Fformat%3Dpjeg%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Social media platform X has removed public view counts from its main feed, with owner Elon Musk announcing plans to strip all engagement metrics from timelines by default. Musk defended the change as a way to reduce visual clutter, reversing his own decision from December 2022 to introduce view counts.</p><p>The update drew sharp criticism from users who argue the removal diminishes platform transparency and helps conceal unpopular posts from being publicly scrutinized. While engagement data remains accessible by clicking into individual posts, critics contend that hiding metrics by default manipulates public perception and obscures true trend visibility.</p>
+<p>Dec 21 · <a href="https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/">hollywoodreporter.com</a></p>
+<br clear="all" />
+
 <h2>Slate Auto Starts Production of Low-Cost Analog EV Pickup Truck</h2>
 <a name="story-30954"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.carbuzzimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F04%2F2026-slate-truck-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>EV startup Slate Auto has begun production of its minimalist, low-cost electric pickup truck at a former printing facility in Indiana. Backed by high-profile investors including Jeff Bezos, the company aims to offer a customizable, stripped-down vehicle starting at $24,950 without standard features like power windows or a central infotainment screen.</p><p>The truck utilizes a simplified design featuring around 800 parts and customizable vinyl wraps instead of a traditional paint shop. Slate Auto is targeting an annual production capacity of 150,000 vehicles by late 2027, though the timeline for initial customer deliveries remains unconfirmed as production ramps up in Warsaw.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30808"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2023%2F09%2F22%2F11%2F30%2Findia-map-8268866_1280.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>IT hiring for recent graduates across multiple Indian universities experienced a sharp decline during the 2026 recruitment cycle, with placement drops ranging from roughly 15 percent to as high as 50 percent. Placement officers attribute the downturn to the growing adoption of artificial intelligence in software development.</p><p>This contraction threatens a sector that has served as a primary avenue for upward economic mobility in India for three decades. The mounting evidence of reduced entry-level opportunities highlights broader anxieties among young workers regarding automation and job displacement across the global technology industry.</p>
 <p>Dec 20 · <a href="https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yovar5/young_people_fear_ai_is_taking_their_jobs/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50969502">hacker news</a></p>
-<br clear="all" />
-
-<h2>Shenzhen Operates AI-Powered Wastewater Plant with Minimal Staff</h2>
-<a name="story-30801"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9ePxXvB6JJg%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Shenzhen features a fully automated underground wastewater plant capable of treating 100,000 tons of sewage daily while operating with a staff of just seven on-site workers. The facility highlights significant advancements in water technology and automation across China.</p><p>Similar high-tech installations are rolling out nationwide as part of a broader push into digital utilities and smart infrastructure. These facilities leverage artificial intelligence and robotics to optimize operations and reduce manpower requirements in municipal services.</p>
-<p>Dec 20 · <a href="https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471">ft.com</a></p>
 <br clear="all" />
 
 ---

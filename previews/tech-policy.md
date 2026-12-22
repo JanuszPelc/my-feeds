@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>U.S. House Passes AI Chip Export Control Bills Following Nvidia Scandal</h2>
+<p>The U.S. House of Representatives unanimously passed a bipartisan package of export control bills designed to restrict China's access to advanced artificial intelligence chips. Sent to President Donald Trump's desk, the legislation combines measures to codify export bans, block chipmaking equipment sales, and enhance diversion detection.</p><p>Legislative momentum surged following revelations regarding Nvidia CEO Jensen Huang and a suspected Chinese spy. Lawmakers advanced the package after National Defense Authorization Act negotiations stalled, capping a period of intense congressional scrutiny over federal enforcement of technology export policies and national security safeguards.</p>
+<p>Dec 21 · <a href="https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>Proton Releases Privacy-Focused Translation Service</h2>
 <a name="story-30932"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdownload-1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Proton has released Proton Translate, a privacy-focused online translation service supporting 75 languages. The tool translates text, images, and documents including PDFs and Word files while utilizing browser-side encryption to ensure user data is not stored or used for training AI models.</p><p>The service features multiple translation modes and styles, a developer API, and usage limits ranging from 2,000 to 10,000 characters based on account types. Proton built the platform to handle sensitive internal documents securely without relying on conventional third-party translation providers.</p>
@@ -84,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30798"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2FGettyImages-1234626394.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New York Governor Kathy Hochul announced plans to veto a statewide bill banning surveillance pricing, a practice where companies use personal data to charge consumers varying rates. Hochul contended that while consumers need protection, honest businesses should still be permitted to offer genuine discounts.</p><p>This decision removes a major hurdle for New York City’s municipal surveillance pricing ban, enacted in December and set to take effect in late 2027. A statewide prohibition would have preempted local rules, but negotiations over the governor's proposed legislative amendments ultimately collapsed.</p>
 <p>Dec 19 · <a href="https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>MIT + NO CLAUDE License (MITNC-1.0) Released</h2>
-<a name="story-30802"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUMIG4KnM8xw%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The MIT + NO CLAUDE License (MITNC-1.0) is a new source-available license that provides MIT-style permissive terms for everyone while explicitly excluding Anthropic, PBC. Created in response to Anthropic's restrictions on public AI pretraining research, the license prohibits the company and its affiliates from using covered code, research, and datasets.</p><p>Independent developers and third-party companies retain full freedom to use, modify, and distribute licensed works. Because the Open Source Definition forbids restrictions targeting specific organizations, MITNC-1.0 is classified as source-available rather than official open source. The repository provides instructions for adopting the license and blocking Anthropic crawlers on self-hosted sites.</p>
-<p>Dec 19 · <a href="https://github.com/the-shop/mitnc">github.com</a> | <a href="https://news.ycombinator.com/item?id=50966598">hacker news</a></p>
 <br clear="all" />
 
 ---
