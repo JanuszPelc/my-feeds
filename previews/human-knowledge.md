@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Kirill Bobrov on Filtering Out Tech Industry Hype and Trend-Chasing</h2>
+<a name="story-31019"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.thefinancialbrand.com%2Fuploads%2F2024%2F12%2Fhype-cycle-for-artificial-intelligence-2024-620x588.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software engineer Kirill Bobrov argues that constant trend-chasing and consuming online tech content distracts professionals and reduces productivity. He critiques the low signal-to-noise ratio in modern technical media, which is increasingly saturated with rushed commentary, vendor marketing, and low-quality AI-generated spam that quickly becomes outdated.</p><p>Bobrov advises developers to aggressively prune their news feeds, wait weeks before adopting new tools, and rely on personal testing rather than unverified benchmarks. Building technical confidence through direct experimentation helps engineers develop genuine expertise instead of depending on borrowed opinions and social media hype.</p>
+<p>Dec 22 · <a href="https://luminousmen.com/post/the-joy-of-missing-out/">luminousmen.com</a> | <a href="https://lobste.rs/s/givqzm/joy_missing_out">lobsters</a></p>
+<br clear="all" />
+
 <h2>Stanford Study Finds Venture Capitalists Move Faster and Take Smaller Stakes</h2>
 <a name="story-30952"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FRelaxed-Lounge-Chair-Break.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A new study tracking institutional venture capitalists reveals that investment firms now move significantly faster, conduct less due diligence, and target smaller ownership stakes than they did a decade ago. The follow-up survey polled over 1,200 investors to measure how industry practices have shifted since 2016.</p><p>The average deal now closes in 55 days with 70 hours of due diligence, compared to 83 days and 118 hours previously, while target ownership has dropped from 23% to 13%. Despite these smaller initial stakes, shifts in startup longevity mean individual positions can still generate massive financial returns.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30737"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21vw9q%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4f780e9c-1a0b-490b-aaa8-5d6f6b075dc5_1408x1408.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a new essay, investor and author Elad Gil examines the exponential compounding of artificial intelligence capabilities, contrasting rapid advancements by frontier labs with slower societal adoption and communication. He argues that 2027 will bring massive structural changes, dividing organizations between accelerated early adopters and traditional institutions.</p><p>The post forecasts the rise of default agentic swarms, increased cyber security threats driven by accessible nation-state-level capabilities, and sudden inflection points across scientific disciplines like biology and mathematics. Gil also emphasizes the importance of matching exponential valuations to genuinely exponential companies during this period of high turbulence.</p>
 <p>Dec 19 · <a href="https://blog.eladgil.com/p/ai-10x-in-2027">blog.eladgil.com</a></p>
-<br clear="all" />
-
-<h2>Colossal Biosciences Faces Scrutiny Over Dire Wolf Genetic Edits</h2>
-<a name="story-30751"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.siliconhillsnews.com%2Fwp-content%2Fuploads%2F2025%2F04%2FBenLamm_DW-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A recent New York Times investigation challenges Colossal Biosciences' claims regarding its debut of three "dire wolves" last year. Patent filings indicate that two of the animals contain only five genetic edits derived from domestic dogs rather than ancient dire wolf DNA, contradicting the startup's narrative of species revival.</p><p>The report also reveals health complications in a third cloned wolf and a previously undisclosed sibling that died shortly after birth. Meanwhile, Colossal recently sued a former co-inventor for alleged trade secret theft and unveiled a separate venture, Warhound, focused on engineering enhanced working dogs for military and police use.</p>
-<p>Dec 19 · <a href="https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/">techcrunch.com</a> | <a href="https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html">nytimes.com</a></p>
 <br clear="all" />
 
 ---
