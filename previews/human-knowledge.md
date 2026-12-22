@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Joseph Cox Discusses Rise of AI-Generated Messages on Messaging Apps</h2>
+<a name="story-31011"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2023%2F08%2F404-joseph-01-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Joseph Cox, a journalist at 404 Media, details how sources and acquaintances have increasingly sent him AI-generated messages and news tips over secure messaging apps like Signal. He notes that these communications are easily recognizable by their robotic phrasing, distinctive emdashes, and overly formal templates.</p><p>Cox argues that using artificial intelligence to communicate in personal messaging spaces feels dismissive and damages human connection. Although individuals might turn to chatbots out of intimidation or uncertainty, the practice alienates recipients and degrades platforms that were previously free from automated outreach.</p>
+<p>Dec 22 · <a href="https://www.404media.co/please-stop-talking-to-me-with-ai/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=51006986">hacker news</a></p>
+<br clear="all" />
+
 <h2>Kirill Bobrov on Filtering Out Tech Industry Hype and Trend-Chasing</h2>
 <a name="story-31019"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.thefinancialbrand.com%2Fuploads%2F2024%2F12%2Fhype-cycle-for-artificial-intelligence-2024-620x588.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software engineer Kirill Bobrov argues that constant trend-chasing and consuming online tech content distracts professionals and reduces productivity. He critiques the low signal-to-noise ratio in modern technical media, which is increasingly saturated with rushed commentary, vendor marketing, and low-quality AI-generated spam that quickly becomes outdated.</p><p>Bobrov advises developers to aggressively prune their news feeds, wait weeks before adopting new tools, and rely on personal testing rather than unverified benchmarks. Building technical confidence through direct experimentation helps engineers develop genuine expertise instead of depending on borrowed opinions and social media hype.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30775"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent science roundup highlights new research showing that temperament and personality traits in dogs, such as boldness and sociability, share underlying genetic networks with humans. Other featured studies examine Neanderthal mortuary practices, bioluminescent wood engineering, and mortality rates among heavy metal musicians.</p><p>By sequencing the genomes of over a thousand retrievers, scientists linked canine behavioral patterns to human temperament gene sets. Additional research investigated cut marks on ancient Neanderthal bones, fungal colonization of structural wood for lighting, and data debunking the myth of higher mortality risks for rock drummers.</p>
 <p>Dec 19 · <a href="https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Elad Gil Outlines AI Predictions and 2027 Acceleration Trends</h2>
-<a name="story-30737"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21vw9q%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4f780e9c-1a0b-490b-aaa8-5d6f6b075dc5_1408x1408.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In a new essay, investor and author Elad Gil examines the exponential compounding of artificial intelligence capabilities, contrasting rapid advancements by frontier labs with slower societal adoption and communication. He argues that 2027 will bring massive structural changes, dividing organizations between accelerated early adopters and traditional institutions.</p><p>The post forecasts the rise of default agentic swarms, increased cyber security threats driven by accessible nation-state-level capabilities, and sudden inflection points across scientific disciplines like biology and mathematics. Gil also emphasizes the importance of matching exponential valuations to genuinely exponential companies during this period of high turbulence.</p>
-<p>Dec 19 · <a href="https://blog.eladgil.com/p/ai-10x-in-2027">blog.eladgil.com</a></p>
 <br clear="all" />
 
 ---

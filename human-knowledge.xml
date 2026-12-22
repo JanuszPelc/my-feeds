@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-22T10:52:00+00:00</updated>
+  <updated>2026-12-22T14:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Joseph Cox Discusses Rise of AI-Generated Messages on Messaging Apps</title>
+    <link href="https://www.404media.co/please-stop-talking-to-me-with-ai/" rel="alternate" />
+    <id>https://www.404media.co/please-stop-talking-to-me-with-ai/::v242</id>
+    <published>2026-12-22T14:01:00+00:00</published>
+    <updated>2026-12-22T14:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2023%2F08%2F404-joseph-01-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/please-stop-talking-to-me-with-ai/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=51006986">hacker news</a></small></p><hr/><p>Joseph Cox, a journalist at 404 Media, details how sources and acquaintances have increasingly sent him AI-generated messages and news tips over secure messaging apps like Signal. He notes that these communications are easily recognizable by their robotic phrasing, distinctive emdashes, and overly formal templates.</p><p>Cox argues that using artificial intelligence to communicate in personal messaging spaces feels dismissive and damages human connection. Although individuals might turn to chatbots out of intimidation or uncertainty, the practice alienates recipients and degrades platforms that were previously free from automated outreach.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2023%2F08%2F404-joseph-01-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 19:13 UTC | #31011</small>]]></content>
+  </entry>
   <entry>
     <title>Kirill Bobrov on Filtering Out Tech Industry Hype and Trend-Chasing</title>
     <link href="https://luminousmen.com/post/the-joy-of-missing-out/" rel="alternate" />
@@ -215,14 +224,5 @@
     <updated>2026-12-17T20:47:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777861%2Foriginal%2Ffile-20261210-62-83smht.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597">theconversation.com</a></small></p><hr/><p>Two statistical ratios with identical mathematical meanings can create vastly different psychological impressions depending on how they are framed. Research shows that numbers expressed as big ratios greater than one feel significantly more extreme than their reciprocal small ratios bounded between zero and one.</p><p>In experiments examining ratio interpretation and spatial estimation, participants consistently judged big ratios as representing larger differences and compressed them on a mental scale. This framing effect impacts public understanding in fields like health and politics, suggesting communicators should provide both perspectives or raw data.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777861%2Foriginal%2Ffile-20261210-62-83smht.png%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 02:27 UTC | #30628</small>]]></content>
-  </entry>
-  <entry>
-    <title>Study Traces Early Human Migration and Disappearance in Southern Arabia</title>
-    <link href="https://theconversation.com/some-early-humans-left-africa-100-000-years-ago-then-they-suddenly-disappeared-295630" rel="alternate" />
-    <id>https://theconversation.com/some-early-humans-left-africa-100-000-years-ago-then-they-suddenly-disappeared-295630::v242</id>
-    <published>2026-12-17T19:12:00+00:00</published>
-    <updated>2026-12-17T19:12:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F769397%2Foriginal%2Ffile-20261101-64-64kh3b.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/some-early-humans-left-africa-100-000-years-ago-then-they-suddenly-disappeared-295630">theconversation.com</a> | <a href="https://doi.org/10.1126/science.aeg9511">doi.org</a></small></p><hr/><p>A new study published in Science uses advanced luminescence dating to analyze undisturbed Nubian stone tools found in southern Oman. The researchers determined that modern humans occupied the region between 109,000 and 95,000 years ago, representing an early, stalled migration out of Africa.</p><p>As the regional climate dried out and grasslands vanished, these isolated populations disappeared without leaving genetic ancestry in modern humans, though some interbred with Neanderthals. The findings highlight how early human expansions required sustained access to water and reliable stone sources to endure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F769397%2Foriginal%2Ffile-20261101-64-64kh3b.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 01:19 UTC | #30614</small>]]></content>
   </entry>
 </feed>

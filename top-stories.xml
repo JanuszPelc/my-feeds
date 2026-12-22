@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-22T17:23:00+00:00</updated>
+  <updated>2026-12-22T19:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Anthropic Reports Results of Its 14-Day Waiting Period on AI Self-Improvement Research</title>
+    <link href="https://www.anthropic.com/news/piloting-a-speed-limit" rel="alternate" />
+    <id>https://www.anthropic.com/news/piloting-a-speed-limit::v242</id>
+    <published>2026-12-22T19:11:00+00:00</published>
+    <updated>2026-12-22T19:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.ainvest.com%2Fnews%2Fvisual%2Fvisual_components%2Fimg_b56c438243e438a5-a75ee47630b9.png%3Fformat%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.anthropic.com/news/piloting-a-speed-limit">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yqlzou/anthropic_shares_details_on_delaying_the_use_of/">r/singularity</a></small></p><hr/><p>Anthropic completed its first pilot waiting period, delaying use of its newly trained Model 8 for 14 days for capabilities research while permitting safety work. The company estimates only 0.3% of Model 8's compute usage went to paused capabilities work, versus roughly 12% for Model 7 in its first 14 days — a reduction of about 98%. Violations found were minor and unintentional.</p><p>The policy barred Model 8 from compute-multiplier research, training speedups like kernel writing, new RL environments and datasets, and directing other models to such work, enforced mainly by staff attestations, AI agent checks and a small adjudication team. Lessons covered distinguishing frontier-advancing models, keeping allowed research out of training data, and possible compartment-based rules and red-teaming. A redacted policy is published; future waits or stricter rules may follow.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.ainvest.com%2Fnews%2Fvisual%2Fvisual_components%2Fimg_b56c438243e438a5-a75ee47630b9.png%3Fformat%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 19:11 UTC | #30984 | t94</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Expects Meaningful Recursive Self-Improvement by Mid-2027</title>
     <link href="https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?accessToken=zwAAAaM1Hb2QkdOuZp5L77BOdNOwxYZgrkeWtwE.MEUCIQD17_tgRw_YYKHD27bd8rEnk3jcDmUVZV075H5ShTs9VgIgGBA8J9uZFTs-Kz2M5C-RJ_E0VRTdIdlgNp73vkniRRY&amp;segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902" rel="alternate" />
