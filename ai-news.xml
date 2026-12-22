@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-22T08:07:00+00:00</updated>
+  <updated>2026-12-22T09:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -11,9 +11,9 @@
     <link href="https://www.jonat.li/writing/share-your-traces" rel="alternate" />
     <id>https://www.jonat.li/writing/share-your-traces::v242</id>
     <published>2026-12-21T22:20:00+00:00</published>
-    <updated>2026-12-21T22:20:00+00:00</updated>
+    <updated>2026-12-22T09:06:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.aiplusinfo.com%2Fwp-content%2Fuploads%2F2026%2F02%2FAnthropic-Unveils-Autonomous-AI-Agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.jonat.li/writing/share-your-traces">jonat.li</a> | <a href="https://news.ycombinator.com/item?id=50997088">hacker news</a></small></p><hr/><p>After Anthropic announced safeguards blocking use of its models to pretrain new LLMs — covering pretraining data, tokenizers, architectures, optimizers and scaling starting with its next Opus model — some users cancelled their plans. Jonathan Li argues the pragmatic move is to keep the subscription and publish coding-agent traces, which he contends narrows the frontier labs' lead more than cancelling, by closing the real-world data gap with open labs.</p><p>Li says Anthropic is not obligated to permit every use or release its models, but considers concentrating control over what frontier intelligence can be used for in a few people's hands dangerous, arguing consolidation of intelligence will affect livelihoods more than prior corporate consolidations. As a concrete step he launched commontraces, a site for uploading coding traces under a CC0 license.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.aiplusinfo.com%2Fwp-content%2Fuploads%2F2026%2F02%2FAnthropic-Unveils-Autonomous-AI-Agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 07:58 UTC | #30979</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.jonat.li/writing/share-your-traces">jonat.li</a> | <a href="https://news.ycombinator.com/item?id=50997088">hacker news</a></small></p><hr/><p>After Anthropic announced safeguards blocking use of its models to pretrain new LLMs — covering pretraining data, tokenizers, architectures, optimizers and scaling starting with its next Opus model — some users cancelled their plans. Jonathan Li argues the pragmatic move is to keep the subscription and publish coding-agent traces, which he contends narrows the frontier labs' lead more than cancelling, by closing the real-world data gap with open labs.</p><p>Li says Anthropic is not obligated to permit every use or release its models, but considers concentrating control over what frontier intelligence can be used for in a few people's hands dangerous, arguing consolidation of intelligence will affect livelihoods more than prior corporate consolidations. As a concrete step he launched commontraces, a site for uploading coding traces under a CC0 license.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.aiplusinfo.com%2Fwp-content%2Fuploads%2F2026%2F02%2FAnthropic-Unveils-Autonomous-AI-Agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 07:58 UTC | #30979 | h59</small>]]></content>
   </entry>
   <entry>
     <title>Meta Announces Muse Network for AI Agent Collaboration</title>

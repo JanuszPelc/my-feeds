@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Monocle Instruments Releases Sors Four-Voice West Coast Synthesizer Plugin</h2>
+<a name="story-30982"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsors-4-gated-grinds-cobalt-fx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Monocle Instruments has released Sors, a four-voice West Coast synthesizer plug-in for macOS and Windows. It combines component-level modeling of classic West Coast circuitry with a modular-style patch bay, offering a complex oscillator, dual low-pass gates with vactrol response, and an interactive waveform display functioning as an XY macro controller.</p><p>The plug-in features up to four voices with MPE support, multiple sequencers, drag-and-drop modulators, spring reverb, and various effects slots. It is available as a VST3, CLAP, and AU format with an introductory pricing offer through January 4, 2027, alongside a free demo and seven-day trial.</p>
+<p>Dec 22 · <a href="https://www.kvraudio.com/news/monocle-instruments-releases-sors---a-four-voice-west-coast-synthesiser-70757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70757">kvraudio.com</a> | <a href="https://monocle.fm/">monocle.fm</a></p>
+<br clear="all" />
+
 <h2>James H Ball Releases osci-motion for Oscilloscope Motion Graphics and Music Videos</h2>
 <a name="story-30934"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fosci-motion_interface.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>osci-motion is a new standalone app by James H Ball for Windows, macOS and Linux that creates motion graphics and music videos drawn on an oscilloscope by sound. Users build scenes from shapes, text, SVGs, images, videos and 3D models, animate them on a tempo-synced timeline, and the app renders the scene as stereo audio that draws the picture on an oscilloscope.</p><p>A software oscilloscope simulation — the same one used in the developer's sosci — is built in, so no hardware is required, though output can also drive a real oscilloscope or RGB laser via an audio interface, or export video and WAV. Features include solid objects, shadow-casting lights, mirrors, modulators, GIF/Lottie/Lua import, and live video from Syphon, Spout or Blender. Priced at $79, with a $59 launch sale until 8 January.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>rncbc.org Updates Qtractor to v1.7.1 and Vee One Suite to v1.5.3 for Linux</h2>
 <p>rncbc.org has released Qtractor version 1.7.1 and Vee One Suite version 1.5.3 for GNU/Linux systems. The updates introduce several bug fixes, enhanced audio and MIDI editing capabilities, VST3 and CLAP plugin compliance improvements, and new preset and slot management options.</p><p>Both applications are free, open-source software distributed under the GNU General Public License. Qtractor adds a local thumbnail view, improved MP3 length estimation, and an updated CLAP library, while the Vee One Suite features preset improvements and bug fixes for its software instruments.</p>
 <p>Dec 19 · <a href="https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70700">kvraudio.com</a> | <a href="https://www.rncbc.org/drupal/node/2999">rncbc.org</a></p>
-<br clear="all" />
-
-<h2>Bedroom Producers Blog Publishes 2026 Free Reverb Plugin Roundup</h2>
-<p>Tomislav Zlatic has published a curated roundup detailing eight free reverb plugins available for music producers in 2026. The selection highlights various software tools designed to offer professional-grade spatial effects and ambient processing without any financial cost to the user.</p><p>The featured software includes major updates like Valhalla Supermassive 6.0, Variety of Sound epicVerb mkII, Sweet Audio Scintillate, and the author's proprietary BPB Microspace plugin. These tools provide producers with a diverse array of digital and algorithmic acoustic simulation options for modern mixing workflows.</p>
-<p>Dec 19 · <a href="https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/">bedroomproducersblog.com</a></p>
 <br clear="all" />
 
 ---
