@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Hewa Network Investigation Links Chinese Operatives to Compromised Intercept Tip Line</h2>
+<a name="story-30965"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-cloudblog-publish%2Fimages%2Fstealth-mode-china-fig1_ktdz.max-1600x1600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An investigation by the Hewa Network revealed that Chinese state-affiliated operatives compromised the confidential Signal tip line of U.S. news outlet The Intercept for several months. Posing as whistleblowers, researchers tracked the perpetrators to a base in London using custom network tools and a GPS-bugged hard drive.</p><p>The operation relied on Simplified Chinese system languages, specific timezones, and tactics designed to obtain U.S. intelligence documents. Drop Site News previously reported on the tip line hijacking in July, but the new findings provide detailed technical and physical attribution linking the breach to Chinese intelligence activities.</p>
+<p>Dec 22 · <a href="https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html">hewa.is</a></p>
+<br clear="all" />
+
 <h2>Stefano Marinelli Explores NetBSD Virtualization with Xen, NVMM, and ZFS</h2>
 <a name="story-30972"><img src="https://wsrv.nl/?url=https%3A%2F%2Fm00nbsd.net%2FQemuNetBSD.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Stefano Marinelli outlines how to use NetBSD as a virtualization host by combining QEMU with the native NVMM accelerator or by running NetBSD as a Xen dom0. The guide explores setting up guest environments and managing virtual machine disk storage.</p><p>The article demonstrates using ZFS volumes for guest disks, enabling snapshots, replication, and backup workflows via zfs send and receive. Marinelli details practical configuration steps for both virtualization approaches on NetBSD 11.1.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30795"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fq%2Fquoll00%2F20220812%2F20220812065541.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Prosody Team published an informational guide regarding channel binding, a security feature that cryptographically ties authentication to a TLS connection to detect man-in-the-middle attacks. Recent updates to clients like Conversations have enabled channel binding by default, prompting users and operators to understand its requirements and operational constraints.</p><p>Channel binding functions automatically in Prosody 13.0 and later under default configurations, provided TLS termination and credential verification occur directly within the server rather than via external services. While it provides robust protection against certificate compromises, deployments utilizing external authentication or proxy offloading may require configuration adjustments or disabling the requirement in client applications.</p>
 <p>Dec 19 · <a href="https://blog.prosody.im/channel-binding/">blog.prosody.im</a> | <a href="https://lobste.rs/s/vvvp9q/xmpp_channel_binding">lobsters</a></p>
-<br clear="all" />
-
-<h2>Wall Street Journal Reports Surge in AI-Assisted Cyberattacks and Executive Precautions</h2>
-<a name="story-30763"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techbuzz.ai%2Fcdn-cgi%2Fimage%2Fwidth%3D1200%2Cheight%3D1200%2Cquality%3D80%2Cformat%3Dauto%2Cfit%3Dcover%2Fhttps%3A%2F%2Fcharming-card-d91ad3487b.media.strapiapp.com%2Ffile_3bc0039545.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amid a sharp increase in cyberattacks, corporate executives are adopting unconventional defensive measures, including hiring professional negotiators and printing critical company records on physical paper. According to cybersecurity firm CrowdStrike, AI-assisted intrusions surged significantly between July and November, reflecting a dramatic escalation in automated digital threats.</p><p>The findings highlight growing concern among corporate leadership regarding sophisticated threat actors and autonomous attack frameworks. Security experts note that the volume of such incidents far exceeds public disclosures, prompting businesses to reassess their operational security and contingency planning against modern cyber risks.</p>
-<p>Dec 19 · <a href="https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?st=oiByEH&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yoyjky/wsj_says_ceos_are_panicking_over_the_spike_in/">r/cybersecurity</a></p>
 <br clear="all" />
 
 ---
