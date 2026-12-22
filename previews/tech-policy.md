@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Congress Passes Death Bets Act to Ban Prediction Market Wagers on Death and War</h2>
+<a name="story-30967"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2026%2F03%2FIMG_4280-1024x747.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The United States Congress approved the Death Bets Act, legislation designed to prohibit federally regulated prediction markets from offering wagers related to death, war, terrorism, and military operations. The measure targets platforms such as Kalshi and Polymarket following heightened scrutiny over controversial contracts tied to global conflicts.</p><p>The bill follows growing concern over insider trading and speculative betting on sensitive geopolitical events, including military actions involving Venezuela and Iran. Lawmakers and prosecutors have increasingly scrutinized users exploiting confidential government information for financial gain on prediction markets, prompting bipartisan support for strict federal prohibitions on such contracts.</p>
+<p>Dec 22 · <a href="https://www.bbc.com/news/articles/c6y88941pj2vo">bbc.com</a></p>
+<br clear="all" />
+
 <h2>U.S. House Passes AI Chip Export Control Bills Following Nvidia Scandal</h2>
 <p>The U.S. House of Representatives unanimously passed a bipartisan package of export control bills designed to restrict China's access to advanced artificial intelligence chips. Sent to President Donald Trump's desk, the legislation combines measures to codify export bans, block chipmaking equipment sales, and enhance diversion detection.</p><p>Legislative momentum surged following revelations regarding Nvidia CEO Jensen Huang and a suspected Chinese spy. Lawmakers advanced the package after National Defense Authorization Act negotiations stalled, capping a period of intense congressional scrutiny over federal enforcement of technology export policies and national security safeguards.</p>
 <p>Dec 21 · <a href="https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html">cnbc.com</a></p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Russian National Artem Revenskii Sentenced in US for ICS Hacking Spree</h2>
 <p>A US court sentenced 31-year-old Russian national Artem Revenskii to over eight years in prison for conspiring with the government-backed Sector16 hacking group. Revenskii admitted to targeting industrial control and SCADA systems at oil and gas facilities across the United States, Ukraine, and several European countries.</p><p>Arrested in the Dominican Republic in November 2025, Revenskii pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft. Prosecutors noted he funded SCADA intrusions, helped sell the group's malicious services, and operated a separate travel-site malware and hotel reservation fraud scheme.</p>
 <p>Dec 20 · <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">securityweek.com</a> | <a href="https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas">justice.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yo8bwp/russian_governmentbacked_hacker_sentenced_to_100/">r/technology</a></p>
-<br clear="all" />
-
-<h2>New York Governor Kathy Hochul Vetoes Statewide Surveillance Pricing Bill</h2>
-<a name="story-30798"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2025%2F06%2FGettyImages-1234626394.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>New York Governor Kathy Hochul announced plans to veto a statewide bill banning surveillance pricing, a practice where companies use personal data to charge consumers varying rates. Hochul contended that while consumers need protection, honest businesses should still be permitted to offer genuine discounts.</p><p>This decision removes a major hurdle for New York City’s municipal surveillance pricing ban, enacted in December and set to take effect in late 2027. A statewide prohibition would have preempted local rules, but negotiations over the governor's proposed legislative amendments ultimately collapsed.</p>
-<p>Dec 19 · <a href="https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
