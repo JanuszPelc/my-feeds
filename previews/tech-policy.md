@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Bloomberg Newsletter Analyzes US Congress AI Policy and Nvidia Antitrust Scrutiny</h2>
+<p>Bloomberg's Odd Lots newsletter examines recent legislative and regulatory actions concerning artificial intelligence, noting that US lawmakers have unanimously advanced strict chip export curbs while simultaneously facing pressure from Democratic lawmakers to prompt Department of Justice scrutiny over Nvidia's proposed acquisition of Hugging Face.</p><p>The commentary highlights a fragmented approach to federal artificial intelligence policy, describing legislative efforts as blunt tools applied to complex technological landscapes. These developments reflect growing bipartisan and regulatory anxiety regarding market consolidation and national security risks within the rapidly expanding artificial intelligence industry.</p>
+<p>Dec 22 · <a href="https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>White House AI Task Force Memo Maps Federal Laws for Cybercrime Accountability</h2>
 <p>The White House artificial intelligence task force is circulating an 18-page memo outlining federal laws that agencies can use to hold companies and users accountable for unlawful conduct involving AI. The document signals potential support for regulatory guardrails despite past administration pushback against binding requirements for frontier AI labs.</p><p>The enforcement map covers four specific areas: harms to children and families, financial crime, cyberattacks and critical infrastructure, and national security. It emphasizes that both firms designing products unlawfully and users deploying systems to break the law can face liability under existing statutes when investigator criteria are met.</p>
 <p>Dec 22 · <a href="https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020">politico.com</a></p>
@@ -83,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30886"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiwiki.com%2Fforum%2Fattachments%2F1770648237418-png.4183%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>China's artificial intelligence sector is experiencing a severe downturn as United States export controls on advanced chips and model distillation begin to widen the technological performance gap. The restrictions have significantly hindered domestic developers' ability to keep pace with increasingly powerful American AI models, dampening industry growth.</p><p>Market confidence has plummeted correspondingly, with shares of prominent Chinese AI startups such as Z.ai and MiniMax falling roughly 80 percent from their peak valuations. These setbacks highlight the deepening impact of foreign trade restrictions on China's high-tech ambitions and its long-term competitiveness in foundational AI development.</p>
 <p>Dec 21 · <a href="https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd">ft.com</a> | <a href="https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/">rhg.com</a></p>
-<br clear="all" />
-
-<h2>WSJ: Nvidia Urged Southeast Asian Customers to Remove Chinese Executives and Investors</h2>
-<a name="story-30870"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcellularstockpile.com%2Fwp-content%2Fuploads%2F2024%2F02%2FNVIDIA-Surpasses-Intel-in-Revenue-for-the-First-Time-in-History-Thanks-to-Its-AI-GPUs-img.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Wall Street Journal reporting says Nvidia, since last year, asked Southeast Asian customers to remove Chinese nationals from senior management and push out Chinese investors to lower the profile of ties to China, even as the company expanded regional sales through buyers with barely concealed China connections. Former global sales chief Jay Puri told his team Nvidia was "like a gun maker," not responsible for where its chips ended up.</p><p>The findings deepen scrutiny of a roughly $12 billion diversion case in which US prosecutors allege restricted AI chips reached China via front companies in Southeast Asia. The episode has drawn Puri, an Indian-American executive who joined Nvidia in Beijing visits signaling market commitment, into focus. Nvidia says the executive changes reflected one customer's long-term business plan; Singapore has since placed an inspector at Megaspeed, and shipments to the region were paused.</p>
-<p>Dec 21 · <a href="https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?st=2sd5n5&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ypvbco/nvidia_struck_gold_in_china_with_compliance/">r/technology</a></p>
 <br clear="all" />
 
 ---

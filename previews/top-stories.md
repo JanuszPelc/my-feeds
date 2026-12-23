@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Bloomberg Newsletter Analyzes US Congress AI Policy and Nvidia Antitrust Scrutiny</h2>
+<p>Bloomberg's Odd Lots newsletter examines recent legislative and regulatory actions concerning artificial intelligence, noting that US lawmakers have unanimously advanced strict chip export curbs while simultaneously facing pressure from Democratic lawmakers to prompt Department of Justice scrutiny over Nvidia's proposed acquisition of Hugging Face.</p><p>The commentary highlights a fragmented approach to federal artificial intelligence policy, describing legislative efforts as blunt tools applied to complex technological landscapes. These developments reflect growing bipartisan and regulatory anxiety regarding market consolidation and national security risks within the rapidly expanding artificial intelligence industry.</p>
+<p>Dec 23 · <a href="https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/computer-security.png" width="28" align="texttop" /> &nbsp;Anthropic Cyber Verification Program Requirements Affect Independent Security Audits</h2>
 <a name="story-31026"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagazine.pl%2Fwp-content%2Fuploads%2F2024%2F05%2FClaude.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An independent website developer recently reported that Anthropic's Claude assistant declined to assist with a cross-site scripting audit, pointing instead toward requirements for specialized security access. The interaction highlighted access hurdles faced by solo developers seeking to perform basic vulnerability assessments on their own web properties.</p><p>Anthropic administers a Cyber Verification Program designed to govern advanced security work, featuring tiers like Defense Access for defensive tasks such as vulnerability analysis. While intended to manage security capabilities responsibly, the framework's application forms and verification standards can present compliance challenges for single-person operations.</p>
@@ -87,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30896"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F67966d94eb4be2fff9a22bc9%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Democratic lawmakers, including incoming Senate Majority Leader Chuck Schumer and Senator Elizabeth Warren, praised actor Timothée Chalamet following his appeal on "Saturday Night Live" for government-imposed artificial intelligence guardrails. The lawmakers echoed his concerns, arguing that the technology poses significant safety risks and requires urgent federal oversight.</p><p>The bipartisan endorsement follows recent legislative efforts in Congress to establish artificial intelligence safeguards and comes amid growing public anxiety over tech industry practices, security vulnerabilities, and existential threats. Lawmakers emphasized that technology companies cannot be trusted to self-regulate, signaling a push for new statutory measures.</p>
 <p>Dec 21 · <a href="https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716">nbcnews.com</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Nscale Suffered Structural Collapse at West Virginia Data Center Before Pause</h2>
-<p>Nscale experienced a structural collapse of a steel frame at its Monarch Compute Campus data center in West Virginia, occurring just days before the company paused construction on the site. The halted development, intended to support Anthropic, has faced setbacks due to financing and environmental challenges.</p><p>Drone footage and sources revealed that high winds caused beams to fall onto equipment during the incident, though no workers were injured. The temporary work stoppage highlights broader capital constraints in AI infrastructure projects, with Nscale anticipating project financing to resume in early 2027.</p>
-<p>Dec 21 · <a href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509">ft.com</a></p>
 <br clear="all" />
 
 ---

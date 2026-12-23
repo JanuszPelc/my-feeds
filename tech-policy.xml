@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
+    <title>Bloomberg Newsletter Analyzes US Congress AI Policy and Nvidia Antitrust Scrutiny</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy" rel="alternate" />
+    <id>https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy::v242</id>
+    <published>2026-12-22T22:51:00+00:00</published>
+    <updated>2026-12-22T22:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy">bloomberg.com</a></small></p><hr/><p>Bloomberg's Odd Lots newsletter examines recent legislative and regulatory actions concerning artificial intelligence, noting that US lawmakers have unanimously advanced strict chip export curbs while simultaneously facing pressure from Democratic lawmakers to prompt Department of Justice scrutiny over Nvidia's proposed acquisition of Hugging Face.</p><p>The commentary highlights a fragmented approach to federal artificial intelligence policy, describing legislative efforts as blunt tools applied to complex technological landscapes. These developments reflect growing bipartisan and regulatory anxiety regarding market consolidation and national security risks within the rapidly expanding artificial intelligence industry.</p><hr/><small>23 Dec 2026, 04:39 UTC | #31035 | t94</small>]]></content>
+  </entry>
+  <entry>
     <title>White House AI Task Force Memo Maps Federal Laws for Cybercrime Accountability</title>
     <link href="https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020" rel="alternate" />
     <id>https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020::v242</id>
