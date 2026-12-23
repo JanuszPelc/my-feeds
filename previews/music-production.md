@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>KV331 Audio Updates SynthMaster to v3.5 with New UI, Skin Editor and Stereo Signal Path</h2>
+<a name="story-31087"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsynthmaster-3-5-1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SynthMaster 3.5 adds a redesigned, resizable interface with the modulation matrix relocated to the bottom of the plugin window, optional color coding for modules, modulation sources and effects, a new skin editor for adjusting macro parameters such as hue, saturation and gamma, stereo signal flow, and an enhanced modulation workflow with dedicated per-source and per-target editing dialogs.</p><p>Four modulatable oscillator parameters are new: Octave (-4/+4), Semitones/Harmonics (0–60 or 1–32), Random Phase (0–100%, with full value giving free-running mode), and an Algorithm Value parameter that separates algorithm selection from phase settings, which previously were coupled. Modulation matrix entries gain Active/Bypass and Lag controls; edited skins save to Documents/SynthMaster3/Skins.</p>
+<p>Dec 23 · <a href="https://www.kvraudio.com/news/kv331-audio-updates-synthmaster-to-v3-5-with-a-new-ui-ux-skin-editor-and-stereo-signal-path-70782?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70782">kvraudio.com</a> | <a href="https://www.synthmaster.com/synthmaster3.aspx?referrer=kvraudio">synthmaster.com</a></p>
+<br clear="all" />
+
+<h2>Ample Sound Releases Cloud Drum 4 Free Virtual Tongue Drum Plugin</h2>
+<a name="story-31085"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcycleapc4.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ample Sound has released Cloud Drum 4 (APC4), a free virtual steel tongue drum instrument built on the new Ample China Traditional Percussion 4 architecture. The plugin incorporates the next-generation Riffer 4 engine, a dual-layer mixer, and an integrated effects system designed for meditation and ambient music production.</p><p>The instrument features a 760 MB sample library with four articulations, dual-microphone recording options, and a built-in classic synth layer for blending acoustic and electronic textures. Riffer 4 provides comprehensive MIDI editing tools and preset curves. It supports VST2, VST3, AU, and AAX formats on macOS and Windows systems.</p>
+<p>Dec 23 · <a href="https://www.kvraudio.com/news/ample-sound-releases-cloud-drum-4-free-virtual-tongue-drum-vst2-vst3-au-and-aax-70783?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70783">kvraudio.com</a> | <a href="https://www.amplesound.net/en/pro-pd.asp?id=27">amplesound.net</a></p>
+<br clear="all" />
+
 <h2>Full Bucket Music Releases Full Bucket Subverb Plugin</h2>
 <a name="story-31051"><img src="https://wsrv.nl/?url=https%3A%2F%2Funison.audio%2Fwp-content%2Fuploads%2FReverb-4-3.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Full Bucket Music has released Full Bucket Subverb, a free algorithmic reverb plugin designed for Windows and macOS. Written in native C++, the plugin aims to deliver trashy, lo-fi reverb sounds while maintaining high performance and very low CPU consumption.</p><p>The software features five designated reverberation parameters, stereo and mono operation, and a resizable user interface. It is available in multiple plugin formats, including VST2, VST3, CLAP, AU, and AAX, supporting both 32-bit and 64-bit systems.</p>
@@ -81,18 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30928"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FryvmeRo3PFQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aurora DSP has released DriveThru FREE, a modular guitar and bass rig plugin featuring twenty-three blocks, including an amplifier, three cabinets, and a Neural Amp Modeler player. Users can load custom amp captures, apply various boosts and effects, and process audio with impulse responses.</p><p>The software shares an installer with the Pro version and operates standalone or as a plugin across VST3, AU, AAX, LV2, and CLAP formats on macOS, Windows, and Linux. Although the free tier never expires, unowned blocks are bypassed after the seven-day trial of the Pro version ends.</p>
 <p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/">bedroomproducersblog.com</a> | <a href="https://auroradsp.com/plugins/drivethru">auroradsp.com</a></p>
-<br clear="all" />
-
-<h2>RiverFlux Audio Releases Magnetic Matter Free Saturation Plugin</h2>
-<a name="story-30929"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FuoEO0pWJYqQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>RiverFlux Audio has released Magnetic Matter, a free saturation plugin that simulates the physical properties of magnetic recording media. Users can control parameters like low-end saturation capacity, magnetic field drive, remanence memory effects, and multi-pass cassette dubbing simulations to shape their audio tracks creatively.</p><p>The plugin includes 40 built-in presets, an auto-gain matching function, and a delta monitoring button for precise signal comparison. It is available for Windows, macOS, and Linux across VST3, CLAP, AAX, and AU formats, requiring users to enter a zero-price amount at checkout.</p>
-<p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/">bedroomproducersblog.com</a> | <a href="https://shop.riverfluxaudio.com/l/magnetic-matter">shop.riverfluxaudio.com</a></p>
-<br clear="all" />
-
-<h2>Hooktheory Releases Hookpad 3 Songwriting Plugin for Windows and macOS</h2>
-<a name="story-30930"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fw_Vq_AmUGuY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hookpad 3 adds a DAW plugin to Hooktheory's browser-based songwriting app, letting users write chord progressions with the number keys and route audio into the plugin's sidechain. Chords stay tied to scale degrees, so transposing from C major to A major keeps the same numbers and colors. Audio to Notes turns a solo vocal into an editable melody.</p><p>The By Notes tool suggests chords containing a chosen pitch with hover preview, and TheoryTab offers over 80,000 song analyses playable at project tempo and key. The plugin syncs to DAW tempo, sends MIDI to virtual instruments, and exports finished progressions as MIDI. Creator costs $99; Producer, needed for plugin and MIDI, is $149 with a seven-day trial. VST3 on Windows, VST3/AU on macOS.</p>
-<p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/">bedroomproducersblog.com</a> | <a href="https://hooktheory.com/hookpad-3">hooktheory.com</a></p>
 <br clear="all" />
 
 ---

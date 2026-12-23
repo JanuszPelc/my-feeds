@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>JFrog Reports LeaderboardCoup Campaign Injecting Windows Infostealer via skills.sh</title>
+    <link href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" rel="alternate" />
+    <id>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/::v242</id>
+    <published>2026-12-23T05:41:00+00:00</published>
+    <updated>2026-12-23T05:41:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fresearch.jfrog.com%2Fimg%2FRealTimePostImage%2Fpost%2Fleaderboardcoup-skills-sh-campaign-windows-infostealer%2Fthumbnail.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">research.jfrog.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yr8x64/skillssh_registry_manipulated_by_threat_actors_to/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=50992330">hacker news</a></small></p><hr/><p>Researchers at JFrog uncovered a widespread supply chain attack named LeaderboardCoup, which flooded the skills.sh coding agent directory with thousands of malicious skills. Operating through free surge.sh subdomains and GitHub repositories, the campaign manipulated platform metrics to reach top rankings on Hot and Trending leaderboards.</p><p>Upon installation, the compromised skills executed automated scripts that deployed a two-stage Windows infostealer designed to harvest browser credentials, crypto-wallet extensions, and session data. While platform administrators subsequently removed the offending listings and repositories, researchers warned that new waves of listings continued to emerge.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fresearch.jfrog.com%2Fimg%2FRealTimePostImage%2Fpost%2Fleaderboardcoup-skills-sh-campaign-windows-infostealer%2Fthumbnail.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 15:46 UTC | #31071 | t69</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Reports Early Results and Updates for OSS Scanner</title>
     <link href="https://www.anthropic.com/research/oss-scanner-dec-2026" rel="alternate" />
     <id>https://www.anthropic.com/research/oss-scanner-dec-2026::v242</id>
