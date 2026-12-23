@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Aneesh Durg Analyzes Whether lobste.rs Users Follow Its Self-Promo Rules</title>
+    <link href="https://aneeshdurg.me/posts/2025/06/12-lobsters/" rel="alternate" />
+    <id>https://aneeshdurg.me/posts/2025/06/12-lobsters/::v242</id>
+    <published>2026-12-23T10:46:00+00:00</published>
+    <updated>2026-12-23T10:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fvv0zqdqe%2Fproduction%2F9ed2ed25a5cdfd099aeab65936d4f4dae18ab742-1200x630.webp%3Fw%3D1200%26h%3D630%26auto%3Dformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://aneeshdurg.me/posts/2025/06/12-lobsters/">aneeshdurg.me</a> | <a href="https://lobste.rs/s/hwzqbg/how_fair_is_lobste_rs_community_regarding">lobsters</a></small></p><hr/><p>Aneesh Durg scraped Wayback Machine snapshots of lobste.rs to test whether users adhere to the forum's guideline that self-promotion should stay under a quarter of one's stories and comments. Analyzing link submissions from 17,999 of 18,518 active users, he found a mean bias score of 0.63 and a median of 0.60, with 4,501 of 5,744 posting users exceeding the 0.25 threshold.</p><p>He built his own downloader against archive.org's CDX API after bulk APIs proved rate-limited, then processed the HTML in Rust with the scraper crate. Among 289 users with over 50 posts, 63 exceeded the bias threshold. He concludes enforcers should relax, reserving the rule for low-effort spam rather than well-written self-linked content.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fvv0zqdqe%2Fproduction%2F9ed2ed25a5cdfd099aeab65936d4f4dae18ab742-1200x630.webp%3Fw%3D1200%26h%3D630%26auto%3Dformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 16:03 UTC | #31110</small>]]></content>
+  </entry>
+  <entry>
     <title>Unsloth Releases Git in Chat and New Side Panel Update</title>
     <link href="https://unsloth.ai/docs/new/changelog#git-in-chat--new-side-panel" rel="alternate" />
     <id>https://unsloth.ai/docs/new/changelog#git-in-chat--new-side-panel::v242</id>

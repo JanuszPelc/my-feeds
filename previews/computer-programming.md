@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Aneesh Durg Analyzes Whether lobste.rs Users Follow Its Self-Promo Rules</h2>
+<a name="story-31110"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fvv0zqdqe%2Fproduction%2F9ed2ed25a5cdfd099aeab65936d4f4dae18ab742-1200x630.webp%3Fw%3D1200%26h%3D630%26auto%3Dformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Aneesh Durg scraped Wayback Machine snapshots of lobste.rs to test whether users adhere to the forum's guideline that self-promotion should stay under a quarter of one's stories and comments. Analyzing link submissions from 17,999 of 18,518 active users, he found a mean bias score of 0.63 and a median of 0.60, with 4,501 of 5,744 posting users exceeding the 0.25 threshold.</p><p>He built his own downloader against archive.org's CDX API after bulk APIs proved rate-limited, then processed the HTML in Rust with the scraper crate. Among 289 users with over 50 posts, 63 exceeded the bias threshold. He concludes enforcers should relax, reserving the rule for low-effort spam rather than well-written self-linked content.</p>
+<p>Dec 23 · <a href="https://aneeshdurg.me/posts/2025/06/12-lobsters/">aneeshdurg.me</a> | <a href="https://lobste.rs/s/hwzqbg/how_fair_is_lobste_rs_community_regarding">lobsters</a></p>
+<br clear="all" />
+
 <h2>Unsloth Releases Git in Chat and New Side Panel Update</h2>
 <p>Unsloth has released a new update featuring Git integration directly within chat, allowing users to commit, push, switch branches, and review changes. A redesigned side panel provides tools for managing local files, viewing changes, and monitoring live GPU and memory performance.</p><p>The update also delivers performance improvements, including faster model execution speeds across AMD, Mac, and NVIDIA hardware. Additionally, new project and folder capabilities enable local models to work directly with user files, supported by centralized settings for apps, Model Context Protocol servers, and skills.</p>
 <p>Dec 23 · <a href="https://unsloth.ai/docs/new/changelog#git-in-chat--new-side-panel">unsloth.ai</a></p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswarajya.gumlet.io%2Fswarajya%2F2021-01%2Fbb97da8c-1426-42df-9965-48ac8dd97538%2FAdobe_Flash_no_more.png%3Fw%3D600%26h%3D315%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Esther Weidauer argues that attributing the ultimate demise of Adobe Flash entirely to Steve Jobs and Apple ignores the extensive, grueling work performed by web developers throughout the 2000s to build modern browser standards and eliminate severe security vulnerabilities that plagued the proprietary platform.</p><p>While Jobs famously blocked Flash on the iPhone, the technology was already widely considered unsustainable and was being actively phased out by developers who adopted emerging JavaScript libraries and native browser APIs. Crediting corporate figures alone promotes oversimplified historical narratives that erase collective grassroots technical labor.</p>
 <p>Dec 22 · <a href="https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/">selfawaresoup.com</a> | <a href="https://lobste.rs/s/e5wpnr/death_flash">lobsters</a></p>
-<br clear="all" />
-
-<h2>Lockfree Programming: A Mental Model</h2>
-<p>The article proposes a mental model for lock-free programming by reframing modern multi-core processors as networked supercomputers. It compares CPU cores to cluster nodes, CPU caches to local memory, and cache lines to message packets, helping developers intuitively understand underlying hardware complexities and asynchronous behaviors.</p><p>This framing clarifies why loads are frequently stale, why stores take time to propagate, and how memory reordering occurs across cores. Furthermore, it details how acquire-release semantics and full memory fences function as vital synchronization mechanisms to enforce causality and order across asynchronous hardware operations.</p>
-<p>Dec 21 · <a href="https://xorvoid.com/lockfree_programming_a_mental_model.html">xorvoid.com</a> | <a href="https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023">lobsters</a></p>
 <br clear="all" />
 
 ---
