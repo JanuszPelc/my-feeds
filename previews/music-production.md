@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>W.A. Production Releases Free Creative Producer Christmas Bundle</h2>
+<p>W.A. Production has released the Creative Producer Christmas Bundle, a free holiday software package available for a limited time. The collection brings together eleven products valued at nearly $290, offering music producers a comprehensive mix of tools designed to enhance their workflow during the festive season.</p><p>The bundle includes two creative audio plugins, five genre-spanning sample packs, a step-by-step UK Garage tutorial course, and three production templates tailored for FL Studio, Ableton, and Logic. These resources provide a diverse selection of sounds and instructional material for electronic music producers looking to expand their studios.</p>
+<p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/wa-production-free-christmas-gift/">bedroomproducersblog.com</a> | <a href="https://www.waproduction.com/bundles/view/creative-producer-christmas-bundle">waproduction.com</a></p>
+<br clear="all" />
+
 <h2>Bedroom Producers Blog Publishes Music Production Gift Guide Under $100</h2>
 <a name="story-31111"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fqb_J8FsBwJU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bedroom Producers Blog has released a curated holiday gift guide highlighting affordable hardware, instruments, and accessories priced under $100 for music producers. The selection focuses on accessible, budget-friendly tools designed to add genuine creative value and inspiration to home studio setups without requiring a major financial investment.</p><p>Recommended items include the Akai Professional MPK Mini MkIV keyboard, Behringer CZ-1 Mini phase-distortion synthesizer, M-VAVE FM-1 pocket synth, Shure SM57 dynamic microphone, Stylophone GenX-2 with CV patching, and a Meinl travel cajon. The list also notes alternative hardware suggestions such as portable MIDI pad controllers and compact control surfaces.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31001"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fnative-instruments-massive-xl-revew-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MusicTech reviews Massive XL, Native Instruments' successor to Massive X, judging it a strong contender in the crowded super-synth field alongside Serum 2, Pigments and Phase Plant. The synth's rich, room-shaking sound is praised, though the bundled 1000-plus presets skew towards grandiose rather than blendable tones.</p><p>New features include a Morpher grid and Animator with a Freeze mode, a redesigned single-oscillator page with waterfall wavetable display, custom wavetable import (without Serum-style editing), 100+ new wavetables, tidier modulation assignment, Mutate/Randomize tools, and a Generate function that analyses up to 30 seconds of audio plus stem separation to build presets — impressive but rarely matching the source. Full backwards compatibility with Massive X presets.</p>
 <p>Dec 22 · <a href="https://musictech.com/reviews/plug-ins/native-instruments-massive-xl/">musictech.com</a> | <a href="https://www.native-instruments.com/products/massive-xl">native-instruments.com</a></p>
-<br clear="all" />
-
-<h2>Monocle Instruments Releases Sors Four-Voice West Coast Synthesizer Plugin</h2>
-<a name="story-30982"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsors-4-gated-grinds-cobalt-fx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Monocle Instruments has released Sors, a four-voice West Coast synthesizer plug-in for macOS and Windows. It combines component-level modeling of classic West Coast circuitry with a modular-style patch bay, offering a complex oscillator, dual low-pass gates with vactrol response, and an interactive waveform display functioning as an XY macro controller.</p><p>The plug-in features up to four voices with MPE support, multiple sequencers, drag-and-drop modulators, spring reverb, and various effects slots. It is available as a VST3, CLAP, and AU format with an introductory pricing offer through January 4, 2027, alongside a free demo and seven-day trial.</p>
-<p>Dec 22 · <a href="https://www.kvraudio.com/news/monocle-instruments-releases-sors---a-four-voice-west-coast-synthesiser-70757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70757">kvraudio.com</a> | <a href="https://monocle.fm/">monocle.fm</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-finance.png" width="28" align="texttop" /> &nbsp;Emirati Royal Transfers 49% Stake in World Liberty Financial to US Trust</h2>
+<a name="story-31099"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.geo.tv%2Fassets%2Fuploads%2Fupdates%2F2026-02-02%2F648552_010910_updates.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An Emirati royal-linked firm has transferred its 49% stake in World Liberty Financial, a cryptocurrency venture connected to Donald Trump, to a United States trust overseen by a former Democratic senator. The transaction concludes a $500 million investment deal that faced impending congressional scrutiny.</p><p>United Arab Emirates officials stated that the government encouraged the divestment to mitigate potential conflicts of interest and looming legislative probes. Lawmakers from both parties had previously raised serious ethics concerns regarding foreign financial backing in the Trump family's business ventures.</p>
+<p>Dec 23 · <a href="https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?st=HaFMJu">wsj.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Nvidia Reportedly Provided SpaceX Exceptional Discounts and Rebates</h2>
 <a name="story-31086"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2aRvca.img%3Fw%3D1279%26h%3D720%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>According to sources, Nvidia granted SpaceX unprecedented discounts, expedited delivery terms, and rebates that exceeded those offered to all other customers combined. The arrangement underscores a close relationship between the two companies as SpaceX prepares for massive hardware acquisitions.</p><p>SpaceX is reportedly positioned to purchase approximately $250 billion worth of chips in 2027 to fuel its expanding artificial intelligence infrastructure. While Elon Musk and Jensen Huang have maintained a mutually beneficial alliance, private tensions have occasionally surfaced amid the massive scale of their commercial dealings.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/human-knowledge.png" width="28" align="texttop" /> &nbsp;George Hotz Publishes Essay on AI and the Decline of Intellectual Property</h2>
 <p>Programmer George Hotz argues that artificial intelligence will reduce the cost of digital goods and intellectual property to zero. In a recent blog post, he criticizes tech companies like Anthropic for restricting public access to advanced models while exempting their internal systems, claiming these measures are designed to generate outrage rather than security.</p><p>Hotz contends that the ongoing automation of software engineering, creative work, and professional services will dismantle asset-light, IP-heavy business models. He suggests that the United States economy, heavily reliant on complex intellectual property moats, faces severe deflationary pressures as advanced AI capabilities become universally accessible.</p>
 <p>Dec 22 · <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">geohot.github.io</a> | <a href="https://news.ycombinator.com/item?id=50978627">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;U.S. House Passes AI Chip Export Control Bills Following Nvidia Scandal</h2>
-<p>The U.S. House of Representatives unanimously passed a bipartisan package of export control bills designed to restrict China's access to advanced artificial intelligence chips. Sent to President Donald Trump's desk, the legislation combines measures to codify export bans, block chipmaking equipment sales, and enhance diversion detection.</p><p>Legislative momentum surged following revelations regarding Nvidia CEO Jensen Huang and a suspected Chinese spy. Lawmakers advanced the package after National Defense Authorization Act negotiations stalled, capping a period of intense congressional scrutiny over federal enforcement of technology export policies and national security safeguards.</p>
-<p>Dec 22 · <a href="https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html">cnbc.com</a></p>
 <br clear="all" />
 
 ---

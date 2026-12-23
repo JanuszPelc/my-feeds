@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Emirati Royal Transfers 49% Stake in World Liberty Financial to US Trust</h2>
+<a name="story-31099"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.geo.tv%2Fassets%2Fuploads%2Fupdates%2F2026-02-02%2F648552_010910_updates.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An Emirati royal-linked firm has transferred its 49% stake in World Liberty Financial, a cryptocurrency venture connected to Donald Trump, to a United States trust overseen by a former Democratic senator. The transaction concludes a $500 million investment deal that faced impending congressional scrutiny.</p><p>United Arab Emirates officials stated that the government encouraged the divestment to mitigate potential conflicts of interest and looming legislative probes. Lawmakers from both parties had previously raised serious ethics concerns regarding foreign financial backing in the Trump family's business ventures.</p>
+<p>Dec 23 · <a href="https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?st=HaFMJu">wsj.com</a></p>
+<br clear="all" />
+
 <h2>ProPublica Traces $366 Million in World Liberty Financial Crypto Payouts to Trump-Linked Wallets</h2>
 <a name="story-31062"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.propublica.org%2Fwp-content%2Fuploads%2F2026%2F12%2FGettyImages-2229940176.jpg%3Fw%3D752&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Blockchain records uncovered by ProPublica show roughly $366 million in World Liberty Financial token proceeds flowing to wallets associated with Donald Trump and his sons, including more than $256 million to the president — about a fifth of his $1.4 billion in 2025 crypto income. Payouts repeatedly matched Trump's sworn financial disclosures down to the dollar.</p><p>The timing raises questions: three days after an obscure UAE fund invested $80 million, $42 million went to Trump-linked accounts; two weeks after crypto billionaire Justin Sun's $45 million investment, the SEC sought to pause its fraud case. Trumps promoted a coin shortly after being paid in it, and World Liberty's "treasury management" posts preceded large transfers. Wallet ownership is inferred, not labeled; Democrats say they'll pursue oversight in 2027.</p>
@@ -80,12 +86,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>BVIO Raises $22M Seed Led by Lanchi Ventures for Violoop AI Device</h2>
 <p>BVIO Technology, which makes Violoop X, a palm-sized device that plugs into a user's existing computer and lets AI agents operate its software, has raised $22 million in seed funding led by Lanchi Ventures. Four other investors participated, including Zero2IPO Capital, Genesis Capital, CICC Porsche Fund and Qifu Capital.</p><p>The round follows a Kickstarter campaign that raised more than $3.4 million for Violoop. BVIO says the capital will go toward scaling production and delivery of the device, building out its computing platform and expanding its product lineup ahead of CES 2027, as the company pursues what it calls personal agentic computing built on hardware it controls vertically rather than cloud-based software alone.</p>
 <p>Dec 21 · <a href="https://techfundingnews.com/bvio-raises-22m-to-turn-the-computer-you-already-own-into-an-ai-agent-workspace/">techfundingnews.com</a></p>
-<br clear="all" />
-
-<h2>SuperDial Raises $38.5 Million in Series B Funding to Scale Healthcare RCM AI Agents</h2>
-<a name="story-30874"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.knowledgenile.com%2Fwp-content%2Fuploads%2F2026%2F03%2FKN-FT-IMGS0-2026-03-04T190658.117.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Healthcare technology startup SuperDial has secured $38.5 million in a Series B funding round. The new capital will be used to scale the company's artificial intelligence voice agents across insurance providers and healthcare networks.</p><p>The funding addresses the significant administrative burden and high costs associated with prior authorizations and insurance billing. SuperDial's AI platform automates payer communications to help healthcare revenue cycle teams navigate complex claims and administrative workflows more efficiently.</p>
-<p>Dec 21 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/16/superdial-38m-series-b">axios.com</a> | <a href="https://thenextweb.com/news/superdial-38-5m-series-b-ai-healthcare-revenue-cycle">thenextweb.com</a></p>
 <br clear="all" />
 
 ---
