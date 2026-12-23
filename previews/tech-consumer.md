@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Valve Tightens Steam Rules for Third-Party Events and Blocks Next Fest Replacements</h2>
+<a name="story-31057"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt91768c3aee8ad175%2F69b1932cfd0e3ca077f3f689%2FSteam_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Valve has announced it will reject third-party event submissions attempting to replace the cancelled February 2027 Steam Next Fest. According to a Steamworks blog post, these proposed demo events suffer from the same pipeline overcrowding and supervision delays that forced Valve to scrap its official event.</p><p>The updated guidelines require third-party organizers to feature narrow, well-defined themes so that events integrate properly with Steam's algorithmic discovery features. Valve states these adjustments support ongoing improvements to build review timings and partner onboarding amid a continuing surge of game submissions.</p>
+<p>Dec 22 · <a href="https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements">gamedeveloper.com</a> | <a href="https://steamcommunity.com/groups/steamworks/announcements/detail/689776572217952830">steamcommunity.com</a></p>
+<br clear="all" />
+
 <h2>Microsoft Xbox Live Suffers Major Outage Affecting Sign-Ins and Games</h2>
 <a name="story-31010"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.mmsrg.com%2Fisr%2F166325%2Fc1%2F-%2FASSET_MP_153486483%2Ffee_786_587_png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft Xbox Live experienced a major global outage preventing players from signing into their accounts, accessing profiles, and launching games. The sudden disruption blocked access to most network-dependent features, apps, and social activities, leaving numerous users completely unable to play titles that require online authentication.</p><p>Engineers began investigating the service failure after reports surged globally. Xbox support acknowledged the sign-in issues and stated that teams were working to restore normal operations. Microsoft did not immediately specify the underlying cause of the outage or provide an estimated time for full system recovery.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30714"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblte4c604a2b857d10c%2F69c67f33e4404f7a8b748017%2FPS5_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sony president and CEO Hiroki Totoki stated that the company is under no pressure to accelerate its next-generation console transition. Speaking in a recent interview, Totoki noted that the PlayStation 5 continues to perform strongly in sales and platform user engagement following recent price increases.</p><p>Although previous financial reports and industry rumors suggested a potential hardware release as early as late 2027, ongoing leadership skepticism and widespread memory supply constraints have created considerable uncertainty. Meanwhile, rival Microsoft faces similar hardware scheduling challenges regarding its own next-generation strategic initiatives.</p>
 <p>Dec 18 · <a href="https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation">gamedeveloper.com</a> | <a href="https://www.irwebmeeting.com/sony/vod/202612/nFsse5En/movie_02_en/index.html">irwebmeeting.com</a></p>
-<br clear="all" />
-
-<h2>Ars Technica Launches Annual Charity Drive Sweepstakes</h2>
-<a name="story-30709"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ars Technica is hosting its annual charity drive sweepstakes, encouraging readers to support Child’s Play or the Electronic Frontier Foundation through financial donations. Participants can enter the sweepstakes by submitting their donation receipts via email to be eligible for hardware, collectibles, and other prizes.</p><p>The sweepstakes is open to United States residents with a submission deadline of January 4, 2027. Winners will be contacted and allowed to select their prizes by January 31, 2027, with official rules providing instructions for alternative methods of entry that do not require a donation.</p>
-<p>Dec 18 · <a href="https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/">arstechnica.com</a></p>
 <br clear="all" />
 
 ---
