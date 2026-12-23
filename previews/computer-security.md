@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Cloudflare Reports 3,000% Increase in Cyberattack Response Calls in December</h2>
+<a name="story-31114"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.paloaltonetworks.co.uk%2Fcontent%2Fdam%2Fpan%2Fen_US%2Fimages%2Fcyberpedia%2Fwhat-is-agentic-ai-security%2FAgentic-AI-threat-categories-and-where-they-occur.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Internet infrastructure provider Cloudflare reported a 3,000% increase in calls to its cyberattack response team starting December 1. The dramatic spike is driven by various threat actors, including nation-states, who are rapidly accelerating their malicious campaigns by deploying autonomous artificial intelligence tools and agentic offensive frameworks.</p><p>The company noted that these automated attacks increasingly target vulnerable non-production environments like staging and testing sites, which often lack strict monitoring and access controls. To mitigate these threats, Cloudflare recommends implementing production-level security across all development assets and maintaining a comprehensive inventory of every internet-facing domain.</p>
+<p>Dec 23 · <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">techcrunch.com</a> | <a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/">blog.cloudflare.com</a></p>
+<br clear="all" />
+
 <h2>Open Source Maintenance Is Underfunded, and the PHP2Shell Flaws Show Why</h2>
 <p>Two critical PHP flaws known as PHP2Shell, patched on October 21, 2026, let attackers run arbitrary code on servers behind roughly 70% of websites. They went unnoticed for over a decade, were found with AI assistance, and drew millions of Cloudflare-recorded exploit attempts within a day, forcing some European government sites offline.</p><p>Johan Linåker argues the vulnerability is structural: open source sits in 98% of commercial software, a Harvard study values it at about US$8.8 trillion, yet 96% of that value traces to 5% of developers. The PHP Foundation received roughly US$730,000 in 2025. He proposes five fixes: enforceable regulation, public procurement leverage, targeted funding, free AI models for maintainers, and project-health assessments covering maintainers as well as code.</p>
 <p>Dec 23 · <a href="https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536">theconversation.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Chris Siebenmann Argues FOSS &#x27;Stable Versions&#x27; Are Becoming Unviable</h2>
 <p>Chris Siebenmann argues that the system administration model of long-lived stable software versions is collapsing. A flood of security discoveries, funded by corporate bug-hunting investments but not matched by fixing effort, is pushing upstream FOSS maintainers to stop supporting old versions and backports, leaving distributions unable to compensate.</p><p>He predicts administrators will effectively be forced into rolling-release-style upgrades to current versions, with more breakage since organizations have a speed limit on fully tested upgrades. Paying commercial vendors won't help, since fixing vulnerabilities already costs more than finding them; BSDs fare better only by keeping small core systems.</p>
 <p>Dec 21 · <a href="https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore">utcc.utoronto.ca</a> | <a href="https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running">lobsters</a></p>
-<br clear="all" />
-
-<h2>yubikey-agent v0.2.0 Adds Post-Quantum SSH Keys for YubiKeys</h2>
-<a name="story-30887"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.buttondown.email%2Fimages%2Feb72d8b7-dcc5-4526-82f6-ca696f633e4d.jpeg%3Fw%3D960%26fit%3Dmax&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>yubikey-agent v0.2.0 generates small sets of SSH keys instead of a single NIST P-256 key, letting users pick the most secure key each server supports: ssh-mldsa87-p384, ssh-mldsa44-ed25519, or ecdsa-sha2-nistp384. It works with YubiKey 4/5 and the upcoming YubiKey 6, configurable via 'yubikey-agent -setup'. Filippo Valsorda also drafted a spec for storing hybrid keys on PIV applets, sealing per-slot data under a PIN-protected wrapping key, proposed for C2SP inclusion. OpenSSH 10.6 added ssh-mldsa44-ed25519 in October 2026, while ssh-mldsa87-p384 is only on master.</p>
-<p>Dec 21 · <a href="https://words.filippo.io/yubikey-agent-pqc/">words.filippo.io</a> | <a href="https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50984249">hacker news</a></p>
 <br clear="all" />
 
 ---

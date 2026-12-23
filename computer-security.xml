@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Cloudflare Reports 3,000% Increase in Cyberattack Response Calls in December</title>
+    <link href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/::v242</id>
+    <published>2026-12-23T16:44:00+00:00</published>
+    <updated>2026-12-23T16:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.paloaltonetworks.co.uk%2Fcontent%2Fdam%2Fpan%2Fen_US%2Fimages%2Fcyberpedia%2Fwhat-is-agentic-ai-security%2FAgentic-AI-threat-categories-and-where-they-occur.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">techcrunch.com</a> | <a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/">blog.cloudflare.com</a></small></p><hr/><p>Internet infrastructure provider Cloudflare reported a 3,000% increase in calls to its cyberattack response team starting December 1. The dramatic spike is driven by various threat actors, including nation-states, who are rapidly accelerating their malicious campaigns by deploying autonomous artificial intelligence tools and agentic offensive frameworks.</p><p>The company noted that these automated attacks increasingly target vulnerable non-production environments like staging and testing sites, which often lack strict monitoring and access controls. To mitigate these threats, Cloudflare recommends implementing production-level security across all development assets and maintaining a comprehensive inventory of every internet-facing domain.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.paloaltonetworks.co.uk%2Fcontent%2Fdam%2Fpan%2Fen_US%2Fimages%2Fcyberpedia%2Fwhat-is-agentic-ai-security%2FAgentic-AI-threat-categories-and-where-they-occur.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 21:57 UTC | #31114</small>]]></content>
+  </entry>
+  <entry>
     <title>Open Source Maintenance Is Underfunded, and the PHP2Shell Flaws Show Why</title>
     <link href="https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536" rel="alternate" />
     <id>https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536::v242</id>
