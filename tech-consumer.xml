@@ -3,9 +3,17 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-22T23:46:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Farewell - ETAOIN SHRDLU 1978 Documentary Released in HD</title>
+    <link href="https://vimeo.com/127605643" rel="alternate" />
+    <id>https://vimeo.com/127605643::v242</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://vimeo.com/127605643">vimeo.com</a> | <a href="https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal">lobsters</a></small></p><hr/><p>Carl Schlesinger and David Loeb Weiss's 1978 documentary Farewell - ETAOIN SHRDLU has been made available in high definition for the first time from the original 16mm master film. The short film documents the final day of hot metal typesetting at The New York Times, showcasing the entire traditional production process alongside the introduction of new photographic methods.</p><p>The feature includes worker interviews reflecting both support and resistance toward the technological shift, highlighting a typesetter who chose retirement over learning the new systems. The digital release provides viewers with a restored look at a major turning point in newspaper history and print journalism technology.</p><hr/><small>23 Dec 2026, 08:21 UTC | #31076</small>]]></content>
+  </entry>
   <entry>
     <title>Valve Tightens Steam Rules for Third-Party Events and Blocks Next Fest Replacements</title>
     <link href="https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements" rel="alternate" />
@@ -173,14 +181,5 @@
     <updated>2026-12-18T03:51:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fzambianbusinesstimes.com%2Fwp-content%2Fuploads%2F2024%2F08%2F273373829_341494114651331_1576343540924868899_n.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bbc.com/news/articles/c6eq4d5x02y2o">bbc.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yn5tj5/chinese_gamers_hire_young_africans_to_grind_video/">r/technology</a></small></p><hr/><p>Chinese gaming studios are increasingly establishing operations across several African countries, including Kenya, Nigeria, and Madagascar, to hire local youth for video game gold farming. These workers spend long hours playing titles like Delta Force to collect rare in-game items for customers in China.</p><p>Driven by significantly lower labor costs compared to China, studio owners utilize local talent to bypass intense domestic market competition and reduce expenses. While some participants view the work as a viable income source, industry reports indicate that certain operators engage in exploitative practices and derogatory marketing.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fzambianbusinesstimes.com%2Fwp-content%2Fuploads%2F2024%2F08%2F273373829_341494114651331_1576343540924868899_n.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 13:56 UTC | #30645</small>]]></content>
-  </entry>
-  <entry>
-    <title>Readwise Launches All-in-One Book Reader and Tracker Readwise Books</title>
-    <link href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/::v242</id>
-    <published>2026-12-18T02:04:00+00:00</published>
-    <updated>2026-12-18T02:04:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F03-audible.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/">techcrunch.com</a> | <a href="https://blog.readwise.io/readwise-books-launched/">blog.readwise.io</a></small></p><hr/><p>Readwise has officially launched Readwise Books, a new application that combines e-reader and book-tracking features to compete with Amazon's Kindle and Goodreads. Exiting its beta phase, the app integrates multiple platforms by allowing users to read EPUBs, track Kindle reading sessions via Cloud Reader, and upload offline reading logs.</p><p>The public release introduces features such as audiobook library syncing with Audible, imports from StoryGraph, Goodreads cross-posting, custom shelves, and detailed metrics on reading habits. While the app is free, an optional annual subscription offers advanced tools, and it is included at no extra cost for existing Readwise subscribers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2F03-audible.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 10:08 UTC | #30664</small>]]></content>
   </entry>
 </feed>

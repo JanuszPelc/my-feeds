@@ -380,12 +380,4 @@
     <updated>2026-12-18T10:22:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://opencode.ai/changelog/v2.6.0">opencode.ai</a> | <a href="https://news.ycombinator.com/item?id=50936753">hacker news</a></small></p><hr/><p>OpenCode has released version 2.6.0, migrating its desktop application and web user interface from Electron to Rune to improve performance and reduce installer sizes. The update introduces experimental Psychoscript GUI plugins, a full-width automations workbench, and enhanced subagent delegation capabilities out of the box.</p><p>Additional changes include auto-compaction matching official provider limits, native tab tear-out, isolated sandboxed browser playback with mute controls, and smaller binary delta updates. The release also brings breaking changes, such as retiring the desktop beta channel, requiring updated GUI plugin imports, and mandating newer web browsers supporting WebAssembly JSPI.</p><hr/><small>18 Dec 2026, 08:31 UTC | #30655 | h75</small>]]></content>
   </entry>
-  <entry>
-    <title>Canadian Parliament Passes Bill C-22 Lawful Access Legislation</title>
-    <link href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake" rel="alternate" />
-    <id>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake::v242</id>
-    <published>2026-12-18T08:12:00+00:00</published>
-    <updated>2026-12-18T08:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">openmedia.org</a> | <a href="https://news.ycombinator.com/item?id=50936183">hacker news</a></small></p><hr/><p>The Canadian House of Commons passed Bill C-22, the Lawful Access Act, after rejecting several Senate privacy amendments. The legislation permits the government to issue secret ministerial orders requiring digital service providers to build surveillance capabilities and retain user metadata for up to six months.</p><p>Advocacy groups like OpenMedia criticized the passage as a major threat to digital privacy, warning that the lack of transparency and encryption safeguards will lead to systemic security risks. Legal experts anticipate potential constitutional challenges under the Canadian Charter of Rights and Freedoms regarding metadata collection.</p><hr/><small>18 Dec 2026, 07:19 UTC | #30652 | h85</small>]]></content>
-  </entry>
 </feed>
