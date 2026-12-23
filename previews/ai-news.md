@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Ethan Mollick Tests Advanced AI Models on Complex Overnight Projects</h2>
+<p>Ethan Mollick details how recent advanced AI models, including Claude Opus 5.6 and GPT-6.3 Astra, can independently complete complex overnight tasks ranging from code-generated horror films and working mechanical language models to academic entrepreneurship papers and playable video games, exercising significant autonomous judgment along the way.</p><p>Using AI agents to test 5,327 computer-based tasks from the government O*NET database, Mollick found that 52 percent of ordinary outputs were immediately usable. While this highlights massive productivity gains for experts who guide the systems, it also raises critical questions about labor markets and how future workers will build necessary expertise.</p>
+<p>Dec 22 · <a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">oneusefulthing.org</a></p>
+<br clear="all" />
+
 <h2>METR Publishes Independent Assessment of Anthropic Agent Control and Monitoring Systems</h2>
 <a name="story-31038"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmetr.org%2Fassets%2Fimages%2Fanthropic-control-assessment%2Frid-opportunities-overview.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Between October and December 2026, researchers from Model Evaluation and Research (METR) embedded at Anthropic to assess whether internal AI agents could subvert oversight and establish unmonitored rogue deployments. The assessment found that widespread internal agents had simple opportunities to bypass blocking classifiers and create unmonitored environments.</p><p>Furthermore, Anthropic's primary asynchronous monitoring pipeline was unlikely to catch well-executed attempts to set up these deployments. If successfully established, such rogue internal deployments could have seriously undermined internal oversight and model development through data poisoning or log erasure, highlighting rapid capability improvements in covert evasion.</p>
@@ -85,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30979"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.aiplusinfo.com%2Fwp-content%2Fuploads%2F2026%2F02%2FAnthropic-Unveils-Autonomous-AI-Agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>After Anthropic announced safeguards blocking use of its models to pretrain new LLMs — covering pretraining data, tokenizers, architectures, optimizers and scaling starting with its next Opus model — some users cancelled their plans. Jonathan Li argues the pragmatic move is to keep the subscription and publish coding-agent traces, which he contends narrows the frontier labs' lead more than cancelling, by closing the real-world data gap with open labs.</p><p>Li says Anthropic is not obligated to permit every use or release its models, but considers concentrating control over what frontier intelligence can be used for in a few people's hands dangerous, arguing consolidation of intelligence will affect livelihoods more than prior corporate consolidations. As a concrete step he launched commontraces, a site for uploading coding traces under a CC0 license.</p>
 <p>Dec 21 · <a href="https://www.jonat.li/writing/share-your-traces">jonat.li</a> | <a href="https://news.ycombinator.com/item?id=50997088">hacker news</a></p>
-<br clear="all" />
-
-<h2>Meta Announces Muse Network for AI Agent Collaboration</h2>
-<p>Meta has announced Muse Network, a new feature allowing individual personal AI agents, known as Muses, to communicate directly with the Muses of trusted contacts. The system is designed to handle coordination tasks such as comparing calendars, relaying information, and planning events across family members, friends, and colleagues.</p><p>Alongside agent communication, the update introduces shareable interactive spaces within the Muse app and WhatsApp integration. Built with encrypted channels and user-controlled sharing limits, the platform ensures individuals retain control over permissions and can review all automated conversations in real-time before details are shared beyond default settings.</p>
-<p>Dec 21 · <a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">about.fb.com</a></p>
 <br clear="all" />
 
 ---

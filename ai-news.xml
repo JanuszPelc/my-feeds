@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Ethan Mollick Tests Advanced AI Models on Complex Overnight Projects</title>
+    <link href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep" rel="alternate" />
+    <id>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep::v242</id>
+    <published>2026-12-22T23:52:00+00:00</published>
+    <updated>2026-12-22T23:52:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">oneusefulthing.org</a></small></p><hr/><p>Ethan Mollick details how recent advanced AI models, including Claude Opus 5.6 and GPT-6.3 Astra, can independently complete complex overnight tasks ranging from code-generated horror films and working mechanical language models to academic entrepreneurship papers and playable video games, exercising significant autonomous judgment along the way.</p><p>Using AI agents to test 5,327 computer-based tasks from the government O*NET database, Mollick found that 52 percent of ordinary outputs were immediately usable. While this highlights massive productivity gains for experts who guide the systems, it also raises critical questions about labor markets and how future workers will build necessary expertise.</p><hr/><small>23 Dec 2026, 06:30 UTC | #31042 | t12</small>]]></content>
+  </entry>
+  <entry>
     <title>METR Publishes Independent Assessment of Anthropic Agent Control and Monitoring Systems</title>
     <link href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" rel="alternate" />
     <id>https://metr.org/blog/2026-12-22-anthropic-control-assessment/::v242</id>
