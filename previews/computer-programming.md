@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Arc Browser Officially Shuts Down as Successors and Clones Emerge</h2>
 <a name="story-31007"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsupasidebar.com%2Fblogs%2Farc-replacement-and-successors-2026%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Arc web browser has officially shut down after more than five years in development, following a pivot by its creator, The Browser Company, toward an AI-focused browser called Dia. CEO Josh Miller cited escalating security and maintenance challenges in the AI era as the primary driver behind the shutdown.</p><p>Despite its niche user base and complex interface, Arc's design elements like vertical sidebars and flexible tab organization have heavily influenced mainstream browsers like Chrome and Safari. Its closure has also sparked a wave of community-driven open-source alternatives and clones aiming to replicate its unique workflow features.</p>
-<p>Dec 22 · <a href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy">theverge.com</a> | <a href="https://arc.net/">arc.net</a></p>
+<p>Dec 22 · <a href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy">theverge.com</a> | <a href="https://arc.net/">arc.net</a> | <a href="https://news.ycombinator.com/item?id=50974618">hacker news</a></p>
 <br clear="all" />
 
 <h2>Zig Programming Language Details Recent Updates in 2026 Devlog</h2>
