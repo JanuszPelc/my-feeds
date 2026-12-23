@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>ProPublica Traces $366 Million in World Liberty Financial Crypto Payouts to Trump-Linked Wallets</h2>
+<a name="story-31062"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.propublica.org%2Fwp-content%2Fuploads%2F2026%2F12%2FGettyImages-2229940176.jpg%3Fw%3D752&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Blockchain records uncovered by ProPublica show roughly $366 million in World Liberty Financial token proceeds flowing to wallets associated with Donald Trump and his sons, including more than $256 million to the president — about a fifth of his $1.4 billion in 2025 crypto income. Payouts repeatedly matched Trump's sworn financial disclosures down to the dollar.</p><p>The timing raises questions: three days after an obscure UAE fund invested $80 million, $42 million went to Trump-linked accounts; two weeks after crypto billionaire Justin Sun's $45 million investment, the SEC sought to pause its fraud case. Trumps promoted a coin shortly after being paid in it, and World Liberty's "treasury management" posts preceded large transfers. Wallet ownership is inferred, not labeled; Democrats say they'll pursue oversight in 2027.</p>
+<p>Dec 23 · <a href="https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial">propublica.org</a></p>
+<br clear="all" />
+
 <h2>Coinbase&#x27;s Brian Armstrong Faces Backlash After Calling Most Crypto Tokens &#x27;Noise&#x27;</h2>
 <a name="story-31050"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEgcPrmg6lgXpT1Q2FWq0n_BiJeNwk1Rr29Jj4rXCuWMd0A4yinM5XQ0MvI4GiedjBgwAedUmzS4JaE39RIgsKsLYjXjzvt2fgb870SAMpIIWoafmPF7gc4HdXWnLzKYhKwY1LG0G7R2kx0yWcflzNPhaIV9rSimMBVRsPAc3M_FImqXnN3zbhB2-FrCpik%3Dw640-h544-rw&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Coinbase CEO Brian Armstrong said in a December 20 post that most crypto tokens were "noise and speculation" and that "that phase is over," arguing what works is Bitcoin, digital dollars, 24/7 tokenized stocks, instant DeFi lending, and AI that manages money. The remark triggered criticism, notably that Coinbase itself has spent a decade listing and profiting from hundreds of tokens.</p><p>Bloomberg's Muyao Shen reports the reaction split industry figures: some executives agreed speculation had ebbed, while others disputed the claim outright. Critics also pointed out the timing, noting Armstrong had earlier pushed for an overhaul of Coinbase's listing process amid roughly a million new tokens created weekly. The post is on X.</p>
@@ -80,11 +86,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30874"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.knowledgenile.com%2Fwp-content%2Fuploads%2F2026%2F03%2FKN-FT-IMGS0-2026-03-04T190658.117.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Healthcare technology startup SuperDial has secured $38.5 million in a Series B funding round. The new capital will be used to scale the company's artificial intelligence voice agents across insurance providers and healthcare networks.</p><p>The funding addresses the significant administrative burden and high costs associated with prior authorizations and insurance billing. SuperDial's AI platform automates payer communications to help healthcare revenue cycle teams navigate complex claims and administrative workflows more efficiently.</p>
 <p>Dec 21 · <a href="https://www.axios.com/pro/health-tech-deals/2026/12/16/superdial-38m-series-b">axios.com</a> | <a href="https://thenextweb.com/news/superdial-38-5m-series-b-ai-healthcare-revenue-cycle">thenextweb.com</a></p>
-<br clear="all" />
-
-<h2>Tencent-Backed WeDoctor Revives Hong Kong IPO Plan to Raise Up to US$1 Billion</h2>
-<p>Digital healthcare platform WeDoctor, backed by Tencent Holdings, is reportedly reviving plans for a Hong Kong initial public offering. Sources indicate the Hangzhou-based company could raise as much as US$1 billion through the share sale, aiming for a listing in the second half of next year.</p><p>To prepare for the renewed listing attempt, WeDoctor has appointed new sponsors and financial advisers. The company has already held preliminary discussions regarding a fresh application, marking its latest effort to go public following previous attempts that faced significant delays in regional markets.</p>
-<p>Dec 21 · <a href="https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources">scmp.com</a></p>
 <br clear="all" />
 
 ---

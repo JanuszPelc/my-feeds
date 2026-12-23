@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Details Data Retention Policies for Claude Opus 5.6</h2>
+<p>Anthropic has detailed data retention policies for the newly released Claude Opus 5.6 model, leaving consumer plans unchanged. Enterprise customers on the Claude Platform or supported cloud providers can access the model with Zero Data Retention, backed by Enterprise Frontier Safeguards for automated abuse monitoring without compromising privacy.</p><p>For self-serve Claude Platform customers, Opus 5.6 features a standard thirty-day data retention window before deletion, unless covered by specific exceptions. Anthropic emphasizes that data retention helps identify sophisticated, multi-session attacks while maintaining strict user data protections and preventing unauthorized commercial training.</p>
+<p>Dec 23 · <a href="https://claude.com/changelog/claude-opus-5-6-data-retention">claude.com</a> | <a href="https://news.ycombinator.com/item?id=51009951">hacker news</a></p>
+<br clear="all" />
+
 <h2>OpenAI Details Updates to Safety Cases and Control Room Enforcement</h2>
 <a name="story-31044"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.protecto.ai%2Fwp-content%2Fuploads%2F2024%2F09%2FEnhanced-Safety-Measures.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI announced that every research job involving inference now requires an approved safety case enforced automatically by its Control Room system. The requirement, implemented following a previous security breach involving Hugging Face, mandates that researchers evaluate model alignment, perimeter security, and monitoring capabilities before running workloads.</p><p>The company shared operational insights from rolling out the framework, including approval delays and dozens of automatic research pauses caused by monitoring failures or behavioral alerts. Additionally, OpenAI published a redacted safety case for an unreleased reinforcement learning model called Internal Model 2 to encourage broader industry standards for AI safety.</p>
@@ -85,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Moonshot AI Launches Kimi K3.2 Flash Model</h2>
 <p>Moonshot AI has introduced Kimi K3.2 Flash, its first Flash-class model, focusing on delivering greater speed, lower operational costs, and enhanced capabilities for document processing, research, and video editing tasks.</p><p>The release aligns with broader industry trends toward cost-efficient artificial intelligence models, as Chinese technology firms introduce offerings designed to optimize performance and reduce expenses for enterprise and consumer applications.</p>
 <p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2">bloomberg.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yqp7uh/meet_kimi_k32_flash_model_weights_to_be_released/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51000756">hacker news</a></p>
-<br clear="all" />
-
-<h2>Google Launches Antigravity Mobile App for Android and iOS</h2>
-<p>Google has launched its Antigravity coding application for Android and iOS devices, making the software available worldwide while excluding the European Economic Area, the UK, and Switzerland. The mobile tool serves as a control center for managing autonomous AI coding agents remotely without requiring a local laptop.</p><p>Users can review code modifications, approve terminal commands, and pair the application with desktop environments over encrypted connections. The release accompanies Google opening cloud agents to free tier users and consolidating its development tool ecosystem, which includes retiring the standalone Jules agent at the end of December.</p>
-<p>Dec 22 · <a href="https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe">thenextweb.com</a> | <a href="https://antigravity.google/blog/antigravity-mobile/">antigravity.google</a> | <a href="https://news.ycombinator.com/item?id=50994007">hacker news</a></p>
 <br clear="all" />
 
 ---
