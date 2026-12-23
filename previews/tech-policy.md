@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Chinese AI Industry Adapts to US Chip Curbs by Switching to Domestic Processors</h2>
+<p>Chinese artificial intelligence developers are adapting to tightening US semiconductor restrictions and distillation crackdowns by shifting toward domestic processors from Huawei and Alibaba. Companies like MiniMax are increasingly building their foundational models to run on homegrown silicon while actively seeking out real-world training data.</p><p>While domestic chips continue to face performance limitations, particularly in complex coding tasks, these strategic shifts highlight the industry's drive for technological self-reliance. Firms are navigating scarce Nvidia supplies and regulatory hurdles by rearchitecting their systems to sustain development amid escalating global tech competition.</p>
+<p>Dec 23 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk3NzcwNCwiZXhwIjoxNzk4NTgyNTA0LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.20yE0oOCoFila1PMX2rQiz8A9fEQ9jgUZEB3aS_8caw">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Montana Attorney General Seeks to Route Roblox Settlement Millions to Scrutinized Nonprofit</h2>
 <p>Montana Attorney General Austin Knudsen’s office has filed a proposed $11.1 million settlement with Roblox over child safety claims, asking a state judge to route the funds through the newly formed Montana Online Safety Council. The agreement requires Roblox to enhance age verification and limit adult-minor chats.</p><p>State lawmakers and district judges have raised concerns over the nonprofit, which was established by Knudsen to distribute millions from tech settlements without traditional public oversight or legislative appropriation. A judge scheduled a January hearing to address questions regarding how the private entity will spend and audit the funds.</p>
 <p>Dec 23 · <a href="https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/">montanafreepress.org</a> | <a href="https://dojmt.gov/attorney-general-knudsen-announces-11-million-settlement-with-a-video-game-developer-for-harming-minors">dojmt.gov</a></p>
@@ -83,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>U.S. House Passes AI Chip Export Control Bills Following Nvidia Scandal</h2>
 <p>The U.S. House of Representatives unanimously passed a bipartisan package of export control bills designed to restrict China's access to advanced artificial intelligence chips. Sent to President Donald Trump's desk, the legislation combines measures to codify export bans, block chipmaking equipment sales, and enhance diversion detection.</p><p>Legislative momentum surged following revelations regarding Nvidia CEO Jensen Huang and a suspected Chinese spy. Lawmakers advanced the package after National Defense Authorization Act negotiations stalled, capping a period of intense congressional scrutiny over federal enforcement of technology export policies and national security safeguards.</p>
 <p>Dec 21 · <a href="https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html">cnbc.com</a></p>
-<br clear="all" />
-
-<h2>Proton Releases Privacy-Focused Translation Service</h2>
-<a name="story-30932"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdownload-1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Proton has released Proton Translate, a privacy-focused online translation service supporting 75 languages. The tool translates text, images, and documents including PDFs and Word files while utilizing browser-side encryption to ensure user data is not stored or used for training AI models.</p><p>The service features multiple translation modes and styles, a developer API, and usage limits ranging from 2,000 to 10,000 characters based on account types. Proton built the platform to handle sensitive internal documents securely without relying on conventional third-party translation providers.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/">techcrunch.com</a> | <a href="https://proton.me/blog/proton-translate">proton.me</a></p>
 <br clear="all" />
 
 ---
