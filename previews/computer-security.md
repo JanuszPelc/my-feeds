@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Anthropic Reports Early Results and Updates for OSS Scanner</h2>
+<a name="story-31070"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagedelivery.net%2FkokADdxuw1FCXyR2p8D2CQ%2F931ffc8d-5fed-410b-4308-04cca7269500%2Fpublic&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has released early operational results for its OSS Scanner, an opt-in vulnerability-finding service for open-source software. Since its October launch, 594 projects have enrolled, and maintainers have patched more than 21,000 of the reported security issues using AI-suggested fixes.</p><p>The update highlights improvements in scan thoroughness, accuracy validated by external security experts, and patch quality metrics. Anthropic also introduced new features, including integration with GitHub Security Advisories, custom report and patch guidelines, dependency risk notifications, and project-specific severity cutoffs.</p>
+<p>Dec 23 · <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">anthropic.com</a></p>
+<br clear="all" />
+
 <h2>Ivanti Pulls ITSM Cloud Offline Following AI-Powered Attack</h2>
 <p>Ivanti has suspended its cloud-hosted IT Service Management platform after detecting an automated, AI-powered attack against its infrastructure. The security incident allowed threat actors to access a database containing customer application credentials, which were subsequently used to target external environments before services were taken offline.</p><p>Microsoft is tracking the malicious campaign under the moniker Storm-3429, noting that attackers used an agentic offensive framework named ARTEX to accelerate reconnaissance within Microsoft Entra ID tenants. With no restoration timeline provided, Ivanti urges customers to immediately rotate potentially exposed secrets and secure their identity systems.</p>
 <p>Dec 23 · <a href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108">theregister.com</a> | <a href="https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US">hub.ivanti.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30872"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2025%2F11%2Fgemini_3_lm_arena_leaderboard-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Paul Koeck discovered a vulnerability in Google Gemini allowing unauthorized users to stream live chat titles and pseudonymous user IDs across accounts. By registering a Punctual subscription watch without authentication, a signed-out browser could access per-user task updates because notifications were incorrectly marked with public ownership.</p><p>Although the data stream did not expose full conversation text or user names, the unauthenticated feed revealed real-time task titles and stable identifiers as prompts were processed. Google acknowledged the report, implemented a fix, and awarded a bounty through its Vulnerability Reward Program following confirmation by the researcher.</p>
 <p>Dec 20 · <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">paul.koeck.dev</a> | <a href="https://news.ycombinator.com/item?id=50980867">hacker news</a></p>
-<br clear="all" />
-
-<h2>Quest Diagnostics Data Breach Exposes Health Records of 2.45 Million Patients</h2>
-<a name="story-30831"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fhl-images%2F2026%2F10%2F23%2Fquest.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Clinical laboratory giant Quest Diagnostics confirmed that an unauthorized access incident discovered in October 2026 exposed the personal and medical information of approximately 2.45 million individuals. The breach affected the company’s Quanum Lab Services Manager system, which healthcare providers use to order tests and manage patient services.</p><p>According to a Form 8-K filing with the U.S. Securities and Exchange Commission, compromised data includes names, Social Security numbers, diagnosis codes, test results, and health insurance details. Quest Diagnostics is notifying affected individuals directly and providing complimentary identity monitoring services through Kroll while stating operations remain undisrupted.</p>
-<p>Dec 20 · <a href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/">bleepingcomputer.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm">sec.gov</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1ypecn3/quest_diagnostics_breach_exposes_health_data_of/">r/cybersecurity</a></p>
 <br clear="all" />
 
 ---
