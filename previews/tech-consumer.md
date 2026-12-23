@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Pornhub Owner Aylo Faces Default and Potential Takeover by Former Owner Bernd Bergmair</h2>
+<a name="story-31091"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.adhocnews.it%2Fwp-content%2Fuploads%2F2021%2F05%2FBernd-Bergmair-1280x720-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A Forbes investigation reveals that Aylo, the parent company of Pornhub, is currently in default and facing massive potential damages from ongoing lawsuits. Legal documents indicate that former owner and creditor Bernd Bergmair could potentially reacquire control of the business by 2027 through pre-arranged financial structures.</p><p>The company formerly known as MindGeek was acquired by private equity firm Ethical Capital Partners in 2023 under an installment sale agreement. As Aylo struggles with mounting legal liabilities and regulatory pressures globally, the looming 2027 deadline highlights the precarious financial standing of the adult entertainment giant.</p>
+<p>Dec 23 · <a href="https://www.forbes.com/sites/willyakowicz/2026/12/22/the-porn-king-sold-pornhub-for-400-million-he-never-let-go/">forbes.com</a> | <a href="https://news.ycombinator.com/item?id=51022394">hacker news</a></p>
+<br clear="all" />
+
 <h2>Ars Technica Names Its Top Video Games of 2026</h2>
 <a name="story-31094"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd16f573ilcot6q.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F02%2F1771047748393.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ars Technica's editors have published their annual list of the year's best games, led by Rockstar's Grand Theft Auto VI, which launched after a 13-year gap and a reported $1 billion development budget. Other picks include Ace Combat 8: Wings of Theve, Big Walk, Control Resonant, and a Balatro-like called Dicevaders.</p><p>The list also features Final Fantasy Resonance, a turn-based throwback adapted from a gacha mobile game, and a Legend of Zelda: Ocarina of Time remake. Reviews praise Big Walk's spatial voice chat as a core co-op puzzle mechanic and Control Resonant's shift to melee combat across a fractured New York. Each entry is written by a named Ars staffer.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30787"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fxteink-in-the-hand.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Xteink X4 Classic is a 4.3-inch pocket-sized e-reader featuring a 920mAh battery and physical navigation buttons. Priced affordably, it offers a highly portable reading experience with clear text, though it lacks a front-light, a touchscreen, and a traditional USB-C port, relying instead on a magnetic Pogo connector.</p><p>While marketed as a distraction-free device, its open firmware ecosystem and expansive app store enable extensive customization, including games, widgets, and custom wallpapers. This versatility makes the compact device engaging, though reviewers note it frequently functions more as a customizable second screen than a pure reading tool.</p>
 <p>Dec 19 · <a href="https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/">techcrunch.com</a> | <a href="https://www.xteink.com/products/xteink-x4-classic-pocket-ereader">xteink.com</a></p>
-<br clear="all" />
-
-<h2>TechCrunch Publishes Holiday Travel Gadget Recommendations</h2>
-<a name="story-30785"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-at-2.14.18-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TechCrunch has released a curated selection of travel gadgets and accessories designed to alleviate the stress of holiday journeys, including long-haul flights and road trips. The recommendations focus on improving comfort, organization, device power management, and in-flight entertainment accessibility during seasonal travel.</p><p>The featured items span multiple categories, highlighting products such as the Twelve South AirFly Pro 2 for wireless audio, Apple AirTags for luggage tracking, Anker portable chargers, Amazon Kindle Paperwhite e-readers, Sennheiser wireless headphones, and Epicka universal travel adapters. Several selections feature holiday discounts.</p>
-<p>Dec 19 · <a href="https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
