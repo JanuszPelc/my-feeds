@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>PwC US CEO Paul Griggs Drank With Jensen Huang Prior to Nvidia Disclosure Delays</h2>
+<p>PwC US chief executive Paul Griggs consumed a bottle of whiskey on stage alongside Nvidia chief Jensen Huang during a corporate event. This public appearance occurred mere weeks before Nvidia encountered significant financial disclosure delays and critical financial control weaknesses tied to an internal executive investigation.</p><p>The unfolding situation has placed intense scrutiny on PwC's role as Nvidia's auditor. Questions are mounting regarding potential executive relationships and the overall effectiveness of internal control assessments, with industry reports indicating that the major accounting firm is actively evaluating its future relationship with the tech giant.</p>
+<p>Dec 23 · <a href="https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276">ft.com</a></p>
+<br clear="all" />
+
 <h2>Palantir Faces Competition and Data Sovereignty Hurdles at NATO AI Project</h2>
 <a name="story-31093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.barchart.com%2Fcontributors-admin%2Fcommon-images%2Fimages%2FS%26P%2B500%2BCompanies%2FTechnology%2B%28names%2BJ%2B-%2BZ%29%2FA%2BPalantir%2Boffice%2Bbuilding%2Bin%2BTokyo_%2BImage%2Bby%2BHiroshi-Mori-Stock%2Bvia%2BShutterstock_.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Palantir Technologies is encountering significant resistance and growing competition within NATO over its Maven Smart System deployment. Major allies including France and Germany have raised concerns regarding data sovereignty, creating friction as the military alliance attempts to integrate advanced artificial intelligence for intelligence fusion and targeting.</p><p>At the same time, European defense contractors such as Thales are actively seeking contracts to provide alternative capabilities. These developments highlight deep-seated transatlantic tensions and political hurdles as NATO navigates reliance on U.S.-based technology providers for critical military planning and automated combat systems.</p>
@@ -83,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>ASML Says MATCH Act Triggers No Immediate Changes but Risks China Servicing</h2>
 <p>ASML acknowledged the US Congressional vote on the MATCH Act, saying the Dutch chip equipment maker is reviewing the legislation and assessing its potential implications for customers. The company indicated the bill does not trigger immediate operational changes, but could restrict its ability to service installed tools in China.</p><p>The concern centers on older DUV systems and technical services, where ASML argues restrictions would create intellectual property and supply chain risks. JPMorgan has estimated a worst-case revenue exposure of roughly $8.5 billion, and the Dutch government has publicly pushed back on the bill's extraterritorial reach. The statement adds little new detail, so coverage is best judged by the underlying legislation.</p>
 <p>Dec 22 · <a href="https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act">investor.asml.com</a> | <a href="https://news.ycombinator.com/item?id=51002999">hacker news</a></p>
-<br clear="all" />
-
-<h2>China State Planner Summons CXMT and YMTC to Assess DUV Equipment Reserves</h2>
-<a name="story-30977"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2024%2F01%2FASML-DUV-machinery.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>China's state economic planner recently summoned major domestic memory chipmakers CXMT and YMTC to report on their existing inventories of deep ultraviolet lithography equipment and spare parts. The meetings were convened as Washington advances stricter export controls targeting advanced semiconductor manufacturing and tool servicing within China.</p><p>Both companies have reportedly stockpiled significant quantities of ASML machinery to insulate their long-term expansion plans from anticipated foreign restrictions. Assessing these localized reserves allows Beijing to gauge domestic vulnerabilities as US lawmakers and regulators push for comprehensive blocks on critical chipmaking tools and technical support.</p>
-<p>Dec 22 · <a href="https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2">ft.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yqs31d/chinas_memorychip_makers_will_take_on_the_world/">r/LocalLLaMA</a></p>
 <br clear="all" />
 
 ---

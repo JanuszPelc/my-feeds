@@ -8,6 +8,16 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Klevgrand Offers Speldosa Virtual Music Box Plugin for Free</h2>
+<p>Klevgrand is offering its Speldosa virtual music box plugin, developed in collaboration with Wintergatan creator Martin Molin, as a free download for a limited time. Normally priced at $9.99, the software is available for both desktop and iOS platforms without charge until January 6, 2027.</p><p>Speldosa combines acoustic guitar resonance with four distinct tonal characters and built-in ambience to create a unique music box sound. The instrument reflects the minimalist aesthetic and mechanical design approach of Wintergatan, renowned for complex physical contraptions like the Marble Machine.</p>
+<p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/klevgrand-wintergatans-speldosa/">bedroomproducersblog.com</a> | <a href="https://klevgrand.com/products/speldosa">klevgrand.com</a></p>
+<br clear="all" />
+
+<h2>Soundroll Releases SKULLPULSE Music Visualizer Plugin</h2>
+<p>Soundroll has released SKULLPULSE, a music visualizer plugin and standalone application for macOS and Windows. The software converts audio into reactive visual animations, allowing producers to turn cover art or logos into music videos directly inside a digital audio workstation or via its standalone mode.</p><p>The plugin features particle-based animations that react dynamically to audio elements like kicks and basslines. Users can record outputs directly to MP4 video files or stream visuals live to external displays, projectors, or televisions. An introductory discount is available through promotional partnerships.</p>
+<p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/skullpulse-bpb-deal/">bedroomproducersblog.com</a> | <a href="https://skullpulse.com/">skullpulse.com</a></p>
+<br clear="all" />
+
 <h2>W.A. Production Releases Free Creative Producer Christmas Bundle</h2>
 <p>W.A. Production has released the Creative Producer Christmas Bundle, a free holiday software package available for a limited time. The collection brings together eleven products valued at nearly $290, offering music producers a comprehensive mix of tools designed to enhance their workflow during the festive season.</p><p>The bundle includes two creative audio plugins, five genre-spanning sample packs, a step-by-step UK Garage tutorial course, and three production templates tailored for FL Studio, Ableton, and Logic. These resources provide a diverse selection of sounds and instructional material for electronic music producers looking to expand their studios.</p>
 <p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/wa-production-free-christmas-gift/">bedroomproducersblog.com</a> | <a href="https://www.waproduction.com/bundles/view/creative-producer-christmas-bundle">waproduction.com</a></p>
@@ -80,18 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>Riffle Browser-Based Music Studio Features Infinite Canvas and AI Tools</h2>
 <p>Riffle is a browser-based multiplayer music studio featuring an infinite canvas interface that allows musicians to record ideas, layer sounds, and collaborate live in real time without requiring software installation. The platform provides an expansive, flexible workspace designed to move far beyond traditional linear music production timelines.</p><p>The environment incorporates integrated features such as an AI co-producer called Sous Chef, built-in samplers, stem management, and MIDI support. These specialized tools assist creators in structuring, editing, and expanding short musical loops into complete, polished arrangements directly within standard web browsers.</p>
 <p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/riffle-music-studio/">bedroomproducersblog.com</a> | <a href="https://www.riffle.studio/">riffle.studio</a></p>
-<br clear="all" />
-
-<h2>Cableguys Releases PDC AutoFix for Ableton Live</h2>
-<a name="story-31021"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fpdcautofix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cableguys has released PDC AutoFix, a free Max for Live device designed to resolve Ableton Live's longstanding plugin delay compensation timing bug. The utility automatically corrects incorrect song position data sent to timeline-synced effects plugins that are placed after latency-inducing devices on an audio track.</p><p>The tool supports several Cableguys and partnered products, including ShaperBox 3, Nicky Romero Kickstart 2, and HalfTime in Live 11 and higher. Alongside the software release, the company has launched a seasonal winter sale offering discounts across its catalog of audio production plugins and bundles.</p>
-<p>Dec 22 · <a href="https://www.kvraudio.com/news/cableguys-release-pdc-autofix-for-ableton-live-and-launches-winter-sale-70763?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70763">kvraudio.com</a> | <a href="https://www.cableguys.com/pdcautofix">cableguys.com</a></p>
-<br clear="all" />
-
-<h2>Native Instruments Massive XL Review</h2>
-<a name="story-31001"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fnative-instruments-massive-xl-revew-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>MusicTech reviews Massive XL, Native Instruments' successor to Massive X, judging it a strong contender in the crowded super-synth field alongside Serum 2, Pigments and Phase Plant. The synth's rich, room-shaking sound is praised, though the bundled 1000-plus presets skew towards grandiose rather than blendable tones.</p><p>New features include a Morpher grid and Animator with a Freeze mode, a redesigned single-oscillator page with waterfall wavetable display, custom wavetable import (without Serum-style editing), 100+ new wavetables, tidier modulation assignment, Mutate/Randomize tools, and a Generate function that analyses up to 30 seconds of audio plus stem separation to build presets — impressive but rarely matching the source. Full backwards compatibility with Massive X presets.</p>
-<p>Dec 22 · <a href="https://musictech.com/reviews/plug-ins/native-instruments-massive-xl/">musictech.com</a> | <a href="https://www.native-instruments.com/products/massive-xl">native-instruments.com</a></p>
 <br clear="all" />
 
 ---
