@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Aurora Silicon Platform Brings Linux and Windows Support to Apple Silicon Macs</h2>
+<a name="story-31078"><img src="https://wsrv.nl/?url=https%3A%2F%2Faurorasilicon.org%2Fbrand%2Faurora-silicon-mark.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Aurora Silicon is an open-source project that develops Linux installers and kernel adaptations for Apple Silicon Macs. The platform supports various Linux distributions including Fedora, Debian, NixOS, and its flagship desktop Omarchy, enabling users to utilize native hardware features like displays, speakers, and Wi-Fi.</p><p>In addition to its current Linux distribution capabilities, the project is actively developing specialized drivers to enable direct Windows booting on Apple Silicon hardware. Building upon upstream work, the initiative aims to provide broader alternative operating system support across Mac models ranging from the M1 generation onward.</p>
+<p>Dec 23 · <a href="https://aurorasilicon.org/">aurorasilicon.org</a> | <a href="https://news.ycombinator.com/item?id=51006486">hacker news</a></p>
+<br clear="all" />
+
 <h2>Spritely Institute Releases Goblins v0.19.0 with End-to-End Encrypted Relays</h2>
 <a name="story-31073"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.collidu.com%2Fmedia%2Fcatalog%2Fproduct%2Fimg1%2F5%2Fb%2F5b2eb9eff7870e8b418d1a0bc79271df940a28bec37ba256e1b28251c92a2655%2Fend-to-end-encryption-slide1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Spritely Institute has released version 0.19.0 of its Goblins programming environment, introducing the first usable implementation of a federated, end-to-end encrypted relay network for OCapN. Funded by an NLnet grant, the new relay system utilizes the Noise Protocol to ensure messages remain completely secure from interception or tampering by intermediate relay servers.</p><p>The update also brings significant OCapN protocol updates, a new command-line tool named goblins for easier relay administration, and critical bug fixes. Because the protocol changes are breaking updates, Guile Goblins and Racket Goblins will temporarily fail to interoperate until the Racket implementation is updated to match the latest specifications.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Michael Park Details Pattern Matching Proposal for C++29</h2>
 <p>Michael Park has detailed the latest revision of his pattern matching proposal, designated P2688R6, targeting inclusion in C++29. Following positive feedback at the C++ committee meeting in Búzios, where the Evolution Working Group reached a strong consensus poll, the design introduces context-sensitive syntax, pattern composition, and exhaustiveness checking to simplify complex control flows.</p><p>The proposal addresses verbose boilerplate found in C++ codebases when working with variants, optionals, and custom types, replacing cumbersome visitor lambdas and type traits with flat match expressions. Park plans to present formal wording at the upcoming committee meeting in Istanbul scheduled for March 2027, aiming to secure adoption after pattern matching missed C++26.</p>
 <p>Dec 21 · <a href="https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/">mpark.github.io</a> | <a href="https://lobste.rs/s/v42p9p/pattern_matching_for_c_29">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50948672">hacker news</a></p>
-<br clear="all" />
-
-<h2>Linkdd Details Custom C23 Network Serialization Code Generator</h2>
-<a name="story-30873"><img src="https://wsrv.nl/?url=https%3A%2F%2Flinkdd.github.io%2Fblog%2Fimg%2Fimage-b8j6qe.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Linkdd details the creation of a custom C23 code generator designed to handle network message serialization for a revived game engine project. Instead of external protocol buffer libraries, the tool parses annotated C23 structures using Tree Sitter and Jinja2 to automatically generate type-safe serializers and deserializers.</p><p>The system leverages implementation-defined C23 attributes like proto::request and proto::response directly within header files, ensuring compatibility without triggering compiler warnings. By combining these struct annotations with a custom binary serialization format called simplepack, the build pipeline efficiently manages network message routing while strictly avoiding external software dependencies.</p>
-<p>Dec 20 · <a href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/">linkdd.github.io</a> | <a href="https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home">lobsters</a></p>
 <br clear="all" />
 
 ---
