@@ -3,9 +3,25 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-23T16:48:00+00:00</updated>
+  <updated>2026-12-23T18:13:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Palo Alto Networks to Acquire Terra Security</title>
+    <link href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/::v242</id>
+    <published>2026-12-23T18:13:00+00:00</published>
+    <updated>2026-12-23T18:13:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/">techcrunch.com</a> | <a href="https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders">paloaltonetworks.com</a></small></p><hr/><p>Cybersecurity giant Palo Alto Networks announced plans to acquire Israeli startup Terra Security for an undisclosed sum, with reports placing the valuation at around $550 million. Terra Security develops agentic offensive security tools that combine artificial intelligence and human simulation to stress-test enterprise networks and web applications for vulnerabilities.</p><p>The acquisition is designed to help organizations defend against rising AI-driven cyber threats by identifying and patching weaknesses before malicious actors can exploit them. Palo Alto Networks plans to integrate Terra's software into its security product suite, bolstering its automated defensive capabilities ahead of the deal's expected close.</p><hr/><small>23 Dec 2026, 23:22 UTC | #31118</small>]]></content>
+  </entry>
+  <entry>
+    <title>Kalshi Touted Businesses That Deny Using Prediction Markets for Hedging</title>
+    <link href="https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAzMjgyNiwiZXhwIjoxNzk4NjM3NjI2LCJhcnRpY2xlSWQiOiJUUUhWWDBOM04wOUUwMCIsImJjb25uZWN0SWQiOiIzN0RFRThFODYyNTc0QzBGQUY2NEU3OUM0QzdFNTk2NSJ9.cxEg5cSkKlmERweqIrXznljwgnCazJzKVbAXWXayXXQ&amp;leadSource=article-gifting" rel="alternate" />
+    <id>https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAzMjgyNiwiZXhwIjoxNzk4NjM3NjI2LCJhcnRpY2xlSWQiOiJUUUhWWDBOM04wOUUwMCIsImJjb25uZWN0SWQiOiIzN0RFRThFODYyNTc0QzBGQUY2NEU3OUM0QzdFNTk2NSJ9.cxEg5cSkKlmERweqIrXznljwgnCazJzKVbAXWXayXXQ&amp;leadSource=article-gifting::v242</id>
+    <published>2026-12-23T17:54:00+00:00</published>
+    <updated>2026-12-23T17:54:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAzMjgyNiwiZXhwIjoxNzk4NjM3NjI2LCJhcnRpY2xlSWQiOiJUUUhWWDBOM04wOUUwMCIsImJjb25uZWN0SWQiOiIzN0RFRThFODYyNTc0QzBGQUY2NEU3OUM0QzdFNTk2NSJ9.cxEg5cSkKlmERweqIrXznljwgnCazJzKVbAXWXayXXQ&leadSource=article-gifting">bloomberg.com</a></small></p><hr/><p>A Bloomberg investigation reveals that many businesses featured on a promotional map by prediction market platform Kalshi never actually used the service for commercial hedging. Kalshi promoted these companies to demonstrate that its markets serve broader risk-management purposes rather than just sports betting.</p><p>Following inquiries into the claims, Kalshi sharply reduced its promotional list from over 300 entries down to twenty-seven. The discrepancies highlight ongoing scrutiny over prediction markets attempting to rebrand as corporate risk-transfer tools while facing regulatory pressure and skepticism regarding their core trading volumes.</p><hr/><small>23 Dec 2026, 23:22 UTC | #31103 | t12</small>]]></content>
+  </entry>
   <entry>
     <title>Emirati Royal Transfers 49% Stake in World Liberty Financial to US Trust</title>
     <link href="https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?st=HaFMJu" rel="alternate" />
