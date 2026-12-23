@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Invested at Least $70 Billion in AI Companies in 2026</h2>
+<a name="story-31083"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpublic.flourish.studio%2Fvisualisation%2F31302108%2Fthumbnail&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia has invested at least $70 billion in 2026, taking part in 148 funding rounds, up from 97 in 2025, according to Dealroom. Its biggest cheques went to frontier labs — OpenAI's $122 billion March round, Anthropic's $30 billion Series G plus a separate $10 billion post-IPO stake, and xAI's $20 billion Series E — alongside neoclouds CoreWeave, Nebius and Nscale, and suppliers Lumentum, Coherent and Marvell.</p><p>In the first nine months of Nvidia's fiscal 2027 it purchased $58 billion of equity securities, versus just under $5 billion a year earlier. Analysts warn deal flow could slow in 2027 as AI financing faces scrutiny, with S&amp;P Global Ratings cutting Nvidia's credit rating to AA- on Dec. 22, amid US investigations into its China export compliance and disclosures.</p>
+<p>Dec 23 · <a href="https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html">cnbc.com</a></p>
+<br clear="all" />
+
 <h2>Lucid Ships First Commercial-Ready Gravity Robotaxis to California for Uber Service</h2>
 <a name="story-31104"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flucid-uber-assembly-marriage.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Lucid has shipped its first batch of production-ready Gravity robotaxis from its Casa Grande, Arizona factory to California for Uber's upcoming autonomous ride-hailing service. The vehicles share a manufacturing line with consumer EVs, utilizing built-in redundant systems that eliminated the need for major structural modifications.</p><p>After initial manufacturing, the vehicles are outfitted with Nuro-developed sensor hardware and autonomy computers at a secondary facility in Coolidge. Uber and Nuro are currently testing the driverless fleet in the San Francisco Bay Area, aiming for a public launch offering free rides in the first quarter of 2027.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30960"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2j25rD.img%3Fw%3D2000%26h%3D1333%26m%3D4%26q%3D98&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elon Musk and SpaceX have begun donating company shares to Trump Accounts for children, initiating a pledge that could ultimately exceed twenty billion dollars. According to SpaceX, approximately 9.2 million active accounts have each received two shares as part of the initial distribution rollout.</p><p>The initiative follows prior announcements regarding investments in the next generation of Americans through children's savings programs. While the overall valuation of the multi-billion-dollar gift remains subject to market dynamics and ongoing distributions, the program represents one of the largest charitable stock transfers undertaken.</p>
 <p>Dec 21 · <a href="https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html?unlocked_article_code=1.ZlE.55_a.GHYTpEZTSzOL&smid=url-share">nytimes.com</a> | <a href="https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx?ftag=YHFa5b931b">ir.spacex.com</a></p>
-<br clear="all" />
-
-<h2>X Removes Post View Counts from Main Feed and Plans Further Metric Reductions</h2>
-<a name="story-30959"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.entrepreneur.com%2Fcontent%2F3x2%2F2000%2F1696343761-X-Rebrand-Lawsuit-Elon-Musk.jpg%3Fformat%3Dpjeg%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Social media platform X has removed public view counts from its main feed, with owner Elon Musk announcing plans to strip all engagement metrics from timelines by default. Musk defended the change as a way to reduce visual clutter, reversing his own decision from December 2022 to introduce view counts.</p><p>The update drew sharp criticism from users who argue the removal diminishes platform transparency and helps conceal unpopular posts from being publicly scrutinized. While engagement data remains accessible by clicking into individual posts, critics contend that hiding metrics by default manipulates public perception and obscures true trend visibility.</p>
-<p>Dec 21 · <a href="https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/">hollywoodreporter.com</a></p>
 <br clear="all" />
 
 ---

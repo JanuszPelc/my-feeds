@@ -3,9 +3,17 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-23T14:15:00+00:00</updated>
+  <updated>2026-12-23T14:32:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>England and Wales Employment Tribunals Publish AI Prompts for Litigants in Person</title>
+    <link href="https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43" rel="alternate" />
+    <id>https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43::v242</id>
+    <published>2026-12-23T14:32:00+00:00</published>
+    <updated>2026-12-23T14:32:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43">ft.com</a> | <a href="https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/">judiciary.uk</a></small></p><hr/><p>The president of the Employment Tribunals (England and Wales) has issued Presidential Guidance on the use of artificial intelligence in proceedings, accompanied by a set of standardised AI prompts litigants can use to understand the law, draft claims and responses, build chronologies, prepare witness statements and handle interim relief and reconsideration applications.</p><p>The prompts are to be read alongside senior judiciary warnings that AI tools can invent false authorities, that parties remain responsible for everything they submit, and that confidential information should not be entered into public AI systems. The guidance says parties will not be penalised merely for using AI. It follows growing concern that judges are facing a surge of AI-assisted, often poorly pleaded, tribunal claims straining an already backlogged system.</p><hr/><small>23 Dec 2026, 20:02 UTC | #31082</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI and Anthropic Models Refute Computer Science's Exponential Time Hypothesis</title>
     <link href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/" rel="alternate" />

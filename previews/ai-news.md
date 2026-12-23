@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>England and Wales Employment Tribunals Publish AI Prompts for Litigants in Person</h2>
+<p>The president of the Employment Tribunals (England and Wales) has issued Presidential Guidance on the use of artificial intelligence in proceedings, accompanied by a set of standardised AI prompts litigants can use to understand the law, draft claims and responses, build chronologies, prepare witness statements and handle interim relief and reconsideration applications.</p><p>The prompts are to be read alongside senior judiciary warnings that AI tools can invent false authorities, that parties remain responsible for everything they submit, and that confidential information should not be entered into public AI systems. The guidance says parties will not be penalised merely for using AI. It follows growing concern that judges are facing a surge of AI-assisted, often poorly pleaded, tribunal claims straining an already backlogged system.</p>
+<p>Dec 23 · <a href="https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43">ft.com</a> | <a href="https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/">judiciary.uk</a></p>
+<br clear="all" />
+
 <h2>OpenAI and Anthropic Models Refute Computer Science&#x27;s Exponential Time Hypothesis</h2>
 <a name="story-31126"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.quantamagazine.org%2Fwp-content%2Fuploads%2F2026%2F12%2FRyanWilliams-cr.KatherineTaylor-Window-scaled.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI and Anthropic independently developed advanced algorithms that solve the 3SAT problem in subexponential time, successfully refuting the long-standing exponential time hypothesis (ETH). For decades, theoretical computer scientists relied on ETH as a foundational pillar regarding the inherent hardness of fundamental computational problems across various disciplines.</p><p>The unexpected disproof disrupts established complexity theory, throwing the hardness of hundreds of dependent problems and cryptographic protocols into question. Researchers are now actively reevaluating core assumptions and exploring faster algorithmic techniques, prompting a widespread reassessment of theoretical computer science foundations and standard security guarantees.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Artificial Analysis Evaluates Kimi K3.2 Flash AI Model</h2>
 <p>Artificial Analysis evaluated Moonshot AI's Kimi K3.2 Flash model, highlighting performance improvements in physics and coding compared to its K3.1 Pro predecessor. The model achieved a score of 43 on the Artificial Analysis Intelligence Index, demonstrating strong competitive capabilities across multiple technical benchmarks.</p><p>This evaluation places Kimi K3.2 Flash on par with the MiniMax-M4 model while scoring five points ahead of DeepSeek V4.1 Flash. The benchmark results illustrate the model's advanced proficiency in handling complex agentic knowledge work and specialized technical reasoning tasks.</p>
 <p>Dec 22 · <a href="https://x.com/artificialanlys/status/2135204301094150176">x.com</a></p>
-<br clear="all" />
-
-<h2>Reflection AI Opens Beam 2.0 Base Weight Access to Vetted Enterprises</h2>
-<a name="story-30975"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2FVXCy27mV7j09OdOmDc33u%2Fe6c033c200aebbba9cbccda2a673fcb9%2FCyber_Security_News_Blog_SEO.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Reflection AI's 839B-parameter Mixture-of-Experts Beam 2.0 Base model will not be released openly. Instead, the New York-based lab will give approved companies access to the pretrained weights through its Trusted Access Program, letting them post-train and own their own derivative models. Reflection cites safety risks for withholding an open release.</p><p>Access requires a safety review, and distribution can be blocked if it fails. The program previously released Laser Investigate, a cyber incident-analysis tool. Reflection says it does not claim ownership of a customer's specialized derivative model, though the full Beam 2.0 release is still expected early next year.</p>
-<p>Dec 22 · <a href="https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models">venturebeat.com</a> | <a href="https://reflection.ai/blog/beam2-base-access">reflection.ai</a></p>
 <br clear="all" />
 
 ---
