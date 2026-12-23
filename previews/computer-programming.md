@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Alex Vear Releases Dirigo HTTP Request Router Engine for Clojure</h2>
+<a name="story-31063"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.alexvear.com%2Fblog%2Fdirigo%2Fperf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Alex Vear has introduced Dirigo, a fast and lightweight HTTP request router engine designed for Clojure. Built without large dependency trees or automated assistance, Dirigo treats URL paths as structured data rather than strings and routes exclusively on paths instead of combining them with request methods.</p><p>Coming in at under 170 lines of code with zero dependencies, Dirigo achieves performance competitive with established routers like Reitit through runtime code generation. By compiling route maps into optimized functions via evaluation, the engine maintains high throughput while prioritizing code simplicity, safety, and security.</p>
+<p>Dec 22 · <a href="https://www.alexvear.com/blog/dirigo/">alexvear.com</a> | <a href="https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request">lobsters</a></p>
+<br clear="all" />
+
 <h2>Arc Browser Officially Shuts Down as Successors and Clones Emerge</h2>
 <a name="story-31007"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsupasidebar.com%2Fblogs%2Farc-replacement-and-successors-2026%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Arc web browser has officially shut down after more than five years in development, following a pivot by its creator, The Browser Company, toward an AI-focused browser called Dia. CEO Josh Miller cited escalating security and maintenance challenges in the AI era as the primary driver behind the shutdown.</p><p>Despite its niche user base and complex interface, Arc's design elements like vertical sidebars and flexible tab organization have heavily influenced mainstream browsers like Chrome and Safari. Its closure has also sparked a wave of community-driven open-source alternatives and clones aiming to replicate its unique workflow features.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30838"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.devclass.com%2F121002.webp%3FimageId%3D121002%26width%3D960%26height%3D448%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bun 1.5 is now available, introducing a stable ahead-of-time (AOT) compiler that lets developers convert JavaScript and TypeScript applications directly into native machine code. The release incorporates the same compiling technology that substantially reduced memory and CPU usage for Anthropic's Claude Code.</p><p>The update also expands Bun's all-in-one toolset by adding an integrated type checker, linter, formatter, and Vitest-compatible test runner. While AOT compilation delivers significantly faster startup times and lower resource consumption, it comes with minor trade-offs in peak request throughput compared to just-in-time compilation.</p>
 <p>Dec 20 · <a href="https://thenewstack.io/bun-javascript-aot-compiler/">thenewstack.io</a> | <a href="https://bun.com/blog/bun-v1.5">bun.com</a> | <a href="https://news.ycombinator.com/item?id=50967900">hacker news</a></p>
-<br clear="all" />
-
-<h2>KDE Oxygen Labs Experiments With New Desktop Styling Concepts</h2>
-<a name="story-30869"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FO5Cv0z0dqfk%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Oxygen Labs is a new KDE umbrella project hosting experimental desktop work, exploring design concepts such as increased window translucency, expanded gradients, and revamped settings interfaces. The initiative serves as an open testing ground for early styling prototypes and collaborative community feedback on future themes.</p><p>KDE contributor Filip Fila recently showcased early design mockups from the project, highlighting visual features like drop shadows, vertical tabs, textured backgrounds, and a default beige light background color. These rough prototypes are meant to evaluate interface ideas rather than represent finalized software designs.</p>
-<p>Dec 20 · <a href="https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling">phoronix.com</a> | <a href="https://filipfila.wordpress.com/2026/12/20/oxygen-labs-new-experiments-with-styling/">filipfila.wordpress.com</a> | <a href="https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with">lobsters</a></p>
 <br clear="all" />
 
 ---

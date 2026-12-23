@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-22T17:45:00+00:00</updated>
+  <updated>2026-12-22T21:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Alex Vear Releases Dirigo HTTP Request Router Engine for Clojure</title>
+    <link href="https://www.alexvear.com/blog/dirigo/" rel="alternate" />
+    <id>https://www.alexvear.com/blog/dirigo/::v242</id>
+    <published>2026-12-22T21:16:00+00:00</published>
+    <updated>2026-12-22T21:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.alexvear.com%2Fblog%2Fdirigo%2Fperf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.alexvear.com/blog/dirigo/">alexvear.com</a> | <a href="https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request">lobsters</a></small></p><hr/><p>Developer Alex Vear has introduced Dirigo, a fast and lightweight HTTP request router engine designed for Clojure. Built without large dependency trees or automated assistance, Dirigo treats URL paths as structured data rather than strings and routes exclusively on paths instead of combining them with request methods.</p><p>Coming in at under 170 lines of code with zero dependencies, Dirigo achieves performance competitive with established routers like Reitit through runtime code generation. By compiling route maps into optimized functions via evaluation, the engine maintains high throughput while prioritizing code simplicity, safety, and security.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.alexvear.com%2Fblog%2Fdirigo%2Fperf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 02:37 UTC | #31063</small>]]></content>
+  </entry>
   <entry>
     <title>Arc Browser Officially Shuts Down as Successors and Clones Emerge</title>
     <link href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy" rel="alternate" />
