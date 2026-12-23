@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia CEO Jensen Huang Discusses Chip Rentals and National Security on No Priors</h2>
+<a name="story-31033"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Fsarah-guo%2Ffa4c5926-03b2-45fb-a241-3d9e00a65ba6_Screenshot%2B2023-05-23%2Bat%2B1.42.43%2BPM.png%3Fauto%3Dcompress%2Cformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a podcast interview on No Priors, Nvidia CEO Jensen Huang addressed recent personal and professional challenges, discussing national security responsibilities and a major shift in the company's business model. Huang outlined plans for Nvidia to retain hardware ownership rather than selling chips outright, creating a recurring rental model.</p><p>Huang explained that retaining ownership enhances export control compliance and physical security throughout the long supply chain. He also emphasized that the broader artificial intelligence boom is driving a massive industrial upgrade, creating millions of blue-collar and manufacturing jobs while transforming the United States into an infrastructure-driven economy.</p>
+<p>Dec 22 · <a href="https://www.youtube.com/watch?v=RW2ExRs1U3o">youtube.com</a></p>
+<br clear="all" />
+
 <h2>Friend AI Pendant Adds Agent Capabilities and $999 Monthly Subscription Tier</h2>
 <p>The startup behind the Friend wearable device is pivoting its AI companion into an autonomous agent capable of browsing the web and executing purchases. Founder Avi Schiffmann announced a major price restructuring that introduces an expensive standalone software tier alongside a newly redesigned hardware bundle.</p><p>Under the new pricing model, software-only access costs $199 per month after fifty free messages, while combining the service with the updated pendant costs $999 monthly. Schiffmann defended the steep rates by citing high active user inference expenses ranging between $500 and $900 per month.</p>
 <p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/">techcrunch.com</a></p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Amazon and Nvidia Compete to Hire Energy Experts for AI Data Centers</h2>
 <p>Major technology companies including Amazon, Nvidia, Microsoft, and OpenAI are actively recruiting energy traders, natural gas specialists, and power engineers. This aggressive hiring push aims to secure the massive amounts of electricity required to power expanding artificial intelligence data centers amid widespread grid capacity constraints.</p><p>Because securing traditional utility connections can take several years, multiple firms are exploring developing dedicated power plants and establishing in-house energy desks. This strategy reflects a broader corporate shift treating electricity sourcing as a core operational priority rather than leaving power procurement entirely to external utilities.</p>
 <p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Nscale Suffered Structural Collapse at West Virginia Data Center Before Pause</h2>
-<p>Nscale experienced a structural collapse of a steel frame at its Monarch Compute Campus data center in West Virginia, occurring just days before the company paused construction on the site. The halted development, intended to support Anthropic, has faced setbacks due to financing and environmental challenges.</p><p>Drone footage and sources revealed that high winds caused beams to fall onto equipment during the incident, though no workers were injured. The temporary work stoppage highlights broader capital constraints in AI infrastructure projects, with Nscale anticipating project financing to resume in early 2027.</p>
-<p>Dec 21 · <a href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509">ft.com</a></p>
 <br clear="all" />
 
 ---
