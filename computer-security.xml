@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Ivanti Pulls ITSM Cloud Offline Following AI-Powered Attack</title>
+    <link href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108" rel="alternate" />
+    <id>https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108::v242</id>
+    <published>2026-12-23T04:51:00+00:00</published>
+    <updated>2026-12-23T04:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108">theregister.com</a> | <a href="https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US">hub.ivanti.com</a></small></p><hr/><p>Ivanti has suspended its cloud-hosted IT Service Management platform after detecting an automated, AI-powered attack against its infrastructure. The security incident allowed threat actors to access a database containing customer application credentials, which were subsequently used to target external environments before services were taken offline.</p><p>Microsoft is tracking the malicious campaign under the moniker Storm-3429, noting that attackers used an agentic offensive framework named ARTEX to accelerate reconnaissance within Microsoft Entra ID tenants. With no restoration timeline provided, Ivanti urges customers to immediately rotate potentially exposed secrets and secure their identity systems.</p><hr/><small>23 Dec 2026, 14:56 UTC | #31069 | t84</small>]]></content>
+  </entry>
+  <entry>
     <title>Sean McArthur Details Surge in LLM-Generated Security Reports for Hyper</title>
     <link href="https://seanmonstar.com/blog/rising-cost-of-hyper-security/" rel="alternate" />
     <id>https://seanmonstar.com/blog/rising-cost-of-hyper-security/::v242</id>
