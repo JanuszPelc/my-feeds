@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-23T11:42:00+00:00</updated>
+  <updated>2026-12-23T17:37:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -61,9 +61,9 @@
     <link href="https://aurorasilicon.org/" rel="alternate" />
     <id>https://aurorasilicon.org/::v242</id>
     <published>2026-12-23T00:04:00+00:00</published>
-    <updated>2026-12-23T00:04:00+00:00</updated>
+    <updated>2026-12-23T17:37:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Faurorasilicon.org%2Fbrand%2Faurora-silicon-mark.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://aurorasilicon.org/">aurorasilicon.org</a> | <a href="https://news.ycombinator.com/item?id=51006486">hacker news</a></small></p><hr/><p>Aurora Silicon is an open-source project that develops Linux installers and kernel adaptations for Apple Silicon Macs. The platform supports various Linux distributions including Fedora, Debian, NixOS, and its flagship desktop Omarchy, enabling users to utilize native hardware features like displays, speakers, and Wi-Fi.</p><p>In addition to its current Linux distribution capabilities, the project is actively developing specialized drivers to enable direct Windows booting on Apple Silicon hardware. Building upon upstream work, the initiative aims to provide broader alternative operating system support across Mac models ranging from the M1 generation onward.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Faurorasilicon.org%2Fbrand%2Faurora-silicon-mark.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 09:14 UTC | #31078 | h35</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://aurorasilicon.org/">aurorasilicon.org</a> | <a href="https://news.ycombinator.com/item?id=51006486">hacker news</a></small></p><hr/><p>Aurora Silicon is an open-source project that develops Linux installers and kernel adaptations for Apple Silicon Macs. The platform supports various Linux distributions including Fedora, Debian, NixOS, and its flagship desktop Omarchy, enabling users to utilize native hardware features like displays, speakers, and Wi-Fi.</p><p>In addition to its current Linux distribution capabilities, the project is actively developing specialized drivers to enable direct Windows booting on Apple Silicon hardware. Building upon upstream work, the initiative aims to provide broader alternative operating system support across Mac models ranging from the M1 generation onward.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Faurorasilicon.org%2Fbrand%2Faurora-silicon-mark.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 09:14 UTC | #31078 | h40</small>]]></content>
   </entry>
   <entry>
     <title>Spritely Institute Releases Goblins v0.19.0 with End-to-End Encrypted Relays</title>

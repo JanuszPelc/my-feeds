@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Open Source Maintenance Is Underfunded, and the PHP2Shell Flaws Show Why</title>
+    <link href="https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536" rel="alternate" />
+    <id>https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536::v242</id>
+    <published>2026-12-23T12:29:00+00:00</published>
+    <updated>2026-12-23T12:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536">theconversation.com</a></small></p><hr/><p>Two critical PHP flaws known as PHP2Shell, patched on October 21, 2026, let attackers run arbitrary code on servers behind roughly 70% of websites. They went unnoticed for over a decade, were found with AI assistance, and drew millions of Cloudflare-recorded exploit attempts within a day, forcing some European government sites offline.</p><p>Johan Linåker argues the vulnerability is structural: open source sits in 98% of commercial software, a Harvard study values it at about US$8.8 trillion, yet 96% of that value traces to 5% of developers. The PHP Foundation received roughly US$730,000 in 2025. He proposes five fixes: enforceable regulation, public procurement leverage, targeted funding, free AI models for maintainers, and project-health assessments covering maintainers as well as code.</p><hr/><small>23 Dec 2026, 17:36 UTC | #31097</small>]]></content>
+  </entry>
+  <entry>
     <title>JFrog Reports LeaderboardCoup Campaign Injecting Windows Infostealer via skills.sh</title>
     <link href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" rel="alternate" />
     <id>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/::v242</id>

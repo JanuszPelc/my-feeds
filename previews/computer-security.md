@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Open Source Maintenance Is Underfunded, and the PHP2Shell Flaws Show Why</h2>
+<p>Two critical PHP flaws known as PHP2Shell, patched on October 21, 2026, let attackers run arbitrary code on servers behind roughly 70% of websites. They went unnoticed for over a decade, were found with AI assistance, and drew millions of Cloudflare-recorded exploit attempts within a day, forcing some European government sites offline.</p><p>Johan Linåker argues the vulnerability is structural: open source sits in 98% of commercial software, a Harvard study values it at about US$8.8 trillion, yet 96% of that value traces to 5% of developers. The PHP Foundation received roughly US$730,000 in 2025. He proposes five fixes: enforceable regulation, public procurement leverage, targeted funding, free AI models for maintainers, and project-health assessments covering maintainers as well as code.</p>
+<p>Dec 23 · <a href="https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>JFrog Reports LeaderboardCoup Campaign Injecting Windows Infostealer via skills.sh</h2>
 <a name="story-31071"><img src="https://wsrv.nl/?url=https%3A%2F%2Fresearch.jfrog.com%2Fimg%2FRealTimePostImage%2Fpost%2Fleaderboardcoup-skills-sh-campaign-windows-infostealer%2Fthumbnail.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at JFrog uncovered a widespread supply chain attack named LeaderboardCoup, which flooded the skills.sh coding agent directory with thousands of malicious skills. Operating through free surge.sh subdomains and GitHub repositories, the campaign manipulated platform metrics to reach top rankings on Hot and Trending leaderboards.</p><p>Upon installation, the compromised skills executed automated scripts that deployed a two-stage Windows infostealer designed to harvest browser credentials, crypto-wallet extensions, and session data. While platform administrators subsequently removed the offending listings and repositories, researchers warned that new waves of listings continued to emerge.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30887"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.buttondown.email%2Fimages%2Feb72d8b7-dcc5-4526-82f6-ca696f633e4d.jpeg%3Fw%3D960%26fit%3Dmax&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>yubikey-agent v0.2.0 generates small sets of SSH keys instead of a single NIST P-256 key, letting users pick the most secure key each server supports: ssh-mldsa87-p384, ssh-mldsa44-ed25519, or ecdsa-sha2-nistp384. It works with YubiKey 4/5 and the upcoming YubiKey 6, configurable via 'yubikey-agent -setup'. Filippo Valsorda also drafted a spec for storing hybrid keys on PIV applets, sealing per-slot data under a PIN-protected wrapping key, proposed for C2SP inclusion. OpenSSH 10.6 added ssh-mldsa44-ed25519 in October 2026, while ssh-mldsa87-p384 is only on master.</p>
 <p>Dec 21 · <a href="https://words.filippo.io/yubikey-agent-pqc/">words.filippo.io</a> | <a href="https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50984249">hacker news</a></p>
-<br clear="all" />
-
-<h2>Satya Nadella Publishes Essay on AI Cybersecurity Asymmetry and Defense</h2>
-<a name="story-30852"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthecuberesearch.com%2Fwp-content%2Fuploads%2FScreenshot-2025-10-01-at-12.31.15%E2%80%AFAM-1024x562.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In an essay examining the intersection of artificial intelligence and cybersecurity, Microsoft executive Satya Nadella argues that rapid AI-driven vulnerability discovery creates a dangerous asymmetry favoring attackers. He warns that automated exploits severely outpace traditional patching cycles, introducing unprecedented fragility across critical digital infrastructures.</p><p>To rebalance offense and defense, Nadella proposes granting defenders trusted early access to advanced AI models, establishing cost-of-compute cyber model systems to prevent an escalating defense tax, and engineering self-healing digital estates. He stresses that society must build these protective structures while managing active technological threats.</p>
-<p>Dec 21 · <a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">snscratchpad.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yq62ab/microsofts_nadella_warns_ai_is_making/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=51012497">hacker news</a></p>
 <br clear="all" />
 
 ---

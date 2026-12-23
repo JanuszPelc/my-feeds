@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>2026 Dinosaur Research Roundup: New Species, Cryptic Velociraptors and Claimed Fossilised Blood Cells</h2>
+<a name="story-31098"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.displate.com%2Fartwork%2F857x1200%2F2025-11-14%2Fc546a984-cc07-44c3-931d-fb7b4a0d77f6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Richard Butler's year-end review of 2026 dinosaur research covers 47 newly named dinosaur types, the scimitar-crested Spinosaurus mirabilis described by Paul Sereno's team from 95-million-year-old Niger rocks, and a Statistical skull-shape method by James Napoli that splits fossils long assigned to Velociraptor mongoliensis into four species, including the new genus Pterolestes fenex.</p><p>Also highlighted are Natural History Museum finds drawn from its own collection — the iguanodontian Paludohadros proudlovii from a 2001 Surrey brick pit, the Isle of Wight predator Invictibellatrix amberina, and a rare Antarctic titanosaur bone — plus an international team's claim in November 2026 to have found red blood cells in a Brazilian dinosaur's bones, and growing machine learning use in trackway identification, including the free DinoTracker app.</p>
+<p>Dec 23 · <a href="https://theconversation.com/dinosaurs-the-best-of-2026-research-299109">theconversation.com</a></p>
+<br clear="all" />
+
+<h2>Global Life Sciences Equipment Makers Gain $270 Billion in Market Value Amid AI Drug Discovery Boom</h2>
+<a name="story-31074"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fddc%2Fddc-04-00009%2Farticle_deploy%2Fhtml%2Fimages%2Fddc-04-00009-g003.png%3F1741221389&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Financial Times analysis reveals that 115 global life sciences equipment makers added approximately $270 billion in market value between early April and mid-December. This substantial financial surge was driven primarily by heightened investor enthusiasm surrounding artificial intelligence applications in pharmaceutical research and drug discovery.</p><p>Companies manufacturing essential laboratory instruments, including genetic sequencers and molecular devices, experienced significant valuation growth during this period. This market movement highlights how broader financial enthusiasm for artificial intelligence technologies has expanded deeply into the physical infrastructure supporting biotechnology and advanced medical development.</p>
+<p>Dec 23 · <a href="https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded">ft.com</a></p>
+<br clear="all" />
+
 <h2>SpaceX Recovers Starship Booster and Spacecraft Together for First Time</h2>
 <p>SpaceX successfully recovered both the Super Heavy booster and the Starship spacecraft during its sixteenth test flight, marking the first time the company has retrieved both components of the launch system together. The booster was caught by the launch tower in Texas, while the upper stage returned after an orbital flight.</p><p>The milestone advances SpaceX’s objective of achieving full and rapid reusability to drastically reduce spaceflight costs. However, achieving operational reusability will require demonstrating that previously flown vehicles can launch again with minimal refurbishment, alongside verifying the spacecraft's payload capacity for future commercial and lunar missions.</p>
 <p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/">techcrunch.com</a> | <a href="https://www.spacex.com/launches/starship-flight-16">spacex.com</a> | <a href="https://news.ycombinator.com/item?id=51012156">hacker news</a></p>
@@ -80,17 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>George Hotz Publishes Essay on AI and the Decline of Intellectual Property</h2>
 <p>Programmer George Hotz argues that artificial intelligence will reduce the cost of digital goods and intellectual property to zero. In a recent blog post, he criticizes tech companies like Anthropic for restricting public access to advanced models while exempting their internal systems, claiming these measures are designed to generate outrage rather than security.</p><p>Hotz contends that the ongoing automation of software engineering, creative work, and professional services will dismantle asset-light, IP-heavy business models. He suggests that the United States economy, heavily reliant on complex intellectual property moats, faces severe deflationary pressures as advanced AI capabilities become universally accessible.</p>
 <p>Dec 20 · <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">geohot.github.io</a> | <a href="https://news.ycombinator.com/item?id=50978627">hacker news</a></p>
-<br clear="all" />
-
-<h2>Essay Examines Artificial Intelligence, Art, and Human Adaptation</h2>
-<p>An essay explores how artificial intelligence replicates finished artifacts across text, image, and music, yet fails to capture genuine embodied experience, live performance, or interactive art. The piece argues that fears of indistinguishable synthetic media overlook how humans adapt their own behavior to help machines pass the Turing test.</p><p>Drawing historical parallels to how photography obsolesced traditional portrait painting and sparked modernism, the text applies Marshall McLuhan’s media tetrad to AI film. It emphasizes that physical constraints and human bodily presence remain fundamental gaps that distinguish authentic artistic expression from automated generation.</p>
-<p>Dec 20 · <a href="https://asciipr0n.com/bonnie/art.html">asciipr0n.com</a> | <a href="https://lobste.rs/s/x1sqit/you_can_tell">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50977413">hacker news</a></p>
-<br clear="all" />
-
-<h2>Sean Goedecke Essay Argues Internet Nostalgia Stems From Aging</h2>
-<a name="story-30790"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgs.xkcd.com%2Fcomics%2Fballoon_internet.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sean Goedecke’s essay argues that people who lament the decline of the early internet are confusing structural changes with the experience of aging. He suggests that the excitement, niche communities, and intense subcultures people remember fondly are simply characteristic of being a teenager, not a superior bygone era.</p><p>The author notes that the pre-2005 internet was frequently plagued by severe gatekeeping, misogyny, and toxic contempt culture, aspects often erased by rose-tinted recollections. Furthermore, he contends that true niche communities and open spaces remain readily available today for anyone willing to look past mainstream platforms.</p>
-<p>Dec 19 · <a href="https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/">seangoedecke.com</a> | <a href="https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50962090">hacker news</a></p>
 <br clear="all" />
 
 ---
