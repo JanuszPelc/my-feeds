@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Bedroom Producers Blog Publishes Music Production Gift Guide Under $100</h2>
+<a name="story-31111"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fqb_J8FsBwJU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bedroom Producers Blog has released a curated holiday gift guide highlighting affordable hardware, instruments, and accessories priced under $100 for music producers. The selection focuses on accessible, budget-friendly tools designed to add genuine creative value and inspiration to home studio setups without requiring a major financial investment.</p><p>Recommended items include the Akai Professional MPK Mini MkIV keyboard, Behringer CZ-1 Mini phase-distortion synthesizer, M-VAVE FM-1 pocket synth, Shure SM57 dynamic microphone, Stylophone GenX-2 with CV patching, and a Meinl travel cajon. The list also notes alternative hardware suggestions such as portable MIDI pad controllers and compact control surfaces.</p>
+<p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/the-best-gifts-for-music-producers-under-100/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
 <h2>Igor Vasiliev Updates NoiseSpace to Version 1.2 for iOS and macOS</h2>
 <a name="story-31109"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fipad-screenshot-3-01-landscape-ipad-1024x768.1798036130.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Igor Vasiliev has updated the NoiseSpace noise textures and backgrounds application for iOS and macOS to version 1.2. The release introduces multi-channel Audio Unit output with separate channels for each generator, quick generator switching, and new mute and solo buttons.</p><p>Additional enhancements include visual indicators for gate modes, optional generator muting when the sequencer stops, improved modulator waveform visualization, and minor audio engine optimizations. The updated application is available from the App Store for $14.99.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30982"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsors-4-gated-grinds-cobalt-fx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Monocle Instruments has released Sors, a four-voice West Coast synthesizer plug-in for macOS and Windows. It combines component-level modeling of classic West Coast circuitry with a modular-style patch bay, offering a complex oscillator, dual low-pass gates with vactrol response, and an interactive waveform display functioning as an XY macro controller.</p><p>The plug-in features up to four voices with MPE support, multiple sequencers, drag-and-drop modulators, spring reverb, and various effects slots. It is available as a VST3, CLAP, and AU format with an introductory pricing offer through January 4, 2027, alongside a free demo and seven-day trial.</p>
 <p>Dec 22 · <a href="https://www.kvraudio.com/news/monocle-instruments-releases-sors---a-four-voice-west-coast-synthesiser-70757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70757">kvraudio.com</a> | <a href="https://monocle.fm/">monocle.fm</a></p>
-<br clear="all" />
-
-<h2>James H Ball Releases osci-motion for Oscilloscope Motion Graphics and Music Videos</h2>
-<a name="story-30934"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fosci-motion_interface.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>osci-motion is a new standalone app by James H Ball for Windows, macOS and Linux that creates motion graphics and music videos drawn on an oscilloscope by sound. Users build scenes from shapes, text, SVGs, images, videos and 3D models, animate them on a tempo-synced timeline, and the app renders the scene as stereo audio that draws the picture on an oscilloscope.</p><p>A software oscilloscope simulation — the same one used in the developer's sosci — is built in, so no hardware is required, though output can also drive a real oscilloscope or RGB laser via an audio interface, or export video and WAV. Features include solid objects, shadow-casting lights, mirrors, modulators, GIF/Lottie/Lua import, and live video from Syphon, Spout or Blender. Priced at $79, with a $59 launch sale until 8 January.</p>
-<p>Dec 21 · <a href="https://www.kvraudio.com/news/james-h-ball-releases-osci-motion---motion-graphics-and-music-videos-for-oscilloscopes-70736?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70736">kvraudio.com</a> | <a href="https://osci-render.com/motion">osci-render.com</a></p>
 <br clear="all" />
 
 ---
