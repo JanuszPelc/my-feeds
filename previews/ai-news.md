@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>PoliceAI Reports UK Police Officers Spend More Time Checking AI Transcription Than Saved</h2>
+<a name="story-31077"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscience.police.uk%2Fsite%2Fassets%2Ffiles%2F6979%2Finterim_director_alex_murray_at_policeai_launch_-_credit_policeai.1200x600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>PoliceAI, an oversight body covering police forces across England and Wales, revealed that officers utilizing AI transcription software spent considerably more time checking and verifying automated documents for errors than they actually saved by adopting the technology, raising doubts about immediate productivity gains.</p><p>Officials noted that while some individual forces expressed initial enthusiasm for automated drafting tools, the extensive proofreading and error-correction process largely negated expected efficiency benefits, highlighting the ongoing challenges of integrating generative artificial intelligence into everyday law enforcement operations.</p>
+<p>Dec 23 · <a href="https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb">ft.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Details Data Retention Policies for Claude Opus 5.6</h2>
 <p>Anthropic has detailed data retention policies for the newly released Claude Opus 5.6 model, leaving consumer plans unchanged. Enterprise customers on the Claude Platform or supported cloud providers can access the model with Zero Data Retention, backed by Enterprise Frontier Safeguards for automated abuse monitoring without compromising privacy.</p><p>For self-serve Claude Platform customers, Opus 5.6 features a standard thirty-day data retention window before deletion, unless covered by specific exceptions. Anthropic emphasizes that data retention helps identify sophisticated, multi-session attacks while maintaining strict user data protections and preventing unauthorized commercial training.</p>
 <p>Dec 23 · <a href="https://claude.com/changelog/claude-opus-5-6-data-retention">claude.com</a> | <a href="https://news.ycombinator.com/item?id=51009951">hacker news</a></p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31012"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gartner.com%2Fngw%2Fglobalassets%2Fen%2Farticles%2Finfographics%2Fevaluate-llms-amid-disruptions-like-deepseek-hero.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of artificial intelligence inference costs highlights how low-priced open models like DeepSeek provide a much cheaper alternative to Anthropic's Claude. The piece argues that because these economical models undercut standard subscription and API rates, Anthropic faces intense competition that may affect its market share.</p><p>To counter this pressure, the article suggests that Anthropic relies on policy lobbying and regulatory measures to shape market conditions around frontier artificial intelligence development. It contends that increased regulatory requirements could disadvantage smaller competitors and shift the competitive landscape in favor of heavily capitalized firms.</p>
 <p>Dec 22 · <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">mutable.cc</a> | <a href="https://news.ycombinator.com/item?id=51000839">hacker news</a></p>
-<br clear="all" />
-
-<h2>Moonshot AI Launches Kimi K3.2 Flash Model</h2>
-<p>Moonshot AI has introduced Kimi K3.2 Flash, its first Flash-class model, focusing on delivering greater speed, lower operational costs, and enhanced capabilities for document processing, research, and video editing tasks.</p><p>The release aligns with broader industry trends toward cost-efficient artificial intelligence models, as Chinese technology firms introduce offerings designed to optimize performance and reduce expenses for enterprise and consumer applications.</p>
-<p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2">bloomberg.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yqp7uh/meet_kimi_k32_flash_model_weights_to_be_released/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51000756">hacker news</a></p>
 <br clear="all" />
 
 ---

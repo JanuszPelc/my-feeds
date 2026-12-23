@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>PoliceAI Reports UK Police Officers Spend More Time Checking AI Transcription Than Saved</title>
+    <link href="https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb" rel="alternate" />
+    <id>https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb::v242</id>
+    <published>2026-12-23T12:34:00+00:00</published>
+    <updated>2026-12-23T12:34:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fscience.police.uk%2Fsite%2Fassets%2Ffiles%2F6979%2Finterim_director_alex_murray_at_policeai_launch_-_credit_policeai.1200x600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb">ft.com</a></small></p><hr/><p>PoliceAI, an oversight body covering police forces across England and Wales, revealed that officers utilizing AI transcription software spent considerably more time checking and verifying automated documents for errors than they actually saved by adopting the technology, raising doubts about immediate productivity gains.</p><p>Officials noted that while some individual forces expressed initial enthusiasm for automated drafting tools, the extensive proofreading and error-correction process largely negated expected efficiency benefits, highlighting the ongoing challenges of integrating generative artificial intelligence into everyday law enforcement operations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fscience.police.uk%2Fsite%2Fassets%2Ffiles%2F6979%2Finterim_director_alex_murray_at_policeai_launch_-_credit_policeai.1200x600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 19:05 UTC | #31077 | t12</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Details Data Retention Policies for Claude Opus 5.6</title>
     <link href="https://claude.com/changelog/claude-opus-5-6-data-retention" rel="alternate" />
     <id>https://claude.com/changelog/claude-opus-5-6-data-retention::v242</id>
