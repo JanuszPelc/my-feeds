@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
   <entry>
+    <title>Nvidia CEO Jensen Huang Discusses Emergency Succession Plan on Podcast</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies::v242</id>
+    <published>2026-12-22T20:45:00+00:00</published>
+    <updated>2026-12-22T20:45:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Failerondaily.com%2Fwp-content%2Fuploads%2F2026%2F12%2FRW2ExRs1U3o-3-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies">bloomberg.com</a></small></p><hr/><p>Nvidia Corp. Chief Executive Officer Jensen Huang stated during a podcast appearance that he has worked with the company's board to establish an emergency succession plan. He explained that the arrangement involves an interim chief operating team designed to manage operations if he were to experience a sudden emergency.</p><p>While Huang did not name a single individual as his definitive heir, the remarks offer new insight into governance preparations for the chipmaker. The leadership continuity plan addresses long-running questions from investors about succession for the prominent executive who built the company into an artificial intelligence powerhouse.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Failerondaily.com%2Fwp-content%2Fuploads%2F2026%2F12%2FRW2ExRs1U3o-3-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 02:12 UTC | #31025 | t04</small>]]></content>
+  </entry>
+  <entry>
     <title>AI Model Costs Drive Negative Gross Margins for Startups Like Perplexity and Harvey</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey" rel="alternate" />
     <id>https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey::v242</id>
@@ -415,14 +424,5 @@
     <published>2026-12-18T09:27:00+00:00</published>
     <updated>2026-12-18T09:27:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/">reuters.com</a></small></p><hr/><p>Huawei has told suppliers it plans to more than double its AI chip shipments in 2027 to over 2 million units, according to three people familiar with the matter, as it seeks to take share from Nvidia in China. The previously unreported target is threatened by a shortage of high-bandwidth memory in China, which could constrain output.</p><p>The company has reportedly asked some customers to secure their own HBM supply so Huawei can build chips around it, and may use older HBM2/HBM2E or LPDDR5 memory that is easier to obtain. Huawei said it shipped more than 1 million Ascend products in 2026 and has projected tenfold Ascend growth over five years; US export controls have limited Chinese access to Nvidia's top-end accelerators.</p><hr/><small>18 Dec 2026, 16:19 UTC | #30650 | t85</small>]]></content>
-  </entry>
-  <entry>
-    <title>Scout Motors to Build New Off-Road Audi Vehicle for US Market at South Carolina Factory</title>
-    <link href="https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/::v242</id>
-    <published>2026-12-18T02:00:00+00:00</published>
-    <updated>2026-12-18T02:00:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog.scoutmotors.com%2Fwp-content%2Fuploads%2F2025%2F03%2Fscout-factory-paintshop-feb25-2048x1136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/">techcrunch.com</a> | <a href="https://www.scoutmotors.com/newsroom/scout-motors-to-manufacture-all-new-audi-vehicle-for-the-u-s-market-at-its-south-carolina-production-center">scoutmotors.com</a></small></p><hr/><p>Scout Motors is investing an additional $800 million to expand its South Carolina manufacturing plant to build a new off-road-capable Audi vehicle. The agreement marks the first time an Audi model will be manufactured in the United States and introduces Scout in a contract manufacturing role.</p><p>The upcoming vehicle will combine Audi’s luxury design with the vehicle platform developed by Scout Motors. Production is scheduled to begin around the turn of the decade, helping Audi expand its U.S. market presence and avoid import tariffs while Scout continues preparations for its own branded trucks and SUVs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.scoutmotors.com%2Fwp-content%2Fuploads%2F2025%2F03%2Fscout-factory-paintshop-feb25-2048x1136.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 09:58 UTC | #30660</small>]]></content>
   </entry>
 </feed>
