@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Ars Technica Names Its Top Video Games of 2026</h2>
+<a name="story-31094"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd16f573ilcot6q.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F02%2F1771047748393.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ars Technica's editors have published their annual list of the year's best games, led by Rockstar's Grand Theft Auto VI, which launched after a 13-year gap and a reported $1 billion development budget. Other picks include Ace Combat 8: Wings of Theve, Big Walk, Control Resonant, and a Balatro-like called Dicevaders.</p><p>The list also features Final Fantasy Resonance, a turn-based throwback adapted from a gacha mobile game, and a Legend of Zelda: Ocarina of Time remake. Reviews praise Big Walk's spatial voice chat as a core co-op puzzle mechanic and Control Resonant's shift to melee combat across a fractured New York. Each entry is written by a named Ars staffer.</p>
+<p>Dec 23 · <a href="https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/">arstechnica.com</a></p>
+<br clear="all" />
+
 <h2>Clint Eastwood Dies at 96</h2>
 <a name="story-31102"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.terazmuzyka.pl%2Fwp-content%2Fuploads%2F2026%2F12%2Fclint-eastwood-e1798005995596.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Actor and filmmaker Clint Eastwood has died at the age of 96 at his home in Carmel, California. A towering figure in American cinema for over seven decades, he achieved international fame starring in gritty Westerns and the Dirty Harry franchise before establishing himself as an acclaimed Academy Award-winning director.</p><p>Transitioning from iconic screen antihero to master storyteller, Eastwood earned four Academy Awards, including two for best director for Unforgiven and Million Dollar Baby. His prolific late-career output continued well into his nineties, cementing his enduring legacy as one of the most influential and durable artists in modern moviemaking history.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30785"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-at-2.14.18-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch has released a curated selection of travel gadgets and accessories designed to alleviate the stress of holiday journeys, including long-haul flights and road trips. The recommendations focus on improving comfort, organization, device power management, and in-flight entertainment accessibility during seasonal travel.</p><p>The featured items span multiple categories, highlighting products such as the Twelve South AirFly Pro 2 for wireless audio, Apple AirTags for luggage tracking, Anker portable chargers, Amazon Kindle Paperwhite e-readers, Sennheiser wireless headphones, and Epicka universal travel adapters. Several selections feature holiday discounts.</p>
 <p>Dec 19 · <a href="https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>IO Interactive Announces 007 First Light Sequel With Amazon MGM</h2>
-<a name="story-30719"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthekoalition.com%2Fimages%2F2026%2F12%2F007FirstLight_KeyArt_Logo_16x9_Full-Res-5b72c6d415cfb3d51030.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>IO Interactive has officially announced that development is underway on a sequel to the James Bond title 007 First Light, following the original game's commercial success. The studio is partnering with Amazon MGM Studios for the project, resolving earlier uncertainty regarding who would handle future entries in the franchise.</p><p>The announcement arrives after 007 First Light surpassed five million copies sold earlier this year. While initial comments from Amazon executives sparked speculation that internal teams might take over development, the newly confirmed partnership ensures IO Interactive will continue leading the franchise's creative direction moving forward.</p>
-<p>Dec 18 · <a href="https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm">gamedeveloper.com</a> | <a href="https://ioi.dk/?panel=/007firstlightgame/news/2026/007-first-light-sequel-announced">ioi.dk</a></p>
 <br clear="all" />
 
 ---
