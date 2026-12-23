@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>OpenAI and Anthropic Models Prompt Security Leaders to Accelerate Encryption Upgrades</h2>
+<a name="story-31095"><img src="https://wsrv.nl/?url=https%3A%2F%2Fen.esportsku.com%2Fwp-content%2Fuploads%2F2022%2F12%2FChat-GPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Major security leaders are rapidly shortening their timelines to transition away from modern encryption following a surge in AI-assisted cryptography research. Recent discoveries by researchers utilizing advanced models like OpenAI's GPT-6.3 Astra have demonstrated theoretical methods for attacking encryption systems like elliptic curves, triggering widespread industry alarm.</p><p>In response to these developments, major tech companies including OpenAI and Anthropic have implemented stricter safeguards and usage policies to restrict advanced mathematical research. Meanwhile, corporations and government agencies are rushing to upgrade critical infrastructure, though cryptographers caution that current AI-generated attacks remain theoretical and far slower than standard methods.</p>
+<p>Dec 23 · <a href="https://www.axios.com/2026/12/23/ai-encryption-survival-clock">axios.com</a></p>
+<br clear="all" />
+
 <h2>Cloudflare Reports 3,000% Increase in Cyberattack Response Calls in December</h2>
 <a name="story-31114"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.paloaltonetworks.co.uk%2Fcontent%2Fdam%2Fpan%2Fen_US%2Fimages%2Fcyberpedia%2Fwhat-is-agentic-ai-security%2FAgentic-AI-threat-categories-and-where-they-occur.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Internet infrastructure provider Cloudflare reported a 3,000% increase in calls to its cyberattack response team starting December 1. The dramatic spike is driven by various threat actors, including nation-states, who are rapidly accelerating their malicious campaigns by deploying autonomous artificial intelligence tools and agentic offensive frameworks.</p><p>The company noted that these automated attacks increasingly target vulnerable non-production environments like staging and testing sites, which often lack strict monitoring and access controls. To mitigate these threats, Cloudflare recommends implementing production-level security across all development assets and maintaining a comprehensive inventory of every internet-facing domain.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30915"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F01%2Fnative-instruments-logo-gear-simon-vinall%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Native Instruments disclosed a data incident occurring on December 1, 2026, after a technical access credential belonging to a related party was unauthorizedly used to copy a limited set of customer account information. The company stated that potentially affected individuals are being notified via email.</p><p>The breached data did not include sensitive banking details, passwords, or login credentials, and core user accounts, products, and licenses remain unaffected. Native Instruments has requested the deletion of the copied information, is verifying its removal, and has urged customers to remain cautious regarding unexpected account messages.</p>
 <p>Dec 21 · <a href="https://musictech.com/news/gear/native-instruments-data-incident-december-2026/">musictech.com</a> | <a href="https://www.native-instruments.com/blogs/blog/information-regarding-a-recent-data-incident?lid=w0y6qhsbaqx5">native-instruments.com</a></p>
-<br clear="all" />
-
-<h2>Chris Siebenmann Argues FOSS &#x27;Stable Versions&#x27; Are Becoming Unviable</h2>
-<p>Chris Siebenmann argues that the system administration model of long-lived stable software versions is collapsing. A flood of security discoveries, funded by corporate bug-hunting investments but not matched by fixing effort, is pushing upstream FOSS maintainers to stop supporting old versions and backports, leaving distributions unable to compensate.</p><p>He predicts administrators will effectively be forced into rolling-release-style upgrades to current versions, with more breakage since organizations have a speed limit on fully tested upgrades. Paying commercial vendors won't help, since fixing vulnerabilities already costs more than finding them; BSDs fare better only by keeping small core systems.</p>
-<p>Dec 21 · <a href="https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore">utcc.utoronto.ca</a> | <a href="https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running">lobsters</a></p>
 <br clear="all" />
 
 ---

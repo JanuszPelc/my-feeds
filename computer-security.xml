@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>OpenAI and Anthropic Models Prompt Security Leaders to Accelerate Encryption Upgrades</title>
+    <link href="https://www.axios.com/2026/12/23/ai-encryption-survival-clock" rel="alternate" />
+    <id>https://www.axios.com/2026/12/23/ai-encryption-survival-clock::v242</id>
+    <published>2026-12-23T16:46:00+00:00</published>
+    <updated>2026-12-23T16:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fen.esportsku.com%2Fwp-content%2Fuploads%2F2022%2F12%2FChat-GPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.axios.com/2026/12/23/ai-encryption-survival-clock">axios.com</a></small></p><hr/><p>Major security leaders are rapidly shortening their timelines to transition away from modern encryption following a surge in AI-assisted cryptography research. Recent discoveries by researchers utilizing advanced models like OpenAI's GPT-6.3 Astra have demonstrated theoretical methods for attacking encryption systems like elliptic curves, triggering widespread industry alarm.</p><p>In response to these developments, major tech companies including OpenAI and Anthropic have implemented stricter safeguards and usage policies to restrict advanced mathematical research. Meanwhile, corporations and government agencies are rushing to upgrade critical infrastructure, though cryptographers caution that current AI-generated attacks remain theoretical and far slower than standard methods.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fen.esportsku.com%2Fwp-content%2Fuploads%2F2022%2F12%2FChat-GPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 22:27 UTC | #31095 | t66</small>]]></content>
+  </entry>
+  <entry>
     <title>Cloudflare Reports 3,000% Increase in Cyberattack Response Calls in December</title>
     <link href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/::v242</id>
