@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-22T17:43:00+00:00</updated>
+  <updated>2026-12-22T22:47:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Full Bucket Music Releases Full Bucket Subverb Plugin</title>
+    <link href="https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70774" rel="alternate" />
+    <id>https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70774::v242</id>
+    <published>2026-12-22T22:47:00+00:00</published>
+    <updated>2026-12-22T22:47:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Funison.audio%2Fwp-content%2Fuploads%2FReverb-4-3.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70774">kvraudio.com</a> | <a href="https://www.fullbucket.de/music/fbsubverb.html">fullbucket.de</a></small></p><hr/><p>Full Bucket Music has released Full Bucket Subverb, a free algorithmic reverb plugin designed for Windows and macOS. Written in native C++, the plugin aims to deliver trashy, lo-fi reverb sounds while maintaining high performance and very low CPU consumption.</p><p>The software features five designated reverberation parameters, stereo and mono operation, and a resizable user interface. It is available in multiple plugin formats, including VST2, VST3, CLAP, AU, and AAX, supporting both 32-bit and 64-bit systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Funison.audio%2Fwp-content%2Fuploads%2FReverb-4-3.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 03:50 UTC | #31051</small>]]></content>
+  </entry>
   <entry>
     <title>Bedroom Producers Blog Launches New Year Giveaway with FL Studio License</title>
     <link href="https://bedroomproducersblog.com/2026/12/22/bpb-new-year-giveaway-2026/" rel="alternate" />

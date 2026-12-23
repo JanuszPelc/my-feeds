@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Full Bucket Music Releases Full Bucket Subverb Plugin</h2>
+<a name="story-31051"><img src="https://wsrv.nl/?url=https%3A%2F%2Funison.audio%2Fwp-content%2Fuploads%2FReverb-4-3.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Full Bucket Music has released Full Bucket Subverb, a free algorithmic reverb plugin designed for Windows and macOS. Written in native C++, the plugin aims to deliver trashy, lo-fi reverb sounds while maintaining high performance and very low CPU consumption.</p><p>The software features five designated reverberation parameters, stereo and mono operation, and a resizable user interface. It is available in multiple plugin formats, including VST2, VST3, CLAP, AU, and AAX, supporting both 32-bit and 64-bit systems.</p>
+<p>Dec 22 · <a href="https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70774">kvraudio.com</a> | <a href="https://www.fullbucket.de/music/fbsubverb.html">fullbucket.de</a></p>
+<br clear="all" />
+
 <h2>Bedroom Producers Blog Launches New Year Giveaway with FL Studio License</h2>
 <a name="story-31036"><img src="https://wsrv.nl/?url=https%3A%2F%2Fclarkaudio.com%2Fwp-content%2Fuploads%2F2026%2F04%2FAll-access-2026-1-1024x663.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bedroom Producers Blog has announced its annual New Year giveaway, offering participants the chance to win a lifetime license for the FL Studio All Plugins Edition, alongside software enhancers and cinematic sound bundles. Entrants are required to leave a comment with their platform suggestions to participate.</p><p>In addition to the grand prize drawing, all visitors can immediately download a complimentary sample collection featuring 320 sounds sourced from the JoMoX AirBase 99 drum module, courtesy of Beat Magazine. The promotion concludes at the end of December 2027.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30930"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fw_Vq_AmUGuY%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hookpad 3 adds a DAW plugin to Hooktheory's browser-based songwriting app, letting users write chord progressions with the number keys and route audio into the plugin's sidechain. Chords stay tied to scale degrees, so transposing from C major to A major keeps the same numbers and colors. Audio to Notes turns a solo vocal into an editable melody.</p><p>The By Notes tool suggests chords containing a chosen pitch with hover preview, and TheoryTab offers over 80,000 song analyses playable at project tempo and key. The plugin syncs to DAW tempo, sends MIDI to virtual instruments, and exports finished progressions as MIDI. Creator costs $99; Producer, needed for plugin and MIDI, is $149 with a seven-day trial. VST3 on Windows, VST3/AU on macOS.</p>
 <p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/">bedroomproducersblog.com</a> | <a href="https://hooktheory.com/hookpad-3">hooktheory.com</a></p>
-<br clear="all" />
-
-<h2>Waves Offers Curves Equator Resonance Suppressor Free for 72 Hours</h2>
-<a name="story-30920"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhzmusiclatin.com%2Fwp-content%2Fuploads%2F2025%2F10%2FWaves-Curves-Equator-600x600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Waves is offering its Curves Equator resonance suppressor plugin for free over a 72-hour promotional period. Normally priced at $79, the plugin is designed to tame harsh frequencies in vocal recordings or clear space in dense mixes by analyzing audio sections and automatically lowering problematic peaks using a threshold curve.</p><p>The software includes a learn function and a sidechain routing option that lets users unmask instruments like guitars against a lead vocal. Available in VST3, AAX, and AU formats alongside a zero-latency live version, the plugin requires a Waves user account and the Waves Central installation application to claim and activate.</p>
-<p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/waves-79-curves-equator-free/">bedroomproducersblog.com</a> | <a href="https://www.waves.com/account/free-curves-equator">waves.com</a></p>
 <br clear="all" />
 
 ---
