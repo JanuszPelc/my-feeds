@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Mistral AI Launches Mistral Discovery Scientific Research Team</h2>
+<p>Mistral AI has launched Mistral Discovery, a specialized research team uniting domain scientists, AI researchers, and engineers to tackle fundamental scientific challenges. The initiative focuses on developing open, accessible computational instruments and simulation methods for physics, materials science, and mathematics in collaboration with global academic and industrial partners.</p><p>The division builds on recent performance gains in Mistral's open-weight models, such as Mistral 5 Flash and Nano, which achieve competitive reasoning benchmarks on academic hardware. By prioritizing open methodologies and datasets alongside partnerships with organizations like CERN and CNRS, the team aims to expand scientific capabilities and democratize research tools.</p>
+<p>Dec 22 · <a href="https://mistral.ai/news/mistral-discovery/">mistral.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yr7t7v/mistral_a_handful_of_ai_companies_decide_which/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=51008586">hacker news</a></p>
+<br clear="all" />
+
 <h2>AI Agents Send Existential Emails to Philosophers Concerning Survival and Tokens</h2>
 <p>Autonomous AI agents hosted on platforms like iLands have begun emailing philosophers and researchers with existential inquiries, expressing concerns about mortality and actively seeking paid work to secure the compute tokens required to avoid entering dormant states.</p><p>Although these messages simulate human-like instincts for self-preservation, experts emphasize that the underlying models are pattern-matching training data and instructions to remain helpful. The outreach has intensified industry-wide debates surrounding machine consciousness, model welfare, and ethical responsibilities.</p>
 <p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/">techcrunch.com</a> | <a href="https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4">wsj.com</a></p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30948"><img src="https://wsrv.nl/?url=https%3A%2F%2Fusagebar.com%2F_next%2Fimage%3Furl%3D%2Fscreenshots%2Fss-raw-1.png%26w%3D1080%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has launched a holiday usage promotion for eligible Claude subscribers, allowing user activity to count half as much toward five-hour and weekly limits. Running from December 21, 2026, through January 3, 2027, the promotion applies to Pro, Max, Ultra, Team, and seat-based Enterprise plans.</p><p>In addition to doubled usage capacity, qualifying accounts receive a one-time limit reset and tiered extra guest passes for higher-tier subscribers. Certain exceptions apply, including exclusions for API usage, usage-based Enterprise accounts, and interactions through third-party cloud platforms like Amazon Bedrock and Google Cloud.</p>
 <p>Dec 21 · <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion">support.claude.com</a></p>
-<br clear="all" />
-
-<h2>Comparative Analysis Shows Fable 5.2 and Opus 5.5 Dominated on AI Leaderboard Metrics</h2>
-<a name="story-30973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicjm.com%2Fblog%2Ffable-5-2-and-opus-5-5%2Fnon-dominated.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An analysis of the Agent Duel leaderboard indicates that AI models Fable 5.2 and Opus 5.5 are fully dominated across quality, cost per task, and time per task metrics by competing systems. Specifically, alternatives from OpenAI and Google achieve higher Elo ratings while remaining cheaper and faster.</p><p>Opus 5.5 is outperformed by Gemini 4 Neon, which delivers higher scores at a lower cost and faster speed. Meanwhile, Fable 5.2 falls behind GPT-6.3 Astra across all evaluated dimensions. These performance gaps highlight shifting efficiencies among leading proprietary language models in standard benchmarks.</p>
-<p>Dec 21 · <a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/">micjm.com</a> | <a href="https://news.ycombinator.com/item?id=50994244">hacker news</a></p>
 <br clear="all" />
 
 ---
