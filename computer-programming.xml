@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Unsloth Releases Git in Chat and New Side Panel Update</title>
+    <link href="https://unsloth.ai/docs/new/changelog#git-in-chat--new-side-panel" rel="alternate" />
+    <id>https://unsloth.ai/docs/new/changelog#git-in-chat--new-side-panel::v242</id>
+    <published>2026-12-23T05:13:00+00:00</published>
+    <updated>2026-12-23T05:13:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://unsloth.ai/docs/new/changelog#git-in-chat--new-side-panel">unsloth.ai</a></small></p><hr/><p>Unsloth has released a new update featuring Git integration directly within chat, allowing users to commit, push, switch branches, and review changes. A redesigned side panel provides tools for managing local files, viewing changes, and monitoring live GPU and memory performance.</p><p>The update also delivers performance improvements, including faster model execution speeds across AMD, Mac, and NVIDIA hardware. Additionally, new project and folder capabilities enable local models to work directly with user files, supported by centralized settings for apps, Model Context Protocol servers, and skills.</p><hr/><small>23 Dec 2026, 15:34 UTC | #31108</small>]]></content>
+  </entry>
+  <entry>
     <title>Ben Joffe Publishes Fast ISO Week Date Algorithms</title>
     <link href="https://www.benjoffe.com/fast-iso-week-date" rel="alternate" />
     <id>https://www.benjoffe.com/fast-iso-week-date::v242</id>
@@ -362,13 +370,5 @@
     <updated>2026-12-20T04:12:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20261219%2Fv2_844dc9b30ffd479ba9078994b64ef26e%40000000_oswg199011oswg1080oswg407_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/anthropics/rattle">github.com</a> | <a href="https://www.reddit.com/r/accelerate/comments/1ynz4zt/anthropic_created_a_new_programming_language_with/">r/accelerate</a> | <a href="https://news.ycombinator.com/item?id=50953345">hacker news</a></small></p><hr/><p>Anthropic has released Rattle, a Rust-like, dependently-typed programming language designed for end-to-end formal verification of general-purpose software. Released as a research preview, the language combines memory safety with functional correctness proofs, targeting low-level systems programming and high-performance applications while explicitly stating its environmental assumptions.</p><p>The open-source repository contains the Rattle compiler, the AnTT dependent type theory and proof assistant, and a formal x86 processor model capable of running Linux and user-space tools like GCC. Anthropic built the framework to scale verification alongside increasing model intelligence, assisting with complex implementation proofs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.36krcdn.com%2Fhsossms%2F20261219%2Fv2_844dc9b30ffd479ba9078994b64ef26e%40000000_oswg199011oswg1080oswg407_img_000%3Fx-oss-process%3Dimage%2Fformat%2Cjpg%2Finterlace%2C1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 02:39 UTC | #30755 | h60,t99</small>]]></content>
-  </entry>
-  <entry>
-    <title>Peter Saxton Reflects on Eight Years with the Gleam Programming Language</title>
-    <link href="https://crowdhailer.me/2026-12-17/8-years-with-gleam/" rel="alternate" />
-    <id>https://crowdhailer.me/2026-12-17/8-years-with-gleam/::v242</id>
-    <published>2026-12-18T15:30:00+00:00</published>
-    <updated>2026-12-18T15:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://crowdhailer.me/2026-12-17/8-years-with-gleam/">crowdhailer.me</a> | <a href="https://lobste.rs/s/rhejhq/8_years_with_gleam">lobsters</a></small></p><hr/><p>Developer Peter Saxton reflects on eight years of working with the Gleam programming language, highlighting its growing adoption in production and commercial environments. The retrospective follows the inaugural Gleam Gathering conference held earlier this year in Bristol and looks ahead to the next event planned for London.</p><p>The piece notes that Gleam has achieved high rankings among developers in the Stack Overflow survey, sharing top positions for admired languages with Rust. Additionally, Saxton discusses ongoing community growth, weekly newsletter expansion, and his own work building the EYG programming language entirely in Gleam.</p><hr/><small>18 Dec 2026, 21:11 UTC | #30730</small>]]></content>
   </entry>
 </feed>

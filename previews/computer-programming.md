@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Unsloth Releases Git in Chat and New Side Panel Update</h2>
+<p>Unsloth has released a new update featuring Git integration directly within chat, allowing users to commit, push, switch branches, and review changes. A redesigned side panel provides tools for managing local files, viewing changes, and monitoring live GPU and memory performance.</p><p>The update also delivers performance improvements, including faster model execution speeds across AMD, Mac, and NVIDIA hardware. Additionally, new project and folder capabilities enable local models to work directly with user files, supported by centralized settings for apps, Model Context Protocol servers, and skills.</p>
+<p>Dec 23 · <a href="https://unsloth.ai/docs/new/changelog#git-in-chat--new-side-panel">unsloth.ai</a></p>
+<br clear="all" />
+
 <h2>Ben Joffe Publishes Fast ISO Week Date Algorithms</h2>
 <p>Developer and writer Ben Joffe has published a new article detailing memory-free, high-performance algorithms for handling ISO week dates. The post introduces optimized routines for determining year length, converting Rata-Die numbers to ISO week years, and computing day-of-year values without heavy branching or lookup tables.</p><p>Designed to avoid cache misses and slow division calls typical of traditional Gregorian conversions, the techniques leverage algebraic restructuring and fixed-point approximations. These methods significantly improve throughput for software applications that require rigorous calendar parsing and manipulation across 400-year Gregorian cycles.</p>
 <p>Dec 23 · <a href="https://www.benjoffe.com/fast-iso-week-date">benjoffe.com</a> | <a href="https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms">lobsters</a></p>
@@ -85,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Lockfree Programming: A Mental Model</h2>
 <p>The article proposes a mental model for lock-free programming by reframing modern multi-core processors as networked supercomputers. It compares CPU cores to cluster nodes, CPU caches to local memory, and cache lines to message packets, helping developers intuitively understand underlying hardware complexities and asynchronous behaviors.</p><p>This framing clarifies why loads are frequently stale, why stores take time to propagate, and how memory reordering occurs across cores. Furthermore, it details how acquire-release semantics and full memory fences function as vital synchronization mechanisms to enforce causality and order across asynchronous hardware operations.</p>
 <p>Dec 21 · <a href="https://xorvoid.com/lockfree_programming_a_mental_model.html">xorvoid.com</a> | <a href="https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023">lobsters</a></p>
-<br clear="all" />
-
-<h2>OpenWrt Releases Version 25.12.7 Service Release</h2>
-<p>OpenWrt has released version 25.12.7 as a new service release for its custom Linux distribution designed for embedded devices. This routine update introduces crucial security fixes, expanded device support, and various network and wireless improvements to enhance overall system stability and performance across supported hardware configurations.</p><p>Users are advised to review the official upgrade guidance before installing the updated software packages. The release is currently accessible for download through the project's official distribution channels, providing the latest stable features and maintenance patches for compatible routers and network equipment worldwide.</p>
-<p>Dec 21 · <a href="https://openwrt.org/releases/25.12/notes-25.12.7">openwrt.org</a> | <a href="https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release">lobsters</a></p>
 <br clear="all" />
 
 ---
