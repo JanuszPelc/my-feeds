@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Friend AI Pendant Adds Agent Capabilities and $999 Monthly Subscription Tier</h2>
+<p>The startup behind the Friend wearable device is pivoting its AI companion into an autonomous agent capable of browsing the web and executing purchases. Founder Avi Schiffmann announced a major price restructuring that introduces an expensive standalone software tier alongside a newly redesigned hardware bundle.</p><p>Under the new pricing model, software-only access costs $199 per month after fifty free messages, while combining the service with the updated pendant costs $999 monthly. Schiffmann defended the steep rates by citing high active user inference expenses ranging between $500 and $900 per month.</p>
+<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia CEO Jensen Huang Discusses Emergency Succession Plan on Podcast</h2>
 <a name="story-31025"><img src="https://wsrv.nl/?url=https%3A%2F%2Failerondaily.com%2Fwp-content%2Fuploads%2F2026%2F12%2FRW2ExRs1U3o-3-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Corp. Chief Executive Officer Jensen Huang stated during a podcast appearance that he has worked with the company's board to establish an emergency succession plan. He explained that the arrangement involves an interim chief operating team designed to manage operations if he were to experience a sudden emergency.</p><p>While Huang did not name a single individual as his definitive heir, the remarks offer new insight into governance preparations for the chipmaker. The leadership continuity plan addresses long-running questions from investors about succession for the prominent executive who built the company into an artificial intelligence powerhouse.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Nscale Suffered Structural Collapse at West Virginia Data Center Before Pause</h2>
 <p>Nscale experienced a structural collapse of a steel frame at its Monarch Compute Campus data center in West Virginia, occurring just days before the company paused construction on the site. The halted development, intended to support Anthropic, has faced setbacks due to financing and environmental challenges.</p><p>Drone footage and sources revealed that high winds caused beams to fall onto equipment during the incident, though no workers were injured. The temporary work stoppage highlights broader capital constraints in AI infrastructure projects, with Nscale anticipating project financing to resume in early 2027.</p>
 <p>Dec 21 · <a href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509">ft.com</a></p>
-<br clear="all" />
-
-<h2>Amazon Partners with AI Agent Instinct for Product Browsing via Alexa for Shopping</h2>
-<a name="story-30913"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdownload-1.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon has reached a partnership agreement with AI agent developer Instinct, allowing the assistant to browse Amazon's extensive product catalog and provide personalized recommendations to users across the United States via messaging platforms like iMessage and RCS without requiring a prior account login.</p><p>Although the integration uses Amazon's Shopping Model Context Protocol to drive lead generation, users cannot complete purchases directly through Instinct. When checking out, individuals receive a link directing them to transition their conversation over to Alexa for Shopping on Amazon to finalize transactions.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/">techcrunch.com</a> | <a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping?utm_source=rss">aboutamazon.com</a></p>
 <br clear="all" />
 
 ---
