@@ -3,9 +3,17 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-23T10:50:00+00:00</updated>
+  <updated>2026-12-23T13:28:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>SpaceX Recovers Starship Booster and Spacecraft Together for First Time</title>
+    <link href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/::v242</id>
+    <published>2026-12-23T13:20:00+00:00</published>
+    <updated>2026-12-23T13:28:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/">techcrunch.com</a> | <a href="https://www.spacex.com/launches/starship-flight-16">spacex.com</a> | <a href="https://news.ycombinator.com/item?id=51012156">hacker news</a></small></p><hr/><p>SpaceX successfully recovered both the Super Heavy booster and the Starship spacecraft during its sixteenth test flight, marking the first time the company has retrieved both components of the launch system together. The booster was caught by the launch tower in Texas, while the upper stage returned after an orbital flight.</p><p>The milestone advances SpaceX’s objective of achieving full and rapid reusability to drastically reduce spaceflight costs. However, achieving operational reusability will require demonstrating that previously flown vehicles can launch again with minimal refurbishment, alongside verifying the spacecraft's payload capacity for future commercial and lunar missions.</p><hr/><small>23 Dec 2026, 01:47 UTC | #31041 | h75</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Publishes Cryptography Research Notes on GitHub</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github" rel="alternate" />
@@ -371,14 +379,5 @@
     <published>2026-12-18T16:19:00+00:00</published>
     <updated>2026-12-18T16:19:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/">reuters.com</a></small></p><hr/><p>Huawei has told suppliers it plans to more than double its AI chip shipments in 2027 to over 2 million units, according to three people familiar with the matter, as it seeks to take share from Nvidia in China. The previously unreported target is threatened by a shortage of high-bandwidth memory in China, which could constrain output.</p><p>The company has reportedly asked some customers to secure their own HBM supply so Huawei can build chips around it, and may use older HBM2/HBM2E or LPDDR5 memory that is easier to obtain. Huawei said it shipped more than 1 million Ascend products in 2026 and has projected tenfold Ascend growth over five years; US export controls have limited Chinese access to Nvidia's top-end accelerators.</p><hr/><small>18 Dec 2026, 16:19 UTC | #30650 | t85</small>]]></content>
-  </entry>
-  <entry>
-    <title>Mistral Releases Mistral Nano and Flash 5 Open-Weight Models</title>
-    <link href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/::v242</id>
-    <published>2026-12-18T13:25:00+00:00</published>
-    <updated>2026-12-18T13:26:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-22.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">techcrunch.com</a> | <a href="https://news.ycombinator.com/item?id=50940325">hacker news</a></small></p><hr/><p>French artificial intelligence startup Mistral AI has released two open-weight models, Mistral Nano and Mistral Flash 5, developed in collaboration with Nvidia. The company positions the new models to compete directly with leading open-source offerings from Chinese developers, emphasizing high efficiency and strong performance across long-context and agentic tasks.</p><p>Mistral Flash 5 offers performance comparable to DeepSeek’s V4.1 Flash while featuring a significantly smaller parameter count, making it more cost-effective for enterprise deployment. Meanwhile, Mistral Nano delivers high token-generation speeds suitable for on-premise document analysis, supporting Mistral's broader strategy to expand its European data infrastructure.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fimage-22.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 00:31 UTC | #30607 | h85,t61</small>]]></content>
   </entry>
 </feed>

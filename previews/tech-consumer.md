@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Clint Eastwood Dies at 96</h2>
+<a name="story-31102"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.terazmuzyka.pl%2Fwp-content%2Fuploads%2F2026%2F12%2Fclint-eastwood-e1798005995596.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Actor and filmmaker Clint Eastwood has died at the age of 96 at his home in Carmel, California. A towering figure in American cinema for over seven decades, he achieved international fame starring in gritty Westerns and the Dirty Harry franchise before establishing himself as an acclaimed Academy Award-winning director.</p><p>Transitioning from iconic screen antihero to master storyteller, Eastwood earned four Academy Awards, including two for best director for Unforgiven and Million Dollar Baby. His prolific late-career output continued well into his nineties, cementing his enduring legacy as one of the most influential and durable artists in modern moviemaking history.</p>
+<p>Dec 23 · <a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51017091">hacker news</a></p>
+<br clear="all" />
+
 <h2>Farewell - ETAOIN SHRDLU 1978 Documentary Released in HD</h2>
 <p>Carl Schlesinger and David Loeb Weiss's 1978 documentary Farewell - ETAOIN SHRDLU has been made available in high definition for the first time from the original 16mm master film. The short film documents the final day of hot metal typesetting at The New York Times, showcasing the entire traditional production process alongside the introduction of new photographic methods.</p><p>The feature includes worker interviews reflecting both support and resistance toward the technological shift, highlighting a typesetter who chose retirement over learning the new systems. The digital release provides viewers with a restored look at a major turning point in newspaper history and print journalism technology.</p>
 <p>Dec 23 · <a href="https://vimeo.com/127605643">vimeo.com</a> | <a href="https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal">lobsters</a></p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30719"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthekoalition.com%2Fimages%2F2026%2F12%2F007FirstLight_KeyArt_Logo_16x9_Full-Res-5b72c6d415cfb3d51030.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>IO Interactive has officially announced that development is underway on a sequel to the James Bond title 007 First Light, following the original game's commercial success. The studio is partnering with Amazon MGM Studios for the project, resolving earlier uncertainty regarding who would handle future entries in the franchise.</p><p>The announcement arrives after 007 First Light surpassed five million copies sold earlier this year. While initial comments from Amazon executives sparked speculation that internal teams might take over development, the newly confirmed partnership ensures IO Interactive will continue leading the franchise's creative direction moving forward.</p>
 <p>Dec 18 · <a href="https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm">gamedeveloper.com</a> | <a href="https://ioi.dk/?panel=/007firstlightgame/news/2026/007-first-light-sequel-announced">ioi.dk</a></p>
-<br clear="all" />
-
-<h2>TP-Link Systems Renamed Arqorem in US Amid Router Regulations</h2>
-<p>TP-Link Systems has changed its corporate name to Arqorem in the United States to distance itself from its Chinese origins amid strict foreign router regulations. The rebrand follows the company's 2024 legal separation from TP-Link Technologies and emphasizes its ongoing commitment to the American market.</p><p>Despite the corporate title change, consumer hardware will continue using the TP-Link brand alongside Tapo, Omada, and Aginet product lines. Arqorem maintains plans to invest one billion dollars in domestic research and development and establish local manufacturing partnerships to comply with shifting US market requirements.</p>
-<p>Dec 18 · <a href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban">theverge.com</a> | <a href="https://www.businesswire.com/news/home/20261218199578/en/TP-Link-Systems-Changes-Its-Name-to-Arqorem">businesswire.com</a></p>
 <br clear="all" />
 
 ---

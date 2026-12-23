@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Montana Attorney General Seeks to Route Roblox Settlement Millions to Scrutinized Nonprofit</h2>
+<p>Montana Attorney General Austin Knudsen’s office has filed a proposed $11.1 million settlement with Roblox over child safety claims, asking a state judge to route the funds through the newly formed Montana Online Safety Council. The agreement requires Roblox to enhance age verification and limit adult-minor chats.</p><p>State lawmakers and district judges have raised concerns over the nonprofit, which was established by Knudsen to distribute millions from tech settlements without traditional public oversight or legislative appropriation. A judge scheduled a January hearing to address questions regarding how the private entity will spend and audit the funds.</p>
+<p>Dec 23 · <a href="https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/">montanafreepress.org</a> | <a href="https://dojmt.gov/attorney-general-knudsen-announces-11-million-settlement-with-a-video-game-developer-for-harming-minors">dojmt.gov</a></p>
+<br clear="all" />
+
 <h2>Washington Post Investigation Details Risks in Flock Safety Surveillance Network</h2>
 <a name="story-31059"><img src="https://wsrv.nl/?url=https%3A%2F%2F100percentfedup.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimg_2594-1200x630.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An investigation by The Washington Post reveals that executives at surveillance technology company Flock Safety ignored internal warnings from dozens of former employees regarding the risks of police data misuse, as the firm rapidly built an $8 billion automated license plate reader network.</p><p>Former staff stated that company leaders resisted stricter security controls to protect sales growth. The report details how Flock priced deals to bypass local council oversight and assisted municipalities in securing grants, amid growing scrutiny over documented instances of law enforcement data abuse.</p>
@@ -84,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30932"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fdownload-1.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Proton has released Proton Translate, a privacy-focused online translation service supporting 75 languages. The tool translates text, images, and documents including PDFs and Word files while utilizing browser-side encryption to ensure user data is not stored or used for training AI models.</p><p>The service features multiple translation modes and styles, a developer API, and usage limits ranging from 2,000 to 10,000 characters based on account types. Proton built the platform to handle sensitive internal documents securely without relying on conventional third-party translation providers.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/">techcrunch.com</a> | <a href="https://proton.me/blog/proton-translate">proton.me</a></p>
-<br clear="all" />
-
-<h2>Texas Data Center Developers Advance Projects Despite Governor-Elect Gina Hinojosa&#x27;s Moratorium Pledge</h2>
-<p>Texas data center developers are continuing to advance their construction projects despite a pledge by Governor-elect Gina Hinojosa to implement a permitting moratorium. According to industry data from Cleanview, Texas hosts roughly a quarter of all planned data center capacity nationwide as regional power demand surges.</p><p>Hinojosa's proposed pause aims to protect the state's power grid and water resources until the Texas Legislature can enact formal oversight regulations. However, regulatory uncertainty has done little to dissuade developers eager to secure grid interconnections and real estate in the booming regional market.</p>
-<p>Dec 21 · <a href="https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html?unlocked_article_code=1.ZlE.EOoO.lnByvIDKr8aT&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
