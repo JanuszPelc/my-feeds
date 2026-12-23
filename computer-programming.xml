@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Jiggle Physics Simulation Implemented in Microsoft Excel Using VBA</title>
+    <link href="https://www.youtube.com/watch?v=2v4gI2tIaNg" rel="alternate" />
+    <id>https://www.youtube.com/watch?v=2v4gI2tIaNg::v242</id>
+    <published>2026-12-23T12:33:00+00:00</published>
+    <updated>2026-12-23T12:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.a7la-home.com%2Fwp-content%2Fuploads%2F2024%2F12%2Fa-hand-with-the-excel-logo-and-a-light-bulb-next-to-it-and-an-excel-spreadsheet-in-the-background-1-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.youtube.com/watch?v=2v4gI2tIaNg">youtube.com</a> | <a href="https://lobste.rs/s/r16ajs/jiggle_physics_excel">lobsters</a></small></p><hr/><p>A programmer implemented a jiggle physics simulation inside Microsoft Excel using its VBA code window. By programming spring mechanics, surface tension, and air pressure rules into grid cells, the project turns standard spreadsheet cells into interactive, deformable soft-body blobs that react to external forces and collisions.</p><p>The simulation utilizes Hooke's law for spring-based deformations and Boyle's law for internal air pressure, allowing multiple blobs to interact using Newton's third law. Users can manipulate parameters like gravity and stickiness or push a blob to its stretching threshold until it pops into a particle explosion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.a7la-home.com%2Fwp-content%2Fuploads%2F2024%2F12%2Fa-hand-with-the-excel-logo-and-a-light-bulb-next-to-it-and-an-excel-spreadsheet-in-the-background-1-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 18:38 UTC | #31119</small>]]></content>
+  </entry>
+  <entry>
     <title>Aneesh Durg Analyzes Whether lobste.rs Users Follow Its Self-Promo Rules</title>
     <link href="https://aneeshdurg.me/posts/2025/06/12-lobsters/" rel="alternate" />
     <id>https://aneeshdurg.me/posts/2025/06/12-lobsters/::v242</id>

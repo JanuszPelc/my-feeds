@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Jiggle Physics Simulation Implemented in Microsoft Excel Using VBA</h2>
+<a name="story-31119"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.a7la-home.com%2Fwp-content%2Fuploads%2F2024%2F12%2Fa-hand-with-the-excel-logo-and-a-light-bulb-next-to-it-and-an-excel-spreadsheet-in-the-background-1-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A programmer implemented a jiggle physics simulation inside Microsoft Excel using its VBA code window. By programming spring mechanics, surface tension, and air pressure rules into grid cells, the project turns standard spreadsheet cells into interactive, deformable soft-body blobs that react to external forces and collisions.</p><p>The simulation utilizes Hooke's law for spring-based deformations and Boyle's law for internal air pressure, allowing multiple blobs to interact using Newton's third law. Users can manipulate parameters like gravity and stickiness or push a blob to its stretching threshold until it pops into a particle explosion.</p>
+<p>Dec 23 · <a href="https://www.youtube.com/watch?v=2v4gI2tIaNg">youtube.com</a> | <a href="https://lobste.rs/s/r16ajs/jiggle_physics_excel">lobsters</a></p>
+<br clear="all" />
+
 <h2>Aneesh Durg Analyzes Whether lobste.rs Users Follow Its Self-Promo Rules</h2>
 <a name="story-31110"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fvv0zqdqe%2Fproduction%2F9ed2ed25a5cdfd099aeab65936d4f4dae18ab742-1200x630.webp%3Fw%3D1200%26h%3D630%26auto%3Dformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aneesh Durg scraped Wayback Machine snapshots of lobste.rs to test whether users adhere to the forum's guideline that self-promotion should stay under a quarter of one's stories and comments. Analyzing link submissions from 17,999 of 18,518 active users, he found a mean bias score of 0.63 and a median of 0.60, with 4,501 of 5,744 posting users exceeding the 0.25 threshold.</p><p>He built his own downloader against archive.org's CDX API after bulk APIs proved rate-limited, then processed the HTML in Rust with the scraper crate. Among 289 users with over 50 posts, 63 exceeded the bias threshold. He concludes enforcers should relax, reserving the rule for low-effort spam rather than well-written self-linked content.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30989"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsocial.news.hada.io%2Ftopic%2F21762&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Alastair Coote has discovered a private WebKit CSS property named -apple-visual-effect that enables Apple's Liquid Glass interface materials. While functional in customized environments, the feature relies on restricted preference settings, preventing its use on the open web or standard iOS application webviews.</p><p>The existence of this undocumented property suggests that Apple utilizes embedded webviews across its own software ecosystem. By integrating these visual effects seamlessly, Apple achieves native-like parity, illustrating how web technologies can operate invisibly within modern operating system interfaces.</p>
 <p>Dec 22 · <a href="https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/">alastair.is</a> | <a href="https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid">lobsters</a></p>
-<br clear="all" />
-
-<h2>Web Developer Essay Argues Web Standards Community, Not Steve Jobs, Killed Adobe Flash</h2>
-<a name="story-30986"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswarajya.gumlet.io%2Fswarajya%2F2021-01%2Fbb97da8c-1426-42df-9965-48ac8dd97538%2FAdobe_Flash_no_more.png%3Fw%3D600%26h%3D315%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Esther Weidauer argues that attributing the ultimate demise of Adobe Flash entirely to Steve Jobs and Apple ignores the extensive, grueling work performed by web developers throughout the 2000s to build modern browser standards and eliminate severe security vulnerabilities that plagued the proprietary platform.</p><p>While Jobs famously blocked Flash on the iPhone, the technology was already widely considered unsustainable and was being actively phased out by developers who adopted emerging JavaScript libraries and native browser APIs. Crediting corporate figures alone promotes oversimplified historical narratives that erase collective grassroots technical labor.</p>
-<p>Dec 22 · <a href="https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/">selfawaresoup.com</a> | <a href="https://lobste.rs/s/e5wpnr/death_flash">lobsters</a></p>
 <br clear="all" />
 
 ---
