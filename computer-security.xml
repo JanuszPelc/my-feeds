@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-22T21:24:00+00:00</updated>
+  <updated>2026-12-23T00:54:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -29,9 +29,9 @@
     <link href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27" rel="alternate" />
     <id>https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27::v242</id>
     <published>2026-12-22T06:06:00+00:00</published>
-    <updated>2026-12-22T20:21:00+00:00</updated>
+    <updated>2026-12-23T00:54:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimagazine.pl%2Fwp-content%2Fuploads%2F2024%2F05%2FClaude.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">comentr.com</a> | <a href="https://www.anthropic.com/news/cyber-verification-program">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=51002442">hacker news</a></small></p><hr/><p>An independent website developer recently reported that Anthropic's Claude assistant declined to assist with a cross-site scripting audit, pointing instead toward requirements for specialized security access. The interaction highlighted access hurdles faced by solo developers seeking to perform basic vulnerability assessments on their own web properties.</p><p>Anthropic administers a Cyber Verification Program designed to govern advanced security work, featuring tiers like Defense Access for defensive tasks such as vulnerability analysis. While intended to manage security capabilities responsibly, the framework's application forms and verification standards can present compliance challenges for single-person operations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagazine.pl%2Fwp-content%2Fuploads%2F2024%2F05%2FClaude.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 16:50 UTC | #31026 | h70</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">comentr.com</a> | <a href="https://www.anthropic.com/news/cyber-verification-program">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=51002442">hacker news</a></small></p><hr/><p>An independent website developer recently reported that Anthropic's Claude assistant declined to assist with a cross-site scripting audit, pointing instead toward requirements for specialized security access. The interaction highlighted access hurdles faced by solo developers seeking to perform basic vulnerability assessments on their own web properties.</p><p>Anthropic administers a Cyber Verification Program designed to govern advanced security work, featuring tiers like Defense Access for defensive tasks such as vulnerability analysis. While intended to manage security capabilities responsibly, the framework's application forms and verification standards can present compliance challenges for single-person operations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagazine.pl%2Fwp-content%2Fuploads%2F2024%2F05%2FClaude.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 16:50 UTC | #31026 | h75</small>]]></content>
   </entry>
   <entry>
     <title>Hewa Network Investigation Links Chinese Operatives to Compromised Intercept Tip Line</title>

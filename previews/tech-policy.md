@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 
 <h2>China&#x27;s Commerce Ministry Condemns Newly Passed US Chip Export Curbs, Vows Countermeasures</h2>
 <p>China's Commerce Ministry accused Washington of unleashing a "frenzy of restrictions and roadblocks" on technology cooperation after the US Congress passed expansive new curbs on advanced chip exports, including provisions bundled in the FY2027 defense bill such as the AI Overwatch and Chip Security Acts. A spokesperson said Beijing would "resolutely take countermeasures" if the US persists.</p><p>The Export Controls Modernization Act of 2026 cleared the House 331-0 after unanimous Senate approval and still requires President Trump's signature. Beijing also objected to the bills' use of "long-arm jurisdiction," arguing they overgeneralize national security to compel allies to align with US export controls and coerce other countries, threatening the international economic and trade order.</p>
-<p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty">bloomberg.com</a></p>
+<p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty">bloomberg.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yr4juk/china_warns_of_countermeasures_if_us_proceeds/">r/LocalLLaMA</a></p>
 <br clear="all" />
 
 <h2>ASML Says MATCH Act Triggers No Immediate Changes but Risks China Servicing</h2>

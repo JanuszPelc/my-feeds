@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;Anthropic Cyber Verification Program Requirements Affect Independent Security Audits</h2>
+<a name="story-31026"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagazine.pl%2Fwp-content%2Fuploads%2F2024%2F05%2FClaude.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An independent website developer recently reported that Anthropic's Claude assistant declined to assist with a cross-site scripting audit, pointing instead toward requirements for specialized security access. The interaction highlighted access hurdles faced by solo developers seeking to perform basic vulnerability assessments on their own web properties.</p><p>Anthropic administers a Cyber Verification Program designed to govern advanced security work, featuring tiers like Defense Access for defensive tasks such as vulnerability analysis. While intended to manage security capabilities responsibly, the framework's application forms and verification standards can present compliance challenges for single-person operations.</p>
+<p>Dec 23 · <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">comentr.com</a> | <a href="https://www.anthropic.com/news/cyber-verification-program">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=51002442">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="images/tech-consumer.png" width="28" align="texttop" /> &nbsp;Microsoft Xbox Live Suffers Major Outage Affecting Sign-Ins and Games</h2>
 <a name="story-31010"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.mmsrg.com%2Fisr%2F166325%2Fc1%2F-%2FASSET_MP_153486483%2Ffee_786_587_png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft Xbox Live experienced a major global outage preventing players from signing into their accounts, accessing profiles, and launching games. The sudden disruption blocked access to most network-dependent features, apps, and social activities, leaving numerous users completely unable to play titles that require online authentication.</p><p>Engineers began investigating the service failure after reports surged globally. Xbox support acknowledged the sign-in issues and stated that teams were working to restore normal operations. Microsoft did not immediately specify the underlying cause of the outage or provide an estimated time for full system recovery.</p>
@@ -97,11 +103,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="images/tech-industry.png" width="28" align="texttop" /> &nbsp;Nscale Suffered Structural Collapse at West Virginia Data Center Before Pause</h2>
 <p>Nscale experienced a structural collapse of a steel frame at its Monarch Compute Campus data center in West Virginia, occurring just days before the company paused construction on the site. The halted development, intended to support Anthropic, has faced setbacks due to financing and environmental challenges.</p><p>Drone footage and sources revealed that high winds caused beams to fall onto equipment during the incident, though no workers were injured. The temporary work stoppage highlights broader capital constraints in AI infrastructure projects, with Nscale anticipating project financing to resume in early 2027.</p>
 <p>Dec 21 · <a href="https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509">ft.com</a></p>
-<br clear="all" />
-
-<h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;Singapore to Take Further Action Against Megaspeed; Inspector Appointed to Examine Chip Firms, Says Shanmugam</h2>
-<p>Senior Minister K Shanmugam said the Attorney-General's Chambers has found a legal basis for potentially further action against cloud computing firm Megaspeed, which may be announced within days. He also confirmed the government will appoint a Companies Act inspector to examine Megaspeed and several related chip-industry companies, with powers going "well beyond" a criminal investigation.</p><p>Second Minister for Finance Indranee Rajah appointed veteran liquidator Nicky Tan Ng Kuang on Sunday to investigate Megaspeed and three related firms — Monster Investment, Aurica and Luxuriate Your Life — reporting findings to her. Shanmugam said possible new legislation against chip transshipment remains "work in progress", rejected claims that chips illegally transit Singapore, and noted Megaspeed operates no data centre locally.</p>
-<p>Dec 21 · <a href="https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761">channelnewsasia.com</a></p>
 <br clear="all" />
 
 ---
