@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>OpenAI Details Updates to Safety Cases and Control Room Enforcement</title>
+    <link href="https://openai.com/index/openai-safety-cases-update" rel="alternate" />
+    <id>https://openai.com/index/openai-safety-cases-update::v242</id>
+    <published>2026-12-22T23:54:00+00:00</published>
+    <updated>2026-12-22T23:54:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.protecto.ai%2Fwp-content%2Fuploads%2F2024%2F09%2FEnhanced-Safety-Measures.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://openai.com/index/openai-safety-cases-update">openai.com</a> | <a href="https://news.ycombinator.com/item?id=51015090">hacker news</a></small></p><hr/><p>OpenAI announced that every research job involving inference now requires an approved safety case enforced automatically by its Control Room system. The requirement, implemented following a previous security breach involving Hugging Face, mandates that researchers evaluate model alignment, perimeter security, and monitoring capabilities before running workloads.</p><p>The company shared operational insights from rolling out the framework, including approval delays and dozens of automatic research pauses caused by monitoring failures or behavioral alerts. Additionally, OpenAI published a redacted safety case for an unreleased reinforcement learning model called Internal Model 2 to encourage broader industry standards for AI safety.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.protecto.ai%2Fwp-content%2Fuploads%2F2024%2F09%2FEnhanced-Safety-Measures.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 06:45 UTC | #31044 | t84</small>]]></content>
+  </entry>
+  <entry>
     <title>Ethan Mollick Tests Advanced AI Models on Complex Overnight Projects</title>
     <link href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep" rel="alternate" />
     <id>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep::v242</id>

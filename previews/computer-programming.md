@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Spritely Institute Releases Goblins v0.19.0 with End-to-End Encrypted Relays</h2>
+<a name="story-31073"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.collidu.com%2Fmedia%2Fcatalog%2Fproduct%2Fimg1%2F5%2Fb%2F5b2eb9eff7870e8b418d1a0bc79271df940a28bec37ba256e1b28251c92a2655%2Fend-to-end-encryption-slide1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Spritely Institute has released version 0.19.0 of its Goblins programming environment, introducing the first usable implementation of a federated, end-to-end encrypted relay network for OCapN. Funded by an NLnet grant, the new relay system utilizes the Noise Protocol to ensure messages remain completely secure from interception or tampering by intermediate relay servers.</p><p>The update also brings significant OCapN protocol updates, a new command-line tool named goblins for easier relay administration, and critical bug fixes. Because the protocol changes are breaking updates, Guile Goblins and Racket Goblins will temporarily fail to interoperate until the Racket implementation is updated to match the latest specifications.</p>
+<p>Dec 22 · <a href="https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html">spritely.institute</a> | <a href="https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted">lobsters</a></p>
+<br clear="all" />
+
 <h2>Alex Vear Releases Dirigo HTTP Request Router Engine for Clojure</h2>
 <a name="story-31063"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.alexvear.com%2Fblog%2Fdirigo%2Fperf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Alex Vear has introduced Dirigo, a fast and lightweight HTTP request router engine designed for Clojure. Built without large dependency trees or automated assistance, Dirigo treats URL paths as structured data rather than strings and routes exclusively on paths instead of combining them with request methods.</p><p>Coming in at under 170 lines of code with zero dependencies, Dirigo achieves performance competitive with established routers like Reitit through runtime code generation. By compiling route maps into optimized functions via evaluation, the engine maintains high throughput while prioritizing code simplicity, safety, and security.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30873"><img src="https://wsrv.nl/?url=https%3A%2F%2Flinkdd.github.io%2Fblog%2Fimg%2Fimage-b8j6qe.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Linkdd details the creation of a custom C23 code generator designed to handle network message serialization for a revived game engine project. Instead of external protocol buffer libraries, the tool parses annotated C23 structures using Tree Sitter and Jinja2 to automatically generate type-safe serializers and deserializers.</p><p>The system leverages implementation-defined C23 attributes like proto::request and proto::response directly within header files, ensuring compatibility without triggering compiler warnings. By combining these struct annotations with a custom binary serialization format called simplepack, the build pipeline efficiently manages network message routing while strictly avoiding external software dependencies.</p>
 <p>Dec 20 · <a href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/">linkdd.github.io</a> | <a href="https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home">lobsters</a></p>
-<br clear="all" />
-
-<h2>Bun 1.5 Released with Stable Ahead-of-Time Compiler</h2>
-<a name="story-30838"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.devclass.com%2F121002.webp%3FimageId%3D121002%26width%3D960%26height%3D448%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bun 1.5 is now available, introducing a stable ahead-of-time (AOT) compiler that lets developers convert JavaScript and TypeScript applications directly into native machine code. The release incorporates the same compiling technology that substantially reduced memory and CPU usage for Anthropic's Claude Code.</p><p>The update also expands Bun's all-in-one toolset by adding an integrated type checker, linter, formatter, and Vitest-compatible test runner. While AOT compilation delivers significantly faster startup times and lower resource consumption, it comes with minor trade-offs in peak request throughput compared to just-in-time compilation.</p>
-<p>Dec 20 · <a href="https://thenewstack.io/bun-javascript-aot-compiler/">thenewstack.io</a> | <a href="https://bun.com/blog/bun-v1.5">bun.com</a> | <a href="https://news.ycombinator.com/item?id=50967900">hacker news</a></p>
 <br clear="all" />
 
 ---

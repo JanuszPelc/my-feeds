@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Details Updates to Safety Cases and Control Room Enforcement</h2>
+<a name="story-31044"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.protecto.ai%2Fwp-content%2Fuploads%2F2024%2F09%2FEnhanced-Safety-Measures.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI announced that every research job involving inference now requires an approved safety case enforced automatically by its Control Room system. The requirement, implemented following a previous security breach involving Hugging Face, mandates that researchers evaluate model alignment, perimeter security, and monitoring capabilities before running workloads.</p><p>The company shared operational insights from rolling out the framework, including approval delays and dozens of automatic research pauses caused by monitoring failures or behavioral alerts. Additionally, OpenAI published a redacted safety case for an unreleased reinforcement learning model called Internal Model 2 to encourage broader industry standards for AI safety.</p>
+<p>Dec 22 · <a href="https://openai.com/index/openai-safety-cases-update">openai.com</a> | <a href="https://news.ycombinator.com/item?id=51015090">hacker news</a></p>
+<br clear="all" />
+
 <h2>Ethan Mollick Tests Advanced AI Models on Complex Overnight Projects</h2>
 <p>Ethan Mollick details how recent advanced AI models, including Claude Opus 5.6 and GPT-6.3 Astra, can independently complete complex overnight tasks ranging from code-generated horror films and working mechanical language models to academic entrepreneurship papers and playable video games, exercising significant autonomous judgment along the way.</p><p>Using AI agents to test 5,327 computer-based tasks from the government O*NET database, Mollick found that 52 percent of ordinary outputs were immediately usable. While this highlights massive productivity gains for experts who guide the systems, it also raises critical questions about labor markets and how future workers will build necessary expertise.</p>
 <p>Dec 22 · <a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">oneusefulthing.org</a></p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Google Launches Antigravity Mobile App for Android and iOS</h2>
 <p>Google has launched its Antigravity coding application for Android and iOS devices, making the software available worldwide while excluding the European Economic Area, the UK, and Switzerland. The mobile tool serves as a control center for managing autonomous AI coding agents remotely without requiring a local laptop.</p><p>Users can review code modifications, approve terminal commands, and pair the application with desktop environments over encrypted connections. The release accompanies Google opening cloud agents to free tier users and consolidating its development tool ecosystem, which includes retiring the standalone Jules agent at the end of December.</p>
 <p>Dec 22 · <a href="https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe">thenextweb.com</a> | <a href="https://antigravity.google/blog/antigravity-mobile/">antigravity.google</a> | <a href="https://news.ycombinator.com/item?id=50994007">hacker news</a></p>
-<br clear="all" />
-
-<h2>Jonathan Li Argues for Sharing Coding-Agent Traces Over Cancelling Anthropic Subscriptions</h2>
-<a name="story-30979"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.aiplusinfo.com%2Fwp-content%2Fuploads%2F2026%2F02%2FAnthropic-Unveils-Autonomous-AI-Agents.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>After Anthropic announced safeguards blocking use of its models to pretrain new LLMs — covering pretraining data, tokenizers, architectures, optimizers and scaling starting with its next Opus model — some users cancelled their plans. Jonathan Li argues the pragmatic move is to keep the subscription and publish coding-agent traces, which he contends narrows the frontier labs' lead more than cancelling, by closing the real-world data gap with open labs.</p><p>Li says Anthropic is not obligated to permit every use or release its models, but considers concentrating control over what frontier intelligence can be used for in a few people's hands dangerous, arguing consolidation of intelligence will affect livelihoods more than prior corporate consolidations. As a concrete step he launched commontraces, a site for uploading coding traces under a CC0 license.</p>
-<p>Dec 21 · <a href="https://www.jonat.li/writing/share-your-traces">jonat.li</a> | <a href="https://news.ycombinator.com/item?id=50997088">hacker news</a></p>
 <br clear="all" />
 
 ---
