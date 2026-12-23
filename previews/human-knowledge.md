@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 
 <h2>SpaceX Recovers Starship Booster and Spacecraft Together for First Time</h2>
 <p>SpaceX successfully recovered both the Super Heavy booster and the Starship spacecraft during its sixteenth test flight, marking the first time the company has retrieved both components of the launch system together. The booster was caught by the launch tower in Texas, while the upper stage returned after an orbital flight.</p><p>The milestone advances SpaceX’s objective of achieving full and rapid reusability to drastically reduce spaceflight costs. However, achieving operational reusability will require demonstrating that previously flown vehicles can launch again with minimal refurbishment, alongside verifying the spacecraft's payload capacity for future commercial and lunar missions.</p>
-<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/">techcrunch.com</a> | <a href="https://www.spacex.com/launches/starship-flight-16">spacex.com</a> | <a href="https://news.ycombinator.com/item?id=50997451">hacker news</a></p>
+<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/">techcrunch.com</a> | <a href="https://www.spacex.com/launches/starship-flight-16">spacex.com</a> | <a href="https://news.ycombinator.com/item?id=51012156">hacker news</a></p>
 <br clear="all" />
 
 <h2>Joseph Cox Discusses Rise of AI-Generated Messages on Messaging Apps</h2>
