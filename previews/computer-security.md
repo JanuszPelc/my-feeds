@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Anthropic Reports Early Results and Updates for OSS Scanner</h2>
 <a name="story-31070"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagedelivery.net%2FkokADdxuw1FCXyR2p8D2CQ%2F931ffc8d-5fed-410b-4308-04cca7269500%2Fpublic&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has released early operational results for its OSS Scanner, an opt-in vulnerability-finding service for open-source software. Since its October launch, 594 projects have enrolled, and maintainers have patched more than 21,000 of the reported security issues using AI-suggested fixes.</p><p>The update highlights improvements in scan thoroughness, accuracy validated by external security experts, and patch quality metrics. Anthropic also introduced new features, including integration with GitHub Security Advisories, custom report and patch guidelines, dependency risk notifications, and project-specific severity cutoffs.</p>
-<p>Dec 23 · <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">anthropic.com</a></p>
+<p>Dec 23 · <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=51025439">hacker news</a></p>
 <br clear="all" />
 
 <h2>Ivanti Pulls ITSM Cloud Offline Following AI-Powered Attack</h2>
