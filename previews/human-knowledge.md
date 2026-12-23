@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>SpaceX Recovers Starship Booster and Spacecraft Together for First Time</h2>
+<p>SpaceX successfully recovered both the Super Heavy booster and the Starship spacecraft during its sixteenth test flight, marking the first time the company has retrieved both components of the launch system together. The booster was caught by the launch tower in Texas, while the upper stage returned after an orbital flight.</p><p>The milestone advances SpaceX’s objective of achieving full and rapid reusability to drastically reduce spaceflight costs. However, achieving operational reusability will require demonstrating that previously flown vehicles can launch again with minimal refurbishment, alongside verifying the spacecraft's payload capacity for future commercial and lunar missions.</p>
+<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/">techcrunch.com</a> | <a href="https://www.spacex.com/launches/starship-flight-16">spacex.com</a> | <a href="https://news.ycombinator.com/item?id=50997451">hacker news</a></p>
+<br clear="all" />
+
 <h2>Joseph Cox Discusses Rise of AI-Generated Messages on Messaging Apps</h2>
 <a name="story-31011"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2023%2F08%2F404-joseph-01-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Joseph Cox, a journalist at 404 Media, details how sources and acquaintances have increasingly sent him AI-generated messages and news tips over secure messaging apps like Signal. He notes that these communications are easily recognizable by their robotic phrasing, distinctive emdashes, and overly formal templates.</p><p>Cox argues that using artificial intelligence to communicate in personal messaging spaces feels dismissive and damages human connection. Although individuals might turn to chatbots out of intimidation or uncertainty, the practice alienates recipients and degrades platforms that were previously free from automated outreach.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30790"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgs.xkcd.com%2Fcomics%2Fballoon_internet.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sean Goedecke’s essay argues that people who lament the decline of the early internet are confusing structural changes with the experience of aging. He suggests that the excitement, niche communities, and intense subcultures people remember fondly are simply characteristic of being a teenager, not a superior bygone era.</p><p>The author notes that the pre-2005 internet was frequently plagued by severe gatekeeping, misogyny, and toxic contempt culture, aspects often erased by rose-tinted recollections. Furthermore, he contends that true niche communities and open spaces remain readily available today for anyone willing to look past mainstream platforms.</p>
 <p>Dec 19 · <a href="https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/">seangoedecke.com</a> | <a href="https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50962090">hacker news</a></p>
-<br clear="all" />
-
-<h2>Study Links Dog Behavioral Traits to Human Psychological Genes</h2>
-<a name="story-30775"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-0e0ab6e8-df0b-41a1-a02a-8eb06de391db-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A recent science roundup highlights new research showing that temperament and personality traits in dogs, such as boldness and sociability, share underlying genetic networks with humans. Other featured studies examine Neanderthal mortuary practices, bioluminescent wood engineering, and mortality rates among heavy metal musicians.</p><p>By sequencing the genomes of over a thousand retrievers, scientists linked canine behavioral patterns to human temperament gene sets. Additional research investigated cut marks on ancient Neanderthal bones, fungal colonization of structural wood for lighting, and data debunking the myth of higher mortality risks for rock drummers.</p>
-<p>Dec 19 · <a href="https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/">404media.co</a></p>
 <br clear="all" />
 
 ---
