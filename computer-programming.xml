@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-23T00:08:00+00:00</updated>
+  <updated>2026-12-23T00:10:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Niko Matsakis Discusses Rust's Outlook and Priorities for 2027</title>
+    <link href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/" rel="alternate" />
+    <id>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/::v242</id>
+    <published>2026-12-23T00:10:00+00:00</published>
+    <updated>2026-12-23T00:10:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/">smallcultfollowing.com</a> | <a href="https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51016989">hacker news</a></small></p><hr/><p>Niko Matsakis reflects on Rust's strong position heading into 2027, highlighting its rising popularity, adoption at major companies like Meta and Amazon, and suitability for agentic development. He identifies performance knobs, safe abstractions, and community as the three core pillars driving its continued success.</p><p>To maintain momentum, Matsakis outlines future north stars, including faster iteration times, eliminating traditional unsafe code via extensible proof tools, and improving maintainer funding while streamlining community decision-making. He stresses that addressing these challenges is crucial to preventing newer languages from outinnovating Rust.</p><hr/><small>23 Dec 2026, 10:21 UTC | #31084</small>]]></content>
+  </entry>
   <entry>
     <title>Futhark Addresses Size-Dependent Type Overflow in Array Unflattening</title>
     <link href="https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html" rel="alternate" />

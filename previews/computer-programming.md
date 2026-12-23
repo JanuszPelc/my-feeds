@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Niko Matsakis Discusses Rust&#x27;s Outlook and Priorities for 2027</h2>
+<p>Niko Matsakis reflects on Rust's strong position heading into 2027, highlighting its rising popularity, adoption at major companies like Meta and Amazon, and suitability for agentic development. He identifies performance knobs, safe abstractions, and community as the three core pillars driving its continued success.</p><p>To maintain momentum, Matsakis outlines future north stars, including faster iteration times, eliminating traditional unsafe code via extensible proof tools, and improving maintainer funding while streamlining community decision-making. He stresses that addressing these challenges is crucial to preventing newer languages from outinnovating Rust.</p>
+<p>Dec 23 · <a href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/">smallcultfollowing.com</a> | <a href="https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51016989">hacker news</a></p>
+<br clear="all" />
+
 <h2>Futhark Addresses Size-Dependent Type Overflow in Array Unflattening</h2>
 <p>Futhark's size-dependent types permit array dimensions to be derived from expression products, but silent integer overflows can cause dimension calculations to mismatch actual array sizes. Specifically, unflattening a singleton array produced via an overflowed size expression can yield type signatures requiring astronomical element counts.</p><p>To resolve this, the compiler now enforces that an array's total primitive element count must fit within a 64-bit integer. Dynamic runtime checks are inserted into operations like unflatten, array literals, maps, and concatenation, ensuring safety against galactically-sized type signatures without impacting performance on practical workloads.</p>
 <p>Dec 23 · <a href="https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html">futhark-lang.org</a> | <a href="https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with">lobsters</a></p>
@@ -86,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30943"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhpc.guix.info%2Fstatic%2Fimages%2Fblog%2Fwith-or-without-guix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>GNU Guix is now available on Adastra, a 100 PFlop/s supercomputer operated by CINES in France. This deployment was made possible by the introduction of the rootless daemon in Guix 1.5.0, meeting stringent security requirements for running without root privileges.</p><p>The integration relies on a collaborative effort between CINES and NumPEx engineers to support Adastra's AMD CPUs, AMD GPUs, and Slingshot interconnect. Users can now leverage Guix tools like `guix shell` and `guix time-machine` alongside traditional module commands to manage reproducible software stacks.</p>
 <p>Dec 21 · <a href="https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/">hpc.guix.info</a> | <a href="https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer">lobsters</a></p>
-<br clear="all" />
-
-<h2>Igalia Updates HTML Specification and Servo Engine Focus Behavior</h2>
-<p>During a performance investigation of the Speedometer benchmark in the Servo web engine, developers discovered that redundant focus calls were triggering unnecessary layouts and scrolling. While other browsers skip these calls for already-focused elements, Servo strictly followed the HTML specification, which mandated running full focusing and scrolling steps every time.</p><p>To resolve this, Igalia updated Servo and submitted a pull request to the WHATWG HTML specification to skip scrolling and focus indication when an element is already focused. This change reduced benchmark iteration times significantly, while a separate WebKit interop bug involving focus and scrollTo was also identified and fixed.</p>
-<p>Dec 21 · <a href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/">blogs.igalia.com</a> | <a href="https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50988234">hacker news</a></p>
 <br clear="all" />
 
 ---

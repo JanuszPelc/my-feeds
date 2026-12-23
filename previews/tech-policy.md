@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Washington Post Investigation Details Risks in Flock Safety Surveillance Network</h2>
+<a name="story-31059"><img src="https://wsrv.nl/?url=https%3A%2F%2F100percentfedup.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimg_2594-1200x630.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An investigation by The Washington Post reveals that executives at surveillance technology company Flock Safety ignored internal warnings from dozens of former employees regarding the risks of police data misuse, as the firm rapidly built an $8 billion automated license plate reader network.</p><p>Former staff stated that company leaders resisted stricter security controls to protect sales growth. The report details how Flock priced deals to bypass local council oversight and assisted municipalities in securing grants, amid growing scrutiny over documented instances of law enforcement data abuse.</p>
+<p>Dec 23 · <a href="https://www.washingtonpost.com/technology/2026/12/22/flock-built-vast-surveillance-network-its-own-employees-warned-risks/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk3OTE1NjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5Mjk3OTk5LCJpYXQiOjE3OTc5MTU2MDAsImp0aSI6ImU2Yzg4Nzk2LTcxZDgtNGM1NS05Zjc5LWNhNTcwOGJhODY2MiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjYvMTIvMjIvZmxvY2stYnVpbHQtdmFzdC1zdXJ2ZWlsbGFuY2UtbmV0d29yay1pdHMtb3duLWVtcGxveWVlcy13YXJuZWQtcmlza3MvIn0.HrNPWB35Pdmef_hEhPjKVrQgEAgi2EcQVYWpjTL6DGw&itid=gfta">washingtonpost.com</a></p>
+<br clear="all" />
+
 <h2>Donald Trump Expresses Reservations About Congressional Bill Restricting Chip Exports</h2>
 <a name="story-31056"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.radiomaryja.pl%2Fwp-content%2Fuploads%2F2026%2F11%2F06%2FDonald-Trump.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>President Donald Trump expressed skepticism regarding a recently passed congressional bill that places strict limits on the export of advanced microchips and manufacturing equipment. In an interview, Trump warned that the legislation could significantly drive down chip stocks and harm the domestic semiconductor industry.</p><p>When asked whether he plans to sign the bill into law, the president remained noncommittal, stating that officials would evaluate the measure. The legislation follows heightened legislative efforts in Congress to tighten controls on high-tech exports to foreign adversaries like China following recent industry investigations.</p>
@@ -83,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Texas Data Center Developers Advance Projects Despite Governor-Elect Gina Hinojosa&#x27;s Moratorium Pledge</h2>
 <p>Texas data center developers are continuing to advance their construction projects despite a pledge by Governor-elect Gina Hinojosa to implement a permitting moratorium. According to industry data from Cleanview, Texas hosts roughly a quarter of all planned data center capacity nationwide as regional power demand surges.</p><p>Hinojosa's proposed pause aims to protect the state's power grid and water resources until the Texas Legislature can enact formal oversight regulations. However, regulatory uncertainty has done little to dissuade developers eager to secure grid interconnections and real estate in the booming regional market.</p>
 <p>Dec 21 · <a href="https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html?unlocked_article_code=1.ZlE.EOoO.lnByvIDKr8aT&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>China Warns US Against Silicon Curtain as Export Controls Advance</h2>
-<p>China warned the United States against creating a silicon curtain regarding artificial intelligence as Washington moves closer to implementing strict semiconductor export controls. The warning comes as the US Senate advances a sweeping package of legislation aimed at restricting Chinese access to advanced processors and chipmaking equipment.</p><p>The legislative push gained momentum following a controversy involving Nvidia Corp. Chief Executive Officer Jensen Huang. The impending restrictions threaten to strain trade relations further and could provoke retaliation from Beijing as both nations compete for dominance in advanced technology.</p>
-<p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
