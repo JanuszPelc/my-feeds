@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Futhark Addresses Size-Dependent Type Overflow in Array Unflattening</h2>
+<p>Futhark's size-dependent types permit array dimensions to be derived from expression products, but silent integer overflows can cause dimension calculations to mismatch actual array sizes. Specifically, unflattening a singleton array produced via an overflowed size expression can yield type signatures requiring astronomical element counts.</p><p>To resolve this, the compiler now enforces that an array's total primitive element count must fit within a 64-bit integer. Dynamic runtime checks are inserted into operations like unflatten, array literals, maps, and concatenation, ensuring safety against galactically-sized type signatures without impacting performance on practical workloads.</p>
+<p>Dec 23 · <a href="https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html">futhark-lang.org</a> | <a href="https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with">lobsters</a></p>
+<br clear="all" />
+
 <h2>Aurora Silicon Platform Brings Linux and Windows Support to Apple Silicon Macs</h2>
 <a name="story-31078"><img src="https://wsrv.nl/?url=https%3A%2F%2Faurorasilicon.org%2Fbrand%2Faurora-silicon-mark.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aurora Silicon is an open-source project that develops Linux installers and kernel adaptations for Apple Silicon Macs. The platform supports various Linux distributions including Fedora, Debian, NixOS, and its flagship desktop Omarchy, enabling users to utilize native hardware features like displays, speakers, and Wi-Fi.</p><p>In addition to its current Linux distribution capabilities, the project is actively developing specialized drivers to enable direct Windows booting on Apple Silicon hardware. Building upon upstream work, the initiative aims to provide broader alternative operating system support across Mac models ranging from the M1 generation onward.</p>
@@ -86,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Igalia Updates HTML Specification and Servo Engine Focus Behavior</h2>
 <p>During a performance investigation of the Speedometer benchmark in the Servo web engine, developers discovered that redundant focus calls were triggering unnecessary layouts and scrolling. While other browsers skip these calls for already-focused elements, Servo strictly followed the HTML specification, which mandated running full focusing and scrolling steps every time.</p><p>To resolve this, Igalia updated Servo and submitted a pull request to the WHATWG HTML specification to skip scrolling and focus indication when an element is already focused. This change reduced benchmark iteration times significantly, while a separate WebKit interop bug involving focus and scrollTo was also identified and fixed.</p>
 <p>Dec 21 · <a href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/">blogs.igalia.com</a> | <a href="https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50988234">hacker news</a></p>
-<br clear="all" />
-
-<h2>Michael Park Details Pattern Matching Proposal for C++29</h2>
-<p>Michael Park has detailed the latest revision of his pattern matching proposal, designated P2688R6, targeting inclusion in C++29. Following positive feedback at the C++ committee meeting in Búzios, where the Evolution Working Group reached a strong consensus poll, the design introduces context-sensitive syntax, pattern composition, and exhaustiveness checking to simplify complex control flows.</p><p>The proposal addresses verbose boilerplate found in C++ codebases when working with variants, optionals, and custom types, replacing cumbersome visitor lambdas and type traits with flat match expressions. Park plans to present formal wording at the upcoming committee meeting in Istanbul scheduled for March 2027, aiming to secure adoption after pattern matching missed C++26.</p>
-<p>Dec 21 · <a href="https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/">mpark.github.io</a> | <a href="https://lobste.rs/s/v42p9p/pattern_matching_for_c_29">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50948672">hacker news</a></p>
 <br clear="all" />
 
 ---
