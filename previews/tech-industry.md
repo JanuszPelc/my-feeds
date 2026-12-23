@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>McKinsey Implements Controls to Curb Consultants&#x27; AI Token Spending</h2>
+<a name="story-31088"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcosupport.ai%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fstorage.googleapis.com%2Fcosupport-strapi-bucket%2FThe-state-of-AI-in-2025-McKinsey-2025_Desktop-1.png%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>McKinsey is implementing measures to control rising artificial intelligence spending among its consultants, including the introduction of a "token optimizer." The management consultancy took action after internal AI usage surged thirtyfold between January and September, highlighting the financial challenges of widespread enterprise adoption.</p><p>The initiative highlights the broader corporate dilemma of encouraging employees to embrace generative AI tools while managing skyrocketing operational bills. Companies across industries are increasingly searching for ways to monitor consumption and prevent inflated token expenses as usage scales rapidly.</p>
+<p>Dec 23 · <a href="https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b">ft.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Reportedly Provided SpaceX Exceptional Discounts and Rebates</h2>
 <a name="story-31086"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2aRvca.img%3Fw%3D1279%26h%3D720%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>According to sources, Nvidia granted SpaceX unprecedented discounts, expedited delivery terms, and rebates that exceeded those offered to all other customers combined. The arrangement underscores a close relationship between the two companies as SpaceX prepares for massive hardware acquisitions.</p><p>SpaceX is reportedly positioned to purchase approximately $250 billion worth of chips in 2027 to fuel its expanding artificial intelligence infrastructure. While Elon Musk and Jensen Huang have maintained a mutually beneficial alliance, private tensions have occasionally surfaced amid the massive scale of their commercial dealings.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30983"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.servethehome.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fhot-chips-2026-intel-crescent-island-slide-10.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>ByteDance, Alibaba, Tencent, and other major Chinese technology companies have committed to purchasing over two million Intel Crescent Island artificial intelligence chips. The potential agreements could be valued at more than $20 billion, though the firms have not yet placed formal, binding orders for the hardware.</p><p>The developments highlight a shift in China's AI hardware market as Nvidia encounters headwinds. Intel's upcoming inference-focused accelerators utilize advanced Xe3P architecture and extensive LPDDR5X memory configurations, positioning the semiconductor manufacturer to capture substantial regional market share if the preliminary purchase commitments convert into confirmed sales.</p>
 <p>Dec 22 · <a href="https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/">reuters.com</a> | <a href="https://www.reddit.com/r/hardware/comments/1yr3097/intel_wins_major_china_ai_chip_commitments_as/">r/hardware</a></p>
-<br clear="all" />
-
-<h2>Indian Nonprofit Asks Antitrust Regulator to Block Meta&#x27;s Muse on WhatsApp</h2>
-<p>An Indian nonprofit, Together We Fight Society, has asked the Competition Commission of India to block Meta's AI assistant Muse on WhatsApp. The organization argues that Meta is abusing its dominant messaging position by promoting its own AI tool while restricting access for third-party AI agents on the platform.</p><p>The antitrust complaint follows Meta's recent launch of Muse in India, where WhatsApp has over 500 million users. Similar restrictions by Meta have drawn regulatory scrutiny and interim orders from authorities in the United Kingdom, the European Union, and Brazil over fair competition concerns in the emerging AI market.</p>
-<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

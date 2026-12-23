@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-23T15:38:00+00:00</updated>
+  <updated>2026-12-23T15:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>McKinsey Implements Controls to Curb Consultants' AI Token Spending</title>
+    <link href="https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b" rel="alternate" />
+    <id>https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b::v242</id>
+    <published>2026-12-23T15:39:00+00:00</published>
+    <updated>2026-12-23T15:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcosupport.ai%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fstorage.googleapis.com%2Fcosupport-strapi-bucket%2FThe-state-of-AI-in-2025-McKinsey-2025_Desktop-1.png%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b">ft.com</a></small></p><hr/><p>McKinsey is implementing measures to control rising artificial intelligence spending among its consultants, including the introduction of a "token optimizer." The management consultancy took action after internal AI usage surged thirtyfold between January and September, highlighting the financial challenges of widespread enterprise adoption.</p><p>The initiative highlights the broader corporate dilemma of encouraging employees to embrace generative AI tools while managing skyrocketing operational bills. Companies across industries are increasingly searching for ways to monitor consumption and prevent inflated token expenses as usage scales rapidly.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcosupport.ai%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fstorage.googleapis.com%2Fcosupport-strapi-bucket%2FThe-state-of-AI-in-2025-McKinsey-2025_Desktop-1.png%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 21:08 UTC | #31088 | t12</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia Reportedly Provided SpaceX Exceptional Discounts and Rebates</title>
     <link href="https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&amp;smid=url-share" rel="alternate" />
@@ -392,13 +401,5 @@
     <updated>2026-12-18T22:36:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.scientecheasy.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ftypes-of-primary-memory.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/">lemire.me</a> | <a href="https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level">lobsters</a></small></p><hr/><p>Daniel Lemire evaluated memory-level parallelism using a pointer-chase benchmark across various modern processor architectures, including an AMD EPYC 9996 featuring Zen 6c cores. The benchmark measured how many independent cache line requests a single processor core can maintain in flight simultaneously.</p><p>The Zen 6c processor reached a peak bandwidth of 29.5 GiB/s with 54 cache misses in flight and a 109-nanosecond latency. This performance outperforms prior-generation Zen 5 chips as well as competing Intel Xeon and AWS Graviton hardware, reinforcing AMD's standing as the industry leader in memory-level parallelism.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.scientecheasy.com%2Fwp-content%2Fuploads%2F2024%2F10%2Ftypes-of-primary-memory.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 04:08 UTC | #30761</small>]]></content>
-  </entry>
-  <entry>
-    <title>Bridge Data Centres Terminates Malaysia Contract With Zenlayer to Comply With US Curbs</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant" rel="alternate" />
-    <id>https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant::v242</id>
-    <published>2026-12-18T21:02:00+00:00</published>
-    <updated>2026-12-18T21:02:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant">bloomberg.com</a></small></p><hr/><p>Bain Capital-owned Bridge Data Centres is terminating its Malaysian contract with US sublandlord Zenlayer. According to people familiar with the matter, the decision is designed to comply with United States export restrictions following previous regulatory scrutiny involving an earlier tenant at the facility.</p><p>Zenlayer had previously replaced Megaspeed in February after the Southeast Asian firm faced US suspicions regarding the handling of restricted Nvidia chips. The ongoing adjustments highlight growing regulatory pressure on international data center operators navigating compliance involving high-performance computing hardware across Southeast Asia.</p><hr/><small>19 Dec 2026, 02:52 UTC | #30705 | t12</small>]]></content>
   </entry>
 </feed>
