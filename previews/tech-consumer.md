@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Microsoft Xbox Live Suffers Major Outage Affecting Sign-Ins and Games</h2>
+<a name="story-31010"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.mmsrg.com%2Fisr%2F166325%2Fc1%2F-%2FASSET_MP_153486483%2Ffee_786_587_png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microsoft Xbox Live experienced a major global outage preventing players from signing into their accounts, accessing profiles, and launching games. The sudden disruption blocked access to most network-dependent features, apps, and social activities, leaving numerous users completely unable to play titles that require online authentication.</p><p>Engineers began investigating the service failure after reports surged globally. Xbox support acknowledged the sign-in issues and stated that teams were working to restore normal operations. Microsoft did not immediately specify the underlying cause of the outage or provide an estimated time for full system recovery.</p>
+<p>Dec 22 · <a href="https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues">theverge.com</a> | <a href="https://support.xbox.com/en-US/xbox-live-status">support.xbox.com</a> | <a href="https://www.reddit.com/r/Games/comments/1yr12g9/major_xbox_outage_stops_some_gamers_from_logging/">r/Games</a></p>
+<br clear="all" />
+
 <h2>Grand Theft Auto VI Relationship Mechanics and Female Protagonist Challenge Franchise Tropes</h2>
 <a name="story-31023"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.gamerantimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F05%2Fgta-6-cover-art.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Grand Theft Auto VI features dual protagonists Jason and Lucia, incorporating collaborative crime missions and relationship-driven mechanics that actively subvert the series' long history of unbridled hypermasculinity. Players must manage shared financial resources for a family savings account while navigating cooperative gameplay that consistently rewards mutual support.</p><p>These design choices introduce elements of procedural feminism into a traditionally male-dominated franchise. By replacing older, controversial activities with mechanics focused on romance, communication, and mutual respect, the game demonstrates how virtual relationships can enrich storytelling and appeal to a broader demographic of players.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30709"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcharity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ars Technica is hosting its annual charity drive sweepstakes, encouraging readers to support Child’s Play or the Electronic Frontier Foundation through financial donations. Participants can enter the sweepstakes by submitting their donation receipts via email to be eligible for hardware, collectibles, and other prizes.</p><p>The sweepstakes is open to United States residents with a submission deadline of January 4, 2027. Winners will be contacted and allowed to select their prizes by January 31, 2027, with official rules providing instructions for alternative methods of entry that do not require a donation.</p>
 <p>Dec 18 · <a href="https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/">arstechnica.com</a></p>
-<br clear="all" />
-
-<h2>RGG Studio Head Masayoshi Yokoyama Dismisses Growing Female Fanbase in Livestream Comments</h2>
-<a name="story-30704"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblteea59a9ed415677f%2F6b25574b0f6dde296f47dc18%2Fstrangerthanheavensteam.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sega's Ryu Ga Gotoku Studio head Masayoshi Yokoyama faced criticism after stating during an ABEMA TV livestream appearance that he would be fine if the growing demographic of female fans for the Like a Dragon series left the fandom, provided male players continued playing and sales figures remained stable.</p><p>While Yokoyama previously acknowledged the rising proportion of female players in a 2024 internal interview while maintaining that game content would not change to pander to specific groups, his recent blunt remarks sparked widespread surprise and discussion online regarding the studio's audience engagement approach.</p>
-<p>Dec 18 · <a href="https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance">gamedeveloper.com</a></p>
 <br clear="all" />
 
 ---

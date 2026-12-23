@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>XDA Investigation Examines Pangram AI Detector False Positives and Methodology</title>
+    <link href="https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/" rel="alternate" />
+    <id>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/::v242</id>
+    <published>2026-12-22T17:48:00+00:00</published>
+    <updated>2026-12-22T17:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.xdaimages.com%2Fwordpress%2Fwp-content%2Fuploads%2Fwm%2F2026%2F12%2Fpangram-feature-image.jpg%3F%26fit%3Dcrop%26w%3D1600%26h%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/">xda-developers.com</a> | <a href="https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives">lobsters</a></small></p><hr/><p>An investigation by XDA Developers into the Pangram AI text detector reveals inconsistencies in its advertised 1-in-10,000 false-positive rate. Testing personal human-written articles from 2025 showed that minor text edits, such as changing a single year or apostrophe, dramatically altered the tool's classification results.</p><p>Over a three-month period, the author constructed custom AI detectors using Pangram's published methodology to analyze how the models assess authorship. The findings demonstrate that classifiers can inadvertently rely on chronological data, raising questions about the reliability of deploying AI detection in high-stakes academic and professional environments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.xdaimages.com%2Fwordpress%2Fwp-content%2Fuploads%2Fwm%2F2026%2F12%2Fpangram-feature-image.jpg%3F%26fit%3Dcrop%26w%3D1600%26h%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 00:04 UTC | #31058</small>]]></content>
+  </entry>
+  <entry>
     <title>Vals AI Publishes Research on Hand-Built Language Model</title>
     <link href="https://www.vals.ai/research/hand-built-language-model" rel="alternate" />
     <id>https://www.vals.ai/research/hand-built-language-model::v242</id>

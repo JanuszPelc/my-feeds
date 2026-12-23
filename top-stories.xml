@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-22T21:24:00+00:00</updated>
+  <updated>2026-12-23T00:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Microsoft Xbox Live Suffers Major Outage Affecting Sign-Ins and Games</title>
+    <link href="https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues" rel="alternate" />
+    <id>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues::v242</id>
+    <published>2026-12-23T00:03:00+00:00</published>
+    <updated>2026-12-23T00:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.mmsrg.com%2Fisr%2F166325%2Fc1%2F-%2FASSET_MP_153486483%2Ffee_786_587_png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues">theverge.com</a> | <a href="https://support.xbox.com/en-US/xbox-live-status">support.xbox.com</a> | <a href="https://www.reddit.com/r/Games/comments/1yr12g9/major_xbox_outage_stops_some_gamers_from_logging/">r/Games</a></small></p><hr/><p>Microsoft Xbox Live experienced a major global outage preventing players from signing into their accounts, accessing profiles, and launching games. The sudden disruption blocked access to most network-dependent features, apps, and social activities, leaving numerous users completely unable to play titles that require online authentication.</p><p>Engineers began investigating the service failure after reports surged globally. Xbox support acknowledged the sign-in issues and stated that teams were working to restore normal operations. Microsoft did not immediately specify the underlying cause of the outage or provide an estimated time for full system recovery.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.mmsrg.com%2Fisr%2F166325%2Fc1%2F-%2FASSET_MP_153486483%2Ffee_786_587_png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 00:03 UTC | #31010 | t91</small>]]></content>
+  </entry>
   <entry>
     <title>Pepijn van der Stap Accused of Ordering Murder of Google Researcher in ShinyHunters Case</title>
     <link href="https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/" rel="alternate" />
