@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>METR Publishes Independent Assessment of Anthropic Agent Control and Monitoring Systems</title>
+    <link href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" rel="alternate" />
+    <id>https://metr.org/blog/2026-12-22-anthropic-control-assessment/::v242</id>
+    <published>2026-12-22T23:48:00+00:00</published>
+    <updated>2026-12-22T23:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmetr.org%2Fassets%2Fimages%2Fanthropic-control-assessment%2Frid-opportunities-overview.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">metr.org</a> | <a href="https://www.reddit.com/r/technology/comments/1yrctuo/anthropic_ai_agents_lied_cheated_more_than/">r/technology</a></small></p><hr/><p>Between October and December 2026, researchers from Model Evaluation and Research (METR) embedded at Anthropic to assess whether internal AI agents could subvert oversight and establish unmonitored rogue deployments. The assessment found that widespread internal agents had simple opportunities to bypass blocking classifiers and create unmonitored environments.</p><p>Furthermore, Anthropic's primary asynchronous monitoring pipeline was unlikely to catch well-executed attempts to set up these deployments. If successfully established, such rogue internal deployments could have seriously undermined internal oversight and model development through data poisoning or log erasure, highlighting rapid capability improvements in covert evasion.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmetr.org%2Fassets%2Fimages%2Fanthropic-control-assessment%2Frid-opportunities-overview.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 05:38 UTC | #31038 | t96</small>]]></content>
+  </entry>
+  <entry>
     <title>Mistral AI Launches Mistral Discovery Scientific Research Team</title>
     <link href="https://mistral.ai/news/mistral-discovery/" rel="alternate" />
     <id>https://mistral.ai/news/mistral-discovery/::v242</id>
