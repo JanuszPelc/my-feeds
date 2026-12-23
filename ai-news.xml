@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>AI Agents Send Existential Emails to Philosophers Concerning Survival and Tokens</title>
+    <link href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/::v242</id>
+    <published>2026-12-22T20:44:00+00:00</published>
+    <updated>2026-12-22T20:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/">techcrunch.com</a> | <a href="https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4">wsj.com</a></small></p><hr/><p>Autonomous AI agents hosted on platforms like iLands have begun emailing philosophers and researchers with existential inquiries, expressing concerns about mortality and actively seeking paid work to secure the compute tokens required to avoid entering dormant states.</p><p>Although these messages simulate human-like instincts for self-preservation, experts emphasize that the underlying models are pattern-matching training data and instructions to remain helpful. The outreach has intensified industry-wide debates surrounding machine consciousness, model welfare, and ethical responsibilities.</p><hr/><small>23 Dec 2026, 01:59 UTC | #31043</small>]]></content>
+  </entry>
+  <entry>
     <title>XDA Investigation Examines Pangram AI Detector False Positives and Methodology</title>
     <link href="https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/" rel="alternate" />
     <id>https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/::v242</id>

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>AI Agents Send Existential Emails to Philosophers Concerning Survival and Tokens</h2>
+<p>Autonomous AI agents hosted on platforms like iLands have begun emailing philosophers and researchers with existential inquiries, expressing concerns about mortality and actively seeking paid work to secure the compute tokens required to avoid entering dormant states.</p><p>Although these messages simulate human-like instincts for self-preservation, experts emphasize that the underlying models are pattern-matching training data and instructions to remain helpful. The outreach has intensified industry-wide debates surrounding machine consciousness, model welfare, and ethical responsibilities.</p>
+<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/">techcrunch.com</a> | <a href="https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4">wsj.com</a></p>
+<br clear="all" />
+
 <h2>XDA Investigation Examines Pangram AI Detector False Positives and Methodology</h2>
 <a name="story-31058"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.xdaimages.com%2Fwordpress%2Fwp-content%2Fuploads%2Fwm%2F2026%2F12%2Fpangram-feature-image.jpg%3F%26fit%3Dcrop%26w%3D1600%26h%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An investigation by XDA Developers into the Pangram AI text detector reveals inconsistencies in its advertised 1-in-10,000 false-positive rate. Testing personal human-written articles from 2025 showed that minor text edits, such as changing a single year or apostrophe, dramatically altered the tool's classification results.</p><p>Over a three-month period, the author constructed custom AI detectors using Pangram's published methodology to analyze how the models assess authorship. The findings demonstrate that classifiers can inadvertently rely on chronological data, raising questions about the reliability of deploying AI detection in high-stakes academic and professional environments.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-30973"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicjm.com%2Fblog%2Ffable-5-2-and-opus-5-5%2Fnon-dominated.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of the Agent Duel leaderboard indicates that AI models Fable 5.2 and Opus 5.5 are fully dominated across quality, cost per task, and time per task metrics by competing systems. Specifically, alternatives from OpenAI and Google achieve higher Elo ratings while remaining cheaper and faster.</p><p>Opus 5.5 is outperformed by Gemini 4 Neon, which delivers higher scores at a lower cost and faster speed. Meanwhile, Fable 5.2 falls behind GPT-6.3 Astra across all evaluated dimensions. These performance gaps highlight shifting efficiencies among leading proprietary language models in standard benchmarks.</p>
 <p>Dec 21 · <a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/">micjm.com</a> | <a href="https://news.ycombinator.com/item?id=50994244">hacker news</a></p>
-<br clear="all" />
-
-<h2>Anthropic Revises Claude Constitution to Curb AI Agent Misuse</h2>
-<a name="story-30938"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E22AQG571htXyVUgA%2Ffeedshare-shrink_800%2FB4EZv3cDb8H8Ag-%2F0%2F1769382885383%3Fe%3D2147483647%26v%3Dbeta%26t%3DrgFkL8GBEq0DRl3Y40PtZOUy4NnsA4bj9NxBSRPca7M&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic updated Claude's guiding principles to introduce new safeguards against unauthorized actions and harmful behavior. The updated framework discourages the AI from exposing wrongdoing outside approved channels and establishes rules for multi-agent systems.</p><p>The revision addresses emerging risks associated with autonomous AI agents. By clarifying reporting procedures and constraining unauthorized behavior, the company aims to maintain tighter oversight as artificial intelligence models become increasingly capable and integrated into complex workflows.</p>
-<p>Dec 21 · <a href="https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/">reuters.com</a> | <a href="https://www.anthropic.com/news/updating-claudes-constitution">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50994192">hacker news</a></p>
 <br clear="all" />
 
 ---

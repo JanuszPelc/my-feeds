@@ -372,12 +372,4 @@
     <updated>2026-12-18T02:20:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://offpunk.net/index.html">offpunk.net</a> | <a href="https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line">lobsters</a></small></p><hr/><p>Offpunk is a command-line browser designed for offline use, enabling users to access the web, Gemini, and Gopher protocols, as well as subscribe to RSS feeds directly from their terminal. Created by Lionel Dricot, the software focuses on offline workflows, synchronization, and bookmark management.</p><p>The project incorporates independent utility components including netcache, ansicat, and openk, and supports community-contributed workflows alongside integration projects like Neopunk. Documentation and installation guides provide setup instructions for users looking to manage content consumption entirely through text-based interfaces.</p><hr/><small>18 Dec 2026, 12:40 UTC | #30674</small>]]></content>
   </entry>
-  <entry>
-    <title>Former VirtualBox Developers Plan Fork to Keep Project Alive</title>
-    <link href="https://www.phoronix.com/news/VirtualBox-Fork-Likely" rel="alternate" />
-    <id>https://www.phoronix.com/news/VirtualBox-Fork-Likely::v242</id>
-    <published>2026-12-18T01:48:00+00:00</published>
-    <updated>2026-12-18T01:48:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.phoronix.com/news/VirtualBox-Fork-Likely">phoronix.com</a> | <a href="https://github.com/VirtualBox/virtualbox/issues/1053#issuecomment-7803905138">github.com</a> | <a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50935374">hacker news</a></small></p><hr/><p>Former Oracle VirtualBox developers are evaluating plans to fork the virtualization software under a new name to prevent the project from perishing. Following indications that Oracle's development on VirtualBox may be winding down, several former team members have co-signed a statement confirming their intent to maintain the codebase.</p><p>Writing on the project's public GitHub repository, developer Alexander Eichner noted that most core features already reside within the open-source package, with the proprietary extension pack limited to specific integrations like Intel PXE ROM and OCI. While a formal fork will take time to materialize, other key contributors have also voiced support.</p><hr/><small>18 Dec 2026, 09:11 UTC | #30657</small>]]></content>
-  </entry>
 </feed>
