@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Donald Trump Expresses Reservations About Congressional Bill Restricting Chip Exports</h2>
+<a name="story-31056"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.radiomaryja.pl%2Fwp-content%2Fuploads%2F2026%2F11%2F06%2FDonald-Trump.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>President Donald Trump expressed skepticism regarding a recently passed congressional bill that places strict limits on the export of advanced microchips and manufacturing equipment. In an interview, Trump warned that the legislation could significantly drive down chip stocks and harm the domestic semiconductor industry.</p><p>When asked whether he plans to sign the bill into law, the president remained noncommittal, stating that officials would evaluate the measure. The legislation follows heightened legislative efforts in Congress to tighten controls on high-tech exports to foreign adversaries like China following recent industry investigations.</p>
+<p>Dec 23 · <a href="https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?st=hLZRow&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
 <h2>U.S. Intelligence Finds Nvidia Chips in Iranian Drones Used Against American Forces</h2>
 <a name="story-31049"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Fab7ead66c38558eb32bc0825ce436033cdd124e841eeae601b9affe463c1a6ca%2Flightyear_networkapi%2Fresizefill_w1200%3Bquality_80%3Bformat_jpg%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F5efebc6454c6526d62ed331c062ed55d.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>U.S. intelligence agencies recently discovered Nvidia Jetson chips inside Iranian-made drones used in attacks against American forces in the Middle East. These findings highlight growing concerns regarding the illicit smuggling of advanced semiconductor components through secondary international supply chains designed to evade trade restrictions.</p><p>Investigators determined that the semiconductors reached Iran by passing through intermediary channels located in Southeast Asia and China. The disclosure underscores ongoing challenges for regulatory authorities attempting to monitor and control the global distribution of dual-use technology utilized in modern military hardware.</p>
@@ -82,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>China Warns US Against Silicon Curtain as Export Controls Advance</h2>
 <p>China warned the United States against creating a silicon curtain regarding artificial intelligence as Washington moves closer to implementing strict semiconductor export controls. The warning comes as the US Senate advances a sweeping package of legislation aimed at restricting Chinese access to advanced processors and chipmaking equipment.</p><p>The legislative push gained momentum following a controversy involving Nvidia Corp. Chief Executive Officer Jensen Huang. The impending restrictions threaten to strain trade relations further and could provoke retaliation from Beijing as both nations compete for dominance in advanced technology.</p>
 <p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Democratic Lawmakers Praise Timothée Chalamet&#x27;s SNL Plea for AI Guardrails</h2>
-<a name="story-30896"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F67966d94eb4be2fff9a22bc9%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Democratic lawmakers, including incoming Senate Majority Leader Chuck Schumer and Senator Elizabeth Warren, praised actor Timothée Chalamet following his appeal on "Saturday Night Live" for government-imposed artificial intelligence guardrails. The lawmakers echoed his concerns, arguing that the technology poses significant safety risks and requires urgent federal oversight.</p><p>The bipartisan endorsement follows recent legislative efforts in Congress to establish artificial intelligence safeguards and comes amid growing public anxiety over tech industry practices, security vulnerabilities, and existential threats. Lawmakers emphasized that technology companies cannot be trusted to self-regulate, signaling a push for new statutory measures.</p>
-<p>Dec 21 · <a href="https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716">nbcnews.com</a></p>
 <br clear="all" />
 
 ---
