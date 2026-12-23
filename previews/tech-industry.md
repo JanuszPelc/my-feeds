@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Lucid Ships First Commercial-Ready Gravity Robotaxis to California for Uber Service</h2>
+<a name="story-31104"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flucid-uber-assembly-marriage.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Lucid has shipped its first batch of production-ready Gravity robotaxis from its Casa Grande, Arizona factory to California for Uber's upcoming autonomous ride-hailing service. The vehicles share a manufacturing line with consumer EVs, utilizing built-in redundant systems that eliminated the need for major structural modifications.</p><p>After initial manufacturing, the vehicles are outfitted with Nuro-developed sensor hardware and autonomy computers at a secondary facility in Coolidge. Uber and Nuro are currently testing the driverless fleet in the San Francisco Bay Area, aiming for a public launch offering free rides in the first quarter of 2027.</p>
+<p>Dec 23 · <a href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Sergey Levine on General-Purpose Robotics and Reinforcement Learning</h2>
 <a name="story-31075"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%218wSC%21%2Cw_1200%2Ch_600%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F173427890%2Fbb23b2a7-219d-463e-9f5d-164721ef56d3%2Ftranscoded-1758898981.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sergey Levine, UC Berkeley professor and Physical Intelligence co-founder, discusses the future of general-purpose robotics, reinforcement learning, and simulation limitations with podcaster Dwarkesh Patel. They examine whether major AI labs will dominate robotics and how physical world experience differs from digital data generation.</p><p>Levine argues that while simulation is helpful, robots ultimately require real-world outcome training and data from deployed hardware. He also suggests initial robotics deployments will target high-value industrial tasks like data center wiring rather than consumer household automation, mirroring how software early impacts differed from white-collar replacement.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30959"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.entrepreneur.com%2Fcontent%2F3x2%2F2000%2F1696343761-X-Rebrand-Lawsuit-Elon-Musk.jpg%3Fformat%3Dpjeg%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Social media platform X has removed public view counts from its main feed, with owner Elon Musk announcing plans to strip all engagement metrics from timelines by default. Musk defended the change as a way to reduce visual clutter, reversing his own decision from December 2022 to introduce view counts.</p><p>The update drew sharp criticism from users who argue the removal diminishes platform transparency and helps conceal unpopular posts from being publicly scrutinized. While engagement data remains accessible by clicking into individual posts, critics contend that hiding metrics by default manipulates public perception and obscures true trend visibility.</p>
 <p>Dec 21 · <a href="https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/">hollywoodreporter.com</a></p>
-<br clear="all" />
-
-<h2>Slate Auto Starts Production of Low-Cost Analog EV Pickup Truck</h2>
-<a name="story-30954"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.carbuzzimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F04%2F2026-slate-truck-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>EV startup Slate Auto has begun production of its minimalist, low-cost electric pickup truck at a former printing facility in Indiana. Backed by high-profile investors including Jeff Bezos, the company aims to offer a customizable, stripped-down vehicle starting at $24,950 without standard features like power windows or a central infotainment screen.</p><p>The truck utilizes a simplified design featuring around 800 parts and customizable vinyl wraps instead of a traditional paint shop. Slate Auto is targeting an annual production capacity of 150,000 vehicles by late 2027, though the timeline for initial customer deliveries remains unconfirmed as production ramps up in Warsaw.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/">techcrunch.com</a> | <a href="https://www.slate.auto/en/blog/a-new-chapter">slate.auto</a></p>
 <br clear="all" />
 
 ---

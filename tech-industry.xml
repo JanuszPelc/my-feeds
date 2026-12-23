@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-23T12:31:00+00:00</updated>
+  <updated>2026-12-23T14:25:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Lucid Ships First Commercial-Ready Gravity Robotaxis to California for Uber Service</title>
+    <link href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/::v242</id>
+    <published>2026-12-23T14:25:00+00:00</published>
+    <updated>2026-12-23T14:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flucid-uber-assembly-marriage.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/">techcrunch.com</a></small></p><hr/><p>Lucid has shipped its first batch of production-ready Gravity robotaxis from its Casa Grande, Arizona factory to California for Uber's upcoming autonomous ride-hailing service. The vehicles share a manufacturing line with consumer EVs, utilizing built-in redundant systems that eliminated the need for major structural modifications.</p><p>After initial manufacturing, the vehicles are outfitted with Nuro-developed sensor hardware and autonomy computers at a secondary facility in Coolidge. Uber and Nuro are currently testing the driverless fleet in the San Francisco Bay Area, aiming for a public launch offering free rides in the first quarter of 2027.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flucid-uber-assembly-marriage.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 19:40 UTC | #31104</small>]]></content>
+  </entry>
   <entry>
     <title>Sergey Levine on General-Purpose Robotics and Reinforcement Learning</title>
     <link href="https://www.dwarkesh.com/p/sergey-levine-2" rel="alternate" />

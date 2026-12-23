@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>China Weighs Broader Rare Earth Export Curbs in Response to US Chip Legislation</h2>
+<a name="story-31080"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgmedia.larepublica.pe%2F1000x590%2Flarepublica%2Foriginal%2F2025%2F10%2F06%2F68e44f744284c0680403c6e2.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Beijing is considering stringent new export restrictions on rare earth elements, potentially including an outright ban, should the United States enact sweeping legislation limiting Chinese access to advanced artificial intelligence chips. The proposed retaliatory measures aim to counter escalating American technological barriers targeting the semiconductor industry.</p><p>Beyond direct material bans, officials are examining whether to extend export controls to foreign-made chipmaking equipment that incorporates Chinese rare earths. Such an expansion would grant Beijing significant regulatory leverage over international semiconductor manufacturers worldwide, intensifying the ongoing geopolitical trade dispute between the two economic superpowers.</p>
+<p>Dec 23 · <a href="https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yropx3/china_weighs_broader_rare_earth_export_curbs_in/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Chinese AI Industry Adapts to US Chip Curbs by Switching to Domestic Processors</h2>
 <p>Chinese artificial intelligence developers are adapting to tightening US semiconductor restrictions and distillation crackdowns by shifting toward domestic processors from Huawei and Alibaba. Companies like MiniMax are increasingly building their foundational models to run on homegrown silicon while actively seeking out real-world training data.</p><p>While domestic chips continue to face performance limitations, particularly in complex coding tasks, these strategic shifts highlight the industry's drive for technological self-reliance. Firms are navigating scarce Nvidia supplies and regulatory hurdles by rearchitecting their systems to sustain development amid escalating global tech competition.</p>
 <p>Dec 23 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk3NzcwNCwiZXhwIjoxNzk4NTgyNTA0LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.20yE0oOCoFila1PMX2rQiz8A9fEQ9jgUZEB3aS_8caw">bloomberg.com</a></p>
@@ -83,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30967"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2026%2F03%2FIMG_4280-1024x747.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The United States Congress approved the Death Bets Act, legislation designed to prohibit federally regulated prediction markets from offering wagers related to death, war, terrorism, and military operations. The measure targets platforms such as Kalshi and Polymarket following heightened scrutiny over controversial contracts tied to global conflicts.</p><p>The bill follows growing concern over insider trading and speculative betting on sensitive geopolitical events, including military actions involving Venezuela and Iran. Lawmakers and prosecutors have increasingly scrutinized users exploiting confidential government information for financial gain on prediction markets, prompting bipartisan support for strict federal prohibitions on such contracts.</p>
 <p>Dec 22 · <a href="https://www.bbc.com/news/articles/c6y88941pj2vo">bbc.com</a></p>
-<br clear="all" />
-
-<h2>U.S. House Passes AI Chip Export Control Bills Following Nvidia Scandal</h2>
-<p>The U.S. House of Representatives unanimously passed a bipartisan package of export control bills designed to restrict China's access to advanced artificial intelligence chips. Sent to President Donald Trump's desk, the legislation combines measures to codify export bans, block chipmaking equipment sales, and enhance diversion detection.</p><p>Legislative momentum surged following revelations regarding Nvidia CEO Jensen Huang and a suspected Chinese spy. Lawmakers advanced the package after National Defense Authorization Act negotiations stalled, capping a period of intense congressional scrutiny over federal enforcement of technology export policies and national security safeguards.</p>
-<p>Dec 21 · <a href="https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html">cnbc.com</a></p>
 <br clear="all" />
 
 ---

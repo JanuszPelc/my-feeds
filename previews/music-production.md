@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Igor Vasiliev Updates NoiseSpace to Version 1.2 for iOS and macOS</h2>
+<a name="story-31109"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fipad-screenshot-3-01-landscape-ipad-1024x768.1798036130.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Igor Vasiliev has updated the NoiseSpace noise textures and backgrounds application for iOS and macOS to version 1.2. The release introduces multi-channel Audio Unit output with separate channels for each generator, quick generator switching, and new mute and solo buttons.</p><p>Additional enhancements include visual indicators for gate modes, optional generator muting when the sequencer stops, improved modulator waveform visualization, and minor audio engine optimizations. The updated application is available from the App Store for $14.99.</p>
+<p>Dec 23 · <a href="https://www.kvraudio.com/news/igor-vasiliev-updates-noisespace---noise-textures-and-backgrounds-to-v1-2-for-ios-and-macos-70792?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70792">kvraudio.com</a> | <a href="https://motion-soundscape.blogspot.com/2026/12/noisespace-iosmac-updated-to-version-12.html">motion-soundscape.blogspot.com</a></p>
+<br clear="all" />
+
 <h2>KV331 Audio Updates SynthMaster to v3.5 with New UI, Skin Editor and Stereo Signal Path</h2>
 <a name="story-31087"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsynthmaster-3-5-1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SynthMaster 3.5 adds a redesigned, resizable interface with the modulation matrix relocated to the bottom of the plugin window, optional color coding for modules, modulation sources and effects, a new skin editor for adjusting macro parameters such as hue, saturation and gamma, stereo signal flow, and an enhanced modulation workflow with dedicated per-source and per-target editing dialogs.</p><p>Four modulatable oscillator parameters are new: Octave (-4/+4), Semitones/Harmonics (0–60 or 1–32), Random Phase (0–100%, with full value giving free-running mode), and an Algorithm Value parameter that separates algorithm selection from phase settings, which previously were coupled. Modulation matrix entries gain Active/Bypass and Lag controls; edited skins save to Documents/SynthMaster3/Skins.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-30934"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fosci-motion_interface.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>osci-motion is a new standalone app by James H Ball for Windows, macOS and Linux that creates motion graphics and music videos drawn on an oscilloscope by sound. Users build scenes from shapes, text, SVGs, images, videos and 3D models, animate them on a tempo-synced timeline, and the app renders the scene as stereo audio that draws the picture on an oscilloscope.</p><p>A software oscilloscope simulation — the same one used in the developer's sosci — is built in, so no hardware is required, though output can also drive a real oscilloscope or RGB laser via an audio interface, or export video and WAV. Features include solid objects, shadow-casting lights, mirrors, modulators, GIF/Lottie/Lua import, and live video from Syphon, Spout or Blender. Priced at $79, with a $59 launch sale until 8 January.</p>
 <p>Dec 21 · <a href="https://www.kvraudio.com/news/james-h-ball-releases-osci-motion---motion-graphics-and-music-videos-for-oscilloscopes-70736?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70736">kvraudio.com</a> | <a href="https://osci-render.com/motion">osci-render.com</a></p>
-<br clear="all" />
-
-<h2>Aurora DSP Releases DriveThru FREE Modular Guitar Rig Plugin</h2>
-<a name="story-30928"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FryvmeRo3PFQ%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Aurora DSP has released DriveThru FREE, a modular guitar and bass rig plugin featuring twenty-three blocks, including an amplifier, three cabinets, and a Neural Amp Modeler player. Users can load custom amp captures, apply various boosts and effects, and process audio with impulse responses.</p><p>The software shares an installer with the Pro version and operates standalone or as a plugin across VST3, AU, AAX, LV2, and CLAP formats on macOS, Windows, and Linux. Although the free tier never expires, unowned blocks are bypassed after the seven-day trial of the Pro version ends.</p>
-<p>Dec 21 · <a href="https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/">bedroomproducersblog.com</a> | <a href="https://auroradsp.com/plugins/drivethru">auroradsp.com</a></p>
 <br clear="all" />
 
 ---
