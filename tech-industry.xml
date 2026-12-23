@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-23T14:33:00+00:00</updated>
+  <updated>2026-12-23T15:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Reportedly Provided SpaceX Exceptional Discounts and Rebates</title>
+    <link href="https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&amp;smid=url-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&amp;smid=url-share::v242</id>
+    <published>2026-12-23T15:38:00+00:00</published>
+    <updated>2026-12-23T15:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2aRvca.img%3Fw%3D1279%26h%3D720%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&smid=url-share">nytimes.com</a></small></p><hr/><p>According to sources, Nvidia granted SpaceX unprecedented discounts, expedited delivery terms, and rebates that exceeded those offered to all other customers combined. The arrangement underscores a close relationship between the two companies as SpaceX prepares for massive hardware acquisitions.</p><p>SpaceX is reportedly positioned to purchase approximately $250 billion worth of chips in 2027 to fuel its expanding artificial intelligence infrastructure. While Elon Musk and Jensen Huang have maintained a mutually beneficial alliance, private tensions have occasionally surfaced amid the massive scale of their commercial dealings.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2aRvca.img%3Fw%3D1279%26h%3D720%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 20:53 UTC | #31086 | t91</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia Invested at Least $70 Billion in AI Companies in 2026</title>
     <link href="https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html" rel="alternate" />
@@ -391,14 +400,5 @@
     <published>2026-12-18T21:02:00+00:00</published>
     <updated>2026-12-18T21:02:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant">bloomberg.com</a></small></p><hr/><p>Bain Capital-owned Bridge Data Centres is terminating its Malaysian contract with US sublandlord Zenlayer. According to people familiar with the matter, the decision is designed to comply with United States export restrictions following previous regulatory scrutiny involving an earlier tenant at the facility.</p><p>Zenlayer had previously replaced Megaspeed in February after the Southeast Asian firm faced US suspicions regarding the handling of restricted Nvidia chips. The ongoing adjustments highlight growing regulatory pressure on international data center operators navigating compliance involving high-performance computing hardware across Southeast Asia.</p><hr/><small>19 Dec 2026, 02:52 UTC | #30705 | t12</small>]]></content>
-  </entry>
-  <entry>
-    <title>Wall Street Analyst Reports Initiate Anthropic Coverage With Overweight Ratings</title>
-    <link href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/::v242</id>
-    <published>2026-12-18T20:49:00+00:00</published>
-    <updated>2026-12-18T20:49:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffinancefeeds.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fanthropic-claude-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">techcrunch.com</a></small></p><hr/><p>Recent financial reports from JPMorgan and Wells Fargo initiated coverage of Anthropic with overweight ratings, projecting massive annual revenues by 2031. Their optimistic forecasts rely on the AI developer heavily investing in computing power to maintain its frontier leadership and leveraging recursive self-improvement to accelerate research.</p><p>This growth-driven investment strategy contrasts with Anthropic's own warnings about the risks of rapid capability scaling and CEO Dario Amodei's calls for regulatory pacing. Meanwhile, external pressures including proposed legislation and lawsuits from state attorneys general seek to enforce safety limits on frontier development.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffinancefeeds.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fanthropic-claude-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 01:57 UTC | #30728</small>]]></content>
   </entry>
 </feed>
