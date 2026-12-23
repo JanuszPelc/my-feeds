@@ -57,7 +57,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 
 <h2>Moonshot AI Launches Kimi K3.2 Flash Model</h2>
 <p>Moonshot AI has introduced Kimi K3.2 Flash, its first Flash-class model, focusing on delivering greater speed, lower operational costs, and enhanced capabilities for document processing, research, and video editing tasks.</p><p>The release aligns with broader industry trends toward cost-efficient artificial intelligence models, as Chinese technology firms introduce offerings designed to optimize performance and reduce expenses for enterprise and consumer applications.</p>
-<p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2">bloomberg.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yqp7uh/meet_kimi_k32_flash_model_weights_to_be_released/">r/LocalLLaMA</a></p>
+<p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2">bloomberg.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yqp7uh/meet_kimi_k32_flash_model_weights_to_be_released/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51000756">hacker news</a></p>
 <br clear="all" />
 
 <h2>Google Launches Antigravity Mobile App for Android and iOS</h2>
