@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Anthropic Publishes Cryptography Research Notes on GitHub</h2>
+<a name="story-31060"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F181ac53dac4901494b1a3b71b06007596c4243c64cac908b48521ac1edef478c%2Flightyear_networkapi%2Fresizefit_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F56ba4a7e4cf52c96ab4502213dd63c64.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic published a series of rough notes on cryptography to GitHub, featuring AI-generated reviews by Claude analyzing proposed post-quantum security upgrades for Bitcoin and Zcash. The publication sparked notable market movements, with Zcash and Bitcoin prices surging following the release of the technical assessments.</p><p>The repository includes detailed evaluations of payment-channel freeze risks, block-space costs, and alternative cryptographic signature schemes. Anthropic explicitly noted that the repository consists of working ideas provided as-is, with no plans to accept pull requests or issues from external contributors.</p>
+<p>Dec 23 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github">bloomberg.com</a> | <a href="https://github.com/anthropics/crypto-notes">github.com</a> | <a href="https://news.ycombinator.com/item?id=51012335">hacker news</a></p>
+<br clear="all" />
+
 <h2>Niko Matsakis Discusses Rust&#x27;s Outlook and Priorities for 2027</h2>
 <p>Niko Matsakis reflects on Rust's strong position heading into 2027, highlighting its rising popularity, adoption at major companies like Meta and Amazon, and suitability for agentic development. He identifies performance knobs, safe abstractions, and community as the three core pillars driving its continued success.</p><p>To maintain momentum, Matsakis outlines future north stars, including faster iteration times, eliminating traditional unsafe code via extensible proof tools, and improving maintainer funding while streamlining community decision-making. He stresses that addressing these challenges is crucial to preventing newer languages from outinnovating Rust.</p>
 <p>Dec 23 · <a href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/">smallcultfollowing.com</a> | <a href="https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51016989">hacker news</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-30964"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mssqltips.com%2Fwp-content%2Fimages-tips%2F7654_filter-sql-server-audit.004.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Phil Eaton tests how major databases statically simplify WHERE filters, revealing that even popular systems miss basic simplifications and fail when rules compose. While analytics engines perform better on certain scenarios, most databases rely on predetermined syntax rewrite patterns that struggle with complex or contradictory boolean expressions.</p><p>The research accompanies Delphi, an open-source repository featuring a reference implementation of the DPLL(T) algorithm for SQL filter simplification. The testing uncovered various planner bugs and quadratic plan behaviors across several database implementations, pointing to potential alternative approaches for query optimization beyond traditional syntax rewrites.</p>
 <p>Dec 21 · <a href="https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1">theconsensus.dev</a> | <a href="https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database">lobsters</a></p>
-<br clear="all" />
-
-<h2>GNU Guix Deployed on Top-500 Supercomputer Adastra</h2>
-<a name="story-30943"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhpc.guix.info%2Fstatic%2Fimages%2Fblog%2Fwith-or-without-guix.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>GNU Guix is now available on Adastra, a 100 PFlop/s supercomputer operated by CINES in France. This deployment was made possible by the introduction of the rootless daemon in Guix 1.5.0, meeting stringent security requirements for running without root privileges.</p><p>The integration relies on a collaborative effort between CINES and NumPEx engineers to support Adastra's AMD CPUs, AMD GPUs, and Slingshot interconnect. Users can now leverage Guix tools like `guix shell` and `guix time-machine` alongside traditional module commands to manage reproducible software stacks.</p>
-<p>Dec 21 · <a href="https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/">hpc.guix.info</a> | <a href="https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer">lobsters</a></p>
 <br clear="all" />
 
 ---
