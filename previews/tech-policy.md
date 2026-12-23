@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Grammarly Parent Superhuman Settles Authors&#x27; AI Lawsuit for $3 Million to $3.5 Million</h2>
+<a name="story-31046"><img src="https://wsrv.nl/?url=https%3A%2F%2Fjilltxt.net%2Fwp-content%2Fuploads%2Fgrammarly-expert-review-hayles-wardrip-fruin-ScottRettberg-JanetMurray-scaled.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Superhuman, the parent company of Grammarly, agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit brought by authors. The litigation challenged the company's Expert Review artificial intelligence feature, which provided writing feedback inspired by prominent real writers without their permission or compensation.</p><p>The proposed settlement, which requires federal court approval, stems from a March lawsuit led by journalist Julia Angwin. The feature drew swift backlash and subsequent discontinuation after critics accused the platform of unauthorized identity appropriation, highlighting growing legal scrutiny over how artificial intelligence developers train and model writing styles.</p>
+<p>Dec 22 · <a href="https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html?unlocked_article_code=1.Z1E.ACHj.eXPmJyuGiAG7&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Bloomberg Newsletter Analyzes US Congress AI Policy and Nvidia Antitrust Scrutiny</h2>
 <p>Bloomberg's Odd Lots newsletter examines recent legislative and regulatory actions concerning artificial intelligence, noting that US lawmakers have unanimously advanced strict chip export curbs while simultaneously facing pressure from Democratic lawmakers to prompt Department of Justice scrutiny over Nvidia's proposed acquisition of Hugging Face.</p><p>The commentary highlights a fragmented approach to federal artificial intelligence policy, describing legislative efforts as blunt tools applied to complex technological landscapes. These developments reflect growing bipartisan and regulatory anxiety regarding market consolidation and national security risks within the rapidly expanding artificial intelligence industry.</p>
 <p>Dec 22 · <a href="https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy">bloomberg.com</a></p>
@@ -82,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-30895"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHZ-LH6RXgAAdvMb%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Epic Games has updated its terms of service to explicitly prohibit users from utilizing game content from titles like Fortnite and Rocket League for generative artificial intelligence training. The revised agreement, which takes effect on January 21, 2027, bars both direct code extraction and prompt-based input methods for AI models.</p><p>The policy update contrasts with recent statements from company executives who expressed strong support for adopting generative AI in game development. Additionally, the revised terms hold parents and legal guardians fully responsible for all account activities, purchases, and redemptions conducted by minors on the platform.</p>
 <p>Dec 21 · <a href="https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data">pcmag.com</a> | <a href="https://legal.epicgames.com/epicgames/tos/preview?eulaKey=preview_epicgames_tos">legal.epicgames.com</a> | <a href="https://www.reddit.com/r/Games/comments/1yq6j40/epic_games_set_to_ban_ai_training_on_its_products/">r/Games</a></p>
-<br clear="all" />
-
-<h2>China AI Industry Faces Widening Performance Gap and Stock Declines After US Curbs</h2>
-<a name="story-30886"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsemiwiki.com%2Fforum%2Fattachments%2F1770648237418-png.4183%2F&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>China's artificial intelligence sector is experiencing a severe downturn as United States export controls on advanced chips and model distillation begin to widen the technological performance gap. The restrictions have significantly hindered domestic developers' ability to keep pace with increasingly powerful American AI models, dampening industry growth.</p><p>Market confidence has plummeted correspondingly, with shares of prominent Chinese AI startups such as Z.ai and MiniMax falling roughly 80 percent from their peak valuations. These setbacks highlight the deepening impact of foreign trade restrictions on China's high-tech ambitions and its long-term competitiveness in foundational AI development.</p>
-<p>Dec 21 · <a href="https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd">ft.com</a> | <a href="https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/">rhg.com</a></p>
 <br clear="all" />
 
 ---
