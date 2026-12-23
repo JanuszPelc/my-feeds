@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Ben Joffe Publishes Fast ISO Week Date Algorithms</title>
+    <link href="https://www.benjoffe.com/fast-iso-week-date" rel="alternate" />
+    <id>https://www.benjoffe.com/fast-iso-week-date::v242</id>
+    <published>2026-12-23T03:06:00+00:00</published>
+    <updated>2026-12-23T03:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.benjoffe.com/fast-iso-week-date">benjoffe.com</a> | <a href="https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms">lobsters</a></small></p><hr/><p>Developer and writer Ben Joffe has published a new article detailing memory-free, high-performance algorithms for handling ISO week dates. The post introduces optimized routines for determining year length, converting Rata-Die numbers to ISO week years, and computing day-of-year values without heavy branching or lookup tables.</p><p>Designed to avoid cache misses and slow division calls typical of traditional Gregorian conversions, the techniques leverage algebraic restructuring and fixed-point approximations. These methods significantly improve throughput for software applications that require rigorous calendar parsing and manipulation across 400-year Gregorian cycles.</p><hr/><small>23 Dec 2026, 12:59 UTC | #31100</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Publishes Cryptography Research Notes on GitHub</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github" rel="alternate" />
     <id>https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github::v242</id>
@@ -380,13 +388,5 @@
     <updated>2026-12-18T14:44:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F12%2Falpha-systemd-boot-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information">changelog.complete.org</a> | <a href="https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me">lobsters</a></small></p><hr/><p>When connecting a 1983 ADDS Viewpoint/3A+ serial terminal to a modern Debian system, a developer discovered that systemd injects scripts into bash to implement the UAPI.15 OSC 3008 hierarchical context signaling specification, causing unhandled escape sequences to corrupt the terminal display.</p><p>The feature emits unauthenticated operating system commands during boots, logins, and command executions, rendering raw control codes visible on hardware lacking modern emulation. This behavior exposes confidential details like machine identifiers to unverified terminal emulators and script logs, raising both compatibility and security concerns.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fchangelog.complete.org%2Ffiles_changelog%2F2026%2F12%2Falpha-systemd-boot-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>18 Dec 2026, 20:04 UTC | #30722</small>]]></content>
-  </entry>
-  <entry>
-    <title>meet.hn Maps Hacker News Users for In-Person Meetups by City</title>
-    <link href="https://meet.hn" rel="alternate" />
-    <id>https://meet.hn::v242</id>
-    <published>2026-12-18T12:53:00+00:00</published>
-    <updated>2026-12-19T18:04:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://meet.hn">meet.hn</a> | <a href="https://news.ycombinator.com/item?id=50947153">hacker news</a></small></p><hr/><p>meet.hn is a site by @borisfyi that lets Hacker News readers list themselves on a map to find other HN users in their city. Visitors click map icons to see hackers from a particular location, then fill out a form, paste generated text into their HN profile's "about" section, and press "Join" to appear on the map. The site also offers a delete link for removal.</p><p>The project encourages offline meetups and asks participants who gather in real life to share photos on X by tagging @meet_hn, the account's operator says he will retweet them. It is a lightweight, self-listing directory rather than an event platform: participation depends entirely on users choosing to advertise their city and HN handle themselves.</p><hr/><small>18 Dec 2026, 18:30 UTC | #30711 | h70</small>]]></content>
   </entry>
 </feed>

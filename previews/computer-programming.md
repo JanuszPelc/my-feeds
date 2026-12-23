@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Ben Joffe Publishes Fast ISO Week Date Algorithms</h2>
+<p>Developer and writer Ben Joffe has published a new article detailing memory-free, high-performance algorithms for handling ISO week dates. The post introduces optimized routines for determining year length, converting Rata-Die numbers to ISO week years, and computing day-of-year values without heavy branching or lookup tables.</p><p>Designed to avoid cache misses and slow division calls typical of traditional Gregorian conversions, the techniques leverage algebraic restructuring and fixed-point approximations. These methods significantly improve throughput for software applications that require rigorous calendar parsing and manipulation across 400-year Gregorian cycles.</p>
+<p>Dec 23 · <a href="https://www.benjoffe.com/fast-iso-week-date">benjoffe.com</a> | <a href="https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms">lobsters</a></p>
+<br clear="all" />
+
 <h2>Anthropic Publishes Cryptography Research Notes on GitHub</h2>
 <a name="story-31060"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F181ac53dac4901494b1a3b71b06007596c4243c64cac908b48521ac1edef478c%2Flightyear_networkapi%2Fresizefit_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F56ba4a7e4cf52c96ab4502213dd63c64.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic published a series of rough notes on cryptography to GitHub, featuring AI-generated reviews by Claude analyzing proposed post-quantum security upgrades for Bitcoin and Zcash. The publication sparked notable market movements, with Zcash and Bitcoin prices surging following the release of the technical assessments.</p><p>The repository includes detailed evaluations of payment-channel freeze risks, block-space costs, and alternative cryptographic signature schemes. Anthropic explicitly noted that the repository consists of working ideas provided as-is, with no plans to accept pull requests or issues from external contributors.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>OpenWrt Releases Version 25.12.7 Service Release</h2>
 <p>OpenWrt has released version 25.12.7 as a new service release for its custom Linux distribution designed for embedded devices. This routine update introduces crucial security fixes, expanded device support, and various network and wireless improvements to enhance overall system stability and performance across supported hardware configurations.</p><p>Users are advised to review the official upgrade guidance before installing the updated software packages. The release is currently accessible for download through the project's official distribution channels, providing the latest stable features and maintenance patches for compatible routers and network equipment worldwide.</p>
 <p>Dec 21 · <a href="https://openwrt.org/releases/25.12/notes-25.12.7">openwrt.org</a> | <a href="https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release">lobsters</a></p>
-<br clear="all" />
-
-<h2>Phil Eaton Tests How Major Databases Simplify WHERE Filters</h2>
-<a name="story-30964"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.mssqltips.com%2Fwp-content%2Fimages-tips%2F7654_filter-sql-server-audit.004.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Phil Eaton tests how major databases statically simplify WHERE filters, revealing that even popular systems miss basic simplifications and fail when rules compose. While analytics engines perform better on certain scenarios, most databases rely on predetermined syntax rewrite patterns that struggle with complex or contradictory boolean expressions.</p><p>The research accompanies Delphi, an open-source repository featuring a reference implementation of the DPLL(T) algorithm for SQL filter simplification. The testing uncovered various planner bugs and quadratic plan behaviors across several database implementations, pointing to potential alternative approaches for query optimization beyond traditional syntax rewrites.</p>
-<p>Dec 21 · <a href="https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1">theconsensus.dev</a> | <a href="https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database">lobsters</a></p>
 <br clear="all" />
 
 ---
