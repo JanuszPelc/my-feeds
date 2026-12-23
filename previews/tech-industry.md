@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Sergey Levine on General-Purpose Robotics and Reinforcement Learning</h2>
+<a name="story-31075"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%218wSC%21%2Cw_1200%2Ch_600%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F173427890%2Fbb23b2a7-219d-463e-9f5d-164721ef56d3%2Ftranscoded-1758898981.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sergey Levine, UC Berkeley professor and Physical Intelligence co-founder, discusses the future of general-purpose robotics, reinforcement learning, and simulation limitations with podcaster Dwarkesh Patel. They examine whether major AI labs will dominate robotics and how physical world experience differs from digital data generation.</p><p>Levine argues that while simulation is helpful, robots ultimately require real-world outcome training and data from deployed hardware. He also suggests initial robotics deployments will target high-value industrial tasks like data center wiring rather than consumer household automation, mirroring how software early impacts differed from white-collar replacement.</p>
+<p>Dec 23 · <a href="https://www.dwarkesh.com/p/sergey-levine-2">dwarkesh.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia CEO Jensen Huang Discusses Chip Rentals and National Security on No Priors</h2>
 <a name="story-31033"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Fsarah-guo%2Ffa4c5926-03b2-45fb-a241-3d9e00a65ba6_Screenshot%2B2023-05-23%2Bat%2B1.42.43%2BPM.png%3Fauto%3Dcompress%2Cformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a podcast interview on No Priors, Nvidia CEO Jensen Huang addressed recent personal and professional challenges, discussing national security responsibilities and a major shift in the company's business model. Huang outlined plans for Nvidia to retain hardware ownership rather than selling chips outright, creating a recurring rental model.</p><p>Huang explained that retaining ownership enhances export control compliance and physical security throughout the long supply chain. He also emphasized that the broader artificial intelligence boom is driving a massive industrial upgrade, creating millions of blue-collar and manufacturing jobs while transforming the United States into an infrastructure-driven economy.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-30954"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.carbuzzimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F04%2F2026-slate-truck-2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>EV startup Slate Auto has begun production of its minimalist, low-cost electric pickup truck at a former printing facility in Indiana. Backed by high-profile investors including Jeff Bezos, the company aims to offer a customizable, stripped-down vehicle starting at $24,950 without standard features like power windows or a central infotainment screen.</p><p>The truck utilizes a simplified design featuring around 800 parts and customizable vinyl wraps instead of a traditional paint shop. Slate Auto is targeting an annual production capacity of 150,000 vehicles by late 2027, though the timeline for initial customer deliveries remains unconfirmed as production ramps up in Warsaw.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/">techcrunch.com</a> | <a href="https://www.slate.auto/en/blog/a-new-chapter">slate.auto</a></p>
-<br clear="all" />
-
-<h2>Amazon and Nvidia Compete to Hire Energy Experts for AI Data Centers</h2>
-<p>Major technology companies including Amazon, Nvidia, Microsoft, and OpenAI are actively recruiting energy traders, natural gas specialists, and power engineers. This aggressive hiring push aims to secure the massive amounts of electricity required to power expanding artificial intelligence data centers amid widespread grid capacity constraints.</p><p>Because securing traditional utility connections can take several years, multiple firms are exploring developing dedicated power plants and establishing in-house energy desks. This strategy reflects a broader corporate shift treating electricity sourcing as a core operational priority rather than leaving power procurement entirely to external utilities.</p>
-<p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
