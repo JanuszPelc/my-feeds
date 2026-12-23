@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>US Charges Two ShinyHunters Members Over BreachForums Operations</h2>
+<a name="story-31013"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwcti12.com%2Fresources%2Fmedia2%2F16x9%2F1280%2F1320%2Fcenter%2F90%2Fde240b70-71be-4732-91ec-6ed8660e9533-WilliamBaileyandJoshuaGross.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The US Department of Justice has indicted two French nationals for their alleged roles in the ShinyHunters cybercrime extortion group and the operation of the BreachForums hacking forum. The defendants face charges including conspiracy and wire fraud for allegedly breaching companies and stealing data.</p><p>Arrested in France in 2025, the suspects allegedly worked with accomplices to compromise numerous corporate networks, demanding millions in ransoms. Despite law enforcement actions, including the FBI's seizure of BreachForums domains, authorities note that cybercriminals continue executing data theft campaigns worldwide under the ShinyHunters banner.</p>
+<p>Dec 22 · <a href="https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/">bleepingcomputer.com</a> | <a href="https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted">justice.gov</a></p>
+<br clear="all" />
+
 <h2>Pepijn van der Stap Accused of Ordering Murder of Google Researcher in ShinyHunters Case</h2>
 <a name="story-30993"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.reasonary.ai%2Fcdn-cgi%2Fimage%2Ffit%3Dcover%2Cgravity%3Dauto%2Cwidth%3D1600%2Cheight%3D900%2Farticles%2F98bbd299-0f3a-4b5f-ba7e-2ee70017185d.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dutch prosecutors have accused Pepijn van der Stap, an alleged leader of the ShinyHunters cybercriminal group, of attempting to hire a hitman to murder two individuals. The targets reportedly included a former member of the hacking collective and Austin Larsen, a prominent Google security researcher who tracked the group's activities.</p><p>The allegations highlight a dangerous escalation in tactics by members of The Com, a loose cybercriminal network known for intense personal vendettas and death threats against investigators. While some dismiss these groups as juvenile cybervandals, security experts warn that their willingness to employ lethal violence presents a severe counterintelligence threat.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Nitrokey Releases Nitrokey 3 Firmware v2.0 with FIDO2 Level 2 Certification</h2>
 <p>Nitrokey has released firmware version 2.0 for the Nitrokey 3, marking the achievement of FIDO2 Authenticator Level 2 certification for the Nitrokey 3A Mini. This makes it the first open-source security key to reach L2, providing hardware-isolated protection against simple and scalable attacks required by many government and corporate environments.</p><p>The update introduces CTAP 2.3 support, administrative options like minimum PIN lengths, and a transition to AES-256-GCM encryption for passkeys. Implementing the new storage format requires an optional factory reset. Additionally, OpenPGP and PIV bug fixes are included, alongside a new device verification website to confirm authenticity.</p>
 <p>Dec 19 · <a href="https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20">nitrokey.com</a> | <a href="https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified">lobsters</a></p>
-<br clear="all" />
-
-<h2>Network Engineer Deploys Nortel Millennium Payphone on Norfolk Island</h2>
-<a name="story-30807"><img src="https://wsrv.nl/?url=https%3A%2F%2Fphiltel.org%2Fassets%2Fimg%2F2023-09-24-resurrecting-a-nortel-millennium%2Fmillennium-01.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A network engineer has deployed a vintage Nortel Millennium payphone on Norfolk Island, establishing a local free-calling service modeled after Australian holiday campaigns. The installation connects to the local mobile network's IMS via an ATA, allowing free on-net calls for residents and visitors.</p><p>The project features an automated Santa Bridge destination using the OpenAI API to handle holiday calls, custom branding plates, and integration with the Payphone Tag street game. Modifications were made to the open-source mm_manager configuration tool to support non-North American numbering plans, with additional hardware shipped to even more remote islands.</p>
-<p>Dec 19 · <a href="https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/">nickvsnetworking.com</a> | <a href="https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50648323">hacker news</a></p>
 <br clear="all" />
 
 ---

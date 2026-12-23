@@ -33,7 +33,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Google Tests New Ad Placements in AI Overviews and AI Mode</h2>
 <a name="story-30996"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.tabletowo.pl%2Fwp-content%2Fuploads%2F2025%2F02%2Fgoogle-budynek-hero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google is testing changes to its AI Overviews and AI Mode features to increase ad click-through rates. The company is actively experimenting with placing advertisements directly inside AI-generated search answers as it seeks to protect its core advertising revenue amid a broader overhaul of its search engine.</p><p>This monetization push comes as traditional search traffic patterns shift toward AI-powered summaries, which can reduce visits to standard web links and threaten the company's traditional cash-cow ad business. Testing new advertising products allows Google to adapt its financial model to changing user search habits.</p>
-<p>Dec 22 · <a href="https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=wFYd59&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<p>Dec 22 · <a href="https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=wFYd59&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yreyj8/google_admits_ai_search_is_making_far_fewer/">r/technology</a></p>
 <br clear="all" />
 
 <h2>SAP Agrees to Buy AI Business Planning Startup Pigment</h2>
