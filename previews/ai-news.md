@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 
 <h2>England and Wales Employment Tribunals Publish AI Prompts for Litigants in Person</h2>
 <p>The president of the Employment Tribunals (England and Wales) has issued Presidential Guidance on the use of artificial intelligence in proceedings, accompanied by a set of standardised AI prompts litigants can use to understand the law, draft claims and responses, build chronologies, prepare witness statements and handle interim relief and reconsideration applications.</p><p>The prompts are to be read alongside senior judiciary warnings that AI tools can invent false authorities, that parties remain responsible for everything they submit, and that confidential information should not be entered into public AI systems. The guidance says parties will not be penalised merely for using AI. It follows growing concern that judges are facing a surge of AI-assisted, often poorly pleaded, tribunal claims straining an already backlogged system.</p>
-<p>Dec 23 · <a href="https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43">ft.com</a> | <a href="https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/">judiciary.uk</a></p>
+<p>Dec 23 · <a href="https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43">ft.com</a> | <a href="https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/">judiciary.uk</a> | <a href="https://news.ycombinator.com/item?id=51028508">hacker news</a></p>
 <br clear="all" />
 
 <h2>OpenAI and Anthropic Models Refute Computer Science&#x27;s Exponential Time Hypothesis</h2>
