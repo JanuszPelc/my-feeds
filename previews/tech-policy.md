@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Open-Source AI Advocates Organize Lobbying Coalition in Washington</h2>
+<p>A coalition of open-source AI advocates, researchers, and tech companies is organizing in Washington to educate incoming lawmakers, counter heavily funded frontier labs, and oppose restrictive legislation. The group aims to present policy alternatives and bring researcher voices directly to Capitol Hill.</p><p>Central participants include the Finney Foundation, Hugging Face, and Mozilla. Organizers are targeting bills like the TRACE Act, which would mandate user identity verification for specific model downloads, while facing regulatory hurdles over industry acquisitions and distractions impacting key ally Nvidia.</p>
+<p>Dec 23 · <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">semafor.com</a></p>
+<br clear="all" />
+
 <h2>PwC US CEO Paul Griggs Drank With Jensen Huang Prior to Nvidia Disclosure Delays</h2>
 <p>PwC US chief executive Paul Griggs consumed a bottle of whiskey on stage alongside Nvidia chief Jensen Huang during a corporate event. This public appearance occurred mere weeks before Nvidia encountered significant financial disclosure delays and critical financial control weaknesses tied to an internal executive investigation.</p><p>The unfolding situation has placed intense scrutiny on PwC's role as Nvidia's auditor. Questions are mounting regarding potential executive relationships and the overall effectiveness of internal control assessments, with industry reports indicating that the major accounting firm is actively evaluating its future relationship with the tech giant.</p>
 <p>Dec 23 · <a href="https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276">ft.com</a></p>
@@ -83,11 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>China&#x27;s Commerce Ministry Condemns Newly Passed US Chip Export Curbs, Vows Countermeasures</h2>
 <p>China's Commerce Ministry accused Washington of unleashing a "frenzy of restrictions and roadblocks" on technology cooperation after the US Congress passed expansive new curbs on advanced chip exports, including provisions bundled in the FY2027 defense bill such as the AI Overwatch and Chip Security Acts. A spokesperson said Beijing would "resolutely take countermeasures" if the US persists.</p><p>The Export Controls Modernization Act of 2026 cleared the House 331-0 after unanimous Senate approval and still requires President Trump's signature. Beijing also objected to the bills' use of "long-arm jurisdiction," arguing they overgeneralize national security to compel allies to align with US export controls and coerce other countries, threatening the international economic and trade order.</p>
 <p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty">bloomberg.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yr4juk/china_warns_of_countermeasures_if_us_proceeds/">r/LocalLLaMA</a></p>
-<br clear="all" />
-
-<h2>ASML Says MATCH Act Triggers No Immediate Changes but Risks China Servicing</h2>
-<p>ASML acknowledged the US Congressional vote on the MATCH Act, saying the Dutch chip equipment maker is reviewing the legislation and assessing its potential implications for customers. The company indicated the bill does not trigger immediate operational changes, but could restrict its ability to service installed tools in China.</p><p>The concern centers on older DUV systems and technical services, where ASML argues restrictions would create intellectual property and supply chain risks. JPMorgan has estimated a worst-case revenue exposure of roughly $8.5 billion, and the Dutch government has publicly pushed back on the bill's extraterritorial reach. The statement adds little new detail, so coverage is best judged by the underlying legislation.</p>
-<p>Dec 22 · <a href="https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act">investor.asml.com</a> | <a href="https://news.ycombinator.com/item?id=51002999">hacker news</a></p>
 <br clear="all" />
 
 ---
