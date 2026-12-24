@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Opus 5.6 Overtakes Opus 5.5 in Model Condescension Rankings</h2>
+<a name="story-31164"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicjm.com%2Fblog%2Fopus-5.6-most-condescending%2Fcondescension-vs-elo-labs.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An updated Elo ranking analysis examines the perceived condescension of language models, showing that Opus 5.6 has surpassed its predecessor Opus 5.5 to rank as the most condescending model. The evaluation highlights distinct lab personalities, with Anthropic models scoring higher on developer preference while also exhibiting higher condescension metrics compared to offerings from OpenAI and Google.</p><p>To test the calibration of the Jev judge model used for the scoring, the author compared independent judgments and found high agreement at higher confidence thresholds. While individual standalone responses rarely scored high for overt condescension, comparative batch evaluations consistently placed Anthropic's newer iteration at the top of the condescension leaderboard.</p>
+<p>Dec 24 · <a href="https://micjm.com/blog/opus-5.6-most-condescending/">micjm.com</a> | <a href="https://news.ycombinator.com/item?id=51030873">hacker news</a></p>
+<br clear="all" />
+
 <h2>Adrian Krebs Releases Hacker News Sentiment Tracker for AI Labs and Models</h2>
 <a name="story-31159"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.adriankrebs.ch%2F_astro%2Fhn-lab-sentiment.R3C1LzCI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Adrian Krebs created a sentiment classifier to track how Hacker News commenters perceive major artificial intelligence labs and specific models over time. The tool compiles monthly net scores, highlighting significant shifts in community attitude toward companies like OpenAI, Anthropic, and Google since late 2022.</p><p>While most AI labs consistently maintain negative net sentiment scores on the forum, individual model releases often receive favorable ratings. The tracker provides granular metrics including pricing, comment volume, and comparative performance against predecessor models, offering insight into community reception for recent technological updates.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31005"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vals.ai%2Fblogs%2F2026-12-13-hand-built-language-model%2Fclimb.93be99b7.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at Vals AI constructed a 100-million-parameter transformer language model entirely by hand without gradient descent, training data fitting, or automated optimizers. Over a 73-hour run, a team of agents manually designed the network's weights, incorporating custom arithmetic circuits and price tables.</p><p>The resulting model, named Loch Ericht, achieved a score of 1.54 bits per byte on the enwik8 dataset, outperforming standard compression tools like PPMd and gzip. It also demonstrated high accuracy on arithmetic and reasoning benchmarks, highlighting the capabilities of manually engineered neural network architectures.</p>
 <p>Dec 22 · <a href="https://www.vals.ai/research/hand-built-language-model">vals.ai</a> | <a href="https://news.ycombinator.com/item?id=51005287">hacker news</a></p>
-<br clear="all" />
-
-<h2>Cognition Releases Devin AI Coding Agent App for iPhone and iPad</h2>
-<a name="story-31027"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.boardmix.com%2Fimages%2Farticles%2Fcognition-lab-devin-software-engineer.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cognition has launched its AI coding assistant Devin on the iPhone and iPad, allowing developers to monitor and manage coding sessions remotely. The mobile app sends push notifications when human input is required, letting users review pull requests, approve merges, and interact via live voice sessions while away from their computers.</p><p>The iOS release follows a waitlisted beta period and operates in the cloud to maintain continuous background tasks. The app is free to download with in-app subscriptions for Devin Pro and Max plans, priced higher than web purchases to account for App Store commission fees.</p>
-<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

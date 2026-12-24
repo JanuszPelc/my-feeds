@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>United States and China Agree to Six-Month Extension of Trade Truce</h2>
+<p>The United States and China have agreed to a six-month extension of their 2025 trade truce, pushing the expiration date to July 10, 2027. The agreement continues to cap existing tariffs and maintains steady supplies of rare earths and other critical minerals from China to the American market.</p><p>Announced by the Trump administration following recent discussions between President Donald Trump and Chinese leaders, the extension averts immediate trade escalations. The move also accompanies temporary suspensions on certain stricter export rules concerning semiconductor components and corporate affiliates, easing near-term economic tensions.</p>
+<p>Dec 24 · <a href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Texas Attorney General Ken Paxton Announces $125.5 Million Settlements With Roblox and General Motors</h2>
 <a name="story-31136"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pockettactics.com%2Fwp-content%2Fsites%2Fpockettactics%2F2020%2F10%2Froblox-logo-e1646306978838.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Texas Attorney General Ken Paxton announced $125.5 million in privacy and safety settlements with Roblox and General Motors. Roblox agreed to pay $75 million and implement stricter child safety controls, while General Motors will pay $52.5 million to resolve allegations of unlawfully collecting and selling drivers' personal data.</p><p>The agreements arrive shortly before Paxton leaves office following his Senate election defeat. The Roblox accord addresses lawsuits accusing the platform of exposing children to explicit content, and the General Motors settlement targets invasive vehicle tracking technology. Both companies must significantly reform their operational practices under the terms.</p>
@@ -84,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Bloomberg Newsletter Analyzes US Congress AI Policy and Nvidia Antitrust Scrutiny</h2>
 <p>Bloomberg's Odd Lots newsletter examines recent legislative and regulatory actions concerning artificial intelligence, noting that US lawmakers have unanimously advanced strict chip export curbs while simultaneously facing pressure from Democratic lawmakers to prompt Department of Justice scrutiny over Nvidia's proposed acquisition of Hugging Face.</p><p>The commentary highlights a fragmented approach to federal artificial intelligence policy, describing legislative efforts as blunt tools applied to complex technological landscapes. These developments reflect growing bipartisan and regulatory anxiety regarding market consolidation and national security risks within the rapidly expanding artificial intelligence industry.</p>
 <p>Dec 22 · <a href="https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>White House AI Task Force Memo Maps Federal Laws for Cybercrime Accountability</h2>
-<p>The White House artificial intelligence task force is circulating an 18-page memo outlining federal laws that agencies can use to hold companies and users accountable for unlawful conduct involving AI. The document signals potential support for regulatory guardrails despite past administration pushback against binding requirements for frontier AI labs.</p><p>The enforcement map covers four specific areas: harms to children and families, financial crime, cyberattacks and critical infrastructure, and national security. It emphasizes that both firms designing products unlawfully and users deploying systems to break the law can face liability under existing statutes when investigator criteria are met.</p>
-<p>Dec 22 · <a href="https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020">politico.com</a></p>
 <br clear="all" />
 
 ---

@@ -19,6 +19,11 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;United States and China Agree to Six-Month Extension of Trade Truce</h2>
+<p>The United States and China have agreed to a six-month extension of their 2025 trade truce, pushing the expiration date to July 10, 2027. The agreement continues to cap existing tariffs and maintains steady supplies of rare earths and other critical minerals from China to the American market.</p><p>Announced by the Trump administration following recent discussions between President Donald Trump and Chinese leaders, the extension averts immediate trade escalations. The move also accompanies temporary suspensions on certain stricter export rules concerning semiconductor components and corporate affiliates, easing near-term economic tensions.</p>
+<p>Dec 24 · <a href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/">reuters.com</a></p>
+<br clear="all" />
+
 <h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;SpaceX Acknowledges 80-Mph Speed Limit on Starlink in Ukraine Citing Unauthorized Drones</h2>
 <a name="story-31117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.telecomstechnews.com%2Fwp-content%2Fuploads%2F2024%2F09%2Frussia-drone-ukraine-starlink-terminal-elon-musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX acknowledged it implemented an 80-mph speed restriction on Starlink services in Ukraine in October. The company cited extensive unauthorized use of commercial Starlink mini terminals purchased at retail stores for operating drones outside the scope of its official U.S. Air Force contract.</p><p>The restriction follows ongoing efforts by SpaceX and Ukrainian authorities to regulate terminal access and prevent unverified deployments. While official military-approved units operate under specific terms, commercial hardware utilized for tactical operations has raised compliance and security concerns for the satellite internet provider.</p>
@@ -98,12 +103,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30974"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKT2S1vW8AAyeu1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic anticipates meaningful recursive self-improvement (RSI) as early as mid-2027, potentially allowing artificial intelligence models to autonomously produce advanced successors capable of performing high-value economic tasks. According to internal projections, this milestone could dramatically accelerate capability growth without requiring direct human intervention in every developmental stage.</p><p>This anticipated shift raises critical questions regarding safety, oversight, and governance as advanced AI systems begin contributing directly to their own engineering. Industry observers note that achieving autonomous enhancement could fundamentally alter the timeline for artificial general intelligence and its broad economic impacts worldwide.</p>
 <p>Dec 22 · <a href="https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?accessToken=zwAAAaM1Hb2QkdOuZp5L77BOdNOwxYZgrkeWtwE.MEUCIQD17_tgRw_YYKHD27bd8rEnk3jcDmUVZV075H5ShTs9VgIgGBA8J9uZFTs-Kz2M5C-RJ_E0VRTdIdlgNp73vkniRRY&segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902">ft.com</a> | <a href="https://www.anthropic.com/institute/recursive-self-improvement">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yqs928/anthropic_expects_selfimproving_ai_to_arrive_by/">r/singularity</a></p>
-<br clear="all" />
-
-<h2><img src="images/human-knowledge.png" width="28" align="texttop" /> &nbsp;Joe Reeve Reflects on Historical Milestones Enabling Artificial Intelligence</h2>
-<a name="story-30966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsimmsreeve.com%2Fjoe-reeve.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Joe Reeve’s essay reflects on the historical contingencies and public funding structures that enabled the development of large language models and artificial intelligence. He argues that humanity is fortunate that decades of technological, legal, and cultural milestones aligned to make thinking computers possible.</p><p>The author highlights critical factors such as public scientific research sharing, GPU advancements driven by computer games, and open-source collaboration. He concludes by expressing concern over potential industry decisions that could jeopardize future progress.</p>
-<p>Dec 22 · <a href="https://simmsreeve.com/blog/lucky/">simmsreeve.com</a> | <a href="https://news.ycombinator.com/item?id=50991352">hacker news</a></p>
 <br clear="all" />
 
 ---
