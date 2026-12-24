@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Hacker-News-Undocumented GitHub Repository Details Hidden Platform Behaviors</h2>
+<a name="story-31140"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2F-U08FguxKmHmiAMDbDMcUY9Lxk6EGKo0TRFKd08Vhak.jpg%3Fauto%3Dwebp%26s%3D8dbcf071c2ee66771e940c0c97378cbb35eea20b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A comprehensive, community-maintained GitHub repository documents hidden features, behaviors, and unspoken norms on Hacker News that are intentionally omitted from the platform's official FAQ and guidelines. The guide compiles insights gathered from staff comments and community observation to explain mechanics previously obscure to regular users.</p><p>Key topics covered include specific karma thresholds required for downvoting and flagging, edit and unvote time limits, shadowbanning criteria for users and domains, and implicit algorithmic downranking for political topics, tutorials, and text-only posts. These practical details help users navigate complex platform moderation and community standards effectively.</p>
+<p>Dec 23 · <a href="https://github.com/minimaxir/hacker-news-undocumented">github.com</a> | <a href="https://news.ycombinator.com/item?id=51022690">hacker news</a></p>
+<br clear="all" />
+
 <h2>Predictive Store Forwarding and Compiler Optimization on Zen 3 Processors</h2>
 <a name="story-31137"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.hwcooling.net%2Fwp-content%2Fuploads%2F2021%2F04%2FParametry-Linuxu-ovl%C3%A1daj%C3%ADc%C3%AD-ochrany-proti-zranitelnostem-Predictive-Store-Forwarding-a-Speculative-Store-Bypass-1024x380.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of predictive store forwarding on AMD Zen 3 processors demonstrates how certain load instructions can avoid waiting for store addresses. Testing reveals that simple mov instructions benefit from prediction, whereas instructions involving calculations or sign extensions like movsxd do not.</p><p>Adjusting code generation in the rat C compiler to keep loads and calculations separate yielded significant performance improvements on specific benchmarks. While these hardware behaviors rarely impact standard application runtimes, understanding them helps explain performance variations in tight loops involving store-to-load forwarding.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Marginalia Examines Small Website Discoverability Crisis and Proposes Federated Bookmarking</h2>
 <p>Small independent websites face a severe discoverability crisis, as major search engines and automated link aggregators consistently fail to surface them effectively. Centralized platforms and algorithms quickly succumb to manipulation, spam, and clickbait across the HTTP web, leaving independent creators struggling for any meaningful organic traffic.</p><p>To counteract this dead-sea effect, the creator of Marginalia proposes simple federated bookmarking. By encouraging individuals to publish curated personal bookmark lists that can recursively reference other lists, the web can organically rebuild community connections and traffic without relying on algorithmic feeds or resource-heavy directories.</p>
 <p>Dec 22 · <a href="https://www.marginalia.nu/log/19-website-discoverability-crisis">marginalia.nu</a> | <a href="https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis">lobsters</a></p>
-<br clear="all" />
-
-<h2>curl Project Review of 2026: Record Commits, AI-Driven Vulnerability Reports and New Contributor Growth</h2>
-<a name="story-31008"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdaniel.haxx.se%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Fcake.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Daniel Stenberg's year-end review of curl uses the project's status dashboard charts to summarize 2026, the project's 30th year. Highlights include seven releases with no quick follow-up patches after adopting three scheduled release candidates, a record number of merged commits, and an estimated 30 billion installations across 112 operating systems.</p><p>The biggest shift is security: after the bug bounty ended in February, vulnerability reports surged, increasingly AI-assisted and mostly low severity, prompting the team to handle low and medium findings in public. A new performance test infrastructure drove speed and memory gains, while newcomer authorship spiked and Open Collective funding stood at about $124,000.</p>
-<p>Dec 22 · <a href="https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/">daniel.haxx.se</a> | <a href="https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs">lobsters</a></p>
 <br clear="all" />
 
 ---
