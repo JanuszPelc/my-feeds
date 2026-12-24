@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-24T10:53:00+00:00</updated>
+  <updated>2026-12-24T10:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Surge Synth Team Updates Surge XT and OB-Xf and Re-releases SpectrumWorx</title>
+    <link href="https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70731" rel="alternate" />
+    <id>https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70731::v242</id>
+    <published>2026-12-24T10:59:00+00:00</published>
+    <updated>2026-12-24T10:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwtse.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70731">kvraudio.com</a> | <a href="https://surge-synth-team.org/">surge-synth-team.org</a></small></p><hr/><p>Surge Synth Team has released version 1.4 of its Surge XT hybrid synthesizer, version 1.1 of the OB-Xf plugin, and version 3.0 of the spectral effect SpectrumWorx. All three open-source audio tools add expanded platform support, accessibility enhancements, and modernized interfaces across Windows, macOS, and Linux systems.</p><p>Surge XT 1.4 introduces a Lua-powered wavetable script editor, new delay and convolution effects, and expanded MPE capabilities. OB-Xf 1.1 adds full MPE integration with a per-voice modulation matrix and OB-Xd patch importing, while the newly open-sourced SpectrumWorx features a vectorized interface and full host automation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwtse.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 16:07 UTC | #31161</small>]]></content>
+  </entry>
   <entry>
     <title>Gooey Audio Releases Gooey Delay Plugin</title>
     <link href="https://www.kvraudio.com/news/gooey-audio-releases-gooey-delay-aax-au-and-vst3-70812?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70812" rel="alternate" />

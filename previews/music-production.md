@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Surge Synth Team Updates Surge XT and OB-Xf and Re-releases SpectrumWorx</h2>
+<a name="story-31161"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwtse.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Surge Synth Team has released version 1.4 of its Surge XT hybrid synthesizer, version 1.1 of the OB-Xf plugin, and version 3.0 of the spectral effect SpectrumWorx. All three open-source audio tools add expanded platform support, accessibility enhancements, and modernized interfaces across Windows, macOS, and Linux systems.</p><p>Surge XT 1.4 introduces a Lua-powered wavetable script editor, new delay and convolution effects, and expanded MPE capabilities. OB-Xf 1.1 adds full MPE integration with a per-voice modulation matrix and OB-Xd patch importing, while the newly open-sourced SpectrumWorx features a vectorized interface and full host automation.</p>
+<p>Dec 24 · <a href="https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70731">kvraudio.com</a> | <a href="https://surge-synth-team.org/">surge-synth-team.org</a></p>
+<br clear="all" />
+
 <h2>Gooey Audio Releases Gooey Delay Plugin</h2>
 <a name="story-31162"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdisplay_01_sm_b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gooey Audio has released Gooey Delay, a multi-mode audio delay plug-in available in VST3, AU, and AAX formats for Windows and macOS. The processor combines analog-inspired sounds with modern sound design options, featuring eight distinct operational modes ranging from vintage tape emulation to granular manipulation.</p><p>The plug-in includes Clean Digital, Transparent, Vintage Tape, Bucket Brigade Delay, Ghost, Pitch, Eroded, and Astral modes, each offering specialized coloring, modulation, or frequency shifting capabilities. It is currently available for Windows and macOS systems at an introductory price of $11.99, reduced from its standard MSRP of $49.99.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>Seven Free Audio Plugins Available Over Christmas 2026</h2>
 <p>Bedroom Producers Blog's December 22 roundup lists seven plugins still free for the holidays, each with an offer end date and a link to the developer's page: Waves Curves Equator (until December 23), Mercurial Tones Blink (December 25), Universal Audio Topline Vocal Tune (December 31), Rast Sound Mad Filter 2 (about three weeks), GForce OB-EZ (until January 12, 2027), and Mastering The Mix BASSROOM and Nail The Mix FreqSniper, both without stated end dates.</p><p>Several offers expire within days of publication, so Curves Equator and Blink are the most time-sensitive. BASSROOM is tied to a Seidl collaboration page, while FreqSniper's undated availability makes it a candidate to keep after the holidays. A related BPB post from December 17 covers formerly paid plugins that went free during 2026.</p>
 <p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/christmas-freebies-2026/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>909Volts Releases Industrial Blast Free Hard Techno Sample Pack</h2>
-<p>909Volts has released Industrial Blast, a complimentary sample pack tailored specifically for hard techno and industrial music production. Distributed through the Gumroad platform, the collection includes 150 royalty-free WAV files designed for producers crafting fast and aggressive electronic tracks structured uniformly at 160 BPM.</p><p>The 49-megabyte download comprises 100 drum one-shots—encompassing kicks, percussion hits, claps, hats, snares, and cymbals—alongside 50 loops. The loop selection offers rumbles, acid lines, basses, stabs, leads, screeches, and tops, providing modular elements to help producers build dense, complex electronic arrangements.</p>
-<p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/industrial-blast-free/">bedroomproducersblog.com</a> | <a href="https://909volts.gumroad.com/l/industrial-blast">909volts.gumroad.com</a></p>
 <br clear="all" />
 
 ---
