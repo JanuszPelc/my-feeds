@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-24T06:38:00+00:00</updated>
+  <updated>2026-12-24T11:31:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Faces Declining China Revenue Amid New US Export Controls</title>
+    <link href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef" rel="alternate" />
+    <id>https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef::v242</id>
+    <published>2026-12-24T11:31:00+00:00</published>
+    <updated>2026-12-24T11:31:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2026%2F05%2FAMD-NVIDIA-China-AI-GPU-Market-Share-728x370.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef">ft.com</a></small></p><hr/><p>New United States export controls on artificial intelligence chips have significantly reduced Nvidia Corporation's sales in China and Hong Kong. Company financial data shows that revenue from the region dropped to eight percent of total revenue during the first three quarters of fiscal year 2026, down from 19.2 percent in fiscal year 2025.</p><p>The decline underscores the mounting pressure from tightening trade restrictions implemented by Washington to curb Beijing's technological advancements. As regulatory hurdles increase, industry analysts expect Nvidia's footprint in the Chinese market to face further constraints, reshaping the semiconductor giant's global revenue distribution and long-term strategic outlook.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2026%2F05%2FAMD-NVIDIA-China-AI-GPU-Market-Share-728x370.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 17:16 UTC | #31152 | t00</small>]]></content>
+  </entry>
   <entry>
     <title>United States and China Agree to Six-Month Extension of Trade Truce</title>
     <link href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/" rel="alternate" />
