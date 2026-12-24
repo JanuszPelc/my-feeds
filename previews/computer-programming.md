@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Predictive Store Forwarding and Compiler Optimization on Zen 3 Processors</h2>
+<a name="story-31137"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.hwcooling.net%2Fwp-content%2Fuploads%2F2021%2F04%2FParametry-Linuxu-ovl%C3%A1daj%C3%ADc%C3%AD-ochrany-proti-zranitelnostem-Predictive-Store-Forwarding-a-Speculative-Store-Bypass-1024x380.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An analysis of predictive store forwarding on AMD Zen 3 processors demonstrates how certain load instructions can avoid waiting for store addresses. Testing reveals that simple mov instructions benefit from prediction, whereas instructions involving calculations or sign extensions like movsxd do not.</p><p>Adjusting code generation in the rat C compiler to keep loads and calculations separate yielded significant performance improvements on specific benchmarks. While these hardware behaviors rarely impact standard application runtimes, understanding them helps explain performance variations in tight loops involving store-to-load forwarding.</p>
+<p>Dec 23 · <a href="https://hexrat.cc/pages/blog/2026_12_23">hexrat.cc</a> | <a href="https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3">lobsters</a></p>
+<br clear="all" />
+
 <h2>Jiggle Physics Simulation Implemented in Microsoft Excel Using VBA</h2>
 <a name="story-31119"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.a7la-home.com%2Fwp-content%2Fuploads%2F2024%2F12%2Fa-hand-with-the-excel-logo-and-a-light-bulb-next-to-it-and-an-excel-spreadsheet-in-the-background-1-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A programmer implemented a jiggle physics simulation inside Microsoft Excel using its VBA code window. By programming spring mechanics, surface tension, and air pressure rules into grid cells, the project turns standard spreadsheet cells into interactive, deformable soft-body blobs that react to external forces and collisions.</p><p>The simulation utilizes Hooke's law for spring-based deformations and Boyle's law for internal air pressure, allowing multiple blobs to interact using Newton's third law. Users can manipulate parameters like gravity and stickiness or push a blob to its stretching threshold until it pops into a particle explosion.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31008"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdaniel.haxx.se%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2Fcake.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Daniel Stenberg's year-end review of curl uses the project's status dashboard charts to summarize 2026, the project's 30th year. Highlights include seven releases with no quick follow-up patches after adopting three scheduled release candidates, a record number of merged commits, and an estimated 30 billion installations across 112 operating systems.</p><p>The biggest shift is security: after the bug bounty ended in February, vulnerability reports surged, increasingly AI-assisted and mostly low severity, prompting the team to handle low and medium findings in public. A new performance test infrastructure drove speed and memory gains, while newcomer authorship spiked and Open Collective funding stood at about $124,000.</p>
 <p>Dec 22 · <a href="https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/">daniel.haxx.se</a> | <a href="https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs">lobsters</a></p>
-<br clear="all" />
-
-<h2>Apple Includes Private CSS Property for Liquid Glass Effects in WebKit</h2>
-<a name="story-30989"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsocial.news.hada.io%2Ftopic%2F21762&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Alastair Coote has discovered a private WebKit CSS property named -apple-visual-effect that enables Apple's Liquid Glass interface materials. While functional in customized environments, the feature relies on restricted preference settings, preventing its use on the open web or standard iOS application webviews.</p><p>The existence of this undocumented property suggests that Apple utilizes embedded webviews across its own software ecosystem. By integrating these visual effects seamlessly, Apple achieves native-like parity, illustrating how web technologies can operate invisibly within modern operating system interfaces.</p>
-<p>Dec 22 · <a href="https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/">alastair.is</a> | <a href="https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid">lobsters</a></p>
 <br clear="all" />
 
 ---
