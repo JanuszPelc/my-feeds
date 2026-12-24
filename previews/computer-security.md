@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Leah Neukirchen Details 14-Step Migration From Gmail</h2>
+<a name="story-31148"><img src="https://wsrv.nl/?url=https%3A%2F%2Flh3.googleusercontent.com%2FBgnwt2pj1Y-jGEqqWVa3NLQL1ofWCh1q3HMoVQS_5Roi_CBo-OQLUDfP98liCZjqjzODm1DMz9RL5PdVKDinf8yZWRqZk7cKA_c%3Dw1600-rj-e365&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developer Leah Neukirchen migrated her primary email infrastructure from Gmail to mailbox.org after Google discontinued support for sending mail through foreign SMTP servers. The migration process involved moving hundreds of thousands of archived messages, updating DNS MX records, and converting legacy Gmail filters into Sieve format.</p><p>The transition successfully replaced offlineimap with mbsync, requiring a custom UID import patch to seamlessly preserve existing local maildir structures. This change significantly improved synchronization speeds and eliminated reliance on older forwarding configurations, although minor limitations in the new provider's web interface persist.</p>
+<p>Dec 23 · <a href="https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html">leahneukirchen.org</a> | <a href="https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps">lobsters</a></p>
+<br clear="all" />
+
 <h2>Investigating Historical IP Address Transfers of Defunct Companies</h2>
 <a name="story-31141"><img src="https://wsrv.nl/?url=https%3A%2F%2Flacnic.zendesk.com%2Fhc%2Farticle_attachments%2F21244710479383&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of regional Internet registry transfer logs using a custom command-line tool reveals the historical movement of IPv4 address blocks previously owned by defunct companies like SkyMall, Enron, Toys "R" Us, and Sears. The investigation tracks how these legacy assets frequently passed through bankruptcy asset recovery firms before being acquired by major technology companies and network operators.</p><p>Following its 2015 bankruptcy, SkyMall's IP block was acquired by an asset recovery firm and subsequently transferred to SpaceX for Starlink services. Meanwhile, major retail liquidations resulted in hundreds of thousands of legacy IPv4 addresses being consolidated by Amazon, demonstrating how corporate bankruptcies continue to reshape modern internet routing and infrastructure allocation.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-30926"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwirelessconsultant.net%2Fwp-content%2Fuploads%2F2025%2F10%2Fgenerated-image-e1759601812175.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AT&amp;T has agreed to invest at least $75 million in new cybersecurity and data security enhancements and pay a $15 million voluntary contribution to the U.S. Treasury. The agreement resolves an FCC investigation into AT&amp;T's massive 2024 data breach, which exposed customer proprietary network information.</p><p>In addition to the financial penalties and cybersecurity upgrades, the consent decree requires AT&amp;T to implement a rigorous compliance plan. The settlement addresses one of the largest known customer data exposures in the agency's history, aiming to significantly strengthen network protections against future breaches.</p>
 <p>Dec 21 · <a href="https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/">reuters.com</a> | <a href="https://www.fcc.gov/document/fcc-announces-consent-decree-att-data-breach-violations">fcc.gov</a></p>
-<br clear="all" />
-
-<h2>DNSimple Migrates Infrastructure from HCP Terraform to OpenTofu</h2>
-<a name="story-30949"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fhcp-terraform-sospeso-accesso-non-autorizzato-hashicorp-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>DNSimple migrated its entire infrastructure as code, spanning over 3,000 resources, from HCP Terraform to OpenTofu following HashiCorp's service suspension in December 2026. The company utilized Amazon S3 for state storage with KMS and native OpenTofu encryption, Semaphore UI for plan execution, and GitHub Actions for static checks.</p><p>The migration followed two distinct paths depending on state file accessibility during the outage. Initial repositories required rebuilding state from scratch using configuration import blocks and resolving API discrepancies, while remaining repositories were migrated directly by transferring state files once HCP Terraform access was restored.</p>
-<p>Dec 21 · <a href="https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/">blog.dnsimple.com</a> | <a href="https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu">lobsters</a></p>
 <br clear="all" />
 
 ---
