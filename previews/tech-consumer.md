@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Maven Pet&#x27;s Collar Sensor Tracks Dogs&#x27; Vitals, With an AI Companion to Interpret Them</h2>
+<a name="story-31184"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fmaven-homepage-timeline.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TechCrunch reviewer Ram Iyer tested Maven Pet, a small rectangular sensor worn under a dog or cat's collar that records heart rate, respiration, drinking, activity, licking, scratching, and head shaking. The app builds a seven-day baseline, flags deviations with AI-generated alerts, logs vet visits and medications, and can generate a three-month health report.</p><p>Pricing is $168 per year including the sensor, which charges weekly. It stores data locally and uploads only over previously connected WiFi, and has no GPS, limiting real-time visibility. The beta AI chatbot "Companion" made date errors and hallucinations, but the elevated respiration alert during a boarding stay prompted a useful check on his senior dog.</p>
+<p>Dec 24 · <a href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Game Developer Podcast Explores New York Times&#x27; Crossplay and Wordle Development</h2>
 <a name="story-30718"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblta120712b4d060815%2F6b257f2abcb6ea62faeb12b7%2F12_15_B_Crossplay.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Game Developer Podcast recently featured New York Times engineers discussing the creation of Crossplay, the company's first standalone multiplayer mobile game. Guests Shafiq Quoraishee and Amra Khullar explained how lessons learned from viral hits like Wordle informed the technological and social infrastructure required for the new puzzle game.</p><p>Unlike previous web-based puzzle offerings, Crossplay required unprecedented backend engineering to support a multiplayer environment with built-in chat features and social graphs. The developers detailed the unique challenges of expanding the Times' digital gaming portfolio beyond single-player browser experiences into dedicated mobile applications.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <h2>Miguel Dorta Details Custom Game Engine Development for Satelital</h2>
 <p>Solo developer Miguel Dorta details the seven-year process of building a custom C++ game engine from scratch for his rule-discovery puzzle game, Satelital. Driven by a desire to understand computer graphics and game technology fundamentals, he constructed his own platform layer, integrated OpenGL and Vulkan, and developed custom level editors.</p><p>Throughout development, Dorta replaced standard library components to improve compile times, implemented live shader reloading to accelerate iteration, and utilized ray marching to achieve a 3D aesthetic using 2D assets. Facing hardware compatibility challenges and performance bottlenecks on integrated GPUs, he optimized his shaders to target the Steam Deck at stable frame rates.</p>
 <p>Dec 21 · <a href="https://www.youtube.com/watch?v=vgLJN18-FWI">youtube.com</a> | <a href="https://spectralorbit.com/blog/satelital_game_engine">spectralorbit.com</a> | <a href="https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my">lobsters</a></p>
-<br clear="all" />
-
-<h2>AlphaTheta HDJ-F9 Headphones Reviewed</h2>
-<a name="story-30846"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Falphatheta-hdj-f9-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The AlphaTheta HDJ-F9 headphones combine professional performance with lifestyle features, retailing for £329. Built around low-latency SonicLink wireless technology and Bluetooth, they offer robust aluminium and silicone construction, fast charging, and powerful 40mm drivers designed for energetic, punchy monitoring in busy club environments.</p><p>However, drawbacks include a lack of active noise cancellation, limited earcup flexibility, and a 2.5mm wired connection. Furthermore, users lacking native SonicLink gear must purchase a separate transmitter, making an already expensive system difficult to recommend universally until compatibility widens and prices decrease.</p>
-<p>Dec 20 · <a href="https://musictech.com/reviews/dj/alphatheta-hdj-f9-headphones/">musictech.com</a> | <a href="https://alphatheta.com/en/information/hdj-f9-professional-on-ear-wireless-dj-headphones/">alphatheta.com</a></p>
 <br clear="all" />
 
 ---
