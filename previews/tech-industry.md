@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SEC Pressed Anthropic to Adopt &#x27;Super Intelligence&#x27; Terminology Ahead of IPO</h2>
+<a name="story-31134"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2026%2F06%2FIMG_4902-1024x824.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Newly revealed correspondence shows the Securities and Exchange Commission pressured AI company Anthropic to adopt the term "super intelligence" in its IPO documents, reflecting the White House's preferred nomenclature for artificial intelligence.</p><p>The regulatory pressure preceded Anthropic amending its prospectus to define artificial intelligence and super intelligence as interchangeable terms, illustrating the direct influence of federal guidelines on corporate disclosures during the company's public offering process.</p>
+<p>Dec 24 · <a href="https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/">washingtonpost.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>SK Hynix to Commit 13.4 Trillion Won to AI and Semiconductor Fund in 2027</h2>
 <p>SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new external investment fund focused on artificial intelligence and semiconductors, according to a regulatory filing. The board approved the plan on Dec. 23, and the money will be paid out in quarterly cash installments over the course of 2027. The specific investment targets have not been named.</p><p>The commitment is separate from the chipmaker's earlier capital spending, including a 54.3 trillion won board-approved investment in new Yongin and Cheongju fabs from August. Reporting indicates SK Hynix will engage an external asset manager to run the fund, and the final investment region remains undecided, leaving open how much of the capital stays domestic.</p>
 <p>Dec 23 · <a href="https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund">bloomberg.com</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Uber and WeRide Expand Self-Driving Vehicle Partnership to London</h2>
 <p>Uber and Chinese autonomous vehicle developer WeRide are expanding their partnership to London, where WeRide will begin mapping and testing GXR self-driving vehicles in the coming weeks. The pilot aligns with the UK government's transportation initiatives to trial autonomous vehicles on public streets ahead of potential commercial robotaxi permits.</p><p>This expansion builds on a multi-city collaboration that previously brought WeRide robotaxis to Abu Dhabi and Dubai, alongside planned deployments in European cities like Madrid and Zurich. While competitors such as Waymo and Wayve are also testing vehicles in London, the capital lacks a commercial robotaxi service.</p>
 <p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Cybersecurity Incident Response Firms Hit Capacity Amid Surge in AI-Powered Attacks</h2>
-<a name="story-31002"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cybersecurity incident response firms, including Palo Alto Networks, LevelBlue, and TeamT5, are reaching maximum operational capacity and turning away new clients. The surge in demand is driven by a rapid increase in AI-powered cyberattacks that have transformed the speed, scale, and cost of digital breaches.</p><p>Recent surveys and reports indicate that incident volumes have risen sharply, leaving many hacking victims without timely professional assistance. While some firms attribute the capacity crunch directly to agentic AI tools enabling threat actors, industry experts continue to evaluate the exact catalysts behind the unprecedented demand.</p>
-<p>Dec 22 · <a href="https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
