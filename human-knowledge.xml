@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
   <entry>
+    <title>Fermion Research Releases Neutrino-2 Compressed Reasoning Model</title>
+    <link href="https://www.fermionresearch.com/research/neutrino-2/" rel="alternate" />
+    <id>https://www.fermionresearch.com/research/neutrino-2/::v242</id>
+    <published>2026-12-24T06:02:00+00:00</published>
+    <updated>2026-12-24T06:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2605.07721v1%2Ffigures%2Fmethod-inference.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.fermionresearch.com/research/neutrino-2/">fermionresearch.com</a> | <a href="https://news.ycombinator.com/item?id=51033885">hacker news</a></small></p><hr/><p>Fermion Research has introduced Neutrino-2, a 26.4-billion-parameter looped reasoning model compressed elevenfold down to 4.8 gigabytes. The architecture retains 98.8 percent of the official release's accuracy across nine standard evaluation benchmarks while successfully executing all test prompts without triggering any repetition loops.</p><p>Built upon Thinking Machines Lab's Inkling-2-Mini, Neutrino-2 achieves high intelligence density and rapid inference speeds. It delivers over one hundred tokens per second on a fanless MacBook Air utilizing custom Metal 4 kernels and serves 2,073 tokens per second on an NVIDIA H100 hardware accelerator.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2605.07721v1%2Ffigures%2Fmethod-inference.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 15:55 UTC | #31177</small>]]></content>
+  </entry>
+  <entry>
     <title>2026 Dinosaur Research Roundup: New Species, Cryptic Velociraptors and Claimed Fossilised Blood Cells</title>
     <link href="https://theconversation.com/dinosaurs-the-best-of-2026-research-299109" rel="alternate" />
     <id>https://theconversation.com/dinosaurs-the-best-of-2026-research-299109::v242</id>
@@ -171,14 +180,5 @@
     <updated>2026-12-19T02:48:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21vw9q%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4f780e9c-1a0b-490b-aaa8-5d6f6b075dc5_1408x1408.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.eladgil.com/p/ai-10x-in-2027">blog.eladgil.com</a></small></p><hr/><p>In a new essay, investor and author Elad Gil examines the exponential compounding of artificial intelligence capabilities, contrasting rapid advancements by frontier labs with slower societal adoption and communication. He argues that 2027 will bring massive structural changes, dividing organizations between accelerated early adopters and traditional institutions.</p><p>The post forecasts the rise of default agentic swarms, increased cyber security threats driven by accessible nation-state-level capabilities, and sudden inflection points across scientific disciplines like biology and mathematics. Gil also emphasizes the importance of matching exponential valuations to genuinely exponential companies during this period of high turbulence.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21vw9q%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4f780e9c-1a0b-490b-aaa8-5d6f6b075dc5_1408x1408.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 08:22 UTC | #30737 | t12</small>]]></content>
-  </entry>
-  <entry>
-    <title>Colossal Biosciences Faces Scrutiny Over Dire Wolf Genetic Edits</title>
-    <link href="https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/::v242</id>
-    <published>2026-12-19T01:11:00+00:00</published>
-    <updated>2026-12-19T01:11:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.siliconhillsnews.com%2Fwp-content%2Fuploads%2F2025%2F04%2FBenLamm_DW-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/">techcrunch.com</a> | <a href="https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html">nytimes.com</a></small></p><hr/><p>A recent New York Times investigation challenges Colossal Biosciences' claims regarding its debut of three "dire wolves" last year. Patent filings indicate that two of the animals contain only five genetic edits derived from domestic dogs rather than ancient dire wolf DNA, contradicting the startup's narrative of species revival.</p><p>The report also reveals health complications in a third cloned wolf and a previously undisclosed sibling that died shortly after birth. Meanwhile, Colossal recently sued a former co-inventor for alleged trade secret theft and unveiled a separate venture, Warhound, focused on engineering enhanced working dogs for military and police use.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.siliconhillsnews.com%2Fwp-content%2Fuploads%2F2025%2F04%2FBenLamm_DW-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 06:17 UTC | #30751</small>]]></content>
   </entry>
 </feed>

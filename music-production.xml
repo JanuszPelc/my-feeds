@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-23T17:43:00+00:00</updated>
+  <updated>2026-12-24T10:53:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Gooey Audio Releases Gooey Delay Plugin</title>
+    <link href="https://www.kvraudio.com/news/gooey-audio-releases-gooey-delay-aax-au-and-vst3-70812?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70812" rel="alternate" />
+    <id>https://www.kvraudio.com/news/gooey-audio-releases-gooey-delay-aax-au-and-vst3-70812?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70812::v242</id>
+    <published>2026-12-24T10:53:00+00:00</published>
+    <updated>2026-12-24T10:53:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdisplay_01_sm_b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/gooey-audio-releases-gooey-delay-aax-au-and-vst3-70812?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70812">kvraudio.com</a> | <a href="https://gooeyaudio.com/product/delay/">gooeyaudio.com</a></small></p><hr/><p>Gooey Audio has released Gooey Delay, a multi-mode audio delay plug-in available in VST3, AU, and AAX formats for Windows and macOS. The processor combines analog-inspired sounds with modern sound design options, featuring eight distinct operational modes ranging from vintage tape emulation to granular manipulation.</p><p>The plug-in includes Clean Digital, Transparent, Vintage Tape, Bucket Brigade Delay, Ghost, Pitch, Eroded, and Astral modes, each offering specialized coloring, modulation, or frequency shifting capabilities. It is currently available for Windows and macOS systems at an introductory price of $11.99, reduced from its standard MSRP of $49.99.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdisplay_01_sm_b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 15:56 UTC | #31162</small>]]></content>
+  </entry>
   <entry>
     <title>Klevgrand Offers Speldosa Virtual Music Box Plugin for Free</title>
     <link href="https://bedroomproducersblog.com/2026/12/23/klevgrand-wintergatans-speldosa/" rel="alternate" />

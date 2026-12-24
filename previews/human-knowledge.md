@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Fermion Research Releases Neutrino-2 Compressed Reasoning Model</h2>
+<a name="story-31177"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2605.07721v1%2Ffigures%2Fmethod-inference.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Fermion Research has introduced Neutrino-2, a 26.4-billion-parameter looped reasoning model compressed elevenfold down to 4.8 gigabytes. The architecture retains 98.8 percent of the official release's accuracy across nine standard evaluation benchmarks while successfully executing all test prompts without triggering any repetition loops.</p><p>Built upon Thinking Machines Lab's Inkling-2-Mini, Neutrino-2 achieves high intelligence density and rapid inference speeds. It delivers over one hundred tokens per second on a fanless MacBook Air utilizing custom Metal 4 kernels and serves 2,073 tokens per second on an NVIDIA H100 hardware accelerator.</p>
+<p>Dec 24 · <a href="https://www.fermionresearch.com/research/neutrino-2/">fermionresearch.com</a> | <a href="https://news.ycombinator.com/item?id=51033885">hacker news</a></p>
+<br clear="all" />
+
 <h2>2026 Dinosaur Research Roundup: New Species, Cryptic Velociraptors and Claimed Fossilised Blood Cells</h2>
 <a name="story-31098"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.displate.com%2Fartwork%2F857x1200%2F2025-11-14%2Fc546a984-cc07-44c3-931d-fb7b4a0d77f6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Richard Butler's year-end review of 2026 dinosaur research covers 47 newly named dinosaur types, the scimitar-crested Spinosaurus mirabilis described by Paul Sereno's team from 95-million-year-old Niger rocks, and a Statistical skull-shape method by James Napoli that splits fossils long assigned to Velociraptor mongoliensis into four species, including the new genus Pterolestes fenex.</p><p>Also highlighted are Natural History Museum finds drawn from its own collection — the iguanodontian Paludohadros proudlovii from a 2001 Surrey brick pit, the Isle of Wight predator Invictibellatrix amberina, and a rare Antarctic titanosaur bone — plus an international team's claim in November 2026 to have found red blood cells in a Brazilian dinosaur's bones, and growing machine learning use in trackway identification, including the free DinoTracker app.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>Astrology Apps Surpass Dating Apps in India Driven by AI Growth</h2>
 <p>Astrology apps surpassed dating apps in downloads in India for the first time, recording over 190 million downloads between January and November, according to a report by market intelligence firm Sensor Tower. The growth has been significantly propelled by new artificial intelligence-powered astrology platforms entering the market.</p><p>While established players like Astrotalk and AstroSage continue to maintain steady active user bases, newer AI applications such as Astro99 and Reva accounted for more than half of the sector's third-quarter growth. Despite higher download volumes, traditional dating apps still generate substantially higher in-app purchase revenue in the country.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/">techcrunch.com</a> | <a href="https://sensortower.com/blog/india-astrology-app-market-2026">sensortower.com</a></p>
-<br clear="all" />
-
-<h2>George Hotz Publishes Essay on AI and the Decline of Intellectual Property</h2>
-<p>Programmer George Hotz argues that artificial intelligence will reduce the cost of digital goods and intellectual property to zero. In a recent blog post, he criticizes tech companies like Anthropic for restricting public access to advanced models while exempting their internal systems, claiming these measures are designed to generate outrage rather than security.</p><p>Hotz contends that the ongoing automation of software engineering, creative work, and professional services will dismantle asset-light, IP-heavy business models. He suggests that the United States economy, heavily reliant on complex intellectual property moats, faces severe deflationary pressures as advanced AI capabilities become universally accessible.</p>
-<p>Dec 20 · <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">geohot.github.io</a> | <a href="https://news.ycombinator.com/item?id=50978627">hacker news</a></p>
 <br clear="all" />
 
 ---
