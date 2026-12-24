@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Singapore to File Criminal Charges Against Megaspeed in Nvidia Chip Smuggling Probe</h2>
+<a name="story-31146"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fstandard%2F999%2Fcpsprodpb%2F9823%2Flive%2F0c0dc7c0-23f7-11f1-95ac-87c498222a64.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Singapore prosecutors plan to file criminal charges on December 28 against Megaspeed International, the company at the center of a high-profile Nvidia chip-smuggling scandal. Court records indicate that the firm faces two counts under the nation's Confiscation of Benefits Act concerning benefits derived from alleged criminal conduct.</p><p>The impending legal action follows an extensive international investigation into the illegal export of restricted Nvidia artificial intelligence hardware to China. Singapore previously appointed an inspector to examine Megaspeed and related entities, echoing parallel United States enforcement measures against executives involved in the supply chain.</p>
+<p>Dec 24 · <a href="https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>SEC Pressed Anthropic to Adopt &#x27;Super Intelligence&#x27; Terminology Ahead of IPO</h2>
 <a name="story-31134"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2026%2F06%2FIMG_4902-1024x824.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Newly revealed correspondence shows the Securities and Exchange Commission pressured AI company Anthropic to adopt the term "super intelligence" in its IPO documents, reflecting the White House's preferred nomenclature for artificial intelligence.</p><p>The regulatory pressure preceded Anthropic amending its prospectus to define artificial intelligence and super intelligence as interchangeable terms, illustrating the direct influence of federal guidelines on corporate disclosures during the company's public offering process.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31006"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdyd911kmh%2Fimage%2Fupload%2Fv1676548361%2FOpen_AI_Google_AI_Data_Science_85ec99c14b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>High infrastructure expenses associated with foundation models from OpenAI and Anthropic pushed prominent artificial intelligence startups, including Sierra, Harvey, Perplexity, and Rogo, into negative gross margins during 2026. Financial disclosures reveal that heavy compute usage severely strained balance sheets before several firms adapted their infrastructure.</p><p>While companies such as Sierra, Harvey, and Perplexity managed to eventually reverse these losses and achieve positive margins by optimizing their operations or adopting alternative models, others like Rogo continued facing steep compute-related deficits. The financial strain highlights the economic hurdles young artificial intelligence enterprises encounter as they scale.</p>
 <p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Uber and WeRide Expand Self-Driving Vehicle Partnership to London</h2>
-<p>Uber and Chinese autonomous vehicle developer WeRide are expanding their partnership to London, where WeRide will begin mapping and testing GXR self-driving vehicles in the coming weeks. The pilot aligns with the UK government's transportation initiatives to trial autonomous vehicles on public streets ahead of potential commercial robotaxi permits.</p><p>This expansion builds on a multi-city collaboration that previously brought WeRide robotaxis to Abu Dhabi and Dubai, alongside planned deployments in European cities like Madrid and Zurich. While competitors such as Waymo and Wayve are also testing vehicles in London, the capital lacks a commercial robotaxi service.</p>
-<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
