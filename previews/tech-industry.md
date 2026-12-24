@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 
 <h2>Meta AI Video Tool Sparks Viral Advertising Campaign Debate</h2>
 <p>AI-generated marketing videos created using Meta's Muse Video 2 tool recently went viral across social media platforms, highlighting a growing trend of synthetic advertisements. Marketer Mukund Kapoor produced the clips to demonstrate how easily hyper-targeted, demographic-specific content can be generated from simple text prompts without any human actors.</p><p>The videos circulated through a circular loop of reposts, moving from X to Instagram and back again as users reacted to the synthetic content as either a warning or a deliberate campaign. This phenomenon illustrates how social media companies are vertically integrating generative AI into ad networks, enabling automated, deeply personalized advertising at scale.</p>
-<p>Dec 24 · <a href="https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/">404media.co</a></p>
+<p>Dec 24 · <a href="https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=51040212">hacker news</a></p>
 <br clear="all" />
 
 <h2>Dutch Court Bans Sale of Meta Smart Glasses Citing Privacy Risks</h2>
