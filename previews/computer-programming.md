@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Futhark 1.0 Programming Language Released</h2>
+<a name="story-31189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F6c%2F7e%2F9b%2F6c7e9b4659411fcffdeaa6253de74616.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Futhark 1.0 has been officially released, marking a major milestone where every well-typed program can in principle be compiled directly to GPU code. This version bump follows a decade of active development and recent compiler enhancements addressing nonuniform nested parallelism and type-system refinements.</p><p>Alongside the release, the creator reflects on the future of functional array programming and compiler design within an era increasingly shaped by artificial intelligence. Although automated tools may eventually influence compiler maintenance, the array-oriented paradigm remains a valuable, energy-efficient framework for parallel computing.</p>
+<p>Dec 24 · <a href="https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html">futhark-lang.org</a> | <a href="https://lobste.rs/s/s0q0jc/futhark_1_0_released">lobsters</a></p>
+<br clear="all" />
+
 <h2>1SubML Programming Language Addresses Module Subtypes and Poison Aliases</h2>
 <a name="story-31172"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F1f5a41ba7b14d8e467029e6570027f8045fdffdc79dbaf1dc711e0cc462de4a5%2FTypeStrong%2Ftypedoc%2Fissues%2F2779&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Robert Grosse examines the interaction between subtyping and OCaml-like modules in the 1SubML programming language. Specifically, he details the compiler challenges that arise when accessing type aliases on bottom-typed modules, where the type is unknown yet must remain compatible with any potential downstream usage in unreachable code.</p><p>To resolve type-checking conflicts without breaking the language's inference erasability property, the compiler implements a poison alias workaround. This mechanism pre-emptively poisons inference variables whenever a bottom-typed module is in scope, disabling standard type checking in affected regions while maintaining soundness and overall compilation.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31073"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.collidu.com%2Fmedia%2Fcatalog%2Fproduct%2Fimg1%2F5%2Fb%2F5b2eb9eff7870e8b418d1a0bc79271df940a28bec37ba256e1b28251c92a2655%2Fend-to-end-encryption-slide1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Spritely Institute has released version 0.19.0 of its Goblins programming environment, introducing the first usable implementation of a federated, end-to-end encrypted relay network for OCapN. Funded by an NLnet grant, the new relay system utilizes the Noise Protocol to ensure messages remain completely secure from interception or tampering by intermediate relay servers.</p><p>The update also brings significant OCapN protocol updates, a new command-line tool named goblins for easier relay administration, and critical bug fixes. Because the protocol changes are breaking updates, Guile Goblins and Racket Goblins will temporarily fail to interoperate until the Racket implementation is updated to match the latest specifications.</p>
 <p>Dec 22 · <a href="https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html">spritely.institute</a> | <a href="https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted">lobsters</a></p>
-<br clear="all" />
-
-<h2>Alex Vear Releases Dirigo HTTP Request Router Engine for Clojure</h2>
-<a name="story-31063"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.alexvear.com%2Fblog%2Fdirigo%2Fperf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Alex Vear has introduced Dirigo, a fast and lightweight HTTP request router engine designed for Clojure. Built without large dependency trees or automated assistance, Dirigo treats URL paths as structured data rather than strings and routes exclusively on paths instead of combining them with request methods.</p><p>Coming in at under 170 lines of code with zero dependencies, Dirigo achieves performance competitive with established routers like Reitit through runtime code generation. By compiling route maps into optimized functions via evaluation, the engine maintains high throughput while prioritizing code simplicity, safety, and security.</p>
-<p>Dec 22 · <a href="https://www.alexvear.com/blog/dirigo/">alexvear.com</a> | <a href="https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request">lobsters</a></p>
 <br clear="all" />
 
 ---
