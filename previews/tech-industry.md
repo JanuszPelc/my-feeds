@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SK Hynix to Commit 13.4 Trillion Won to AI and Semiconductor Fund in 2027</h2>
+<p>SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new external investment fund focused on artificial intelligence and semiconductors, according to a regulatory filing. The board approved the plan on Dec. 23, and the money will be paid out in quarterly cash installments over the course of 2027. The specific investment targets have not been named.</p><p>The commitment is separate from the chipmaker's earlier capital spending, including a 54.3 trillion won board-approved investment in new Yongin and Cheongju fabs from August. Reporting indicates SK Hynix will engage an external asset manager to run the fund, and the final investment region remains undecided, leaving open how much of the capital stays domestic.</p>
+<p>Dec 23 · <a href="https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Tesla Delivers First Cybercab to Private Customer</h2>
 <a name="story-31127"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2k7dmw.img%3Fw%3D1600%26h%3D900%26m%3D4%26q%3D84&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tesla has delivered its first steering-wheel-free Cybercab to an external customer, Matt Holm, in Austin, Texas. The $29,990 autonomous vehicle, which operates using Tesla's Full Self-Driving software and a vision-only system, is restricted to approved robotaxi service areas like Austin, Dallas, and Miami.</p><p>The milestone arrives amid an ongoing National Highway Traffic Safety Administration investigation into whether the pedal-less vehicle complies with federal safety standards requiring manual controls. Tesla began selling the Cybercab to select buyers following earnings guidance, while simultaneously restructuring its service centers and Superchargers to support the autonomous fleet.</p>
@@ -88,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31002"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cybersecurity incident response firms, including Palo Alto Networks, LevelBlue, and TeamT5, are reaching maximum operational capacity and turning away new clients. The surge in demand is driven by a rapid increase in AI-powered cyberattacks that have transformed the speed, scale, and cost of digital breaches.</p><p>Recent surveys and reports indicate that incident volumes have risen sharply, leaving many hacking victims without timely professional assistance. While some firms attribute the capacity crunch directly to agentic AI tools enabling threat actors, industry experts continue to evaluate the exact catalysts behind the unprecedented demand.</p>
 <p>Dec 22 · <a href="https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Frontier AI Pacing Pledge Criticized by Industry Sources</h2>
-<p>Industry sources close to Anthropic claim the company's recent pledge to delay frontier AI pre-training and pace development is largely hollow and meaningless. Critics point out that internal recursive self-improvement research continues despite public commitments to slow down development speeds amidst intense competitive and regulatory pressures.</p><p>The debate follows chief executive Dario Amodei's essay advocating for speed limits on advanced artificial intelligence to manage existential safety risks. While the organization announced procedural measures including training delays and mandatory waiting periods, skepticism persists regarding whether these steps materially alter underlying development trajectories.</p>
-<p>Dec 22 · <a href="https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research">axios.com</a> | <a href="https://darioamodei.com/post/we-must-pace-the-frontier">darioamodei.com</a> | <a href="https://news.ycombinator.com/item?id=50699609">hacker news</a></p>
 <br clear="all" />
 
 ---
