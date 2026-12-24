@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Texas Attorney General Ken Paxton Announces $125.5 Million Settlements With Roblox and General Motors</h2>
+<a name="story-31136"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pockettactics.com%2Fwp-content%2Fsites%2Fpockettactics%2F2020%2F10%2Froblox-logo-e1646306978838.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Texas Attorney General Ken Paxton announced $125.5 million in privacy and safety settlements with Roblox and General Motors. Roblox agreed to pay $75 million and implement stricter child safety controls, while General Motors will pay $52.5 million to resolve allegations of unlawfully collecting and selling drivers' personal data.</p><p>The agreements arrive shortly before Paxton leaves office following his Senate election defeat. The Roblox accord addresses lawsuits accusing the platform of exposing children to explicit content, and the General Motors settlement targets invasive vehicle tracking technology. Both companies must significantly reform their operational practices under the terms.</p>
+<p>Dec 24 · <a href="https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/">texastribune.org</a></p>
+<br clear="all" />
+
 <h2>SpaceX Acknowledges 80-Mph Speed Limit on Starlink in Ukraine Citing Unauthorized Drones</h2>
 <a name="story-31117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.telecomstechnews.com%2Fwp-content%2Fuploads%2F2024%2F09%2Frussia-drone-ukraine-starlink-terminal-elon-musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX acknowledged it implemented an 80-mph speed restriction on Starlink services in Ukraine in October. The company cited extensive unauthorized use of commercial Starlink mini terminals purchased at retail stores for operating drones outside the scope of its official U.S. Air Force contract.</p><p>The restriction follows ongoing efforts by SpaceX and Ukrainian authorities to regulate terminal access and prevent unverified deployments. While official military-approved units operate under specific terms, commercial hardware utilized for tactical operations has raised compliance and security concerns for the satellite internet provider.</p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>White House AI Task Force Memo Maps Federal Laws for Cybercrime Accountability</h2>
 <p>The White House artificial intelligence task force is circulating an 18-page memo outlining federal laws that agencies can use to hold companies and users accountable for unlawful conduct involving AI. The document signals potential support for regulatory guardrails despite past administration pushback against binding requirements for frontier AI labs.</p><p>The enforcement map covers four specific areas: harms to children and families, financial crime, cyberattacks and critical infrastructure, and national security. It emphasizes that both firms designing products unlawfully and users deploying systems to break the law can face liability under existing statutes when investigator criteria are met.</p>
 <p>Dec 22 · <a href="https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020">politico.com</a></p>
-<br clear="all" />
-
-<h2>US Court Dismisses Lawsuit Seeking Tariff Refunds From Sony</h2>
-<a name="story-31032"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fbltaf4636cf2bec4c65%2F6ac545181ba7959435dbc244%2Fps5profeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A U.S. district judge has dismissed a class-action lawsuit that sought to compel Sony to distribute federal tariff refunds to consumers who purchased PlayStation 5 consoles during periods of increased pricing. The plaintiffs argued that buyers absorbed the tariff costs that the government later refunded.</p><p>Judge Charles Breyer ruled that consumers possess no legal entitlement to a share of the roughly $500 million in federal refunds owed to Sony. This dismissal sets a significant precedent for similar ongoing lawsuits targeting other major console makers like Nintendo and Microsoft over past tariff-related price hikes.</p>
-<p>Dec 22 · <a href="https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers">gamedeveloper.com</a> | <a href="https://docs.justia.com/cases/federal/district-courts/california/candce/3:2026cv04121/469489/37">docs.justia.com</a></p>
 <br clear="all" />
 
 ---
