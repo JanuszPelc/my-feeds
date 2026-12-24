@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Adrian Krebs Releases Hacker News Sentiment Tracker for AI Labs and Models</h2>
+<a name="story-31159"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.adriankrebs.ch%2F_astro%2Fhn-lab-sentiment.R3C1LzCI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Adrian Krebs created a sentiment classifier to track how Hacker News commenters perceive major artificial intelligence labs and specific models over time. The tool compiles monthly net scores, highlighting significant shifts in community attitude toward companies like OpenAI, Anthropic, and Google since late 2022.</p><p>While most AI labs consistently maintain negative net sentiment scores on the forum, individual model releases often receive favorable ratings. The tracker provides granular metrics including pricing, comment volume, and comparative performance against predecessor models, offering insight into community reception for recent technological updates.</p>
+<p>Dec 23 · <a href="https://www.adriankrebs.ch/hn-lab-sentiment/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=51026332">hacker news</a></p>
+<br clear="all" />
+
 <h2>Anthropic Removes Guaranteed JSON Outputs in Claude 5.6 and Bills for Failed Responses</h2>
 <a name="story-31135"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnews.sulat.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-5-6-structured-outputs-change.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has updated its Claude 5.6 model to eliminate guaranteed structured JSON outputs. Newer models may fail to match provided schemas, returning a schema enforcement error while still marking requests as successful, which forces developers to implement manual checks and increases the risk of application failures.</p><p>Additionally, customers are billed for failed schema responses and hidden tokens generated behind the scenes, effectively reducing available token limits. While Claude 5.6 removes older complexity restrictions and expands strict tool caps, the loss of reliable formatting requires teams to budget for higher token overhead.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31027"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.boardmix.com%2Fimages%2Farticles%2Fcognition-lab-devin-software-engineer.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cognition has launched its AI coding assistant Devin on the iPhone and iPad, allowing developers to monitor and manage coding sessions remotely. The mobile app sends push notifications when human input is required, letting users review pull requests, approve merges, and interact via live voice sessions while away from their computers.</p><p>The iOS release follows a waitlisted beta period and operates in the cloud to maintain continuous background tasks. The app is free to download with in-app subscriptions for Devin Pro and Max plans, priced higher than web purchases to account for App Store commission fees.</p>
 <p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Reports Results of Its 14-Day Waiting Period on AI Self-Improvement Research</h2>
-<a name="story-30984"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.ainvest.com%2Fnews%2Fvisual%2Fvisual_components%2Fimg_b56c438243e438a5-a75ee47630b9.png%3Fformat%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic completed its first pilot waiting period, delaying use of its newly trained Model 8 for 14 days for capabilities research while permitting safety work. The company estimates only 0.3% of Model 8's compute usage went to paused capabilities work, versus roughly 12% for Model 7 in its first 14 days — a reduction of about 98%. Violations found were minor and unintentional.</p><p>The policy barred Model 8 from compute-multiplier research, training speedups like kernel writing, new RL environments and datasets, and directing other models to such work, enforced mainly by staff attestations, AI agent checks and a small adjudication team. Lessons covered distinguishing frontier-advancing models, keeping allowed research out of training data, and possible compartment-based rules and red-teaming. A redacted policy is published; future waits or stricter rules may follow.</p>
-<p>Dec 22 · <a href="https://www.anthropic.com/news/piloting-a-speed-limit">anthropic.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yqlzou/anthropic_shares_details_on_delaying_the_use_of/">r/singularity</a></p>
 <br clear="all" />
 
 ---
