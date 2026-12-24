@@ -3,9 +3,17 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-24T12:57:00+00:00</updated>
+  <updated>2026-12-24T20:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Shellvetica Unix-Like Operating System Runs Inside TrueType Font</title>
+    <link href="https://eieio.games/shellvetica/" rel="alternate" />
+    <id>https://eieio.games/shellvetica/::v242</id>
+    <published>2026-12-24T20:05:00+00:00</published>
+    <updated>2026-12-24T20:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://eieio.games/shellvetica/">eieio.games</a> | <a href="https://news.ycombinator.com/item?id=51025885">hacker news</a></small></p><hr/><p>Shellvetica is a modern, portable, Unix-like operating system designed to run entirely within a font file using TrueType shaping features. Users can interact with the system through standard text editors and office applications, executing basic commands without needing a traditional terminal or external JavaScript execution environment.</p><p>The system supports classic Unix text processing utilities like cut and grep, alongside the standard text editor ed, while respecting traditional file and directory permissions. Distributed solely as a downloadable font, Shellvetica demonstrates advanced font rendering capabilities by processing inputs and commands directly within text shaping engines.</p><hr/><small>24 Dec 2026, 03:17 UTC | #31142 | h75</small>]]></content>
+  </entry>
   <entry>
     <title>United States and China Agree to Six-Month Extension of Trade Truce</title>
     <link href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/" rel="alternate" />

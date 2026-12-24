@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-24T14:10:00+00:00</updated>
+  <updated>2026-12-24T20:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -37,8 +37,8 @@
     <link href="https://eieio.games/shellvetica/" rel="alternate" />
     <id>https://eieio.games/shellvetica/::v242</id>
     <published>2026-12-23T19:44:00+00:00</published>
-    <updated>2026-12-24T14:10:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://eieio.games/shellvetica/">eieio.games</a> | <a href="https://news.ycombinator.com/item?id=51025885">hacker news</a></small></p><hr/><p>Shellvetica is a modern, portable, Unix-like operating system designed to run entirely within a font file using TrueType shaping features. Users can interact with the system through standard text editors and office applications, executing basic commands without needing a traditional terminal or external JavaScript execution environment.</p><p>The system supports classic Unix text processing utilities like cut and grep, alongside the standard text editor ed, while respecting traditional file and directory permissions. Distributed solely as a downloadable font, Shellvetica demonstrates advanced font rendering capabilities by processing inputs and commands directly within text shaping engines.</p><hr/><small>24 Dec 2026, 03:17 UTC | #31142 | h70</small>]]></content>
+    <updated>2026-12-24T20:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://eieio.games/shellvetica/">eieio.games</a> | <a href="https://news.ycombinator.com/item?id=51025885">hacker news</a></small></p><hr/><p>Shellvetica is a modern, portable, Unix-like operating system designed to run entirely within a font file using TrueType shaping features. Users can interact with the system through standard text editors and office applications, executing basic commands without needing a traditional terminal or external JavaScript execution environment.</p><p>The system supports classic Unix text processing utilities like cut and grep, alongside the standard text editor ed, while respecting traditional file and directory permissions. Distributed solely as a downloadable font, Shellvetica demonstrates advanced font rendering capabilities by processing inputs and commands directly within text shaping engines.</p><hr/><small>24 Dec 2026, 03:17 UTC | #31142 | h75</small>]]></content>
   </entry>
   <entry>
     <title>Hacker-News-Undocumented GitHub Repository Details Hidden Platform Behaviors</title>
@@ -352,13 +352,5 @@
     <updated>2026-12-19T20:47:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fapi-development%2Fsemantic-versioning-major-minor-patch.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html">mike.daless.io</a> | <a href="https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50966255">hacker news</a></small></p><hr/><p>Nokogiri maintainer Mike Dalessio argues that Semantic Versioning is unsustainable in the age of AI and security vulnerabilities. He announces that Nokogiri and other libraries he helps maintain will abandon SemVer in favor of monotonically increasing version numbers, shipping all changes directly from the main branch without backports.</p><p>Dalessio explains that AI agents make frequent dependency updates cheap, while zero-day exploits make delayed updates an existential risk, inverting the traditional economics of software versioning. He emphasizes that developers must invest in rapid upgrade capabilities instead of relying on maintainers to manage complex release branches and breaking changes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fapi-development%2Fsemantic-versioning-major-minor-patch.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 02:25 UTC | #30805</small>]]></content>
-  </entry>
-  <entry>
-    <title>Are We Over Electron Yet Tracker Details Desktop App Framework Migrations</title>
-    <link href="https://areweoverelectronyet.com" rel="alternate" />
-    <id>https://areweoverelectronyet.com::v242</id>
-    <published>2026-12-19T20:09:00+00:00</published>
-    <updated>2026-12-19T20:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://areweoverelectronyet.com">areweoverelectronyet.com</a> | <a href="https://lobste.rs/s/pxroda/are_we_over_electron_yet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50967898">hacker news</a></small></p><hr/><p>The Are We Over Electron Yet tracker monitors desktop applications transitioning away from the Electron framework, showing that approximately 31.6 percent of tracked apps have migrated. Major software projects either continue utilizing Electron for cross-platform consistency or gradually adopt native technologies like Rust, GPUI, and Webview2 to improve performance and reduce resource consumption.</p><p>While prominent tools such as Visual Studio Code, Slack, and Obsidian maintain their Electron architectures for shared web components and rapid feature deployment, others like WhatsApp, Xbox, and Unity Hub have successfully shifted to native frameworks. These migrations highlight ongoing industry debates balancing development speed against memory efficiency and startup times.</p><hr/><small>20 Dec 2026, 01:45 UTC | #30804</small>]]></content>
   </entry>
 </feed>

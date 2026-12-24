@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Cultured Code Updates Things App with Model Context Protocol Support</title>
+    <link href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/::v242</id>
+    <published>2026-12-24T15:01:00+00:00</published>
+    <updated>2026-12-24T15:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.igeeksblog.com%2Fwp-content%2Fuploads%2F2022%2F05%2FThings-3-to-do-app-for-iPhone-iPad-Mac-and-Apple-Watch.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">techcrunch.com</a> | <a href="https://culturedcode.com/things/blog/2026/12/hi-there-mcp/">culturedcode.com</a></small></p><hr/><p>Cultured Code has released Things version 3.26, introducing public beta support for the Model Context Protocol. The update enables users to connect external AI assistants like ChatGPT, Claude, and Grok directly to the task management application for task creation, project organization, and data querying.</p><p>The rollout includes two distinct servers: a local Mac server offering full data access and a cloud-based server enabling mobile data entry. This integration joins a growing trend among productivity platforms adopting standardized protocols to allow third-party AI agents to manage workflows across devices.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.igeeksblog.com%2Fwp-content%2Fuploads%2F2022%2F05%2FThings-3-to-do-app-for-iPhone-iPad-Mac-and-Apple-Watch.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 20:08 UTC | #31176</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenAI Resumes Internal Use of Experimental EIM-1 Model Under Tighter Controls</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls" rel="alternate" />
     <id>https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls::v242</id>
