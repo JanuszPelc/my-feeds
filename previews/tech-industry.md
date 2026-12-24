@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Amazon Drops Luca Guadagnino&#x27;s Sam Altman Biopic &#x27;Artificial&#x27;</h2>
 <a name="story-31157"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechiexpert.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fbiopic-artificial-amazon-mgm-drop.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon MGM Studios has dropped the release of Artificial, a $45 million biographical film directed by Luca Guadagnino that offers a critical portrayal of OpenAI Chief Executive Sam Altman. Following a viewing by Amazon CEO Andy Jassy and studio chief Mike Hopkins, the company decided against distributing the project.</p><p>The decision follows Amazon's substantial financial partnership and investment relationship with OpenAI. Although the unflattering depiction of Altman conflicted with these corporate ties, the feature was quickly picked up by a smaller independent studio to ensure its eventual theatrical and public release.</p>
-<p>Dec 24 · <a href="https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share">wsj.com</a></p>
+<p>Dec 24 · <a href="https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ysq84i/amazon_dropped_its_openai_film_after_jassy/">r/technology</a></p>
 <br clear="all" />
 
 <h2>Singapore to File Criminal Charges Against Megaspeed in Nvidia Chip Smuggling Probe</h2>
