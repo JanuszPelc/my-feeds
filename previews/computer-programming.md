@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Martin Kirchgessner Details Setup for TPM-Sealed SSH Keys</h2>
+<a name="story-31192"><img src="https://wsrv.nl/?url=https%3A%2F%2Funcomfyhalomacro.pl%2Fblog%2Fusing-ssh-keys-with-tpm-and-git%2Fadding-ssh-key-as-signing-key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Martin Kirchgessner shares a personal configuration guide for binding SSH keys to a laptop's Trusted Platform Module utilizing Foxboron's ssh-tpm-agent tool. This setup cryptographically ties key pairs to the local hardware, ensuring that exported private keys remain unreadable without direct access to the host machine's physical TPM chip.</p><p>The process requires installing TPM software stacks, configuring systemd socket-activated user units, and generating P-384 elliptic curve key pairs. Kirchgessner also details an advanced workaround utilizing systemd password prompts to securely unlock keys when connecting remotely via SSH during remote terminal sessions lacking graphical interface access.</p>
+<p>Dec 24 · <a href="https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html">mkir.ch</a> | <a href="https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its">lobsters</a></p>
+<br clear="all" />
+
 <h2>Futhark 1.0 Programming Language Released</h2>
 <a name="story-31189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F6c%2F7e%2F9b%2F6c7e9b4659411fcffdeaa6253de74616.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Futhark 1.0 has been officially released, marking a major milestone where every well-typed program can in principle be compiled directly to GPU code. This version bump follows a decade of active development and recent compiler enhancements addressing nonuniform nested parallelism and type-system refinements.</p><p>Alongside the release, the creator reflects on the future of functional array programming and compiler design within an era increasingly shaped by artificial intelligence. Although automated tools may eventually influence compiler maintenance, the array-oriented paradigm remains a valuable, energy-efficient framework for parallel computing.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31078"><img src="https://wsrv.nl/?url=https%3A%2F%2Faurorasilicon.org%2Fbrand%2Faurora-silicon-mark.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aurora Silicon is an open-source project that develops Linux installers and kernel adaptations for Apple Silicon Macs. The platform supports various Linux distributions including Fedora, Debian, NixOS, and its flagship desktop Omarchy, enabling users to utilize native hardware features like displays, speakers, and Wi-Fi.</p><p>In addition to its current Linux distribution capabilities, the project is actively developing specialized drivers to enable direct Windows booting on Apple Silicon hardware. Building upon upstream work, the initiative aims to provide broader alternative operating system support across Mac models ranging from the M1 generation onward.</p>
 <p>Dec 23 · <a href="https://aurorasilicon.org/">aurorasilicon.org</a> | <a href="https://news.ycombinator.com/item?id=51006486">hacker news</a></p>
-<br clear="all" />
-
-<h2>Spritely Institute Releases Goblins v0.19.0 with End-to-End Encrypted Relays</h2>
-<a name="story-31073"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.collidu.com%2Fmedia%2Fcatalog%2Fproduct%2Fimg1%2F5%2Fb%2F5b2eb9eff7870e8b418d1a0bc79271df940a28bec37ba256e1b28251c92a2655%2Fend-to-end-encryption-slide1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Spritely Institute has released version 0.19.0 of its Goblins programming environment, introducing the first usable implementation of a federated, end-to-end encrypted relay network for OCapN. Funded by an NLnet grant, the new relay system utilizes the Noise Protocol to ensure messages remain completely secure from interception or tampering by intermediate relay servers.</p><p>The update also brings significant OCapN protocol updates, a new command-line tool named goblins for easier relay administration, and critical bug fixes. Because the protocol changes are breaking updates, Guile Goblins and Racket Goblins will temporarily fail to interoperate until the Racket implementation is updated to match the latest specifications.</p>
-<p>Dec 22 · <a href="https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html">spritely.institute</a> | <a href="https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted">lobsters</a></p>
 <br clear="all" />
 
 ---

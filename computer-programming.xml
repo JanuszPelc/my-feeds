@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Martin Kirchgessner Details Setup for TPM-Sealed SSH Keys</title>
+    <link href="https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html" rel="alternate" />
+    <id>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html::v242</id>
+    <published>2026-12-24T15:04:00+00:00</published>
+    <updated>2026-12-24T15:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Funcomfyhalomacro.pl%2Fblog%2Fusing-ssh-keys-with-tpm-and-git%2Fadding-ssh-key-as-signing-key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html">mkir.ch</a> | <a href="https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its">lobsters</a></small></p><hr/><p>Martin Kirchgessner shares a personal configuration guide for binding SSH keys to a laptop's Trusted Platform Module utilizing Foxboron's ssh-tpm-agent tool. This setup cryptographically ties key pairs to the local hardware, ensuring that exported private keys remain unreadable without direct access to the host machine's physical TPM chip.</p><p>The process requires installing TPM software stacks, configuring systemd socket-activated user units, and generating P-384 elliptic curve key pairs. Kirchgessner also details an advanced workaround utilizing systemd password prompts to securely unlock keys when connecting remotely via SSH during remote terminal sessions lacking graphical interface access.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Funcomfyhalomacro.pl%2Fblog%2Fusing-ssh-keys-with-tpm-and-git%2Fadding-ssh-key-as-signing-key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 20:36 UTC | #31192</small>]]></content>
+  </entry>
+  <entry>
     <title>Futhark 1.0 Programming Language Released</title>
     <link href="https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html" rel="alternate" />
     <id>https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html::v242</id>
