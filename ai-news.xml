@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-24T12:57:00+00:00</updated>
+  <updated>2026-12-24T13:39:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -11,9 +11,9 @@
     <link href="https://micjm.com/blog/opus-5.6-most-condescending/" rel="alternate" />
     <id>https://micjm.com/blog/opus-5.6-most-condescending/::v242</id>
     <published>2026-12-24T00:48:00+00:00</published>
-    <updated>2026-12-24T00:48:00+00:00</updated>
+    <updated>2026-12-24T13:39:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmicjm.com%2Fblog%2Fopus-5.6-most-condescending%2Fcondescension-vs-elo-labs.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://micjm.com/blog/opus-5.6-most-condescending/">micjm.com</a> | <a href="https://news.ycombinator.com/item?id=51030873">hacker news</a></small></p><hr/><p>An updated Elo ranking analysis examines the perceived condescension of language models, showing that Opus 5.6 has surpassed its predecessor Opus 5.5 to rank as the most condescending model. The evaluation highlights distinct lab personalities, with Anthropic models scoring higher on developer preference while also exhibiting higher condescension metrics compared to offerings from OpenAI and Google.</p><p>To test the calibration of the Jev judge model used for the scoring, the author compared independent judgments and found high agreement at higher confidence thresholds. While individual standalone responses rarely scored high for overt condescension, comparative batch evaluations consistently placed Anthropic's newer iteration at the top of the condescension leaderboard.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicjm.com%2Fblog%2Fopus-5.6-most-condescending%2Fcondescension-vs-elo-labs.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 11:26 UTC | #31164</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://micjm.com/blog/opus-5.6-most-condescending/">micjm.com</a> | <a href="https://news.ycombinator.com/item?id=51030873">hacker news</a></small></p><hr/><p>An updated Elo ranking analysis examines the perceived condescension of language models, showing that Opus 5.6 has surpassed its predecessor Opus 5.5 to rank as the most condescending model. The evaluation highlights distinct lab personalities, with Anthropic models scoring higher on developer preference while also exhibiting higher condescension metrics compared to offerings from OpenAI and Google.</p><p>To test the calibration of the Jev judge model used for the scoring, the author compared independent judgments and found high agreement at higher confidence thresholds. While individual standalone responses rarely scored high for overt condescension, comparative batch evaluations consistently placed Anthropic's newer iteration at the top of the condescension leaderboard.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicjm.com%2Fblog%2Fopus-5.6-most-condescending%2Fcondescension-vs-elo-labs.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 11:26 UTC | #31164 | h24</small>]]></content>
   </entry>
   <entry>
     <title>Adrian Krebs Releases Hacker News Sentiment Tracker for AI Labs and Models</title>
