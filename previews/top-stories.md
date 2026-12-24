@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;SpaceX Acknowledges 80-Mph Speed Limit on Starlink in Ukraine Citing Unauthorized Drones</h2>
+<a name="story-31117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.telecomstechnews.com%2Fwp-content%2Fuploads%2F2024%2F09%2Frussia-drone-ukraine-starlink-terminal-elon-musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SpaceX acknowledged it implemented an 80-mph speed restriction on Starlink services in Ukraine in October. The company cited extensive unauthorized use of commercial Starlink mini terminals purchased at retail stores for operating drones outside the scope of its official U.S. Air Force contract.</p><p>The restriction follows ongoing efforts by SpaceX and Ukrainian authorities to regulate terminal access and prevent unverified deployments. While official military-approved units operate under specific terms, commercial hardware utilized for tactical operations has raised compliance and security concerns for the satellite internet provider.</p>
+<p>Dec 24 · <a href="https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/">reuters.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/tech-finance.png" width="28" align="texttop" /> &nbsp;Emirati Royal Transfers 49% Stake in World Liberty Financial to US Trust</h2>
 <a name="story-31099"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.geo.tv%2Fassets%2Fuploads%2Fupdates%2F2026-02-02%2F648552_010910_updates.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An Emirati royal-linked firm has transferred its 49% stake in World Liberty Financial, a cryptocurrency venture connected to Donald Trump, to a United States trust overseen by a former Democratic senator. The transaction concludes a $500 million investment deal that faced impending congressional scrutiny.</p><p>United Arab Emirates officials stated that the government encouraged the divestment to mitigate potential conflicts of interest and looming legislative probes. Lawmakers from both parties had previously raised serious ethics concerns regarding foreign financial backing in the Trump family's business ventures.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-30966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsimmsreeve.com%2Fjoe-reeve.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Joe Reeve’s essay reflects on the historical contingencies and public funding structures that enabled the development of large language models and artificial intelligence. He argues that humanity is fortunate that decades of technological, legal, and cultural milestones aligned to make thinking computers possible.</p><p>The author highlights critical factors such as public scientific research sharing, GPU advancements driven by computer games, and open-source collaboration. He concludes by expressing concern over potential industry decisions that could jeopardize future progress.</p>
 <p>Dec 22 · <a href="https://simmsreeve.com/blog/lucky/">simmsreeve.com</a> | <a href="https://news.ycombinator.com/item?id=50991352">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/human-knowledge.png" width="28" align="texttop" /> &nbsp;George Hotz Publishes Essay on AI and the Decline of Intellectual Property</h2>
-<p>Programmer George Hotz argues that artificial intelligence will reduce the cost of digital goods and intellectual property to zero. In a recent blog post, he criticizes tech companies like Anthropic for restricting public access to advanced models while exempting their internal systems, claiming these measures are designed to generate outrage rather than security.</p><p>Hotz contends that the ongoing automation of software engineering, creative work, and professional services will dismantle asset-light, IP-heavy business models. He suggests that the United States economy, heavily reliant on complex intellectual property moats, faces severe deflationary pressures as advanced AI capabilities become universally accessible.</p>
-<p>Dec 22 · <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">geohot.github.io</a> | <a href="https://news.ycombinator.com/item?id=50978627">hacker news</a></p>
 <br clear="all" />
 
 ---

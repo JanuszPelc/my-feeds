@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>SpaceX Acknowledges 80-Mph Speed Limit on Starlink in Ukraine Citing Unauthorized Drones</h2>
+<a name="story-31117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.telecomstechnews.com%2Fwp-content%2Fuploads%2F2024%2F09%2Frussia-drone-ukraine-starlink-terminal-elon-musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SpaceX acknowledged it implemented an 80-mph speed restriction on Starlink services in Ukraine in October. The company cited extensive unauthorized use of commercial Starlink mini terminals purchased at retail stores for operating drones outside the scope of its official U.S. Air Force contract.</p><p>The restriction follows ongoing efforts by SpaceX and Ukrainian authorities to regulate terminal access and prevent unverified deployments. While official military-approved units operate under specific terms, commercial hardware utilized for tactical operations has raised compliance and security concerns for the satellite internet provider.</p>
+<p>Dec 23 · <a href="https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Open-Source AI Advocates Organize Lobbying Coalition in Washington</h2>
 <p>A coalition of open-source AI advocates, researchers, and tech companies is organizing in Washington to educate incoming lawmakers, counter heavily funded frontier labs, and oppose restrictive legislation. The group aims to present policy alternatives and bring researcher voices directly to Capitol Hill.</p><p>Central participants include the Finney Foundation, Hugging Face, and Mozilla. Organizers are targeting bills like the TRACE Act, which would mandate user identity verification for specific model downloads, while facing regulatory hurdles over industry acquisitions and distractions impacting key ally Nvidia.</p>
 <p>Dec 23 · <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">semafor.com</a></p>
@@ -83,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31032"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fbltaf4636cf2bec4c65%2F6ac545181ba7959435dbc244%2Fps5profeatured.jpg%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A U.S. district judge has dismissed a class-action lawsuit that sought to compel Sony to distribute federal tariff refunds to consumers who purchased PlayStation 5 consoles during periods of increased pricing. The plaintiffs argued that buyers absorbed the tariff costs that the government later refunded.</p><p>Judge Charles Breyer ruled that consumers possess no legal entitlement to a share of the roughly $500 million in federal refunds owed to Sony. This dismissal sets a significant precedent for similar ongoing lawsuits targeting other major console makers like Nintendo and Microsoft over past tariff-related price hikes.</p>
 <p>Dec 22 · <a href="https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers">gamedeveloper.com</a> | <a href="https://docs.justia.com/cases/federal/district-courts/california/candce/3:2026cv04121/469489/37">docs.justia.com</a></p>
-<br clear="all" />
-
-<h2>China&#x27;s Commerce Ministry Condemns Newly Passed US Chip Export Curbs, Vows Countermeasures</h2>
-<p>China's Commerce Ministry accused Washington of unleashing a "frenzy of restrictions and roadblocks" on technology cooperation after the US Congress passed expansive new curbs on advanced chip exports, including provisions bundled in the FY2027 defense bill such as the AI Overwatch and Chip Security Acts. A spokesperson said Beijing would "resolutely take countermeasures" if the US persists.</p><p>The Export Controls Modernization Act of 2026 cleared the House 331-0 after unanimous Senate approval and still requires President Trump's signature. Beijing also objected to the bills' use of "long-arm jurisdiction," arguing they overgeneralize national security to compel allies to align with US export controls and coerce other countries, threatening the international economic and trade order.</p>
-<p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty">bloomberg.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yr4juk/china_warns_of_countermeasures_if_us_proceeds/">r/LocalLLaMA</a></p>
 <br clear="all" />
 
 ---
