@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-23T19:44:00+00:00</updated>
+  <updated>2026-12-23T22:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Radicle 1.11.0 Released with Critical Security Fixes</title>
+    <link href="https://radicle.dev/2026/12/23/radicle-1.11.0.html" rel="alternate" />
+    <id>https://radicle.dev/2026/12/23/radicle-1.11.0.html::v242</id>
+    <published>2026-12-23T22:22:00+00:00</published>
+    <updated>2026-12-23T22:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://radicle.dev/2026/12/23/radicle-1.11.0.html">radicle.dev</a> | <a href="https://lobste.rs/s/q0miir/radicle_1_11_0">lobsters</a></small></p><hr/><p>The Radicle team has released version 1.11.0, codenamed Holly, introducing critical security patches for Collaborative Objects. These fundamental building blocks manage repository identities, issues, and patches, requiring extensive updates to defend against vulnerabilities such as signature replays and privilege forgery.</p><p>The update mandates specific software version requirements, configuration adjustments, and a database migration for existing nodes. As the peer-to-peer network approaches thirty thousand active nodes, this release stabilizes the core architecture ahead of the upcoming Radicle 2 protocol improvements.</p><hr/><small>24 Dec 2026, 04:20 UTC | #31144</small>]]></content>
+  </entry>
   <entry>
     <title>Shellvetica Unix-Like Operating System Runs Inside TrueType Font</title>
     <link href="https://eieio.games/shellvetica/" rel="alternate" />
@@ -360,14 +368,5 @@
     <updated>2026-12-21T06:53:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.xlwings.org%2F_astro%2Flanding-page.BWhbOI0O_Zuq5je.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor">xlwings.org</a> | <a href="https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50950956">hacker news</a></small></p><hr/><p>Felix Zumstein has released xlwings Studio, an Office.js add-in that allows users to run Python directly inside Excel using WebAssembly and Pyodide. Designed as a modern successor to Excel VBA, the tool combines Python script automation, custom user-defined functions, and event handling within standard workbook files.</p><p>Developed over thirteen years through earlier iterations like classic xlwings and server-side setups, the tool leverages browser sandboxing for security while integrating advanced features like an AI coding assistant, a pytest runner, and static type checking. It aims to match VBA's core strengths while providing modern developer workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.xlwings.org%2F_astro%2Flanding-page.BWhbOI0O_Zuq5je.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 17:41 UTC | #30786</small>]]></content>
-  </entry>
-  <entry>
-    <title>Jonathan Lee Proposes City Wikis to Revive Local Internet Culture</title>
-    <link href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again" rel="alternate" />
-    <id>https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again::v242</id>
-    <published>2026-12-19T04:08:00+00:00</published>
-    <updated>2026-12-19T22:28:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fweirdgloop.org%2Fimages%2Fposts%2Fcity-wikis-dumpster-diving.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">weirdgloop.org</a> | <a href="https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50955613">hacker news</a></small></p><hr/><p>Jonathan Lee of Weird Gloop has proposed the widespread adoption of city wikis, modeled after the successful DavisWiki project from Davis, California. He argues that community-run local wikis can capture hyper-niche neighborhood knowledge, local legends, hobbies, and practical resources that fail to meet mainstream encyclopedia notability standards.</p><p>Lee plans to spend 2027 developing a dedicated wiki for New York City to test whether modern internet users will engage with cozy, decentralized local spaces. By shifting away from algorithmic feeds toward collaborative documentation, city wikis could recreate the high participation rates seen in historical local web experiments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fweirdgloop.org%2Fimages%2Fposts%2Fcity-wikis-dumpster-diving.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 14:22 UTC | #30778</small>]]></content>
   </entry>
 </feed>

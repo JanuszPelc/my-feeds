@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Radicle 1.11.0 Released with Critical Security Fixes</h2>
+<p>The Radicle team has released version 1.11.0, codenamed Holly, introducing critical security patches for Collaborative Objects. These fundamental building blocks manage repository identities, issues, and patches, requiring extensive updates to defend against vulnerabilities such as signature replays and privilege forgery.</p><p>The update mandates specific software version requirements, configuration adjustments, and a database migration for existing nodes. As the peer-to-peer network approaches thirty thousand active nodes, this release stabilizes the core architecture ahead of the upcoming Radicle 2 protocol improvements.</p>
+<p>Dec 23 · <a href="https://radicle.dev/2026/12/23/radicle-1.11.0.html">radicle.dev</a> | <a href="https://lobste.rs/s/q0miir/radicle_1_11_0">lobsters</a></p>
+<br clear="all" />
+
 <h2>Shellvetica Unix-Like Operating System Runs Inside TrueType Font</h2>
 <p>Shellvetica is a modern, portable, Unix-like operating system designed to run entirely within a font file using TrueType shaping features. Users can interact with the system through standard text editors and office applications, executing basic commands without needing a traditional terminal or external JavaScript execution environment.</p><p>The system supports classic Unix text processing utilities like cut and grep, alongside the standard text editor ed, while respecting traditional file and directory permissions. Distributed solely as a downloadable font, Shellvetica demonstrates advanced font rendering capabilities by processing inputs and commands directly within text shaping engines.</p>
 <p>Dec 23 · <a href="https://eieio.games/shellvetica/">eieio.games</a> | <a href="https://news.ycombinator.com/item?id=51025885">hacker news</a></p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31007"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsupasidebar.com%2Fblogs%2Farc-replacement-and-successors-2026%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Arc web browser has officially shut down after more than five years in development, following a pivot by its creator, The Browser Company, toward an AI-focused browser called Dia. CEO Josh Miller cited escalating security and maintenance challenges in the AI era as the primary driver behind the shutdown.</p><p>Despite its niche user base and complex interface, Arc's design elements like vertical sidebars and flexible tab organization have heavily influenced mainstream browsers like Chrome and Safari. Its closure has also sparked a wave of community-driven open-source alternatives and clones aiming to replicate its unique workflow features.</p>
 <p>Dec 22 · <a href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy">theverge.com</a> | <a href="https://arc.net/">arc.net</a> | <a href="https://news.ycombinator.com/item?id=50974618">hacker news</a></p>
-<br clear="all" />
-
-<h2>Zig Programming Language Details Recent Updates in 2026 Devlog</h2>
-<a name="story-31045"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmvolkmann.github.io%2Fblog%2Fassets%2Fzig-inline-function.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Zig programming language development log details several updates to its main branch, including a more permissive assignment expression grammar that allows single assignment operations inside nested control flow statements. Additional changes feature new package conflict management tools, build system documentation enhancements, and partial operator precedence rules requiring explicit parentheses for ambiguous expressions.</p><p>These modifications aim to reduce common programmer errors and improve dependency resolution across complex software project trees. Contributors implemented long-standing proposals alongside new command-line options like package tree printing and upgrade assistance to help maintainers migrate existing codebases smoothly through recent language specification revisions.</p>
-<p>Dec 22 · <a href="https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21">ziglang.org</a> | <a href="https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression">lobsters</a></p>
 <br clear="all" />
 
 ---
