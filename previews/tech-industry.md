@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Meta AI Video Tool Sparks Viral Advertising Campaign Debate</h2>
+<p>AI-generated marketing videos created using Meta's Muse Video 2 tool recently went viral across social media platforms, highlighting a growing trend of synthetic advertisements. Marketer Mukund Kapoor produced the clips to demonstrate how easily hyper-targeted, demographic-specific content can be generated from simple text prompts without any human actors.</p><p>The videos circulated through a circular loop of reposts, moving from X to Instagram and back again as users reacted to the synthetic content as either a warning or a deliberate campaign. This phenomenon illustrates how social media companies are vertically integrating generative AI into ad networks, enabling automated, deeply personalized advertising at scale.</p>
+<p>Dec 24 · <a href="https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Dutch Court Bans Sale of Meta Smart Glasses Citing Privacy Risks</h2>
 <a name="story-31173"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fzuck-glasses-2173579471-e1788354102893.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Dutch court in Amsterdam has banned the sale of Meta smart glasses across the Netherlands, citing severe public privacy risks. The ruling follows lawsuits from privacy groups highlighting instances where individuals were secretly recorded without consent and the resulting footage was widely shared online.</p><p>The court also prohibited Meta from using recordings of Dutch residents to train artificial intelligence models, warning of potential daily fines up to 100,000 euros for noncompliance. Meta stated it will appeal the decision, arguing that users bear sole responsibility for how they employ the hardware.</p>
@@ -89,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31033"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.prismic.io%2Fsarah-guo%2Ffa4c5926-03b2-45fb-a241-3d9e00a65ba6_Screenshot%2B2023-05-23%2Bat%2B1.42.43%2BPM.png%3Fauto%3Dcompress%2Cformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a podcast interview on No Priors, Nvidia CEO Jensen Huang addressed recent personal and professional challenges, discussing national security responsibilities and a major shift in the company's business model. Huang outlined plans for Nvidia to retain hardware ownership rather than selling chips outright, creating a recurring rental model.</p><p>Huang explained that retaining ownership enhances export control compliance and physical security throughout the long supply chain. He also emphasized that the broader artificial intelligence boom is driving a massive industrial upgrade, creating millions of blue-collar and manufacturing jobs while transforming the United States into an infrastructure-driven economy.</p>
 <p>Dec 22 · <a href="https://www.youtube.com/watch?v=RW2ExRs1U3o">youtube.com</a></p>
-<br clear="all" />
-
-<h2>Friend AI Pendant Adds Agent Capabilities and $999 Monthly Subscription Tier</h2>
-<p>The startup behind the Friend wearable device is pivoting its AI companion into an autonomous agent capable of browsing the web and executing purchases. Founder Avi Schiffmann announced a major price restructuring that introduces an expensive standalone software tier alongside a newly redesigned hardware bundle.</p><p>Under the new pricing model, software-only access costs $199 per month after fifty free messages, while combining the service with the updated pendant costs $999 monthly. Schiffmann defended the steep rates by citing high active user inference expenses ranging between $500 and $900 per month.</p>
-<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
