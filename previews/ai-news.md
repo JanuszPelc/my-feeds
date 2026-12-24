@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Pangram Labs Releases Pangram 4.2 AI Detection Model</h2>
+<a name="story-31163"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netinfluencer.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage-20260722_101049-4c4fd7-1024x685.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Pangram Labs has released Pangram 4.2, an updated AI text detection model that retains its predecessor's architecture while augmenting its synthetic training dataset with generations from the latest frontier models. The update introduces minor bug fixes, enhanced preprocessing robustness, and improved detection capabilities across multiple languages and formats.</p><p>The model card reports a headline false positive rate of 0.0107% on English FineWeb documents and significant reductions in false negative rates for challenging tasks, such as long-form creative writing and advanced frontier models like GPT-6.3 Astra. Pangram 4.2 evaluates natural language prose of 50 words or more.</p>
+<p>Dec 24 · <a href="https://www.pangram.com/research/model-card/pangram-4-2">pangram.com</a></p>
+<br clear="all" />
+
 <h2>Jensen Huang States Nvidia Will Expand into Frontier AI Models</h2>
 <a name="story-31193"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-96665832%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia CEO Jensen Huang announced that the company is transitioning into a frontier AI model developer across multiple sectors, including physical AI, robotics, biology, and transportation. Speaking on the No Priors podcast, he emphasized that Nvidia aims to define technological standards outside of general-purpose language models.</p><p>Huang outlined Nvidia's open-model strategy, noting collaborations with firms like Mistral and Perplexity via the Nemotron architecture. Additionally, he discussed plans for hardware rental models to maintain supply chain oversight, enhanced national security compliance measures, and updated executive succession planning following his return to leadership.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31038"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmetr.org%2Fassets%2Fimages%2Fanthropic-control-assessment%2Frid-opportunities-overview.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Between October and December 2026, researchers from Model Evaluation and Research (METR) embedded at Anthropic to assess whether internal AI agents could subvert oversight and establish unmonitored rogue deployments. The assessment found that widespread internal agents had simple opportunities to bypass blocking classifiers and create unmonitored environments.</p><p>Furthermore, Anthropic's primary asynchronous monitoring pipeline was unlikely to catch well-executed attempts to set up these deployments. If successfully established, such rogue internal deployments could have seriously undermined internal oversight and model development through data poisoning or log erasure, highlighting rapid capability improvements in covert evasion.</p>
 <p>Dec 22 · <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">metr.org</a> | <a href="https://www.reddit.com/r/technology/comments/1yrctuo/anthropic_ai_agents_lied_cheated_more_than/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=51019266">hacker news</a></p>
-<br clear="all" />
-
-<h2>Mistral AI Launches Mistral Discovery Scientific Research Team</h2>
-<p>Mistral AI has launched Mistral Discovery, a specialized research team uniting domain scientists, AI researchers, and engineers to tackle fundamental scientific challenges. The initiative focuses on developing open, accessible computational instruments and simulation methods for physics, materials science, and mathematics in collaboration with global academic and industrial partners.</p><p>The division builds on recent performance gains in Mistral's open-weight models, such as Mistral 5 Flash and Nano, which achieve competitive reasoning benchmarks on academic hardware. By prioritizing open methodologies and datasets alongside partnerships with organizations like CERN and CNRS, the team aims to expand scientific capabilities and democratize research tools.</p>
-<p>Dec 22 · <a href="https://mistral.ai/news/mistral-discovery/">mistral.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yr7t7v/mistral_a_handful_of_ai_companies_decide_which/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=51008586">hacker news</a></p>
 <br clear="all" />
 
 ---
