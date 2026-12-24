@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Eleven Free Native Linux Audio Plugins Highlighted for 2026</h2>
+<a name="story-31186"><img src="https://wsrv.nl/?url=https%3A%2F%2Falt-gnome.wiki%2Flinux-sound-plugins%2Flinux-sound-plugins-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Bedroom Producers Blog has compiled a roundup of eleven free audio plugins featuring native Linux support released or updated throughout 2026. The selection highlights instruments, equalizers, delays, and dynamic processors designed for native execution across multiple plugin formats such as VST3, CLAP, and LV2.</p><p>The curated list includes notable updates like Tokyo Dawn Labs bringing official Linux compatibility to TDR Nova, alongside open-source synths, tape echoes, and samplers. These releases expand native production options for Linux musicians seeking professional-grade tools without commercial licensing costs.</p>
+<p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/linux-plugins-2026/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
 <h2>Noah-Benedikt Releases Free 1894 Salon Grand Piano Virtual Instrument</h2>
 <a name="story-31181"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRnG0Ol2jeHA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Noah-Benedikt has released a free virtual instrument plugin sampling a restored 1894 Blüthner Model 6 salon grand piano. The roughly six-gigabyte sample library features the instrument's characteristic Aliquot stringing and provides standalone, VST3, and AU plugin formats for Windows and macOS systems without requiring registration or license keys.</p><p>The instrument captures the warm, resonant tone of the century-old acoustic piano through detailed multi-velocity sampling. Producers and composers looking to expand their virtual studio palette can download the software directly from the developer's official website for use in major digital audio workstations without any complicated activation steps.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31085"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcycleapc4.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ample Sound has released Cloud Drum 4 (APC4), a free virtual steel tongue drum instrument built on the new Ample China Traditional Percussion 4 architecture. The plugin incorporates the next-generation Riffer 4 engine, a dual-layer mixer, and an integrated effects system designed for meditation and ambient music production.</p><p>The instrument features a 760 MB sample library with four articulations, dual-microphone recording options, and a built-in classic synth layer for blending acoustic and electronic textures. Riffer 4 provides comprehensive MIDI editing tools and preset curves. It supports VST2, VST3, AU, and AAX formats on macOS and Windows systems.</p>
 <p>Dec 23 · <a href="https://www.kvraudio.com/news/ample-sound-releases-cloud-drum-4-free-virtual-tongue-drum-vst2-vst3-au-and-aax-70783?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70783">kvraudio.com</a> | <a href="https://www.amplesound.net/en/pro-pd.asp?id=27">amplesound.net</a></p>
-<br clear="all" />
-
-<h2>Full Bucket Music Releases Full Bucket Subverb Plugin</h2>
-<a name="story-31051"><img src="https://wsrv.nl/?url=https%3A%2F%2Funison.audio%2Fwp-content%2Fuploads%2FReverb-4-3.png.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Full Bucket Music has released Full Bucket Subverb, a free algorithmic reverb plugin designed for Windows and macOS. Written in native C++, the plugin aims to deliver trashy, lo-fi reverb sounds while maintaining high performance and very low CPU consumption.</p><p>The software features five designated reverberation parameters, stereo and mono operation, and a resizable user interface. It is available in multiple plugin formats, including VST2, VST3, CLAP, AU, and AAX, supporting both 32-bit and 64-bit systems.</p>
-<p>Dec 22 · <a href="https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70774">kvraudio.com</a> | <a href="https://www.fullbucket.de/music/fbsubverb.html">fullbucket.de</a></p>
 <br clear="all" />
 
 ---
