@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Larry Ellison&#x27;s Net Worth Declines by $86 Billion in 2026 Amid Oracle Share Drop</h2>
+<a name="story-31139"><img src="https://wsrv.nl/?url=https%3A%2F%2F193countriesconsortium.com%2Fwp-content%2Fuploads%2F2026%2F06%2F01-06-30.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Larry Ellison's estimated net worth dropped by approximately $86 billion in 2026 to $159 billion, marking a significant reversal from his peak of around $400 billion in September 2025. This sharp decline was primarily driven by a 40% drop in Oracle shares over the course of the year.</p><p>The steep reduction in stock value caused Ellison to slip out of the upper tier of the world's richest individuals. The downturn reflects broader investor jitters surrounding cloud computing and high data center infrastructure costs affecting major tech companies throughout the volatile market period.</p>
+<p>Dec 24 · <a href="https://www.forbes.com/sites/aliciapark/2026/12/23/how-larry-ellison-lost-86-billion-in-2026/">forbes.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yrxxvt/oracles_debtfueled_ai_bets_have_wiped_86_billion/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Palo Alto Networks to Acquire Terra Security</h2>
 <p>Cybersecurity giant Palo Alto Networks announced plans to acquire Israeli startup Terra Security for an undisclosed sum, with reports placing the valuation at around $550 million. Terra Security develops agentic offensive security tools that combine artificial intelligence and human simulation to stress-test enterprise networks and web applications for vulnerabilities.</p><p>The acquisition is designed to help organizations defend against rising AI-driven cyber threats by identifying and patching weaknesses before malicious actors can exploit them. Palo Alto Networks plans to integrate Terra's software into its security product suite, bolstering its automated defensive capabilities ahead of the deal's expected close.</p>
 <p>Dec 23 · <a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/">techcrunch.com</a> | <a href="https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders">paloaltonetworks.com</a></p>
@@ -80,12 +86,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>QphoX Raises €25 Million Series A to Advance Quantum Connectivity</h2>
 <p>Quantum interconnect developer QphoX has secured €25 million in a Series A funding round co-led by Wind Capital and Santander Climate Fund. The company builds optical transducer technology and modems designed to link multiple standalone quantum processors together, facilitating the transition toward scalable and distributed quantum computing networks.</p><p>The newly acquired capital will be used to accelerate research and development, expand production capacity, and strengthen commercial partnerships. QphoX's technology is already utilized by organizations like IBM and the US Air Force Research Laboratory, while the firm also develops optical control products to help scale individual quantum systems.</p>
 <p>Dec 21 · <a href="https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/">tech.eu</a></p>
-<br clear="all" />
-
-<h2>Tinder Co-Founder Justin Mateen Amasses Billion-Dollar Startup Investment Portfolio</h2>
-<a name="story-30879"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FDN6TMD%2Flos-angeles-california-usa-4th-dec-2013-co-founder-justin-mateen-of-DN6TMD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Documents indicate Tinder co-founder Justin Mateen has accumulated a net worth exceeding one billion dollars, driven largely by early-stage seed investments in more than 130 startups. His portfolio includes high-profile companies such as prediction market Kalshi, payroll platform Deel, and e-commerce firm Whop.</p><p>Operating primarily through his vehicle Jam Fund, Mateen has built a network of prominent tech confidants while maintaining a low profile compared to traditional Silicon Valley venture capitalists. His early bets on disruptive technology and fintech ventures have positioned him as a major behind-the-scenes financial force in the industry.</p>
-<p>Dec 21 · <a href="https://www.forbes.com/sites/aliciapark/2026/12/14/how-tinder-cofounder-justin-mateen-became-silicon-valleys-secret-billionaire-kingmaker/">forbes.com</a></p>
 <br clear="all" />
 
 ---
