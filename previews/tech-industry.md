@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Dutch Court Bans Sale of Meta Smart Glasses Citing Privacy Risks</h2>
+<a name="story-31173"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fzuck-glasses-2173579471-e1788354102893.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A Dutch court in Amsterdam has banned the sale of Meta smart glasses across the Netherlands, citing severe public privacy risks. The ruling follows lawsuits from privacy groups highlighting instances where individuals were secretly recorded without consent and the resulting footage was widely shared online.</p><p>The court also prohibited Meta from using recordings of Dutch residents to train artificial intelligence models, warning of potential daily fines up to 100,000 euros for noncompliance. Meta stated it will appeal the decision, arguing that users bear sole responsibility for how they employ the hardware.</p>
+<p>Dec 24 · <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">techcrunch.com</a> | <a href="https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden">rechtspraak.nl</a></p>
+<br clear="all" />
+
 <h2>Amazon Drops Luca Guadagnino&#x27;s Sam Altman Biopic &#x27;Artificial&#x27;</h2>
 <a name="story-31157"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechiexpert.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fbiopic-artificial-amazon-mgm-drop.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon MGM Studios has dropped the release of Artificial, a $45 million biographical film directed by Luca Guadagnino that offers a critical portrayal of OpenAI Chief Executive Sam Altman. Following a viewing by Amazon CEO Andy Jassy and studio chief Mike Hopkins, the company decided against distributing the project.</p><p>The decision follows Amazon's substantial financial partnership and investment relationship with OpenAI. Although the unflattering depiction of Altman conflicted with these corporate ties, the feature was quickly picked up by a smaller independent studio to ensure its eventual theatrical and public release.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Friend AI Pendant Adds Agent Capabilities and $999 Monthly Subscription Tier</h2>
 <p>The startup behind the Friend wearable device is pivoting its AI companion into an autonomous agent capable of browsing the web and executing purchases. Founder Avi Schiffmann announced a major price restructuring that introduces an expensive standalone software tier alongside a newly redesigned hardware bundle.</p><p>Under the new pricing model, software-only access costs $199 per month after fifty free messages, while combining the service with the updated pendant costs $999 monthly. Schiffmann defended the steep rates by citing high active user inference expenses ranging between $500 and $900 per month.</p>
 <p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia CEO Jensen Huang Discusses Emergency Succession Plan on Podcast</h2>
-<a name="story-31025"><img src="https://wsrv.nl/?url=https%3A%2F%2Failerondaily.com%2Fwp-content%2Fuploads%2F2026%2F12%2FRW2ExRs1U3o-3-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia Corp. Chief Executive Officer Jensen Huang stated during a podcast appearance that he has worked with the company's board to establish an emergency succession plan. He explained that the arrangement involves an interim chief operating team designed to manage operations if he were to experience a sudden emergency.</p><p>While Huang did not name a single individual as his definitive heir, the remarks offer new insight into governance preparations for the chipmaker. The leadership continuity plan addresses long-running questions from investors about succession for the prominent executive who built the company into an artificial intelligence powerhouse.</p>
-<p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
