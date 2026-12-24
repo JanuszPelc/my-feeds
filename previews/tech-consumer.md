@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Game Developer Podcast Explores New York Times&#x27; Crossplay and Wordle Development</h2>
+<a name="story-30718"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblta120712b4d060815%2F6b257f2abcb6ea62faeb12b7%2F12_15_B_Crossplay.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Game Developer Podcast recently featured New York Times engineers discussing the creation of Crossplay, the company's first standalone multiplayer mobile game. Guests Shafiq Quoraishee and Amra Khullar explained how lessons learned from viral hits like Wordle informed the technological and social infrastructure required for the new puzzle game.</p><p>Unlike previous web-based puzzle offerings, Crossplay required unprecedented backend engineering to support a multiplayer environment with built-in chat features and social graphs. The developers detailed the unique challenges of expanding the Times' digital gaming portfolio beyond single-player browser experiences into dedicated mobile applications.</p>
+<p>Dec 24 · <a href="https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>DAZN Explores Sale, Merger, or IPO Amid Strategic Review</h2>
 <a name="story-31125"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.fightweek.com%2Fwp-content%2Fgallery%2Fpress-conference-notes-dazn-and-top-rank-sign-multi-year-rights-deal%2FTR-DAZN8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sports streaming platform DAZN is exploring strategic options including a potential sale, merger, or initial public offering, according to people familiar with the matter. Additionally, the company is engaged in commercial partnership discussions with entertainment giant Disney as it evaluates its future trajectory.</p><p>Backed by British-American billionaire Len Blavatnik, sports streaming platform DAZN achieved a £16 billion valuation earlier this year. Despite this high standing, the company has incurred substantial financial losses, prompting leadership to weigh major structural alternatives to sustain its broadcast operations.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30846"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Falphatheta-hdj-f9-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The AlphaTheta HDJ-F9 headphones combine professional performance with lifestyle features, retailing for £329. Built around low-latency SonicLink wireless technology and Bluetooth, they offer robust aluminium and silicone construction, fast charging, and powerful 40mm drivers designed for energetic, punchy monitoring in busy club environments.</p><p>However, drawbacks include a lack of active noise cancellation, limited earcup flexibility, and a 2.5mm wired connection. Furthermore, users lacking native SonicLink gear must purchase a separate transmitter, making an already expensive system difficult to recommend universally until compatibility widens and prices decrease.</p>
 <p>Dec 20 · <a href="https://musictech.com/reviews/dj/alphatheta-hdj-f9-headphones/">musictech.com</a> | <a href="https://alphatheta.com/en/information/hdj-f9-professional-on-ear-wireless-dj-headphones/">alphatheta.com</a></p>
-<br clear="all" />
-
-<h2>Hbomberguy Releases Video Essay Examining Adobe&#x27;s Impact on Creative Software</h2>
-<a name="story-30824"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fcdn.freshdesk.com%2Fdata%2Fhelpdesk%2Fattachments%2Fproduction%2F65002281971%2Foriginal%2F9cgQmXYSP2eq3zwZZa3Zc4-T7eFyjOIwqg.png%3F1602857051&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Video essayist Hbomberguy explores the history and cultural impact of Adobe Flash Player, detailing how its widespread adoption shaped early internet animation and web gaming. The video examines Adobe's decision to discontinue support for Flash in 2020 and the subsequent obsolescence of tools relied upon by digital creators.</p><p>The discussion expands into a broader critique of corporate consolidation within the creative software industry. It highlights how companies like Adobe leverage subscription models, algorithmic tutorials, and proprietary formats to maintain dominance, leaving independent artists vulnerable to sudden changes in essential software tools.</p>
-<p>Dec 20 · <a href="https://www.youtube.com/watch?v=5Xhs11FMI0w">youtube.com</a> | <a href="https://lobste.rs/s/r0swnt/adobe_must_die">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50973035">hacker news</a></p>
 <br clear="all" />
 
 ---

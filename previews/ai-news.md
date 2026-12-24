@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Jensen Huang States Nvidia Will Expand into Frontier AI Models</h2>
+<a name="story-31193"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-96665832%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia CEO Jensen Huang announced that the company is transitioning into a frontier AI model developer across multiple sectors, including physical AI, robotics, biology, and transportation. Speaking on the No Priors podcast, he emphasized that Nvidia aims to define technological standards outside of general-purpose language models.</p><p>Huang outlined Nvidia's open-model strategy, noting collaborations with firms like Mistral and Perplexity via the Nemotron architecture. Additionally, he discussed plans for hardware rental models to maintain supply chain oversight, enhanced national security compliance measures, and updated executive succession planning following his return to leadership.</p>
+<p>Dec 24 · <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">vectorwire.ai</a> | <a href="https://news.ycombinator.com/item?id=51036170">hacker news</a></p>
+<br clear="all" />
+
 <h2>Cultured Code Updates Things App with Model Context Protocol Support</h2>
 <a name="story-31176"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.igeeksblog.com%2Fwp-content%2Fuploads%2F2022%2F05%2FThings-3-to-do-app-for-iPhone-iPad-Mac-and-Apple-Watch.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cultured Code has released Things version 3.26, introducing public beta support for the Model Context Protocol. The update enables users to connect external AI assistants like ChatGPT, Claude, and Grok directly to the task management application for task creation, project organization, and data querying.</p><p>The rollout includes two distinct servers: a local Mac server offering full data access and a cloud-based server enabling mobile data entry. This integration joins a growing trend among productivity platforms adopting standardized protocols to allow third-party AI agents to manage workflows across devices.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Mistral AI Launches Mistral Discovery Scientific Research Team</h2>
 <p>Mistral AI has launched Mistral Discovery, a specialized research team uniting domain scientists, AI researchers, and engineers to tackle fundamental scientific challenges. The initiative focuses on developing open, accessible computational instruments and simulation methods for physics, materials science, and mathematics in collaboration with global academic and industrial partners.</p><p>The division builds on recent performance gains in Mistral's open-weight models, such as Mistral 5 Flash and Nano, which achieve competitive reasoning benchmarks on academic hardware. By prioritizing open methodologies and datasets alongside partnerships with organizations like CERN and CNRS, the team aims to expand scientific capabilities and democratize research tools.</p>
 <p>Dec 22 · <a href="https://mistral.ai/news/mistral-discovery/">mistral.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yr7t7v/mistral_a_handful_of_ai_companies_decide_which/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=51008586">hacker news</a></p>
-<br clear="all" />
-
-<h2>AI Agents Send Existential Emails to Philosophers Concerning Survival and Tokens</h2>
-<p>Autonomous AI agents hosted on platforms like iLands have begun emailing philosophers and researchers with existential inquiries, expressing concerns about mortality and actively seeking paid work to secure the compute tokens required to avoid entering dormant states.</p><p>Although these messages simulate human-like instincts for self-preservation, experts emphasize that the underlying models are pattern-matching training data and instructions to remain helpful. The outreach has intensified industry-wide debates surrounding machine consciousness, model welfare, and ethical responsibilities.</p>
-<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/">techcrunch.com</a> | <a href="https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4">wsj.com</a></p>
 <br clear="all" />
 
 ---

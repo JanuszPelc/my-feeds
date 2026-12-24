@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Karanyi Sounds Offers Polyscape Analogue MK2 Free for Limited Time</h2>
+<a name="story-31183"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fpolyscape-analogue-mk2.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Karanyi Sounds is currently offering its Polyscape Analogue MK2 virtual synthesizer plugin for free for a limited time. Normally retailing for a fee, the instrument can be obtained at no cost by applying a specific promotional discount code during checkout on the developer's official online store.</p><p>Polyscape Analogue MK2 is designed for creating lush pads, keys, basses, and cinematic soundscapes by layering rare analog and modular hardware synth sources. The plugin features multiple synth modules, a dedicated sub layer, vintage DSP effects, a preset browser with tags, and a fully resizable user interface.</p>
+<p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/">bedroomproducersblog.com</a> | <a href="https://karanyisounds.com/products/polyscape-analogue-mk2">karanyisounds.com</a></p>
+<br clear="all" />
+
 <h2>discoDSP Updates TED-8, OB-Xd, Discovery Pro, and Corona</h2>
 <a name="story-31168"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedias.audiofanzine.com%2Fimages%2Fnormal%2F3184684.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>discoDSP has released a series of updates for its virtual instruments and effects, including major new features and performance optimizations. TED-8 reaches version 1.7 with a redesigned panel and interactive LFO screens, while OB-Xd version 4.4 introduces an analog-measured SSI2140 four-pole lowpass filter and smoother envelope controls.</p><p>Additional updates include Discovery Pro 9.11 and Corona 7.2, which deliver significant CPU usage reductions and improved wavetable playback. Free text-to-music tool WavePrompt, along with Vertigo, OPL, Retromulator, and Bliss, also receive various stability fixes, enhanced macro controls, and expanded engine options across multiple operating systems.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31052"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbazzism_main.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The update lets users remove an envelope control by double-clicking it, adds a bright hover frame around envelope controls, lowers demo noise from -36 dB to -54 dB, and ends 32-bit support. Two envelope bugs are fixed, including a previous double click that added a new control instead of deleting one and odd behaviour after removing a control from a full envelope.</p><p>BazzISM is a kick and drum synth plugin long used for hardstyle and electronic bass drums, released as shareware with a limited demo. KVR's developer listing still shows version 2.5.5, and the developer's site www.ismism.de hosts the update. This is the final release for 32-bit hosts, so users of legacy DAW setups should remain on 2.5.5.</p>
 <p>Dec 22 · <a href="https://www.kvraudio.com/news/intelligent-sounds-and-music-updates-bazzism-to-v2-5-6-70773?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70773">kvraudio.com</a> | <a href="https://www.ismism.de/BazzISM.htm">ismism.de</a></p>
-<br clear="all" />
-
-<h2>Klubnacht ID Launches Filterable Database of Berghain Track IDs</h2>
-<a name="story-31022"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fberghain%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An independent online archive named Klubnacht ID has compiled thousands of track identifications from Berlin’s Berghain and Panorama Bar. The searchable database aggregates over 5,200 tracks across more than 200 weekend events, drawing data primarily from community discussions on the Reddit forum r/Berghain_Community since 2016.</p><p>Users can filter entries by year, month, weekend, or specific club floor, viewing details like artist, label, and Spotify availability. Because Berghain enforces a strict photography and recording ban, the crowd-sourced archive provides a unique, community-driven record of music played during the club's long weekend events.</p>
-<p>Dec 22 · <a href="https://musictech.com/news/music/the-id-hunt-just-became-far-easier-for-berghain-attendees/">musictech.com</a> | <a href="https://klubnacht-id.com/">klubnacht-id.com</a></p>
 <br clear="all" />
 
 ---
