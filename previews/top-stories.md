@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/tech-finance.png" width="28" align="texttop" /> &nbsp;Emirati Royal Transfers 49% Stake in World Liberty Financial to US Trust</h2>
 <a name="story-31099"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.geo.tv%2Fassets%2Fuploads%2Fupdates%2F2026-02-02%2F648552_010910_updates.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An Emirati royal-linked firm has transferred its 49% stake in World Liberty Financial, a cryptocurrency venture connected to Donald Trump, to a United States trust overseen by a former Democratic senator. The transaction concludes a $500 million investment deal that faced impending congressional scrutiny.</p><p>United Arab Emirates officials stated that the government encouraged the divestment to mitigate potential conflicts of interest and looming legislative probes. Lawmakers from both parties had previously raised serious ethics concerns regarding foreign financial backing in the Trump family's business ventures.</p>
-<p>Dec 23 · <a href="https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?st=HaFMJu">wsj.com</a></p>
+<p>Dec 23 · <a href="https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?st=HaFMJu">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ys53nz/exclusive_emirati_royal_exits_trump_crypto/">r/technology</a></p>
 <br clear="all" />
 
 <h2><img src="../images/tech-industry.png" width="28" align="texttop" /> &nbsp;Nvidia Reportedly Provided SpaceX Exceptional Discounts and Rebates</h2>
