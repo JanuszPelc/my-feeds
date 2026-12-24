@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>1SubML Programming Language Addresses Module Subtypes and Poison Aliases</h2>
+<a name="story-31172"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F1f5a41ba7b14d8e467029e6570027f8045fdffdc79dbaf1dc711e0cc462de4a5%2FTypeStrong%2Ftypedoc%2Fissues%2F2779&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Robert Grosse examines the interaction between subtyping and OCaml-like modules in the 1SubML programming language. Specifically, he details the compiler challenges that arise when accessing type aliases on bottom-typed modules, where the type is unknown yet must remain compatible with any potential downstream usage in unreachable code.</p><p>To resolve type-checking conflicts without breaking the language's inference erasability property, the compiler implements a poison alias workaround. This mechanism pre-emptively poisons inference variables whenever a bottom-typed module is in scope, disabling standard type checking in affected regions while maintaining soundness and overall compilation.</p>
+<p>Dec 24 · <a href="https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html">blog.polybdenum.com</a> | <a href="https://lobste.rs/s/xertbr/if_you_give_module_subtype">lobsters</a></p>
+<br clear="all" />
+
 <h2>Radicle 1.11.0 Released with Critical Security Fixes</h2>
 <p>The Radicle team has released version 1.11.0, codenamed Holly, introducing critical security patches for Collaborative Objects. These fundamental building blocks manage repository identities, issues, and patches, requiring extensive updates to defend against vulnerabilities such as signature replays and privilege forgery.</p><p>The update mandates specific software version requirements, configuration adjustments, and a database migration for existing nodes. As the peer-to-peer network approaches thirty thousand active nodes, this release stabilizes the core architecture ahead of the upcoming Radicle 2 protocol improvements.</p>
 <p>Dec 23 · <a href="https://radicle.dev/2026/12/23/radicle-1.11.0.html">radicle.dev</a> | <a href="https://lobste.rs/s/q0miir/radicle_1_11_0">lobsters</a></p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31063"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.alexvear.com%2Fblog%2Fdirigo%2Fperf.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Alex Vear has introduced Dirigo, a fast and lightweight HTTP request router engine designed for Clojure. Built without large dependency trees or automated assistance, Dirigo treats URL paths as structured data rather than strings and routes exclusively on paths instead of combining them with request methods.</p><p>Coming in at under 170 lines of code with zero dependencies, Dirigo achieves performance competitive with established routers like Reitit through runtime code generation. By compiling route maps into optimized functions via evaluation, the engine maintains high throughput while prioritizing code simplicity, safety, and security.</p>
 <p>Dec 22 · <a href="https://www.alexvear.com/blog/dirigo/">alexvear.com</a> | <a href="https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request">lobsters</a></p>
-<br clear="all" />
-
-<h2>Arc Browser Officially Shuts Down as Successors and Clones Emerge</h2>
-<a name="story-31007"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsupasidebar.com%2Fblogs%2Farc-replacement-and-successors-2026%2Fog.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Arc web browser has officially shut down after more than five years in development, following a pivot by its creator, The Browser Company, toward an AI-focused browser called Dia. CEO Josh Miller cited escalating security and maintenance challenges in the AI era as the primary driver behind the shutdown.</p><p>Despite its niche user base and complex interface, Arc's design elements like vertical sidebars and flexible tab organization have heavily influenced mainstream browsers like Chrome and Safari. Its closure has also sparked a wave of community-driven open-source alternatives and clones aiming to replicate its unique workflow features.</p>
-<p>Dec 22 · <a href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy">theverge.com</a> | <a href="https://arc.net/">arc.net</a> | <a href="https://news.ycombinator.com/item?id=50974618">hacker news</a></p>
 <br clear="all" />
 
 ---

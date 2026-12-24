@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>1SubML Programming Language Addresses Module Subtypes and Poison Aliases</title>
+    <link href="https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html" rel="alternate" />
+    <id>https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html::v242</id>
+    <published>2026-12-24T02:13:00+00:00</published>
+    <updated>2026-12-24T02:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F1f5a41ba7b14d8e467029e6570027f8045fdffdc79dbaf1dc711e0cc462de4a5%2FTypeStrong%2Ftypedoc%2Fissues%2F2779&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html">blog.polybdenum.com</a> | <a href="https://lobste.rs/s/xertbr/if_you_give_module_subtype">lobsters</a></small></p><hr/><p>Developer Robert Grosse examines the interaction between subtyping and OCaml-like modules in the 1SubML programming language. Specifically, he details the compiler challenges that arise when accessing type aliases on bottom-typed modules, where the type is unknown yet must remain compatible with any potential downstream usage in unreachable code.</p><p>To resolve type-checking conflicts without breaking the language's inference erasability property, the compiler implements a poison alias workaround. This mechanism pre-emptively poisons inference variables whenever a bottom-typed module is in scope, disabling standard type checking in affected regions while maintaining soundness and overall compilation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F1f5a41ba7b14d8e467029e6570027f8045fdffdc79dbaf1dc711e0cc462de4a5%2FTypeStrong%2Ftypedoc%2Fissues%2F2779&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 13:52 UTC | #31172</small>]]></content>
+  </entry>
+  <entry>
     <title>Radicle 1.11.0 Released with Critical Security Fixes</title>
     <link href="https://radicle.dev/2026/12/23/radicle-1.11.0.html" rel="alternate" />
     <id>https://radicle.dev/2026/12/23/radicle-1.11.0.html::v242</id>
