@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Shellvetica Unix-Like Operating System Runs Inside TrueType Font</h2>
+<p>Shellvetica is a modern, portable, Unix-like operating system designed to run entirely within a font file using TrueType shaping features. Users can interact with the system through standard text editors and office applications, executing basic commands without needing a traditional terminal or external JavaScript execution environment.</p><p>The system supports classic Unix text processing utilities like cut and grep, alongside the standard text editor ed, while respecting traditional file and directory permissions. Distributed solely as a downloadable font, Shellvetica demonstrates advanced font rendering capabilities by processing inputs and commands directly within text shaping engines.</p>
+<p>Dec 23 · <a href="https://eieio.games/shellvetica/">eieio.games</a> | <a href="https://news.ycombinator.com/item?id=51025885">hacker news</a></p>
+<br clear="all" />
+
 <h2>Hacker-News-Undocumented GitHub Repository Details Hidden Platform Behaviors</h2>
 <a name="story-31140"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2F-U08FguxKmHmiAMDbDMcUY9Lxk6EGKo0TRFKd08Vhak.jpg%3Fauto%3Dwebp%26s%3D8dbcf071c2ee66771e940c0c97378cbb35eea20b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A comprehensive, community-maintained GitHub repository documents hidden features, behaviors, and unspoken norms on Hacker News that are intentionally omitted from the platform's official FAQ and guidelines. The guide compiles insights gathered from staff comments and community observation to explain mechanics previously obscure to regular users.</p><p>Key topics covered include specific karma thresholds required for downvoting and flagging, edit and unvote time limits, shadowbanning criteria for users and domains, and implicit algorithmic downranking for political topics, tutorials, and text-only posts. These practical details help users navigate complex platform moderation and community standards effectively.</p>
@@ -86,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31045"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmvolkmann.github.io%2Fblog%2Fassets%2Fzig-inline-function.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Zig programming language development log details several updates to its main branch, including a more permissive assignment expression grammar that allows single assignment operations inside nested control flow statements. Additional changes feature new package conflict management tools, build system documentation enhancements, and partial operator precedence rules requiring explicit parentheses for ambiguous expressions.</p><p>These modifications aim to reduce common programmer errors and improve dependency resolution across complex software project trees. Contributors implemented long-standing proposals alongside new command-line options like package tree printing and upgrade assistance to help maintainers migrate existing codebases smoothly through recent language specification revisions.</p>
 <p>Dec 22 · <a href="https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21">ziglang.org</a> | <a href="https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression">lobsters</a></p>
-<br clear="all" />
-
-<h2>Marginalia Examines Small Website Discoverability Crisis and Proposes Federated Bookmarking</h2>
-<p>Small independent websites face a severe discoverability crisis, as major search engines and automated link aggregators consistently fail to surface them effectively. Centralized platforms and algorithms quickly succumb to manipulation, spam, and clickbait across the HTTP web, leaving independent creators struggling for any meaningful organic traffic.</p><p>To counteract this dead-sea effect, the creator of Marginalia proposes simple federated bookmarking. By encouraging individuals to publish curated personal bookmark lists that can recursively reference other lists, the web can organically rebuild community connections and traffic without relying on algorithmic feeds or resource-heavy directories.</p>
-<p>Dec 22 · <a href="https://www.marginalia.nu/log/19-website-discoverability-crisis">marginalia.nu</a> | <a href="https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis">lobsters</a></p>
 <br clear="all" />
 
 ---
