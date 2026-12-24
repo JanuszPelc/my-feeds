@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-23T23:44:00+00:00</updated>
+  <updated>2026-12-24T11:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Xerox and Printing Stocks Rise Amid Surge in Cyberattacks</title>
+    <link href="https://www.businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12" rel="alternate" />
+    <id>https://www.businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12::v242</id>
+    <published>2026-12-24T11:29:00+00:00</published>
+    <updated>2026-12-24T11:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2c9410616bd8d572a45f77%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12">businessinsider.com</a></small></p><hr/><p>Xerox and other legacy printing companies, including Kodak and HP, experienced significant stock price surges over a five-day period. The market movement follows a sharp increase in AI-powered cyberattacks, which has prompted businesses to explore hybrid analog and digital storage strategies to protect critical data.</p><p>Cloudflare reported a 3,000% increase in incident response calls since December 1, highlighting escalating vulnerabilities driven by autonomous AI threats. In response to widespread hacks affecting financial institutions and government agencies, companies are increasingly turning to traditional paper records and microfilm as secure offline backups.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2c9410616bd8d572a45f77%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 17:03 UTC | #31153 | t11</small>]]></content>
+  </entry>
   <entry>
     <title>Leah Neukirchen Details 14-Step Migration From Gmail</title>
     <link href="https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html" rel="alternate" />
