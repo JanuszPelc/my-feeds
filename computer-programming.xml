@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Gram 3.8.0 Released</title>
+    <link href="https://gram-editor.com/posts/release-3.8.0/" rel="alternate" />
+    <id>https://gram-editor.com/posts/release-3.8.0/::v242</id>
+    <published>2026-12-24T16:43:00+00:00</published>
+    <updated>2026-12-24T16:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fheise.cloudimg.io%2Fv7%2F_www-heise-de_%2Fdownload%2Fmedia%2Fgram-coding-editor%2Fscreenshot-115_1-1-30.png%3Fforce_format%3Davif%2Cwebp%2Cjpeg%26org_if_sml%3D1%26q%3D70%26width%3D1496&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://gram-editor.com/posts/release-3.8.0/">gram-editor.com</a> | <a href="https://lobste.rs/s/pct003/gram_3_8_0_released">lobsters</a></small></p><hr/><p>Gram 3.8.0 has been released, introducing over 400 changes and fixes backported from the Zed code editor over the past year. The update brings improved render performance, JPEG XL and AVIF image viewing support, basic dev container integration, and thermal throttling capabilities to reduce resource usage.</p><p>Several breaking changes accompany the release, including the removal of Mermaid diagram support, updated Vim and Helix keybindings, and shifting Windows installations to use system or user MSI installers. A subsequent 3.8.1 hotfix also addresses a language server configuration screen issue.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fheise.cloudimg.io%2Fv7%2F_www-heise-de_%2Fdownload%2Fmedia%2Fgram-coding-editor%2Fscreenshot-115_1-1-30.png%3Fforce_format%3Davif%2Cwebp%2Cjpeg%26org_if_sml%3D1%26q%3D70%26width%3D1496&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 22:13 UTC | #31197</small>]]></content>
+  </entry>
+  <entry>
     <title>Martin Kirchgessner Details Setup for TPM-Sealed SSH Keys</title>
     <link href="https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html" rel="alternate" />
     <id>https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html::v242</id>

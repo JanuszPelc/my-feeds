@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
   <entry>
+    <title>mGBA 0.11.0 Released with Extended Lua Scripting and Rewritten Linking</title>
+    <link href="https://mgba.io/2026/12/23/mgba-0.11.0/" rel="alternate" />
+    <id>https://mgba.io/2026/12/23/mgba-0.11.0/::v242</id>
+    <published>2026-12-24T16:44:00+00:00</published>
+    <updated>2026-12-24T16:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://mgba.io/2026/12/23/mgba-0.11.0/">mgba.io</a> | <a href="https://lobste.rs/s/zofm3d/mgba_0_11_0">lobsters</a></small></p><hr/><p>The mGBA development team has released version 0.11.0 of the multi-platform emulator, featuring roughly 1,500 changes since the previous major version. Key updates include extended Lua scripting support with new image manipulation, canvas display, and system input capabilities, alongside customized desktop border options for games.</p><p>Additional enhancements comprise a rewritten GBA link play system designed to improve stability, a detailed memory access logger for debugging, and support for game forwarders on Nintendo 3DS and PlayStation Vita. The release also adds numerous bootleg mappers while laying groundwork for future features like netplay.</p><hr/><small>24 Dec 2026, 22:16 UTC | #31198</small>]]></content>
+  </entry>
+  <entry>
     <title>Maven Pet's Collar Sensor Tracks Dogs' Vitals, With an AI Companion to Interpret Them</title>
     <link href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/::v242</id>
@@ -173,14 +181,5 @@
     <updated>2026-12-19T18:01:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fxteink-in-the-hand.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/">techcrunch.com</a> | <a href="https://www.xteink.com/products/xteink-x4-classic-pocket-ereader">xteink.com</a></small></p><hr/><p>The Xteink X4 Classic is a 4.3-inch pocket-sized e-reader featuring a 920mAh battery and physical navigation buttons. Priced affordably, it offers a highly portable reading experience with clear text, though it lacks a front-light, a touchscreen, and a traditional USB-C port, relying instead on a magnetic Pogo connector.</p><p>While marketed as a distraction-free device, its open firmware ecosystem and expansive app store enable extensive customization, including games, widgets, and custom wallpapers. This versatility makes the compact device engaging, though reviewers note it frequently functions more as a customizable second screen than a pure reading tool.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fxteink-in-the-hand.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 23:02 UTC | #30787</small>]]></content>
-  </entry>
-  <entry>
-    <title>TechCrunch Publishes Holiday Travel Gadget Recommendations</title>
-    <link href="https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/::v242</id>
-    <published>2026-12-19T17:25:00+00:00</published>
-    <updated>2026-12-19T17:25:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-at-2.14.18-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/">techcrunch.com</a></small></p><hr/><p>TechCrunch has released a curated selection of travel gadgets and accessories designed to alleviate the stress of holiday journeys, including long-haul flights and road trips. The recommendations focus on improving comfort, organization, device power management, and in-flight entertainment accessibility during seasonal travel.</p><p>The featured items span multiple categories, highlighting products such as the Twelve South AirFly Pro 2 for wireless audio, Apple AirTags for luggage tracking, Anker portable chargers, Amazon Kindle Paperwhite e-readers, Sennheiser wireless headphones, and Epicka universal travel adapters. Several selections feature holiday discounts.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-at-2.14.18-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 22:25 UTC | #30785</small>]]></content>
   </entry>
 </feed>

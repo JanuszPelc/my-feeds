@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Gram 3.8.0 Released</h2>
+<a name="story-31197"><img src="https://wsrv.nl/?url=https%3A%2F%2Fheise.cloudimg.io%2Fv7%2F_www-heise-de_%2Fdownload%2Fmedia%2Fgram-coding-editor%2Fscreenshot-115_1-1-30.png%3Fforce_format%3Davif%2Cwebp%2Cjpeg%26org_if_sml%3D1%26q%3D70%26width%3D1496&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Gram 3.8.0 has been released, introducing over 400 changes and fixes backported from the Zed code editor over the past year. The update brings improved render performance, JPEG XL and AVIF image viewing support, basic dev container integration, and thermal throttling capabilities to reduce resource usage.</p><p>Several breaking changes accompany the release, including the removal of Mermaid diagram support, updated Vim and Helix keybindings, and shifting Windows installations to use system or user MSI installers. A subsequent 3.8.1 hotfix also addresses a language server configuration screen issue.</p>
+<p>Dec 24 · <a href="https://gram-editor.com/posts/release-3.8.0/">gram-editor.com</a> | <a href="https://lobste.rs/s/pct003/gram_3_8_0_released">lobsters</a></p>
+<br clear="all" />
+
 <h2>Martin Kirchgessner Details Setup for TPM-Sealed SSH Keys</h2>
 <a name="story-31192"><img src="https://wsrv.nl/?url=https%3A%2F%2Funcomfyhalomacro.pl%2Fblog%2Fusing-ssh-keys-with-tpm-and-git%2Fadding-ssh-key-as-signing-key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Martin Kirchgessner shares a personal configuration guide for binding SSH keys to a laptop's Trusted Platform Module utilizing Foxboron's ssh-tpm-agent tool. This setup cryptographically ties key pairs to the local hardware, ensuring that exported private keys remain unreadable without direct access to the host machine's physical TPM chip.</p><p>The process requires installing TPM software stacks, configuring systemd socket-activated user units, and generating P-384 elliptic curve key pairs. Kirchgessner also details an advanced workaround utilizing systemd password prompts to securely unlock keys when connecting remotely via SSH during remote terminal sessions lacking graphical interface access.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Futhark Addresses Size-Dependent Type Overflow in Array Unflattening</h2>
 <p>Futhark's size-dependent types permit array dimensions to be derived from expression products, but silent integer overflows can cause dimension calculations to mismatch actual array sizes. Specifically, unflattening a singleton array produced via an overflowed size expression can yield type signatures requiring astronomical element counts.</p><p>To resolve this, the compiler now enforces that an array's total primitive element count must fit within a 64-bit integer. Dynamic runtime checks are inserted into operations like unflatten, array literals, maps, and concatenation, ensuring safety against galactically-sized type signatures without impacting performance on practical workloads.</p>
 <p>Dec 23 · <a href="https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html">futhark-lang.org</a> | <a href="https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with">lobsters</a></p>
-<br clear="all" />
-
-<h2>Aurora Silicon Platform Brings Linux and Windows Support to Apple Silicon Macs</h2>
-<a name="story-31078"><img src="https://wsrv.nl/?url=https%3A%2F%2Faurorasilicon.org%2Fbrand%2Faurora-silicon-mark.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Aurora Silicon is an open-source project that develops Linux installers and kernel adaptations for Apple Silicon Macs. The platform supports various Linux distributions including Fedora, Debian, NixOS, and its flagship desktop Omarchy, enabling users to utilize native hardware features like displays, speakers, and Wi-Fi.</p><p>In addition to its current Linux distribution capabilities, the project is actively developing specialized drivers to enable direct Windows booting on Apple Silicon hardware. Building upon upstream work, the initiative aims to provide broader alternative operating system support across Mac models ranging from the M1 generation onward.</p>
-<p>Dec 23 · <a href="https://aurorasilicon.org/">aurorasilicon.org</a> | <a href="https://news.ycombinator.com/item?id=51006486">hacker news</a></p>
 <br clear="all" />
 
 ---
