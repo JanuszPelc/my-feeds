@@ -46,7 +46,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>McKinsey Implements Controls to Curb Consultants&#x27; AI Token Spending</h2>
 <a name="story-31088"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcosupport.ai%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fstorage.googleapis.com%2Fcosupport-strapi-bucket%2FThe-state-of-AI-in-2025-McKinsey-2025_Desktop-1.png%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>McKinsey is implementing measures to control rising artificial intelligence spending among its consultants, including the introduction of a "token optimizer." The management consultancy took action after internal AI usage surged thirtyfold between January and September, highlighting the financial challenges of widespread enterprise adoption.</p><p>The initiative highlights the broader corporate dilemma of encouraging employees to embrace generative AI tools while managing skyrocketing operational bills. Companies across industries are increasingly searching for ways to monitor consumption and prevent inflated token expenses as usage scales rapidly.</p>
-<p>Dec 23 · <a href="https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b">ft.com</a></p>
+<p>Dec 23 · <a href="https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b">ft.com</a> | <a href="https://news.ycombinator.com/item?id=51036067">hacker news</a></p>
 <br clear="all" />
 
 <h2>Nvidia Reportedly Provided SpaceX Exceptional Discounts and Rebates</h2>

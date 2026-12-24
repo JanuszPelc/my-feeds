@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>discoDSP Updates TED-8, OB-Xd, Discovery Pro, and Corona</h2>
+<a name="story-31168"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedias.audiofanzine.com%2Fimages%2Fnormal%2F3184684.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>discoDSP has released a series of updates for its virtual instruments and effects, including major new features and performance optimizations. TED-8 reaches version 1.7 with a redesigned panel and interactive LFO screens, while OB-Xd version 4.4 introduces an analog-measured SSI2140 four-pole lowpass filter and smoother envelope controls.</p><p>Additional updates include Discovery Pro 9.11 and Corona 7.2, which deliver significant CPU usage reductions and improved wavetable playback. Free text-to-music tool WavePrompt, along with Vertigo, OPL, Retromulator, and Bliss, also receive various stability fixes, enhanced macro controls, and expanded engine options across multiple operating systems.</p>
+<p>Dec 24 · <a href="https://www.kvraudio.com/news/discodsp-updates-ted-8-to-1-7-ob-xd-to-4-4-discovery-pro-to-9-11-corona-to-7-2-and-more-70818?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70818">kvraudio.com</a> | <a href="https://www.discodsp.com/">discodsp.com</a></p>
+<br clear="all" />
+
 <h2>Crave DSP Releases Crave EQ 3 Equalizer Plugin</h2>
 <a name="story-31169"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcrave-eq-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Crave DSP has released Crave EQ 3, a major update to its 32-band parametric equalizer plugin designed for mixing and mastering. Version 3 introduces continuously variable filter slopes across all filter types, an enhanced Transparent phase model, and a newly rescalable interface display.</p><p>The plugin features four distinct phase models—Transparent, Digital, Analog, and Linear—alongside advanced routing options like directional EQ and an integrated spectrum analyzer. It is available in VST, VST3, AU, and AAX formats, with free upgrades provided for existing registered users.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31022"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fberghain%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An independent online archive named Klubnacht ID has compiled thousands of track identifications from Berlin’s Berghain and Panorama Bar. The searchable database aggregates over 5,200 tracks across more than 200 weekend events, drawing data primarily from community discussions on the Reddit forum r/Berghain_Community since 2016.</p><p>Users can filter entries by year, month, weekend, or specific club floor, viewing details like artist, label, and Spotify availability. Because Berghain enforces a strict photography and recording ban, the crowd-sourced archive provides a unique, community-driven record of music played during the club's long weekend events.</p>
 <p>Dec 22 · <a href="https://musictech.com/news/music/the-id-hunt-just-became-far-easier-for-berghain-attendees/">musictech.com</a> | <a href="https://klubnacht-id.com/">klubnacht-id.com</a></p>
-<br clear="all" />
-
-<h2>Manifest Audio Releases Free Filtra Filter Plugin</h2>
-<a name="story-31024"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1cmwnF-JgmU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Manifest Audio has released Filtra, a free filter plugin for macOS, Windows, and Linux that allows users to play non-melodic audio sources like snare samples as melodic instruments via MIDI. The plugin operates in Comb, Filter, and Vowel modes, offering self-oscillation, vowel shifting, and real-time scale snapping.</p><p>Filtra includes 75 built-in scales and supports custom Scala tuning files, allowing users to synchronize keys and tunings with other Manifest Audio sonification tools. Additionally, producers can control filter parameters using external MIDI, OSC messages, or the iOS-based Data Tap application for motion-controlled live manipulation.</p>
-<p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/">bedroomproducersblog.com</a> | <a href="https://manifest.audio/filtra">manifest.audio</a></p>
 <br clear="all" />
 
 ---
