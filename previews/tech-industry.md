@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon Drops Luca Guadagnino&#x27;s Sam Altman Biopic &#x27;Artificial&#x27;</h2>
+<a name="story-31157"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechiexpert.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fbiopic-artificial-amazon-mgm-drop.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon MGM Studios has dropped the release of Artificial, a $45 million biographical film directed by Luca Guadagnino that offers a critical portrayal of OpenAI Chief Executive Sam Altman. Following a viewing by Amazon CEO Andy Jassy and studio chief Mike Hopkins, the company decided against distributing the project.</p><p>The decision follows Amazon's substantial financial partnership and investment relationship with OpenAI. Although the unflattering depiction of Altman conflicted with these corporate ties, the feature was quickly picked up by a smaller independent studio to ensure its eventual theatrical and public release.</p>
+<p>Dec 24 · <a href="https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Singapore to File Criminal Charges Against Megaspeed in Nvidia Chip Smuggling Probe</h2>
 <a name="story-31146"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fstandard%2F999%2Fcpsprodpb%2F9823%2Flive%2F0c0dc7c0-23f7-11f1-95ac-87c498222a64.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Singapore prosecutors plan to file criminal charges on December 28 against Megaspeed International, the company at the center of a high-profile Nvidia chip-smuggling scandal. Court records indicate that the firm faces two counts under the nation's Confiscation of Benefits Act concerning benefits derived from alleged criminal conduct.</p><p>The impending legal action follows an extensive international investigation into the illegal export of restricted Nvidia artificial intelligence hardware to China. Singapore previously appointed an inspector to examine Megaspeed and related entities, echoing parallel United States enforcement measures against executives involved in the supply chain.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31025"><img src="https://wsrv.nl/?url=https%3A%2F%2Failerondaily.com%2Fwp-content%2Fuploads%2F2026%2F12%2FRW2ExRs1U3o-3-1536x864.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia Corp. Chief Executive Officer Jensen Huang stated during a podcast appearance that he has worked with the company's board to establish an emergency succession plan. He explained that the arrangement involves an interim chief operating team designed to manage operations if he were to experience a sudden emergency.</p><p>While Huang did not name a single individual as his definitive heir, the remarks offer new insight into governance preparations for the chipmaker. The leadership continuity plan addresses long-running questions from investors about succession for the prominent executive who built the company into an artificial intelligence powerhouse.</p>
 <p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>AI Model Costs Drive Negative Gross Margins for Startups Like Perplexity and Harvey</h2>
-<a name="story-31006"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdyd911kmh%2Fimage%2Fupload%2Fv1676548361%2FOpen_AI_Google_AI_Data_Science_85ec99c14b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>High infrastructure expenses associated with foundation models from OpenAI and Anthropic pushed prominent artificial intelligence startups, including Sierra, Harvey, Perplexity, and Rogo, into negative gross margins during 2026. Financial disclosures reveal that heavy compute usage severely strained balance sheets before several firms adapted their infrastructure.</p><p>While companies such as Sierra, Harvey, and Perplexity managed to eventually reverse these losses and achieve positive margins by optimizing their operations or adopting alternative models, others like Rogo continued facing steep compute-related deficits. The financial strain highlights the economic hurdles young artificial intelligence enterprises encounter as they scale.</p>
-<p>Dec 22 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
