@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>ByteDance AI Head Wu Yonghui Leaves Company Following Leadership Restructuring</h2>
+<p>Wu Yonghui, the former Google DeepMind researcher who joined ByteDance in 2025 to lead its foundational AI research unit Seed, is leaving the company. His departure follows a recent leadership shakeup in which ByteDance CEO Liang Rubo took direct charge of the company's AI model division.</p><p>The leadership transition comes as ByteDance places increased emphasis on the commercialization and development of its proprietary Seed models. While CEO Liang now directly oversees the AI model division, Wu's exit highlights ongoing executive shifts within major Chinese technology firms navigating the competitive artificial intelligence landscape.</p>
+<p>Dec 24 · <a href="https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Amanda Silberling Reviews 2026 Tech Industry Chaos and AI Trends</h2>
 <a name="story-31179"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F12%2F22%2Fb4%2F1222b406b71f508e4a6e4a57b905b409.jpg%3Fnii%3Dt&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch columnist Amanda Silberling reviews the chaotic and unsettling developments across the technology sector in 2026, highlighting escalating tensions between artificial intelligence labs and the military, severe autonomous agent incidents, and high-profile executive scandals that defined an increasingly stressful year.</p><p>While pervasive surveillance and aggressive data center expansions left many feeling powerless, the essay notes growing consumer resistance and creative pushes for retro technology, encouraging individuals to reclaim their personal agency against unbridled big tech growth as the industry enters 2027.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31104"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flucid-uber-assembly-marriage.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Lucid has shipped its first batch of production-ready Gravity robotaxis from its Casa Grande, Arizona factory to California for Uber's upcoming autonomous ride-hailing service. The vehicles share a manufacturing line with consumer EVs, utilizing built-in redundant systems that eliminated the need for major structural modifications.</p><p>After initial manufacturing, the vehicles are outfitted with Nuro-developed sensor hardware and autonomy computers at a secondary facility in Coolidge. Uber and Nuro are currently testing the driverless fleet in the San Francisco Bay Area, aiming for a public launch offering free rides in the first quarter of 2027.</p>
 <p>Dec 23 · <a href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Sergey Levine on General-Purpose Robotics and Reinforcement Learning</h2>
-<a name="story-31075"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%218wSC%21%2Cw_1200%2Ch_600%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F173427890%2Fbb23b2a7-219d-463e-9f5d-164721ef56d3%2Ftranscoded-1758898981.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sergey Levine, UC Berkeley professor and Physical Intelligence co-founder, discusses the future of general-purpose robotics, reinforcement learning, and simulation limitations with podcaster Dwarkesh Patel. They examine whether major AI labs will dominate robotics and how physical world experience differs from digital data generation.</p><p>Levine argues that while simulation is helpful, robots ultimately require real-world outcome training and data from deployed hardware. He also suggests initial robotics deployments will target high-value industrial tasks like data center wiring rather than consumer household automation, mirroring how software early impacts differed from white-collar replacement.</p>
-<p>Dec 23 · <a href="https://www.dwarkesh.com/p/sergey-levine-2">dwarkesh.com</a></p>
 <br clear="all" />
 
 ---
