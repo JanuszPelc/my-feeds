@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>DAZN Explores Sale, Merger, or IPO Amid Strategic Review</h2>
+<a name="story-31125"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.fightweek.com%2Fwp-content%2Fgallery%2Fpress-conference-notes-dazn-and-top-rank-sign-multi-year-rights-deal%2FTR-DAZN8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sports streaming platform DAZN is exploring strategic options including a potential sale, merger, or initial public offering, according to people familiar with the matter. Additionally, the company is engaged in commercial partnership discussions with entertainment giant Disney as it evaluates its future trajectory.</p><p>Backed by British-American billionaire Len Blavatnik, sports streaming platform DAZN achieved a £16 billion valuation earlier this year. Despite this high standing, the company has incurred substantial financial losses, prompting leadership to weigh major structural alternatives to sustain its broadcast operations.</p>
+<p>Dec 23 · <a href="https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Streamer xQc Faces Backlash After AI-Cloning Indie Game Basement to the Sky</h2>
 <a name="story-31107"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassetsio.gnwcdn.com%2Fbasement-to-the-sky-screen-1.jpg%3Fwidth%3D570%26quality%3D85%26format%3Djpg%26dpr%3D3%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Streamer Félix "xQc" Lengyel faced significant backlash after using generative AI to create a clone of the unreleased indie game Basement to the Sky during a live broadcast. The developer of the physics-based rocket-building project expressed stress and concern that mass-market copycats could ruin the unreleased game's release window.</p><p>The incident highlights a growing trend where solo developers withhold demos or gameplay footage due to fears of rapid AI cloning. Industry figures criticized the stream's encouragement of content theft, while critics note that platform holders like Valve place the responsibility onto creators to protect their games from automated replication.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30824"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fcdn.freshdesk.com%2Fdata%2Fhelpdesk%2Fattachments%2Fproduction%2F65002281971%2Foriginal%2F9cgQmXYSP2eq3zwZZa3Zc4-T7eFyjOIwqg.png%3F1602857051&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Video essayist Hbomberguy explores the history and cultural impact of Adobe Flash Player, detailing how its widespread adoption shaped early internet animation and web gaming. The video examines Adobe's decision to discontinue support for Flash in 2020 and the subsequent obsolescence of tools relied upon by digital creators.</p><p>The discussion expands into a broader critique of corporate consolidation within the creative software industry. It highlights how companies like Adobe leverage subscription models, algorithmic tutorials, and proprietary formats to maintain dominance, leaving independent artists vulnerable to sudden changes in essential software tools.</p>
 <p>Dec 20 · <a href="https://www.youtube.com/watch?v=5Xhs11FMI0w">youtube.com</a> | <a href="https://lobste.rs/s/r0swnt/adobe_must_die">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50973035">hacker news</a></p>
-<br clear="all" />
-
-<h2>Essay Examines Tech Consumerism and Smartphone Longevity</h2>
-<a name="story-30822"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fiphone%2Fcompare%2Fak%2Fimages%2Fmeta%2Fcompare__duu5jgjx6fue_og.png%3F202510061603&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A personal essay examines American consumer culture by reflecting on the author's long-term use of an aging iPhone 8. Despite frequent drops and social pressure to upgrade, the device continues to function for basic communication, highlighting pervasive cultural expectations around constant technology replacement.</p><p>The author contrasts this consumerism with practices focused on keeping necessities until failure. Although resistant to high replacement costs, the author notes that an upgrade will soon become necessary due to impending security vulnerabilities and the termination of software support for older devices.</p>
-<p>Dec 20 · <a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">tadaima.bearblog.dev</a> | <a href="https://news.ycombinator.com/item?id=50964784">hacker news</a></p>
 <br clear="all" />
 
 ---
