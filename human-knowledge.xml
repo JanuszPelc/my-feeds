@@ -3,7 +3,7 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-24T19:08:00+00:00</updated>
+  <updated>2026-12-24T20:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
   <entry>
@@ -11,9 +11,9 @@
     <link href="https://www.fermionresearch.com/research/neutrino-2/" rel="alternate" />
     <id>https://www.fermionresearch.com/research/neutrino-2/::v242</id>
     <published>2026-12-24T06:02:00+00:00</published>
-    <updated>2026-12-24T19:08:00+00:00</updated>
+    <updated>2026-12-24T20:19:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2605.07721v1%2Ffigures%2Fmethod-inference.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.fermionresearch.com/research/neutrino-2/">fermionresearch.com</a> | <a href="https://news.ycombinator.com/item?id=51033885">hacker news</a></small></p><hr/><p>Fermion Research has introduced Neutrino-2, a 26.4-billion-parameter looped reasoning model compressed elevenfold down to 4.8 gigabytes. The architecture retains 98.8 percent of the official release's accuracy across nine standard evaluation benchmarks while successfully executing all test prompts without triggering any repetition loops.</p><p>Built upon Thinking Machines Lab's Inkling-2-Mini, Neutrino-2 achieves high intelligence density and rapid inference speeds. It delivers over one hundred tokens per second on a fanless MacBook Air utilizing custom Metal 4 kernels and serves 2,073 tokens per second on an NVIDIA H100 hardware accelerator.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2605.07721v1%2Ffigures%2Fmethod-inference.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 15:55 UTC | #31177 | h41</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.fermionresearch.com/research/neutrino-2/">fermionresearch.com</a> | <a href="https://news.ycombinator.com/item?id=51033885">hacker news</a></small></p><hr/><p>Fermion Research has introduced Neutrino-2, a 26.4-billion-parameter looped reasoning model compressed elevenfold down to 4.8 gigabytes. The architecture retains 98.8 percent of the official release's accuracy across nine standard evaluation benchmarks while successfully executing all test prompts without triggering any repetition loops.</p><p>Built upon Thinking Machines Lab's Inkling-2-Mini, Neutrino-2 achieves high intelligence density and rapid inference speeds. It delivers over one hundred tokens per second on a fanless MacBook Air utilizing custom Metal 4 kernels and serves 2,073 tokens per second on an NVIDIA H100 hardware accelerator.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2605.07721v1%2Ffigures%2Fmethod-inference.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 15:55 UTC | #31177 | h45</small>]]></content>
   </entry>
   <entry>
     <title>2026 Dinosaur Research Roundup: New Species, Cryptic Velociraptors and Claimed Fossilised Blood Cells</title>
