@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Fracture Sounds Releases Blueprint: Angelic Choir Free Kontakt 8 Player Library</h2>
+<a name="story-31182"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FFXLv9EipK2M%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Fracture Sounds has released Blueprint: Angelic Choir, a free vocal ensemble instrument designed for the free Kontakt 8 Player. The library features the voices of eight sopranos and altos performing sustained vowels in 'Ohh' and 'Ahh' articulations across two dynamic layers.</p><p>The instrument includes three distinct atmosphere layers named Soul, Relic, and Radiance, along with onboard controls for dynamics, colour, stereo width, and reverb. This release marks the 30th entry in the developer's Blueprint series of free virtual instruments.</p>
+<p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/fracture-sounds-blueprint-angelic-choir/">bedroomproducersblog.com</a> | <a href="https://fracturesounds.com/product/blueprint-angelic-choir/">fracturesounds.com</a></p>
+<br clear="all" />
+
 <h2>Karanyi Sounds Offers Polyscape Analogue MK2 Free for Limited Time</h2>
 <a name="story-31183"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fpolyscape-analogue-mk2.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Karanyi Sounds is currently offering its Polyscape Analogue MK2 virtual synthesizer plugin for free for a limited time. Normally retailing for a fee, the instrument can be obtained at no cost by applying a specific promotional discount code during checkout on the developer's official online store.</p><p>Polyscape Analogue MK2 is designed for creating lush pads, keys, basses, and cinematic soundscapes by layering rare analog and modular hardware synth sources. The plugin features multiple synth modules, a dedicated sub layer, vintage DSP effects, a preset browser with tags, and a fully resizable user interface.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31036"><img src="https://wsrv.nl/?url=https%3A%2F%2Fclarkaudio.com%2Fwp-content%2Fuploads%2F2026%2F04%2FAll-access-2026-1-1024x663.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bedroom Producers Blog has announced its annual New Year giveaway, offering participants the chance to win a lifetime license for the FL Studio All Plugins Edition, alongside software enhancers and cinematic sound bundles. Entrants are required to leave a comment with their platform suggestions to participate.</p><p>In addition to the grand prize drawing, all visitors can immediately download a complimentary sample collection featuring 320 sounds sourced from the JoMoX AirBase 99 drum module, courtesy of Beat Magazine. The promotion concludes at the end of December 2027.</p>
 <p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/bpb-new-year-giveaway-2026/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>Intelligent Sounds &amp; Music Updates BazzISM Drum Synth to v2.5.6, Ending 32-bit Support</h2>
-<a name="story-31052"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fbazzism_main.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The update lets users remove an envelope control by double-clicking it, adds a bright hover frame around envelope controls, lowers demo noise from -36 dB to -54 dB, and ends 32-bit support. Two envelope bugs are fixed, including a previous double click that added a new control instead of deleting one and odd behaviour after removing a control from a full envelope.</p><p>BazzISM is a kick and drum synth plugin long used for hardstyle and electronic bass drums, released as shareware with a limited demo. KVR's developer listing still shows version 2.5.5, and the developer's site www.ismism.de hosts the update. This is the final release for 32-bit hosts, so users of legacy DAW setups should remain on 2.5.5.</p>
-<p>Dec 22 · <a href="https://www.kvraudio.com/news/intelligent-sounds-and-music-updates-bazzism-to-v2-5-6-70773?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70773">kvraudio.com</a> | <a href="https://www.ismism.de/BazzISM.htm">ismism.de</a></p>
 <br clear="all" />
 
 ---
