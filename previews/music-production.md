@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Crave DSP Releases Crave EQ 3 Equalizer Plugin</h2>
+<a name="story-31169"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcrave-eq-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Crave DSP has released Crave EQ 3, a major update to its 32-band parametric equalizer plugin designed for mixing and mastering. Version 3 introduces continuously variable filter slopes across all filter types, an enhanced Transparent phase model, and a newly rescalable interface display.</p><p>The plugin features four distinct phase models—Transparent, Digital, Analog, and Linear—alongside advanced routing options like directional EQ and an integrated spectrum analyzer. It is available in VST, VST3, AU, and AAX formats, with free upgrades provided for existing registered users.</p>
+<p>Dec 24 · <a href="https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70823">kvraudio.com</a> | <a href="https://cravedsp.com/crave-eq">cravedsp.com</a></p>
+<br clear="all" />
+
 <h2>Surge Synth Team Updates Surge XT and OB-Xf and Re-releases SpectrumWorx</h2>
 <a name="story-31161"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwtse.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Surge Synth Team has released version 1.4 of its Surge XT hybrid synthesizer, version 1.1 of the OB-Xf plugin, and version 3.0 of the spectral effect SpectrumWorx. All three open-source audio tools add expanded platform support, accessibility enhancements, and modernized interfaces across Windows, macOS, and Linux systems.</p><p>Surge XT 1.4 introduces a Lua-powered wavetable script editor, new delay and convolution effects, and expanded MPE capabilities. OB-Xf 1.1 adds full MPE integration with a per-voice modulation matrix and OB-Xd patch importing, while the newly open-sourced SpectrumWorx features a vectorized interface and full host automation.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31024"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1cmwnF-JgmU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Manifest Audio has released Filtra, a free filter plugin for macOS, Windows, and Linux that allows users to play non-melodic audio sources like snare samples as melodic instruments via MIDI. The plugin operates in Comb, Filter, and Vowel modes, offering self-oscillation, vowel shifting, and real-time scale snapping.</p><p>Filtra includes 75 built-in scales and supports custom Scala tuning files, allowing users to synchronize keys and tunings with other Manifest Audio sonification tools. Additionally, producers can control filter parameters using external MIDI, OSC messages, or the iOS-based Data Tap application for motion-controlled live manipulation.</p>
 <p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/">bedroomproducersblog.com</a> | <a href="https://manifest.audio/filtra">manifest.audio</a></p>
-<br clear="all" />
-
-<h2>Seven Free Audio Plugins Available Over Christmas 2026</h2>
-<p>Bedroom Producers Blog's December 22 roundup lists seven plugins still free for the holidays, each with an offer end date and a link to the developer's page: Waves Curves Equator (until December 23), Mercurial Tones Blink (December 25), Universal Audio Topline Vocal Tune (December 31), Rast Sound Mad Filter 2 (about three weeks), GForce OB-EZ (until January 12, 2027), and Mastering The Mix BASSROOM and Nail The Mix FreqSniper, both without stated end dates.</p><p>Several offers expire within days of publication, so Curves Equator and Blink are the most time-sensitive. BASSROOM is tied to a Seidl collaboration page, while FreqSniper's undated availability makes it a candidate to keep after the holidays. A related BPB post from December 17 covers formerly paid plugins that went free during 2026.</p>
-<p>Dec 22 · <a href="https://bedroomproducersblog.com/2026/12/22/christmas-freebies-2026/">bedroomproducersblog.com</a></p>
 <br clear="all" />
 
 ---

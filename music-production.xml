@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-24T10:59:00+00:00</updated>
+  <updated>2026-12-24T11:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Crave DSP Releases Crave EQ 3 Equalizer Plugin</title>
+    <link href="https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70823" rel="alternate" />
+    <id>https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70823::v242</id>
+    <published>2026-12-24T11:27:00+00:00</published>
+    <updated>2026-12-24T11:27:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcrave-eq-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70823">kvraudio.com</a> | <a href="https://cravedsp.com/crave-eq">cravedsp.com</a></small></p><hr/><p>Crave DSP has released Crave EQ 3, a major update to its 32-band parametric equalizer plugin designed for mixing and mastering. Version 3 introduces continuously variable filter slopes across all filter types, an enhanced Transparent phase model, and a newly rescalable interface display.</p><p>The plugin features four distinct phase models—Transparent, Digital, Analog, and Linear—alongside advanced routing options like directional EQ and an integrated spectrum analyzer. It is available in VST, VST3, AU, and AAX formats, with free upgrades provided for existing registered users.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcrave-eq-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 16:36 UTC | #31169</small>]]></content>
+  </entry>
   <entry>
     <title>Surge Synth Team Updates Surge XT and OB-Xf and Re-releases SpectrumWorx</title>
     <link href="https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70731" rel="alternate" />
