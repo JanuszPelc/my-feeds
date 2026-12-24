@@ -364,12 +364,4 @@
     <updated>2026-12-20T01:10:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://project-elyx.github.io/ATor/">project-elyx.github.io</a> | <a href="https://news.ycombinator.com/item?id=50955002">hacker news</a></small></p><hr/><p>ATor is a live health dashboard designed to monitor the torrent swarm of Anna's Archive. The tool tracks torrent states across categories such as dead, critical, endangered, and healthy, providing real-time data to help users identify vulnerable files and support archive preservation efforts.</p><p>The platform includes a seed generator that calculates the most critical torrents fitting a user's available disk space. Users can copy magnet links directly from the interface to seed files in clients like qBittorrent, while contributors can update swarm data by running the open-source Python scraper script.</p><hr/><small>19 Dec 2026, 04:04 UTC | #30760 | h85</small>]]></content>
   </entry>
-  <entry>
-    <title>Google AI Researcher Neel Nanda Resigns Over Safety Concerns</title>
-    <link href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown" rel="alternate" />
-    <id>https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown::v242</id>
-    <published>2026-12-19T08:57:00+00:00</published>
-    <updated>2026-12-19T11:17:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yo4qz1/leading_google_ai_researcher_resigns_warning_of/">r/technology</a></small></p><hr/><p>Neel Nanda, a lead researcher on Google DeepMind’s mechanistic interpretability team, has resigned from the company. He warned that the artificial intelligence industry is advancing too rapidly and risks triggering an "AI Chernobyl" incident if safety mechanisms fail to keep pace with model development.</p><p>Nanda has joined the California-based AI risk-evaluation non-profit Metr to work on model assessments. While rejecting fatalistic views of an inevitable apocalypse, he advocates for pacing industry development to allow sufficient time for proper safety research, regulation, and effective oversight regarding increasingly autonomous AI agents.</p><hr/><small>19 Dec 2026, 08:57 UTC | #30741 | t90</small>]]></content>
-  </entry>
 </feed>
