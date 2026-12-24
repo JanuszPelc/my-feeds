@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Streamer xQc Faces Backlash After AI-Cloning Indie Game Basement to the Sky</h2>
+<a name="story-31107"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassetsio.gnwcdn.com%2Fbasement-to-the-sky-screen-1.jpg%3Fwidth%3D570%26quality%3D85%26format%3Djpg%26dpr%3D3%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Streamer Félix "xQc" Lengyel faced significant backlash after using generative AI to create a clone of the unreleased indie game Basement to the Sky during a live broadcast. The developer of the physics-based rocket-building project expressed stress and concern that mass-market copycats could ruin the unreleased game's release window.</p><p>The incident highlights a growing trend where solo developers withhold demos or gameplay footage due to fears of rapid AI cloning. Industry figures criticized the stream's encouragement of content theft, while critics note that platform holders like Valve place the responsibility onto creators to protect their games from automated replication.</p>
+<p>Dec 23 · <a href="https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky">eurogamer.net</a> | <a href="https://www.reddit.com/r/IndieDev/comments/1yqw4m0/xqc_played_my_unreleased_games_demo_and_now_he/">reddit.com</a></p>
+<br clear="all" />
+
 <h2>Pornhub Owner Aylo Faces Default and Potential Takeover by Former Owner Bernd Bergmair</h2>
 <a name="story-31091"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.adhocnews.it%2Fwp-content%2Fuploads%2F2021%2F05%2FBernd-Bergmair-1280x720-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Forbes investigation reveals that Aylo, the parent company of Pornhub, is currently in default and facing massive potential damages from ongoing lawsuits. Legal documents indicate that former owner and creditor Bernd Bergmair could potentially reacquire control of the business by 2027 through pre-arranged financial structures.</p><p>The company formerly known as MindGeek was acquired by private equity firm Ethical Capital Partners in 2023 under an installment sale agreement. As Aylo struggles with mounting legal liabilities and regulatory pressures globally, the looming 2027 deadline highlights the precarious financial standing of the adult entertainment giant.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30822"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fiphone%2Fcompare%2Fak%2Fimages%2Fmeta%2Fcompare__duu5jgjx6fue_og.png%3F202510061603&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A personal essay examines American consumer culture by reflecting on the author's long-term use of an aging iPhone 8. Despite frequent drops and social pressure to upgrade, the device continues to function for basic communication, highlighting pervasive cultural expectations around constant technology replacement.</p><p>The author contrasts this consumerism with practices focused on keeping necessities until failure. Although resistant to high replacement costs, the author notes that an upgrade will soon become necessary due to impending security vulnerabilities and the termination of software support for older devices.</p>
 <p>Dec 20 · <a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">tadaima.bearblog.dev</a> | <a href="https://news.ycombinator.com/item?id=50964784">hacker news</a></p>
-<br clear="all" />
-
-<h2>Xteink X4 Classic Pocket E-Reader Reviewed</h2>
-<a name="story-30787"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fxteink-in-the-hand.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Xteink X4 Classic is a 4.3-inch pocket-sized e-reader featuring a 920mAh battery and physical navigation buttons. Priced affordably, it offers a highly portable reading experience with clear text, though it lacks a front-light, a touchscreen, and a traditional USB-C port, relying instead on a magnetic Pogo connector.</p><p>While marketed as a distraction-free device, its open firmware ecosystem and expansive app store enable extensive customization, including games, widgets, and custom wallpapers. This versatility makes the compact device engaging, though reviewers note it frequently functions more as a customizable second screen than a pure reading tool.</p>
-<p>Dec 19 · <a href="https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/">techcrunch.com</a> | <a href="https://www.xteink.com/products/xteink-x4-classic-pocket-ereader">xteink.com</a></p>
 <br clear="all" />
 
 ---
