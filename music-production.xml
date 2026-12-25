@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-24T17:10:00+00:00</updated>
+  <updated>2026-12-25T07:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Xfer Records Releases Shrub Free Wavetable Synthesizer VST3 Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/::v242</id>
+    <published>2026-12-25T07:46:00+00:00</published>
+    <updated>2026-12-25T07:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsynthanatomy.com%2Fwp-content%2Fuploads%2F2026%2F11%2FXfer-Records-Shrub-plugin-vst3-plugin-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/">bedroomproducersblog.com</a> | <a href="https://shrub.audio/plugin/">shrub.audio</a></small></p><hr/><p>Xfer Records has re-released Shrub, a free wavetable synthesizer plugin that serves as a lightweight alternative to Serum. Available as a VST3 download for Windows, macOS, and Linux, the instrument features two wavetable oscillators, a sub-oscillator, a noise generator, and Serum effects.</p><p>Originally developed as firmware for the M-VAVE FM-1 hardware synthesizer, Shrub now includes a 12-voice drum machine, a 303-style bass synth, and support for browsing Serum 1 factory presets via a web editor. Users can download the plugin directly from the official Shrub website without creating an account.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsynthanatomy.com%2Fwp-content%2Fuploads%2F2026%2F11%2FXfer-Records-Shrub-plugin-vst3-plugin-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 12:49 UTC | #31214</small>]]></content>
+  </entry>
   <entry>
     <title>Eleven Free Native Linux Audio Plugins Highlighted for 2026</title>
     <link href="https://bedroomproducersblog.com/2026/12/24/linux-plugins-2026/" rel="alternate" />
