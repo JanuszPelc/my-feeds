@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Ircdocs.horse Documentation Platform Provides Comprehensive IRC Protocol Resources</title>
+    <link href="https://ircdocs.horse/" rel="alternate" />
+    <id>https://ircdocs.horse/::v242</id>
+    <published>2026-12-25T08:14:00+00:00</published>
+    <updated>2026-12-25T08:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ircdocs.horse/">ircdocs.horse</a> | <a href="https://lobste.rs/s/zkkjzg/irc_docs_links">lobsters</a></small></p><hr/><p>Ircdocs.horse is a specialized online platform dedicated to creating, collecting, and presenting comprehensive information and documentation regarding the Internet Relay Chat protocol. The site serves as a centralized hub for developers and administrators seeking accurate technical references for network communication standards.</p><p>The platform features multiple distinct sections, including modern base specifications, definitions for numerics and modes, real-world statistics on IRC protocol support, and documentation detailing outdated or misleading standards. These resources aim to clarify protocol implementation details and track software compatibility across different network deployments.</p><hr/><small>25 Dec 2026, 15:41 UTC | #31226</small>]]></content>
+  </entry>
+  <entry>
     <title>David Thompson Details HTML Rendering with SXML and GNU Guile</title>
     <link href="https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html" rel="alternate" />
     <id>https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html::v242</id>
