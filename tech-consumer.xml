@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-24T20:57:00+00:00</updated>
+  <updated>2026-12-25T08:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Retro Games THEA1200 Reviewed from a Power User Perspective</title>
+    <link href="https://datagubbe.se/emu1200/" rel="alternate" />
+    <id>https://datagubbe.se/emu1200/::v242</id>
+    <published>2026-12-25T08:19:00+00:00</published>
+    <updated>2026-12-25T08:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdatagubbe.se%2Femu1200%2Fpix%2F1200box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://datagubbe.se/emu1200/">datagubbe.se</a> | <a href="https://lobste.rs/s/de2kev/thea1200_from_power_user_s_perspective">lobsters</a></small></p><hr/><p>A reviewer tests Retro Games' THEA1200, a full-size replica of the Commodore Amiga 1200 released in late 2025. Evaluated from a productivity and power user perspective, the machine includes an authentic-feeling keyboard, a bundled mouse and gamepad, and dual emulation modes for gaming and Workbench desktop use.</p><p>The review highlights several drawbacks, including the omission of an AC adapter, a wobbly HDMI port, a weak selection of pre-installed games lacking Amiga 1200 blockbusters, and poor display scaling options that make native PAL resolutions blurry on modern monitors, resulting in a disappointing experience for extended productivity tasks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatagubbe.se%2Femu1200%2Fpix%2F1200box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 17:23 UTC | #31229</small>]]></content>
+  </entry>
   <entry>
     <title>mGBA 0.11.0 Released with Extended Lua Scripting and Rewritten Linking</title>
     <link href="https://mgba.io/2026/12/23/mgba-0.11.0/" rel="alternate" />
@@ -172,14 +181,5 @@
     <updated>2026-12-21T00:46:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fiphone%2Fcompare%2Fak%2Fimages%2Fmeta%2Fcompare__duu5jgjx6fue_og.png%3F202510061603&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">tadaima.bearblog.dev</a> | <a href="https://news.ycombinator.com/item?id=50964784">hacker news</a></small></p><hr/><p>A personal essay examines American consumer culture by reflecting on the author's long-term use of an aging iPhone 8. Despite frequent drops and social pressure to upgrade, the device continues to function for basic communication, highlighting pervasive cultural expectations around constant technology replacement.</p><p>The author contrasts this consumerism with practices focused on keeping necessities until failure. Although resistant to high replacement costs, the author notes that an upgrade will soon become necessary due to impending security vulnerabilities and the termination of software support for older devices.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.apple.com%2Fv%2Fiphone%2Fcompare%2Fak%2Fimages%2Fmeta%2Fcompare__duu5jgjx6fue_og.png%3F202510061603&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 11:14 UTC | #30822 | h30</small>]]></content>
-  </entry>
-  <entry>
-    <title>Xteink X4 Classic Pocket E-Reader Reviewed</title>
-    <link href="https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/::v242</id>
-    <published>2026-12-19T18:01:00+00:00</published>
-    <updated>2026-12-19T18:01:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fxteink-in-the-hand.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/">techcrunch.com</a> | <a href="https://www.xteink.com/products/xteink-x4-classic-pocket-ereader">xteink.com</a></small></p><hr/><p>The Xteink X4 Classic is a 4.3-inch pocket-sized e-reader featuring a 920mAh battery and physical navigation buttons. Priced affordably, it offers a highly portable reading experience with clear text, though it lacks a front-light, a touchscreen, and a traditional USB-C port, relying instead on a magnetic Pogo connector.</p><p>While marketed as a distraction-free device, its open firmware ecosystem and expansive app store enable extensive customization, including games, widgets, and custom wallpapers. This versatility makes the compact device engaging, though reviewers note it frequently functions more as a customizable second screen than a pure reading tool.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fxteink-in-the-hand.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>19 Dec 2026, 23:02 UTC | #30787</small>]]></content>
   </entry>
 </feed>

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Retro Games THEA1200 Reviewed from a Power User Perspective</h2>
+<a name="story-31229"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatagubbe.se%2Femu1200%2Fpix%2F1200box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A reviewer tests Retro Games' THEA1200, a full-size replica of the Commodore Amiga 1200 released in late 2025. Evaluated from a productivity and power user perspective, the machine includes an authentic-feeling keyboard, a bundled mouse and gamepad, and dual emulation modes for gaming and Workbench desktop use.</p><p>The review highlights several drawbacks, including the omission of an AC adapter, a wobbly HDMI port, a weak selection of pre-installed games lacking Amiga 1200 blockbusters, and poor display scaling options that make native PAL resolutions blurry on modern monitors, resulting in a disappointing experience for extended productivity tasks.</p>
+<p>Dec 25 · <a href="https://datagubbe.se/emu1200/">datagubbe.se</a> | <a href="https://lobste.rs/s/de2kev/thea1200_from_power_user_s_perspective">lobsters</a></p>
+<br clear="all" />
+
 <h2>mGBA 0.11.0 Released with Extended Lua Scripting and Rewritten Linking</h2>
 <p>The mGBA development team has released version 0.11.0 of the multi-platform emulator, featuring roughly 1,500 changes since the previous major version. Key updates include extended Lua scripting support with new image manipulation, canvas display, and system input capabilities, alongside customized desktop border options for games.</p><p>Additional enhancements comprise a rewritten GBA link play system designed to improve stability, a detailed memory access logger for debugging, and support for game forwarders on Nintendo 3DS and PlayStation Vita. The release also adds numerous bootleg mappers while laying groundwork for future features like netplay.</p>
 <p>Dec 24 · <a href="https://mgba.io/2026/12/23/mgba-0.11.0/">mgba.io</a> | <a href="https://lobste.rs/s/zofm3d/mgba_0_11_0">lobsters</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30927"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi1.ytimg.com%2Fvi%2FxsOHDYdvl1Y%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Innersloth co-founder Forest Willard and communications director Victoria Tran shared insights into indie game funding and publishing contracts during a conference presentation. They discussed how typical publishing agreements heavily favor publishers through high recoup thresholds and perpetual revenue shares, urging developers to arm themselves with knowledge during negotiations.</p><p>The speakers also detailed the operations of Outersloth, the indie game fund established using revenue from Among Us. Outersloth operates with a lean team and a fixed budget, partnering with other developers to fund multiple smaller titles while keeping contract terms simple and transparent for creators.</p>
 <p>Dec 21 · <a href="https://www.youtube.com/watch?v=xsOHDYdvl1Y">youtube.com</a> | <a href="https://www.innersloth.com/outersloth/">innersloth.com</a></p>
-<br clear="all" />
-
-<h2>AlphaTheta HDJ-F5 and HDJ-C5 DJ Headphones Review</h2>
-<a name="story-30899"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fhdj-f5-hdj-c5-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>MusicTech's review of AlphaTheta's two new DJ headphones finds both sonically capable — 40mm drivers, punchy and clear, robust builds, comfortable fit — but held back by design and pricing choices. The HDJ-F5 adds SonicLink low-latency wireless plus Bluetooth 5.3; the HDJ-C5 is a £99 wired-only model with the same sound and 249g build.</p><p>Context: neither model has reversible ear cups or folding, and both ship with a 2.5mm-to-3.5mm straight cable only. The F5's sub-£200 price understates cost, since the HP-TX01 transmitter needed for non-SonicLink gear pushes it past £300, competing with OneOdio and AIAIAI wireless options.</p>
-<p>Dec 21 · <a href="https://musictech.com/reviews/dj/alphatheta-hdj-f5-and-hdj-c5-headphones/">musictech.com</a> | <a href="https://alphatheta.com/en/information/introducing-the-hdj-f5-over-ear-wireless-dj-headphones/">alphatheta.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>X Opens Article Publishing to All Users</h2>
+<p>The social media platform X has made its long-form article publishing feature available to all accounts, removing the previous requirement for a paid subscription. This platform update coincides with a redesigned article reader and editor rolling out on iOS, with an Android version planned for release soon.</p><p>Previously restricted to higher-tier subscribers, long-form writing tools can now be utilized by anyone. Although free accounts must still meet strict verification and engagement thresholds to earn creator payouts, the expansion allows a wider audience to produce extended content and potentially build up audience metrics over time.</p>
+<p>Dec 25 · <a href="https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/">digitaltrends.com</a></p>
+<br clear="all" />
+
 <h2>SoftBank Pauses SB Energy IPO Plans Amid Ohio Data Center Delays</h2>
 <p>SoftBank Group has reportedly paused plans to list its renewable energy and data center unit, SB Energy. The suspension comes as executives evaluate backup strategies for a massive $500 billion Ohio data center project, which faces potential scheduling delays amid broader market uncertainties surrounding infrastructure investments.</p><p>The stall in the IPO process complicates the financing structure required to fund the ambitious Ohio facility. While Masayoshi Son’s firm navigates shifting investor appetite for massive artificial intelligence infrastructure ventures, the developing contingency plans highlight the high financial stakes involved in meeting strict project timelines.</p>
 <p>Dec 25 · <a href="https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause">bloomberg.com</a></p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31086"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2aRvca.img%3Fw%3D1279%26h%3D720%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>According to sources, Nvidia granted SpaceX unprecedented discounts, expedited delivery terms, and rebates that exceeded those offered to all other customers combined. The arrangement underscores a close relationship between the two companies as SpaceX prepares for massive hardware acquisitions.</p><p>SpaceX is reportedly positioned to purchase approximately $250 billion worth of chips in 2027 to fuel its expanding artificial intelligence infrastructure. While Elon Musk and Jensen Huang have maintained a mutually beneficial alliance, private tensions have occasionally surfaced amid the massive scale of their commercial dealings.</p>
 <p>Dec 23 · <a href="https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Invested at Least $70 Billion in AI Companies in 2026</h2>
-<a name="story-31083"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpublic.flourish.studio%2Fvisualisation%2F31302108%2Fthumbnail&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia has invested at least $70 billion in 2026, taking part in 148 funding rounds, up from 97 in 2025, according to Dealroom. Its biggest cheques went to frontier labs — OpenAI's $122 billion March round, Anthropic's $30 billion Series G plus a separate $10 billion post-IPO stake, and xAI's $20 billion Series E — alongside neoclouds CoreWeave, Nebius and Nscale, and suppliers Lumentum, Coherent and Marvell.</p><p>In the first nine months of Nvidia's fiscal 2027 it purchased $58 billion of equity securities, versus just under $5 billion a year earlier. Analysts warn deal flow could slow in 2027 as AI financing faces scrutiny, with S&amp;P Global Ratings cutting Nvidia's credit rating to AA- on Dec. 22, amid US investigations into its China export compliance and disclosures.</p>
-<p>Dec 23 · <a href="https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html">cnbc.com</a></p>
 <br clear="all" />
 
 ---

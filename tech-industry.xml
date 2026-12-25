@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-25T08:11:00+00:00</updated>
+  <updated>2026-12-25T08:18:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>X Opens Article Publishing to All Users</title>
+    <link href="https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/" rel="alternate" />
+    <id>https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/::v242</id>
+    <published>2026-12-25T08:18:00+00:00</published>
+    <updated>2026-12-25T08:18:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/">digitaltrends.com</a></small></p><hr/><p>The social media platform X has made its long-form article publishing feature available to all accounts, removing the previous requirement for a paid subscription. This platform update coincides with a redesigned article reader and editor rolling out on iOS, with an Android version planned for release soon.</p><p>Previously restricted to higher-tier subscribers, long-form writing tools can now be utilized by anyone. Although free accounts must still meet strict verification and engagement thresholds to earn creator payouts, the expansion allows a wider audience to produce extended content and potentially build up audience metrics over time.</p><hr/><small>25 Dec 2026, 17:22 UTC | #31208 | t63</small>]]></content>
+  </entry>
   <entry>
     <title>SoftBank Pauses SB Energy IPO Plans Amid Ohio Data Center Delays</title>
     <link href="https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause" rel="alternate" />
