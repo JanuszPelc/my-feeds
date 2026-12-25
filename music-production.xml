@@ -3,9 +3,17 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-25T07:46:00+00:00</updated>
+  <updated>2026-12-25T07:59:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>BandLab Studio Drops Free Plan and Requires Paid Subscription</title>
+    <link href="https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/::v242</id>
+    <published>2026-12-25T07:59:00+00:00</published>
+    <updated>2026-12-25T07:59:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/">bedroomproducersblog.com</a> | <a href="https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan">help.bandlab.com</a></small></p><hr/><p>BandLab Studio is removing its digital audio workstation from the platform's free tier, requiring users to purchase a Pro or Max subscription to access browser and mobile tools or open existing projects. The policy update is rolling out globally following initial regional tests.</p><p>Although creators can still download free mixdowns and audio stems for existing files, the transition disrupts a popular recommendation for beginner producers. Subscriptions cost $14.99 monthly or include introductory annual rates, prompting musicians to explore alternative free music production software.</p><hr/><small>25 Dec 2026, 13:04 UTC | #31212</small>]]></content>
+  </entry>
   <entry>
     <title>Xfer Records Releases Shrub Free Wavetable Synthesizer VST3 Plugin</title>
     <link href="https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/" rel="alternate" />

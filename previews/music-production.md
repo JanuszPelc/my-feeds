@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>BandLab Studio Drops Free Plan and Requires Paid Subscription</h2>
+<p>BandLab Studio is removing its digital audio workstation from the platform's free tier, requiring users to purchase a Pro or Max subscription to access browser and mobile tools or open existing projects. The policy update is rolling out globally following initial regional tests.</p><p>Although creators can still download free mixdowns and audio stems for existing files, the transition disrupts a popular recommendation for beginner producers. Subscriptions cost $14.99 monthly or include introductory annual rates, prompting musicians to explore alternative free music production software.</p>
+<p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/">bedroomproducersblog.com</a> | <a href="https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan">help.bandlab.com</a></p>
+<br clear="all" />
+
 <h2>Xfer Records Releases Shrub Free Wavetable Synthesizer VST3 Plugin</h2>
 <a name="story-31214"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsynthanatomy.com%2Fwp-content%2Fuploads%2F2026%2F11%2FXfer-Records-Shrub-plugin-vst3-plugin-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Xfer Records has re-released Shrub, a free wavetable synthesizer plugin that serves as a lightweight alternative to Serum. Available as a VST3 download for Windows, macOS, and Linux, the instrument features two wavetable oscillators, a sub-oscillator, a noise generator, and Serum effects.</p><p>Originally developed as firmware for the M-VAVE FM-1 hardware synthesizer, Shrub now includes a 12-voice drum machine, a 303-style bass synth, and support for browsing Serum 1 factory presets via a web editor. Users can download the plugin directly from the official Shrub website without creating an account.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31109"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fipad-screenshot-3-01-landscape-ipad-1024x768.1798036130.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Igor Vasiliev has updated the NoiseSpace noise textures and backgrounds application for iOS and macOS to version 1.2. The release introduces multi-channel Audio Unit output with separate channels for each generator, quick generator switching, and new mute and solo buttons.</p><p>Additional enhancements include visual indicators for gate modes, optional generator muting when the sequencer stops, improved modulator waveform visualization, and minor audio engine optimizations. The updated application is available from the App Store for $14.99.</p>
 <p>Dec 23 · <a href="https://www.kvraudio.com/news/igor-vasiliev-updates-noisespace---noise-textures-and-backgrounds-to-v1-2-for-ios-and-macos-70792?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70792">kvraudio.com</a> | <a href="https://motion-soundscape.blogspot.com/2026/12/noisespace-iosmac-updated-to-version-12.html">motion-soundscape.blogspot.com</a></p>
-<br clear="all" />
-
-<h2>KV331 Audio Updates SynthMaster to v3.5 with New UI, Skin Editor and Stereo Signal Path</h2>
-<a name="story-31087"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsynthmaster-3-5-1920x1080.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SynthMaster 3.5 adds a redesigned, resizable interface with the modulation matrix relocated to the bottom of the plugin window, optional color coding for modules, modulation sources and effects, a new skin editor for adjusting macro parameters such as hue, saturation and gamma, stereo signal flow, and an enhanced modulation workflow with dedicated per-source and per-target editing dialogs.</p><p>Four modulatable oscillator parameters are new: Octave (-4/+4), Semitones/Harmonics (0–60 or 1–32), Random Phase (0–100%, with full value giving free-running mode), and an Algorithm Value parameter that separates algorithm selection from phase settings, which previously were coupled. Modulation matrix entries gain Active/Bypass and Lag controls; edited skins save to Documents/SynthMaster3/Skins.</p>
-<p>Dec 23 · <a href="https://www.kvraudio.com/news/kv331-audio-updates-synthmaster-to-v3-5-with-a-new-ui-ux-skin-editor-and-stereo-signal-path-70782?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70782">kvraudio.com</a> | <a href="https://www.synthmaster.com/synthmaster3.aspx?referrer=kvraudio">synthmaster.com</a></p>
 <br clear="all" />
 
 ---
