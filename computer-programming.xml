@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Josh Warwick Publishes The Grug Brained AI-Developer LLM Appendix</title>
+    <link href="https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a" rel="alternate" />
+    <id>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a::v242</id>
+    <published>2026-12-25T17:28:00+00:00</published>
+    <updated>2026-12-25T17:28:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21OGnv%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a">blog.remote-mcp.com</a> | <a href="https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51050198">hacker news</a></small></p><hr/><p>Josh Warwick's unofficial LLM appendix to the Grug Brained Developer guide argues that AI coding tools dramatically multiply code generation and complexity. The piece warns that large language models are most effective for routine tasks developers already understand rather than solving unfamiliar problems or complex architectural decisions.</p><p>Written in a caveman persona, the guide highlights that while AI tools speed up boilerplate writing and syntax lookups, they shift the developer's burden from writing to reviewing. This dynamic introduces hidden bugs and security flaws, demanding strict human verification to maintain safe software quality.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21OGnv%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 22:54 UTC | #31240</small>]]></content>
+  </entry>
+  <entry>
     <title>The Grug Brained Developer Software Engineering Guide</title>
     <link href="https://grugbrain.dev/" rel="alternate" />
     <id>https://grugbrain.dev/::v242</id>
