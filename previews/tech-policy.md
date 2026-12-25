@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Frontier Model Forum Coordinates Compliance With Trump AI Safety Accord</h2>
+<p>The Frontier Model Forum is reportedly coordinating artificial intelligence companies' compliance with the Trump administration's voluntary safety accord. To formalize this work, the industry group has retained outside legal counsel, stepping into a role previously envisioned for a dedicated self-regulatory organization backed by the White House.</p><p>The initiative follows a voluntary pact signed by major tech executives committing to internal safety controls and independent audits. By centering standards work on the forum rather than a government-backed body, participating companies are taking a leading hand in shaping their own regulatory framework and oversight mechanisms.</p>
+<p>Dec 25 · <a href="https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Pope Leo XIV Warns of Artificial Intelligence Risks in Christmas Sermon</h2>
 <a name="story-31219"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyprus-mail.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fleo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Pope Leo XIV used his Christmas Day homily to warn against the growing risks of artificial intelligence, cautioning that technological progress must not subjugate human life to economic interests and the pursuit of power. Speaking in St. Peter's Basilica, he highlighted the complex challenges posed by modern technology.</p><p>The remarks build on the pontiff's ongoing commentary regarding technology ethics, following his recent appeals for binding international regulations on military artificial intelligence and greater oversight of major technology companies. The Vatican continues to emphasize the need for ethical guardrails to ensure technological advancement serves human dignity and peace.</p>
@@ -83,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>PwC US CEO Paul Griggs Drank With Jensen Huang Prior to Nvidia Disclosure Delays</h2>
 <p>PwC US chief executive Paul Griggs consumed a bottle of whiskey on stage alongside Nvidia chief Jensen Huang during a corporate event. This public appearance occurred mere weeks before Nvidia encountered significant financial disclosure delays and critical financial control weaknesses tied to an internal executive investigation.</p><p>The unfolding situation has placed intense scrutiny on PwC's role as Nvidia's auditor. Questions are mounting regarding potential executive relationships and the overall effectiveness of internal control assessments, with industry reports indicating that the major accounting firm is actively evaluating its future relationship with the tech giant.</p>
 <p>Dec 23 · <a href="https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276">ft.com</a></p>
-<br clear="all" />
-
-<h2>Palantir Faces Competition and Data Sovereignty Hurdles at NATO AI Project</h2>
-<a name="story-31093"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.barchart.com%2Fcontributors-admin%2Fcommon-images%2Fimages%2FS%26P%2B500%2BCompanies%2FTechnology%2B%28names%2BJ%2B-%2BZ%29%2FA%2BPalantir%2Boffice%2Bbuilding%2Bin%2BTokyo_%2BImage%2Bby%2BHiroshi-Mori-Stock%2Bvia%2BShutterstock_.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Palantir Technologies is encountering significant resistance and growing competition within NATO over its Maven Smart System deployment. Major allies including France and Germany have raised concerns regarding data sovereignty, creating friction as the military alliance attempts to integrate advanced artificial intelligence for intelligence fusion and targeting.</p><p>At the same time, European defense contractors such as Thales are actively seeking contracts to provide alternative capabilities. These developments highlight deep-seated transatlantic tensions and political hurdles as NATO navigates reliance on U.S.-based technology providers for critical military planning and automated combat systems.</p>
-<p>Dec 23 · <a href="https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAyMzQwOSwiZXhwIjoxNzk4NjI4MjA5LCJhcnRpY2xlSWQiOiJUUUhLU1RLSVVQU0IwMCIsImJjb25uZWN0SWQiOiI3RUQyQkMyREM0OEQ0RTMyQjgzNzQ5MTVDRjJDMUZEMCJ9.kYY5ZDaw9c1ajXbcToYQHVRVAJX6XYSxrQ9yQPI0618">bloomberg.com</a></p>
 <br clear="all" />
 
 ---

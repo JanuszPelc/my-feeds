@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 
 <h2>KDE Developer Proposes New Tokamak Visual Style</h2>
 <p>KDE developer Niccolò Vé has introduced a comprehensive new visual style called Tokamak for KDE Plasma and associated applications. The proposal features a distinct aesthetic overhaul encompassing custom materials, updated iconography, and spring-based animations designed to modernize the desktop user interface.</p><p>The developer has published a detailed design breakdown alongside a test ISO and custom code branches to gather feedback from the community. These modifications have not yet been submitted to upstream KDE projects, leaving future community adoption and official integration pending further evaluation.</p>
-<p>Dec 25 · <a href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style">phoronix.com</a> | <a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/">thelibre.news</a> | <a href="https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde">lobsters</a></p>
+<p>Dec 25 · <a href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style">phoronix.com</a> | <a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/">thelibre.news</a> | <a href="https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51046184">hacker news</a></p>
 <br clear="all" />
 
 <h2>Ircdocs.horse Documentation Platform Provides Comprehensive IRC Protocol Resources</h2>
