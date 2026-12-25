@@ -8,6 +8,17 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Pointless Audio Releases DustGlass, a Free Granular Delay Plugin</h2>
+<p>Pointless Audio has released DustGlass, a free delay plugin that dissolves repeating echoes into granular textures, built on modified grain and reverb code from Mutable Instruments' Beads. The article highlights a Hold function that freezes a fading chord's echoes into a loopable pad, suiting ambient work and overdubbing melodies over sustained washes.</p><p>DustGlass offers one to four taps sharing a single buffer, echoing the AMS DMX 15-80S, with a bit-reduction converter in the feedback path so each repeat degrades further. It runs as VST3, AU, CLAP and AAX on Windows, macOS and Linux (beta), available free via Pointless Audio's store.</p>
+<p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/">bedroomproducersblog.com</a> | <a href="https://pointlessaudio.studio/plugins/dustglass/">pointlessaudio.studio</a></p>
+<br clear="all" />
+
+<h2>Filipe Leitão Releases Free Evolving String Chords Library for Kontakt Player</h2>
+<a name="story-31211"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJRCG600nqWk%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Filipe Leitão has released Evolving String Chords, a free sample library designed for the free Kontakt Player. The instrument allows users to trigger lush string chords using a single finger, while utilizing the mod wheel to control dynamic volume swells and shape evolving cinematic textures.</p><p>Operating within Kontakt 8 Player, the 502-megabyte library features major, minor, suspended, augmented, and diminished chord types across all twelve keys. Playing notes in different octaves changes the chord inversions, enabling smooth bassline movements. The royalty-free instrument requires checkout via Pulse and Native Access activation.</p>
+<p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/">bedroomproducersblog.com</a> | <a href="https://store.filipeleitao.com/product/evolving-string-chords">store.filipeleitao.com</a></p>
+<br clear="all" />
+
 <h2>BandLab Studio Drops Free Plan and Requires Paid Subscription</h2>
 <p>BandLab Studio is removing its digital audio workstation from the platform's free tier, requiring users to purchase a Pro or Max subscription to access browser and mobile tools or open existing projects. The policy update is rolling out globally following initial regional tests.</p><p>Although creators can still download free mixdowns and audio stems for existing files, the transition disrupts a popular recommendation for beginner producers. Subscriptions cost $14.99 monthly or include introductory annual rates, prompting musicians to explore alternative free music production software.</p>
 <p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/">bedroomproducersblog.com</a> | <a href="https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan">help.bandlab.com</a></p>
@@ -80,18 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>W.A. Production Releases Free Creative Producer Christmas Bundle</h2>
 <p>W.A. Production has released the Creative Producer Christmas Bundle, a free holiday software package available for a limited time. The collection brings together eleven products valued at nearly $290, offering music producers a comprehensive mix of tools designed to enhance their workflow during the festive season.</p><p>The bundle includes two creative audio plugins, five genre-spanning sample packs, a step-by-step UK Garage tutorial course, and three production templates tailored for FL Studio, Ableton, and Logic. These resources provide a diverse selection of sounds and instructional material for electronic music producers looking to expand their studios.</p>
 <p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/wa-production-free-christmas-gift/">bedroomproducersblog.com</a> | <a href="https://www.waproduction.com/bundles/view/creative-producer-christmas-bundle">waproduction.com</a></p>
-<br clear="all" />
-
-<h2>Bedroom Producers Blog Publishes Music Production Gift Guide Under $100</h2>
-<a name="story-31111"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fqb_J8FsBwJU%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bedroom Producers Blog has released a curated holiday gift guide highlighting affordable hardware, instruments, and accessories priced under $100 for music producers. The selection focuses on accessible, budget-friendly tools designed to add genuine creative value and inspiration to home studio setups without requiring a major financial investment.</p><p>Recommended items include the Akai Professional MPK Mini MkIV keyboard, Behringer CZ-1 Mini phase-distortion synthesizer, M-VAVE FM-1 pocket synth, Shure SM57 dynamic microphone, Stylophone GenX-2 with CV patching, and a Meinl travel cajon. The list also notes alternative hardware suggestions such as portable MIDI pad controllers and compact control surfaces.</p>
-<p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/the-best-gifts-for-music-producers-under-100/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>Igor Vasiliev Updates NoiseSpace to Version 1.2 for iOS and macOS</h2>
-<a name="story-31109"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fipad-screenshot-3-01-landscape-ipad-1024x768.1798036130.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Igor Vasiliev has updated the NoiseSpace noise textures and backgrounds application for iOS and macOS to version 1.2. The release introduces multi-channel Audio Unit output with separate channels for each generator, quick generator switching, and new mute and solo buttons.</p><p>Additional enhancements include visual indicators for gate modes, optional generator muting when the sequencer stops, improved modulator waveform visualization, and minor audio engine optimizations. The updated application is available from the App Store for $14.99.</p>
-<p>Dec 23 · <a href="https://www.kvraudio.com/news/igor-vasiliev-updates-noisespace---noise-textures-and-backgrounds-to-v1-2-for-ios-and-macos-70792?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70792">kvraudio.com</a> | <a href="https://motion-soundscape.blogspot.com/2026/12/noisespace-iosmac-updated-to-version-12.html">motion-soundscape.blogspot.com</a></p>
 <br clear="all" />
 
 ---

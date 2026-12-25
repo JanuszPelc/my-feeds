@@ -3,9 +3,26 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-25T07:59:00+00:00</updated>
+  <updated>2026-12-25T08:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Pointless Audio Releases DustGlass, a Free Granular Delay Plugin</title>
+    <link href="https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/::v242</id>
+    <published>2026-12-25T08:09:00+00:00</published>
+    <updated>2026-12-25T08:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/">bedroomproducersblog.com</a> | <a href="https://pointlessaudio.studio/plugins/dustglass/">pointlessaudio.studio</a></small></p><hr/><p>Pointless Audio has released DustGlass, a free delay plugin that dissolves repeating echoes into granular textures, built on modified grain and reverb code from Mutable Instruments' Beads. The article highlights a Hold function that freezes a fading chord's echoes into a loopable pad, suiting ambient work and overdubbing melodies over sustained washes.</p><p>DustGlass offers one to four taps sharing a single buffer, echoing the AMS DMX 15-80S, with a bit-reduction converter in the feedback path so each repeat degrades further. It runs as VST3, AU, CLAP and AAX on Windows, macOS and Linux (beta), available free via Pointless Audio's store.</p><hr/><small>25 Dec 2026, 13:17 UTC | #31215</small>]]></content>
+  </entry>
+  <entry>
+    <title>Filipe Leitão Releases Free Evolving String Chords Library for Kontakt Player</title>
+    <link href="https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/::v242</id>
+    <published>2026-12-25T08:04:00+00:00</published>
+    <updated>2026-12-25T08:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJRCG600nqWk%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/">bedroomproducersblog.com</a> | <a href="https://store.filipeleitao.com/product/evolving-string-chords">store.filipeleitao.com</a></small></p><hr/><p>Filipe Leitão has released Evolving String Chords, a free sample library designed for the free Kontakt Player. The instrument allows users to trigger lush string chords using a single finger, while utilizing the mod wheel to control dynamic volume swells and shape evolving cinematic textures.</p><p>Operating within Kontakt 8 Player, the 502-megabyte library features major, minor, suspended, augmented, and diminished chord types across all twelve keys. Playing notes in different octaves changes the chord inversions, enabling smooth bassline movements. The royalty-free instrument requires checkout via Pulse and Native Access activation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJRCG600nqWk%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 13:15 UTC | #31211</small>]]></content>
+  </entry>
   <entry>
     <title>BandLab Studio Drops Free Plan and Requires Paid Subscription</title>
     <link href="https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/" rel="alternate" />
