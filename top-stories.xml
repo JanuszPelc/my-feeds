@@ -3,9 +3,17 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-25T04:19:00+00:00</updated>
+  <updated>2026-12-25T04:42:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>President Donald Trump to Sign Export Controls Bill Despite Reservations</title>
+    <link href="https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312" rel="alternate" />
+    <id>https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312::v242</id>
+    <published>2026-12-25T04:42:00+00:00</published>
+    <updated>2026-12-25T04:42:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312">nbcnews.com</a></small></p><hr/><p>President Donald Trump announced he will sign the Export Controls Modernization Act into law despite expressing strong reservations. Passed unanimously by Congress, the sweeping legislation implements stricter rules on semiconductor chip exports. Trump warned that the package could disrupt the tech-reliant U.S. economy and potentially trigger a trade war.</p><p>The chip industry and major international allies have fiercely criticized the legislation for imposing American export restrictions globally. Meanwhile, China's foreign ministry threatened resolute countermeasures, creating fresh geopolitical tensions. The development follows a recent U.S.-China trade truce extension that had aimed to keep tariffs and tech restrictions paused.</p><hr/><small>25 Dec 2026, 04:42 UTC | #31187 | t99</small>]]></content>
+  </entry>
   <entry>
     <title>Open-Source AI Advocates Organize Lobbying Coalition in Washington</title>
     <link href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" rel="alternate" />

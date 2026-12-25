@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;President Donald Trump to Sign Export Controls Bill Despite Reservations</h2>
+<p>President Donald Trump announced he will sign the Export Controls Modernization Act into law despite expressing strong reservations. Passed unanimously by Congress, the sweeping legislation implements stricter rules on semiconductor chip exports. Trump warned that the package could disrupt the tech-reliant U.S. economy and potentially trigger a trade war.</p><p>The chip industry and major international allies have fiercely criticized the legislation for imposing American export restrictions globally. Meanwhile, China's foreign ministry threatened resolute countermeasures, creating fresh geopolitical tensions. The development follows a recent U.S.-China trade truce extension that had aimed to keep tariffs and tech restrictions paused.</p>
+<p>Dec 25 · <a href="https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312">nbcnews.com</a></p>
+<br clear="all" />
+
 <h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Open-Source AI Advocates Organize Lobbying Coalition in Washington</h2>
 <p>A coalition of open-source AI advocates, researchers, and tech companies is organizing in Washington to educate incoming lawmakers, counter heavily funded frontier labs, and oppose restrictive legislation. The group aims to present policy alternatives and bring researcher voices directly to Capitol Hill.</p><p>Central participants include the Finney Foundation, Hugging Face, and Mozilla. Organizers are targeting bills like the TRACE Act, which would mandate user identity verification for specific model downloads, while facing regulatory hurdles over industry acquisitions and distractions impacting key ally Nvidia.</p>
 <p>Dec 25 · <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">semafor.com</a> | <a href="https://news.ycombinator.com/item?id=51027595">hacker news</a></p>
@@ -84,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Bloomberg Newsletter Analyzes US Congress AI Policy and Nvidia Antitrust Scrutiny</h2>
 <p>Bloomberg's Odd Lots newsletter examines recent legislative and regulatory actions concerning artificial intelligence, noting that US lawmakers have unanimously advanced strict chip export curbs while simultaneously facing pressure from Democratic lawmakers to prompt Department of Justice scrutiny over Nvidia's proposed acquisition of Hugging Face.</p><p>The commentary highlights a fragmented approach to federal artificial intelligence policy, describing legislative efforts as blunt tools applied to complex technological landscapes. These developments reflect growing bipartisan and regulatory anxiety regarding market consolidation and national security risks within the rapidly expanding artificial intelligence industry.</p>
 <p>Dec 23 · <a href="https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2><img src="../images/computer-security.png" width="28" align="texttop" /> &nbsp;Anthropic Cyber Verification Program Requirements Affect Independent Security Audits</h2>
-<a name="story-31026"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagazine.pl%2Fwp-content%2Fuploads%2F2024%2F05%2FClaude.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An independent website developer recently reported that Anthropic's Claude assistant declined to assist with a cross-site scripting audit, pointing instead toward requirements for specialized security access. The interaction highlighted access hurdles faced by solo developers seeking to perform basic vulnerability assessments on their own web properties.</p><p>Anthropic administers a Cyber Verification Program designed to govern advanced security work, featuring tiers like Defense Access for defensive tasks such as vulnerability analysis. While intended to manage security capabilities responsibly, the framework's application forms and verification standards can present compliance challenges for single-person operations.</p>
-<p>Dec 23 · <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">comentr.com</a> | <a href="https://www.anthropic.com/news/cyber-verification-program">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=51002442">hacker news</a></p>
 <br clear="all" />
 
 ---
