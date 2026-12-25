@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Korea Customs Service Reports Suspected AI Hack Exposing Traveler Data</title>
+    <link href="https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/" rel="alternate" />
+    <id>https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/::v242</id>
+    <published>2026-12-25T11:48:00+00:00</published>
+    <updated>2026-12-25T11:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2F2K6P8WE%2Fkorean-peninsula-region-political-map-peninsular-region-korea-in-east-asia-divided-between-the-2-countries-north-and-south-korea-2K6P8WE.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/">reuters.com</a></small></p><hr/><p>The Korea Customs Service announced that a suspected AI-powered cyberattack breached its online traveler declaration system, potentially exposing the personal data of approximately 860,000 individuals. The agency detected the abnormal access and blocked it, noting that the compromised records include accumulated data spanning roughly five years.</p><p>The incident highlights growing concerns over advanced cyber threats targeting government portals in South Korea. Officials are investigating the full scope of the breach to determine the exact extent of the leaked information, which includes names and partial passport numbers of affected travellers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2F2K6P8WE%2Fkorean-peninsula-region-political-map-peninsular-region-korea-in-east-asia-divided-between-the-2-countries-north-and-south-korea-2K6P8WE.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 21:34 UTC | #31220 | t55</small>]]></content>
+  </entry>
+  <entry>
     <title>Calif Details Zero-Click AirDrop Exploit Chain Using TLS Flaw</title>
     <link href="https://calif.io/research/airdrop" rel="alternate" />
     <id>https://calif.io/research/airdrop::v242</id>
