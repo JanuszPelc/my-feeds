@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>The Chemistry of Christmas Ham</h2>
+<a name="story-31191"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778586%2Foriginal%2Ffile-20261215-62-7kpp8g.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Preparing a traditional Christmas ham involves a series of chemical transformations driven by salts, smoke, spices, and heat. These processes alter the meat's structure, preserve it against bacterial growth, and create its characteristic flavor profile and pink color through specific compounds.</p><p>Table salt swells protein fibers to produce a juicy texture, whereas sodium nitrite reacts with myoglobin to maintain a pink hue. Additionally, studding the fat cap with clove-derived eugenol and applying sugar-based glazes encourages Maillard reactions and caramelization during baking.</p>
+<p>Dec 24 · <a href="https://theconversation.com/why-is-it-pink-and-why-does-it-smell-like-that-the-chemistry-of-christmas-ham-298875">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Fermion Research Releases Neutrino-2 Compressed Reasoning Model</h2>
 <a name="story-31177"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2605.07721v1%2Ffigures%2Fmethod-inference.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fermion Research has introduced Neutrino-2, a 26.4-billion-parameter looped reasoning model compressed elevenfold down to 4.8 gigabytes. The architecture retains 98.8 percent of the official release's accuracy across nine standard evaluation benchmarks while successfully executing all test prompts without triggering any repetition loops.</p><p>Built upon Thinking Machines Lab's Inkling-2-Mini, Neutrino-2 achieves high intelligence density and rapid inference speeds. It delivers over one hundred tokens per second on a fanless MacBook Air utilizing custom Metal 4 kernels and serves 2,073 tokens per second on an NVIDIA H100 hardware accelerator.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>Ezra Klein Examines Artificial Intelligence Progress and Societal Bureaucracy</h2>
 <p>Ezra Klein examines why rapid advancements in artificial intelligence have not translated into broader societal transformation. He argues that most structural problems persist not due to a lack of technological intelligence, but because of rigid laws, bureaucratic hurdles, and political friction.</p><p>Drawing on insights from Sebastian Mallaby’s book on DeepMind co-founder Demis Hassabis, Klein explores how technological breakthroughs collide with real-world institutional constraints. The analysis highlights the gap between computational capability and the governance structures required to implement systemic change.</p>
 <p>Dec 21 · <a href="https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>Astrology Apps Surpass Dating Apps in India Driven by AI Growth</h2>
-<p>Astrology apps surpassed dating apps in downloads in India for the first time, recording over 190 million downloads between January and November, according to a report by market intelligence firm Sensor Tower. The growth has been significantly propelled by new artificial intelligence-powered astrology platforms entering the market.</p><p>While established players like Astrotalk and AstroSage continue to maintain steady active user bases, newer AI applications such as Astro99 and Reva accounted for more than half of the sector's third-quarter growth. Despite higher download volumes, traditional dating apps still generate substantially higher in-app purchase revenue in the country.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/">techcrunch.com</a> | <a href="https://sensortower.com/blog/india-astrology-app-market-2026">sensortower.com</a></p>
 <br clear="all" />
 
 ---
