@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>NixOS User Reports Backdoor Disguised as Nix-Update Service</h2>
+<p>A NixOS user reported discovering a stealthy backdoor on their laptop disguised as a user-level systemd service named nix-update. Reverse engineering revealed a heavily obfuscated Go binary based on the ligolo-ng reverse-tunneling tool, featuring protocol elements for full remote execution, port forwarding, and communication with a known command-and-control IP address.</p><p>The malicious program operated silently without leaving standard command history or SSH traces, occasionally masquerading as system components. While the exact initial entry vector remains under investigation, the incident highlights security risks in developer environments, prompting community discussions around user isolation, system hardening practices, and credential rotation.</p>
+<p>Dec 25 · <a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793">discourse.nixos.org</a> | <a href="https://news.ycombinator.com/item?id=51050196">hacker news</a></p>
+<br clear="all" />
+
 <h2>Josh Warwick Publishes The Grug Brained AI-Developer LLM Appendix</h2>
 <a name="story-31240"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21OGnv%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Josh Warwick's unofficial LLM appendix to the Grug Brained Developer guide argues that AI coding tools dramatically multiply code generation and complexity. The piece warns that large language models are most effective for routine tasks developers already understand rather than solving unfamiliar problems or complex architectural decisions.</p><p>Written in a caveman persona, the guide highlights that while AI tools speed up boilerplate writing and syntax lookups, they shift the developer's burden from writing to reviewing. This dynamic introduces hidden bugs and security flaws, demanding strict human verification to maintain safe software quality.</p>
@@ -84,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Radicle 1.11.0 Released with Critical Security Fixes</h2>
 <p>The Radicle team has released version 1.11.0, codenamed Holly, introducing critical security patches for Collaborative Objects. These fundamental building blocks manage repository identities, issues, and patches, requiring extensive updates to defend against vulnerabilities such as signature replays and privilege forgery.</p><p>The update mandates specific software version requirements, configuration adjustments, and a database migration for existing nodes. As the peer-to-peer network approaches thirty thousand active nodes, this release stabilizes the core architecture ahead of the upcoming Radicle 2 protocol improvements.</p>
 <p>Dec 23 · <a href="https://radicle.dev/2026/12/23/radicle-1.11.0.html">radicle.dev</a> | <a href="https://lobste.rs/s/q0miir/radicle_1_11_0">lobsters</a></p>
-<br clear="all" />
-
-<h2>Shellvetica Unix-Like Operating System Runs Inside TrueType Font</h2>
-<p>Shellvetica is a modern, portable, Unix-like operating system designed to run entirely within a font file using TrueType shaping features. Users can interact with the system through standard text editors and office applications, executing basic commands without needing a traditional terminal or external JavaScript execution environment.</p><p>The system supports classic Unix text processing utilities like cut and grep, alongside the standard text editor ed, while respecting traditional file and directory permissions. Distributed solely as a downloadable font, Shellvetica demonstrates advanced font rendering capabilities by processing inputs and commands directly within text shaping engines.</p>
-<p>Dec 23 · <a href="https://eieio.games/shellvetica/">eieio.games</a> | <a href="https://news.ycombinator.com/item?id=51025885">hacker news</a></p>
 <br clear="all" />
 
 ---
