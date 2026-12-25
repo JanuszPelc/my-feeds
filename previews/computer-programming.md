@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Rust 1.101.0 Released with Cargo Profile Controls and Per-Function Optimizations</h2>
+<a name="story-31201"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jetbrains.com%2Frust%2Fwhatsnew%2F2025-3%2Fmedia%2FCargoProfiles.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Rust programming language release team has launched version 1.101.0, introducing configurable default compilation profiles in Cargo and per-function optimization controls via new attributes. These updates provide developers with finer-grained command over build behavior, performance tuning, and output characteristics across complex software projects.</p><p>Additional enhancements include Cargo's trim-paths profile setting for improved build reproducibility and privacy by sanitizing absolute paths, along with a shift toward utilizing the native Git CLI for dependency fetching. Furthermore, the release stabilizes the SyncView wrapper for managing interior mutability safely without runtime costs.</p>
+<p>Dec 24 · <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">blog.rust-lang.org</a> | <a href="https://lobste.rs/s/ccll5t/announcing_rust_1_101_0">lobsters</a></p>
+<br clear="all" />
+
 <h2>Gram 3.8.0 Released</h2>
 <a name="story-31197"><img src="https://wsrv.nl/?url=https%3A%2F%2Fheise.cloudimg.io%2Fv7%2F_www-heise-de_%2Fdownload%2Fmedia%2Fgram-coding-editor%2Fscreenshot-115_1-1-30.png%3Fforce_format%3Davif%2Cwebp%2Cjpeg%26org_if_sml%3D1%26q%3D70%26width%3D1496&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gram 3.8.0 has been released, introducing over 400 changes and fixes backported from the Zed code editor over the past year. The update brings improved render performance, JPEG XL and AVIF image viewing support, basic dev container integration, and thermal throttling capabilities to reduce resource usage.</p><p>Several breaking changes accompany the release, including the removal of Mermaid diagram support, updated Vim and Helix keybindings, and shifting Windows installations to use system or user MSI installers. A subsequent 3.8.1 hotfix also addresses a language server configuration screen issue.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Niko Matsakis Discusses Rust&#x27;s Outlook and Priorities for 2027</h2>
 <p>Niko Matsakis reflects on Rust's strong position heading into 2027, highlighting its rising popularity, adoption at major companies like Meta and Amazon, and suitability for agentic development. He identifies performance knobs, safe abstractions, and community as the three core pillars driving its continued success.</p><p>To maintain momentum, Matsakis outlines future north stars, including faster iteration times, eliminating traditional unsafe code via extensible proof tools, and improving maintainer funding while streamlining community decision-making. He stresses that addressing these challenges is crucial to preventing newer languages from outinnovating Rust.</p>
 <p>Dec 23 · <a href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/">smallcultfollowing.com</a> | <a href="https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51016989">hacker news</a></p>
-<br clear="all" />
-
-<h2>Futhark Addresses Size-Dependent Type Overflow in Array Unflattening</h2>
-<p>Futhark's size-dependent types permit array dimensions to be derived from expression products, but silent integer overflows can cause dimension calculations to mismatch actual array sizes. Specifically, unflattening a singleton array produced via an overflowed size expression can yield type signatures requiring astronomical element counts.</p><p>To resolve this, the compiler now enforces that an array's total primitive element count must fit within a 64-bit integer. Dynamic runtime checks are inserted into operations like unflatten, array literals, maps, and concatenation, ensuring safety against galactically-sized type signatures without impacting performance on practical workloads.</p>
-<p>Dec 23 · <a href="https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html">futhark-lang.org</a> | <a href="https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with">lobsters</a></p>
 <br clear="all" />
 
 ---
