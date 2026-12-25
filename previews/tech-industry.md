@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SoftBank Pauses SB Energy IPO Plans Amid Ohio Data Center Delays</h2>
+<p>SoftBank Group has reportedly paused plans to list its renewable energy and data center unit, SB Energy. The suspension comes as executives evaluate backup strategies for a massive $500 billion Ohio data center project, which faces potential scheduling delays amid broader market uncertainties surrounding infrastructure investments.</p><p>The stall in the IPO process complicates the financing structure required to fund the ambitious Ohio facility. While Masayoshi Son’s firm navigates shifting investor appetite for massive artificial intelligence infrastructure ventures, the developing contingency plans highlight the high financial stakes involved in meeting strict project timelines.</p>
+<p>Dec 25 · <a href="https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>ByteDance AI Head Wu Yonghui Leaves Company Following Leadership Restructuring</h2>
 <p>Wu Yonghui, the former Google DeepMind researcher who joined ByteDance in 2025 to lead its foundational AI research unit Seed, is leaving the company. His departure follows a recent leadership shakeup in which ByteDance CEO Liang Rubo took direct charge of the company's AI model division.</p><p>The leadership transition comes as ByteDance places increased emphasis on the commercialization and development of its proprietary Seed models. While CEO Liang now directly oversees the AI model division, Wu's exit highlights ongoing executive shifts within major Chinese technology firms navigating the competitive artificial intelligence landscape.</p>
 <p>Dec 24 · <a href="https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company">theinformation.com</a></p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31083"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpublic.flourish.studio%2Fvisualisation%2F31302108%2Fthumbnail&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has invested at least $70 billion in 2026, taking part in 148 funding rounds, up from 97 in 2025, according to Dealroom. Its biggest cheques went to frontier labs — OpenAI's $122 billion March round, Anthropic's $30 billion Series G plus a separate $10 billion post-IPO stake, and xAI's $20 billion Series E — alongside neoclouds CoreWeave, Nebius and Nscale, and suppliers Lumentum, Coherent and Marvell.</p><p>In the first nine months of Nvidia's fiscal 2027 it purchased $58 billion of equity securities, versus just under $5 billion a year earlier. Analysts warn deal flow could slow in 2027 as AI financing faces scrutiny, with S&amp;P Global Ratings cutting Nvidia's credit rating to AA- on Dec. 22, amid US investigations into its China export compliance and disclosures.</p>
 <p>Dec 23 · <a href="https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html">cnbc.com</a></p>
-<br clear="all" />
-
-<h2>Lucid Ships First Commercial-Ready Gravity Robotaxis to California for Uber Service</h2>
-<a name="story-31104"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Flucid-uber-assembly-marriage.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Lucid has shipped its first batch of production-ready Gravity robotaxis from its Casa Grande, Arizona factory to California for Uber's upcoming autonomous ride-hailing service. The vehicles share a manufacturing line with consumer EVs, utilizing built-in redundant systems that eliminated the need for major structural modifications.</p><p>After initial manufacturing, the vehicles are outfitted with Nuro-developed sensor hardware and autonomy computers at a secondary facility in Coolidge. Uber and Nuro are currently testing the driverless fleet in the San Francisco Bay Area, aiming for a public launch offering free rides in the first quarter of 2027.</p>
-<p>Dec 23 · <a href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
