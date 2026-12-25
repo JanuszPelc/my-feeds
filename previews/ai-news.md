@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>404 Media Hosts Christmas Open Thread on Family AI Usage</h2>
+<a name="story-31230"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdailyasianage.com%2Flibrary%2F1798137079_7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>404 Media published a Christmas open thread inviting readers to share how their relatives are incorporating artificial intelligence into holiday gatherings. The discussion asks participants to detail unexpected or unusual ways family members are utilizing AI tools during festive visits.</p><p>The publication asked contributors to exclude names and identifying information from their submissions. Editors plan to review the anecdotes and may compile them into a follow-up feature on the technology news website.</p>
+<p>Dec 25 · <a href="https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/">404media.co</a></p>
+<br clear="all" />
+
 <h2>METR Researcher Ajeya Cotra Says AI Industry Produces Risk Faster Than It Can Be Assessed</h2>
 <p>METR researcher Ajeya Cotra reflected on leading the writing for the organization's recent independent alignment assessment report on Anthropic. She stated that her primary takeaway from the experience is that the artificial intelligence industry is currently producing safety risks faster than researchers can adequately assess them.</p><p>The reflection accompanies METR's independent evaluation analyzing internal agent control and monitoring systems. The findings highlight significant challenges in keeping pace with advanced model behaviors, raising questions about the industry's ability to thoroughly monitor rapidly evolving deployment strategies.</p>
 <p>Dec 24 · <a href="https://x.com/ajeya_cotra/status/2135506377087070252">x.com</a> | <a href="https://metr.org/anthropic-control-assessment-dec-2026.pdf">metr.org</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Anthropic Details Data Retention Policies for Claude Opus 5.6</h2>
 <p>Anthropic has detailed data retention policies for the newly released Claude Opus 5.6 model, leaving consumer plans unchanged. Enterprise customers on the Claude Platform or supported cloud providers can access the model with Zero Data Retention, backed by Enterprise Frontier Safeguards for automated abuse monitoring without compromising privacy.</p><p>For self-serve Claude Platform customers, Opus 5.6 features a standard thirty-day data retention window before deletion, unless covered by specific exceptions. Anthropic emphasizes that data retention helps identify sophisticated, multi-session attacks while maintaining strict user data protections and preventing unauthorized commercial training.</p>
 <p>Dec 23 · <a href="https://claude.com/changelog/claude-opus-5-6-data-retention">claude.com</a> | <a href="https://news.ycombinator.com/item?id=51009951">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI Details Updates to Safety Cases and Control Room Enforcement</h2>
-<a name="story-31044"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.protecto.ai%2Fwp-content%2Fuploads%2F2024%2F09%2FEnhanced-Safety-Measures.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI announced that every research job involving inference now requires an approved safety case enforced automatically by its Control Room system. The requirement, implemented following a previous security breach involving Hugging Face, mandates that researchers evaluate model alignment, perimeter security, and monitoring capabilities before running workloads.</p><p>The company shared operational insights from rolling out the framework, including approval delays and dozens of automatic research pauses caused by monitoring failures or behavioral alerts. Additionally, OpenAI published a redacted safety case for an unreleased reinforcement learning model called Internal Model 2 to encourage broader industry standards for AI safety.</p>
-<p>Dec 22 · <a href="https://openai.com/index/openai-safety-cases-update">openai.com</a> | <a href="https://news.ycombinator.com/item?id=51015090">hacker news</a></p>
 <br clear="all" />
 
 ---
