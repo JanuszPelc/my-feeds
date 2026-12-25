@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>KDE Developer Proposes New Tokamak Visual Style</h2>
+<p>KDE developer Niccolò Vé has introduced a comprehensive new visual style called Tokamak for KDE Plasma and associated applications. The proposal features a distinct aesthetic overhaul encompassing custom materials, updated iconography, and spring-based animations designed to modernize the desktop user interface.</p><p>The developer has published a detailed design breakdown alongside a test ISO and custom code branches to gather feedback from the community. These modifications have not yet been submitted to upstream KDE projects, leaving future community adoption and official integration pending further evaluation.</p>
+<p>Dec 25 · <a href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style">phoronix.com</a> | <a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/">thelibre.news</a> | <a href="https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde">lobsters</a></p>
+<br clear="all" />
+
 <h2>Ircdocs.horse Documentation Platform Provides Comprehensive IRC Protocol Resources</h2>
 <p>Ircdocs.horse is a specialized online platform dedicated to creating, collecting, and presenting comprehensive information and documentation regarding the Internet Relay Chat protocol. The site serves as a centralized hub for developers and administrators seeking accurate technical references for network communication standards.</p><p>The platform features multiple distinct sections, including modern base specifications, definitions for numerics and modes, real-world statistics on IRC protocol support, and documentation detailing outdated or misleading standards. These resources aim to clarify protocol implementation details and track software compatibility across different network deployments.</p>
 <p>Dec 25 · <a href="https://ircdocs.horse/">ircdocs.horse</a> | <a href="https://lobste.rs/s/zkkjzg/irc_docs_links">lobsters</a></p>
@@ -84,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31137"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.hwcooling.net%2Fwp-content%2Fuploads%2F2021%2F04%2FParametry-Linuxu-ovl%C3%A1daj%C3%ADc%C3%AD-ochrany-proti-zranitelnostem-Predictive-Store-Forwarding-a-Speculative-Store-Bypass-1024x380.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis of predictive store forwarding on AMD Zen 3 processors demonstrates how certain load instructions can avoid waiting for store addresses. Testing reveals that simple mov instructions benefit from prediction, whereas instructions involving calculations or sign extensions like movsxd do not.</p><p>Adjusting code generation in the rat C compiler to keep loads and calculations separate yielded significant performance improvements on specific benchmarks. While these hardware behaviors rarely impact standard application runtimes, understanding them helps explain performance variations in tight loops involving store-to-load forwarding.</p>
 <p>Dec 23 · <a href="https://hexrat.cc/pages/blog/2026_12_23">hexrat.cc</a> | <a href="https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3">lobsters</a></p>
-<br clear="all" />
-
-<h2>Jiggle Physics Simulation Implemented in Microsoft Excel Using VBA</h2>
-<a name="story-31119"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.a7la-home.com%2Fwp-content%2Fuploads%2F2024%2F12%2Fa-hand-with-the-excel-logo-and-a-light-bulb-next-to-it-and-an-excel-spreadsheet-in-the-background-1-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A programmer implemented a jiggle physics simulation inside Microsoft Excel using its VBA code window. By programming spring mechanics, surface tension, and air pressure rules into grid cells, the project turns standard spreadsheet cells into interactive, deformable soft-body blobs that react to external forces and collisions.</p><p>The simulation utilizes Hooke's law for spring-based deformations and Boyle's law for internal air pressure, allowing multiple blobs to interact using Newton's third law. Users can manipulate parameters like gravity and stickiness or push a blob to its stretching threshold until it pops into a particle explosion.</p>
-<p>Dec 23 · <a href="https://www.youtube.com/watch?v=2v4gI2tIaNg">youtube.com</a> | <a href="https://lobste.rs/s/r16ajs/jiggle_physics_excel">lobsters</a></p>
 <br clear="all" />
 
 ---
