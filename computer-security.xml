@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Apple Patches MobileBackup Zero-Day Vulnerability in iOS and iPadOS</title>
+    <link href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html" rel="alternate" />
+    <id>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html::v242</id>
+    <published>2026-12-24T20:05:00+00:00</published>
+    <updated>2026-12-24T20:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fios-27-3-1-zero-day-mobilebackup-cve-2026-145459-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">thehackernews.com</a> | <a href="https://support.apple.com/en-us/150281">support.apple.com</a> | <a href="https://news.ycombinator.com/item?id=50997263">hacker news</a></small></p><hr/><p>Apple has released urgent software updates, including iOS 27.3.1 and iPadOS 27.3.1, to address a critical zero-day vulnerability in MobileBackup. Tracked as CVE-2026-145459, the flaw allows arbitrary code execution when processing maliciously crafted SQLite databases and is suspected of active exploitation in targeted attacks.</p><p>The updates also fix a WebKit privacy leak affecting Private Relay users and a severe BoringSSL certificate validation flaw that could enable adversary-in-the-middle attacks. Following the disclosure, the U.S. Cybersecurity and Infrastructure Security Agency added the MobileBackup flaw to its Known Exploited Vulnerabilities catalog, urging immediate agency compliance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fios-27-3-1-zero-day-mobilebackup-cve-2026-145459-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 03:24 UTC | #31185 | t62</small>]]></content>
+  </entry>
+  <entry>
     <title>Microsoft Analyzes Exposed Agentic Offensive Framework Servers and Attacker-AI Conversations</title>
     <link href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/" rel="alternate" />
     <id>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/::v242</id>
