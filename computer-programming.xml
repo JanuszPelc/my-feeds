@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Abhigyan Trips Builds Custom NFC App for E-Ink Keychain Display</title>
+    <link href="https://abhi.now/blog/an-eink-keychain-thing/" rel="alternate" />
+    <id>https://abhi.now/blog/an-eink-keychain-thing/::v242</id>
+    <published>2026-12-24T22:48:00+00:00</published>
+    <updated>2026-12-24T22:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fabhi.now%2Fcdn-cgi%2Fimage%2Fonerror%3Dredirect%2Cwidth%3D1680%2Cheight%3D1120%2Cformat%3Dwebp%2F_astro%2Fan-eink-keychain-thing-01.CcfuMRMI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://abhi.now/blog/an-eink-keychain-thing/">abhi.now</a> | <a href="https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing">lobsters</a></small></p><hr/><p>Cybersecurity engineer Abhigyan purchased a battery-free e-ink keychain tag from an overseas website after contemplating the Kodak SlideTag. The device features an e-ink screen encased in 3D-printed resin and uses near-field communication signals from a smartphone to flash and retain images without requiring an internal battery.</p><p>Dissatisfied with the intrusive privacy permissions required by the seller's proprietary Android application, the author reverse-engineered the communication protocols. He subsequently developed his own custom flashing application called Pinku, allowing him to securely transfer and update custom images onto the keychain display.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fabhi.now%2Fcdn-cgi%2Fimage%2Fonerror%3Dredirect%2Cwidth%3D1680%2Cheight%3D1120%2Cformat%3Dwebp%2F_astro%2Fan-eink-keychain-thing-01.CcfuMRMI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 06:17 UTC | #31207</small>]]></content>
+  </entry>
+  <entry>
     <title>Rust 1.101.0 Released with Cargo Profile Controls and Per-Function Optimizations</title>
     <link href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/" rel="alternate" />
     <id>https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/::v242</id>
