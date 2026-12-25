@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>METR Researcher Ajeya Cotra Says AI Industry Produces Risk Faster Than It Can Be Assessed</h2>
+<p>METR researcher Ajeya Cotra reflected on leading the writing for the organization's recent independent alignment assessment report on Anthropic. She stated that her primary takeaway from the experience is that the artificial intelligence industry is currently producing safety risks faster than researchers can adequately assess them.</p><p>The reflection accompanies METR's independent evaluation analyzing internal agent control and monitoring systems. The findings highlight significant challenges in keeping pace with advanced model behaviors, raising questions about the industry's ability to thoroughly monitor rapidly evolving deployment strategies.</p>
+<p>Dec 24 · <a href="https://x.com/ajeya_cotra/status/2135506377087070252">x.com</a> | <a href="https://metr.org/anthropic-control-assessment-dec-2026.pdf">metr.org</a></p>
+<br clear="all" />
+
 <h2>OpenAI Codex MIDI Restrictions Draw Criticism From Third-Party Music Developers</h2>
 <a name="story-31205"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpirouter.ai%2Fblog%2Fimages%2Fopenai-codex-sound-plugin-midi-refusal-architecture-drift-anatomy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A third-party developer has raised concerns on GitHub regarding recent changes to OpenAI Codex, which now reportedly restricts models from directly composing original MIDI or musical notation. The update forces requests through a sound generation plugin instead of permitting direct symbolic music creation within professional music production workflows.</p><p>The restriction impacts Ascolta, a toolkit designed to integrate multimodal large language models directly into digital audio workstations like REAPER. Developers argue that rendered audio files lack the granular editability of MIDI, hindering collaborative workflows, music education, and algorithmic composition while urging OpenAI to restore direct symbolic output capabilities.</p>
@@ -88,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31044"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.protecto.ai%2Fwp-content%2Fuploads%2F2024%2F09%2FEnhanced-Safety-Measures.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI announced that every research job involving inference now requires an approved safety case enforced automatically by its Control Room system. The requirement, implemented following a previous security breach involving Hugging Face, mandates that researchers evaluate model alignment, perimeter security, and monitoring capabilities before running workloads.</p><p>The company shared operational insights from rolling out the framework, including approval delays and dozens of automatic research pauses caused by monitoring failures or behavioral alerts. Additionally, OpenAI published a redacted safety case for an unreleased reinforcement learning model called Internal Model 2 to encourage broader industry standards for AI safety.</p>
 <p>Dec 22 · <a href="https://openai.com/index/openai-safety-cases-update">openai.com</a> | <a href="https://news.ycombinator.com/item?id=51015090">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ethan Mollick Tests Advanced AI Models on Complex Overnight Projects</h2>
-<p>Ethan Mollick details how recent advanced AI models, including Claude Opus 5.6 and GPT-6.3 Astra, can independently complete complex overnight tasks ranging from code-generated horror films and working mechanical language models to academic entrepreneurship papers and playable video games, exercising significant autonomous judgment along the way.</p><p>Using AI agents to test 5,327 computer-based tasks from the government O*NET database, Mollick found that 52 percent of ordinary outputs were immediately usable. While this highlights massive productivity gains for experts who guide the systems, it also raises critical questions about labor markets and how future workers will build necessary expertise.</p>
-<p>Dec 22 · <a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">oneusefulthing.org</a></p>
 <br clear="all" />
 
 ---

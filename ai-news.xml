@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>METR Researcher Ajeya Cotra Says AI Industry Produces Risk Faster Than It Can Be Assessed</title>
+    <link href="https://x.com/ajeya_cotra/status/2135506377087070252" rel="alternate" />
+    <id>https://x.com/ajeya_cotra/status/2135506377087070252::v242</id>
+    <published>2026-12-24T23:21:00+00:00</published>
+    <updated>2026-12-24T23:21:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://x.com/ajeya_cotra/status/2135506377087070252">x.com</a> | <a href="https://metr.org/anthropic-control-assessment-dec-2026.pdf">metr.org</a></small></p><hr/><p>METR researcher Ajeya Cotra reflected on leading the writing for the organization's recent independent alignment assessment report on Anthropic. She stated that her primary takeaway from the experience is that the artificial intelligence industry is currently producing safety risks faster than researchers can adequately assess them.</p><p>The reflection accompanies METR's independent evaluation analyzing internal agent control and monitoring systems. The findings highlight significant challenges in keeping pace with advanced model behaviors, raising questions about the industry's ability to thoroughly monitor rapidly evolving deployment strategies.</p><hr/><small>25 Dec 2026, 08:37 UTC | #31200 | t60</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenAI Codex MIDI Restrictions Draw Criticism From Third-Party Music Developers</title>
     <link href="https://github.com/openai/codex/issues/70477" rel="alternate" />
     <id>https://github.com/openai/codex/issues/70477::v242</id>
