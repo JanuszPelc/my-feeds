@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Google Security Discovers Backdoor in Anacron</h2>
+<p>Researchers at Google Security have discovered a covert backdoor affecting upstream anacron versions 2.3-46 through 2.3-53. Introduced through a Debian commit allegedly meant to implement hash-checking features, the malicious code enables an attacker to execute a specific 4-kilobyte payload with root privileges under certain conditions.</p><p>The vulnerability operates by checking for a temporary file matching an embedded base64-encoded hash and invoking it through a modified mailer command. The discoverers shared their findings with Debian security, and local testing confirms that a crafted trigger script successfully executes arbitrary commands as root on vulnerable installations.</p>
+<p>Dec 24 · <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">openwall.com</a> | <a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51041924">hacker news</a></p>
+<br clear="all" />
+
 <h2>Apple Patches MobileBackup Zero-Day Vulnerability in iOS and iPadOS</h2>
 <a name="story-31185"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fios-27-3-1-zero-day-mobilebackup-cve-2026-145459-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apple has released urgent software updates, including iOS 27.3.1 and iPadOS 27.3.1, to address a critical zero-day vulnerability in MobileBackup. Tracked as CVE-2026-145459, the flaw allows arbitrary code execution when processing maliciously crafted SQLite databases and is suspected of active exploitation in targeted attacks.</p><p>The updates also fix a WebKit privacy leak affecting Private Relay users and a severe BoringSSL certificate validation flaw that could enable adversary-in-the-middle attacks. Following the disclosure, the U.S. Cybersecurity and Infrastructure Security Agency added the MobileBackup flaw to its Known Exploited Vulnerabilities catalog, urging immediate agency compliance.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31013"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwcti12.com%2Fresources%2Fmedia2%2F16x9%2F1280%2F1320%2Fcenter%2F90%2Fde240b70-71be-4732-91ec-6ed8660e9533-WilliamBaileyandJoshuaGross.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The US Department of Justice has indicted two French nationals for their alleged roles in the ShinyHunters cybercrime extortion group and the operation of the BreachForums hacking forum. The defendants face charges including conspiracy and wire fraud for allegedly breaching companies and stealing data.</p><p>Arrested in France in 2025, the suspects allegedly worked with accomplices to compromise numerous corporate networks, demanding millions in ransoms. Despite law enforcement actions, including the FBI's seizure of BreachForums domains, authorities note that cybercriminals continue executing data theft campaigns worldwide under the ShinyHunters banner.</p>
 <p>Dec 22 · <a href="https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/">bleepingcomputer.com</a> | <a href="https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted">justice.gov</a></p>
-<br clear="all" />
-
-<h2>Pepijn van der Stap Accused of Ordering Murder of Google Researcher in ShinyHunters Case</h2>
-<a name="story-30993"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.reasonary.ai%2Fcdn-cgi%2Fimage%2Ffit%3Dcover%2Cgravity%3Dauto%2Cwidth%3D1600%2Cheight%3D900%2Farticles%2F98bbd299-0f3a-4b5f-ba7e-2ee70017185d.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Dutch prosecutors have accused Pepijn van der Stap, an alleged leader of the ShinyHunters cybercriminal group, of attempting to hire a hitman to murder two individuals. The targets reportedly included a former member of the hacking collective and Austin Larsen, a prominent Google security researcher who tracked the group's activities.</p><p>The allegations highlight a dangerous escalation in tactics by members of The Com, a loose cybercriminal network known for intense personal vendettas and death threats against investigators. While some dismiss these groups as juvenile cybervandals, security experts warn that their willingness to employ lethal violence presents a severe counterintelligence threat.</p>
-<p>Dec 22 · <a href="https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/">wired.com</a></p>
 <br clear="all" />
 
 ---
