@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Plaud Raises $73 Million Series A at $1 Billion Valuation</h2>
+<a name="story-31221"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.plaud.ai%2Fcdn%2Fshop%2Ffiles%2Fplaud_note_pdpp.jpg%3Fv%3D1733229524&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI recording device manufacturer Plaud has secured a $73 million Series A funding round, pushing its valuation above $1 billion. Backed by investors including Vertex and Carbide, the hardware startup reports serving over three million users and 8,000 business customers as it scales operations.</p><p>Despite strong financial projections pointing toward $560 million in sales, the company faces significant challenges regarding social taboos and user consent when recording conversations. CEO Nathan Xu notes that navigating privacy concerns and social acceptance remains a critical hurdle for widespread adoption of its physical AI note-takers.</p>
+<p>Dec 25 · <a href="https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180">inc.com</a></p>
+<br clear="all" />
+
 <h2>Larry Ellison&#x27;s Net Worth Declines by $86 Billion in 2026 Amid Oracle Share Drop</h2>
 <a name="story-31139"><img src="https://wsrv.nl/?url=https%3A%2F%2F193countriesconsortium.com%2Fwp-content%2Fuploads%2F2026%2F06%2F01-06-30.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Larry Ellison's estimated net worth dropped by approximately $86 billion in 2026 to $159 billion, marking a significant reversal from his peak of around $400 billion in September 2025. This sharp decline was primarily driven by a 40% drop in Oracle shares over the course of the year.</p><p>The steep reduction in stock value caused Ellison to slip out of the upper tier of the world's richest individuals. The downturn reflects broader investor jitters surrounding cloud computing and high data center infrastructure costs affecting major tech companies throughout the volatile market period.</p>
@@ -81,11 +87,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Freight Company Raises $20M Seed Led by Eclipse for Broker-Free Shipper-Carrier Booking</h2>
 <p>San Francisco startup Freight Company emerged from stealth Dec. 15 with $20 million in seed funding led by Eclipse, joined by Khosla Ventures, Autotech, Avid Ventures and Play Time Ventures. Its platform lets shippers contract directly with trucking companies, handling carrier vetting, tendering, tracking and payments. Shippers pay nothing; carriers pay a percentage plus processing fee only on booked loads.</p><p>Founder and CEO Bill Driegert is a former Coyote Logistics employee, early Amazon freight brokerage hire, Uber Freight co-founder and Convoy Platform leader at Flexport and DAT. The release links the launch to higher 2026 freight rates and the Supreme Court's unanimous Montgomery ruling on broker liability, which WTW says raises shipper litigation risk. FreightWaves notes Knight-Swift's brokerage posted an 18.9% third-quarter gross margin; the company named no customers.</p>
 <p>Dec 21 · <a href="https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse">freightwaves.com</a></p>
-<br clear="all" />
-
-<h2>QphoX Raises €25 Million Series A to Advance Quantum Connectivity</h2>
-<p>Quantum interconnect developer QphoX has secured €25 million in a Series A funding round co-led by Wind Capital and Santander Climate Fund. The company builds optical transducer technology and modems designed to link multiple standalone quantum processors together, facilitating the transition toward scalable and distributed quantum computing networks.</p><p>The newly acquired capital will be used to accelerate research and development, expand production capacity, and strengthen commercial partnerships. QphoX's technology is already utilized by organizations like IBM and the US Air Force Research Laboratory, while the firm also develops optical control products to help scale individual quantum systems.</p>
-<p>Dec 21 · <a href="https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/">tech.eu</a></p>
 <br clear="all" />
 
 ---

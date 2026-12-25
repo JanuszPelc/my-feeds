@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>The Grug Brained Developer Software Engineering Guide</h2>
+<a name="story-31238"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrugbrain.dev%2Fgrug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Grug Brained Developer is a satirical yet practical essay collection offering software engineering advice through the perspective of a caveman persona named Grug. It emphasizes that complexity is the ultimate enemy in programming, advocating for simplicity, cautious refactoring, and rejecting over-engineered abstractions favored by senior developers.</p><p>The guide covers essential development topics including testing strategies, code factoring, agile methodologies, and tooling. It advises programmers to use integration tests over rigid unit tests, rely on robust debuggers, and deploy prototypes early to manage project scope effectively while avoiding unnecessary architectural complexity.</p>
+<p>Dec 25 · <a href="https://grugbrain.dev/">grugbrain.dev</a> | <a href="https://news.ycombinator.com/item?id=51049398">hacker news</a></p>
+<br clear="all" />
+
 <h2>KDE Developer Proposes New Tokamak Visual Style</h2>
 <p>KDE developer Niccolò Vé has introduced a comprehensive new visual style called Tokamak for KDE Plasma and associated applications. The proposal features a distinct aesthetic overhaul encompassing custom materials, updated iconography, and spring-based animations designed to modernize the desktop user interface.</p><p>The developer has published a detailed design breakdown alongside a test ISO and custom code branches to gather feedback from the community. These modifications have not yet been submitted to upstream KDE projects, leaving future community adoption and official integration pending further evaluation.</p>
 <p>Dec 25 · <a href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style">phoronix.com</a> | <a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/">thelibre.news</a> | <a href="https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde">lobsters</a></p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31140"><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2F-U08FguxKmHmiAMDbDMcUY9Lxk6EGKo0TRFKd08Vhak.jpg%3Fauto%3Dwebp%26s%3D8dbcf071c2ee66771e940c0c97378cbb35eea20b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A comprehensive, community-maintained GitHub repository documents hidden features, behaviors, and unspoken norms on Hacker News that are intentionally omitted from the platform's official FAQ and guidelines. The guide compiles insights gathered from staff comments and community observation to explain mechanics previously obscure to regular users.</p><p>Key topics covered include specific karma thresholds required for downvoting and flagging, edit and unvote time limits, shadowbanning criteria for users and domains, and implicit algorithmic downranking for political topics, tutorials, and text-only posts. These practical details help users navigate complex platform moderation and community standards effectively.</p>
 <p>Dec 23 · <a href="https://github.com/minimaxir/hacker-news-undocumented">github.com</a> | <a href="https://news.ycombinator.com/item?id=51022690">hacker news</a></p>
-<br clear="all" />
-
-<h2>Predictive Store Forwarding and Compiler Optimization on Zen 3 Processors</h2>
-<a name="story-31137"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.hwcooling.net%2Fwp-content%2Fuploads%2F2021%2F04%2FParametry-Linuxu-ovl%C3%A1daj%C3%ADc%C3%AD-ochrany-proti-zranitelnostem-Predictive-Store-Forwarding-a-Speculative-Store-Bypass-1024x380.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An analysis of predictive store forwarding on AMD Zen 3 processors demonstrates how certain load instructions can avoid waiting for store addresses. Testing reveals that simple mov instructions benefit from prediction, whereas instructions involving calculations or sign extensions like movsxd do not.</p><p>Adjusting code generation in the rat C compiler to keep loads and calculations separate yielded significant performance improvements on specific benchmarks. While these hardware behaviors rarely impact standard application runtimes, understanding them helps explain performance variations in tight loops involving store-to-load forwarding.</p>
-<p>Dec 23 · <a href="https://hexrat.cc/pages/blog/2026_12_23">hexrat.cc</a> | <a href="https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3">lobsters</a></p>
 <br clear="all" />
 
 ---

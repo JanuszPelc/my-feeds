@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>The Grug Brained Developer Software Engineering Guide</title>
+    <link href="https://grugbrain.dev/" rel="alternate" />
+    <id>https://grugbrain.dev/::v242</id>
+    <published>2026-12-25T13:36:00+00:00</published>
+    <updated>2026-12-25T13:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgrugbrain.dev%2Fgrug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://grugbrain.dev/">grugbrain.dev</a> | <a href="https://news.ycombinator.com/item?id=51049398">hacker news</a></small></p><hr/><p>The Grug Brained Developer is a satirical yet practical essay collection offering software engineering advice through the perspective of a caveman persona named Grug. It emphasizes that complexity is the ultimate enemy in programming, advocating for simplicity, cautious refactoring, and rejecting over-engineered abstractions favored by senior developers.</p><p>The guide covers essential development topics including testing strategies, code factoring, agile methodologies, and tooling. It advises programmers to use integration tests over rigid unit tests, rely on robust debuggers, and deploy prototypes early to manage project scope effectively while avoiding unnecessary architectural complexity.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrugbrain.dev%2Fgrug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 22:03 UTC | #31238</small>]]></content>
+  </entry>
+  <entry>
     <title>KDE Developer Proposes New Tokamak Visual Style</title>
     <link href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style" rel="alternate" />
     <id>https://www.phoronix.com/news/KDE-Tokamak-Design-Style::v242</id>
@@ -322,32 +331,5 @@
     <published>2026-12-21T08:06:00+00:00</published>
     <updated>2026-12-21T08:06:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/">mpark.github.io</a> | <a href="https://lobste.rs/s/v42p9p/pattern_matching_for_c_29">lobsters</a> | <a href="https://news.ycombinator.com/item?id=50948672">hacker news</a></small></p><hr/><p>Michael Park has detailed the latest revision of his pattern matching proposal, designated P2688R6, targeting inclusion in C++29. Following positive feedback at the C++ committee meeting in Búzios, where the Evolution Working Group reached a strong consensus poll, the design introduces context-sensitive syntax, pattern composition, and exhaustiveness checking to simplify complex control flows.</p><p>The proposal addresses verbose boilerplate found in C++ codebases when working with variants, optionals, and custom types, replacing cumbersome visitor lambdas and type traits with flat match expressions. Park plans to present formal wording at the upcoming committee meeting in Istanbul scheduled for March 2027, aiming to secure adoption after pattern matching missed C++26.</p><hr/><small>21 Dec 2026, 13:43 UTC | #30903</small>]]></content>
-  </entry>
-  <entry>
-    <title>Linkdd Details Custom C23 Network Serialization Code Generator</title>
-    <link href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/" rel="alternate" />
-    <id>https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/::v242</id>
-    <published>2026-12-20T21:59:00+00:00</published>
-    <updated>2026-12-20T21:59:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flinkdd.github.io%2Fblog%2Fimg%2Fimage-b8j6qe.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/">linkdd.github.io</a> | <a href="https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home">lobsters</a></small></p><hr/><p>Developer Linkdd details the creation of a custom C23 code generator designed to handle network message serialization for a revived game engine project. Instead of external protocol buffer libraries, the tool parses annotated C23 structures using Tree Sitter and Jinja2 to automatically generate type-safe serializers and deserializers.</p><p>The system leverages implementation-defined C23 attributes like proto::request and proto::response directly within header files, ensuring compatibility without triggering compiler warnings. By combining these struct annotations with a custom binary serialization format called simplepack, the build pipeline efficiently manages network message routing while strictly avoiding external software dependencies.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flinkdd.github.io%2Fblog%2Fimg%2Fimage-b8j6qe.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 05:42 UTC | #30873</small>]]></content>
-  </entry>
-  <entry>
-    <title>Bun 1.5 Released with Stable Ahead-of-Time Compiler</title>
-    <link href="https://thenewstack.io/bun-javascript-aot-compiler/" rel="alternate" />
-    <id>https://thenewstack.io/bun-javascript-aot-compiler/::v242</id>
-    <published>2026-12-20T21:55:00+00:00</published>
-    <updated>2026-12-20T21:55:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.devclass.com%2F121002.webp%3FimageId%3D121002%26width%3D960%26height%3D448%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://thenewstack.io/bun-javascript-aot-compiler/">thenewstack.io</a> | <a href="https://bun.com/blog/bun-v1.5">bun.com</a> | <a href="https://news.ycombinator.com/item?id=50967900">hacker news</a></small></p><hr/><p>Bun 1.5 is now available, introducing a stable ahead-of-time (AOT) compiler that lets developers convert JavaScript and TypeScript applications directly into native machine code. The release incorporates the same compiling technology that substantially reduced memory and CPU usage for Anthropic's Claude Code.</p><p>The update also expands Bun's all-in-one toolset by adding an integrated type checker, linter, formatter, and Vitest-compatible test runner. While AOT compilation delivers significantly faster startup times and lower resource consumption, it comes with minor trade-offs in peak request throughput compared to just-in-time compilation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.devclass.com%2F121002.webp%3FimageId%3D121002%26width%3D960%26height%3D448%26format%3Djpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 05:01 UTC | #30838 | t84</small>]]></content>
-  </entry>
-  <entry>
-    <title>KDE Oxygen Labs Experiments With New Desktop Styling Concepts</title>
-    <link href="https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling" rel="alternate" />
-    <id>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling::v242</id>
-    <published>2026-12-20T21:54:00+00:00</published>
-    <updated>2026-12-20T21:54:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FO5Cv0z0dqfk%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling">phoronix.com</a> | <a href="https://filipfila.wordpress.com/2026/12/20/oxygen-labs-new-experiments-with-styling/">filipfila.wordpress.com</a> | <a href="https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with">lobsters</a></small></p><hr/><p>Oxygen Labs is a new KDE umbrella project hosting experimental desktop work, exploring design concepts such as increased window translucency, expanded gradients, and revamped settings interfaces. The initiative serves as an open testing ground for early styling prototypes and collaborative community feedback on future themes.</p><p>KDE contributor Filip Fila recently showcased early design mockups from the project, highlighting visual features like drop shadows, vertical tabs, textured backgrounds, and a default beige light background color. These rough prototypes are meant to evaluate interface ideas rather than represent finalized software designs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FO5Cv0z0dqfk%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 04:46 UTC | #30869</small>]]></content>
   </entry>
 </feed>
