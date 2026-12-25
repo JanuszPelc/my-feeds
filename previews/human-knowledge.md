@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Anthropic&#x27;s Opus 5.6 Used to Spot Nuclear Test Flash in 1968 Apollo 8 Photo</h2>
+<p>Anthropic researcher Nitarshan Rajkumar used the Claude Opus 5.6 artificial intelligence model to examine historical space imagery, identifying what appears to be a Chinese nuclear test flash in a 1968 Apollo 8 photograph. The sequence of frames shows a bright spot near Lop Nur dimming over consecutive images captured from lunar orbit.</p><p>While outside experts have not yet formally reviewed the hypothesis, independent follow-up analysis places the detected flash near the site of China's 1968 hydrogen bomb test. The finding suggests historical archives may contain rare orbital documentation of terrestrial atomic testing, though space agencies have not officially verified the observation.</p>
+<p>Dec 25 · <a href="https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>The Chemistry of Christmas Ham</h2>
 <a name="story-31191"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778586%2Foriginal%2Ffile-20261215-62-7kpp8g.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Preparing a traditional Christmas ham involves a series of chemical transformations driven by salts, smoke, spices, and heat. These processes alter the meat's structure, preserve it against bacterial growth, and create its characteristic flavor profile and pink color through specific compounds.</p><p>Table salt swells protein fibers to produce a juicy texture, whereas sodium nitrite reacts with myoglobin to maintain a pink hue. Additionally, studding the fat cap with clove-derived eugenol and applying sugar-based glazes encourages Maillard reactions and caramelization during baking.</p>
@@ -89,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778500%2Foriginal%2Ffile-20261214-62-xhxhvl.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Kai Zhuang Shum outlines five positive psychology strategies designed to help parents raise happy and resilient children. Rather than solving every problem for kids, parents can focus on recognizing strengths, practicing gratitude, nurturing positive relationships, finding meaning, and savoring experiences.</p><p>These science-backed approaches encourage mindfulness and help shift focus from fixing problems to amplifying what is going well. Research indicates that fostering positive emotions and well-being enhances children's academic performance, social engagement, and mental health outcomes while reducing bullying and depression symptoms.</p>
 <p>Dec 21 · <a href="https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Ezra Klein Examines Artificial Intelligence Progress and Societal Bureaucracy</h2>
-<p>Ezra Klein examines why rapid advancements in artificial intelligence have not translated into broader societal transformation. He argues that most structural problems persist not due to a lack of technological intelligence, but because of rigid laws, bureaucratic hurdles, and political friction.</p><p>Drawing on insights from Sebastian Mallaby’s book on DeepMind co-founder Demis Hassabis, Klein explores how technological breakthroughs collide with real-world institutional constraints. The analysis highlights the gap between computational capability and the governance structures required to implement systemic change.</p>
-<p>Dec 21 · <a href="https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
