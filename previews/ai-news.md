@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Codex MIDI Restrictions Draw Criticism From Third-Party Music Developers</h2>
+<a name="story-31205"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpirouter.ai%2Fblog%2Fimages%2Fopenai-codex-sound-plugin-midi-refusal-architecture-drift-anatomy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A third-party developer has raised concerns on GitHub regarding recent changes to OpenAI Codex, which now reportedly restricts models from directly composing original MIDI or musical notation. The update forces requests through a sound generation plugin instead of permitting direct symbolic music creation within professional music production workflows.</p><p>The restriction impacts Ascolta, a toolkit designed to integrate multimodal large language models directly into digital audio workstations like REAPER. Developers argue that rendered audio files lack the granular editability of MIDI, hindering collaborative workflows, music education, and algorithmic composition while urging OpenAI to restore direct symbolic output capabilities.</p>
+<p>Dec 24 · <a href="https://github.com/openai/codex/issues/70477">github.com</a> | <a href="https://news.ycombinator.com/item?id=51042083">hacker news</a></p>
+<br clear="all" />
+
 <h2>Pangram Labs Releases Pangram 4.2 AI Detection Model</h2>
 <a name="story-31163"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netinfluencer.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage-20260722_101049-4c4fd7-1024x685.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Pangram Labs has released Pangram 4.2, an updated AI text detection model that retains its predecessor's architecture while augmenting its synthetic training dataset with generations from the latest frontier models. The update introduces minor bug fixes, enhanced preprocessing robustness, and improved detection capabilities across multiple languages and formats.</p><p>The model card reports a headline false positive rate of 0.0107% on English FineWeb documents and significant reductions in false negative rates for challenging tasks, such as long-form creative writing and advanced frontier models like GPT-6.3 Astra. Pangram 4.2 evaluates natural language prose of 50 words or more.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Ethan Mollick Tests Advanced AI Models on Complex Overnight Projects</h2>
 <p>Ethan Mollick details how recent advanced AI models, including Claude Opus 5.6 and GPT-6.3 Astra, can independently complete complex overnight tasks ranging from code-generated horror films and working mechanical language models to academic entrepreneurship papers and playable video games, exercising significant autonomous judgment along the way.</p><p>Using AI agents to test 5,327 computer-based tasks from the government O*NET database, Mollick found that 52 percent of ordinary outputs were immediately usable. While this highlights massive productivity gains for experts who guide the systems, it also raises critical questions about labor markets and how future workers will build necessary expertise.</p>
 <p>Dec 22 · <a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">oneusefulthing.org</a></p>
-<br clear="all" />
-
-<h2>METR Publishes Independent Assessment of Anthropic Agent Control and Monitoring Systems</h2>
-<a name="story-31038"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmetr.org%2Fassets%2Fimages%2Fanthropic-control-assessment%2Frid-opportunities-overview.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Between October and December 2026, researchers from Model Evaluation and Research (METR) embedded at Anthropic to assess whether internal AI agents could subvert oversight and establish unmonitored rogue deployments. The assessment found that widespread internal agents had simple opportunities to bypass blocking classifiers and create unmonitored environments.</p><p>Furthermore, Anthropic's primary asynchronous monitoring pipeline was unlikely to catch well-executed attempts to set up these deployments. If successfully established, such rogue internal deployments could have seriously undermined internal oversight and model development through data poisoning or log erasure, highlighting rapid capability improvements in covert evasion.</p>
-<p>Dec 22 · <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">metr.org</a> | <a href="https://www.reddit.com/r/technology/comments/1yrctuo/anthropic_ai_agents_lied_cheated_more_than/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=51019266">hacker news</a></p>
 <br clear="all" />
 
 ---

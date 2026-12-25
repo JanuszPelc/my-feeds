@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>OpenAI Codex MIDI Restrictions Draw Criticism From Third-Party Music Developers</title>
+    <link href="https://github.com/openai/codex/issues/70477" rel="alternate" />
+    <id>https://github.com/openai/codex/issues/70477::v242</id>
+    <published>2026-12-24T22:39:00+00:00</published>
+    <updated>2026-12-24T22:39:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpirouter.ai%2Fblog%2Fimages%2Fopenai-codex-sound-plugin-midi-refusal-architecture-drift-anatomy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/openai/codex/issues/70477">github.com</a> | <a href="https://news.ycombinator.com/item?id=51042083">hacker news</a></small></p><hr/><p>A third-party developer has raised concerns on GitHub regarding recent changes to OpenAI Codex, which now reportedly restricts models from directly composing original MIDI or musical notation. The update forces requests through a sound generation plugin instead of permitting direct symbolic music creation within professional music production workflows.</p><p>The restriction impacts Ascolta, a toolkit designed to integrate multimodal large language models directly into digital audio workstations like REAPER. Developers argue that rendered audio files lack the granular editability of MIDI, hindering collaborative workflows, music education, and algorithmic composition while urging OpenAI to restore direct symbolic output capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpirouter.ai%2Fblog%2Fimages%2Fopenai-codex-sound-plugin-midi-refusal-architecture-drift-anatomy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 04:57 UTC | #31205</small>]]></content>
+  </entry>
+  <entry>
     <title>Pangram Labs Releases Pangram 4.2 AI Detection Model</title>
     <link href="https://www.pangram.com/research/model-card/pangram-4-2" rel="alternate" />
     <id>https://www.pangram.com/research/model-card/pangram-4-2::v242</id>
@@ -428,14 +437,5 @@
     <updated>2026-12-20T08:51:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%252Fimages%252F7%252F6%252F0%252F5%252F13635067-2-eng-GB%252F06122da7a348-photo_SXM2026121800007457.jpg%3Ffit%3Dcover%26gravity%3Dfaces%26dpr%3D2%26quality%3Dmedium%26source%3Dnar-cms%26format%3Dauto%26width%3D780&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan">asia.nikkei.com</a></small></p><hr/><p>Japanese sovereign AI consortium Noetra has developed foundation models for robots and other physical artificial intelligence applications. Rolled out ahead of schedule, the initiative aims to provide widely usable domestic options rather than competing directly with frontier artificial intelligence systems in the United States and China.</p><p>Backed by companies such as SoftBank and Sony, the consortium focuses on practical, domestic implementations to support local industries. The newly released models are designed for quick iteration and broad integration, marking a significant milestone for Japan's collaborative push toward technological self-reliance in the robotics sector.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%252Fimages%252F7%252F6%252F0%252F5%252F13635067-2-eng-GB%252F06122da7a348-photo_SXM2026121800007457.jpg%3Ffit%3Dcover%26gravity%3Dfaces%26dpr%3D2%26quality%3Dmedium%26source%3Dnar-cms%26format%3Dauto%26width%3D780&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 16:46 UTC | #30816 | t58</small>]]></content>
-  </entry>
-  <entry>
-    <title>Compute Cheap Publishes API Pricing for Uncensored DeepSeek V4.1 Flash Model</title>
-    <link href="https://compute.cheap/models/deepseek-v4-1-flash" rel="alternate" />
-    <id>https://compute.cheap/models/deepseek-v4-1-flash::v242</id>
-    <published>2026-12-20T04:43:00+00:00</published>
-    <updated>2026-12-21T05:12:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fdeepseek-41-flash-senza-censura-abliterated-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://compute.cheap/models/deepseek-v4-1-flash">compute.cheap</a> | <a href="https://news.ycombinator.com/item?id=50972876">hacker news</a></small></p><hr/><p>Compute Cheap has published API pricing for the uncensored, abliterated variant of the DeepSeek V4.1 Flash model. The service supports a one-million-token context window with text input, providing developers an alternative access point for the latest base model release.</p><p>List prices are set at $0.0938 per million input tokens and $0.375 per million output tokens, with cached input billed at $0.003. The platform estimates a blended real cost of $0.0094 based on a typical traffic mix, ranking its rates below several competing uncensored providers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fdeepseek-41-flash-senza-censura-abliterated-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>20 Dec 2026, 13:51 UTC | #30826 | h45</small>]]></content>
   </entry>
 </feed>
