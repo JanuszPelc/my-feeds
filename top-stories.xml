@@ -3,9 +3,17 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-25T05:32:00+00:00</updated>
+  <updated>2026-12-25T06:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Governor Kathy Hochul Signs Responsible Data Center Development Act in New York</title>
+    <link href="https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html::v242</id>
+    <published>2026-12-25T06:06:00+00:00</published>
+    <updated>2026-12-25T06:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html">nytimes.com</a> | <a href="https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law">governor.ny.gov</a></small></p><hr/><p>New York Governor Kathy Hochul has signed the Responsible Data Center Development Act, establishing some of the strictest regulations in the nation for large-scale data centers. The new law imposes an extended moratorium through 2027 on hyperscale facilities while creating rigorous oversight to manage surging electricity demands from artificial intelligence technology.</p><p>Under the legislation, developers must cover the costs associated with their heavy energy consumption, utilize renewable power sources, and provide financial contributions to host communities. The agreement balances economic growth with environmental protections, ensuring that local municipalities retain a voice in approving massive digital infrastructure projects across the state.</p><hr/><small>25 Dec 2026, 06:06 UTC | #31190 | t87</small>]]></content>
+  </entry>
   <entry>
     <title>Pentagon Releases New Cyber Strategy Emphasizing Offensive Operations and Private Contractors</title>
     <link href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&amp;smid=url-share" rel="alternate" />
