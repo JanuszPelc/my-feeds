@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Jeff Geerling Runs macOS on System76 Thelio Astra with Custom AMD GPU Metal Driver</h2>
+<p>Jeff Geerling successfully booted macOS natively on a System76 Thelio Astra workstation powered by a 128-core Ampere Altra Max CPU and on a Raspberry Pi 5. By developing a native Arm Metal driver named Windfall, he enabled hardware-accelerated discrete AMD GPUs, achieving significant performance in compute and AI workloads.</p><p>Overcoming Apple's hardcoded 64-core limit required XNU kernel modifications to utilize 126 cores on the Astra. While the setup presents rendering bugs and lacks official support, it offers a functional Hackintosh configuration on Arm hardware with high-bandwidth PCIe expansion and potential applications for isolated continuous integration environments.</p>
+<p>Dec 24 · <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">jeffgeerling.com</a> | <a href="https://news.ycombinator.com/item?id=51039008">hacker news</a></p>
+<br clear="all" />
+
 <h2>Exploring the Sans-IO Programming Model in the Roc Language</h2>
 <p>Developer Arjun Bajaj explores the newly released Roc programming language, examining its pure functional design where side effects are managed entirely by external hosts via platforms. This architecture enforces strict separation, preventing ambient input and output within the language's core libraries and user modules.</p><p>This design makes Roc a natural fit for the sans-io programming model, facilitating deterministic simulation testing and clean cross-platform library development. The article includes a traffic light state machine example and outlines ongoing efforts to adapt Roc for microcontroller embedded development.</p>
 <p>Dec 24 · <a href="https://arjunbajaj.com/roc-is-sans-io/">arjunbajaj.com</a> | <a href="https://lobste.rs/s/dwk7u1/roc_is_sans_io">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51042528">hacker news</a></p>
@@ -86,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Unsloth Releases Git in Chat and New Side Panel Update</h2>
 <p>Unsloth has released a new update featuring Git integration directly within chat, allowing users to commit, push, switch branches, and review changes. A redesigned side panel provides tools for managing local files, viewing changes, and monitoring live GPU and memory performance.</p><p>The update also delivers performance improvements, including faster model execution speeds across AMD, Mac, and NVIDIA hardware. Additionally, new project and folder capabilities enable local models to work directly with user files, supported by centralized settings for apps, Model Context Protocol servers, and skills.</p>
 <p>Dec 23 · <a href="https://unsloth.ai/docs/new/changelog#git-in-chat--new-side-panel">unsloth.ai</a></p>
-<br clear="all" />
-
-<h2>Ben Joffe Publishes Fast ISO Week Date Algorithms</h2>
-<p>Developer and writer Ben Joffe has published a new article detailing memory-free, high-performance algorithms for handling ISO week dates. The post introduces optimized routines for determining year length, converting Rata-Die numbers to ISO week years, and computing day-of-year values without heavy branching or lookup tables.</p><p>Designed to avoid cache misses and slow division calls typical of traditional Gregorian conversions, the techniques leverage algebraic restructuring and fixed-point approximations. These methods significantly improve throughput for software applications that require rigorous calendar parsing and manipulation across 400-year Gregorian cycles.</p>
-<p>Dec 23 · <a href="https://www.benjoffe.com/fast-iso-week-date">benjoffe.com</a> | <a href="https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms">lobsters</a></p>
 <br clear="all" />
 
 ---

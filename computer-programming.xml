@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Jeff Geerling Runs macOS on System76 Thelio Astra with Custom AMD GPU Metal Driver</title>
+    <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" rel="alternate" />
+    <id>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/::v242</id>
+    <published>2026-12-24T23:20:00+00:00</published>
+    <updated>2026-12-24T23:20:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">jeffgeerling.com</a> | <a href="https://news.ycombinator.com/item?id=51039008">hacker news</a></small></p><hr/><p>Jeff Geerling successfully booted macOS natively on a System76 Thelio Astra workstation powered by a 128-core Ampere Altra Max CPU and on a Raspberry Pi 5. By developing a native Arm Metal driver named Windfall, he enabled hardware-accelerated discrete AMD GPUs, achieving significant performance in compute and AI workloads.</p><p>Overcoming Apple's hardcoded 64-core limit required XNU kernel modifications to utilize 126 cores on the Astra. While the setup presents rendering bugs and lacks official support, it offers a functional Hackintosh configuration on Arm hardware with high-bandwidth PCIe expansion and potential applications for isolated continuous integration environments.</p><hr/><small>25 Dec 2026, 08:12 UTC | #31210 | h30</small>]]></content>
+  </entry>
+  <entry>
     <title>Exploring the Sans-IO Programming Model in the Roc Language</title>
     <link href="https://arjunbajaj.com/roc-is-sans-io/" rel="alternate" />
     <id>https://arjunbajaj.com/roc-is-sans-io/::v242</id>
