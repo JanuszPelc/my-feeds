@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>David Thompson Details HTML Rendering with SXML and GNU Guile</h2>
+<p>David Thompson's 2015 blog post examines limitations in GNU Guile's SXML modules when handling HTML documents. While SXML effectively represents XML as s-expressions, its standard sxml-&gt;xml procedure mishandles HTML void elements like script tags and fails to properly escape special character entities like copyright symbols.</p><p>To resolve these discrepancies, the post introduces a custom sxml-&gt;html procedure designed specifically for HTML syntax rules. The complete source code for the (sxml html) module is provided, offering native support for doctypes, raw HTML strings, entity escaping maps, and void elements requiring Guile 2.0.11 or later.</p>
+<p>Dec 24 · <a href="https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html">dthompson.dev</a> | <a href="https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015">lobsters</a></p>
+<br clear="all" />
+
 <h2>Jeff Geerling Runs macOS on System76 Thelio Astra with Custom AMD GPU Metal Driver</h2>
 <p>Jeff Geerling successfully booted macOS natively on a System76 Thelio Astra workstation powered by a 128-core Ampere Altra Max CPU and on a Raspberry Pi 5. By developing a native Arm Metal driver named Windfall, he enabled hardware-accelerated discrete AMD GPUs, achieving significant performance in compute and AI workloads.</p><p>Overcoming Apple's hardcoded 64-core limit required XNU kernel modifications to utilize 126 cores on the Astra. While the setup presents rendering bugs and lacks official support, it offers a functional Hackintosh configuration on Arm hardware with high-bandwidth PCIe expansion and potential applications for isolated continuous integration environments.</p>
 <p>Dec 24 · <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">jeffgeerling.com</a> | <a href="https://news.ycombinator.com/item?id=51039008">hacker news</a></p>
@@ -86,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31110"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fvv0zqdqe%2Fproduction%2F9ed2ed25a5cdfd099aeab65936d4f4dae18ab742-1200x630.webp%3Fw%3D1200%26h%3D630%26auto%3Dformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aneesh Durg scraped Wayback Machine snapshots of lobste.rs to test whether users adhere to the forum's guideline that self-promotion should stay under a quarter of one's stories and comments. Analyzing link submissions from 17,999 of 18,518 active users, he found a mean bias score of 0.63 and a median of 0.60, with 4,501 of 5,744 posting users exceeding the 0.25 threshold.</p><p>He built his own downloader against archive.org's CDX API after bulk APIs proved rate-limited, then processed the HTML in Rust with the scraper crate. Among 289 users with over 50 posts, 63 exceeded the bias threshold. He concludes enforcers should relax, reserving the rule for low-effort spam rather than well-written self-linked content.</p>
 <p>Dec 23 · <a href="https://aneeshdurg.me/posts/2025/06/12-lobsters/">aneeshdurg.me</a> | <a href="https://lobste.rs/s/hwzqbg/how_fair_is_lobste_rs_community_regarding">lobsters</a></p>
-<br clear="all" />
-
-<h2>Unsloth Releases Git in Chat and New Side Panel Update</h2>
-<p>Unsloth has released a new update featuring Git integration directly within chat, allowing users to commit, push, switch branches, and review changes. A redesigned side panel provides tools for managing local files, viewing changes, and monitoring live GPU and memory performance.</p><p>The update also delivers performance improvements, including faster model execution speeds across AMD, Mac, and NVIDIA hardware. Additionally, new project and folder capabilities enable local models to work directly with user files, supported by centralized settings for apps, Model Context Protocol servers, and skills.</p>
-<p>Dec 23 · <a href="https://unsloth.ai/docs/new/changelog#git-in-chat--new-side-panel">unsloth.ai</a></p>
 <br clear="all" />
 
 ---

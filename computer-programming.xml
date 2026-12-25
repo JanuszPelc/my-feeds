@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>David Thompson Details HTML Rendering with SXML and GNU Guile</title>
+    <link href="https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html" rel="alternate" />
+    <id>https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html::v242</id>
+    <published>2026-12-24T23:24:00+00:00</published>
+    <updated>2026-12-24T23:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html">dthompson.dev</a> | <a href="https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015">lobsters</a></small></p><hr/><p>David Thompson's 2015 blog post examines limitations in GNU Guile's SXML modules when handling HTML documents. While SXML effectively represents XML as s-expressions, its standard sxml-&gt;xml procedure mishandles HTML void elements like script tags and fails to properly escape special character entities like copyright symbols.</p><p>To resolve these discrepancies, the post introduces a custom sxml-&gt;html procedure designed specifically for HTML syntax rules. The complete source code for the (sxml html) module is provided, offering native support for doctypes, raw HTML strings, entity escaping maps, and void elements requiring Guile 2.0.11 or later.</p><hr/><small>25 Dec 2026, 09:34 UTC | #31216</small>]]></content>
+  </entry>
+  <entry>
     <title>Jeff Geerling Runs macOS on System76 Thelio Astra with Custom AMD GPU Metal Driver</title>
     <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" rel="alternate" />
     <id>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/::v242</id>
