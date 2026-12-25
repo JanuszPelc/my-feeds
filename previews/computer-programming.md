@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Rust 1.101.0 Released with Cargo Profile Controls and Per-Function Optimizations</h2>
 <a name="story-31201"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jetbrains.com%2Frust%2Fwhatsnew%2F2025-3%2Fmedia%2FCargoProfiles.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Rust programming language release team has launched version 1.101.0, introducing configurable default compilation profiles in Cargo and per-function optimization controls via new attributes. These updates provide developers with finer-grained command over build behavior, performance tuning, and output characteristics across complex software projects.</p><p>Additional enhancements include Cargo's trim-paths profile setting for improved build reproducibility and privacy by sanitizing absolute paths, along with a shift toward utilizing the native Git CLI for dependency fetching. Furthermore, the release stabilizes the SyncView wrapper for managing interior mutability safely without runtime costs.</p>
-<p>Dec 24 · <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">blog.rust-lang.org</a> | <a href="https://lobste.rs/s/ccll5t/announcing_rust_1_101_0">lobsters</a></p>
+<p>Dec 24 · <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">blog.rust-lang.org</a> | <a href="https://lobste.rs/s/ccll5t/announcing_rust_1_101_0">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51037898">hacker news</a></p>
 <br clear="all" />
 
 <h2>Gram 3.8.0 Released</h2>
