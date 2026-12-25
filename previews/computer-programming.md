@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Exploring the Sans-IO Programming Model in the Roc Language</h2>
+<p>Developer Arjun Bajaj explores the newly released Roc programming language, examining its pure functional design where side effects are managed entirely by external hosts via platforms. This architecture enforces strict separation, preventing ambient input and output within the language's core libraries and user modules.</p><p>This design makes Roc a natural fit for the sans-io programming model, facilitating deterministic simulation testing and clean cross-platform library development. The article includes a traffic light state machine example and outlines ongoing efforts to adapt Roc for microcontroller embedded development.</p>
+<p>Dec 24 · <a href="https://arjunbajaj.com/roc-is-sans-io/">arjunbajaj.com</a> | <a href="https://lobste.rs/s/dwk7u1/roc_is_sans_io">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51042528">hacker news</a></p>
+<br clear="all" />
+
 <h2>Abhigyan Trips Builds Custom NFC App for E-Ink Keychain Display</h2>
 <a name="story-31207"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabhi.now%2Fcdn-cgi%2Fimage%2Fonerror%3Dredirect%2Cwidth%3D1680%2Cheight%3D1120%2Cformat%3Dwebp%2F_astro%2Fan-eink-keychain-thing-01.CcfuMRMI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cybersecurity engineer Abhigyan purchased a battery-free e-ink keychain tag from an overseas website after contemplating the Kodak SlideTag. The device features an e-ink screen encased in 3D-printed resin and uses near-field communication signals from a smartphone to flash and retain images without requiring an internal battery.</p><p>Dissatisfied with the intrusive privacy permissions required by the seller's proprietary Android application, the author reverse-engineered the communication protocols. He subsequently developed his own custom flashing application called Pinku, allowing him to securely transfer and update custom images onto the keychain display.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Ben Joffe Publishes Fast ISO Week Date Algorithms</h2>
 <p>Developer and writer Ben Joffe has published a new article detailing memory-free, high-performance algorithms for handling ISO week dates. The post introduces optimized routines for determining year length, converting Rata-Die numbers to ISO week years, and computing day-of-year values without heavy branching or lookup tables.</p><p>Designed to avoid cache misses and slow division calls typical of traditional Gregorian conversions, the techniques leverage algebraic restructuring and fixed-point approximations. These methods significantly improve throughput for software applications that require rigorous calendar parsing and manipulation across 400-year Gregorian cycles.</p>
 <p>Dec 23 · <a href="https://www.benjoffe.com/fast-iso-week-date">benjoffe.com</a> | <a href="https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms">lobsters</a></p>
-<br clear="all" />
-
-<h2>Anthropic Publishes Cryptography Research Notes on GitHub</h2>
-<a name="story-31060"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F181ac53dac4901494b1a3b71b06007596c4243c64cac908b48521ac1edef478c%2Flightyear_networkapi%2Fresizefit_w1200%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F56ba4a7e4cf52c96ab4502213dd63c64.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic published a series of rough notes on cryptography to GitHub, featuring AI-generated reviews by Claude analyzing proposed post-quantum security upgrades for Bitcoin and Zcash. The publication sparked notable market movements, with Zcash and Bitcoin prices surging following the release of the technical assessments.</p><p>The repository includes detailed evaluations of payment-channel freeze risks, block-space costs, and alternative cryptographic signature schemes. Anthropic explicitly noted that the repository consists of working ideas provided as-is, with no plans to accept pull requests or issues from external contributors.</p>
-<p>Dec 23 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github">bloomberg.com</a> | <a href="https://github.com/anthropics/crypto-notes">github.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yr9d6v/anthropic_drops_a_collection_of_222_research/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=51012335">hacker news</a></p>
 <br clear="all" />
 
 ---

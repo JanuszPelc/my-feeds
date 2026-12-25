@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-25T04:07:00+00:00</updated>
+  <updated>2026-12-25T07:48:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Exploring the Sans-IO Programming Model in the Roc Language</title>
+    <link href="https://arjunbajaj.com/roc-is-sans-io/" rel="alternate" />
+    <id>https://arjunbajaj.com/roc-is-sans-io/::v242</id>
+    <published>2026-12-24T23:18:00+00:00</published>
+    <updated>2026-12-24T23:18:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://arjunbajaj.com/roc-is-sans-io/">arjunbajaj.com</a> | <a href="https://lobste.rs/s/dwk7u1/roc_is_sans_io">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51042528">hacker news</a></small></p><hr/><p>Developer Arjun Bajaj explores the newly released Roc programming language, examining its pure functional design where side effects are managed entirely by external hosts via platforms. This architecture enforces strict separation, preventing ambient input and output within the language's core libraries and user modules.</p><p>This design makes Roc a natural fit for the sans-io programming model, facilitating deterministic simulation testing and clean cross-platform library development. The article includes a traffic light state machine example and outlines ongoing efforts to adapt Roc for microcontroller embedded development.</p><hr/><small>25 Dec 2026, 07:48 UTC | #31209</small>]]></content>
+  </entry>
   <entry>
     <title>Abhigyan Trips Builds Custom NFC App for E-Ink Keychain Display</title>
     <link href="https://abhi.now/blog/an-eink-keychain-thing/" rel="alternate" />
@@ -81,9 +89,9 @@
     <link href="https://github.com/minimaxir/hacker-news-undocumented" rel="alternate" />
     <id>https://github.com/minimaxir/hacker-news-undocumented::v242</id>
     <published>2026-12-23T19:40:00+00:00</published>
-    <updated>2026-12-24T21:46:00+00:00</updated>
+    <updated>2026-12-25T07:48:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2F-U08FguxKmHmiAMDbDMcUY9Lxk6EGKo0TRFKd08Vhak.jpg%3Fauto%3Dwebp%26s%3D8dbcf071c2ee66771e940c0c97378cbb35eea20b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/minimaxir/hacker-news-undocumented">github.com</a> | <a href="https://news.ycombinator.com/item?id=51022690">hacker news</a></small></p><hr/><p>A comprehensive, community-maintained GitHub repository documents hidden features, behaviors, and unspoken norms on Hacker News that are intentionally omitted from the platform's official FAQ and guidelines. The guide compiles insights gathered from staff comments and community observation to explain mechanics previously obscure to regular users.</p><p>Key topics covered include specific karma thresholds required for downvoting and flagging, edit and unvote time limits, shadowbanning criteria for users and domains, and implicit algorithmic downranking for political topics, tutorials, and text-only posts. These practical details help users navigate complex platform moderation and community standards effectively.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2F-U08FguxKmHmiAMDbDMcUY9Lxk6EGKo0TRFKd08Vhak.jpg%3Fauto%3Dwebp%26s%3D8dbcf071c2ee66771e940c0c97378cbb35eea20b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 02:58 UTC | #31140 | h50</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/minimaxir/hacker-news-undocumented">github.com</a> | <a href="https://news.ycombinator.com/item?id=51022690">hacker news</a></small></p><hr/><p>A comprehensive, community-maintained GitHub repository documents hidden features, behaviors, and unspoken norms on Hacker News that are intentionally omitted from the platform's official FAQ and guidelines. The guide compiles insights gathered from staff comments and community observation to explain mechanics previously obscure to regular users.</p><p>Key topics covered include specific karma thresholds required for downvoting and flagging, edit and unvote time limits, shadowbanning criteria for users and domains, and implicit algorithmic downranking for political topics, tutorials, and text-only posts. These practical details help users navigate complex platform moderation and community standards effectively.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fexternal-preview.redd.it%2F-U08FguxKmHmiAMDbDMcUY9Lxk6EGKo0TRFKd08Vhak.jpg%3Fauto%3Dwebp%26s%3D8dbcf071c2ee66771e940c0c97378cbb35eea20b&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 02:58 UTC | #31140 | h55</small>]]></content>
   </entry>
   <entry>
     <title>Predictive Store Forwarding and Compiler Optimization on Zen 3 Processors</title>
