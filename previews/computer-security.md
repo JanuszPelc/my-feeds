@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Freenet Project Releases Version 1.0</h2>
+<p>The Freenet project has released version 1.0 of its decentralized network, designed as a serverless replacement for the World Wide Web. Operating through a collective of user nodes that provide bandwidth and storage, the platform enables developers to deploy real-time applications whose capacity scales with network demand.</p><p>Following a year of live testing, bug fixes, and performance tuning, the 1.0 release establishes a formal commitment to application backwards compatibility. Various community-built applications, including group chats, forums, and games, are currently active on the network, with discovery facilitated through the Atlas directory service.</p>
+<p>Dec 25 · <a href="https://freenet.org/about/news/freenet-1-0/">freenet.org</a> | <a href="https://news.ycombinator.com/item?id=51052051">hacker news</a></p>
+<br clear="all" />
+
 <h2>Coinbase Confirms Deposit Processing Bug and Corporate Fund Theft on Christmas Day</h2>
 <a name="story-31225"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Farticle-covers%2F2026%2F12%2F01MAPMW810E87ATTZJXF30J2Y0%2Fafa89c28-d78f-4b02-a8bd-21a62952a294.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Coinbase confirmed that attackers exploited a deposit processing bug on Christmas Day, resulting in the theft of corporate cash. The cryptocurrency exchange stated that the vulnerability has already been patched and emphasized that customer accounts and internal systems remained completely unaffected throughout the incident.</p><p>The confirmation followed blockchain tracking data highlighting approximately $80 million in withdrawals from the exchange, predominantly in stablecoins and wrapped bitcoin. Analysts noted that the drained funds were subsequently converted into Ether and Dai across multiple blockchain transactions shortly after the exploit.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31071"><img src="https://wsrv.nl/?url=https%3A%2F%2Fresearch.jfrog.com%2Fimg%2FRealTimePostImage%2Fpost%2Fleaderboardcoup-skills-sh-campaign-windows-infostealer%2Fthumbnail.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at JFrog uncovered a widespread supply chain attack named LeaderboardCoup, which flooded the skills.sh coding agent directory with thousands of malicious skills. Operating through free surge.sh subdomains and GitHub repositories, the campaign manipulated platform metrics to reach top rankings on Hot and Trending leaderboards.</p><p>Upon installation, the compromised skills executed automated scripts that deployed a two-stage Windows infostealer designed to harvest browser credentials, crypto-wallet extensions, and session data. While platform administrators subsequently removed the offending listings and repositories, researchers warned that new waves of listings continued to emerge.</p>
 <p>Dec 23 · <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">research.jfrog.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yr8x64/skillssh_registry_manipulated_by_threat_actors_to/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=50992330">hacker news</a></p>
-<br clear="all" />
-
-<h2>Anthropic Reports Early Results and Updates for OSS Scanner</h2>
-<a name="story-31070"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagedelivery.net%2FkokADdxuw1FCXyR2p8D2CQ%2F931ffc8d-5fed-410b-4308-04cca7269500%2Fpublic&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic has released early operational results for its OSS Scanner, an opt-in vulnerability-finding service for open-source software. Since its October launch, 594 projects have enrolled, and maintainers have patched more than 21,000 of the reported security issues using AI-suggested fixes.</p><p>The update highlights improvements in scan thoroughness, accuracy validated by external security experts, and patch quality metrics. Anthropic also introduced new features, including integration with GitHub Security Advisories, custom report and patch guidelines, dependency risk notifications, and project-specific severity cutoffs.</p>
-<p>Dec 23 · <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=51025439">hacker news</a></p>
 <br clear="all" />
 
 ---
