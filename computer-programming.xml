@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Ruby 4.1.0 Released with Faster ZJIT and Post-Quantum Cryptography</title>
+    <link href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/" rel="alternate" />
+    <id>https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/::v242</id>
+    <published>2026-12-25T17:38:00+00:00</published>
+    <updated>2026-12-25T17:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">ruby-lang.org</a> | <a href="https://lobste.rs/s/nzyzma/ruby_4_1_0_released">lobsters</a></small></p><hr/><p>Ruby 4.1.0 has been released, introducing significant performance enhancements, lower memory consumption, and support for post-quantum cryptography. The update features a production-ready ZJIT compiler that outperforms its predecessor on many benchmarks, alongside more compact instruction sequences that reduce memory usage by sixteen percent on Rails benchmarks.</p><p>Additional improvements include a Ractor-local garbage collector that drastically boosts parallel execution speed, official binary packages and YJIT support for Windows built with MSVC, and expanded post-quantum cryptography integration across OpenSSL and RubyGems. The release also removes several deprecated C APIs and older platform supports.</p><hr/><small>26 Dec 2026, 01:59 UTC | #31246</small>]]></content>
+  </entry>
+  <entry>
     <title>Artyom Bologov Releases Static Scheme Index Tool</title>
     <link href="https://scheme-index.aartaka.me/r7rs_all.html" rel="alternate" />
     <id>https://scheme-index.aartaka.me/r7rs_all.html::v242</id>

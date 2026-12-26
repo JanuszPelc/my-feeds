@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Ruby 4.1.0 Released with Faster ZJIT and Post-Quantum Cryptography</h2>
+<p>Ruby 4.1.0 has been released, introducing significant performance enhancements, lower memory consumption, and support for post-quantum cryptography. The update features a production-ready ZJIT compiler that outperforms its predecessor on many benchmarks, alongside more compact instruction sequences that reduce memory usage by sixteen percent on Rails benchmarks.</p><p>Additional improvements include a Ractor-local garbage collector that drastically boosts parallel execution speed, official binary packages and YJIT support for Windows built with MSVC, and expanded post-quantum cryptography integration across OpenSSL and RubyGems. The release also removes several deprecated C APIs and older platform supports.</p>
+<p>Dec 25 · <a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">ruby-lang.org</a> | <a href="https://lobste.rs/s/nzyzma/ruby_4_1_0_released">lobsters</a></p>
+<br clear="all" />
+
 <h2>Artyom Bologov Releases Static Scheme Index Tool</h2>
 <a name="story-31244"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsuperflux.dev%2Fimages%2Fposts%2Fstatic-site-search-optimizing-the-index.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Artyom Bologov has launched a static, zero-JavaScript alternative to index.scheme.org designed to catalog R7RS-large libraries and Scheme Requests for Implementation (SRFIs). The project addresses performance limitations and accessibility barriers found in the upstream Angular-based application by rendering all library entries onto a single, searchable scrollable page.</p><p>Built to accommodate older or JavaScript-disabled web browsers, the tool eliminates pagination, dynamic sidebars, and separate entry pages in favor of direct browser search and hash anchors. Its data derives directly from the community-driven scheme-index and srfi-common repositories, offering a streamlined programming reference.</p>
@@ -84,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F6c%2F7e%2F9b%2F6c7e9b4659411fcffdeaa6253de74616.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Futhark 1.0 has been officially released, marking a major milestone where every well-typed program can in principle be compiled directly to GPU code. This version bump follows a decade of active development and recent compiler enhancements addressing nonuniform nested parallelism and type-system refinements.</p><p>Alongside the release, the creator reflects on the future of functional array programming and compiler design within an era increasingly shaped by artificial intelligence. Although automated tools may eventually influence compiler maintenance, the array-oriented paradigm remains a valuable, energy-efficient framework for parallel computing.</p>
 <p>Dec 24 · <a href="https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html">futhark-lang.org</a> | <a href="https://lobste.rs/s/s0q0jc/futhark_1_0_released">lobsters</a></p>
-<br clear="all" />
-
-<h2>1SubML Programming Language Addresses Module Subtypes and Poison Aliases</h2>
-<a name="story-31172"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F1f5a41ba7b14d8e467029e6570027f8045fdffdc79dbaf1dc711e0cc462de4a5%2FTypeStrong%2Ftypedoc%2Fissues%2F2779&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Robert Grosse examines the interaction between subtyping and OCaml-like modules in the 1SubML programming language. Specifically, he details the compiler challenges that arise when accessing type aliases on bottom-typed modules, where the type is unknown yet must remain compatible with any potential downstream usage in unreachable code.</p><p>To resolve type-checking conflicts without breaking the language's inference erasability property, the compiler implements a poison alias workaround. This mechanism pre-emptively poisons inference variables whenever a bottom-typed module is in scope, disabling standard type checking in affected regions while maintaining soundness and overall compilation.</p>
-<p>Dec 24 · <a href="https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html">blog.polybdenum.com</a> | <a href="https://lobste.rs/s/xertbr/if_you_give_module_subtype">lobsters</a></p>
 <br clear="all" />
 
 ---
