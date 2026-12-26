@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Glibc cbrt Function Is Not Monotonic</h2>
+<a name="story-31287"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F69d6a5c69488d36345de9b19d600710f26f8b6bd%2F3-Figure1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>While hacking on math-oriented code, developer Nick Black discovered that the GNU C Library's double-precision cube root function (`cbrt`) violates mathematical monotonicity. Testing with closely valued inputs revealed that smaller numbers could yield larger cube roots due to lax accuracy requirements and rounding behaviors in legacy implementations.</p><p>The GNU C Library manual explicitly states that math functions do not guarantee monotonicity unless implied by accuracy goals. Although newer versions have integrated correctly rounded algorithms from the CORE-MATH project for other functions, double-precision `cbrt` has historically lacked these guarantees, though upcoming releases may resolve the issue.</p>
+<p>Dec 26 · <a href="https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic">nick-black.com</a> | <a href="https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51058956">hacker news</a></p>
+<br clear="all" />
+
 <h2>BART Go Package Documentation Details IP Routing Table Implementation</h2>
 <a name="story-31285"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2FComputer-Networks-Longest-Prefix-Matching-in-Routers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>BART, or Balanced Routing Tables, is a Go package designed for storing millions of CIDR prefixes and performing rapid longest-prefix match lookups for IP addresses. Operating in 10 to 40 nanoseconds, the library aims to strike an efficient balance between fast lookup speed and low memory consumption.</p><p>Based on Donald Knuth's Allotment Routing Table data structure, BART implements performance optimizations including bitset tricks, popcount compression, and path compression. Benchmarked against full Internet routing tables, it achieves zero-allocation lookups while requiring approximately 19 to 29 bytes of memory per IPv4 prefix depending on the table configuration.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>NixOS User Reports Backdoor Disguised as Nix-Update Service</h2>
 <p>A NixOS user reported discovering a stealthy backdoor on their laptop disguised as a user-level systemd service named nix-update. Reverse engineering revealed a heavily obfuscated Go binary based on the ligolo-ng reverse-tunneling tool, featuring protocol elements for full remote execution, port forwarding, and communication with a known command-and-control IP address.</p><p>The malicious program operated silently without leaving standard command history or SSH traces, occasionally masquerading as system components. While the exact initial entry vector remains under investigation, the incident highlights security risks in developer environments, prompting community discussions around user isolation, system hardening practices, and credential rotation.</p>
 <p>Dec 25 · <a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793">discourse.nixos.org</a> | <a href="https://news.ycombinator.com/item?id=51050196">hacker news</a></p>
-<br clear="all" />
-
-<h2>Josh Warwick Publishes The Grug Brained AI-Developer LLM Appendix</h2>
-<a name="story-31240"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21OGnv%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Josh Warwick's unofficial LLM appendix to the Grug Brained Developer guide argues that AI coding tools dramatically multiply code generation and complexity. The piece warns that large language models are most effective for routine tasks developers already understand rather than solving unfamiliar problems or complex architectural decisions.</p><p>Written in a caveman persona, the guide highlights that while AI tools speed up boilerplate writing and syntax lookups, they shift the developer's burden from writing to reviewing. This dynamic introduces hidden bugs and security flaws, demanding strict human verification to maintain safe software quality.</p>
-<p>Dec 25 · <a href="https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a">blog.remote-mcp.com</a> | <a href="https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51050198">hacker news</a></p>
 <br clear="all" />
 
 ---
