@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Review of Recent Scientific Studies Examines Cosmic Structures and Historical Artifacts</h2>
+<a name="story-31264"><img src="https://wsrv.nl/?url=https%3A%2F%2Fforum.gizadeathstar.com%2Fuploads%2Fdefault%2Foriginal%2F3X%2F6%2Ff%2F6ff65bc465162b7ec6b254c22b53d63f23cbf9cf.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A recent scientific roundup examines several notable studies, including the discovery of an ultra-large cosmic ring structure, radiocarbon dating that resolves the closure timeline of China's Dunhuang Library Cave, a rise in AI-hallucinated scientific citations, and material analysis of King Tutankhamun's royal chariots.</p><p>These findings leverage advanced technologies such as spectroscopic observations, large language model audits, and non-invasive material testing. Together, they offer new historical chronologies, expose persistent data reliability issues in academic publishing, and present potential challenges to standard cosmological models of the universe.</p>
+<p>Dec 26 · <a href="https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Anthropic&#x27;s Opus 5.6 Used to Spot Nuclear Test Flash in 1968 Apollo 8 Photo</h2>
 <p>Anthropic researcher Nitarshan Rajkumar used the Claude Opus 5.6 artificial intelligence model to examine historical space imagery, identifying what appears to be a Chinese nuclear test flash in a 1968 Apollo 8 photograph. The sequence of frames shows a bright spot near Lop Nur dimming over consecutive images captured from lunar orbit.</p><p>While outside experts have not yet formally reviewed the hypothesis, independent follow-up analysis places the detected flash near the site of China's 1968 hydrogen bomb test. The finding suggests historical archives may contain rare orbital documentation of terrestrial atomic testing, though space agencies have not officially verified the observation.</p>
 <p>Dec 25 · <a href="https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share">nytimes.com</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30910"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.nasa.gov%2Fcommercial-lunar-payload-services%2Fclps-landing-sites%2Fperegrine-transparent.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Astrobotic’s upcoming Griffin-1 commercial lunar mission, scheduled to launch as part of NASA’s Commercial Lunar Payload Services program, will deliver a massive payload to Mons Mouton near the lunar south pole. The uncrewed lander will transport experimental equipment, rovers, and long-term cultural archives to lay groundwork for future bases.</p><p>The mission aims to tackle the persistent challenge of abrasive lunar dust by monitoring regolith kicked up during descent and measuring accumulation on thermal systems. Carrying the FLIP and CubeRover vehicles alongside digital time capsules, Griffin-1 represents a critical technological test for safe navigation without GPS on the Moon.</p>
 <p>Dec 21 · <a href="https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Five Science-Backed Positive Psychology Strategies for Parenting Resilient Children</h2>
-<a name="story-30911"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778500%2Foriginal%2Ffile-20261214-62-xhxhvl.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Kai Zhuang Shum outlines five positive psychology strategies designed to help parents raise happy and resilient children. Rather than solving every problem for kids, parents can focus on recognizing strengths, practicing gratitude, nurturing positive relationships, finding meaning, and savoring experiences.</p><p>These science-backed approaches encourage mindfulness and help shift focus from fixing problems to amplifying what is going well. Research indicates that fostering positive emotions and well-being enhances children's academic performance, social engagement, and mental health outcomes while reducing bullying and depression symptoms.</p>
-<p>Dec 21 · <a href="https://theconversation.com/5-science-backed-ways-for-parents-to-use-positive-psychology-to-help-raise-happy-resilient-kids-295496">theconversation.com</a></p>
 <br clear="all" />
 
 ---

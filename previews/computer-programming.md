@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Sky Schubert Releases Purrblish Static Site Hosting Server</h2>
+<a name="story-31276"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fppji0va1dvvxps1hh6tn.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Sky Schubert has introduced Purrblish, a lightweight Rust-based web server designed to simplify both hosting and deploying static websites. The project features HTTP APIs for content deployment, removing the need for traditional remote access methods like rsync while allowing developers to manage custom redirects and response headers directly within their site configuration files.</p><p>Alongside the software release, Schubert launched purrblish.host, a curated hosting service aimed at individuals who cannot manage their own servers, particularly marginalized groups and beginners learning web development. The initiative builds on years of advocacy for static web architecture and provides an alternative to larger platforms like GitHub Pages and Netlify.</p>
+<p>Dec 26 · <a href="https://overengineer.dev/blog/2026/12/26/static-site-hosting/">overengineer.dev</a> | <a href="https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly">lobsters</a></p>
+<br clear="all" />
+
 <h2>C3 Programming Language Releases Version 0.8.7</h2>
 <p>The C3 programming language has released version 0.8.7, introducing an initial static analyzer pass, the $featdef keyword for explicit feature declarations, and parallel module splitting to accelerate debug builds. Slices are now universally passed as a separate pointer and length, altering the low-level calling convention.</p><p>Additional updates include expanded C backend support for MSVC and Tiny C Compiler, the removal of the deprecated float128 type, stricter switch evaluation checks, and numerous new standard library modules. The release additionally implements strict limits on generic instance expansion and improves executable dead-stripping mechanisms.</p>
 <p>Dec 26 · <a href="https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/">c3-lang.org</a> | <a href="https://lobste.rs/s/abnuoo/c3_0_8_7_released">lobsters</a></p>
@@ -84,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Ircdocs.horse Documentation Platform Provides Comprehensive IRC Protocol Resources</h2>
 <p>Ircdocs.horse is a specialized online platform dedicated to creating, collecting, and presenting comprehensive information and documentation regarding the Internet Relay Chat protocol. The site serves as a centralized hub for developers and administrators seeking accurate technical references for network communication standards.</p><p>The platform features multiple distinct sections, including modern base specifications, definitions for numerics and modes, real-world statistics on IRC protocol support, and documentation detailing outdated or misleading standards. These resources aim to clarify protocol implementation details and track software compatibility across different network deployments.</p>
 <p>Dec 25 · <a href="https://ircdocs.horse/">ircdocs.horse</a> | <a href="https://lobste.rs/s/zkkjzg/irc_docs_links">lobsters</a></p>
-<br clear="all" />
-
-<h2>David Thompson Details HTML Rendering with SXML and GNU Guile</h2>
-<p>David Thompson's 2015 blog post examines limitations in GNU Guile's SXML modules when handling HTML documents. While SXML effectively represents XML as s-expressions, its standard sxml-&gt;xml procedure mishandles HTML void elements like script tags and fails to properly escape special character entities like copyright symbols.</p><p>To resolve these discrepancies, the post introduces a custom sxml-&gt;html procedure designed specifically for HTML syntax rules. The complete source code for the (sxml html) module is provided, offering native support for doctypes, raw HTML strings, entity escaping maps, and void elements requiring Guile 2.0.11 or later.</p>
-<p>Dec 24 · <a href="https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html">dthompson.dev</a> | <a href="https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015">lobsters</a></p>
 <br clear="all" />
 
 ---

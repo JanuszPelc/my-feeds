@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>FreQtik Releases Free Tape Stop Plugin for Windows</h2>
+<a name="story-31277"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffreqtiktapestopui.1795436329.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>FreQtik has released Tape Stop, a free VST3 audio effect plugin for Windows that combines traditional tape slowdowns with modern modulation features. The software incorporates sidechain control, tempo-synchronized rhythmic patterns, a manual stop trigger, and a continuous drift motor for organic pitch variations.</p><p>Incoming audio signals can dynamically drive tape-speed movements using level-following or transient-triggered behaviors, enabling custom rhythmic phrases and experimental transitions. Designed for drums, synthesizers, and full mixes, the effect requires no installer, user account, or license activation to run.</p>
+<p>Dec 26 · <a href="https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70081">kvraudio.com</a> | <a href="https://freqtik.com/tape-stop.html">freqtik.com</a></p>
+<br clear="all" />
+
+<h2>Carbonated Audio Releases Carbonator 3 Saturation Plugin</h2>
+<a name="story-31278"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcarbonator-3-ui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Carbonated Audio has released version 3 of Carbonator, its saturation plugin for macOS and Windows. The update introduces a redesigned interface with a resizable window, a new mix control for blending dry and wet signals, and improved adjustments for its signature fizz parameter across all operating modes.</p><p>The plugin features five distinct analog-inspired saturation flavors named Cola, Cherry, Grape, Lemon-Lime, and Orange Cream. Priced at $20, Carbonator 3 is available in VST3, AU, and AAX formats, requiring a one-time license key activation per computer with a free demo version offered.</p>
+<p>Dec 26 · <a href="https://www.kvraudio.com/news/carbonated-audio-releases-carbonator-3-70829?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70829">kvraudio.com</a> | <a href="https://carbonatedaudio.com/carbonator">carbonatedaudio.com</a></p>
+<br clear="all" />
+
 <h2>Loopmasters Offers Early 90s Ambient Techno Sample Pack for Free</h2>
 <p>Loopmasters is currently offering its Early 90s Ambient Techno sample pack as a free download until January 3, 2027. Music producers can acquire the 556-megabyte collection by applying a specific promotional coupon code during the checkout process on the company's official online digital audio marketplace.</p><p>The royalty-free sound library features vintage electronic instruments, including classic Roland synthesizers and drum machines like the TB-303, Juno-60, and TR-808. It includes dozens of individual loops, pads, basslines, and rhythm grooves designed specifically for producers crafting authentic retro electronic music tracks.</p>
 <p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/">bedroomproducersblog.com</a> | <a href="https://www.loopmasters.com/products/19846">loopmasters.com</a></p>
@@ -81,18 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31169"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcrave-eq-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Crave DSP has released Crave EQ 3, a major update to its 32-band parametric equalizer plugin designed for mixing and mastering. Version 3 introduces continuously variable filter slopes across all filter types, an enhanced Transparent phase model, and a newly rescalable interface display.</p><p>The plugin features four distinct phase models—Transparent, Digital, Analog, and Linear—alongside advanced routing options like directional EQ and an integrated spectrum analyzer. It is available in VST, VST3, AU, and AAX formats, with free upgrades provided for existing registered users.</p>
 <p>Dec 24 · <a href="https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70823">kvraudio.com</a> | <a href="https://cravedsp.com/crave-eq">cravedsp.com</a></p>
-<br clear="all" />
-
-<h2>Surge Synth Team Updates Surge XT and OB-Xf and Re-releases SpectrumWorx</h2>
-<a name="story-31161"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fwtse.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Surge Synth Team has released version 1.4 of its Surge XT hybrid synthesizer, version 1.1 of the OB-Xf plugin, and version 3.0 of the spectral effect SpectrumWorx. All three open-source audio tools add expanded platform support, accessibility enhancements, and modernized interfaces across Windows, macOS, and Linux systems.</p><p>Surge XT 1.4 introduces a Lua-powered wavetable script editor, new delay and convolution effects, and expanded MPE capabilities. OB-Xf 1.1 adds full MPE integration with a per-voice modulation matrix and OB-Xd patch importing, while the newly open-sourced SpectrumWorx features a vectorized interface and full host automation.</p>
-<p>Dec 24 · <a href="https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70731">kvraudio.com</a> | <a href="https://surge-synth-team.org/">surge-synth-team.org</a></p>
-<br clear="all" />
-
-<h2>Gooey Audio Releases Gooey Delay Plugin</h2>
-<a name="story-31162"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdisplay_01_sm_b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Gooey Audio has released Gooey Delay, a multi-mode audio delay plug-in available in VST3, AU, and AAX formats for Windows and macOS. The processor combines analog-inspired sounds with modern sound design options, featuring eight distinct operational modes ranging from vintage tape emulation to granular manipulation.</p><p>The plug-in includes Clean Digital, Transparent, Vintage Tape, Bucket Brigade Delay, Ghost, Pitch, Eroded, and Astral modes, each offering specialized coloring, modulation, or frequency shifting capabilities. It is currently available for Windows and macOS systems at an introductory price of $11.99, reduced from its standard MSRP of $49.99.</p>
-<p>Dec 24 · <a href="https://www.kvraudio.com/news/gooey-audio-releases-gooey-delay-aax-au-and-vst3-70812?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70812">kvraudio.com</a> | <a href="https://gooeyaudio.com/product/delay/">gooeyaudio.com</a></p>
 <br clear="all" />
 
 ---

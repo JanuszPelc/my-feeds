@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Sky Schubert Releases Purrblish Static Site Hosting Server</title>
+    <link href="https://overengineer.dev/blog/2026/12/26/static-site-hosting/" rel="alternate" />
+    <id>https://overengineer.dev/blog/2026/12/26/static-site-hosting/::v242</id>
+    <published>2026-12-26T11:06:00+00:00</published>
+    <updated>2026-12-26T11:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fppji0va1dvvxps1hh6tn.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://overengineer.dev/blog/2026/12/26/static-site-hosting/">overengineer.dev</a> | <a href="https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly">lobsters</a></small></p><hr/><p>Developer Sky Schubert has introduced Purrblish, a lightweight Rust-based web server designed to simplify both hosting and deploying static websites. The project features HTTP APIs for content deployment, removing the need for traditional remote access methods like rsync while allowing developers to manage custom redirects and response headers directly within their site configuration files.</p><p>Alongside the software release, Schubert launched purrblish.host, a curated hosting service aimed at individuals who cannot manage their own servers, particularly marginalized groups and beginners learning web development. The initiative builds on years of advocacy for static web architecture and provides an alternative to larger platforms like GitHub Pages and Netlify.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fppji0va1dvvxps1hh6tn.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 18:05 UTC | #31276</small>]]></content>
+  </entry>
+  <entry>
     <title>C3 Programming Language Releases Version 0.8.7</title>
     <link href="https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/" rel="alternate" />
     <id>https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/::v242</id>

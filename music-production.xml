@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-26T10:54:00+00:00</updated>
+  <updated>2026-12-26T13:03:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>FreQtik Releases Free Tape Stop Plugin for Windows</title>
+    <link href="https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70081" rel="alternate" />
+    <id>https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70081::v242</id>
+    <published>2026-12-26T13:03:00+00:00</published>
+    <updated>2026-12-26T13:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffreqtiktapestopui.1795436329.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70081">kvraudio.com</a> | <a href="https://freqtik.com/tape-stop.html">freqtik.com</a></small></p><hr/><p>FreQtik has released Tape Stop, a free VST3 audio effect plugin for Windows that combines traditional tape slowdowns with modern modulation features. The software incorporates sidechain control, tempo-synchronized rhythmic patterns, a manual stop trigger, and a continuous drift motor for organic pitch variations.</p><p>Incoming audio signals can dynamically drive tape-speed movements using level-following or transient-triggered behaviors, enabling custom rhythmic phrases and experimental transitions. Designed for drums, synthesizers, and full mixes, the effect requires no installer, user account, or license activation to run.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffreqtiktapestopui.1795436329.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 18:11 UTC | #31277</small>]]></content>
+  </entry>
+  <entry>
+    <title>Carbonated Audio Releases Carbonator 3 Saturation Plugin</title>
+    <link href="https://www.kvraudio.com/news/carbonated-audio-releases-carbonator-3-70829?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70829" rel="alternate" />
+    <id>https://www.kvraudio.com/news/carbonated-audio-releases-carbonator-3-70829?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70829::v242</id>
+    <published>2026-12-26T11:07:00+00:00</published>
+    <updated>2026-12-26T11:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcarbonator-3-ui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/carbonated-audio-releases-carbonator-3-70829?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70829">kvraudio.com</a> | <a href="https://carbonatedaudio.com/carbonator">carbonatedaudio.com</a></small></p><hr/><p>Carbonated Audio has released version 3 of Carbonator, its saturation plugin for macOS and Windows. The update introduces a redesigned interface with a resizable window, a new mix control for blending dry and wet signals, and improved adjustments for its signature fizz parameter across all operating modes.</p><p>The plugin features five distinct analog-inspired saturation flavors named Cola, Cherry, Grape, Lemon-Lime, and Orange Cream. Priced at $20, Carbonator 3 is available in VST3, AU, and AAX formats, requiring a one-time license key activation per computer with a free demo version offered.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcarbonator-3-ui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 18:06 UTC | #31278</small>]]></content>
+  </entry>
   <entry>
     <title>Loopmasters Offers Early 90s Ambient Techno Sample Pack for Free</title>
     <link href="https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/" rel="alternate" />
@@ -293,14 +311,5 @@
     <updated>2026-12-22T00:52:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsors-4-gated-grinds-cobalt-fx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/monocle-instruments-releases-sors---a-four-voice-west-coast-synthesiser-70757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70757">kvraudio.com</a> | <a href="https://monocle.fm/">monocle.fm</a></small></p><hr/><p>Monocle Instruments has released Sors, a four-voice West Coast synthesizer plug-in for macOS and Windows. It combines component-level modeling of classic West Coast circuitry with a modular-style patch bay, offering a complex oscillator, dual low-pass gates with vactrol response, and an interactive waveform display functioning as an XY macro controller.</p><p>The plug-in features up to four voices with MPE support, multiple sequencers, drag-and-drop modulators, spring reverb, and various effects slots. It is available as a VST3, CLAP, and AU format with an introductory pricing offer through January 4, 2027, alongside a free demo and seven-day trial.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsors-4-gated-grinds-cobalt-fx.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 09:06 UTC | #30982</small>]]></content>
-  </entry>
-  <entry>
-    <title>James H Ball Releases osci-motion for Oscilloscope Motion Graphics and Music Videos</title>
-    <link href="https://www.kvraudio.com/news/james-h-ball-releases-osci-motion---motion-graphics-and-music-videos-for-oscilloscopes-70736?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70736" rel="alternate" />
-    <id>https://www.kvraudio.com/news/james-h-ball-releases-osci-motion---motion-graphics-and-music-videos-for-oscilloscopes-70736?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70736::v242</id>
-    <published>2026-12-21T18:04:00+00:00</published>
-    <updated>2026-12-21T18:04:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fosci-motion_interface.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/james-h-ball-releases-osci-motion---motion-graphics-and-music-videos-for-oscilloscopes-70736?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70736">kvraudio.com</a> | <a href="https://osci-render.com/motion">osci-render.com</a></small></p><hr/><p>osci-motion is a new standalone app by James H Ball for Windows, macOS and Linux that creates motion graphics and music videos drawn on an oscilloscope by sound. Users build scenes from shapes, text, SVGs, images, videos and 3D models, animate them on a tempo-synced timeline, and the app renders the scene as stereo audio that draws the picture on an oscilloscope.</p><p>A software oscilloscope simulation — the same one used in the developer's sosci — is built in, so no hardware is required, though output can also drive a real oscilloscope or RGB laser via an audio interface, or export video and WAV. Features include solid objects, shadow-casting lights, mirrors, modulators, GIF/Lottie/Lua import, and live video from Syphon, Spout or Blender. Priced at $79, with a $59 launch sale until 8 January.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fosci-motion_interface.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 23:15 UTC | #30934</small>]]></content>
   </entry>
 </feed>
