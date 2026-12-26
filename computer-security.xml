@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>North Korean Hackers Used U.S. AI Tools in FaceStealer Crypto Theft Scheme</title>
+    <link href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&amp;reflink=desktopwebshare_permalink::v242</id>
+    <published>2026-12-26T04:53:00+00:00</published>
+    <updated>2026-12-26T04:53:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.ic3.gov/CSA/2026/261112.pdf">ic3.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1ytpmen/north_koreas_hackers_used_american_ai_to_steal/">r/technology</a></small></p><hr/><p>An investigation into North Korea's FaceStealer campaign revealed that hackers utilized American artificial intelligence chatbots at nearly every stage of their cyber operations. The scheme successfully targeted more than 1,400 victims and was linked by federal law enforcement agencies to over $400 million in stolen cryptocurrency.</p><p>Data recovered from the operatives showed them relying on AI to draft malicious code and craft convincing phishing lures. The findings highlight how sophisticated threat actors are increasingly weaponizing commercial generative artificial intelligence to streamline complex cyberattacks and evade standard security detection measures.</p><hr/><small>26 Dec 2026, 13:02 UTC | #31247 | t81</small>]]></content>
+  </entry>
+  <entry>
     <title>Freenet Project Releases Version 1.0</title>
     <link href="https://freenet.org/about/news/freenet-1-0/" rel="alternate" />
     <id>https://freenet.org/about/news/freenet-1-0/::v242</id>

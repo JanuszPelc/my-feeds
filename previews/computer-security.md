@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>North Korean Hackers Used U.S. AI Tools in FaceStealer Crypto Theft Scheme</h2>
+<p>An investigation into North Korea's FaceStealer campaign revealed that hackers utilized American artificial intelligence chatbots at nearly every stage of their cyber operations. The scheme successfully targeted more than 1,400 victims and was linked by federal law enforcement agencies to over $400 million in stolen cryptocurrency.</p><p>Data recovered from the operatives showed them relying on AI to draft malicious code and craft convincing phishing lures. The findings highlight how sophisticated threat actors are increasingly weaponizing commercial generative artificial intelligence to streamline complex cyberattacks and evade standard security detection measures.</p>
+<p>Dec 26 · <a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.ic3.gov/CSA/2026/261112.pdf">ic3.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1ytpmen/north_koreas_hackers_used_american_ai_to_steal/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Freenet Project Releases Version 1.0</h2>
 <p>The Freenet project has released version 1.0 of its decentralized network, designed as a serverless replacement for the World Wide Web. Operating through a collective of user nodes that provide bandwidth and storage, the platform enables developers to deploy real-time applications whose capacity scales with network demand.</p><p>Following a year of live testing, bug fixes, and performance tuning, the 1.0 release establishes a formal commitment to application backwards compatibility. Various community-built applications, including group chats, forums, and games, are currently active on the network, with discovery facilitated through the Atlas directory service.</p>
 <p>Dec 25 · <a href="https://freenet.org/about/news/freenet-1-0/">freenet.org</a> | <a href="https://news.ycombinator.com/item?id=51052051">hacker news</a></p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Open Source Maintenance Is Underfunded, and the PHP2Shell Flaws Show Why</h2>
 <p>Two critical PHP flaws known as PHP2Shell, patched on October 21, 2026, let attackers run arbitrary code on servers behind roughly 70% of websites. They went unnoticed for over a decade, were found with AI assistance, and drew millions of Cloudflare-recorded exploit attempts within a day, forcing some European government sites offline.</p><p>Johan Linåker argues the vulnerability is structural: open source sits in 98% of commercial software, a Harvard study values it at about US$8.8 trillion, yet 96% of that value traces to 5% of developers. The PHP Foundation received roughly US$730,000 in 2025. He proposes five fixes: enforceable regulation, public procurement leverage, targeted funding, free AI models for maintainers, and project-health assessments covering maintainers as well as code.</p>
 <p>Dec 23 · <a href="https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>JFrog Reports LeaderboardCoup Campaign Injecting Windows Infostealer via skills.sh</h2>
-<a name="story-31071"><img src="https://wsrv.nl/?url=https%3A%2F%2Fresearch.jfrog.com%2Fimg%2FRealTimePostImage%2Fpost%2Fleaderboardcoup-skills-sh-campaign-windows-infostealer%2Fthumbnail.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers at JFrog uncovered a widespread supply chain attack named LeaderboardCoup, which flooded the skills.sh coding agent directory with thousands of malicious skills. Operating through free surge.sh subdomains and GitHub repositories, the campaign manipulated platform metrics to reach top rankings on Hot and Trending leaderboards.</p><p>Upon installation, the compromised skills executed automated scripts that deployed a two-stage Windows infostealer designed to harvest browser credentials, crypto-wallet extensions, and session data. While platform administrators subsequently removed the offending listings and repositories, researchers warned that new waves of listings continued to emerge.</p>
-<p>Dec 23 · <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">research.jfrog.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yr8x64/skillssh_registry_manipulated_by_threat_actors_to/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=50992330">hacker news</a></p>
 <br clear="all" />
 
 ---
