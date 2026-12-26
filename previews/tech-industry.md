@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>China Humanoid Robot Industry Shows Bubble Signs Amid Firm Closures and Growing Shipments</h2>
+<p>China's humanoid robot sector is showing signs of a market bubble, with nearly thirty embodied-intelligence companies closing over the past two years amid intense competition and high capital burn. Despite these closures, the industry is experiencing rapid growth, driven by aggressive production targets and rising commercial interest.</p><p>Analysts project that shipments will exceed 50,000 units in 2026, fueled by optimistic forecasts from financial institutions like Morgan Stanley. However, the high failure rate among startups highlights a looming shakeout as smaller players struggle to sustain operations in a crowded market heavily dominated by prominent frontrunners.</p>
+<p>Dec 25 · <a href="https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4">ft.com</a></p>
+<br clear="all" />
+
 <h2>X Opens Article Publishing to All Users</h2>
 <p>The social media platform X has made its long-form article publishing feature available to all accounts, removing the previous requirement for a paid subscription. This platform update coincides with a redesigned article reader and editor rolling out on iOS, with an Android version planned for release soon.</p><p>Previously restricted to higher-tier subscribers, long-form writing tools can now be utilized by anyone. Although free accounts must still meet strict verification and engagement thresholds to earn creator payouts, the expansion allows a wider audience to produce extended content and potentially build up audience metrics over time.</p>
 <p>Dec 25 · <a href="https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/">digitaltrends.com</a></p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31088"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcosupport.ai%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fstorage.googleapis.com%2Fcosupport-strapi-bucket%2FThe-state-of-AI-in-2025-McKinsey-2025_Desktop-1.png%26w%3D1920%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>McKinsey is implementing measures to control rising artificial intelligence spending among its consultants, including the introduction of a "token optimizer." The management consultancy took action after internal AI usage surged thirtyfold between January and September, highlighting the financial challenges of widespread enterprise adoption.</p><p>The initiative highlights the broader corporate dilemma of encouraging employees to embrace generative AI tools while managing skyrocketing operational bills. Companies across industries are increasingly searching for ways to monitor consumption and prevent inflated token expenses as usage scales rapidly.</p>
 <p>Dec 23 · <a href="https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b">ft.com</a> | <a href="https://news.ycombinator.com/item?id=51036067">hacker news</a></p>
-<br clear="all" />
-
-<h2>Nvidia Reportedly Provided SpaceX Exceptional Discounts and Rebates</h2>
-<a name="story-31086"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2aRvca.img%3Fw%3D1279%26h%3D720%26m%3D4%26q%3D100&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>According to sources, Nvidia granted SpaceX unprecedented discounts, expedited delivery terms, and rebates that exceeded those offered to all other customers combined. The arrangement underscores a close relationship between the two companies as SpaceX prepares for massive hardware acquisitions.</p><p>SpaceX is reportedly positioned to purchase approximately $250 billion worth of chips in 2027 to fuel its expanding artificial intelligence infrastructure. While Elon Musk and Jensen Huang have maintained a mutually beneficial alliance, private tensions have occasionally surfaced amid the massive scale of their commercial dealings.</p>
-<p>Dec 23 · <a href="https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
