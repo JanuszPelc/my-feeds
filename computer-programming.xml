@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Distrobox 2.0 Released With Rewrite In Go</title>
+    <link href="https://www.phoronix.com/news/Distrobox-2.0-Released" rel="alternate" />
+    <id>https://www.phoronix.com/news/Distrobox-2.0-Released::v242</id>
+    <published>2026-12-25T23:55:00+00:00</published>
+    <updated>2026-12-25T23:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.slidesharecdn.com%2Fss_thumbnails%2Frewrite-distrobox-in-go-osc26-260625175643-72c0a075-thumbnail.jpg%3Fwidth%3D640%26height%3D640%26fit%3Dbounds&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.phoronix.com/news/Distrobox-2.0-Released">phoronix.com</a> | <a href="https://github.com/89luca89/distrobox/releases/tag/2.0.0">github.com</a> | <a href="https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go">lobsters</a></small></p><hr/><p>Distrobox 2.0 has been released, marking a complete rewrite of the tool from POSIX shell scripts into the Go programming language. The project, a lightweight wrapper around container managers such as Docker and Podman for running other Linux distributions in the terminal, now ships as a single binary while keeping most CLI arguments and usage the same.</p><p>The release also adds improved NVIDIA and AMD ROCm integration, broader end-to-end test coverage across distros and container engines, and various fixes. The 1.x series was previously recommended as the production version during the rewrite's release-candidate phase; downloads and changelog are on the project's GitHub releases page.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.slidesharecdn.com%2Fss_thumbnails%2Frewrite-distrobox-in-go-osc26-260625175643-72c0a075-thumbnail.jpg%3Fwidth%3D640%26height%3D640%26fit%3Dbounds&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 10:16 UTC | #31257</small>]]></content>
+  </entry>
+  <entry>
     <title>Microsoft Plans Native NVMe Driver Support for Windows 11</title>
     <link href="https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders" rel="alternate" />
     <id>https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders::v242</id>

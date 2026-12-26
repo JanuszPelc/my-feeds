@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Distrobox 2.0 Released With Rewrite In Go</h2>
+<a name="story-31257"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.slidesharecdn.com%2Fss_thumbnails%2Frewrite-distrobox-in-go-osc26-260625175643-72c0a075-thumbnail.jpg%3Fwidth%3D640%26height%3D640%26fit%3Dbounds&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Distrobox 2.0 has been released, marking a complete rewrite of the tool from POSIX shell scripts into the Go programming language. The project, a lightweight wrapper around container managers such as Docker and Podman for running other Linux distributions in the terminal, now ships as a single binary while keeping most CLI arguments and usage the same.</p><p>The release also adds improved NVIDIA and AMD ROCm integration, broader end-to-end test coverage across distros and container engines, and various fixes. The 1.x series was previously recommended as the production version during the rewrite's release-candidate phase; downloads and changelog are on the project's GitHub releases page.</p>
+<p>Dec 25 · <a href="https://www.phoronix.com/news/Distrobox-2.0-Released">phoronix.com</a> | <a href="https://github.com/89luca89/distrobox/releases/tag/2.0.0">github.com</a> | <a href="https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go">lobsters</a></p>
+<br clear="all" />
+
 <h2>Microsoft Plans Native NVMe Driver Support for Windows 11</h2>
 <a name="story-31256"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgzmato.com%2Fmedia%2Fmagefan_blog%2Fwindows-11-native-nvme-driver-ssd-boost-2026-gzmato-hero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft plans to introduce a native NVMe driver to Windows 11 client builds, bypassing the legacy software bridge that previously translated NVMe requests into SCSI blocks. This change aims to eliminate significant CPU overhead and leverage the multi-queue capabilities of modern solid-state drives.</p><p>The feature is expected to arrive in Windows Insider builds for the Canary channel starting with build 29500. Following Microsoft's blocking of an unauthorized registry tweak that previously unlocked similar performance gains, this official native support builds on storage optimizations deployed in Windows Server 2025.</p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31201"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jetbrains.com%2Frust%2Fwhatsnew%2F2025-3%2Fmedia%2FCargoProfiles.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Rust programming language release team has launched version 1.101.0, introducing configurable default compilation profiles in Cargo and per-function optimization controls via new attributes. These updates provide developers with finer-grained command over build behavior, performance tuning, and output characteristics across complex software projects.</p><p>Additional enhancements include Cargo's trim-paths profile setting for improved build reproducibility and privacy by sanitizing absolute paths, along with a shift toward utilizing the native Git CLI for dependency fetching. Furthermore, the release stabilizes the SyncView wrapper for managing interior mutability safely without runtime costs.</p>
 <p>Dec 24 · <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">blog.rust-lang.org</a> | <a href="https://lobste.rs/s/ccll5t/announcing_rust_1_101_0">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51037898">hacker news</a></p>
-<br clear="all" />
-
-<h2>Gram 3.8.0 Released</h2>
-<a name="story-31197"><img src="https://wsrv.nl/?url=https%3A%2F%2Fheise.cloudimg.io%2Fv7%2F_www-heise-de_%2Fdownload%2Fmedia%2Fgram-coding-editor%2Fscreenshot-115_1-1-30.png%3Fforce_format%3Davif%2Cwebp%2Cjpeg%26org_if_sml%3D1%26q%3D70%26width%3D1496&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Gram 3.8.0 has been released, introducing over 400 changes and fixes backported from the Zed code editor over the past year. The update brings improved render performance, JPEG XL and AVIF image viewing support, basic dev container integration, and thermal throttling capabilities to reduce resource usage.</p><p>Several breaking changes accompany the release, including the removal of Mermaid diagram support, updated Vim and Helix keybindings, and shifting Windows installations to use system or user MSI installers. A subsequent 3.8.1 hotfix also addresses a language server configuration screen issue.</p>
-<p>Dec 24 · <a href="https://gram-editor.com/posts/release-3.8.0/">gram-editor.com</a> | <a href="https://lobste.rs/s/pct003/gram_3_8_0_released">lobsters</a></p>
 <br clear="all" />
 
 ---
