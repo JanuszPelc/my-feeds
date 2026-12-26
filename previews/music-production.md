@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Loopmasters Offers Early 90s Ambient Techno Sample Pack for Free</h2>
+<p>Loopmasters is currently offering its Early 90s Ambient Techno sample pack as a free download until January 3, 2027. Music producers can acquire the 556-megabyte collection by applying a specific promotional coupon code during the checkout process on the company's official online digital audio marketplace.</p><p>The royalty-free sound library features vintage electronic instruments, including classic Roland synthesizers and drum machines like the TB-303, Juno-60, and TR-808. It includes dozens of individual loops, pads, basslines, and rhythm grooves designed specifically for producers crafting authentic retro electronic music tracks.</p>
+<p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/">bedroomproducersblog.com</a> | <a href="https://www.loopmasters.com/products/19846">loopmasters.com</a></p>
+<br clear="all" />
+
 <h2>SoundMorph Launches Christmas 2026 Free Sound Effects Library Promotion</h2>
 <a name="story-31258"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrRLDlvqzb3w%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SoundMorph has launched its annual Christmas promotion, allowing customers to claim one of four distinct sound effects libraries completely free of charge. The promotion runs through December 28, 2026, and provides a selection that includes Tension, Sinematic Worldized, Modular UI, and Solar Sky.</p><p>Each library provides 24-bit and 96 kHz WAV audio files suitable for commercial music production and sound design projects. Additionally, a forty-nine dollar coupon can be applied toward other sound libraries, with the offer limited to one free selection per customer account.</p>
@@ -88,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31162"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdisplay_01_sm_b.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gooey Audio has released Gooey Delay, a multi-mode audio delay plug-in available in VST3, AU, and AAX formats for Windows and macOS. The processor combines analog-inspired sounds with modern sound design options, featuring eight distinct operational modes ranging from vintage tape emulation to granular manipulation.</p><p>The plug-in includes Clean Digital, Transparent, Vintage Tape, Bucket Brigade Delay, Ghost, Pitch, Eroded, and Astral modes, each offering specialized coloring, modulation, or frequency shifting capabilities. It is currently available for Windows and macOS systems at an introductory price of $11.99, reduced from its standard MSRP of $49.99.</p>
 <p>Dec 24 · <a href="https://www.kvraudio.com/news/gooey-audio-releases-gooey-delay-aax-au-and-vst3-70812?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70812">kvraudio.com</a> | <a href="https://gooeyaudio.com/product/delay/">gooeyaudio.com</a></p>
-<br clear="all" />
-
-<h2>Klevgrand Offers Speldosa Virtual Music Box Plugin for Free</h2>
-<p>Klevgrand is offering its Speldosa virtual music box plugin, developed in collaboration with Wintergatan creator Martin Molin, as a free download for a limited time. Normally priced at $9.99, the software is available for both desktop and iOS platforms without charge until January 6, 2027.</p><p>Speldosa combines acoustic guitar resonance with four distinct tonal characters and built-in ambience to create a unique music box sound. The instrument reflects the minimalist aesthetic and mechanical design approach of Wintergatan, renowned for complex physical contraptions like the Marble Machine.</p>
-<p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/klevgrand-wintergatans-speldosa/">bedroomproducersblog.com</a> | <a href="https://klevgrand.com/products/speldosa">klevgrand.com</a></p>
 <br clear="all" />
 
 ---

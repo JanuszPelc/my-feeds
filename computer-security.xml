@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Amazon Leo Completes Half of 2026 Satellite Launch Schedule</title>
+    <link href="https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900" rel="alternate" />
+    <id>https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900::v242</id>
+    <published>2026-12-26T10:29:00+00:00</published>
+    <updated>2026-12-26T10:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900">ft.com</a></small></p><hr/><p>Amazon Leo has completed just over half of its twenty planned rocket launches for the year 2026, deploying approximately 431 satellites into space. This deployment rate leaves the burgeoning constellation significantly behind major competitors like SpaceX's Starlink, which currently operates more than eleven thousand active satellites in orbit.</p><p>The cloud giant's broadband initiative remains heavily dependent on the operational success and launch cadence of founder Jeff Bezos's aerospace firm, Blue Origin. Amazon previously secured a massive multi-launch contract with the provider, underscoring its deep reliance on the rocket developer to scale the commercial network.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 16:05 UTC | #31251 | t85</small>]]></content>
+  </entry>
+  <entry>
     <title>North Korean Hackers Used U.S. AI Tools in FaceStealer Crypto Theft Scheme</title>
     <link href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&amp;reflink=desktopwebshare_permalink" rel="alternate" />
     <id>https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&amp;reflink=desktopwebshare_permalink::v242</id>
@@ -225,14 +234,5 @@
     <updated>2026-12-21T21:57:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwirelessconsultant.net%2Fwp-content%2Fuploads%2F2025%2F10%2Fgenerated-image-e1759601812175.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/">reuters.com</a> | <a href="https://www.fcc.gov/document/fcc-announces-consent-decree-att-data-breach-violations">fcc.gov</a></small></p><hr/><p>AT&amp;T has agreed to invest at least $75 million in new cybersecurity and data security enhancements and pay a $15 million voluntary contribution to the U.S. Treasury. The agreement resolves an FCC investigation into AT&amp;T's massive 2024 data breach, which exposed customer proprietary network information.</p><p>In addition to the financial penalties and cybersecurity upgrades, the consent decree requires AT&amp;T to implement a rigorous compliance plan. The settlement addresses one of the largest known customer data exposures in the agency's history, aiming to significantly strengthen network protections against future breaches.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwirelessconsultant.net%2Fwp-content%2Fuploads%2F2025%2F10%2Fgenerated-image-e1759601812175.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 03:28 UTC | #30926 | t11</small>]]></content>
-  </entry>
-  <entry>
-    <title>DNSimple Migrates Infrastructure from HCP Terraform to OpenTofu</title>
-    <link href="https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/" rel="alternate" />
-    <id>https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/::v242</id>
-    <published>2026-12-21T15:59:00+00:00</published>
-    <updated>2026-12-21T15:59:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fhcp-terraform-sospeso-accesso-non-autorizzato-hashicorp-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/">blog.dnsimple.com</a> | <a href="https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu">lobsters</a></small></p><hr/><p>DNSimple migrated its entire infrastructure as code, spanning over 3,000 resources, from HCP Terraform to OpenTofu following HashiCorp's service suspension in December 2026. The company utilized Amazon S3 for state storage with KMS and native OpenTofu encryption, Semaphore UI for plan execution, and GitHub Actions for static checks.</p><p>The migration followed two distinct paths depending on state file accessibility during the outage. Initial repositories required rebuilding state from scratch using configuration import blocks and resolving API discrepancies, while remaining repositories were migrated directly by transferring state files once HCP Terraform access was restored.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fhcp-terraform-sospeso-accesso-non-autorizzato-hashicorp-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 21:30 UTC | #30949</small>]]></content>
   </entry>
 </feed>

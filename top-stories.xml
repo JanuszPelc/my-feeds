@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-26T14:41:00+00:00</updated>
+  <updated>2026-12-26T16:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Amazon Leo Completes Half of 2026 Satellite Launch Schedule</title>
+    <link href="https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900" rel="alternate" />
+    <id>https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900::v242</id>
+    <published>2026-12-26T16:05:00+00:00</published>
+    <updated>2026-12-26T16:05:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900">ft.com</a></small></p><hr/><p>Amazon Leo has completed just over half of its twenty planned rocket launches for the year 2026, deploying approximately 431 satellites into space. This deployment rate leaves the burgeoning constellation significantly behind major competitors like SpaceX's Starlink, which currently operates more than eleven thousand active satellites in orbit.</p><p>The cloud giant's broadband initiative remains heavily dependent on the operational success and launch cadence of founder Jeff Bezos's aerospace firm, Blue Origin. Amazon previously secured a massive multi-launch contract with the provider, underscoring its deep reliance on the rocket developer to scale the commercial network.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 16:05 UTC | #31251 | t85</small>]]></content>
+  </entry>
   <entry>
     <title>Freenet Project Releases Version 1.0</title>
     <link href="https://freenet.org/about/news/freenet-1-0/" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Amazon Leo Completes Half of 2026 Satellite Launch Schedule</h2>
+<a name="story-31251"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon Leo has completed just over half of its twenty planned rocket launches for the year 2026, deploying approximately 431 satellites into space. This deployment rate leaves the burgeoning constellation significantly behind major competitors like SpaceX's Starlink, which currently operates more than eleven thousand active satellites in orbit.</p><p>The cloud giant's broadband initiative remains heavily dependent on the operational success and launch cadence of founder Jeff Bezos's aerospace firm, Blue Origin. Amazon previously secured a massive multi-launch contract with the provider, underscoring its deep reliance on the rocket developer to scale the commercial network.</p>
+<p>Dec 26 · <a href="https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900">ft.com</a></p>
+<br clear="all" />
+
 <h2>North Korean Hackers Used U.S. AI Tools in FaceStealer Crypto Theft Scheme</h2>
 <p>An investigation into North Korea's FaceStealer campaign revealed that hackers utilized American artificial intelligence chatbots at nearly every stage of their cyber operations. The scheme successfully targeted more than 1,400 victims and was linked by federal law enforcement agencies to over $400 million in stolen cryptocurrency.</p><p>Data recovered from the operatives showed them relying on AI to draft malicious code and craft convincing phishing lures. The findings highlight how sophisticated threat actors are increasingly weaponizing commercial generative artificial intelligence to streamline complex cyberattacks and evade standard security detection measures.</p>
 <p>Dec 26 · <a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.ic3.gov/CSA/2026/261112.pdf">ic3.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1ytpmen/north_koreas_hackers_used_american_ai_to_steal/">r/technology</a></p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31114"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.paloaltonetworks.co.uk%2Fcontent%2Fdam%2Fpan%2Fen_US%2Fimages%2Fcyberpedia%2Fwhat-is-agentic-ai-security%2FAgentic-AI-threat-categories-and-where-they-occur.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Internet infrastructure provider Cloudflare reported a 3,000% increase in calls to its cyberattack response team starting December 1. The dramatic spike is driven by various threat actors, including nation-states, who are rapidly accelerating their malicious campaigns by deploying autonomous artificial intelligence tools and agentic offensive frameworks.</p><p>The company noted that these automated attacks increasingly target vulnerable non-production environments like staging and testing sites, which often lack strict monitoring and access controls. To mitigate these threats, Cloudflare recommends implementing production-level security across all development assets and maintaining a comprehensive inventory of every internet-facing domain.</p>
 <p>Dec 23 · <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">techcrunch.com</a> | <a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/">blog.cloudflare.com</a></p>
-<br clear="all" />
-
-<h2>Open Source Maintenance Is Underfunded, and the PHP2Shell Flaws Show Why</h2>
-<p>Two critical PHP flaws known as PHP2Shell, patched on October 21, 2026, let attackers run arbitrary code on servers behind roughly 70% of websites. They went unnoticed for over a decade, were found with AI assistance, and drew millions of Cloudflare-recorded exploit attempts within a day, forcing some European government sites offline.</p><p>Johan Linåker argues the vulnerability is structural: open source sits in 98% of commercial software, a Harvard study values it at about US$8.8 trillion, yet 96% of that value traces to 5% of developers. The PHP Foundation received roughly US$730,000 in 2025. He proposes five fixes: enforceable regulation, public procurement leverage, targeted funding, free AI models for maintainers, and project-health assessments covering maintainers as well as code.</p>
-<p>Dec 23 · <a href="https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536">theconversation.com</a></p>
 <br clear="all" />
 
 ---
