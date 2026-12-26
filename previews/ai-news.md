@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Amazon in Talks to Connect with OpenAI and Meta AI Agents</h2>
+<a name="story-31227"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.barchart.com%2Fcontributors-admin%2Fcommon-images%2Fimages%2FS%26P%2B500%2BCompanies%2FTechnology%2B%28names%2BA%2B-%2BI%29%2FAmazon%2B-%2BImage%2Bby%2Bbluestork%2Bvia%2BShutterstock.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon is reportedly in discussions to integrate OpenAI and Meta AI agents into its ecosystem, while simultaneously partnering with the independent AI assistant Instinct to recommend store products. Executives are navigating these potential collaborations cautiously, particularly regarding Meta's data sharing and potential commission fees.</p><p>These agentic commerce discussions highlight Amazon's evolving strategy to capture traffic from external AI platforms while maintaining strict control over its checkout process and customer data. Although Amazon previously blocked Meta's Muse agent, the company continues exploring broad integrations to position its retail store within emerging AI-driven shopping environments.</p>
+<p>Dec 25 · <a href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367">ft.com</a></p>
+<br clear="all" />
+
 <h2>404 Media Hosts Christmas Open Thread on Family AI Usage</h2>
 <a name="story-31230"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdailyasianage.com%2Flibrary%2F1798137079_7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>404 Media published a Christmas open thread inviting readers to share how their relatives are incorporating artificial intelligence into holiday gatherings. The discussion asks participants to detail unexpected or unusual ways family members are utilizing AI tools during festive visits.</p><p>The publication asked contributors to exclude names and identifying information from their submissions. Editors plan to review the anecdotes and may compile them into a follow-up feature on the technology news website.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31077"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscience.police.uk%2Fsite%2Fassets%2Ffiles%2F6979%2Finterim_director_alex_murray_at_policeai_launch_-_credit_policeai.1200x600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>PoliceAI, an oversight body covering police forces across England and Wales, revealed that officers utilizing AI transcription software spent considerably more time checking and verifying automated documents for errors than they actually saved by adopting the technology, raising doubts about immediate productivity gains.</p><p>Officials noted that while some individual forces expressed initial enthusiasm for automated drafting tools, the extensive proofreading and error-correction process largely negated expected efficiency benefits, highlighting the ongoing challenges of integrating generative artificial intelligence into everyday law enforcement operations.</p>
 <p>Dec 23 · <a href="https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb">ft.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Details Data Retention Policies for Claude Opus 5.6</h2>
-<p>Anthropic has detailed data retention policies for the newly released Claude Opus 5.6 model, leaving consumer plans unchanged. Enterprise customers on the Claude Platform or supported cloud providers can access the model with Zero Data Retention, backed by Enterprise Frontier Safeguards for automated abuse monitoring without compromising privacy.</p><p>For self-serve Claude Platform customers, Opus 5.6 features a standard thirty-day data retention window before deletion, unless covered by specific exceptions. Anthropic emphasizes that data retention helps identify sophisticated, multi-session attacks while maintaining strict user data protections and preventing unauthorized commercial training.</p>
-<p>Dec 23 · <a href="https://claude.com/changelog/claude-opus-5-6-data-retention">claude.com</a> | <a href="https://news.ycombinator.com/item?id=51009951">hacker news</a></p>
 <br clear="all" />
 
 ---
