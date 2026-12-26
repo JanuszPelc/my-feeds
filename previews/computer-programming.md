@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Microsoft Plans Native NVMe Driver Support for Windows 11</h2>
+<a name="story-31256"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgzmato.com%2Fmedia%2Fmagefan_blog%2Fwindows-11-native-nvme-driver-ssd-boost-2026-gzmato-hero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microsoft plans to introduce a native NVMe driver to Windows 11 client builds, bypassing the legacy software bridge that previously translated NVMe requests into SCSI blocks. This change aims to eliminate significant CPU overhead and leverage the multi-queue capabilities of modern solid-state drives.</p><p>The feature is expected to arrive in Windows Insider builds for the Canary channel starting with build 29500. Following Microsoft's blocking of an unauthorized registry tweak that previously unlocked similar performance gains, this official native support builds on storage optimizations deployed in Windows Server 2025.</p>
+<p>Dec 25 · <a href="https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders">tomshardware.com</a> | <a href="https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51041764">hacker news</a></p>
+<br clear="all" />
+
 <h2>Michael Stapelberg Releases Vibe-Supplicant Go WiFi Supplicant</h2>
 <a name="story-31249"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmichael.stapelberg.ch%2Fposts%2F2026-12-25-gokrazy-wifi-vibe-supplicant%2F2026-12-17-lab-setup.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Michael Stapelberg built vibe-supplicant, a pure-Go WiFi supplicant for Linux and the gokrazy appliance platform. Created using AI coding agents and tested in a dedicated hardware lab, the tool provides a userspace implementation supporting WPA2, WPA3, and enterprise 802.1X authentication.</p><p>The project was initiated after a Raspberry Pi kernel update disabled the built-in firmware supplicant that gokrazy previously relied on. Written in memory-safe Go, vibe-supplicant implements robust security features, roaming capabilities, and minimal attack surface to ensure long-term stability for single-board computers.</p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31197"><img src="https://wsrv.nl/?url=https%3A%2F%2Fheise.cloudimg.io%2Fv7%2F_www-heise-de_%2Fdownload%2Fmedia%2Fgram-coding-editor%2Fscreenshot-115_1-1-30.png%3Fforce_format%3Davif%2Cwebp%2Cjpeg%26org_if_sml%3D1%26q%3D70%26width%3D1496&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Gram 3.8.0 has been released, introducing over 400 changes and fixes backported from the Zed code editor over the past year. The update brings improved render performance, JPEG XL and AVIF image viewing support, basic dev container integration, and thermal throttling capabilities to reduce resource usage.</p><p>Several breaking changes accompany the release, including the removal of Mermaid diagram support, updated Vim and Helix keybindings, and shifting Windows installations to use system or user MSI installers. A subsequent 3.8.1 hotfix also addresses a language server configuration screen issue.</p>
 <p>Dec 24 · <a href="https://gram-editor.com/posts/release-3.8.0/">gram-editor.com</a> | <a href="https://lobste.rs/s/pct003/gram_3_8_0_released">lobsters</a></p>
-<br clear="all" />
-
-<h2>Martin Kirchgessner Details Setup for TPM-Sealed SSH Keys</h2>
-<a name="story-31192"><img src="https://wsrv.nl/?url=https%3A%2F%2Funcomfyhalomacro.pl%2Fblog%2Fusing-ssh-keys-with-tpm-and-git%2Fadding-ssh-key-as-signing-key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Martin Kirchgessner shares a personal configuration guide for binding SSH keys to a laptop's Trusted Platform Module utilizing Foxboron's ssh-tpm-agent tool. This setup cryptographically ties key pairs to the local hardware, ensuring that exported private keys remain unreadable without direct access to the host machine's physical TPM chip.</p><p>The process requires installing TPM software stacks, configuring systemd socket-activated user units, and generating P-384 elliptic curve key pairs. Kirchgessner also details an advanced workaround utilizing systemd password prompts to securely unlock keys when connecting remotely via SSH during remote terminal sessions lacking graphical interface access.</p>
-<p>Dec 24 · <a href="https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html">mkir.ch</a> | <a href="https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its">lobsters</a></p>
 <br clear="all" />
 
 ---

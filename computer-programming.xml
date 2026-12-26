@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Microsoft Plans Native NVMe Driver Support for Windows 11</title>
+    <link href="https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders" rel="alternate" />
+    <id>https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders::v242</id>
+    <published>2026-12-25T23:52:00+00:00</published>
+    <updated>2026-12-25T23:52:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgzmato.com%2Fmedia%2Fmagefan_blog%2Fwindows-11-native-nvme-driver-ssd-boost-2026-gzmato-hero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders">tomshardware.com</a> | <a href="https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51041764">hacker news</a></small></p><hr/><p>Microsoft plans to introduce a native NVMe driver to Windows 11 client builds, bypassing the legacy software bridge that previously translated NVMe requests into SCSI blocks. This change aims to eliminate significant CPU overhead and leverage the multi-queue capabilities of modern solid-state drives.</p><p>The feature is expected to arrive in Windows Insider builds for the Canary channel starting with build 29500. Following Microsoft's blocking of an unauthorized registry tweak that previously unlocked similar performance gains, this official native support builds on storage optimizations deployed in Windows Server 2025.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgzmato.com%2Fmedia%2Fmagefan_blog%2Fwindows-11-native-nvme-driver-ssd-boost-2026-gzmato-hero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 07:53 UTC | #31256</small>]]></content>
+  </entry>
+  <entry>
     <title>Michael Stapelberg Releases Vibe-Supplicant Go WiFi Supplicant</title>
     <link href="https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/" rel="alternate" />
     <id>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/::v242</id>
