@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-26T08:03:00+00:00</updated>
+  <updated>2026-12-26T10:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>China National Data Administration Plans Faster Rules to Support AI Training Data</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports::v242</id>
+    <published>2026-12-26T10:55:00+00:00</published>
+    <updated>2026-12-26T10:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftermly.io%2Fwp-content%2Fuploads%2FIs-AI-Model-Training-Compliant-With-Data-Privacy-Laws-01-500x300.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports">bloomberg.com</a></small></p><hr/><p>China's National Data Administration plans to accelerate the implementation of new regulations designed to support the use of legally obtained data for artificial intelligence training and inference. State media reports indicate the initiative aims to expand the supply and commercialization of high-quality datasets for domestic technology development.</p><p>The proposed measures are part of a broader national blueprint to refine data rules and empower artificial intelligence innovation. By establishing clearer frameworks for data property rights and authorized usage, policymakers seek to encourage lawful data commercialization while addressing emerging compliance requirements in advanced technology sectors.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftermly.io%2Fwp-content%2Fuploads%2FIs-AI-Model-Training-Compliant-With-Data-Privacy-Laws-01-500x300.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 16:23 UTC | #31250 | t11</small>]]></content>
+  </entry>
   <entry>
     <title>Frontier Model Forum Coordinates Compliance With Trump AI Safety Accord</title>
     <link href="https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house" rel="alternate" />

@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-26T14:41:00+00:00</updated>
+  <updated>2026-12-26T16:23:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -63,8 +63,8 @@
     <link href="https://www.openwall.com/lists/oss-security/2026/12/24/12" rel="alternate" />
     <id>https://www.openwall.com/lists/oss-security/2026/12/24/12::v242</id>
     <published>2026-12-24T22:36:00+00:00</published>
-    <updated>2026-12-26T09:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">openwall.com</a> | <a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51041924">hacker news</a></small></p><hr/><p>Researchers at Google Security have discovered a covert backdoor affecting upstream anacron versions 2.3-46 through 2.3-53. Introduced through a Debian commit allegedly meant to implement hash-checking features, the malicious code enables an attacker to execute a specific 4-kilobyte payload with root privileges under certain conditions.</p><p>The vulnerability operates by checking for a temporary file matching an embedded base64-encoded hash and invoking it through a modified mailer command. The discoverers shared their findings with Debian security, and local testing confirms that a crafted trigger script successfully executes arbitrary commands as root on vulnerable installations.</p><hr/><small>25 Dec 2026, 04:19 UTC | #31204 | h60,t90</small>]]></content>
+    <updated>2026-12-26T16:23:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">openwall.com</a> | <a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51041924">hacker news</a></small></p><hr/><p>Researchers at Google Security have discovered a covert backdoor affecting upstream anacron versions 2.3-46 through 2.3-53. Introduced through a Debian commit allegedly meant to implement hash-checking features, the malicious code enables an attacker to execute a specific 4-kilobyte payload with root privileges under certain conditions.</p><p>The vulnerability operates by checking for a temporary file matching an embedded base64-encoded hash and invoking it through a modified mailer command. The discoverers shared their findings with Debian security, and local testing confirms that a crafted trigger script successfully executes arbitrary commands as root on vulnerable installations.</p><hr/><small>25 Dec 2026, 04:19 UTC | #31204 | h65,t90</small>]]></content>
   </entry>
   <entry>
     <title>Apple Patches MobileBackup Zero-Day Vulnerability in iOS and iPadOS</title>

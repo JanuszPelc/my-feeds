@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>China National Data Administration Plans Faster Rules to Support AI Training Data</h2>
+<a name="story-31250"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftermly.io%2Fwp-content%2Fuploads%2FIs-AI-Model-Training-Compliant-With-Data-Privacy-Laws-01-500x300.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>China's National Data Administration plans to accelerate the implementation of new regulations designed to support the use of legally obtained data for artificial intelligence training and inference. State media reports indicate the initiative aims to expand the supply and commercialization of high-quality datasets for domestic technology development.</p><p>The proposed measures are part of a broader national blueprint to refine data rules and empower artificial intelligence innovation. By establishing clearer frameworks for data property rights and authorized usage, policymakers seek to encourage lawful data commercialization while addressing emerging compliance requirements in advanced technology sectors.</p>
+<p>Dec 26 · <a href="https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Frontier Model Forum Coordinates Compliance With Trump AI Safety Accord</h2>
 <p>The Frontier Model Forum is reportedly coordinating artificial intelligence companies' compliance with the Trump administration's voluntary safety accord. To formalize this work, the industry group has retained outside legal counsel, stepping into a role previously envisioned for a dedicated self-regulatory organization backed by the White House.</p><p>The initiative follows a voluntary pact signed by major tech executives committing to internal safety controls and independent audits. By centering standards work on the forum rather than a government-backed body, participating companies are taking a leading hand in shaping their own regulatory framework and oversight mechanisms.</p>
 <p>Dec 25 · <a href="https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house">theinformation.com</a></p>
@@ -83,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Open-Source AI Advocates Organize Lobbying Coalition in Washington</h2>
 <p>A coalition of open-source AI advocates, researchers, and tech companies is organizing in Washington to educate incoming lawmakers, counter heavily funded frontier labs, and oppose restrictive legislation. The group aims to present policy alternatives and bring researcher voices directly to Capitol Hill.</p><p>Central participants include the Finney Foundation, Hugging Face, and Mozilla. Organizers are targeting bills like the TRACE Act, which would mandate user identity verification for specific model downloads, while facing regulatory hurdles over industry acquisitions and distractions impacting key ally Nvidia.</p>
 <p>Dec 23 · <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">semafor.com</a> | <a href="https://news.ycombinator.com/item?id=51027595">hacker news</a></p>
-<br clear="all" />
-
-<h2>PwC US CEO Paul Griggs Drank With Jensen Huang Prior to Nvidia Disclosure Delays</h2>
-<p>PwC US chief executive Paul Griggs consumed a bottle of whiskey on stage alongside Nvidia chief Jensen Huang during a corporate event. This public appearance occurred mere weeks before Nvidia encountered significant financial disclosure delays and critical financial control weaknesses tied to an internal executive investigation.</p><p>The unfolding situation has placed intense scrutiny on PwC's role as Nvidia's auditor. Questions are mounting regarding potential executive relationships and the overall effectiveness of internal control assessments, with industry reports indicating that the major accounting firm is actively evaluating its future relationship with the tech giant.</p>
-<p>Dec 23 · <a href="https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276">ft.com</a></p>
 <br clear="all" />
 
 ---
