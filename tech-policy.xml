@@ -3,7 +3,7 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-26T10:55:00+00:00</updated>
+  <updated>2026-12-26T16:47:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
@@ -54,8 +54,8 @@
     <link href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" rel="alternate" />
     <id>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes::v242</id>
     <published>2026-12-25T01:21:00+00:00</published>
-    <updated>2026-12-25T01:21:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes">theverge.com</a> | <a href="https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/">courtlistener.com</a></small></p><hr/><p>An unredacted court filing in Entrepreneur magazine’s copyright lawsuit against Meta reveals internal employee discussions acknowledging that their AI models disintermediate websites and divert traffic away from publishers. Workers noted that Meta benefits from publisher content without sharing financial rewards, adding that user value directly opposes publisher value.</p><p>The lawsuit alleges Meta used hundreds of thousands of pages to train its Llama model and intentionally limited external citations in AI responses. Entrepreneur claims this traffic reduction severely harmed its book sales after Llama 3 debuted, while also detailing Meta's involvement in sharing large amounts of pirated data.</p><hr/><small>25 Dec 2026, 11:22 UTC | #31202 | t66</small>]]></content>
+    <updated>2026-12-26T16:47:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes">theverge.com</a> | <a href="https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/">courtlistener.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yt99nr/meta_is_spending_somewhere_north_of_100_million_a/">r/technology</a></small></p><hr/><p>An unredacted court filing in Entrepreneur magazine’s copyright lawsuit against Meta reveals internal employee discussions acknowledging that their AI models disintermediate websites and divert traffic away from publishers. Workers noted that Meta benefits from publisher content without sharing financial rewards, adding that user value directly opposes publisher value.</p><p>The lawsuit alleges Meta used hundreds of thousands of pages to train its Llama model and intentionally limited external citations in AI responses. Entrepreneur claims this traffic reduction severely harmed its book sales after Llama 3 debuted, while also detailing Meta's involvement in sharing large amounts of pirated data.</p><hr/><small>25 Dec 2026, 11:22 UTC | #31202 | t70</small>]]></content>
   </entry>
   <entry>
     <title>Governor Kathy Hochul Signs Responsible Data Center Development Act in New York</title>

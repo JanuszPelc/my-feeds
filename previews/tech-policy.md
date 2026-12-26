@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 
 <h2>Meta Employees Warned AI Answers Would Drive Traffic Away from Publishers, Filing Shows</h2>
 <p>An unredacted court filing in Entrepreneur magazine’s copyright lawsuit against Meta reveals internal employee discussions acknowledging that their AI models disintermediate websites and divert traffic away from publishers. Workers noted that Meta benefits from publisher content without sharing financial rewards, adding that user value directly opposes publisher value.</p><p>The lawsuit alleges Meta used hundreds of thousands of pages to train its Llama model and intentionally limited external citations in AI responses. Entrepreneur claims this traffic reduction severely harmed its book sales after Llama 3 debuted, while also detailing Meta's involvement in sharing large amounts of pirated data.</p>
-<p>Dec 25 · <a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes">theverge.com</a> | <a href="https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/">courtlistener.com</a></p>
+<p>Dec 25 · <a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes">theverge.com</a> | <a href="https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/">courtlistener.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yt99nr/meta_is_spending_somewhere_north_of_100_million_a/">r/technology</a></p>
 <br clear="all" />
 
 <h2>Governor Kathy Hochul Signs Responsible Data Center Development Act in New York</h2>
