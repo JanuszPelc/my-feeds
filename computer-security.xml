@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-26T09:19:00+00:00</updated>
+  <updated>2026-12-26T13:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -19,8 +19,8 @@
     <link href="https://freenet.org/about/news/freenet-1-0/" rel="alternate" />
     <id>https://freenet.org/about/news/freenet-1-0/::v242</id>
     <published>2026-12-25T18:02:00+00:00</published>
-    <updated>2026-12-26T08:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://freenet.org/about/news/freenet-1-0/">freenet.org</a> | <a href="https://news.ycombinator.com/item?id=51052051">hacker news</a></small></p><hr/><p>The Freenet project has released version 1.0 of its decentralized network, designed as a serverless replacement for the World Wide Web. Operating through a collective of user nodes that provide bandwidth and storage, the platform enables developers to deploy real-time applications whose capacity scales with network demand.</p><p>Following a year of live testing, bug fixes, and performance tuning, the 1.0 release establishes a formal commitment to application backwards compatibility. Various community-built applications, including group chats, forums, and games, are currently active on the network, with discovery facilitated through the Atlas directory service.</p><hr/><small>26 Dec 2026, 03:06 UTC | #31248 | h70</small>]]></content>
+    <updated>2026-12-26T13:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://freenet.org/about/news/freenet-1-0/">freenet.org</a> | <a href="https://news.ycombinator.com/item?id=51052051">hacker news</a></small></p><hr/><p>The Freenet project has released version 1.0 of its decentralized network, designed as a serverless replacement for the World Wide Web. Operating through a collective of user nodes that provide bandwidth and storage, the platform enables developers to deploy real-time applications whose capacity scales with network demand.</p><p>Following a year of live testing, bug fixes, and performance tuning, the 1.0 release establishes a formal commitment to application backwards compatibility. Various community-built applications, including group chats, forums, and games, are currently active on the network, with discovery facilitated through the Atlas directory service.</p><hr/><small>26 Dec 2026, 03:06 UTC | #31248 | h75</small>]]></content>
   </entry>
   <entry>
     <title>Coinbase Confirms Deposit Processing Bug and Corporate Fund Theft on Christmas Day</title>
@@ -45,9 +45,9 @@
     <link href="https://calif.io/research/airdrop" rel="alternate" />
     <id>https://calif.io/research/airdrop::v242</id>
     <published>2026-12-25T08:16:00+00:00</published>
-    <updated>2026-12-26T06:07:00+00:00</updated>
+    <updated>2026-12-26T13:35:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2023%2F06%2F2023-06-02-image-14.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://calif.io/research/airdrop">calif.io</a> | <a href="https://lobste.rs/s/vzghrd/airdrop_me_if_you_can">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51043148">hacker news</a></small></p><hr/><p>Security researchers at Calif demonstrated a five-stage zero-click exploit chain targeting iOS through AirDrop. By abusing a recently patched TLS certificate-conversion vulnerability in BoringSSL tracked as CVE-2026-114015, an attacker can bypass restrictions and impersonate a device owner even when AirDrop is set to contacts only.</p><p>The attack combines the TLS flaw with a malicious PDF document, a sandbox escape, and a kernel exploit to achieve complete device takeover without user interaction. Calif released technical details of the certificate validation discrepancy between BoringSSL and Apple Security alongside indicators of compromise for defenders.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2023%2F06%2F2023-06-02-image-14.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 16:17 UTC | #31228 | h35</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://calif.io/research/airdrop">calif.io</a> | <a href="https://lobste.rs/s/vzghrd/airdrop_me_if_you_can">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51043148">hacker news</a></small></p><hr/><p>Security researchers at Calif demonstrated a five-stage zero-click exploit chain targeting iOS through AirDrop. By abusing a recently patched TLS certificate-conversion vulnerability in BoringSSL tracked as CVE-2026-114015, an attacker can bypass restrictions and impersonate a device owner even when AirDrop is set to contacts only.</p><p>The attack combines the TLS flaw with a malicious PDF document, a sandbox escape, and a kernel exploit to achieve complete device takeover without user interaction. Calif released technical details of the certificate validation discrepancy between BoringSSL and Apple Security alongside indicators of compromise for defenders.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2023%2F06%2F2023-06-02-image-14.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 16:17 UTC | #31228 | h40</small>]]></content>
   </entry>
   <entry>
     <title>Google Security Discovers Backdoor in Anacron</title>
