@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/computer-programming.png" width="28" align="texttop" /> &nbsp;Steven Troughton-Smith Examines Agent-Driven Development and the Future of Software</h2>
+<a name="story-31270"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2510.24358v3%2Ffigures%2Fcost_performance_debug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer and software engineer Steven Troughton-Smith reflects on the rapid evolution of agent-driven development over the past year, detailing how advanced AI models like GPT-6 have enabled complex tasks such as custom operating system emulation, vintage software porting, and rapid multi-platform game creation.</p><p>Arguing that traditional IDEs, middleware, and platform moats are disappearing, the author contends that agentic workflows fundamentally alter software creation. He warns that feature-based apps, manual development paradigms, and closed platforms like iPadOS face significant structural threats in an era of abundant, AI-generated code.</p>
+<p>Dec 26 · <a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">highcaffeinecontent.com</a> | <a href="https://news.ycombinator.com/item?id=51054158">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="../images/computer-security.png" width="28" align="texttop" /> &nbsp;North Korean Hackers Used U.S. AI Tools in FaceStealer Crypto Theft Scheme</h2>
 <p>An investigation into North Korea's FaceStealer campaign revealed that hackers utilized American artificial intelligence chatbots at nearly every stage of their cyber operations. The scheme successfully targeted more than 1,400 victims and was linked by federal law enforcement agencies to over $400 million in stolen cryptocurrency.</p><p>Data recovered from the operatives showed them relying on AI to draft malicious code and craft convincing phishing lures. The findings highlight how sophisticated threat actors are increasingly weaponizing commercial generative artificial intelligence to streamline complex cyberattacks and evade standard security detection measures.</p>
 <p>Dec 26 · <a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.ic3.gov/CSA/2026/261112.pdf">ic3.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1ytpmen/north_koreas_hackers_used_american_ai_to_steal/">r/technology</a></p>
@@ -82,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;United States and China Agree to Six-Month Extension of Trade Truce</h2>
 <p>The United States and China have agreed to a six-month extension of their 2025 trade truce, pushing the expiration date to July 10, 2027. The agreement continues to cap existing tariffs and maintains steady supplies of rare earths and other critical minerals from China to the American market.</p><p>Announced by the Trump administration following recent discussions between President Donald Trump and Chinese leaders, the extension averts immediate trade escalations. The move also accompanies temporary suspensions on certain stricter export rules concerning semiconductor components and corporate affiliates, easing near-term economic tensions.</p>
 <p>Dec 24 · <a href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/">reuters.com</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;SpaceX Acknowledges 80-Mph Speed Limit on Starlink in Ukraine Citing Unauthorized Drones</h2>
-<a name="story-31117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.telecomstechnews.com%2Fwp-content%2Fuploads%2F2024%2F09%2Frussia-drone-ukraine-starlink-terminal-elon-musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SpaceX acknowledged it implemented an 80-mph speed restriction on Starlink services in Ukraine in October. The company cited extensive unauthorized use of commercial Starlink mini terminals purchased at retail stores for operating drones outside the scope of its official U.S. Air Force contract.</p><p>The restriction follows ongoing efforts by SpaceX and Ukrainian authorities to regulate terminal access and prevent unverified deployments. While official military-approved units operate under specific terms, commercial hardware utilized for tactical operations has raised compliance and security concerns for the satellite internet provider.</p>
-<p>Dec 24 · <a href="https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/">reuters.com</a></p>
 <br clear="all" />
 
 ---

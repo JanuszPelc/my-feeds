@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-26T21:46:00+00:00</updated>
+  <updated>2026-12-26T21:57:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Steven Troughton-Smith Examines Agent-Driven Development and the Future of Software</title>
+    <link href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era" rel="alternate" />
+    <id>https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era::v242</id>
+    <published>2026-12-26T21:56:00+00:00</published>
+    <updated>2026-12-26T21:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2510.24358v3%2Ffigures%2Fcost_performance_debug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">highcaffeinecontent.com</a> | <a href="https://news.ycombinator.com/item?id=51054158">hacker news</a></small></p><hr/><p>Developer and software engineer Steven Troughton-Smith reflects on the rapid evolution of agent-driven development over the past year, detailing how advanced AI models like GPT-6 have enabled complex tasks such as custom operating system emulation, vintage software porting, and rapid multi-platform game creation.</p><p>Arguing that traditional IDEs, middleware, and platform moats are disappearing, the author contends that agentic workflows fundamentally alter software creation. He warns that feature-based apps, manual development paradigms, and closed platforms like iPadOS face significant structural threats in an era of abundant, AI-generated code.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2510.24358v3%2Ffigures%2Fcost_performance_debug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 15:27 UTC | #31270 | h65,t92</small>]]></content>
+  </entry>
   <entry>
     <title>North Korean Hackers Used U.S. AI Tools in FaceStealer Crypto Theft Scheme</title>
     <link href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&amp;reflink=desktopwebshare_permalink" rel="alternate" />
