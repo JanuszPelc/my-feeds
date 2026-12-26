@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>TechCrunch Reports 57 New European Unicorns in 2026</h2>
+<p>In 2026, Europe witnessed the emergence of 57 new unicorn companies, averaging more than one startup reaching a billion-dollar valuation every week. According to a year-end roundup by TechCrunch, this cohort spans multiple sectors including artificial intelligence, defense technology, cybersecurity, and clean energy storage.</p><p>Germany and France produced notable concentrations of these high-valuation startups, alongside strong showings from the United Kingdom, Estonia, and the Netherlands. Key contributors to the surge include massive venture capital investments, strategic corporate partnerships, and growing maturation across Europe's various regional technology ecosystems throughout the year.</p>
+<p>Dec 25 · <a href="https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Plaud Raises $73 Million Series A at $1 Billion Valuation</h2>
 <a name="story-31221"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.plaud.ai%2Fcdn%2Fshop%2Ffiles%2Fplaud_note_pdpp.jpg%3Fv%3D1733229524&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI recording device manufacturer Plaud has secured a $73 million Series A funding round, pushing its valuation above $1 billion. Backed by investors including Vertex and Carbide, the hardware startup reports serving over three million users and 8,000 business customers as it scales operations.</p><p>Despite strong financial projections pointing toward $560 million in sales, the company faces significant challenges regarding social taboos and user consent when recording conversations. CEO Nathan Xu notes that navigating privacy concerns and social acceptance remains a critical hurdle for widespread adoption of its physical AI note-takers.</p>
@@ -82,11 +87,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Earendil Releases Pi Roam Open-Source Agentic Operating System</h2>
 <p>Vienna-based start-up Earendil has released Pi Roam, an open-source agentic operating system that allows multiple users to collaboratively build, share, and run long-running AI agents. Alongside the platform's launch, the company announced a $25 million seed funding round led by Union Square Ventures, Accel, and Balderton Capital.</p><p>Pi Roam builds on the success of Pi, a minimal open-source AI model harness widely adopted by enterprises and developers for its customizability and cost efficiency. Earendil plans to monetize its infrastructure through paid services like Radius, while maintaining a public benefit corporation model focused on open-source sustainability.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">techcrunch.com</a> | <a href="https://pi.dev/roam">pi.dev</a> | <a href="https://news.ycombinator.com/item?id=50993391">hacker news</a></p>
-<br clear="all" />
-
-<h2>Freight Company Raises $20M Seed Led by Eclipse for Broker-Free Shipper-Carrier Booking</h2>
-<p>San Francisco startup Freight Company emerged from stealth Dec. 15 with $20 million in seed funding led by Eclipse, joined by Khosla Ventures, Autotech, Avid Ventures and Play Time Ventures. Its platform lets shippers contract directly with trucking companies, handling carrier vetting, tendering, tracking and payments. Shippers pay nothing; carriers pay a percentage plus processing fee only on booked loads.</p><p>Founder and CEO Bill Driegert is a former Coyote Logistics employee, early Amazon freight brokerage hire, Uber Freight co-founder and Convoy Platform leader at Flexport and DAT. The release links the launch to higher 2026 freight rates and the Supreme Court's unanimous Montgomery ruling on broker liability, which WTW says raises shipper litigation risk. FreightWaves notes Knight-Swift's brokerage posted an 18.9% third-quarter gross margin; the company named no customers.</p>
-<p>Dec 21 · <a href="https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse">freightwaves.com</a></p>
 <br clear="all" />
 
 ---
