@@ -21,7 +21,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Coinbase Confirms Deposit Processing Bug and Corporate Fund Theft on Christmas Day</h2>
 <a name="story-31225"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Farticle-covers%2F2026%2F12%2F01MAPMW810E87ATTZJXF30J2Y0%2Fafa89c28-d78f-4b02-a8bd-21a62952a294.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Coinbase confirmed that attackers exploited a deposit processing bug on Christmas Day, resulting in the theft of corporate cash. The cryptocurrency exchange stated that the vulnerability has already been patched and emphasized that customer accounts and internal systems remained completely unaffected throughout the incident.</p><p>The confirmation followed blockchain tracking data highlighting approximately $80 million in withdrawals from the exchange, predominantly in stablecoins and wrapped bitcoin. Analysts noted that the drained funds were subsequently converted into Ether and Dai across multiple blockchain transactions shortly after the exploit.</p>
-<p>Dec 25 · <a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe">cointelegraph.com</a> | <a href="https://x.com/CoinbaseSupport/status/2136434487609184487">x.com</a></p>
+<p>Dec 25 · <a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe">cointelegraph.com</a> | <a href="https://x.com/CoinbaseSupport/status/2136434487609184487">x.com</a> | <a href="https://news.ycombinator.com/item?id=51049880">hacker news</a></p>
 <br clear="all" />
 
 <h2>Korea Customs Service Reports Suspected AI Hack Exposing Traveler Data</h2>
