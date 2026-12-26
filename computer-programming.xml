@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-26T20:05:00+00:00</updated>
+  <updated>2026-12-26T20:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -124,9 +124,9 @@
     <link href="https://grugbrain.dev/" rel="alternate" />
     <id>https://grugbrain.dev/::v242</id>
     <published>2026-12-25T13:36:00+00:00</published>
-    <updated>2026-12-26T13:24:00+00:00</updated>
+    <updated>2026-12-26T20:26:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fgrugbrain.dev%2Fgrug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://grugbrain.dev/">grugbrain.dev</a> | <a href="https://news.ycombinator.com/item?id=51049398">hacker news</a></small></p><hr/><p>The Grug Brained Developer is a satirical yet practical essay collection offering software engineering advice through the perspective of a caveman persona named Grug. It emphasizes that complexity is the ultimate enemy in programming, advocating for simplicity, cautious refactoring, and rejecting over-engineered abstractions favored by senior developers.</p><p>The guide covers essential development topics including testing strategies, code factoring, agile methodologies, and tooling. It advises programmers to use integration tests over rigid unit tests, rely on robust debuggers, and deploy prototypes early to manage project scope effectively while avoiding unnecessary architectural complexity.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrugbrain.dev%2Fgrug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 22:03 UTC | #31238 | h60</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://grugbrain.dev/">grugbrain.dev</a> | <a href="https://news.ycombinator.com/item?id=51049398">hacker news</a></small></p><hr/><p>The Grug Brained Developer is a satirical yet practical essay collection offering software engineering advice through the perspective of a caveman persona named Grug. It emphasizes that complexity is the ultimate enemy in programming, advocating for simplicity, cautious refactoring, and rejecting over-engineered abstractions favored by senior developers.</p><p>The guide covers essential development topics including testing strategies, code factoring, agile methodologies, and tooling. It advises programmers to use integration tests over rigid unit tests, rely on robust debuggers, and deploy prototypes early to manage project scope effectively while avoiding unnecessary architectural complexity.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrugbrain.dev%2Fgrug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 22:03 UTC | #31238 | h65</small>]]></content>
   </entry>
   <entry>
     <title>KDE Developer Proposes New Tokamak Visual Style</title>
