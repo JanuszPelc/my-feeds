@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Aly James Lab Releases Elastic Bender v3.0 Pitch Shifter and Flanger Plugin</h2>
+<a name="story-31267"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fel3big00.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Aly James Lab has released Elastic Bender version 3.0, a complete redesign of its dynamic pitch-shifting and modulation effect plugin for Windows and macOS. The update introduces a rebuilt processing engine, native Apple Silicon support, an expanded stereo routing system, and a high-resolution interface resizable up to 4K.</p><p>Version 3 incorporates three distinct processing circuits, featuring two vintage-style pitch-shifters alongside a new hardware-modeled flanger circuit inspired by the classic BOSS BF-2 pedal. Additional additions include a Rubber Tone effect with Fat and Vocal modes, dynamic envelope triggering, expression pedal macro mapping, and 165 factory presets.</p>
+<p>Dec 26 · <a href="https://www.kvraudio.com/news/aly-james-lab-releases-elastic-bender-v3-0-vintage-pitch-shifting-bf-2-flanger-emulation-and-new-rubber-tone-effect-70842?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70842">kvraudio.com</a> | <a href="https://www.alyjameslab.com/elastic_bender.html">alyjameslab.com</a></p>
+<br clear="all" />
+
 <h2>FreQtik Releases Free Tape Stop Plugin for Windows</h2>
 <a name="story-31277"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffreqtiktapestopui.1795436329.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>FreQtik has released Tape Stop, a free VST3 audio effect plugin for Windows that combines traditional tape slowdowns with modern modulation features. The software incorporates sidechain control, tempo-synchronized rhythmic patterns, a manual stop trigger, and a continuous drift motor for organic pitch variations.</p><p>Incoming audio signals can dynamically drive tape-speed movements using level-following or transient-triggered behaviors, enabling custom rhythmic phrases and experimental transitions. Designed for drums, synthesizers, and full mixes, the effect requires no installer, user account, or license activation to run.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31168"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedias.audiofanzine.com%2Fimages%2Fnormal%2F3184684.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>discoDSP has released a series of updates for its virtual instruments and effects, including major new features and performance optimizations. TED-8 reaches version 1.7 with a redesigned panel and interactive LFO screens, while OB-Xd version 4.4 introduces an analog-measured SSI2140 four-pole lowpass filter and smoother envelope controls.</p><p>Additional updates include Discovery Pro 9.11 and Corona 7.2, which deliver significant CPU usage reductions and improved wavetable playback. Free text-to-music tool WavePrompt, along with Vertigo, OPL, Retromulator, and Bliss, also receive various stability fixes, enhanced macro controls, and expanded engine options across multiple operating systems.</p>
 <p>Dec 24 · <a href="https://www.kvraudio.com/news/discodsp-updates-ted-8-to-1-7-ob-xd-to-4-4-discovery-pro-to-9-11-corona-to-7-2-and-more-70818?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70818">kvraudio.com</a> | <a href="https://www.discodsp.com/">discodsp.com</a></p>
-<br clear="all" />
-
-<h2>Crave DSP Releases Crave EQ 3 Equalizer Plugin</h2>
-<a name="story-31169"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcrave-eq-3.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Crave DSP has released Crave EQ 3, a major update to its 32-band parametric equalizer plugin designed for mixing and mastering. Version 3 introduces continuously variable filter slopes across all filter types, an enhanced Transparent phase model, and a newly rescalable interface display.</p><p>The plugin features four distinct phase models—Transparent, Digital, Analog, and Linear—alongside advanced routing options like directional EQ and an integrated spectrum analyzer. It is available in VST, VST3, AU, and AAX formats, with free upgrades provided for existing registered users.</p>
-<p>Dec 24 · <a href="https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70823">kvraudio.com</a> | <a href="https://cravedsp.com/crave-eq">cravedsp.com</a></p>
 <br clear="all" />
 
 ---

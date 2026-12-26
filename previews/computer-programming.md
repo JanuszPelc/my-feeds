@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Carnegie Mellon University Publishes Syllabus for Compilers for Machine Learning Course</h2>
+<a name="story-31281"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F693894379%2Foriginal%2F79790e7022%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Carnegie Mellon University has released a draft syllabus for a new course titled Compilers for Machine Learning, scheduled for Spring 2027. Taught by George Hotz, the hands-on semester course requires students to build a modern machine learning compiler from scratch, progressing from basic elementwise programs to LLM-optimized GPU kernels.</p><p>The rigorous curriculum covers term rewriting, code generation, automatic differentiation, memory hierarchies, and flash attention without starter code or prewritten numerical libraries. Students are graded through weekly correctness tests, code style evaluations, performance benchmarking on NVIDIA GPUs, in-person quizzes, and a final project focusing on advanced compiler extensions.</p>
+<p>Dec 26 · <a href="https://10-411.com/">10-411.com</a> | <a href="https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning">lobsters</a></p>
+<br clear="all" />
+
 <h2>Sky Schubert Releases Purrblish Static Site Hosting Server</h2>
 <a name="story-31276"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fppji0va1dvvxps1hh6tn.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Sky Schubert has introduced Purrblish, a lightweight Rust-based web server designed to simplify both hosting and deploying static websites. The project features HTTP APIs for content deployment, removing the need for traditional remote access methods like rsync while allowing developers to manage custom redirects and response headers directly within their site configuration files.</p><p>Alongside the software release, Schubert launched purrblish.host, a curated hosting service aimed at individuals who cannot manage their own servers, particularly marginalized groups and beginners learning web development. The initiative builds on years of advocacy for static web architecture and provides an alternative to larger platforms like GitHub Pages and Netlify.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>KDE Developer Proposes New Tokamak Visual Style</h2>
 <p>KDE developer Niccolò Vé has introduced a comprehensive new visual style called Tokamak for KDE Plasma and associated applications. The proposal features a distinct aesthetic overhaul encompassing custom materials, updated iconography, and spring-based animations designed to modernize the desktop user interface.</p><p>The developer has published a detailed design breakdown alongside a test ISO and custom code branches to gather feedback from the community. These modifications have not yet been submitted to upstream KDE projects, leaving future community adoption and official integration pending further evaluation.</p>
 <p>Dec 25 · <a href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style">phoronix.com</a> | <a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/">thelibre.news</a> | <a href="https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51046184">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ircdocs.horse Documentation Platform Provides Comprehensive IRC Protocol Resources</h2>
-<p>Ircdocs.horse is a specialized online platform dedicated to creating, collecting, and presenting comprehensive information and documentation regarding the Internet Relay Chat protocol. The site serves as a centralized hub for developers and administrators seeking accurate technical references for network communication standards.</p><p>The platform features multiple distinct sections, including modern base specifications, definitions for numerics and modes, real-world statistics on IRC protocol support, and documentation detailing outdated or misleading standards. These resources aim to clarify protocol implementation details and track software compatibility across different network deployments.</p>
-<p>Dec 25 · <a href="https://ircdocs.horse/">ircdocs.horse</a> | <a href="https://lobste.rs/s/zkkjzg/irc_docs_links">lobsters</a></p>
 <br clear="all" />
 
 ---
