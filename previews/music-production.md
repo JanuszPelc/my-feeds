@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>HoRNet Releases RhyGenerator One MK2 Free MIDI Rhythm Generator</h2>
+<a name="story-31269"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhornet-rhygenerator-one-mk2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>HoRNet Plugins has released RhyGenerator One MK2, a permanently free MIDI rhythm generator and sequencer plugin. The software allows users to configure steps and hits to produce even Euclidean patterns, shift cycles, or manually edit individual steps and accents using a custom mode.</p><p>The application supports note, controller, arpeggio, and chord outputs, operating on a single MIDI channel synchronized with the host transport. Available in VST3, AU, and AAX formats, version 2.0.0 is compatible with Windows 10 and macOS 10.15 or later, including standalone operation options.</p>
+<p>Dec 26 · <a href="https://www.kvraudio.com/news/hornet-rhygenerator-one-mk2-released---free-midi-rhythm-generator-70824?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70824">kvraudio.com</a> | <a href="https://www.hornetplugins.com/plugins/hornet-rhygenerator-one-mk2/">hornetplugins.com</a></p>
+<br clear="all" />
+
 <h2>Aly James Lab Releases Elastic Bender v3.0 Pitch Shifter and Flanger Plugin</h2>
 <a name="story-31267"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fel3big00.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aly James Lab has released Elastic Bender version 3.0, a complete redesign of its dynamic pitch-shifting and modulation effect plugin for Windows and macOS. The update introduces a rebuilt processing engine, native Apple Silicon support, an expanded stereo routing system, and a high-resolution interface resizable up to 4K.</p><p>Version 3 incorporates three distinct processing circuits, featuring two vintage-style pitch-shifters alongside a new hardware-modeled flanger circuit inspired by the classic BOSS BF-2 pedal. Additional additions include a Rubber Tone effect with Fat and Vocal modes, dynamic envelope triggering, expression pedal macro mapping, and 165 factory presets.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31183"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fpolyscape-analogue-mk2.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Karanyi Sounds is currently offering its Polyscape Analogue MK2 virtual synthesizer plugin for free for a limited time. Normally retailing for a fee, the instrument can be obtained at no cost by applying a specific promotional discount code during checkout on the developer's official online store.</p><p>Polyscape Analogue MK2 is designed for creating lush pads, keys, basses, and cinematic soundscapes by layering rare analog and modular hardware synth sources. The plugin features multiple synth modules, a dedicated sub layer, vintage DSP effects, a preset browser with tags, and a fully resizable user interface.</p>
 <p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/">bedroomproducersblog.com</a> | <a href="https://karanyisounds.com/products/polyscape-analogue-mk2">karanyisounds.com</a></p>
-<br clear="all" />
-
-<h2>discoDSP Updates TED-8, OB-Xd, Discovery Pro, and Corona</h2>
-<a name="story-31168"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedias.audiofanzine.com%2Fimages%2Fnormal%2F3184684.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>discoDSP has released a series of updates for its virtual instruments and effects, including major new features and performance optimizations. TED-8 reaches version 1.7 with a redesigned panel and interactive LFO screens, while OB-Xd version 4.4 introduces an analog-measured SSI2140 four-pole lowpass filter and smoother envelope controls.</p><p>Additional updates include Discovery Pro 9.11 and Corona 7.2, which deliver significant CPU usage reductions and improved wavetable playback. Free text-to-music tool WavePrompt, along with Vertigo, OPL, Retromulator, and Bliss, also receive various stability fixes, enhanced macro controls, and expanded engine options across multiple operating systems.</p>
-<p>Dec 24 · <a href="https://www.kvraudio.com/news/discodsp-updates-ted-8-to-1-7-ob-xd-to-4-4-discovery-pro-to-9-11-corona-to-7-2-and-more-70818?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70818">kvraudio.com</a> | <a href="https://www.discodsp.com/">discodsp.com</a></p>
 <br clear="all" />
 
 ---
