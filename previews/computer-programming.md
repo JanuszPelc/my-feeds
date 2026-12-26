@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Michael Stapelberg Releases Vibe-Supplicant Go WiFi Supplicant</h2>
+<a name="story-31249"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmichael.stapelberg.ch%2Fposts%2F2026-12-25-gokrazy-wifi-vibe-supplicant%2F2026-12-17-lab-setup.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Michael Stapelberg built vibe-supplicant, a pure-Go WiFi supplicant for Linux and the gokrazy appliance platform. Created using AI coding agents and tested in a dedicated hardware lab, the tool provides a userspace implementation supporting WPA2, WPA3, and enterprise 802.1X authentication.</p><p>The project was initiated after a Raspberry Pi kernel update disabled the built-in firmware supplicant that gokrazy previously relied on. Written in memory-safe Go, vibe-supplicant implements robust security features, roaming capabilities, and minimal attack surface to ensure long-term stability for single-board computers.</p>
+<p>Dec 25 · <a href="https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/">michael.stapelberg.ch</a> | <a href="https://github.com/gokrazy/vibe-supplicant">github.com</a> | <a href="https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me">lobsters</a></p>
+<br clear="all" />
+
 <h2>Ruby 4.1.0 Released with Faster ZJIT and Post-Quantum Cryptography</h2>
 <p>Ruby 4.1.0 has been released, introducing significant performance enhancements, lower memory consumption, and support for post-quantum cryptography. The update features a production-ready ZJIT compiler that outperforms its predecessor on many benchmarks, alongside more compact instruction sequences that reduce memory usage by sixteen percent on Rails benchmarks.</p><p>Additional improvements include a Ractor-local garbage collector that drastically boosts parallel execution speed, official binary packages and YJIT support for Windows built with MSVC, and expanded post-quantum cryptography integration across OpenSSL and RubyGems. The release also removes several deprecated C APIs and older platform supports.</p>
 <p>Dec 25 · <a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">ruby-lang.org</a> | <a href="https://lobste.rs/s/nzyzma/ruby_4_1_0_released">lobsters</a></p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31192"><img src="https://wsrv.nl/?url=https%3A%2F%2Funcomfyhalomacro.pl%2Fblog%2Fusing-ssh-keys-with-tpm-and-git%2Fadding-ssh-key-as-signing-key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Martin Kirchgessner shares a personal configuration guide for binding SSH keys to a laptop's Trusted Platform Module utilizing Foxboron's ssh-tpm-agent tool. This setup cryptographically ties key pairs to the local hardware, ensuring that exported private keys remain unreadable without direct access to the host machine's physical TPM chip.</p><p>The process requires installing TPM software stacks, configuring systemd socket-activated user units, and generating P-384 elliptic curve key pairs. Kirchgessner also details an advanced workaround utilizing systemd password prompts to securely unlock keys when connecting remotely via SSH during remote terminal sessions lacking graphical interface access.</p>
 <p>Dec 24 · <a href="https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html">mkir.ch</a> | <a href="https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its">lobsters</a></p>
-<br clear="all" />
-
-<h2>Futhark 1.0 Programming Language Released</h2>
-<a name="story-31189"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F6c%2F7e%2F9b%2F6c7e9b4659411fcffdeaa6253de74616.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Futhark 1.0 has been officially released, marking a major milestone where every well-typed program can in principle be compiled directly to GPU code. This version bump follows a decade of active development and recent compiler enhancements addressing nonuniform nested parallelism and type-system refinements.</p><p>Alongside the release, the creator reflects on the future of functional array programming and compiler design within an era increasingly shaped by artificial intelligence. Although automated tools may eventually influence compiler maintenance, the array-oriented paradigm remains a valuable, energy-efficient framework for parallel computing.</p>
-<p>Dec 24 · <a href="https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html">futhark-lang.org</a> | <a href="https://lobste.rs/s/s0q0jc/futhark_1_0_released">lobsters</a></p>
 <br clear="all" />
 
 ---

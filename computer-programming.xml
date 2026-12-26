@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Michael Stapelberg Releases Vibe-Supplicant Go WiFi Supplicant</title>
+    <link href="https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/" rel="alternate" />
+    <id>https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/::v242</id>
+    <published>2026-12-25T18:04:00+00:00</published>
+    <updated>2026-12-25T18:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmichael.stapelberg.ch%2Fposts%2F2026-12-25-gokrazy-wifi-vibe-supplicant%2F2026-12-17-lab-setup.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/">michael.stapelberg.ch</a> | <a href="https://github.com/gokrazy/vibe-supplicant">github.com</a> | <a href="https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me">lobsters</a></small></p><hr/><p>Developer Michael Stapelberg built vibe-supplicant, a pure-Go WiFi supplicant for Linux and the gokrazy appliance platform. Created using AI coding agents and tested in a dedicated hardware lab, the tool provides a userspace implementation supporting WPA2, WPA3, and enterprise 802.1X authentication.</p><p>The project was initiated after a Raspberry Pi kernel update disabled the built-in firmware supplicant that gokrazy previously relied on. Written in memory-safe Go, vibe-supplicant implements robust security features, roaming capabilities, and minimal attack surface to ensure long-term stability for single-board computers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmichael.stapelberg.ch%2Fposts%2F2026-12-25-gokrazy-wifi-vibe-supplicant%2F2026-12-17-lab-setup.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 03:17 UTC | #31249</small>]]></content>
+  </entry>
+  <entry>
     <title>Ruby 4.1.0 Released with Faster ZJIT and Post-Quantum Cryptography</title>
     <link href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/" rel="alternate" />
     <id>https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/::v242</id>
