@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Excite Audio Bloom Ensemble Strings Lite Available for Free at Plugin Boutique</h2>
+<a name="story-31259"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FD7tTzU-t74c%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Excite Audio’s Bloom Ensemble Strings Lite orchestral plugin is currently available for free at Plugin Boutique using the holiday coupon code XMAS26. Normally priced at $29, the instrument features 56 samples including violins, violas, cellos, and double basses, alongside 75 presets for solo and ensemble arrangements.</p><p>The software runs standalone and supports major plugin formats on 64-bit Windows and macOS systems, including native Apple Silicon. It offers tempo-synced performance features, allowing users to trigger different samples, reverse playback, adjust speed, and play built-in sequences using standard MIDI keyboard controls.</p>
+<p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/">bedroomproducersblog.com</a> | <a href="https://www.pluginboutique.com/products/17039-Bloom-Ensemble-Strings-Lite">pluginboutique.com</a></p>
+<br clear="all" />
+
 <h2>Pointless Audio Releases DustGlass, a Free Granular Delay Plugin</h2>
 <p>Pointless Audio has released DustGlass, a free delay plugin that dissolves repeating echoes into granular textures, built on modified grain and reverb code from Mutable Instruments' Beads. The article highlights a Hold function that freezes a fading chord's echoes into a loopable pad, suiting ambient work and overdubbing melodies over sustained washes.</p><p>DustGlass offers one to four taps sharing a single buffer, echoing the AMS DMX 15-80S, with a bit-reduction converter in the feedback path so each repeat degrades further. It runs as VST3, AU, CLAP and AAX on Windows, macOS and Linux (beta), available free via Pointless Audio's store.</p>
 <p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/">bedroomproducersblog.com</a> | <a href="https://pointlessaudio.studio/plugins/dustglass/">pointlessaudio.studio</a></p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>Soundroll Releases SKULLPULSE Music Visualizer Plugin</h2>
 <p>Soundroll has released SKULLPULSE, a music visualizer plugin and standalone application for macOS and Windows. The software converts audio into reactive visual animations, allowing producers to turn cover art or logos into music videos directly inside a digital audio workstation or via its standalone mode.</p><p>The plugin features particle-based animations that react dynamically to audio elements like kicks and basslines. Users can record outputs directly to MP4 video files or stream visuals live to external displays, projectors, or televisions. An introductory discount is available through promotional partnerships.</p>
 <p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/skullpulse-bpb-deal/">bedroomproducersblog.com</a> | <a href="https://skullpulse.com/">skullpulse.com</a></p>
-<br clear="all" />
-
-<h2>W.A. Production Releases Free Creative Producer Christmas Bundle</h2>
-<p>W.A. Production has released the Creative Producer Christmas Bundle, a free holiday software package available for a limited time. The collection brings together eleven products valued at nearly $290, offering music producers a comprehensive mix of tools designed to enhance their workflow during the festive season.</p><p>The bundle includes two creative audio plugins, five genre-spanning sample packs, a step-by-step UK Garage tutorial course, and three production templates tailored for FL Studio, Ableton, and Logic. These resources provide a diverse selection of sounds and instructional material for electronic music producers looking to expand their studios.</p>
-<p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/wa-production-free-christmas-gift/">bedroomproducersblog.com</a> | <a href="https://www.waproduction.com/bundles/view/creative-producer-christmas-bundle">waproduction.com</a></p>
 <br clear="all" />
 
 ---

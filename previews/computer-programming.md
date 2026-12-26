@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Steven Troughton-Smith Examines Agent-Driven Development and the Future of Software</h2>
+<a name="story-31270"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2510.24358v3%2Ffigures%2Fcost_performance_debug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer and software engineer Steven Troughton-Smith reflects on the rapid evolution of agent-driven development over the past year, detailing how advanced AI models like GPT-6 have enabled complex tasks such as custom operating system emulation, vintage software porting, and rapid multi-platform game creation.</p><p>Arguing that traditional IDEs, middleware, and platform moats are disappearing, the author contends that agentic workflows fundamentally alter software creation. He warns that feature-based apps, manual development paradigms, and closed platforms like iPadOS face significant structural threats in an era of abundant, AI-generated code.</p>
+<p>Dec 26 · <a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">highcaffeinecontent.com</a> | <a href="https://news.ycombinator.com/item?id=51054158">hacker news</a></p>
+<br clear="all" />
+
 <h2>Comparing Parallel Functional Array Languages: Programming and Performance</h2>
 <p>Researchers present a comprehensive, systematic comparison of five parallel functional array languages—Accelerate, APL, DaCe, Futhark, and Single Assignment C (SaC)—evaluating their distinct programming models and execution performance. The study assesses how these emerging tools balance low-effort parallel programming with high performance portability across diverse modern hardware architectures.</p><p>Testing across multiple benchmarks on both multi-core CPUs and GPUs, the authors demonstrate that mature functional array approaches can achieve strong competitiveness against conventional programming techniques. The findings provide valuable practical insights into the expressiveness and computational efficiency of high-level parallel abstractions for complex data-parallel computing tasks.</p>
 <p>Dec 26 · <a href="https://www.sciencedirect.com/science/article/pii/S074373152600153X">sciencedirect.com</a> | <a href="https://lobste.rs/s/nwenxs/comparing_parallel_functional_array">lobsters</a></p>
@@ -82,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Exploring the Sans-IO Programming Model in the Roc Language</h2>
 <p>Developer Arjun Bajaj explores the newly released Roc programming language, examining its pure functional design where side effects are managed entirely by external hosts via platforms. This architecture enforces strict separation, preventing ambient input and output within the language's core libraries and user modules.</p><p>This design makes Roc a natural fit for the sans-io programming model, facilitating deterministic simulation testing and clean cross-platform library development. The article includes a traffic light state machine example and outlines ongoing efforts to adapt Roc for microcontroller embedded development.</p>
 <p>Dec 24 · <a href="https://arjunbajaj.com/roc-is-sans-io/">arjunbajaj.com</a> | <a href="https://lobste.rs/s/dwk7u1/roc_is_sans_io">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51042528">hacker news</a></p>
-<br clear="all" />
-
-<h2>Abhigyan Trips Builds Custom NFC App for E-Ink Keychain Display</h2>
-<a name="story-31207"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabhi.now%2Fcdn-cgi%2Fimage%2Fonerror%3Dredirect%2Cwidth%3D1680%2Cheight%3D1120%2Cformat%3Dwebp%2F_astro%2Fan-eink-keychain-thing-01.CcfuMRMI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cybersecurity engineer Abhigyan purchased a battery-free e-ink keychain tag from an overseas website after contemplating the Kodak SlideTag. The device features an e-ink screen encased in 3D-printed resin and uses near-field communication signals from a smartphone to flash and retain images without requiring an internal battery.</p><p>Dissatisfied with the intrusive privacy permissions required by the seller's proprietary Android application, the author reverse-engineered the communication protocols. He subsequently developed his own custom flashing application called Pinku, allowing him to securely transfer and update custom images onto the keychain display.</p>
-<p>Dec 24 · <a href="https://abhi.now/blog/an-eink-keychain-thing/">abhi.now</a> | <a href="https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing">lobsters</a></p>
 <br clear="all" />
 
 ---
