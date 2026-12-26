@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Coinbase Confirms Deposit Processing Bug and Corporate Fund Theft on Christmas Day</h2>
+<a name="story-31225"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Farticle-covers%2F2026%2F12%2F01MAPMW810E87ATTZJXF30J2Y0%2Fafa89c28-d78f-4b02-a8bd-21a62952a294.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Coinbase confirmed that attackers exploited a deposit processing bug on Christmas Day, resulting in the theft of corporate cash. The cryptocurrency exchange stated that the vulnerability has already been patched and emphasized that customer accounts and internal systems remained completely unaffected throughout the incident.</p><p>The confirmation followed blockchain tracking data highlighting approximately $80 million in withdrawals from the exchange, predominantly in stablecoins and wrapped bitcoin. Analysts noted that the drained funds were subsequently converted into Ether and Dai across multiple blockchain transactions shortly after the exploit.</p>
+<p>Dec 25 · <a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe">cointelegraph.com</a> | <a href="https://x.com/CoinbaseSupport/status/2136434487609184487">x.com</a></p>
+<br clear="all" />
+
 <h2>Korea Customs Service Reports Suspected AI Hack Exposing Traveler Data</h2>
 <a name="story-31220"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2F2K6P8WE%2Fkorean-peninsula-region-political-map-peninsular-region-korea-in-east-asia-divided-between-the-2-countries-north-and-south-korea-2K6P8WE.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Korea Customs Service announced that a suspected AI-powered cyberattack breached its online traveler declaration system, potentially exposing the personal data of approximately 860,000 individuals. The agency detected the abnormal access and blocked it, noting that the compromised records include accumulated data spanning roughly five years.</p><p>The incident highlights growing concerns over advanced cyber threats targeting government portals in South Korea. Officials are investigating the full scope of the breach to determine the exact extent of the leaked information, which includes names and partial passport numbers of affected travellers.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31070"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimagedelivery.net%2FkokADdxuw1FCXyR2p8D2CQ%2F931ffc8d-5fed-410b-4308-04cca7269500%2Fpublic&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has released early operational results for its OSS Scanner, an opt-in vulnerability-finding service for open-source software. Since its October launch, 594 projects have enrolled, and maintainers have patched more than 21,000 of the reported security issues using AI-suggested fixes.</p><p>The update highlights improvements in scan thoroughness, accuracy validated by external security experts, and patch quality metrics. Anthropic also introduced new features, including integration with GitHub Security Advisories, custom report and patch guidelines, dependency risk notifications, and project-specific severity cutoffs.</p>
 <p>Dec 23 · <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=51025439">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ivanti Pulls ITSM Cloud Offline Following AI-Powered Attack</h2>
-<p>Ivanti has suspended its cloud-hosted IT Service Management platform after detecting an automated, AI-powered attack against its infrastructure. The security incident allowed threat actors to access a database containing customer application credentials, which were subsequently used to target external environments before services were taken offline.</p><p>Microsoft is tracking the malicious campaign under the moniker Storm-3429, noting that attackers used an agentic offensive framework named ARTEX to accelerate reconnaissance within Microsoft Entra ID tenants. With no restoration timeline provided, Ivanti urges customers to immediately rotate potentially exposed secrets and secure their identity systems.</p>
-<p>Dec 23 · <a href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108">theregister.com</a> | <a href="https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US">hub.ivanti.com</a></p>
 <br clear="all" />
 
 ---
