@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Alex Chan Publishes Git Repositories With Static Site Generator</h2>
+<p>Developer Alex Chan details his migration away from GitHub to a self-hosted, static-site code browser. Utilizing a custom static site generator built with PyGit2, he converts local bare Git repositories into lightweight HTML pages, interactive file trees, and complete commit histories that are served directly via Caddy.</p><p>This architecture eliminates third-party dependencies, server-side overhead, and GitHub's collaborative features, which he does not use. Chan replaces automated cloud pipelines with local shell scripts and Git post-receive hooks, establishing a streamlined and secure workflow that integrates his personal code archives directly into his existing website.</p>
+<p>Dec 26 · <a href="https://alexwlchan.net/2026/static-git/">alexwlchan.net</a> | <a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site">lobsters</a></p>
+<br clear="all" />
+
 <h2>Carnegie Mellon University Publishes Syllabus for Compilers for Machine Learning Course</h2>
 <a name="story-31281"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F693894379%2Foriginal%2F79790e7022%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Carnegie Mellon University has released a draft syllabus for a new course titled Compilers for Machine Learning, scheduled for Spring 2027. Taught by George Hotz, the hands-on semester course requires students to build a modern machine learning compiler from scratch, progressing from basic elementwise programs to LLM-optimized GPU kernels.</p><p>The rigorous curriculum covers term rewriting, code generation, automatic differentiation, memory hierarchies, and flash attention without starter code or prewritten numerical libraries. Students are graded through weekly correctness tests, code style evaluations, performance benchmarking on NVIDIA GPUs, in-person quizzes, and a final project focusing on advanced compiler extensions.</p>
@@ -86,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31238"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrugbrain.dev%2Fgrug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Grug Brained Developer is a satirical yet practical essay collection offering software engineering advice through the perspective of a caveman persona named Grug. It emphasizes that complexity is the ultimate enemy in programming, advocating for simplicity, cautious refactoring, and rejecting over-engineered abstractions favored by senior developers.</p><p>The guide covers essential development topics including testing strategies, code factoring, agile methodologies, and tooling. It advises programmers to use integration tests over rigid unit tests, rely on robust debuggers, and deploy prototypes early to manage project scope effectively while avoiding unnecessary architectural complexity.</p>
 <p>Dec 25 · <a href="https://grugbrain.dev/">grugbrain.dev</a> | <a href="https://news.ycombinator.com/item?id=51049398">hacker news</a></p>
-<br clear="all" />
-
-<h2>KDE Developer Proposes New Tokamak Visual Style</h2>
-<p>KDE developer Niccolò Vé has introduced a comprehensive new visual style called Tokamak for KDE Plasma and associated applications. The proposal features a distinct aesthetic overhaul encompassing custom materials, updated iconography, and spring-based animations designed to modernize the desktop user interface.</p><p>The developer has published a detailed design breakdown alongside a test ISO and custom code branches to gather feedback from the community. These modifications have not yet been submitted to upstream KDE projects, leaving future community adoption and official integration pending further evaluation.</p>
-<p>Dec 25 · <a href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style">phoronix.com</a> | <a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/">thelibre.news</a> | <a href="https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51046184">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Alex Chan Publishes Git Repositories With Static Site Generator</title>
+    <link href="https://alexwlchan.net/2026/static-git/" rel="alternate" />
+    <id>https://alexwlchan.net/2026/static-git/::v242</id>
+    <published>2026-12-26T16:03:00+00:00</published>
+    <updated>2026-12-26T16:03:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://alexwlchan.net/2026/static-git/">alexwlchan.net</a> | <a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site">lobsters</a></small></p><hr/><p>Developer Alex Chan details his migration away from GitHub to a self-hosted, static-site code browser. Utilizing a custom static site generator built with PyGit2, he converts local bare Git repositories into lightweight HTML pages, interactive file trees, and complete commit histories that are served directly via Caddy.</p><p>This architecture eliminates third-party dependencies, server-side overhead, and GitHub's collaborative features, which he does not use. Chan replaces automated cloud pipelines with local shell scripts and Git post-receive hooks, establishing a streamlined and secure workflow that integrates his personal code archives directly into his existing website.</p><hr/><small>26 Dec 2026, 21:35 UTC | #31283</small>]]></content>
+  </entry>
+  <entry>
     <title>Carnegie Mellon University Publishes Syllabus for Compilers for Machine Learning Course</title>
     <link href="https://10-411.com/" rel="alternate" />
     <id>https://10-411.com/::v242</id>
