@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Artyom Bologov Releases Static Scheme Index Tool</h2>
+<a name="story-31244"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsuperflux.dev%2Fimages%2Fposts%2Fstatic-site-search-optimizing-the-index.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Artyom Bologov has launched a static, zero-JavaScript alternative to index.scheme.org designed to catalog R7RS-large libraries and Scheme Requests for Implementation (SRFIs). The project addresses performance limitations and accessibility barriers found in the upstream Angular-based application by rendering all library entries onto a single, searchable scrollable page.</p><p>Built to accommodate older or JavaScript-disabled web browsers, the tool eliminates pagination, dynamic sidebars, and separate entry pages in favor of direct browser search and hash anchors. Its data derives directly from the community-driven scheme-index and srfi-common repositories, offering a streamlined programming reference.</p>
+<p>Dec 25 · <a href="https://scheme-index.aartaka.me/r7rs_all.html">scheme-index.aartaka.me</a> | <a href="https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis">lobsters</a></p>
+<br clear="all" />
+
 <h2>NixOS User Reports Backdoor Disguised as Nix-Update Service</h2>
 <p>A NixOS user reported discovering a stealthy backdoor on their laptop disguised as a user-level systemd service named nix-update. Reverse engineering revealed a heavily obfuscated Go binary based on the ligolo-ng reverse-tunneling tool, featuring protocol elements for full remote execution, port forwarding, and communication with a known command-and-control IP address.</p><p>The malicious program operated silently without leaving standard command history or SSH traces, occasionally masquerading as system components. While the exact initial entry vector remains under investigation, the incident highlights security risks in developer environments, prompting community discussions around user isolation, system hardening practices, and credential rotation.</p>
 <p>Dec 25 · <a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793">discourse.nixos.org</a> | <a href="https://news.ycombinator.com/item?id=51050196">hacker news</a></p>
@@ -84,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31172"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F1f5a41ba7b14d8e467029e6570027f8045fdffdc79dbaf1dc711e0cc462de4a5%2FTypeStrong%2Ftypedoc%2Fissues%2F2779&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Robert Grosse examines the interaction between subtyping and OCaml-like modules in the 1SubML programming language. Specifically, he details the compiler challenges that arise when accessing type aliases on bottom-typed modules, where the type is unknown yet must remain compatible with any potential downstream usage in unreachable code.</p><p>To resolve type-checking conflicts without breaking the language's inference erasability property, the compiler implements a poison alias workaround. This mechanism pre-emptively poisons inference variables whenever a bottom-typed module is in scope, disabling standard type checking in affected regions while maintaining soundness and overall compilation.</p>
 <p>Dec 24 · <a href="https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html">blog.polybdenum.com</a> | <a href="https://lobste.rs/s/xertbr/if_you_give_module_subtype">lobsters</a></p>
-<br clear="all" />
-
-<h2>Radicle 1.11.0 Released with Critical Security Fixes</h2>
-<p>The Radicle team has released version 1.11.0, codenamed Holly, introducing critical security patches for Collaborative Objects. These fundamental building blocks manage repository identities, issues, and patches, requiring extensive updates to defend against vulnerabilities such as signature replays and privilege forgery.</p><p>The update mandates specific software version requirements, configuration adjustments, and a database migration for existing nodes. As the peer-to-peer network approaches thirty thousand active nodes, this release stabilizes the core architecture ahead of the upcoming Radicle 2 protocol improvements.</p>
-<p>Dec 23 · <a href="https://radicle.dev/2026/12/23/radicle-1.11.0.html">radicle.dev</a> | <a href="https://lobste.rs/s/q0miir/radicle_1_11_0">lobsters</a></p>
 <br clear="all" />
 
 ---

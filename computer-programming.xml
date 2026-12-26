@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Artyom Bologov Releases Static Scheme Index Tool</title>
+    <link href="https://scheme-index.aartaka.me/r7rs_all.html" rel="alternate" />
+    <id>https://scheme-index.aartaka.me/r7rs_all.html::v242</id>
+    <published>2026-12-25T17:33:00+00:00</published>
+    <updated>2026-12-25T17:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsuperflux.dev%2Fimages%2Fposts%2Fstatic-site-search-optimizing-the-index.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://scheme-index.aartaka.me/r7rs_all.html">scheme-index.aartaka.me</a> | <a href="https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis">lobsters</a></small></p><hr/><p>Developer Artyom Bologov has launched a static, zero-JavaScript alternative to index.scheme.org designed to catalog R7RS-large libraries and Scheme Requests for Implementation (SRFIs). The project addresses performance limitations and accessibility barriers found in the upstream Angular-based application by rendering all library entries onto a single, searchable scrollable page.</p><p>Built to accommodate older or JavaScript-disabled web browsers, the tool eliminates pagination, dynamic sidebars, and separate entry pages in favor of direct browser search and hash anchors. Its data derives directly from the community-driven scheme-index and srfi-common repositories, offering a streamlined programming reference.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsuperflux.dev%2Fimages%2Fposts%2Fstatic-site-search-optimizing-the-index.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 00:04 UTC | #31244</small>]]></content>
+  </entry>
+  <entry>
     <title>NixOS User Reports Backdoor Disguised as Nix-Update Service</title>
     <link href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793" rel="alternate" />
     <id>https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793::v242</id>
