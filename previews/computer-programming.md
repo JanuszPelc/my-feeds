@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>BART Go Package Documentation Details IP Routing Table Implementation</h2>
+<a name="story-31285"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2FComputer-Networks-Longest-Prefix-Matching-in-Routers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>BART, or Balanced Routing Tables, is a Go package designed for storing millions of CIDR prefixes and performing rapid longest-prefix match lookups for IP addresses. Operating in 10 to 40 nanoseconds, the library aims to strike an efficient balance between fast lookup speed and low memory consumption.</p><p>Based on Donald Knuth's Allotment Routing Table data structure, BART implements performance optimizations including bitset tricks, popcount compression, and path compression. Benchmarked against full Internet routing tables, it achieves zero-allocation lookups while requiring approximately 19 to 29 bytes of memory per IPv4 prefix depending on the table configuration.</p>
+<p>Dec 26 · <a href="https://gaissmai.github.io/bart/">gaissmai.github.io</a> | <a href="https://lobste.rs/s/b4uvul/how_bart_works">lobsters</a></p>
+<br clear="all" />
+
 <h2>Alex Chan Publishes Git Repositories With Static Site Generator</h2>
 <p>Developer Alex Chan details his migration away from GitHub to a self-hosted, static-site code browser. Utilizing a custom static site generator built with PyGit2, he converts local bare Git repositories into lightweight HTML pages, interactive file trees, and complete commit histories that are served directly via Caddy.</p><p>This architecture eliminates third-party dependencies, server-side overhead, and GitHub's collaborative features, which he does not use. Chan replaces automated cloud pipelines with local shell scripts and Git post-receive hooks, establishing a streamlined and secure workflow that integrates his personal code archives directly into his existing website.</p>
 <p>Dec 26 · <a href="https://alexwlchan.net/2026/static-git/">alexwlchan.net</a> | <a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site">lobsters</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31240"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21OGnv%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Josh Warwick's unofficial LLM appendix to the Grug Brained Developer guide argues that AI coding tools dramatically multiply code generation and complexity. The piece warns that large language models are most effective for routine tasks developers already understand rather than solving unfamiliar problems or complex architectural decisions.</p><p>Written in a caveman persona, the guide highlights that while AI tools speed up boilerplate writing and syntax lookups, they shift the developer's burden from writing to reviewing. This dynamic introduces hidden bugs and security flaws, demanding strict human verification to maintain safe software quality.</p>
 <p>Dec 25 · <a href="https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a">blog.remote-mcp.com</a> | <a href="https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51050198">hacker news</a></p>
-<br clear="all" />
-
-<h2>The Grug Brained Developer Software Engineering Guide</h2>
-<a name="story-31238"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgrugbrain.dev%2Fgrug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Grug Brained Developer is a satirical yet practical essay collection offering software engineering advice through the perspective of a caveman persona named Grug. It emphasizes that complexity is the ultimate enemy in programming, advocating for simplicity, cautious refactoring, and rejecting over-engineered abstractions favored by senior developers.</p><p>The guide covers essential development topics including testing strategies, code factoring, agile methodologies, and tooling. It advises programmers to use integration tests over rigid unit tests, rely on robust debuggers, and deploy prototypes early to manage project scope effectively while avoiding unnecessary architectural complexity.</p>
-<p>Dec 25 · <a href="https://grugbrain.dev/">grugbrain.dev</a> | <a href="https://news.ycombinator.com/item?id=51049398">hacker news</a></p>
 <br clear="all" />
 
 ---
