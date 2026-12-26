@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>SoundMorph Launches Christmas 2026 Free Sound Effects Library Promotion</h2>
+<a name="story-31258"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrRLDlvqzb3w%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SoundMorph has launched its annual Christmas promotion, allowing customers to claim one of four distinct sound effects libraries completely free of charge. The promotion runs through December 28, 2026, and provides a selection that includes Tension, Sinematic Worldized, Modular UI, and Solar Sky.</p><p>Each library provides 24-bit and 96 kHz WAV audio files suitable for commercial music production and sound design projects. Additionally, a forty-nine dollar coupon can be applied toward other sound libraries, with the offer limited to one free selection per customer account.</p>
+<p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/">bedroomproducersblog.com</a> | <a href="https://soundmorph.com/?bg_ref=fvWnrn5Igq">soundmorph.com</a></p>
+<br clear="all" />
+
 <h2>Excite Audio Bloom Ensemble Strings Lite Available for Free at Plugin Boutique</h2>
 <a name="story-31259"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FD7tTzU-t74c%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Excite Audio’s Bloom Ensemble Strings Lite orchestral plugin is currently available for free at Plugin Boutique using the holiday coupon code XMAS26. Normally priced at $29, the instrument features 56 samples including violins, violas, cellos, and double basses, alongside 75 presets for solo and ensemble arrangements.</p><p>The software runs standalone and supports major plugin formats on 64-bit Windows and macOS systems, including native Apple Silicon. It offers tempo-synced performance features, allowing users to trigger different samples, reverse playback, adjust speed, and play built-in sequences using standard MIDI keyboard controls.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>Klevgrand Offers Speldosa Virtual Music Box Plugin for Free</h2>
 <p>Klevgrand is offering its Speldosa virtual music box plugin, developed in collaboration with Wintergatan creator Martin Molin, as a free download for a limited time. Normally priced at $9.99, the software is available for both desktop and iOS platforms without charge until January 6, 2027.</p><p>Speldosa combines acoustic guitar resonance with four distinct tonal characters and built-in ambience to create a unique music box sound. The instrument reflects the minimalist aesthetic and mechanical design approach of Wintergatan, renowned for complex physical contraptions like the Marble Machine.</p>
 <p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/klevgrand-wintergatans-speldosa/">bedroomproducersblog.com</a> | <a href="https://klevgrand.com/products/speldosa">klevgrand.com</a></p>
-<br clear="all" />
-
-<h2>Soundroll Releases SKULLPULSE Music Visualizer Plugin</h2>
-<p>Soundroll has released SKULLPULSE, a music visualizer plugin and standalone application for macOS and Windows. The software converts audio into reactive visual animations, allowing producers to turn cover art or logos into music videos directly inside a digital audio workstation or via its standalone mode.</p><p>The plugin features particle-based animations that react dynamically to audio elements like kicks and basslines. Users can record outputs directly to MP4 video files or stream visuals live to external displays, projectors, or televisions. An introductory discount is available through promotional partnerships.</p>
-<p>Dec 23 · <a href="https://bedroomproducersblog.com/2026/12/23/skullpulse-bpb-deal/">bedroomproducersblog.com</a> | <a href="https://skullpulse.com/">skullpulse.com</a></p>
 <br clear="all" />
 
 ---
