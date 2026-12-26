@@ -411,12 +411,4 @@
     <updated>2026-12-21T22:21:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://xorvoid.com/lockfree_programming_a_mental_model.html">xorvoid.com</a> | <a href="https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023">lobsters</a></small></p><hr/><p>The article proposes a mental model for lock-free programming by reframing modern multi-core processors as networked supercomputers. It compares CPU cores to cluster nodes, CPU caches to local memory, and cache lines to message packets, helping developers intuitively understand underlying hardware complexities and asynchronous behaviors.</p><p>This framing clarifies why loads are frequently stale, why stores take time to propagate, and how memory reordering occurs across cores. Furthermore, it details how acquire-release semantics and full memory fences function as vital synchronization mechanisms to enforce causality and order across asynchronous hardware operations.</p><hr/><small>22 Dec 2026, 08:06 UTC | #30980</small>]]></content>
   </entry>
-  <entry>
-    <title>OpenWrt Releases Version 25.12.7 Service Release</title>
-    <link href="https://openwrt.org/releases/25.12/notes-25.12.7" rel="alternate" />
-    <id>https://openwrt.org/releases/25.12/notes-25.12.7::v242</id>
-    <published>2026-12-21T22:08:00+00:00</published>
-    <updated>2026-12-21T22:08:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://openwrt.org/releases/25.12/notes-25.12.7">openwrt.org</a> | <a href="https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release">lobsters</a></small></p><hr/><p>OpenWrt has released version 25.12.7 as a new service release for its custom Linux distribution designed for embedded devices. This routine update introduces crucial security fixes, expanded device support, and various network and wireless improvements to enhance overall system stability and performance across supported hardware configurations.</p><p>Users are advised to review the official upgrade guidance before installing the updated software packages. The release is currently accessible for download through the project's official distribution channels, providing the latest stable features and maintenance patches for compatible routers and network equipment worldwide.</p><hr/><small>22 Dec 2026, 05:25 UTC | #30971</small>]]></content>
-  </entry>
 </feed>
