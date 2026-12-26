@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Comparing Parallel Functional Array Languages: Programming and Performance</title>
+    <link href="https://www.sciencedirect.com/science/article/pii/S074373152600153X" rel="alternate" />
+    <id>https://www.sciencedirect.com/science/article/pii/S074373152600153X::v242</id>
+    <published>2026-12-26T04:51:00+00:00</published>
+    <updated>2026-12-26T04:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.sciencedirect.com/science/article/pii/S074373152600153X">sciencedirect.com</a> | <a href="https://lobste.rs/s/nwenxs/comparing_parallel_functional_array">lobsters</a></small></p><hr/><p>Researchers present a comprehensive, systematic comparison of five parallel functional array languages—Accelerate, APL, DaCe, Futhark, and Single Assignment C (SaC)—evaluating their distinct programming models and execution performance. The study assesses how these emerging tools balance low-effort parallel programming with high performance portability across diverse modern hardware architectures.</p><p>Testing across multiple benchmarks on both multi-core CPUs and GPUs, the authors demonstrate that mature functional array approaches can achieve strong competitiveness against conventional programming techniques. The findings provide valuable practical insights into the expressiveness and computational efficiency of high-level parallel abstractions for complex data-parallel computing tasks.</p><hr/><small>26 Dec 2026, 12:17 UTC | #31261</small>]]></content>
+  </entry>
+  <entry>
     <title>Distrobox 2.0 Released With Rewrite In Go</title>
     <link href="https://www.phoronix.com/news/Distrobox-2.0-Released" rel="alternate" />
     <id>https://www.phoronix.com/news/Distrobox-2.0-Released::v242</id>

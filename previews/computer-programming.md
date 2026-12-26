@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Comparing Parallel Functional Array Languages: Programming and Performance</h2>
+<p>Researchers present a comprehensive, systematic comparison of five parallel functional array languages—Accelerate, APL, DaCe, Futhark, and Single Assignment C (SaC)—evaluating their distinct programming models and execution performance. The study assesses how these emerging tools balance low-effort parallel programming with high performance portability across diverse modern hardware architectures.</p><p>Testing across multiple benchmarks on both multi-core CPUs and GPUs, the authors demonstrate that mature functional array approaches can achieve strong competitiveness against conventional programming techniques. The findings provide valuable practical insights into the expressiveness and computational efficiency of high-level parallel abstractions for complex data-parallel computing tasks.</p>
+<p>Dec 26 · <a href="https://www.sciencedirect.com/science/article/pii/S074373152600153X">sciencedirect.com</a> | <a href="https://lobste.rs/s/nwenxs/comparing_parallel_functional_array">lobsters</a></p>
+<br clear="all" />
+
 <h2>Distrobox 2.0 Released With Rewrite In Go</h2>
 <a name="story-31257"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.slidesharecdn.com%2Fss_thumbnails%2Frewrite-distrobox-in-go-osc26-260625175643-72c0a075-thumbnail.jpg%3Fwidth%3D640%26height%3D640%26fit%3Dbounds&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Distrobox 2.0 has been released, marking a complete rewrite of the tool from POSIX shell scripts into the Go programming language. The project, a lightweight wrapper around container managers such as Docker and Podman for running other Linux distributions in the terminal, now ships as a single binary while keeping most CLI arguments and usage the same.</p><p>The release also adds improved NVIDIA and AMD ROCm integration, broader end-to-end test coverage across distros and container engines, and various fixes. The 1.x series was previously recommended as the production version during the rewrite's release-candidate phase; downloads and changelog are on the project's GitHub releases page.</p>
@@ -83,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31207"><img src="https://wsrv.nl/?url=https%3A%2F%2Fabhi.now%2Fcdn-cgi%2Fimage%2Fonerror%3Dredirect%2Cwidth%3D1680%2Cheight%3D1120%2Cformat%3Dwebp%2F_astro%2Fan-eink-keychain-thing-01.CcfuMRMI.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Cybersecurity engineer Abhigyan purchased a battery-free e-ink keychain tag from an overseas website after contemplating the Kodak SlideTag. The device features an e-ink screen encased in 3D-printed resin and uses near-field communication signals from a smartphone to flash and retain images without requiring an internal battery.</p><p>Dissatisfied with the intrusive privacy permissions required by the seller's proprietary Android application, the author reverse-engineered the communication protocols. He subsequently developed his own custom flashing application called Pinku, allowing him to securely transfer and update custom images onto the keychain display.</p>
 <p>Dec 24 · <a href="https://abhi.now/blog/an-eink-keychain-thing/">abhi.now</a> | <a href="https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing">lobsters</a></p>
-<br clear="all" />
-
-<h2>Rust 1.101.0 Released with Cargo Profile Controls and Per-Function Optimizations</h2>
-<a name="story-31201"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jetbrains.com%2Frust%2Fwhatsnew%2F2025-3%2Fmedia%2FCargoProfiles.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Rust programming language release team has launched version 1.101.0, introducing configurable default compilation profiles in Cargo and per-function optimization controls via new attributes. These updates provide developers with finer-grained command over build behavior, performance tuning, and output characteristics across complex software projects.</p><p>Additional enhancements include Cargo's trim-paths profile setting for improved build reproducibility and privacy by sanitizing absolute paths, along with a shift toward utilizing the native Git CLI for dependency fetching. Furthermore, the release stabilizes the SyncView wrapper for managing interior mutability safely without runtime costs.</p>
-<p>Dec 24 · <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">blog.rust-lang.org</a> | <a href="https://lobste.rs/s/ccll5t/announcing_rust_1_101_0">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51037898">hacker news</a></p>
 <br clear="all" />
 
 ---
