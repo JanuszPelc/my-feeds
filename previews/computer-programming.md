@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Moonotype Font Executes Lua Code via Glyph Substitution Without JavaScript</h2>
+<a name="story-31289"><img src="https://wsrv.nl/?url=https%3A%2F%2Fforum.glyphsapp.com%2Fuploads%2Fdefault%2Foptimized%2F3X%2Ff%2Fe%2Ffebebaf7ce89dd364d38b9d6b2c7563af598d68f_2_690x542.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Moonotype is an experimental font that executes a subset of Lua code entirely through OpenType glyph substitution rules during browser text layout. Operating completely without JavaScript, the font processes typed text input and renders the program's computed output directly underneath the characters.</p><p>The project demonstrates complex applications embedded directly into typography, including interactive text-based raycasting simulations and classic snake games. By leveraging standard browser font rendering engines for computation, Moonotype highlights unconventional and creative uses of traditional text formatting specifications in modern web environments.</p>
+<p>Dec 26 · <a href="https://moonotype.jross.dev/">moonotype.jross.dev</a> | <a href="https://lobste.rs/s/ggkpun/moonotype_font_runs_lua">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51058779">hacker news</a></p>
+<br clear="all" />
+
+<h2>Nami Declarative Package Manager for Linux and macOS</h2>
+<a name="story-31288"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackernoon.imgix.net%2Fimages%2F7FKbIJ7MZERDfiA0iQ8dyLLIBn72-p92252s.png%3Fauto%3Dformat%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nami is a declarative package manager written in Rust that handles applications, dotfiles, environments, and services for Linux and macOS through a unified configuration file. The tool installs prebuilt packages from multiple sources, including nixpkgs, Flathub, Homebrew, and the AUR, operating independently of the Nix language.</p><p>Designed for both human users and automated agents, Nami provides atomic rollbacks, version constraints, project-specific environments, and single-file executable bundling. Configurations can be version-controlled in Git and synchronized across multiple hosts to maintain consistent system states and operational toolchains.</p>
+<p>Dec 26 · <a href="https://namios.dev/#">namios.dev</a> | <a href="https://news.ycombinator.com/item?id=51060641">hacker news</a></p>
+<br clear="all" />
+
 <h2>Glibc cbrt Function Is Not Monotonic</h2>
 <a name="story-31287"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F69d6a5c69488d36345de9b19d600710f26f8b6bd%2F3-Figure1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>While hacking on math-oriented code, developer Nick Black discovered that the GNU C Library's double-precision cube root function (`cbrt`) violates mathematical monotonicity. Testing with closely valued inputs revealed that smaller numbers could yield larger cube roots due to lax accuracy requirements and rounding behaviors in legacy implementations.</p><p>The GNU C Library manual explicitly states that math functions do not guarantee monotonicity unless implied by accuracy goals. Although newer versions have integrated correctly rounded algorithms from the CORE-MATH project for other functions, double-precision `cbrt` has historically lacked these guarantees, though upcoming releases may resolve the issue.</p>
@@ -80,17 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Ruby 4.1.0 Released with Faster ZJIT and Post-Quantum Cryptography</h2>
 <p>Ruby 4.1.0 has been released, introducing significant performance enhancements, lower memory consumption, and support for post-quantum cryptography. The update features a production-ready ZJIT compiler that outperforms its predecessor on many benchmarks, alongside more compact instruction sequences that reduce memory usage by sixteen percent on Rails benchmarks.</p><p>Additional improvements include a Ractor-local garbage collector that drastically boosts parallel execution speed, official binary packages and YJIT support for Windows built with MSVC, and expanded post-quantum cryptography integration across OpenSSL and RubyGems. The release also removes several deprecated C APIs and older platform supports.</p>
 <p>Dec 25 · <a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">ruby-lang.org</a> | <a href="https://lobste.rs/s/nzyzma/ruby_4_1_0_released">lobsters</a></p>
-<br clear="all" />
-
-<h2>Artyom Bologov Releases Static Scheme Index Tool</h2>
-<a name="story-31244"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsuperflux.dev%2Fimages%2Fposts%2Fstatic-site-search-optimizing-the-index.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Artyom Bologov has launched a static, zero-JavaScript alternative to index.scheme.org designed to catalog R7RS-large libraries and Scheme Requests for Implementation (SRFIs). The project addresses performance limitations and accessibility barriers found in the upstream Angular-based application by rendering all library entries onto a single, searchable scrollable page.</p><p>Built to accommodate older or JavaScript-disabled web browsers, the tool eliminates pagination, dynamic sidebars, and separate entry pages in favor of direct browser search and hash anchors. Its data derives directly from the community-driven scheme-index and srfi-common repositories, offering a streamlined programming reference.</p>
-<p>Dec 25 · <a href="https://scheme-index.aartaka.me/r7rs_all.html">scheme-index.aartaka.me</a> | <a href="https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis">lobsters</a></p>
-<br clear="all" />
-
-<h2>NixOS User Reports Backdoor Disguised as Nix-Update Service</h2>
-<p>A NixOS user reported discovering a stealthy backdoor on their laptop disguised as a user-level systemd service named nix-update. Reverse engineering revealed a heavily obfuscated Go binary based on the ligolo-ng reverse-tunneling tool, featuring protocol elements for full remote execution, port forwarding, and communication with a known command-and-control IP address.</p><p>The malicious program operated silently without leaving standard command history or SSH traces, occasionally masquerading as system components. While the exact initial entry vector remains under investigation, the incident highlights security risks in developer environments, prompting community discussions around user isolation, system hardening practices, and credential rotation.</p>
-<p>Dec 25 · <a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793">discourse.nixos.org</a> | <a href="https://news.ycombinator.com/item?id=51050196">hacker news</a></p>
 <br clear="all" />
 
 ---

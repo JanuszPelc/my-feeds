@@ -7,6 +7,24 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Moonotype Font Executes Lua Code via Glyph Substitution Without JavaScript</title>
+    <link href="https://moonotype.jross.dev/" rel="alternate" />
+    <id>https://moonotype.jross.dev/::v242</id>
+    <published>2026-12-26T18:30:00+00:00</published>
+    <updated>2026-12-26T18:30:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fforum.glyphsapp.com%2Fuploads%2Fdefault%2Foptimized%2F3X%2Ff%2Fe%2Ffebebaf7ce89dd364d38b9d6b2c7563af598d68f_2_690x542.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://moonotype.jross.dev/">moonotype.jross.dev</a> | <a href="https://lobste.rs/s/ggkpun/moonotype_font_runs_lua">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51058779">hacker news</a></small></p><hr/><p>Moonotype is an experimental font that executes a subset of Lua code entirely through OpenType glyph substitution rules during browser text layout. Operating completely without JavaScript, the font processes typed text input and renders the program's computed output directly underneath the characters.</p><p>The project demonstrates complex applications embedded directly into typography, including interactive text-based raycasting simulations and classic snake games. By leveraging standard browser font rendering engines for computation, Moonotype highlights unconventional and creative uses of traditional text formatting specifications in modern web environments.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fforum.glyphsapp.com%2Fuploads%2Fdefault%2Foptimized%2F3X%2Ff%2Fe%2Ffebebaf7ce89dd364d38b9d6b2c7563af598d68f_2_690x542.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 23:49 UTC | #31289</small>]]></content>
+  </entry>
+  <entry>
+    <title>Nami Declarative Package Manager for Linux and macOS</title>
+    <link href="https://namios.dev/#" rel="alternate" />
+    <id>https://namios.dev/#::v242</id>
+    <published>2026-12-26T18:29:00+00:00</published>
+    <updated>2026-12-26T18:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fhackernoon.imgix.net%2Fimages%2F7FKbIJ7MZERDfiA0iQ8dyLLIBn72-p92252s.png%3Fauto%3Dformat%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://namios.dev/#">namios.dev</a> | <a href="https://news.ycombinator.com/item?id=51060641">hacker news</a></small></p><hr/><p>Nami is a declarative package manager written in Rust that handles applications, dotfiles, environments, and services for Linux and macOS through a unified configuration file. The tool installs prebuilt packages from multiple sources, including nixpkgs, Flathub, Homebrew, and the AUR, operating independently of the Nix language.</p><p>Designed for both human users and automated agents, Nami provides atomic rollbacks, version constraints, project-specific environments, and single-file executable bundling. Configurations can be version-controlled in Git and synchronized across multiple hosts to maintain consistent system states and operational toolchains.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackernoon.imgix.net%2Fimages%2F7FKbIJ7MZERDfiA0iQ8dyLLIBn72-p92252s.png%3Fauto%3Dformat%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 23:46 UTC | #31288</small>]]></content>
+  </entry>
+  <entry>
     <title>Glibc cbrt Function Is Not Monotonic</title>
     <link href="https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic" rel="alternate" />
     <id>https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic::v242</id>
