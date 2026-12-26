@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Arjun Hamra Examines the Definition of Quantum Programming Languages</h2>
+<a name="story-31273"><img src="https://wsrv.nl/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F1808.02449%2Fassets%2Ffig%2Fprogramming_model.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Arjun Hamra explores the conceptual boundaries that separate true quantum programming languages from embedded domain-specific languages and standard quantum circuit libraries. Focusing on popular Python-based frameworks like Qwerty, Qrisp, and Qiskit, the essay questions whether specific tools offer a genuine language-level abstraction or merely function as higher-level API wrappers.</p><p>The discussion highlights the practical necessity of hybrid quantum-classical computing, where classical scaffolding controls unitary operations and conditional workflows. While the precise distinction between a language, eDSL, and library remains blurry, the author emphasizes that developing effective computational abstractions matters more than rigid nomenclature for future applications.</p>
+<p>Dec 26 · <a href="https://abhamra.com/blog/what-makes-a-quantum-pl/">abhamra.com</a> | <a href="https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51052017">hacker news</a></p>
+<br clear="all" />
+
 <h2>Steven Troughton-Smith Examines Agent-Driven Development and the Future of Software</h2>
 <a name="story-31270"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2510.24358v3%2Ffigures%2Fcost_performance_debug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer and software engineer Steven Troughton-Smith reflects on the rapid evolution of agent-driven development over the past year, detailing how advanced AI models like GPT-6 have enabled complex tasks such as custom operating system emulation, vintage software porting, and rapid multi-platform game creation.</p><p>Arguing that traditional IDEs, middleware, and platform moats are disappearing, the author contends that agentic workflows fundamentally alter software creation. He warns that feature-based apps, manual development paradigms, and closed platforms like iPadOS face significant structural threats in an era of abundant, AI-generated code.</p>
@@ -83,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Jeff Geerling Runs macOS on System76 Thelio Astra with Custom AMD GPU Metal Driver</h2>
 <p>Jeff Geerling successfully booted macOS natively on a System76 Thelio Astra workstation powered by a 128-core Ampere Altra Max CPU and on a Raspberry Pi 5. By developing a native Arm Metal driver named Windfall, he enabled hardware-accelerated discrete AMD GPUs, achieving significant performance in compute and AI workloads.</p><p>Overcoming Apple's hardcoded 64-core limit required XNU kernel modifications to utilize 126 cores on the Astra. While the setup presents rendering bugs and lacks official support, it offers a functional Hackintosh configuration on Arm hardware with high-bandwidth PCIe expansion and potential applications for isolated continuous integration environments.</p>
 <p>Dec 24 · <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">jeffgeerling.com</a> | <a href="https://news.ycombinator.com/item?id=51039008">hacker news</a></p>
-<br clear="all" />
-
-<h2>Exploring the Sans-IO Programming Model in the Roc Language</h2>
-<p>Developer Arjun Bajaj explores the newly released Roc programming language, examining its pure functional design where side effects are managed entirely by external hosts via platforms. This architecture enforces strict separation, preventing ambient input and output within the language's core libraries and user modules.</p><p>This design makes Roc a natural fit for the sans-io programming model, facilitating deterministic simulation testing and clean cross-platform library development. The article includes a traffic light state machine example and outlines ongoing efforts to adapt Roc for microcontroller embedded development.</p>
-<p>Dec 24 · <a href="https://arjunbajaj.com/roc-is-sans-io/">arjunbajaj.com</a> | <a href="https://lobste.rs/s/dwk7u1/roc_is_sans_io">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51042528">hacker news</a></p>
 <br clear="all" />
 
 ---

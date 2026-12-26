@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Financial Times Reports Rising Cyberattacks on Luxury Yachts</h2>
+<a name="story-31254"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cnn.com%2Fapi%2Fv1%2Fimages%2Fstellar%2Fprod%2F180601190628-worlds-most-expensive-superyachts-2018-5.jpg%3Fq%3Dx_2%2Cy_114%2Ch_1228%2Cw_2182%2Cc_crop%2Fw_800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Legal advisers and marine insurers are warning of an increasing frequency of sophisticated cyberattacks targeting luxury yachts worldwide. Incidents range from malicious actors hijacking onboard navigation and control technologies to breaching closed-circuit television systems to extort and blackmail vessel owners and high-profile guests.</p><p>These security vulnerabilities largely stem from expanded satellite connectivity, including Starlink, which keeps vessels continuously online without adequate network segmentation. Furthermore, standard marine insurance policies frequently exclude digital exposures, leaving high-net-worth owners severely exposed to significant financial risks and ransom demands.</p>
+<p>Dec 26 · <a href="https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c">ft.com</a></p>
+<br clear="all" />
+
 <h2>Amazon Leo Completes Half of 2026 Satellite Launch Schedule</h2>
 <a name="story-31251"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon Leo has completed just over half of its twenty planned rocket launches for the year 2026, deploying approximately 431 satellites into space. This deployment rate leaves the burgeoning constellation significantly behind major competitors like SpaceX's Starlink, which currently operates more than eleven thousand active satellites in orbit.</p><p>The cloud giant's broadband initiative remains heavily dependent on the operational success and launch cadence of founder Jeff Bezos's aerospace firm, Blue Origin. Amazon previously secured a massive multi-launch contract with the provider, underscoring its deep reliance on the rocket developer to scale the commercial network.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31095"><img src="https://wsrv.nl/?url=https%3A%2F%2Fen.esportsku.com%2Fwp-content%2Fuploads%2F2022%2F12%2FChat-GPT.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Major security leaders are rapidly shortening their timelines to transition away from modern encryption following a surge in AI-assisted cryptography research. Recent discoveries by researchers utilizing advanced models like OpenAI's GPT-6.3 Astra have demonstrated theoretical methods for attacking encryption systems like elliptic curves, triggering widespread industry alarm.</p><p>In response to these developments, major tech companies including OpenAI and Anthropic have implemented stricter safeguards and usage policies to restrict advanced mathematical research. Meanwhile, corporations and government agencies are rushing to upgrade critical infrastructure, though cryptographers caution that current AI-generated attacks remain theoretical and far slower than standard methods.</p>
 <p>Dec 23 · <a href="https://www.axios.com/2026/12/23/ai-encryption-survival-clock">axios.com</a></p>
-<br clear="all" />
-
-<h2>Cloudflare Reports 3,000% Increase in Cyberattack Response Calls in December</h2>
-<a name="story-31114"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.paloaltonetworks.co.uk%2Fcontent%2Fdam%2Fpan%2Fen_US%2Fimages%2Fcyberpedia%2Fwhat-is-agentic-ai-security%2FAgentic-AI-threat-categories-and-where-they-occur.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Internet infrastructure provider Cloudflare reported a 3,000% increase in calls to its cyberattack response team starting December 1. The dramatic spike is driven by various threat actors, including nation-states, who are rapidly accelerating their malicious campaigns by deploying autonomous artificial intelligence tools and agentic offensive frameworks.</p><p>The company noted that these automated attacks increasingly target vulnerable non-production environments like staging and testing sites, which often lack strict monitoring and access controls. To mitigate these threats, Cloudflare recommends implementing production-level security across all development assets and maintaining a comprehensive inventory of every internet-facing domain.</p>
-<p>Dec 23 · <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">techcrunch.com</a> | <a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/">blog.cloudflare.com</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Arjun Hamra Examines the Definition of Quantum Programming Languages</title>
+    <link href="https://abhamra.com/blog/what-makes-a-quantum-pl/" rel="alternate" />
+    <id>https://abhamra.com/blog/what-makes-a-quantum-pl/::v242</id>
+    <published>2026-12-26T11:00:00+00:00</published>
+    <updated>2026-12-26T11:00:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F1808.02449%2Fassets%2Ffig%2Fprogramming_model.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://abhamra.com/blog/what-makes-a-quantum-pl/">abhamra.com</a> | <a href="https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51052017">hacker news</a></small></p><hr/><p>Arjun Hamra explores the conceptual boundaries that separate true quantum programming languages from embedded domain-specific languages and standard quantum circuit libraries. Focusing on popular Python-based frameworks like Qwerty, Qrisp, and Qiskit, the essay questions whether specific tools offer a genuine language-level abstraction or merely function as higher-level API wrappers.</p><p>The discussion highlights the practical necessity of hybrid quantum-classical computing, where classical scaffolding controls unitary operations and conditional workflows. While the precise distinction between a language, eDSL, and library remains blurry, the author emphasizes that developing effective computational abstractions matters more than rigid nomenclature for future applications.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F1808.02449%2Fassets%2Ffig%2Fprogramming_model.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 17:03 UTC | #31273</small>]]></content>
+  </entry>
+  <entry>
     <title>Steven Troughton-Smith Examines Agent-Driven Development and the Future of Software</title>
     <link href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era" rel="alternate" />
     <id>https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era::v242</id>
