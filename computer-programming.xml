@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-26T00:51:00+00:00</updated>
+  <updated>2026-12-26T01:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -20,8 +20,8 @@
     <link href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793" rel="alternate" />
     <id>https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793::v242</id>
     <published>2026-12-25T17:31:00+00:00</published>
-    <updated>2026-12-25T17:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793">discourse.nixos.org</a> | <a href="https://news.ycombinator.com/item?id=51050196">hacker news</a></small></p><hr/><p>A NixOS user reported discovering a stealthy backdoor on their laptop disguised as a user-level systemd service named nix-update. Reverse engineering revealed a heavily obfuscated Go binary based on the ligolo-ng reverse-tunneling tool, featuring protocol elements for full remote execution, port forwarding, and communication with a known command-and-control IP address.</p><p>The malicious program operated silently without leaving standard command history or SSH traces, occasionally masquerading as system components. While the exact initial entry vector remains under investigation, the incident highlights security risks in developer environments, prompting community discussions around user isolation, system hardening practices, and credential rotation.</p><hr/><small>25 Dec 2026, 23:29 UTC | #31241</small>]]></content>
+    <updated>2026-12-26T01:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793">discourse.nixos.org</a> | <a href="https://news.ycombinator.com/item?id=51050196">hacker news</a></small></p><hr/><p>A NixOS user reported discovering a stealthy backdoor on their laptop disguised as a user-level systemd service named nix-update. Reverse engineering revealed a heavily obfuscated Go binary based on the ligolo-ng reverse-tunneling tool, featuring protocol elements for full remote execution, port forwarding, and communication with a known command-and-control IP address.</p><p>The malicious program operated silently without leaving standard command history or SSH traces, occasionally masquerading as system components. While the exact initial entry vector remains under investigation, the incident highlights security risks in developer environments, prompting community discussions around user isolation, system hardening practices, and credential rotation.</p><hr/><small>25 Dec 2026, 23:29 UTC | #31241 | h39</small>]]></content>
   </entry>
   <entry>
     <title>Josh Warwick Publishes The Grug Brained AI-Developer LLM Appendix</title>
