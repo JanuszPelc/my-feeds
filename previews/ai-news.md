@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Inference Cooperative Member-Governed AI Inference Documentation</h2>
+<a name="story-31252"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4D22AQFFpnwFvmVawg%2Ffeedshare-shrink_800%2FB4DZznTB7WIQAg-%2F0%2F1773407051802%3Fe%3D2147483647%26v%3Dbeta%26t%3DjAiyn3tvJkLmv33MyWjSeT_hB1dq_DOlQ5SMbyH6V6g&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Inference Cooperative is a member-governed project providing ethical artificial intelligence chat and application programming interface access through shared infrastructure. Members contribute sliding-scale dues to maintain access, while fiscal sponsorship is provided by the nonprofit Metagov and operational funding is managed through Open Collective.</p><p>The platform provides comprehensive documentation covering getting started procedures, model provider catalogs, data privacy practices, pricing structures, and federated Matrix community chat integration. Participants can also access member dashboards, governance forums, source code repositories, and core legal documents including the project charter and privacy policies.</p>
+<p>Dec 25 · <a href="https://docs.inference.coop/">docs.inference.coop</a> | <a href="https://news.ycombinator.com/item?id=51050669">hacker news</a></p>
+<br clear="all" />
+
 <h2>Amazon in Talks to Connect with OpenAI and Meta AI Agents</h2>
 <a name="story-31227"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.barchart.com%2Fcontributors-admin%2Fcommon-images%2Fimages%2FS%26P%2B500%2BCompanies%2FTechnology%2B%28names%2BA%2B-%2BI%29%2FAmazon%2B-%2BImage%2Bby%2Bbluestork%2Bvia%2BShutterstock.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon is reportedly in discussions to integrate OpenAI and Meta AI agents into its ecosystem, while simultaneously partnering with the independent AI assistant Instinct to recommend store products. Executives are navigating these potential collaborations cautiously, particularly regarding Meta's data sharing and potential commission fees.</p><p>These agentic commerce discussions highlight Amazon's evolving strategy to capture traffic from external AI platforms while maintaining strict control over its checkout process and customer data. Although Amazon previously blocked Meta's Muse agent, the company continues exploring broad integrations to position its retail store within emerging AI-driven shopping environments.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31079"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHaK9HB_aoAAu7Hn%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Epoch AI analysis shows that record-setting open-weight models under forty billion parameters reach frontier AI performance levels an average of eleven months later. Models small enough to run locally on a 48GB MacBook Pro, such as Meta's Muse Glimmer 1.5, are on track to match advanced proprietary capabilities by mid-2027.</p><p>While these laptop-sized models lag significantly behind in offline factual recall, they close the gap much faster in agentic coding and STEM reasoning. Advances like multi-token prediction, sparse attention, and mixture-of-experts architectures enable practical local execution with large context windows, driving steady improvements in consumer hardware capability.</p>
 <p>Dec 23 · <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">epoch.ai</a> | <a href="https://www.reddit.com/r/accelerate/comments/1yrc3u6/laptopsized_open_models_match_frontier_11_months/">r/accelerate</a></p>
-<br clear="all" />
-
-<h2>PoliceAI Reports UK Police Officers Spend More Time Checking AI Transcription Than Saved</h2>
-<a name="story-31077"><img src="https://wsrv.nl/?url=https%3A%2F%2Fscience.police.uk%2Fsite%2Fassets%2Ffiles%2F6979%2Finterim_director_alex_murray_at_policeai_launch_-_credit_policeai.1200x600.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>PoliceAI, an oversight body covering police forces across England and Wales, revealed that officers utilizing AI transcription software spent considerably more time checking and verifying automated documents for errors than they actually saved by adopting the technology, raising doubts about immediate productivity gains.</p><p>Officials noted that while some individual forces expressed initial enthusiasm for automated drafting tools, the extensive proofreading and error-correction process largely negated expected efficiency benefits, highlighting the ongoing challenges of integrating generative artificial intelligence into everyday law enforcement operations.</p>
-<p>Dec 23 · <a href="https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb">ft.com</a></p>
 <br clear="all" />
 
 ---
