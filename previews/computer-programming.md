@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>C3 Programming Language Releases Version 0.8.7</h2>
+<p>The C3 programming language has released version 0.8.7, introducing an initial static analyzer pass, the $featdef keyword for explicit feature declarations, and parallel module splitting to accelerate debug builds. Slices are now universally passed as a separate pointer and length, altering the low-level calling convention.</p><p>Additional updates include expanded C backend support for MSVC and Tiny C Compiler, the removal of the deprecated float128 type, stricter switch evaluation checks, and numerous new standard library modules. The release additionally implements strict limits on generic instance expansion and improves executable dead-stripping mechanisms.</p>
+<p>Dec 26 · <a href="https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/">c3-lang.org</a> | <a href="https://lobste.rs/s/abnuoo/c3_0_8_7_released">lobsters</a></p>
+<br clear="all" />
+
 <h2>Arjun Hamra Examines the Definition of Quantum Programming Languages</h2>
 <a name="story-31273"><img src="https://wsrv.nl/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F1808.02449%2Fassets%2Ffig%2Fprogramming_model.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Arjun Hamra explores the conceptual boundaries that separate true quantum programming languages from embedded domain-specific languages and standard quantum circuit libraries. Focusing on popular Python-based frameworks like Qwerty, Qrisp, and Qiskit, the essay questions whether specific tools offer a genuine language-level abstraction or merely function as higher-level API wrappers.</p><p>The discussion highlights the practical necessity of hybrid quantum-classical computing, where classical scaffolding controls unitary operations and conditional workflows. While the precise distinction between a language, eDSL, and library remains blurry, the author emphasizes that developing effective computational abstractions matters more than rigid nomenclature for future applications.</p>
@@ -84,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>David Thompson Details HTML Rendering with SXML and GNU Guile</h2>
 <p>David Thompson's 2015 blog post examines limitations in GNU Guile's SXML modules when handling HTML documents. While SXML effectively represents XML as s-expressions, its standard sxml-&gt;xml procedure mishandles HTML void elements like script tags and fails to properly escape special character entities like copyright symbols.</p><p>To resolve these discrepancies, the post introduces a custom sxml-&gt;html procedure designed specifically for HTML syntax rules. The complete source code for the (sxml html) module is provided, offering native support for doctypes, raw HTML strings, entity escaping maps, and void elements requiring Guile 2.0.11 or later.</p>
 <p>Dec 24 · <a href="https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html">dthompson.dev</a> | <a href="https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015">lobsters</a></p>
-<br clear="all" />
-
-<h2>Jeff Geerling Runs macOS on System76 Thelio Astra with Custom AMD GPU Metal Driver</h2>
-<p>Jeff Geerling successfully booted macOS natively on a System76 Thelio Astra workstation powered by a 128-core Ampere Altra Max CPU and on a Raspberry Pi 5. By developing a native Arm Metal driver named Windfall, he enabled hardware-accelerated discrete AMD GPUs, achieving significant performance in compute and AI workloads.</p><p>Overcoming Apple's hardcoded 64-core limit required XNU kernel modifications to utilize 126 cores on the Astra. While the setup presents rendering bugs and lacks official support, it offers a functional Hackintosh configuration on Arm hardware with high-bandwidth PCIe expansion and potential applications for isolated continuous integration environments.</p>
-<p>Dec 24 · <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">jeffgeerling.com</a> | <a href="https://news.ycombinator.com/item?id=51039008">hacker news</a></p>
 <br clear="all" />
 
 ---

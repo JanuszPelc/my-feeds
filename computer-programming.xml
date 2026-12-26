@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>C3 Programming Language Releases Version 0.8.7</title>
+    <link href="https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/" rel="alternate" />
+    <id>https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/::v242</id>
+    <published>2026-12-26T11:02:00+00:00</published>
+    <updated>2026-12-26T11:02:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/">c3-lang.org</a> | <a href="https://lobste.rs/s/abnuoo/c3_0_8_7_released">lobsters</a></small></p><hr/><p>The C3 programming language has released version 0.8.7, introducing an initial static analyzer pass, the $featdef keyword for explicit feature declarations, and parallel module splitting to accelerate debug builds. Slices are now universally passed as a separate pointer and length, altering the low-level calling convention.</p><p>Additional updates include expanded C backend support for MSVC and Tiny C Compiler, the removal of the deprecated float128 type, stricter switch evaluation checks, and numerous new standard library modules. The release additionally implements strict limits on generic instance expansion and improves executable dead-stripping mechanisms.</p><hr/><small>26 Dec 2026, 17:27 UTC | #31275</small>]]></content>
+  </entry>
+  <entry>
     <title>Arjun Hamra Examines the Definition of Quantum Programming Languages</title>
     <link href="https://abhamra.com/blog/what-makes-a-quantum-pl/" rel="alternate" />
     <id>https://abhamra.com/blog/what-makes-a-quantum-pl/::v242</id>
