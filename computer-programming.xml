@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-27T21:56:00+00:00</updated>
+  <updated>2026-12-27T23:18:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -28,8 +28,8 @@
     <link href="https://asahilinux.org/2026/12/progress-report-7-4/" rel="alternate" />
     <id>https://asahilinux.org/2026/12/progress-report-7-4/::v242</id>
     <published>2026-12-27T09:34:00+00:00</published>
-    <updated>2026-12-27T09:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://asahilinux.org/2026/12/progress-report-7-4/">asahilinux.org</a> | <a href="https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51072336">hacker news</a></small></p><hr/><p>Asahi Linux's progress report for the Linux 7.4 cycle details new upstream work including initial DeviceTrees for M5 family devices and CPU operating points for M3 SoCs, alongside ongoing mailing list discussions of the AVD, macaudio, and USB drivers. It also covers higher speaker/headset sample rate playback, a TAS2770 I2S clock edge fix, an MSR media scaler driver for V4L2/VAAPI, and trackpad improvements.</p><p>The audio section explains that 96 kHz playback crashed speakersafetyd on the M1 MacBook Air and 13-inch MacBook Pro because the TAS2770 transmit clock edge was unconfigured under inverted BCLK polarity; the patch landed upstream in 7.4 and downstream in 7.3.7. Yicong Hui improved palm rejection via hid-magicmouse and added a Taptic Engine HID driver, while M3 KVM virtualization workarounds were submitted upstream.</p><hr/><small>27 Dec 2026, 17:04 UTC | #31312</small>]]></content>
+    <updated>2026-12-27T23:18:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://asahilinux.org/2026/12/progress-report-7-4/">asahilinux.org</a> | <a href="https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51072336">hacker news</a></small></p><hr/><p>Asahi Linux's progress report for the Linux 7.4 cycle details new upstream work including initial DeviceTrees for M5 family devices and CPU operating points for M3 SoCs, alongside ongoing mailing list discussions of the AVD, macaudio, and USB drivers. It also covers higher speaker/headset sample rate playback, a TAS2770 I2S clock edge fix, an MSR media scaler driver for V4L2/VAAPI, and trackpad improvements.</p><p>The audio section explains that 96 kHz playback crashed speakersafetyd on the M1 MacBook Air and 13-inch MacBook Pro because the TAS2770 transmit clock edge was unconfigured under inverted BCLK polarity; the patch landed upstream in 7.4 and downstream in 7.3.7. Yicong Hui improved palm rejection via hid-magicmouse and added a Taptic Engine HID driver, while M3 KVM virtualization workarounds were submitted upstream.</p><hr/><small>27 Dec 2026, 17:04 UTC | #31312 | h52</small>]]></content>
   </entry>
   <entry>
     <title>Analysis of Rust’s LLM Policy and Its Limitations</title>
