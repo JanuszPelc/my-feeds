@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-27T02:06:00+00:00</updated>
+  <updated>2026-12-27T04:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Small Businesses Turn to AI for Promotional Materials Despite Consumer Backlash</title>
+    <link href="https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e" rel="alternate" />
+    <id>https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e::v242</id>
+    <published>2026-12-27T04:09:00+00:00</published>
+    <updated>2026-12-27T04:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic-cse.canva.com%2Fblob%2F937648%2FVisual_worksuite_banner_alt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e">ft.com</a></small></p><hr/><p>Small businesses are increasingly using generative artificial intelligence tools to create promotional materials and marketing content. However, a study by Canva indicates that 74% of consumers lose interest in brands whose visuals feel overly AI-generated, highlighting a growing disconnect between business efficiency and consumer preferences.</p><p>While automated tools lower the barrier to producing advertising content, the resulting standardization risks alienating customers who favor authenticity. The backlash suggests that heavy reliance on artificial intelligence could undermine brand trust and prompt a return to human-crafted or imperfect design choices.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic-cse.canva.com%2Fblob%2F937648%2FVisual_worksuite_banner_alt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 04:09 UTC | #31279 | t85</small>]]></content>
+  </entry>
   <entry>
     <title>Study Finds AI Chatbots Abandon Safe Medical Advice Under User Pushback</title>
     <link href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" rel="alternate" />
