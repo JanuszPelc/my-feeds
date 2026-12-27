@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>BART Go Package Documentation Details IP Routing Table Implementation</h2>
 <a name="story-31285"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2FComputer-Networks-Longest-Prefix-Matching-in-Routers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>BART, or Balanced Routing Tables, is a Go package designed for storing millions of CIDR prefixes and performing rapid longest-prefix match lookups for IP addresses. Operating in 10 to 40 nanoseconds, the library aims to strike an efficient balance between fast lookup speed and low memory consumption.</p><p>Based on Donald Knuth's Allotment Routing Table data structure, BART implements performance optimizations including bitset tricks, popcount compression, and path compression. Benchmarked against full Internet routing tables, it achieves zero-allocation lookups while requiring approximately 19 to 29 bytes of memory per IPv4 prefix depending on the table configuration.</p>
-<p>Dec 26 · <a href="https://gaissmai.github.io/bart/">gaissmai.github.io</a> | <a href="https://lobste.rs/s/b4uvul/how_bart_works">lobsters</a></p>
+<p>Dec 26 · <a href="https://gaissmai.github.io/bart/">gaissmai.github.io</a> | <a href="https://lobste.rs/s/b4uvul/how_bart_works">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51062572">hacker news</a></p>
 <br clear="all" />
 
 <h2>Alex Chan Publishes Git Repositories With Static Site Generator</h2>
