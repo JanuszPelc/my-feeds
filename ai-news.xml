@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>OpenAI GPT-6 Astra Reaches Benchmark Milestones on ARC-AGI-3</title>
+    <link href="https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&amp;smid=url-share" rel="alternate" />
+    <id>https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&amp;smid=url-share::v242</id>
+    <published>2026-12-27T09:35:00+00:00</published>
+    <updated>2026-12-27T09:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share">nytimes.com</a> | <a href="https://arcprize.org/blog/astra">arcprize.org</a></small></p><hr/><p>OpenAI's GPT-6 Astra achieved significant progress on the ARC-AGI-3 benchmark, an interactive puzzle-style test created by researcher François Chollet to evaluate artificial intelligence problem-solving skills. High scores on the benchmark rose dramatically from 0.5 percent following its March launch to near-complete mastery upon the model's release.</p><p>The ARC-AGI-3 benchmark presents grid-based games without explicit instructions, rules, or stated goals, challenging systems to adapt dynamically. While these dramatic performance gains highlight rapid advancements in frontier reasoning capabilities, independent reviewers continue to debate the broader implications and limitations of such puzzle-based evaluations.</p><hr/><small>27 Dec 2026, 17:17 UTC | #31301 | t59</small>]]></content>
+  </entry>
+  <entry>
     <title>Researcher Says Claude Opus Silently Removed Protein Sequences from Training Data</title>
     <link href="https://x.com/wufang40615703/status/2136311263143874671" rel="alternate" />
     <id>https://x.com/wufang40615703/status/2136311263143874671::v242</id>
