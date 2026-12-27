@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Mexican Server and Chip Design Operations Expand Amid Export Surge</h2>
+<a name="story-31293"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.tradersunion.com%2Fimages%2Fregional-news%2Fcustom-by-date%2F2026%2F12%2F26%2Fsmall%2F4867703_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Driven by US infrastructure spending, Mexican server-related hardware exports have surged past traditional vehicle shipments. This boom is centered around growing technology manufacturing clusters, particularly in western regions where operations focus on advanced chip design and testing activities to supply booming data center supply chains across North America.</p><p>Despite record-breaking export volumes fueled heavily by imported components, the country faces economic and structural challenges in capturing a larger share of high-value rewards. Policymakers and industry leaders are actively working to expand local semiconductor capabilities and infrastructure parks to transition from assembly into deeper regional integration.</p>
+<p>Dec 27 · <a href="https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?accessToken=zwAAAaKxYBFUkc8HdlypHzpKEtO-UHgrhMqQbg.MEUCIQD-U4KZOIdj-moZEtoRA19845DnBLWiy42AVwHI78vkoQIgUGnsWN0twpHchYkKbq2lBGVycFYJkL32Vq4qdB6e31s&sharetype=gift&token=2847cd9a-592b-48b1-8aa1-4db23ccc55e3">ft.com</a></p>
+<br clear="all" />
+
 <h2>The Financial Realities of Mid-Tier Content Creators Examined by The Cut</h2>
 <p>A feature article by Angelina Chapin examines the severe financial instability currently facing mid-tier content creators. Despite maintaining glamorous online personas, many full-time influencers with hundreds of thousands of followers struggle to cover basic living expenses amid oversaturated digital markets and shifting brand spending priorities.</p><p>Interviewed creators describe taking on credit card debt, draining retirement accounts, moving back with parents, and performing unpaid labor for luxury brands. As algorithms prioritize engagement over follower counts and companies favor microinfluencers or user-generated content, creators report working grueling hours while making significantly less income.</p>
 <p>Dec 26 · <a href="https://www.thecut.com/article/confessions-broke-influencer-class.html">thecut.com</a></p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31127"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2k7dmw.img%3Fw%3D1600%26h%3D900%26m%3D4%26q%3D84&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tesla has delivered its first steering-wheel-free Cybercab to an external customer, Matt Holm, in Austin, Texas. The $29,990 autonomous vehicle, which operates using Tesla's Full Self-Driving software and a vision-only system, is restricted to approved robotaxi service areas like Austin, Dallas, and Miami.</p><p>The milestone arrives amid an ongoing National Highway Traffic Safety Administration investigation into whether the pedal-less vehicle complies with federal safety standards requiring manual controls. Tesla began selling the Cybercab to select buyers following earnings guidance, while simultaneously restructuring its service centers and Superchargers to support the autonomous fleet.</p>
 <p>Dec 23 · <a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">techcrunch.com</a> | <a href="https://x.com/elonmusk/status/2135784277367533998?s=20">x.com</a></p>
-<br clear="all" />
-
-<h2>Silicon Valley Tech Executives Hire Witches and Astrologers for Business Guidance</h2>
-<a name="story-31096"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b297627f01f46e4f1d6d668%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Silicon Valley technology executives and artificial intelligence firms are increasingly hiring witches, psychics, and astrologers to navigate a period of intense industry uncertainty. Practitioners provide services ranging from energetic office clearings and crystal placement to astrological forecasting for product launches and team dynamics.</p><p>While many participants keep these metaphysical consultations private to maintain professional credibility, practitioners report growing demand across major tech companies. Observers note that historical technological shifts frequently coincide with surges in occult practices as individuals seek certainty amidst rapid societal and economic transformation.</p>
-<p>Dec 23 · <a href="https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12">businessinsider.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yr540r/silicon_valley_is_turning_to_witches_for_an_edge/">r/technology</a></p>
 <br clear="all" />
 
 ---
