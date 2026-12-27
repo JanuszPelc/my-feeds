@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-27T05:01:00+00:00</updated>
+  <updated>2026-12-27T05:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -29,9 +29,9 @@
     <link href="https://namios.dev/#" rel="alternate" />
     <id>https://namios.dev/#::v242</id>
     <published>2026-12-26T18:29:00+00:00</published>
-    <updated>2026-12-27T02:16:00+00:00</updated>
+    <updated>2026-12-27T05:22:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fhackernoon.imgix.net%2Fimages%2F7FKbIJ7MZERDfiA0iQ8dyLLIBn72-p92252s.png%3Fauto%3Dformat%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://namios.dev/#">namios.dev</a> | <a href="https://news.ycombinator.com/item?id=51060641">hacker news</a></small></p><hr/><p>Nami is a declarative package manager written in Rust that handles applications, dotfiles, environments, and services for Linux and macOS through a unified configuration file. The tool installs prebuilt packages from multiple sources, including nixpkgs, Flathub, Homebrew, and the AUR, operating independently of the Nix language.</p><p>Designed for both human users and automated agents, Nami provides atomic rollbacks, version constraints, project-specific environments, and single-file executable bundling. Configurations can be version-controlled in Git and synchronized across multiple hosts to maintain consistent system states and operational toolchains.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackernoon.imgix.net%2Fimages%2F7FKbIJ7MZERDfiA0iQ8dyLLIBn72-p92252s.png%3Fauto%3Dformat%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 23:46 UTC | #31288 | h30</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://namios.dev/#">namios.dev</a> | <a href="https://news.ycombinator.com/item?id=51060641">hacker news</a></small></p><hr/><p>Nami is a declarative package manager written in Rust that handles applications, dotfiles, environments, and services for Linux and macOS through a unified configuration file. The tool installs prebuilt packages from multiple sources, including nixpkgs, Flathub, Homebrew, and the AUR, operating independently of the Nix language.</p><p>Designed for both human users and automated agents, Nami provides atomic rollbacks, version constraints, project-specific environments, and single-file executable bundling. Configurations can be version-controlled in Git and synchronized across multiple hosts to maintain consistent system states and operational toolchains.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackernoon.imgix.net%2Fimages%2F7FKbIJ7MZERDfiA0iQ8dyLLIBn72-p92252s.png%3Fauto%3Dformat%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 23:46 UTC | #31288 | h35</small>]]></content>
   </entry>
   <entry>
     <title>Glibc cbrt Function Is Not Monotonic</title>
