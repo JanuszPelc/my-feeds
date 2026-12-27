@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Persian Gulf Nations Face Tighter U.S. AI Chip Controls and Security Challenges</h2>
+<p>Persian Gulf nations are revising their artificial intelligence infrastructure plans following recent regional conflicts, exploring underground data centers and advanced anti-drone defenses. These security measures coincide with tightening United States export controls on advanced semiconductors, which threaten the region's long-term technology ambitions.</p><p>The United Arab Emirates and other regional powers had previously sought expanded access to cutting-edge U.S. processors to build out massive data center projects. However, shifting American regulatory frameworks and heightened geopolitical tensions are complicating hardware procurement and forcing a strategic reassessment of their digital growth.</p>
+<p>Dec 27 · <a href="https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>USPTO Policy Changes Under Howard Lutnick Benefit Family Firm&#x27;s Patent Litigation</h2>
 <a name="story-31298"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2175799906%2Fphoto%2Fcantor-fitzgerald-ceo-howard-lutnick.jpg%3Fs%3D1024x1024%26w%3Dgi%26k%3D20%26c%3DojdkYlWGW2yfndtlOlvNwmpPhrur0quwP1erF0zxiY8%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Under U.S. Secretary of Commerce Howard Lutnick, the Patent and Trademark Office has altered procedures to make challenging bad patents through inter partes review more difficult. Meanwhile, financial-services firm Cantor Fitzgerald, now run by Lutnick's children, has initiated new patent infringement lawsuits utilizing patents tied to Lutnick.</p><p>Legal experts and industry critics argue that these administrative policy adjustments create a clear conflict of interest, directly benefiting the family firm's ongoing litigation efforts. Companies targeted by these lawsuits, such as DraftKings, are actively seeking to invalidate the asserted patents through the restricted review channels.</p>
@@ -84,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31136"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pockettactics.com%2Fwp-content%2Fsites%2Fpockettactics%2F2020%2F10%2Froblox-logo-e1646306978838.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Texas Attorney General Ken Paxton announced $125.5 million in privacy and safety settlements with Roblox and General Motors. Roblox agreed to pay $75 million and implement stricter child safety controls, while General Motors will pay $52.5 million to resolve allegations of unlawfully collecting and selling drivers' personal data.</p><p>The agreements arrive shortly before Paxton leaves office following his Senate election defeat. The Roblox accord addresses lawsuits accusing the platform of exposing children to explicit content, and the General Motors settlement targets invasive vehicle tracking technology. Both companies must significantly reform their operational practices under the terms.</p>
 <p>Dec 24 · <a href="https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/">texastribune.org</a></p>
-<br clear="all" />
-
-<h2>SpaceX Acknowledges 80-Mph Speed Limit on Starlink in Ukraine Citing Unauthorized Drones</h2>
-<a name="story-31117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.telecomstechnews.com%2Fwp-content%2Fuploads%2F2024%2F09%2Frussia-drone-ukraine-starlink-terminal-elon-musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SpaceX acknowledged it implemented an 80-mph speed restriction on Starlink services in Ukraine in October. The company cited extensive unauthorized use of commercial Starlink mini terminals purchased at retail stores for operating drones outside the scope of its official U.S. Air Force contract.</p><p>The restriction follows ongoing efforts by SpaceX and Ukrainian authorities to regulate terminal access and prevent unverified deployments. While official military-approved units operate under specific terms, commercial hardware utilized for tactical operations has raised compliance and security concerns for the satellite internet provider.</p>
-<p>Dec 23 · <a href="https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/">reuters.com</a></p>
 <br clear="all" />
 
 ---
