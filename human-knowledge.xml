@@ -3,7 +3,7 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-27T22:10:00+00:00</updated>
+  <updated>2026-12-27T22:35:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
   <entry>
@@ -11,9 +11,9 @@
     <link href="https://eprint.iacr.org/2026/3595" rel="alternate" />
     <id>https://eprint.iacr.org/2026/3595::v242</id>
     <published>2026-12-27T15:10:00+00:00</published>
-    <updated>2026-12-27T15:10:00+00:00</updated>
+    <updated>2026-12-27T22:35:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fnetworksecuritypresentationslide-160405053546%2F75%2FSecure-Hash-Algorithm-SHA-512-20-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://eprint.iacr.org/2026/3595">eprint.iacr.org</a> | <a href="https://news.ycombinator.com/item?id=51072633">hacker news</a></small></p><hr/><p>Researchers at Tsinghua University have published a paper detailing the first practical standard-IV collision attacks on 37- and 38-step SHA-512. The work improves upon previous theoretical bounds by constructing new message-difference structures and employing dedicated message-modification and table-matching algorithms to drastically reduce search complexities.</p><p>Previous standard-IV collisions on SHA-512 reached 36 steps, while attacks on higher steps remained theoretical or computationally expensive. The new approach reduces 37-step and 38-step collision search complexities to roughly 2^52.39 and 2^53.58 compressions respectively, alongside an improved theoretical attack and verified semi-free-start collisions for 39 steps.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fnetworksecuritypresentationslide-160405053546%2F75%2FSecure-Hash-Algorithm-SHA-512-20-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 21:44 UTC | #31321</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://eprint.iacr.org/2026/3595">eprint.iacr.org</a> | <a href="https://news.ycombinator.com/item?id=51072633">hacker news</a></small></p><hr/><p>Researchers at Tsinghua University have published a paper detailing the first practical standard-IV collision attacks on 37- and 38-step SHA-512. The work improves upon previous theoretical bounds by constructing new message-difference structures and employing dedicated message-modification and table-matching algorithms to drastically reduce search complexities.</p><p>Previous standard-IV collisions on SHA-512 reached 36 steps, while attacks on higher steps remained theoretical or computationally expensive. The new approach reduces 37-step and 38-step collision search complexities to roughly 2^52.39 and 2^53.58 compressions respectively, alongside an improved theoretical attack and verified semi-free-start collisions for 39 steps.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fnetworksecuritypresentationslide-160405053546%2F75%2FSecure-Hash-Algorithm-SHA-512-20-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 21:44 UTC | #31321 | h60</small>]]></content>
   </entry>
   <entry>
     <title>Conflagrate Software Releases Manifesto Opposing AI and Capitalism</title>
