@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-27T17:01:00+00:00</updated>
+  <updated>2026-12-27T17:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Vodafone Reports Cyberattack Affecting Customer Information</title>
+    <link href="https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/::v242</id>
+    <published>2026-12-27T17:19:00+00:00</published>
+    <updated>2026-12-27T17:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdailydarkweb.net%2Fwp-content%2Fuploads%2F2025%2F06%2Fvodafone-scaled.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/">techcrunch.com</a></small></p><hr/><p>Mobile carrier Vodafone disclosed that a cyberattack on December 22 compromised limited information belonging to fewer than 25,000 customers. The company stated that it detected unauthorized access, directly notified affected individuals, and informed relevant law enforcement and regulatory authorities about the security incident.</p><p>The breach follows a series of recent cybersecurity concerns and AI-driven cyberattack warnings across the United Kingdom and the broader Asia-Pacific region. Vodafone reported no further suspicious activity on its network since detecting and responding to the unauthorized access attempt.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdailydarkweb.net%2Fwp-content%2Fuploads%2F2025%2F06%2Fvodafone-scaled.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 22:23 UTC | #31314</small>]]></content>
+  </entry>
   <entry>
     <title>Asia-Pacific Faces Wave of Cyberattacks Affecting Financial and Government Systems</title>
     <link href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" rel="alternate" />
