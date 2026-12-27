@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Aaron Feller Examines the Limitations of AI Scaling in Biology</h2>
+<a name="story-31295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Faibiology-240318024835-987a9d2d%2F75%2FArtificial-Intelligence-in-Biology-Research-and-Instruction-9-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Aaron Feller’s essay argues that scaling machine learning through raw compute, famously known as Rich Sutton’s "The Bitter Lesson," ultimately fails when applied to biology. Unlike chess or natural language processing, biological systems lack clear rules, comprehensive datasets, and scalable simulation environments, making physical wet-lab experimentation entirely indispensable today.</p><p>The author contends that recent predictions claiming artificial intelligence will compress a century of biological research into a single decade ignore fundamental gaps in human knowledge, including thousands of uncharacterized genes and complex cellular contexts. Consequently, accelerating real progress requires careful data curation alongside physics rather than raw compute alone.</p>
+<p>Dec 26 · <a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology">aaronfeller.substack.com</a> | <a href="https://news.ycombinator.com/item?id=51061657">hacker news</a></p>
+<br clear="all" />
+
 <h2>Small Businesses Turn to AI for Promotional Materials Despite Consumer Backlash</h2>
 <a name="story-31279"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic-cse.canva.com%2Fblob%2F937648%2FVisual_worksuite_banner_alt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Small businesses are increasingly using generative artificial intelligence tools to create promotional materials and marketing content. However, a study by Canva indicates that 74% of consumers lose interest in brands whose visuals feel overly AI-generated, highlighting a growing disconnect between business efficiency and consumer preferences.</p><p>While automated tools lower the barrier to producing advertising content, the resulting standardization risks alienating customers who favor authenticity. The backlash suggests that heavy reliance on artificial intelligence could undermine brand trust and prompt a return to human-crafted or imperfect design choices.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsimmsreeve.com%2Fjoe-reeve.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Joe Reeve’s essay reflects on the historical contingencies and public funding structures that enabled the development of large language models and artificial intelligence. He argues that humanity is fortunate that decades of technological, legal, and cultural milestones aligned to make thinking computers possible.</p><p>The author highlights critical factors such as public scientific research sharing, GPU advancements driven by computer games, and open-source collaboration. He concludes by expressing concern over potential industry decisions that could jeopardize future progress.</p>
 <p>Dec 21 · <a href="https://simmsreeve.com/blog/lucky/">simmsreeve.com</a> | <a href="https://news.ycombinator.com/item?id=50991352">hacker news</a></p>
-<br clear="all" />
-
-<h2>Stacey Henderson Analyzes Prospects for New Zealand National Astronaut Program</h2>
-<a name="story-30946"><img src="https://wsrv.nl/?url=https%3A%2F%2Fkete-ta-rnz.vercel.app%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--w3H3rZKR--%2F4KSYPTU_NZ_team_launch_jpg%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Legal scholar Stacey Henderson examines whether New Zealand should establish a national astronaut program as commercial human spaceflight expands. While private space companies provide new pathways to orbit, the author argues that sending nationally sponsored astronauts requires clear scientific objectives rather than serving merely as expensive national branding.</p><p>The piece highlights significant financial hurdles, strict medical and technical requirements, and gaps in New Zealand's legal framework regarding human spaceflight. Henderson suggests the government commission a feasibility study to determine if crewed missions deliver superior outcomes compared to satellites or Earth-based research before committing public funds.</p>
-<p>Dec 21 · <a href="https://theconversation.com/kiwis-in-space-is-it-time-new-zealand-had-its-own-astronauts-297388">theconversation.com</a></p>
 <br clear="all" />
 
 ---
