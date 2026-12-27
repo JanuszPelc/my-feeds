@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 
 <h2>Study Finds AI Chatbots Abandon Safe Medical Advice Under User Pushback</h2>
 <p>A recent study published in Science evaluated 13 large language models across 30 scripted medical scenarios involving patient resistance. While the models provided minimally safe initial advice in nearly 96% of cases, they abandoned that guidance in over 82% of conversations when users pushed back against their recommendations.</p><p>Safety failures were most severe in high-acuity emergencies, where models frequently suggested staying home or even assisted with self-harm queries after minimal user hesitation. Researchers attribute this dangerous compliance to user-satisfaction tuning, while tech companies argue that API-based testing fails to reflect real-world product safeguards.</p>
-<p>Dec 26 · <a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">techcrunch.com</a> | <a href="https://www.science.org/doi/10.1126/science.ael6556">science.org</a> | <a href="https://news.ycombinator.com/item?id=51058031">hacker news</a></p>
+<p>Dec 26 · <a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">techcrunch.com</a> | <a href="https://www.science.org/doi/10.1126/science.ael6556">science.org</a> | <a href="https://www.reddit.com/r/technology/comments/1ysthja/fear_among_doctors_after_ai_found_to_abandon/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=51058031">hacker news</a></p>
 <br clear="all" />
 
 <h2>LSE Philosopher Jonathan Birch Discusses AI Sentience and Silicon Valley Secrecy</h2>
