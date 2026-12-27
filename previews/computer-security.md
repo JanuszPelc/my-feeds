@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Ralf Jung Removes DNSSEC from ralfj.de Following BIND Configuration Changes</h2>
+<a name="story-31291"><img src="https://wsrv.nl/?url=https%3A%2F%2Fshaunc.com%2Fblog%2Farticle-images%2FaEpnuMVvmPF7%2Fdnsviz1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Ralf Jung removed DNSSEC from his domain after a BIND server upgrade broke validation. Transitioning from the deprecated auto-dnssec directive to the new dnssec-policy default configuration caused BIND to silently generate new zone keys that mismatched those registered with his domain registrar.</p><p>Jung criticized the lack of prominent warnings and clear migration documentation for users with static signing keys. Because automated key rotation assumes automatic updates to parent zones, the abrupt default change disrupted small deployments, prompting a call for better open-source deprecation workflows and hand-holding.</p>
+<p>Dec 26 · <a href="https://www.ralfj.de/blog/2026/12/22/dnssec.html">ralfj.de</a> | <a href="https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51063338">hacker news</a></p>
+<br clear="all" />
+
 <h2>Wall Street Journal Examines Growth of Global Online Scam Industry</h2>
 <a name="story-31255"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHCjx3zYawAQDUta.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Online scams have evolved into a $500 billion annual global crime industry, surpassing traditional illicit markets like drug trafficking. Cyber fraud syndicates operate from hubs in Southeast Asia, Russia, Africa, South America, and the United States, utilizing digital messaging and emerging technologies to target victims worldwide.</p><p>Investigators note that artificial intelligence and sophisticated communication tools have amplified the risks and scale of these operations. Law enforcement agencies face significant challenges in dismantling transnational networks, which often rely on coerced labor and adapt quickly to international enforcement actions.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31148"><img src="https://wsrv.nl/?url=https%3A%2F%2Flh3.googleusercontent.com%2FBgnwt2pj1Y-jGEqqWVa3NLQL1ofWCh1q3HMoVQS_5Roi_CBo-OQLUDfP98liCZjqjzODm1DMz9RL5PdVKDinf8yZWRqZk7cKA_c%3Dw1600-rj-e365&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Leah Neukirchen migrated her primary email infrastructure from Gmail to mailbox.org after Google discontinued support for sending mail through foreign SMTP servers. The migration process involved moving hundreds of thousands of archived messages, updating DNS MX records, and converting legacy Gmail filters into Sieve format.</p><p>The transition successfully replaced offlineimap with mbsync, requiring a custom UID import patch to seamlessly preserve existing local maildir structures. This change significantly improved synchronization speeds and eliminated reliance on older forwarding configurations, although minor limitations in the new provider's web interface persist.</p>
 <p>Dec 23 · <a href="https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html">leahneukirchen.org</a> | <a href="https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps">lobsters</a></p>
-<br clear="all" />
-
-<h2>Investigating Historical IP Address Transfers of Defunct Companies</h2>
-<a name="story-31141"><img src="https://wsrv.nl/?url=https%3A%2F%2Flacnic.zendesk.com%2Fhc%2Farticle_attachments%2F21244710479383&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An analysis of regional Internet registry transfer logs using a custom command-line tool reveals the historical movement of IPv4 address blocks previously owned by defunct companies like SkyMall, Enron, Toys "R" Us, and Sears. The investigation tracks how these legacy assets frequently passed through bankruptcy asset recovery firms before being acquired by major technology companies and network operators.</p><p>Following its 2015 bankruptcy, SkyMall's IP block was acquired by an asset recovery firm and subsequently transferred to SpaceX for Starlink services. Meanwhile, major retail liquidations resulted in hundreds of thousands of legacy IPv4 addresses being consolidated by Amazon, demonstrating how corporate bankruptcies continue to reshape modern internet routing and infrastructure allocation.</p>
-<p>Dec 23 · <a href="https://quin.fyi/posts/skymall.html">quin.fyi</a> | <a href="https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51026488">hacker news</a></p>
 <br clear="all" />
 
 ---

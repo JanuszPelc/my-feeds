@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Ralf Jung Removes DNSSEC from ralfj.de Following BIND Configuration Changes</title>
+    <link href="https://www.ralfj.de/blog/2026/12/22/dnssec.html" rel="alternate" />
+    <id>https://www.ralfj.de/blog/2026/12/22/dnssec.html::v242</id>
+    <published>2026-12-26T18:33:00+00:00</published>
+    <updated>2026-12-26T18:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fshaunc.com%2Fblog%2Farticle-images%2FaEpnuMVvmPF7%2Fdnsviz1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ralfj.de/blog/2026/12/22/dnssec.html">ralfj.de</a> | <a href="https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51063338">hacker news</a></small></p><hr/><p>Developer Ralf Jung removed DNSSEC from his domain after a BIND server upgrade broke validation. Transitioning from the deprecated auto-dnssec directive to the new dnssec-policy default configuration caused BIND to silently generate new zone keys that mismatched those registered with his domain registrar.</p><p>Jung criticized the lack of prominent warnings and clear migration documentation for users with static signing keys. Because automated key rotation assumes automatic updates to parent zones, the abrupt default change disrupted small deployments, prompting a call for better open-source deprecation workflows and hand-holding.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fshaunc.com%2Fblog%2Farticle-images%2FaEpnuMVvmPF7%2Fdnsviz1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 00:34 UTC | #31291</small>]]></content>
+  </entry>
+  <entry>
     <title>Wall Street Journal Examines Growth of Global Online Scam Industry</title>
     <link href="https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&amp;reflink=desktopwebshare_permalink" rel="alternate" />
     <id>https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&amp;reflink=desktopwebshare_permalink::v242</id>
