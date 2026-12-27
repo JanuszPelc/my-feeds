@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>MIT Media Lab Details Algorithm for Non-Overlapping Procedural Floral Patterns</h2>
 <a name="story-31294"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdam-prod.media.mit.edu%2Fthumb%2F2026%2F07%2F20%2FScreenshot%25202026-07-20%2520at%25209.39.54PM%2520copy.png.1400x1400.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at the MIT Media Lab have introduced a novel computer graphics algorithm that automatically fills arbitrary shapes and typography with interlocking, procedurally generated floral patterns. The method ensures high spatial frequency, planarity, and organic distributions without unwanted component overlaps, tackling classic challenges in ornamental design.</p><p>The system utilizes Poisson disk sampling and Voronoi diagrams to establish geometric scaffolding for vines, leaves, and flowers. Implemented in a custom creative coding language, the program can dynamically decorate custom fonts and render complex video sequences while maintaining natural aesthetic properties.</p>
-<p>Dec 26 · <a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">media.mit.edu</a> | <a href="https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non">lobsters</a></p>
+<p>Dec 26 · <a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">media.mit.edu</a> | <a href="https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51065904">hacker news</a></p>
 <br clear="all" />
 
 <h2>Moonotype Font Executes Lua Code via Glyph Substitution Without JavaScript</h2>
