@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>[sic] Community Statement of Purpose Outlines Guidelines and Values</h2>
+<p>The [sic] community statement of purpose outlines its focus on intellectual curiosity outside mainstream media topics. The platform emphasizes inclusivity, practical minimalism without mandatory JavaScript, opposition to corporate propaganda, and a strict requirement for exclusively human-authored content while excluding discussions on large language models.</p><p>Additionally, the community promotes mutual aid, shared welfare, and the use of free software and Creative Commons licenses. Operating as free software itself, the project encourages members to share their work while maintaining a welcoming, non-violent environment governed by a dedicated code of conduct.</p>
+<p>Dec 27 · <a href="https://sic.pm/about/purpose/">sic.pm</a> | <a href="https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans">lobsters</a></p>
+<br clear="all" />
+
 <h2>Aaron Feller Examines the Limitations of AI Scaling in Biology</h2>
 <a name="story-31295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Faibiology-240318024835-987a9d2d%2F75%2FArtificial-Intelligence-in-Biology-Research-and-Instruction-9-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aaron Feller’s essay argues that scaling machine learning through raw compute, famously known as Rich Sutton’s "The Bitter Lesson," ultimately fails when applied to biology. Unlike chess or natural language processing, biological systems lack clear rules, comprehensive datasets, and scalable simulation environments, making physical wet-lab experimentation entirely indispensable today.</p><p>The author contends that recent predictions claiming artificial intelligence will compress a century of biological research into a single decade ignore fundamental gaps in human knowledge, including thousands of uncharacterized genes and complex cellular contexts. Consequently, accelerating real progress requires careful data curation alongside physics rather than raw compute alone.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-30952"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FRelaxed-Lounge-Chair-Break.jpeg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A new study tracking institutional venture capitalists reveals that investment firms now move significantly faster, conduct less due diligence, and target smaller ownership stakes than they did a decade ago. The follow-up survey polled over 1,200 investors to measure how industry practices have shifted since 2016.</p><p>The average deal now closes in 55 days with 70 hours of due diligence, compared to 83 days and 118 hours previously, while target ownership has dropped from 23% to 13%. Despite these smaller initial stakes, shifts in startup longevity mean individual positions can still generate massive financial returns.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/">techcrunch.com</a> | <a href="https://www.nber.org/papers/w36114">nber.org</a></p>
-<br clear="all" />
-
-<h2>Joe Reeve Reflects on Historical Milestones Enabling Artificial Intelligence</h2>
-<a name="story-30966"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsimmsreeve.com%2Fjoe-reeve.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Joe Reeve’s essay reflects on the historical contingencies and public funding structures that enabled the development of large language models and artificial intelligence. He argues that humanity is fortunate that decades of technological, legal, and cultural milestones aligned to make thinking computers possible.</p><p>The author highlights critical factors such as public scientific research sharing, GPU advancements driven by computer games, and open-source collaboration. He concludes by expressing concern over potential industry decisions that could jeopardize future progress.</p>
-<p>Dec 21 · <a href="https://simmsreeve.com/blog/lucky/">simmsreeve.com</a> | <a href="https://news.ycombinator.com/item?id=50991352">hacker news</a></p>
 <br clear="all" />
 
 ---
