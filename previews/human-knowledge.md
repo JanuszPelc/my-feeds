@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Gamay Rangers and Scientists Collaborate on Marine Research in Sydney</h2>
+<a name="story-31318"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776142%2Foriginal%2Ffile-20261204-62-del8vt.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Indigenous Gamay Rangers and university scientists are conducting joint marine research off the coast of Sydney, collecting seawater samples near Brown's Mountain. The team uses environmental DNA (eDNA) sampling to detect local marine biodiversity, tracking species like humpback whales and dolphins without needing direct visual sightings.</p><p>This ongoing collaboration supports long-term marine conservation and provides hands-on research experience for the Gamay Ranger team. Integrating traditional Indigenous knowledge systems with modern scientific methods helps communities manage Sea Country, inform policy decisions, and better understand how coastal ecosystems respond to environmental pressures like climate change.</p>
+<p>Dec 27 · <a href="https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Tsinghua University Researchers Publish New Collision Attacks on SHA-512</h2>
 <a name="story-31321"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fnetworksecuritypresentationslide-160405053546%2F75%2FSecure-Hash-Algorithm-SHA-512-20-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at Tsinghua University have published a paper detailing the first practical standard-IV collision attacks on 37- and 38-step SHA-512. The work improves upon previous theoretical bounds by constructing new message-difference structures and employing dedicated message-modification and table-matching algorithms to drastically reduce search complexities.</p><p>Previous standard-IV collisions on SHA-512 reached 36 steps, while attacks on higher steps remained theoretical or computationally expensive. The new approach reduces 37-step and 38-step collision search complexities to roughly 2^52.39 and 2^53.58 compressions respectively, alongside an improved theoretical attack and verified semi-free-start collisions for 39 steps.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>SpaceX Recovers Starship Booster and Spacecraft Together for First Time</h2>
 <p>SpaceX successfully recovered both the Super Heavy booster and the Starship spacecraft during its sixteenth test flight, marking the first time the company has retrieved both components of the launch system together. The booster was caught by the launch tower in Texas, while the upper stage returned after an orbital flight.</p><p>The milestone advances SpaceX’s objective of achieving full and rapid reusability to drastically reduce spaceflight costs. However, achieving operational reusability will require demonstrating that previously flown vehicles can launch again with minimal refurbishment, alongside verifying the spacecraft's payload capacity for future commercial and lunar missions.</p>
 <p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/">techcrunch.com</a> | <a href="https://www.spacex.com/launches/starship-flight-16">spacex.com</a> | <a href="https://news.ycombinator.com/item?id=51012156">hacker news</a></p>
-<br clear="all" />
-
-<h2>Joseph Cox Discusses Rise of AI-Generated Messages on Messaging Apps</h2>
-<a name="story-31011"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2023%2F08%2F404-joseph-01-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Joseph Cox, a journalist at 404 Media, details how sources and acquaintances have increasingly sent him AI-generated messages and news tips over secure messaging apps like Signal. He notes that these communications are easily recognizable by their robotic phrasing, distinctive emdashes, and overly formal templates.</p><p>Cox argues that using artificial intelligence to communicate in personal messaging spaces feels dismissive and damages human connection. Although individuals might turn to chatbots out of intimidation or uncertainty, the practice alienates recipients and degrades platforms that were previously free from automated outreach.</p>
-<p>Dec 22 · <a href="https://www.404media.co/please-stop-talking-to-me-with-ai/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=51006986">hacker news</a></p>
 <br clear="all" />
 
 ---
