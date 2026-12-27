@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Steve Krouse Introduces Fabric Protocol for Malleable Software</h2>
+<a name="story-31307"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstevekrouse.com%2Fimages%2Ffabric-features-4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developer Steve Krouse has introduced Fabric, an experimental open-source protocol and runtime designed for collaborative, malleable web applications. The system enables users to view, edit, version-control, and fork web pages directly within the browser while maintaining sandboxed security and supporting automated agent interactions.</p><p>Fabric features a minimalist core and a pluggable architecture supporting features like real-time comments, undo history, and pull requests managed by artificial intelligence agents. Krouse migrated multiple personal apps and websites to the protocol, allowing external users and autonomous agents to propose changes safely via structured endpoints.</p>
+<p>Dec 27 · <a href="https://stevekrouse.com/fabric">stevekrouse.com</a> | <a href="https://lobste.rs/s/qfjprq/protocol_for_malleable_software">lobsters</a></p>
+<br clear="all" />
+
 <h2>MIT Media Lab Details Algorithm for Non-Overlapping Procedural Floral Patterns</h2>
 <a name="story-31294"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdam-prod.media.mit.edu%2Fthumb%2F2026%2F07%2F20%2FScreenshot%25202026-07-20%2520at%25209.39.54PM%2520copy.png.1400x1400.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at the MIT Media Lab have introduced a novel computer graphics algorithm that automatically fills arbitrary shapes and typography with interlocking, procedurally generated floral patterns. The method ensures high spatial frequency, planarity, and organic distributions without unwanted component overlaps, tackling classic challenges in ornamental design.</p><p>The system utilizes Poisson disk sampling and Voronoi diagrams to establish geometric scaffolding for vines, leaves, and flowers. Implemented in a custom creative coding language, the program can dynamically decorate custom fonts and render complex video sequences while maintaining natural aesthetic properties.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31256"><img src="https://wsrv.nl/?url=https%3A%2F%2Fgzmato.com%2Fmedia%2Fmagefan_blog%2Fwindows-11-native-nvme-driver-ssd-boost-2026-gzmato-hero.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft plans to introduce a native NVMe driver to Windows 11 client builds, bypassing the legacy software bridge that previously translated NVMe requests into SCSI blocks. This change aims to eliminate significant CPU overhead and leverage the multi-queue capabilities of modern solid-state drives.</p><p>The feature is expected to arrive in Windows Insider builds for the Canary channel starting with build 29500. Following Microsoft's blocking of an unauthorized registry tweak that previously unlocked similar performance gains, this official native support builds on storage optimizations deployed in Windows Server 2025.</p>
 <p>Dec 25 · <a href="https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders">tomshardware.com</a> | <a href="https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51041764">hacker news</a></p>
-<br clear="all" />
-
-<h2>Michael Stapelberg Releases Vibe-Supplicant Go WiFi Supplicant</h2>
-<a name="story-31249"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmichael.stapelberg.ch%2Fposts%2F2026-12-25-gokrazy-wifi-vibe-supplicant%2F2026-12-17-lab-setup.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Michael Stapelberg built vibe-supplicant, a pure-Go WiFi supplicant for Linux and the gokrazy appliance platform. Created using AI coding agents and tested in a dedicated hardware lab, the tool provides a userspace implementation supporting WPA2, WPA3, and enterprise 802.1X authentication.</p><p>The project was initiated after a Raspberry Pi kernel update disabled the built-in firmware supplicant that gokrazy previously relied on. Written in memory-safe Go, vibe-supplicant implements robust security features, roaming capabilities, and minimal attack surface to ensure long-term stability for single-board computers.</p>
-<p>Dec 25 · <a href="https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/">michael.stapelberg.ch</a> | <a href="https://github.com/gokrazy/vibe-supplicant">github.com</a> | <a href="https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me">lobsters</a></p>
 <br clear="all" />
 
 ---

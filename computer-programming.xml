@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Steve Krouse Introduces Fabric Protocol for Malleable Software</title>
+    <link href="https://stevekrouse.com/fabric" rel="alternate" />
+    <id>https://stevekrouse.com/fabric::v242</id>
+    <published>2026-12-27T08:11:00+00:00</published>
+    <updated>2026-12-27T08:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstevekrouse.com%2Fimages%2Ffabric-features-4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://stevekrouse.com/fabric">stevekrouse.com</a> | <a href="https://lobste.rs/s/qfjprq/protocol_for_malleable_software">lobsters</a></small></p><hr/><p>Software developer Steve Krouse has introduced Fabric, an experimental open-source protocol and runtime designed for collaborative, malleable web applications. The system enables users to view, edit, version-control, and fork web pages directly within the browser while maintaining sandboxed security and supporting automated agent interactions.</p><p>Fabric features a minimalist core and a pluggable architecture supporting features like real-time comments, undo history, and pull requests managed by artificial intelligence agents. Krouse migrated multiple personal apps and websites to the protocol, allowing external users and autonomous agents to propose changes safely via structured endpoints.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstevekrouse.com%2Fimages%2Ffabric-features-4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 14:59 UTC | #31307</small>]]></content>
+  </entry>
+  <entry>
     <title>MIT Media Lab Details Algorithm for Non-Overlapping Procedural Floral Patterns</title>
     <link href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/" rel="alternate" />
     <id>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/::v242</id>
