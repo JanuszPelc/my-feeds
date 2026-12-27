@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Terence Eden Details Thames-Side &#x27;Funeral for Coding&#x27; Ceremony</h2>
+<a name="story-31325"><img src="https://wsrv.nl/?url=https%3A%2F%2Fshkspr.mobi%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2FMourners-Gathered-Salman.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Terence Eden recounts attending a ceremonial funeral for coding held on the banks of the River Thames. Participants gathered to mourn the shifting nature of software development, share personal reflections, and process anxieties regarding the evolving future of technology and their professional identities.</p><p>The event featured traditional elements including a choir, poetry readings, and the dissolution of printed source code into the water. Eden reflects on the lack of formal rituals in the programming community and argues that public ceremonies help workers process professional disruption and technological change.</p>
+<p>Dec 27 · <a href="https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/">shkspr.mobi</a> | <a href="https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51073170">hacker news</a></p>
+<br clear="all" />
+
 <h2>Chaos Communication Congress 40C3 Launches Live Streaming Portal</h2>
 <p>The Chaos Computer Club launched the live-streaming index for the 40th Chaos Communication Congress, known as 40C3. The official streaming portal broadcasts ongoing and upcoming lectures, workshops, and events spanning technology, society, politics, and digital culture directly from the multi-day conference venue in Germany.</p><p>Remote participants and attendees can track real-time schedule updates across multiple simultaneous video and audio streams. Featured conference presentations address diverse themes ranging from historical political activism and textile crafts to critical examinations of artificial intelligence and modern technology grief.</p>
 <p>Dec 27 · <a href="https://streaming.media.ccc.de/40c3">streaming.media.ccc.de</a> | <a href="https://media.ccc.de/c/40c3">media.ccc.de</a> | <a href="https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming">lobsters</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31273"><img src="https://wsrv.nl/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F1808.02449%2Fassets%2Ffig%2Fprogramming_model.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Arjun Hamra explores the conceptual boundaries that separate true quantum programming languages from embedded domain-specific languages and standard quantum circuit libraries. Focusing on popular Python-based frameworks like Qwerty, Qrisp, and Qiskit, the essay questions whether specific tools offer a genuine language-level abstraction or merely function as higher-level API wrappers.</p><p>The discussion highlights the practical necessity of hybrid quantum-classical computing, where classical scaffolding controls unitary operations and conditional workflows. While the precise distinction between a language, eDSL, and library remains blurry, the author emphasizes that developing effective computational abstractions matters more than rigid nomenclature for future applications.</p>
 <p>Dec 26 · <a href="https://abhamra.com/blog/what-makes-a-quantum-pl/">abhamra.com</a> | <a href="https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51052017">hacker news</a></p>
-<br clear="all" />
-
-<h2>Steven Troughton-Smith Examines Agent-Driven Development and the Future of Software</h2>
-<a name="story-31270"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2510.24358v3%2Ffigures%2Fcost_performance_debug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer and software engineer Steven Troughton-Smith reflects on the rapid evolution of agent-driven development over the past year, detailing how advanced AI models like GPT-6 have enabled complex tasks such as custom operating system emulation, vintage software porting, and rapid multi-platform game creation.</p><p>Arguing that traditional IDEs, middleware, and platform moats are disappearing, the author contends that agentic workflows fundamentally alter software creation. He warns that feature-based apps, manual development paradigms, and closed platforms like iPadOS face significant structural threats in an era of abundant, AI-generated code.</p>
-<p>Dec 26 · <a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">highcaffeinecontent.com</a> | <a href="https://news.ycombinator.com/item?id=51054158">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
   <entry>
+    <title>Tsinghua University Researchers Publish New Collision Attacks on SHA-512</title>
+    <link href="https://eprint.iacr.org/2026/3595" rel="alternate" />
+    <id>https://eprint.iacr.org/2026/3595::v242</id>
+    <published>2026-12-27T15:10:00+00:00</published>
+    <updated>2026-12-27T15:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fnetworksecuritypresentationslide-160405053546%2F75%2FSecure-Hash-Algorithm-SHA-512-20-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://eprint.iacr.org/2026/3595">eprint.iacr.org</a> | <a href="https://news.ycombinator.com/item?id=51072633">hacker news</a></small></p><hr/><p>Researchers at Tsinghua University have published a paper detailing the first practical standard-IV collision attacks on 37- and 38-step SHA-512. The work improves upon previous theoretical bounds by constructing new message-difference structures and employing dedicated message-modification and table-matching algorithms to drastically reduce search complexities.</p><p>Previous standard-IV collisions on SHA-512 reached 36 steps, while attacks on higher steps remained theoretical or computationally expensive. The new approach reduces 37-step and 38-step collision search complexities to roughly 2^52.39 and 2^53.58 compressions respectively, alongside an improved theoretical attack and verified semi-free-start collisions for 39 steps.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Fnetworksecuritypresentationslide-160405053546%2F75%2FSecure-Hash-Algorithm-SHA-512-20-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 21:44 UTC | #31321</small>]]></content>
+  </entry>
+  <entry>
     <title>Conflagrate Software Releases Manifesto Opposing AI and Capitalism</title>
     <link href="https://conflagrate.software" rel="alternate" />
     <id>https://conflagrate.software::v242</id>
@@ -172,14 +181,5 @@
     <updated>2026-12-21T19:11:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777121%2Foriginal%2Ffile-20261209-62-wv3ag7.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/do-white-clothes-actually-keep-us-cooler-in-summer-not-always-280804">theconversation.com</a></small></p><hr/><p>While light-colored clothing reflects more solar radiation than dark fabrics, color is only one factor determining thermal comfort in summer. Airflow, fit, and the specific material of a garment play critical roles in how heat and sweat are managed by the body.</p><p>Different fibers react uniquely to moisture and ventilation. For example, loose weaves and materials like linen or fine wool enhance breathability and evaporation. Ultimately, factors such as garment fit and moisture-wicking properties often matter more for staying cool during hot weather than fabric color alone.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777121%2Foriginal%2Ffile-20261209-62-wv3ag7.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 00:32 UTC | #30947</small>]]></content>
-  </entry>
-  <entry>
-    <title>Scientific Debate Examines 1910 Fossil Tooth Report Regarding Megalodon Range in the Arctic</title>
-    <link href="https://theconversation.com/did-the-giant-shark-megalodon-swim-as-far-north-as-the-arctic-a-fossil-tooth-from-over-100-years-ago-may-hold-the-key-295994" rel="alternate" />
-    <id>https://theconversation.com/did-the-giant-shark-megalodon-swim-as-far-north-as-the-arctic-a-fossil-tooth-from-over-100-years-ago-may-hold-the-key-295994::v242</id>
-    <published>2026-12-21T15:13:00+00:00</published>
-    <updated>2026-12-21T15:13:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F770605%2Foriginal%2Ffile-20261107-64-z9xcgy.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/did-the-giant-shark-megalodon-swim-as-far-north-as-the-arctic-a-fossil-tooth-from-over-100-years-ago-may-hold-the-key-295994">theconversation.com</a></small></p><hr/><p>A recent scientific debate has reexamined a 1910 report by German pathologist David von Hansemann describing a massive fossil tooth allegedly found in Spitsbergen, sparking questions about whether the prehistoric shark Megalodon inhabited Arctic waters. Most substantiated remains are from lower latitudes, such as Denmark and Nova Scotia.</p><p>While geochemical isotopes suggest Megalodon could maintain a higher body temperature through gigantothermy, the lost Spitsbergen specimen lacks physical descriptions or museum records, making verification impossible. Researchers emphasize that melting permafrost on Svalbard threatens other fossil sites that could clarify the extinct apex predator's true global distribution.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F770605%2Foriginal%2Ffile-20261107-64-z9xcgy.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 20:32 UTC | #30917</small>]]></content>
   </entry>
 </feed>
