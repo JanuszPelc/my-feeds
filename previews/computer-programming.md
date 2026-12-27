@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Analysis of Rust’s LLM Policy and Its Limitations</h2>
 <a name="story-31309"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffastly.jsdelivr.net%2Fgh%2Fbucketio%2Fimg1%40main%2F2026%2F05%2F22%2F1779441295473-36a6a650-abc4-4ff2-997e-21bdb828bd61.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In an analytical essay, author Grey Fon argues that the Rust programming language project's official LLM usage policy fails to resolve underlying community conflicts or effectively manage artificial intelligence-generated contributions. Fon contends that the policy merely codifies existing informal practices without changing the reality of low-effort LLM code submissions or easing the burden on maintainers.</p><p>The article explores how committee-designed rules and policy gaps lead to operational inconsistencies. It notes that while broad policy declarations struggle to curb unprompted LLM contributions, repository-level configurations like agent instruction files can successfully encourage developers to reconsider automated tool usage and engage directly with the project.</p>
-<p>Dec 27 · <a href="https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/">txt.ltdk.xyz</a> | <a href="https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work">lobsters</a></p>
+<p>Dec 27 · <a href="https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/">txt.ltdk.xyz</a> | <a href="https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51074176">hacker news</a></p>
 <br clear="all" />
 
 <h2>Steve Krouse Introduces Fabric Protocol for Malleable Software</h2>
