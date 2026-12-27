@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-27T04:19:00+00:00</updated>
+  <updated>2026-12-27T08:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>USPTO Policy Changes Under Howard Lutnick Benefit Family Firm's Patent Litigation</title>
+    <link href="https://www.techdirt.com/2026/12/23/lutnicks-patent-office-is-making-bad-patents-harder-to-challenge-his-kids-firm-is-suing-with-his-patents/" rel="alternate" />
+    <id>https://www.techdirt.com/2026/12/23/lutnicks-patent-office-is-making-bad-patents-harder-to-challenge-his-kids-firm-is-suing-with-his-patents/::v242</id>
+    <published>2026-12-27T08:24:00+00:00</published>
+    <updated>2026-12-27T08:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2175799906%2Fphoto%2Fcantor-fitzgerald-ceo-howard-lutnick.jpg%3Fs%3D1024x1024%26w%3Dgi%26k%3D20%26c%3DojdkYlWGW2yfndtlOlvNwmpPhrur0quwP1erF0zxiY8%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.techdirt.com/2026/12/23/lutnicks-patent-office-is-making-bad-patents-harder-to-challenge-his-kids-firm-is-suing-with-his-patents/">techdirt.com</a> | <a href="https://www.bloomberg.com/features/2026-lutnick-patent-office-overhaul/">bloomberg.com</a></small></p><hr/><p>Under U.S. Secretary of Commerce Howard Lutnick, the Patent and Trademark Office has altered procedures to make challenging bad patents through inter partes review more difficult. Meanwhile, financial-services firm Cantor Fitzgerald, now run by Lutnick's children, has initiated new patent infringement lawsuits utilizing patents tied to Lutnick.</p><p>Legal experts and industry critics argue that these administrative policy adjustments create a clear conflict of interest, directly benefiting the family firm's ongoing litigation efforts. Companies targeted by these lawsuits, such as DraftKings, are actively seeking to invalidate the asserted patents through the restricted review channels.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2175799906%2Fphoto%2Fcantor-fitzgerald-ceo-howard-lutnick.jpg%3Fs%3D1024x1024%26w%3Dgi%26k%3D20%26c%3DojdkYlWGW2yfndtlOlvNwmpPhrur0quwP1erF0zxiY8%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 16:38 UTC | #31298 | t55</small>]]></content>
+  </entry>
   <entry>
     <title>China National Data Administration Plans Faster Rules to Support AI Training Data</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports" rel="alternate" />

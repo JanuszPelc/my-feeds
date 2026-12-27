@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>USPTO Policy Changes Under Howard Lutnick Benefit Family Firm&#x27;s Patent Litigation</h2>
+<a name="story-31298"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2175799906%2Fphoto%2Fcantor-fitzgerald-ceo-howard-lutnick.jpg%3Fs%3D1024x1024%26w%3Dgi%26k%3D20%26c%3DojdkYlWGW2yfndtlOlvNwmpPhrur0quwP1erF0zxiY8%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Under U.S. Secretary of Commerce Howard Lutnick, the Patent and Trademark Office has altered procedures to make challenging bad patents through inter partes review more difficult. Meanwhile, financial-services firm Cantor Fitzgerald, now run by Lutnick's children, has initiated new patent infringement lawsuits utilizing patents tied to Lutnick.</p><p>Legal experts and industry critics argue that these administrative policy adjustments create a clear conflict of interest, directly benefiting the family firm's ongoing litigation efforts. Companies targeted by these lawsuits, such as DraftKings, are actively seeking to invalidate the asserted patents through the restricted review channels.</p>
+<p>Dec 27 · <a href="https://www.techdirt.com/2026/12/23/lutnicks-patent-office-is-making-bad-patents-harder-to-challenge-his-kids-firm-is-suing-with-his-patents/">techdirt.com</a> | <a href="https://www.bloomberg.com/features/2026-lutnick-patent-office-overhaul/">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>China National Data Administration Plans Faster Rules to Support AI Training Data</h2>
 <a name="story-31250"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftermly.io%2Fwp-content%2Fuploads%2FIs-AI-Model-Training-Compliant-With-Data-Privacy-Laws-01-500x300.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>China's National Data Administration plans to accelerate the implementation of new regulations designed to support the use of legally obtained data for artificial intelligence training and inference. State media reports indicate the initiative aims to expand the supply and commercialization of high-quality datasets for domestic technology development.</p><p>The proposed measures are part of a broader national blueprint to refine data rules and empower artificial intelligence innovation. By establishing clearer frameworks for data property rights and authorized usage, policymakers seek to encourage lawful data commercialization while addressing emerging compliance requirements in advanced technology sectors.</p>
@@ -84,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31117"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.telecomstechnews.com%2Fwp-content%2Fuploads%2F2024%2F09%2Frussia-drone-ukraine-starlink-terminal-elon-musk.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX acknowledged it implemented an 80-mph speed restriction on Starlink services in Ukraine in October. The company cited extensive unauthorized use of commercial Starlink mini terminals purchased at retail stores for operating drones outside the scope of its official U.S. Air Force contract.</p><p>The restriction follows ongoing efforts by SpaceX and Ukrainian authorities to regulate terminal access and prevent unverified deployments. While official military-approved units operate under specific terms, commercial hardware utilized for tactical operations has raised compliance and security concerns for the satellite internet provider.</p>
 <p>Dec 23 · <a href="https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Open-Source AI Advocates Organize Lobbying Coalition in Washington</h2>
-<p>A coalition of open-source AI advocates, researchers, and tech companies is organizing in Washington to educate incoming lawmakers, counter heavily funded frontier labs, and oppose restrictive legislation. The group aims to present policy alternatives and bring researcher voices directly to Capitol Hill.</p><p>Central participants include the Finney Foundation, Hugging Face, and Mozilla. Organizers are targeting bills like the TRACE Act, which would mandate user identity verification for specific model downloads, while facing regulatory hurdles over industry acquisitions and distractions impacting key ally Nvidia.</p>
-<p>Dec 23 · <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">semafor.com</a> | <a href="https://news.ycombinator.com/item?id=51027595">hacker news</a></p>
 <br clear="all" />
 
 ---

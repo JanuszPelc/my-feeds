@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Caixin Reports AI-Assisted Cyberattacks on Chinese Payment Accounts</h2>
+<a name="story-31300"><img src="https://wsrv.nl/?url=https%3A%2F%2Fx0.ifengimg.com%2Fucms%2F2026_01%2F477423F85778C7200BD93EA7450ED7D1893BE17C_size199_w732_h756.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hackers utilizing advanced artificial intelligence tools launched coordinated cyberattacks targeting settlement accounts linked to more than 50 third-party payment institutions across China around the Christmas Eve holiday. At least one affected company suffered severe financial losses, with several million yuan reportedly stolen during unauthorized funds transfers.</p><p>The security breaches exploited vulnerabilities within bank-enterprise direct-connection channels, raising serious concerns regarding the resilience of financial digital infrastructure. Industry observers noted that such sophisticated AI-assisted breaches represent an evolving threat vector for domestic financial systems, prompting heightened scrutiny from regulators and operators alike.</p>
+<p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Ralf Jung Removes DNSSEC from ralfj.de Following BIND Configuration Changes</h2>
 <a name="story-31291"><img src="https://wsrv.nl/?url=https%3A%2F%2Fshaunc.com%2Fblog%2Farticle-images%2FaEpnuMVvmPF7%2Fdnsviz1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Ralf Jung removed DNSSEC from his domain after a BIND server upgrade broke validation. Transitioning from the deprecated auto-dnssec directive to the new dnssec-policy default configuration caused BIND to silently generate new zone keys that mismatched those registered with his domain registrar.</p><p>Jung criticized the lack of prominent warnings and clear migration documentation for users with static signing keys. Because automated key rotation assumes automatic updates to parent zones, the abrupt default change disrupted small deployments, prompting a call for better open-source deprecation workflows and hand-holding.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31153"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2c9410616bd8d572a45f77%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Xerox and other legacy printing companies, including Kodak and HP, experienced significant stock price surges over a five-day period. The market movement follows a sharp increase in AI-powered cyberattacks, which has prompted businesses to explore hybrid analog and digital storage strategies to protect critical data.</p><p>Cloudflare reported a 3,000% increase in incident response calls since December 1, highlighting escalating vulnerabilities driven by autonomous AI threats. In response to widespread hacks affecting financial institutions and government agencies, companies are increasingly turning to traditional paper records and microfilm as secure offline backups.</p>
 <p>Dec 24 · <a href="https://www.businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12">businessinsider.com</a></p>
-<br clear="all" />
-
-<h2>Leah Neukirchen Details 14-Step Migration From Gmail</h2>
-<a name="story-31148"><img src="https://wsrv.nl/?url=https%3A%2F%2Flh3.googleusercontent.com%2FBgnwt2pj1Y-jGEqqWVa3NLQL1ofWCh1q3HMoVQS_5Roi_CBo-OQLUDfP98liCZjqjzODm1DMz9RL5PdVKDinf8yZWRqZk7cKA_c%3Dw1600-rj-e365&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer Leah Neukirchen migrated her primary email infrastructure from Gmail to mailbox.org after Google discontinued support for sending mail through foreign SMTP servers. The migration process involved moving hundreds of thousands of archived messages, updating DNS MX records, and converting legacy Gmail filters into Sieve format.</p><p>The transition successfully replaced offlineimap with mbsync, requiring a custom UID import patch to seamlessly preserve existing local maildir structures. This change significantly improved synchronization speeds and eliminated reliance on older forwarding configurations, although minor limitations in the new provider's web interface persist.</p>
-<p>Dec 23 · <a href="https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html">leahneukirchen.org</a> | <a href="https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps">lobsters</a></p>
 <br clear="all" />
 
 ---

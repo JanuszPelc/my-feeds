@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Circle Partners With Variational Research in $300 Million Deal</h2>
+<p>Stablecoin issuer Circle Internet Group is committing $300 million to a strategic partnership with derivatives platform Variational Research. The deal includes a $100 million initial investment in Variational's Series B funding round and will integrate its Omni trading platform onto Circle's Arc blockchain.</p><p>The collaboration aims to establish Omni as the flagship retail venue on the Arc network. Both companies also plan to develop an institutional trading platform next year, expanding their footprint in decentralized finance and competing directly with platforms like Hyperliquid.</p>
+<p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/hyperliquid-rival-teams-up-with-circle-in-300-million-deal">bloomberg.com</a> | <a href="https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc">businesswire.com</a></p>
+<br clear="all" />
+
 <h2>TechCrunch Reports 57 New European Unicorns in 2026</h2>
 <p>In 2026, Europe witnessed the emergence of 57 new unicorn companies, averaging more than one startup reaching a billion-dollar valuation every week. According to a year-end roundup by TechCrunch, this cohort spans multiple sectors including artificial intelligence, defense technology, cybersecurity, and clean energy storage.</p><p>Germany and France produced notable concentrations of these high-valuation startups, alongside strong showings from the United Kingdom, Estonia, and the Netherlands. Key contributors to the surge include massive venture capital investments, strategic corporate partnerships, and growing maturation across Europe's various regional technology ecosystems throughout the year.</p>
 <p>Dec 25 · <a href="https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/">techcrunch.com</a></p>
@@ -82,11 +87,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Capital One Agrees to Acquire Cars.com for $993 Million</h2>
 <p>Capital One has agreed to acquire online automotive marketplace Cars.com in an all-cash transaction valued at approximately $993 million, or $17 per share. The acquisition aims to expand Capital One's automotive portfolio, which currently features digital tools like Auto Navigator and Dealer Navigator for car buyers and dealerships.</p><p>Cars.com connects roughly 24 million monthly users with nearly 20,000 dealerships. Following the transaction, CEO Tobi Hartmann is expected to continue leading the platform. The deal, which triggered a significant surge in Cars.com shares, remains subject to customary closing conditions and is anticipated to finalize in early 2027.</p>
 <p>Dec 21 · <a href="https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html">cnbc.com</a> | <a href="https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom">investor.capitalone.com</a></p>
-<br clear="all" />
-
-<h2>Earendil Releases Pi Roam Open-Source Agentic Operating System</h2>
-<p>Vienna-based start-up Earendil has released Pi Roam, an open-source agentic operating system that allows multiple users to collaboratively build, share, and run long-running AI agents. Alongside the platform's launch, the company announced a $25 million seed funding round led by Union Square Ventures, Accel, and Balderton Capital.</p><p>Pi Roam builds on the success of Pi, a minimal open-source AI model harness widely adopted by enterprises and developers for its customizability and cost efficiency. Earendil plans to monetize its infrastructure through paid services like Radius, while maintaining a public benefit corporation model focused on open-source sustainability.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">techcrunch.com</a> | <a href="https://pi.dev/roam">pi.dev</a> | <a href="https://news.ycombinator.com/item?id=50993391">hacker news</a></p>
 <br clear="all" />
 
 ---
