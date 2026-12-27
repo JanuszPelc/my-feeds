@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-27T08:37:00+00:00</updated>
+  <updated>2026-12-27T17:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Asia-Pacific Faces Wave of Cyberattacks Affecting Financial and Government Systems</title>
+    <link href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/::v242</id>
+    <published>2026-12-27T17:01:00+00:00</published>
+    <updated>2026-12-27T17:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">techcrunch.com</a></small></p><hr/><p>Over 50 third-party payment firms in China were hit by AI-assisted cyberattacks during Christmas week, resulting in significant financial losses. The incidents compromised internal business systems and banking connections, marking the first reported cases in China amid a broader global wave of AI-linked financial attacks.</p><p>Concurrently, several other Asia-Pacific countries disclosed major security breaches during the holidays. Japan's Digital Agency and Japan Post Bank, South Korean customs and state-owned KEPCO, Singaporean healthcare providers, and Australia Post all reported unauthorized data exposure, prompting heightened regional cybersecurity alerts.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 22:09 UTC | #31313</small>]]></content>
+  </entry>
   <entry>
     <title>Caixin Reports AI-Assisted Cyberattacks on Chinese Payment Accounts</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin" rel="alternate" />
