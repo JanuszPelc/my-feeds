@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Research Examines How Open-Ended Play Helps Stressed Adults Turn to Toys</h2>
+<p>Amid rising global stressors, adults are increasingly purchasing toys for stress relief and nostalgia, with UK sales for people aged 12 and over surging significantly in 2026. However, research suggests that the type of play matters, distinguishing between collecting items for control and engaging in open-ended creative activities.</p><p>While collecting offers a comforting sense of control, open-ended making—such as building without instructions or improvisational exercises—helps individuals practice accepting uncertainty. Studies indicate that physical, unstructured play improves problem-solving abilities and resilience, though consumers must also weigh the environmental impact of plastic toy manufacturing.</p>
+<p>Dec 27 · <a href="https://theconversation.com/stressed-adults-are-turning-to-toys-heres-the-type-of-play-that-actually-helps-according-to-research-298667">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Hidden Palace Releases Source Code for Classic Sonic Games</h2>
 <a name="story-31305"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmediaproxy.tvtropes.org%2Fwidth%2F1200%2Fhttps%3A%2F%2Fstatic.tvtropes.org%2Fpmwiki%2Fpub%2Fimages%2Fhero_sonic.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Preservation group Hidden Palace has released the source code and development files for Sonic the Hedgehog, Sonic the Hedgehog 2, and Sonic Compilation. Provided anonymously as a holiday gift, the archive totals over 5,000 files, including early level layouts, unreleased prototypes, development documents, and internal tools used by SIMS.</p><p>The release follows an earlier controversial AI-generated documentation attempt, which was subsequently replaced after the complete human-documented source material arrived. The archive offers extensive insight into classic Sega development cycles, featuring cut zones like Sand Zone and Wood Zone, early music tracks, and discarded character concepts.</p>
@@ -88,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-31023"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.gamerantimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F05%2Fgta-6-cover-art.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Grand Theft Auto VI features dual protagonists Jason and Lucia, incorporating collaborative crime missions and relationship-driven mechanics that actively subvert the series' long history of unbridled hypermasculinity. Players must manage shared financial resources for a family savings account while navigating cooperative gameplay that consistently rewards mutual support.</p><p>These design choices introduce elements of procedural feminism into a traditionally male-dominated franchise. By replacing older, controversial activities with mechanics focused on romance, communication, and mutual respect, the game demonstrates how virtual relationships can enrich storytelling and appeal to a broader demographic of players.</p>
 <p>Dec 22 · <a href="https://theconversation.com/worried-about-losing-your-partner-to-gta6-over-the-holiday-break-heres-why-its-fun-for-women-too-298957">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Syitren N200 Retro Bluetooth Speaker</h2>
-<p>The Syitren N200 is a portable retro-styled Bluetooth speaker featuring a 10-watt output, a distinct dot-matrix display, and a prominent orange control dial. Designed for desktop use, it supports both wireless Bluetooth connectivity and wired USB audio connections, offering a compact footprint suitable for small workspaces.</p><p>Part of a growing market for nostalgic home office electronics, the N200 includes an adjustable metal stand and a standard 33-foot Bluetooth radius. While audio volume is limited, the device has gained traction among tech enthusiasts alongside other retro offerings from Syitren, such as their recent physical media players.</p>
-<p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/">techcrunch.com</a> | <a href="https://www.syitren.com/product/n200-portable-bluetooth-speaker/">syitren.com</a></p>
 <br clear="all" />
 
 ---
