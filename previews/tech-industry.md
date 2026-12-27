@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SK Hynix Begins Mass Production of HBM4E Memory Ahead of Schedule</h2>
+<p>SK Hynix has reportedly commenced mass production of an eight-layer, 32GB version of its next-generation HBM4E high-bandwidth memory ahead of schedule. The move comes as competition in the advanced memory sector intensifies among major semiconductor manufacturers aiming to meet surging demand for artificial intelligence hardware applications.</p><p>The acceleration highlights aggressive scheduling across the industry, following previous sample shipments of 12-layer variants to major tech customers. Companies are rapidly scaling up production capabilities to secure market share and maintain supply chain dominance in the fast-evolving artificial intelligence infrastructure market.</p>
+<p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Mexican Server and Chip Design Operations Expand Amid Export Surge</h2>
 <a name="story-31293"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.tradersunion.com%2Fimages%2Fregional-news%2Fcustom-by-date%2F2026%2F12%2F26%2Fsmall%2F4867703_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Driven by US infrastructure spending, Mexican server-related hardware exports have surged past traditional vehicle shipments. This boom is centered around growing technology manufacturing clusters, particularly in western regions where operations focus on advanced chip design and testing activities to supply booming data center supply chains across North America.</p><p>Despite record-breaking export volumes fueled heavily by imported components, the country faces economic and structural challenges in capturing a larger share of high-value rewards. Policymakers and industry leaders are actively working to expand local semiconductor capabilities and infrastructure parks to transition from assembly into deeper regional integration.</p>
@@ -83,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>SK Hynix to Commit 13.4 Trillion Won to AI and Semiconductor Fund in 2027</h2>
 <p>SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new external investment fund focused on artificial intelligence and semiconductors, according to a regulatory filing. The board approved the plan on Dec. 23, and the money will be paid out in quarterly cash installments over the course of 2027. The specific investment targets have not been named.</p><p>The commitment is separate from the chipmaker's earlier capital spending, including a 54.3 trillion won board-approved investment in new Yongin and Cheongju fabs from August. Reporting indicates SK Hynix will engage an external asset manager to run the fund, and the final investment region remains undecided, leaving open how much of the capital stays domestic.</p>
 <p>Dec 23 · <a href="https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Tesla Delivers First Cybercab to Private Customer</h2>
-<a name="story-31127"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg-s-msn-com.akamaized.net%2Ftenant%2Famp%2Fentityid%2FAA2k7dmw.img%3Fw%3D1600%26h%3D900%26m%3D4%26q%3D84&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Tesla has delivered its first steering-wheel-free Cybercab to an external customer, Matt Holm, in Austin, Texas. The $29,990 autonomous vehicle, which operates using Tesla's Full Self-Driving software and a vision-only system, is restricted to approved robotaxi service areas like Austin, Dallas, and Miami.</p><p>The milestone arrives amid an ongoing National Highway Traffic Safety Administration investigation into whether the pedal-less vehicle complies with federal safety standards requiring manual controls. Tesla began selling the Cybercab to select buyers following earnings guidance, while simultaneously restructuring its service centers and Superchargers to support the autonomous fleet.</p>
-<p>Dec 23 · <a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">techcrunch.com</a> | <a href="https://x.com/elonmusk/status/2135784277367533998?s=20">x.com</a></p>
 <br clear="all" />
 
 ---
