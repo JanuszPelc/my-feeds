@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Sanseidō Selects Gyurareru as 2026 Word of the Year</h2>
+<a name="story-31316"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnippon.ismcdn.jp%2Fmwimgs%2F8%2Fa%2F619m%2Fimg_8a9115d69b6eb76b7b960276761550d1181633.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Japanese dictionary publisher Sanseidō has selected gyurareru as its word of the year for 2026. The internet slang verb describes being outdone, overtaken, or rendered obsolete by advancing artificial intelligence, combining a truncation of singularity with a passive Japanese verb suffix.</p><p>The selection highlights growing societal anxiety over artificial intelligence displacing human workers, even among lexicographers evaluating language trends. Meanwhile, rival publisher Shōgakukan chose suffix fatigue as its top term, reflecting widespread weariness from screen overload and digital tools during a period of rapid technological disruption.</p>
+<p>Dec 27 · <a href="https://www.nippon.com/en/articles/-/58275">nippon.com</a> | <a href="https://news.ycombinator.com/item?id=51072023">hacker news</a></p>
+<br clear="all" />
+
 <h2>Kawasaki Heavy Industries CEO Calls Humanoids &#x27;Almost Meaningless&#x27; for Mass Production</h2>
 <p>Kawasaki Heavy Industries chief executive Yasuhiko Hashimoto has dismissed humanoid robots as nearly meaningless for industrial mass production tasks. In a recent interview, he argued that general-purpose humanoid designs cannot outperform specialized hardware optimized for specific factory environments, casting doubt on the ongoing US-China humanoid robotics race.</p><p>Hashimoto warned that humanoids risk becoming jacks of all trades while failing to master any single function efficiently. Despite developing its own ninth-generation Kaleido humanoid, Kawasaki continues to prioritize non-humanoid and specialized industrial solutions, emphasizing that there are still no viable examples of humanoids performing real mass-production work.</p>
 <p>Dec 27 · <a href="https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160">ft.com</a></p>
@@ -82,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31146"><img src="https://wsrv.nl/?url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fstandard%2F999%2Fcpsprodpb%2F9823%2Flive%2F0c0dc7c0-23f7-11f1-95ac-87c498222a64.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Singapore prosecutors plan to file criminal charges on December 28 against Megaspeed International, the company at the center of a high-profile Nvidia chip-smuggling scandal. Court records indicate that the firm faces two counts under the nation's Confiscation of Benefits Act concerning benefits derived from alleged criminal conduct.</p><p>The impending legal action follows an extensive international investigation into the illegal export of restricted Nvidia artificial intelligence hardware to China. Singapore previously appointed an inspector to examine Megaspeed and related entities, echoing parallel United States enforcement measures against executives involved in the supply chain.</p>
 <p>Dec 24 · <a href="https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>SEC Pressed Anthropic to Adopt &#x27;Super Intelligence&#x27; Terminology Ahead of IPO</h2>
-<a name="story-31134"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2026%2F06%2FIMG_4902-1024x824.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Newly revealed correspondence shows the Securities and Exchange Commission pressured AI company Anthropic to adopt the term "super intelligence" in its IPO documents, reflecting the White House's preferred nomenclature for artificial intelligence.</p><p>The regulatory pressure preceded Anthropic amending its prospectus to define artificial intelligence and super intelligence as interchangeable terms, illustrating the direct influence of federal guidelines on corporate disclosures during the company's public offering process.</p>
-<p>Dec 24 · <a href="https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/">washingtonpost.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---
