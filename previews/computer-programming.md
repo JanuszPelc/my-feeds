@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>MIT Media Lab Details Algorithm for Non-Overlapping Procedural Floral Patterns</h2>
+<a name="story-31294"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdam-prod.media.mit.edu%2Fthumb%2F2026%2F07%2F20%2FScreenshot%25202026-07-20%2520at%25209.39.54PM%2520copy.png.1400x1400.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researchers at the MIT Media Lab have introduced a novel computer graphics algorithm that automatically fills arbitrary shapes and typography with interlocking, procedurally generated floral patterns. The method ensures high spatial frequency, planarity, and organic distributions without unwanted component overlaps, tackling classic challenges in ornamental design.</p><p>The system utilizes Poisson disk sampling and Voronoi diagrams to establish geometric scaffolding for vines, leaves, and flowers. Implemented in a custom creative coding language, the program can dynamically decorate custom fonts and render complex video sequences while maintaining natural aesthetic properties.</p>
+<p>Dec 26 · <a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">media.mit.edu</a> | <a href="https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non">lobsters</a></p>
+<br clear="all" />
+
 <h2>Moonotype Font Executes Lua Code via Glyph Substitution Without JavaScript</h2>
 <a name="story-31289"><img src="https://wsrv.nl/?url=https%3A%2F%2Fforum.glyphsapp.com%2Fuploads%2Fdefault%2Foptimized%2F3X%2Ff%2Fe%2Ffebebaf7ce89dd364d38b9d6b2c7563af598d68f_2_690x542.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Moonotype is an experimental font that executes a subset of Lua code entirely through OpenType glyph substitution rules during browser text layout. Operating completely without JavaScript, the font processes typed text input and renders the program's computed output directly underneath the characters.</p><p>The project demonstrates complex applications embedded directly into typography, including interactive text-based raycasting simulations and classic snake games. By leveraging standard browser font rendering engines for computation, Moonotype highlights unconventional and creative uses of traditional text formatting specifications in modern web environments.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31249"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmichael.stapelberg.ch%2Fposts%2F2026-12-25-gokrazy-wifi-vibe-supplicant%2F2026-12-17-lab-setup.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Michael Stapelberg built vibe-supplicant, a pure-Go WiFi supplicant for Linux and the gokrazy appliance platform. Created using AI coding agents and tested in a dedicated hardware lab, the tool provides a userspace implementation supporting WPA2, WPA3, and enterprise 802.1X authentication.</p><p>The project was initiated after a Raspberry Pi kernel update disabled the built-in firmware supplicant that gokrazy previously relied on. Written in memory-safe Go, vibe-supplicant implements robust security features, roaming capabilities, and minimal attack surface to ensure long-term stability for single-board computers.</p>
 <p>Dec 25 · <a href="https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/">michael.stapelberg.ch</a> | <a href="https://github.com/gokrazy/vibe-supplicant">github.com</a> | <a href="https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me">lobsters</a></p>
-<br clear="all" />
-
-<h2>Ruby 4.1.0 Released with Faster ZJIT and Post-Quantum Cryptography</h2>
-<p>Ruby 4.1.0 has been released, introducing significant performance enhancements, lower memory consumption, and support for post-quantum cryptography. The update features a production-ready ZJIT compiler that outperforms its predecessor on many benchmarks, alongside more compact instruction sequences that reduce memory usage by sixteen percent on Rails benchmarks.</p><p>Additional improvements include a Ractor-local garbage collector that drastically boosts parallel execution speed, official binary packages and YJIT support for Windows built with MSVC, and expanded post-quantum cryptography integration across OpenSSL and RubyGems. The release also removes several deprecated C APIs and older platform supports.</p>
-<p>Dec 25 · <a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">ruby-lang.org</a> | <a href="https://lobste.rs/s/nzyzma/ruby_4_1_0_released">lobsters</a></p>
 <br clear="all" />
 
 ---
