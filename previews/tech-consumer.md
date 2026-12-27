@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Hidden Palace Releases Source Code for Classic Sonic Games</h2>
+<a name="story-31305"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmediaproxy.tvtropes.org%2Fwidth%2F1200%2Fhttps%3A%2F%2Fstatic.tvtropes.org%2Fpmwiki%2Fpub%2Fimages%2Fhero_sonic.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Preservation group Hidden Palace has released the source code and development files for Sonic the Hedgehog, Sonic the Hedgehog 2, and Sonic Compilation. Provided anonymously as a holiday gift, the archive totals over 5,000 files, including early level layouts, unreleased prototypes, development documents, and internal tools used by SIMS.</p><p>The release follows an earlier controversial AI-generated documentation attempt, which was subsequently replaced after the complete human-documented source material arrived. The archive offers extensive insight into classic Sega development cycles, featuring cut zones like Sand Zone and Wood Zone, early music tracks, and discarded character concepts.</p>
+<p>Dec 27 · <a href="https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN">hiddenpalace.org</a> | <a href="https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51052939">hacker news</a></p>
+<br clear="all" />
+
 <h2>Retro Games THEA1200 Reviewed from a Power User Perspective</h2>
 <a name="story-31229"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatagubbe.se%2Femu1200%2Fpix%2F1200box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A reviewer tests Retro Games' THEA1200, a full-size replica of the Commodore Amiga 1200 released in late 2025. Evaluated from a productivity and power user perspective, the machine includes an authentic-feeling keyboard, a bundled mouse and gamepad, and dual emulation modes for gaming and Workbench desktop use.</p><p>The review highlights several drawbacks, including the omission of an AC adapter, a wobbly HDMI port, a weak selection of pre-installed games lacking Amiga 1200 blockbusters, and poor display scaling options that make native PAL resolutions blurry on modern monitors, resulting in a disappointing experience for extended productivity tasks.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <h2>Syitren N200 Retro Bluetooth Speaker</h2>
 <p>The Syitren N200 is a portable retro-styled Bluetooth speaker featuring a 10-watt output, a distinct dot-matrix display, and a prominent orange control dial. Designed for desktop use, it supports both wireless Bluetooth connectivity and wired USB audio connections, offering a compact footprint suitable for small workspaces.</p><p>Part of a growing market for nostalgic home office electronics, the N200 includes an adjustable metal stand and a standard 33-foot Bluetooth radius. While audio volume is limited, the device has gained traction among tech enthusiasts alongside other retro offerings from Syitren, such as their recent physical media players.</p>
 <p>Dec 21 · <a href="https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/">techcrunch.com</a> | <a href="https://www.syitren.com/product/n200-portable-bluetooth-speaker/">syitren.com</a></p>
-<br clear="all" />
-
-<h2>Outersloth Shares Indie Game Funding Lessons and Contract Terms</h2>
-<a name="story-30927"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi1.ytimg.com%2Fvi%2FxsOHDYdvl1Y%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Innersloth co-founder Forest Willard and communications director Victoria Tran shared insights into indie game funding and publishing contracts during a conference presentation. They discussed how typical publishing agreements heavily favor publishers through high recoup thresholds and perpetual revenue shares, urging developers to arm themselves with knowledge during negotiations.</p><p>The speakers also detailed the operations of Outersloth, the indie game fund established using revenue from Among Us. Outersloth operates with a lean team and a fixed budget, partnering with other developers to fund multiple smaller titles while keeping contract terms simple and transparent for creators.</p>
-<p>Dec 21 · <a href="https://www.youtube.com/watch?v=xsOHDYdvl1Y">youtube.com</a> | <a href="https://www.innersloth.com/outersloth/">innersloth.com</a></p>
 <br clear="all" />
 
 ---
