@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Chaos Communication Congress 40C3 Launches Live Streaming Portal</title>
+    <link href="https://streaming.media.ccc.de/40c3" rel="alternate" />
+    <id>https://streaming.media.ccc.de/40c3::v242</id>
+    <published>2026-12-27T12:37:00+00:00</published>
+    <updated>2026-12-27T12:37:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://streaming.media.ccc.de/40c3">streaming.media.ccc.de</a> | <a href="https://media.ccc.de/c/40c3">media.ccc.de</a> | <a href="https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming">lobsters</a></small></p><hr/><p>The Chaos Computer Club launched the live-streaming index for the 40th Chaos Communication Congress, known as 40C3. The official streaming portal broadcasts ongoing and upcoming lectures, workshops, and events spanning technology, society, politics, and digital culture directly from the multi-day conference venue in Germany.</p><p>Remote participants and attendees can track real-time schedule updates across multiple simultaneous video and audio streams. Featured conference presentations address diverse themes ranging from historical political activism and textile crafts to critical examinations of artificial intelligence and modern technology grief.</p><hr/><small>27 Dec 2026, 20:08 UTC | #31320</small>]]></content>
+  </entry>
+  <entry>
     <title>Asahi Linux Progress Report: Higher Sample Rates, MSR Video Driver, and Improved Trackpad Palm Rejection</title>
     <link href="https://asahilinux.org/2026/12/progress-report-7-4/" rel="alternate" />
     <id>https://asahilinux.org/2026/12/progress-report-7-4/::v242</id>

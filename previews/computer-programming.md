@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Chaos Communication Congress 40C3 Launches Live Streaming Portal</h2>
+<p>The Chaos Computer Club launched the live-streaming index for the 40th Chaos Communication Congress, known as 40C3. The official streaming portal broadcasts ongoing and upcoming lectures, workshops, and events spanning technology, society, politics, and digital culture directly from the multi-day conference venue in Germany.</p><p>Remote participants and attendees can track real-time schedule updates across multiple simultaneous video and audio streams. Featured conference presentations address diverse themes ranging from historical political activism and textile crafts to critical examinations of artificial intelligence and modern technology grief.</p>
+<p>Dec 27 · <a href="https://streaming.media.ccc.de/40c3">streaming.media.ccc.de</a> | <a href="https://media.ccc.de/c/40c3">media.ccc.de</a> | <a href="https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming">lobsters</a></p>
+<br clear="all" />
+
 <h2>Asahi Linux Progress Report: Higher Sample Rates, MSR Video Driver, and Improved Trackpad Palm Rejection</h2>
 <p>Asahi Linux's progress report for the Linux 7.4 cycle details new upstream work including initial DeviceTrees for M5 family devices and CPU operating points for M3 SoCs, alongside ongoing mailing list discussions of the AVD, macaudio, and USB drivers. It also covers higher speaker/headset sample rate playback, a TAS2770 I2S clock edge fix, an MSR media scaler driver for V4L2/VAAPI, and trackpad improvements.</p><p>The audio section explains that 96 kHz playback crashed speakersafetyd on the M1 MacBook Air and 13-inch MacBook Pro because the TAS2770 transmit clock edge was unconfigured under inverted BCLK polarity; the patch landed upstream in 7.4 and downstream in 7.3.7. Yicong Hui improved palm rejection via hid-magicmouse and added a Taptic Engine HID driver, while M3 KVM virtualization workarounds were submitted upstream.</p>
 <p>Dec 27 · <a href="https://asahilinux.org/2026/12/progress-report-7-4/">asahilinux.org</a> | <a href="https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51072336">hacker news</a></p>
@@ -87,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31270"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2510.24358v3%2Ffigures%2Fcost_performance_debug.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer and software engineer Steven Troughton-Smith reflects on the rapid evolution of agent-driven development over the past year, detailing how advanced AI models like GPT-6 have enabled complex tasks such as custom operating system emulation, vintage software porting, and rapid multi-platform game creation.</p><p>Arguing that traditional IDEs, middleware, and platform moats are disappearing, the author contends that agentic workflows fundamentally alter software creation. He warns that feature-based apps, manual development paradigms, and closed platforms like iPadOS face significant structural threats in an era of abundant, AI-generated code.</p>
 <p>Dec 26 · <a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">highcaffeinecontent.com</a> | <a href="https://news.ycombinator.com/item?id=51054158">hacker news</a></p>
-<br clear="all" />
-
-<h2>Comparing Parallel Functional Array Languages: Programming and Performance</h2>
-<p>Researchers present a comprehensive, systematic comparison of five parallel functional array languages—Accelerate, APL, DaCe, Futhark, and Single Assignment C (SaC)—evaluating their distinct programming models and execution performance. The study assesses how these emerging tools balance low-effort parallel programming with high performance portability across diverse modern hardware architectures.</p><p>Testing across multiple benchmarks on both multi-core CPUs and GPUs, the authors demonstrate that mature functional array approaches can achieve strong competitiveness against conventional programming techniques. The findings provide valuable practical insights into the expressiveness and computational efficiency of high-level parallel abstractions for complex data-parallel computing tasks.</p>
-<p>Dec 26 · <a href="https://www.sciencedirect.com/science/article/pii/S074373152600153X">sciencedirect.com</a> | <a href="https://lobste.rs/s/nwenxs/comparing_parallel_functional_array">lobsters</a></p>
 <br clear="all" />
 
 ---
