@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Game of Trees Moved to OpenBSD Base System</h2>
+<a name="story-31379"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.redd.it%2Fl440euw9oofx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Game of Trees, a version control system prioritizing simplicity and ease of use over flexibility, has been imported into the OpenBSD base system. Following suggestions from core developers, all client and server programs are now built by default as part of the operating system core.</p><p>With this integration, the standalone devel/got port and its packages are being removed from the ports tree. Future development will occur directly within the OpenBSD CVS repository, with changes subsequently synced to the official got.git project for upstream releases and ports.</p>
+<p>Dec 28 · <a href="https://www.undeadly.org/cgi?action=article;sid=20261227194742">undeadly.org</a> | <a href="https://mail-archive.com/source-changes@openbsd.org/msg166867.html">mail-archive.com</a> | <a href="https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port">lobsters</a></p>
+<br clear="all" />
+
 <h2>Evan Barger Releases Orange FM Radio Cartridge for Game Boy</h2>
 <a name="story-31364"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepbarger.github.io%2Fassets%2Forangefm_box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Evan Barger has introduced Orange FM, a fully controllable FM radio cartridge designed for the Nintendo Game Boy. Unlike previous accessories, it routes radio audio directly into the console's speaker via the cartridge bus, utilizing an ATmega328 microcontroller and a Silicon Labs SI4705 radio chip.</p><p>Developing the hardware required seven circuit board revisions over nearly two years to ensure optimal FM performance and compact packaging. The cartridge features an internal trace antenna, support for external antennas or headphones, and an onboard stereo headphone amplifier, with global production and sales handled by insideGadgets.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31307"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstevekrouse.com%2Fimages%2Ffabric-features-4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Steve Krouse has introduced Fabric, an experimental open-source protocol and runtime designed for collaborative, malleable web applications. The system enables users to view, edit, version-control, and fork web pages directly within the browser while maintaining sandboxed security and supporting automated agent interactions.</p><p>Fabric features a minimalist core and a pluggable architecture supporting features like real-time comments, undo history, and pull requests managed by artificial intelligence agents. Krouse migrated multiple personal apps and websites to the protocol, allowing external users and autonomous agents to propose changes safely via structured endpoints.</p>
 <p>Dec 27 · <a href="https://stevekrouse.com/fabric">stevekrouse.com</a> | <a href="https://lobste.rs/s/qfjprq/protocol_for_malleable_software">lobsters</a></p>
-<br clear="all" />
-
-<h2>MIT Media Lab Details Algorithm for Non-Overlapping Procedural Floral Patterns</h2>
-<a name="story-31294"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdam-prod.media.mit.edu%2Fthumb%2F2026%2F07%2F20%2FScreenshot%25202026-07-20%2520at%25209.39.54PM%2520copy.png.1400x1400.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers at the MIT Media Lab have introduced a novel computer graphics algorithm that automatically fills arbitrary shapes and typography with interlocking, procedurally generated floral patterns. The method ensures high spatial frequency, planarity, and organic distributions without unwanted component overlaps, tackling classic challenges in ornamental design.</p><p>The system utilizes Poisson disk sampling and Voronoi diagrams to establish geometric scaffolding for vines, leaves, and flowers. Implemented in a custom creative coding language, the program can dynamically decorate custom fonts and render complex video sequences while maintaining natural aesthetic properties.</p>
-<p>Dec 26 · <a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">media.mit.edu</a> | <a href="https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51065904">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Game of Trees Moved to OpenBSD Base System</title>
+    <link href="https://www.undeadly.org/cgi?action=article;sid=20261227194742" rel="alternate" />
+    <id>https://www.undeadly.org/cgi?action=article;sid=20261227194742::v242</id>
+    <published>2026-12-28T10:20:00+00:00</published>
+    <updated>2026-12-28T10:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.redd.it%2Fl440euw9oofx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.undeadly.org/cgi?action=article;sid=20261227194742">undeadly.org</a> | <a href="https://mail-archive.com/source-changes@openbsd.org/msg166867.html">mail-archive.com</a> | <a href="https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port">lobsters</a></small></p><hr/><p>Game of Trees, a version control system prioritizing simplicity and ease of use over flexibility, has been imported into the OpenBSD base system. Following suggestions from core developers, all client and server programs are now built by default as part of the operating system core.</p><p>With this integration, the standalone devel/got port and its packages are being removed from the ports tree. Future development will occur directly within the OpenBSD CVS repository, with changes subsequently synced to the official got.git project for upstream releases and ports.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.redd.it%2Fl440euw9oofx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 18:13 UTC | #31379</small>]]></content>
+  </entry>
+  <entry>
     <title>Evan Barger Releases Orange FM Radio Cartridge for Game Boy</title>
     <link href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html" rel="alternate" />
     <id>https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html::v242</id>
