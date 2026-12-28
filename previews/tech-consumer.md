@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>New York Times Games Launches Crossplay Standalone Multiplayer App</h2>
+<a name="story-31376"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.invisioncic.com%2Fy329496%2Fmonthly_2025_12%2FNew-York-Times-Games-NYT-Crossplay-Multiplayer-Word-Game-Scrabble-1.jpg.aeed0d830b130e31b6e18c6f0f3f3917.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>New York Times Games released Crossplay, marking the organization's first standalone mobile application and initial foray into multiplayer word games. Unlike previous puzzle offerings bundled within a single platform, this dedicated app introduces asynchronous player-versus-player competition where participants build words sequentially in a distraction-free environment.</p><p>Developers explain that the asynchronous gameplay mechanics, specialized matchmaking brackets, and unique notification requirements demanded a separate storefront. By utilizing skill-based brackets and practice modes against computer opponents, the team aimed to foster daily engagement routines while expanding the publisher's casual gaming audience through dedicated digital positioning.</p>
+<p>Dec 28 · <a href="https://www.youtube.com/watch?v=G2BCVz9ERK8">youtube.com</a> | <a href="https://www.nytimes.com/games/crossplay">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>Activate Consulting Releases Annual Technology and Media Outlook for 2027</h2>
 <p>Activate Consulting reports that U.S. adults spent an average of 13 hours and 32 minutes daily on technology and media in 2026, marking an increase of 21 minutes compared to 2020 levels. The research firm attributes this upward trend largely to the accelerating adoption and daily usage of generative artificial intelligence.</p><p>Due to heavy digital multitasking, the report characterizes consumer media consumption as a metaphorical 32-hour day. Generative artificial intelligence is projected to drive even greater screen time in coming years, absorbing a growing proportion of daily attention as new tools integrate seamlessly into daily routines.</p>
 <p>Dec 28 · <a href="https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8?st=mPP9Y7&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.businesswire.com/news/home/20261210062719/en/Activate-Consulting-Releases-Annual-Technology-Media-Outlook-for-2027/">businesswire.com</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <h2>Farewell - ETAOIN SHRDLU 1978 Documentary Released in HD</h2>
 <p>Carl Schlesinger and David Loeb Weiss's 1978 documentary Farewell - ETAOIN SHRDLU has been made available in high definition for the first time from the original 16mm master film. The short film documents the final day of hot metal typesetting at The New York Times, showcasing the entire traditional production process alongside the introduction of new photographic methods.</p><p>The feature includes worker interviews reflecting both support and resistance toward the technological shift, highlighting a typesetter who chose retirement over learning the new systems. The digital release provides viewers with a restored look at a major turning point in newspaper history and print journalism technology.</p>
 <p>Dec 23 · <a href="https://vimeo.com/127605643">vimeo.com</a> | <a href="https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal">lobsters</a></p>
-<br clear="all" />
-
-<h2>Valve Tightens Steam Rules for Third-Party Events and Blocks Next Fest Replacements</h2>
-<a name="story-31057"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt91768c3aee8ad175%2F69b1932cfd0e3ca077f3f689%2FSteam_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Valve has announced it will reject third-party event submissions attempting to replace the cancelled February 2027 Steam Next Fest. According to a Steamworks blog post, these proposed demo events suffer from the same pipeline overcrowding and supervision delays that forced Valve to scrap its official event.</p><p>The updated guidelines require third-party organizers to feature narrow, well-defined themes so that events integrate properly with Steam's algorithmic discovery features. Valve states these adjustments support ongoing improvements to build review timings and partner onboarding amid a continuing surge of game submissions.</p>
-<p>Dec 22 · <a href="https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements">gamedeveloper.com</a> | <a href="https://steamcommunity.com/groups/steamworks/announcements/detail/689776572217952830">steamcommunity.com</a></p>
 <br clear="all" />
 
 ---

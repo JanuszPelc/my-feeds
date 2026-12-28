@@ -8,6 +8,29 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Morphoice Releases Polymorph Polivoks Synthesizer Emulation</h2>
+<a name="story-31380"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.mydealz.de%2Fthreads%2Fraw%2FtOsp5%2F2902440_1%2Fre%2F768x768%2Fqt%2F60%2F2902440_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Morphoice has released Polymorph, a circuit-modeled virtual analog emulation of the Soviet Formanta Polivoks synthesizer. The plugin is available for free through December 31 through Gumroad by entering zero for the price, after which it will cost €49. It captures the raw characteristics and unique filter design of the original hardware.</p><p>Polymorph functions as a monosynth or in duophonic mode, offering both low-pass and band-pass filter modes alongside 96 factory presets with Russian interface labeling. Compatible with 64-bit Windows, macOS, and Linux systems, the plugin requires downloading the software separately from the developer's website and activating it using an emailed serial number.</p>
+<p>Dec 28 · <a href="https://bedroomproducersblog.com/2026/12/28/morphoice-polivoks-free/">bedroomproducersblog.com</a> | <a href="https://www.morphoice.com/polymorph">morphoice.com</a></p>
+<br clear="all" />
+
+<h2>iZotope Japan Offers Trash Distortion Plugin Free for Limited Time</h2>
+<p>iZotope Japan is offering its full desktop distortion plugin, Trash, as a free download for users in Japan. The promotion runs until January 3, 2027, or until the allotted license pool is exhausted, marking the first time the paid software has been made entirely free in the region.</p><p>Normally valued at around 16,200 yen, the software features multiple distortion types and an XY pad for creative sound mangling. This year-end campaign follows previous promotional giveaways by the developer, though earlier events typically focused on older iterations like Trash 2 or stripped-back free tiers.</p>
+<p>Dec 28 · <a href="https://bedroomproducersblog.com/2026/12/28/izotope-japan-trash-free/">bedroomproducersblog.com</a></p>
+<br clear="all" />
+
+<h2>Sergree Releases Matchering 2.1 Browser-Based Audio Mastering Tool</h2>
+<a name="story-31397"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FBenjamin-Rosseaux-launches-.masterknecht-a-free-browser-based-PWA-tool-for-automatic-audio-mastering-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Sergree has released Matchering 2.1.0 and Matchering Web 1.0.0, introducing a free, open-source audio mastering tool that runs directly in desktop web browsers using WebAssembly. Users can drop an unmastered mix and up to three reference tracks into the browser interface, where the application automatically matches loudness, tonal balance, and stereo width.</p><p>The updated platform allows musicians to compare the original mix with the mastered output before downloading 16-bit or 24-bit WAV files. Version 2.1.0 also adds adjustable EQ strength, built-in command-line tools, and browser-saved reference profiles that streamline batch album mastering via local installations using uvx or Docker.</p>
+<p>Dec 28 · <a href="https://www.kvraudio.com/news/sergree-releases-matchering-2-1---free-audio-mastering-in-your-browser-70858?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70858">kvraudio.com</a> | <a href="https://sergree.github.io/matchering/">sergree.github.io</a></p>
+<br clear="all" />
+
+<h2>Dropshot Audio Releases Smackbox v2.0 Drum Synth and Sequencer</h2>
+<a name="story-31396"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsmackbox-2-0-crossbreed.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Dropshot Audio has launched Smackbox version 2.0, updating its 12-pad drum synthesizer and sequencer with a major new feature called Crossbreed. The update introduces a morphing fader system that blends synthesizer parameters between two different drum kits, allowing producers to seamlessly mix sounds or isolate individual elements.</p><p>The revised sequencer now supports recording knob movements for automated curve and loop length editing, alongside independent timing and velocity controls per pad. Priced at €79, the plugin includes a significantly expanded factory library featuring 50 kits and over 600 sounds across multiple plugin formats.</p>
+<p>Dec 28 · <a href="https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70672">kvraudio.com</a> | <a href="https://dropshotaudio.com/smackbox">dropshotaudio.com</a></p>
+<br clear="all" />
+
 <h2>Studiologic Releases Numa Player 3 with New Sound Engine</h2>
 <a name="story-31382"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.studiologic-music.com%2Fproducts%2Fnumaplayer%2Fp0-ipad.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Studiologic has released Numa Player 3, a free virtual instrument featuring a redesigned sound engine, an updated library browser, and 47 free sounds distributed across five downloadable libraries. The updated software streams large piano samples directly from disk to optimize RAM usage and improve performance.</p><p>The instrument provides essential bread-and-butter sounds including acoustic pianos, electric pianos, strings, organs, and pads. It operates as a standalone application and supports VST3, AU, and AUv3 formats across Windows, macOS, Linux, iOS, and Android platforms, with free sound libraries available via account registration.</p>
@@ -70,29 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>Pointless Audio Releases DustGlass, a Free Granular Delay Plugin</h2>
 <p>Pointless Audio has released DustGlass, a free delay plugin that dissolves repeating echoes into granular textures, built on modified grain and reverb code from Mutable Instruments' Beads. The article highlights a Hold function that freezes a fading chord's echoes into a loopable pad, suiting ambient work and overdubbing melodies over sustained washes.</p><p>DustGlass offers one to four taps sharing a single buffer, echoing the AMS DMX 15-80S, with a bit-reduction converter in the feedback path so each repeat degrades further. It runs as VST3, AU, CLAP and AAX on Windows, macOS and Linux (beta), available free via Pointless Audio's store.</p>
 <p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/">bedroomproducersblog.com</a> | <a href="https://pointlessaudio.studio/plugins/dustglass/">pointlessaudio.studio</a></p>
-<br clear="all" />
-
-<h2>Filipe Leitão Releases Free Evolving String Chords Library for Kontakt Player</h2>
-<a name="story-31211"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJRCG600nqWk%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Filipe Leitão has released Evolving String Chords, a free sample library designed for the free Kontakt Player. The instrument allows users to trigger lush string chords using a single finger, while utilizing the mod wheel to control dynamic volume swells and shape evolving cinematic textures.</p><p>Operating within Kontakt 8 Player, the 502-megabyte library features major, minor, suspended, augmented, and diminished chord types across all twelve keys. Playing notes in different octaves changes the chord inversions, enabling smooth bassline movements. The royalty-free instrument requires checkout via Pulse and Native Access activation.</p>
-<p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/">bedroomproducersblog.com</a> | <a href="https://store.filipeleitao.com/product/evolving-string-chords">store.filipeleitao.com</a></p>
-<br clear="all" />
-
-<h2>BandLab Studio Drops Free Plan and Requires Paid Subscription</h2>
-<p>BandLab Studio is removing its digital audio workstation from the platform's free tier, requiring users to purchase a Pro or Max subscription to access browser and mobile tools or open existing projects. The policy update is rolling out globally following initial regional tests.</p><p>Although creators can still download free mixdowns and audio stems for existing files, the transition disrupts a popular recommendation for beginner producers. Subscriptions cost $14.99 monthly or include introductory annual rates, prompting musicians to explore alternative free music production software.</p>
-<p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/">bedroomproducersblog.com</a> | <a href="https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan">help.bandlab.com</a></p>
-<br clear="all" />
-
-<h2>Xfer Records Releases Shrub Free Wavetable Synthesizer VST3 Plugin</h2>
-<a name="story-31214"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsynthanatomy.com%2Fwp-content%2Fuploads%2F2026%2F11%2FXfer-Records-Shrub-plugin-vst3-plugin-1024x576.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Xfer Records has re-released Shrub, a free wavetable synthesizer plugin that serves as a lightweight alternative to Serum. Available as a VST3 download for Windows, macOS, and Linux, the instrument features two wavetable oscillators, a sub-oscillator, a noise generator, and Serum effects.</p><p>Originally developed as firmware for the M-VAVE FM-1 hardware synthesizer, Shrub now includes a 12-voice drum machine, a 303-style bass synth, and support for browsing Serum 1 factory presets via a web editor. Users can download the plugin directly from the official Shrub website without creating an account.</p>
-<p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/">bedroomproducersblog.com</a> | <a href="https://shrub.audio/plugin/">shrub.audio</a></p>
-<br clear="all" />
-
-<h2>Eleven Free Native Linux Audio Plugins Highlighted for 2026</h2>
-<a name="story-31186"><img src="https://wsrv.nl/?url=https%3A%2F%2Falt-gnome.wiki%2Flinux-sound-plugins%2Flinux-sound-plugins-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Bedroom Producers Blog has compiled a roundup of eleven free audio plugins featuring native Linux support released or updated throughout 2026. The selection highlights instruments, equalizers, delays, and dynamic processors designed for native execution across multiple plugin formats such as VST3, CLAP, and LV2.</p><p>The curated list includes notable updates like Tokyo Dawn Labs bringing official Linux compatibility to TDR Nova, alongside open-source synths, tape echoes, and samplers. These releases expand native production options for Linux musicians seeking professional-grade tools without commercial licensing costs.</p>
-<p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/linux-plugins-2026/">bedroomproducersblog.com</a></p>
 <br clear="all" />
 
 ---

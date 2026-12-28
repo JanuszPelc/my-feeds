@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Lyra Rebane Presents Talk on QR Code Mechanics and Barcode Art at 40C3</title>
+    <link href="https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this" rel="alternate" />
+    <id>https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this::v242</id>
+    <published>2026-12-28T16:54:00+00:00</published>
+    <updated>2026-12-28T16:54:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this">media.ccc.de</a> | <a href="https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this">lobsters</a></small></p><hr/><p>At the 40C3 conference, Lyra Rebane delivered a presentation exploring the technical mechanics behind QR codes, including how they are generated, error-corrected, and scanned. The talk focused on manipulating these elements to create unconventional barcode art that remains scannable while avoiding generative AI methods.</p><p>The session provided visual explanations of QR code quirks and practical advice for creating custom designs. The presentation was also interpreted into German Sign Language, with documentation and recordings hosted on the media.ccc.de platform under a Creative Commons attribution license.</p><hr/><small>28 Dec 2026, 22:30 UTC | #31395</small>]]></content>
+  </entry>
+  <entry>
     <title>404 Media Documents Riso Printing Process Behind Its ICE Surveillance Zine</title>
     <link href="https://www.404media.co/how-we-made-a-riso-printed-zine/" rel="alternate" />
     <id>https://www.404media.co/how-we-made-a-riso-printed-zine/::v242</id>
@@ -415,13 +423,5 @@
     <updated>2026-12-24T02:13:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F1f5a41ba7b14d8e467029e6570027f8045fdffdc79dbaf1dc711e0cc462de4a5%2FTypeStrong%2Ftypedoc%2Fissues%2F2779&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html">blog.polybdenum.com</a> | <a href="https://lobste.rs/s/xertbr/if_you_give_module_subtype">lobsters</a></small></p><hr/><p>Developer Robert Grosse examines the interaction between subtyping and OCaml-like modules in the 1SubML programming language. Specifically, he details the compiler challenges that arise when accessing type aliases on bottom-typed modules, where the type is unknown yet must remain compatible with any potential downstream usage in unreachable code.</p><p>To resolve type-checking conflicts without breaking the language's inference erasability property, the compiler implements a poison alias workaround. This mechanism pre-emptively poisons inference variables whenever a bottom-typed module is in scope, disabling standard type checking in affected regions while maintaining soundness and overall compilation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F1f5a41ba7b14d8e467029e6570027f8045fdffdc79dbaf1dc711e0cc462de4a5%2FTypeStrong%2Ftypedoc%2Fissues%2F2779&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 13:52 UTC | #31172</small>]]></content>
-  </entry>
-  <entry>
-    <title>Radicle 1.11.0 Released with Critical Security Fixes</title>
-    <link href="https://radicle.dev/2026/12/23/radicle-1.11.0.html" rel="alternate" />
-    <id>https://radicle.dev/2026/12/23/radicle-1.11.0.html::v242</id>
-    <published>2026-12-23T22:22:00+00:00</published>
-    <updated>2026-12-23T22:22:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://radicle.dev/2026/12/23/radicle-1.11.0.html">radicle.dev</a> | <a href="https://lobste.rs/s/q0miir/radicle_1_11_0">lobsters</a></small></p><hr/><p>The Radicle team has released version 1.11.0, codenamed Holly, introducing critical security patches for Collaborative Objects. These fundamental building blocks manage repository identities, issues, and patches, requiring extensive updates to defend against vulnerabilities such as signature replays and privilege forgery.</p><p>The update mandates specific software version requirements, configuration adjustments, and a database migration for existing nodes. As the peer-to-peer network approaches thirty thousand active nodes, this release stabilizes the core architecture ahead of the upcoming Radicle 2 protocol improvements.</p><hr/><small>24 Dec 2026, 04:20 UTC | #31144</small>]]></content>
   </entry>
 </feed>
