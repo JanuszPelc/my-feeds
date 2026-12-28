@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Lingdong Huang Introduces Dither Programming Language for Creative Coding</h2>
+<a name="story-31343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbs.dreamstime.com%2Fz%2Fcreative-coding-html-language-wallpaper-web-developer-programming-concept-295462743.jpg%3Fw%3D992&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Lingdong Huang from the MIT Media Lab's Future Sketches Group has introduced Dither, a programming language designed specifically for creative coding across web and native platforms. The language features a choice of interpreted or compiled execution, automatic variable type inference, and built-in vector math.</p><p>Dither's standard libraries are focused on efficiently rendering pixels and audio, offering modular support for 2D drawing, 3D graphics, and GPU shader compilation. Developers can utilize an online block-based editor or test examples interactively through an in-browser development environment.</p>
+<p>Dec 27 · <a href="https://dither-lang.netlify.app/">dither-lang.netlify.app</a> | <a href="https://lobste.rs/s/8skmvv/dither_programming_language">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51070142">hacker news</a></p>
+<br clear="all" />
+
 <h2>TinyApps.org Software Catalog and Archive</h2>
 <a name="story-31340"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftinyapps.org%2Fscreenshots%2Foffbyone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TinyApps.org functions as a long-running online repository and catalog dedicated to lightweight, compact software applications primarily designed for the Windows operating system. The platform organizes tools into various categories, including networking, text processing, graphics, system utilities, file management, and legacy Palm OS and macOS environments.</p><p>Originally established as a directory of minimalist programs, the site now operates primarily as an irregular technology blog and document vault. Visitors can navigate the extensive collection using an integrated search engine or browse specialized sections tailored to specific utility types and vintage computing platforms.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31285"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2FComputer-Networks-Longest-Prefix-Matching-in-Routers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>BART, or Balanced Routing Tables, is a Go package designed for storing millions of CIDR prefixes and performing rapid longest-prefix match lookups for IP addresses. Operating in 10 to 40 nanoseconds, the library aims to strike an efficient balance between fast lookup speed and low memory consumption.</p><p>Based on Donald Knuth's Allotment Routing Table data structure, BART implements performance optimizations including bitset tricks, popcount compression, and path compression. Benchmarked against full Internet routing tables, it achieves zero-allocation lookups while requiring approximately 19 to 29 bytes of memory per IPv4 prefix depending on the table configuration.</p>
 <p>Dec 26 · <a href="https://gaissmai.github.io/bart/">gaissmai.github.io</a> | <a href="https://lobste.rs/s/b4uvul/how_bart_works">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51062572">hacker news</a></p>
-<br clear="all" />
-
-<h2>Alex Chan Publishes Git Repositories With Static Site Generator</h2>
-<p>Developer Alex Chan details his migration away from GitHub to a self-hosted, static-site code browser. Utilizing a custom static site generator built with PyGit2, he converts local bare Git repositories into lightweight HTML pages, interactive file trees, and complete commit histories that are served directly via Caddy.</p><p>This architecture eliminates third-party dependencies, server-side overhead, and GitHub's collaborative features, which he does not use. Chan replaces automated cloud pipelines with local shell scripts and Git post-receive hooks, establishing a streamlined and secure workflow that integrates his personal code archives directly into his existing website.</p>
-<p>Dec 26 · <a href="https://alexwlchan.net/2026/static-git/">alexwlchan.net</a> | <a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site">lobsters</a></p>
 <br clear="all" />
 
 ---
