@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/human-knowledge.png" width="28" align="texttop" /> &nbsp;Josh Strange Examines Anti-Competitive Restrictions on Frontier AI Models</h2>
+<a name="story-31334"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a recent essay, writer Josh Strange examines how major artificial intelligence labs like Anthropic and OpenAI are implementing restrictive usage policies under the guise of safety. These new rules explicitly ban users from employing frontier models for pre-training or building competing alternatives, effectively pulling up the ladder behind them.</p><p>Strange argues that such anti-competitive measures exacerbate societal divides by concentrating powerful capabilities exclusively within large tech companies and elite partners. He warns that restricting access to advanced language models threatens technological innovation, fosters corporate and government surveillance, and ultimately endangers open-weight models as the last bastion of digital freedom.</p>
+<p>Dec 28 · <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">joshstrange.com</a> | <a href="https://news.ycombinator.com/item?id=51074546">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;Google Adds Guardrails to Prevent Gemini from Weakening Cryptography</h2>
 <a name="story-31319"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Foriginal_images%2Fgemini_final_text_table_bigger_font_amendment_lines.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google is updating its Gemini AI models, starting with the Carbon and Neon releases, and revising its generative AI policies to explicitly prohibit using the software to weaken internet cryptography or break widely used cryptographic schemes, following extensive discussions with cybersecurity defenders and the U.S. government.</p><p>The move follows broader industry and government anxieties regarding potential AI-driven threats to digital encryption and recent research identifying latent vulnerabilities. While critics worry about tighter restrictions on AI research, Google stated that the new safeguards are narrowly tailored to minimize disruption to defensive security and educational work.</p>
@@ -94,11 +100,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;President Donald Trump to Sign Export Controls Bill Despite Reservations</h2>
 <p>President Donald Trump announced he will sign the Export Controls Modernization Act into law despite expressing strong reservations. Passed unanimously by Congress, the sweeping legislation implements stricter rules on semiconductor chip exports. Trump warned that the package could disrupt the tech-reliant U.S. economy and potentially trigger a trade war.</p><p>The chip industry and major international allies have fiercely criticized the legislation for imposing American export restrictions globally. Meanwhile, China's foreign ministry threatened resolute countermeasures, creating fresh geopolitical tensions. The development follows a recent U.S.-China trade truce extension that had aimed to keep tariffs and tech restrictions paused.</p>
 <p>Dec 25 · <a href="https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312">nbcnews.com</a></p>
-<br clear="all" />
-
-<h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;Open-Source AI Advocates Organize Lobbying Coalition in Washington</h2>
-<p>A coalition of open-source AI advocates, researchers, and tech companies is organizing in Washington to educate incoming lawmakers, counter heavily funded frontier labs, and oppose restrictive legislation. The group aims to present policy alternatives and bring researcher voices directly to Capitol Hill.</p><p>Central participants include the Finney Foundation, Hugging Face, and Mozilla. Organizers are targeting bills like the TRACE Act, which would mandate user identity verification for specific model downloads, while facing regulatory hurdles over industry acquisitions and distractions impacting key ally Nvidia.</p>
-<p>Dec 25 · <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">semafor.com</a> | <a href="https://news.ycombinator.com/item?id=51027595">hacker news</a></p>
 <br clear="all" />
 
 ---
