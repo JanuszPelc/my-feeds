@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Studiologic Releases Numa Player 3 with New Sound Engine</h2>
+<a name="story-31382"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.studiologic-music.com%2Fproducts%2Fnumaplayer%2Fp0-ipad.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Studiologic has released Numa Player 3, a free virtual instrument featuring a redesigned sound engine, an updated library browser, and 47 free sounds distributed across five downloadable libraries. The updated software streams large piano samples directly from disk to optimize RAM usage and improve performance.</p><p>The instrument provides essential bread-and-butter sounds including acoustic pianos, electric pianos, strings, organs, and pads. It operates as a standalone application and supports VST3, AU, and AUv3 formats across Windows, macOS, Linux, iOS, and Android platforms, with free sound libraries available via account registration.</p>
+<p>Dec 28 · <a href="https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/">bedroomproducersblog.com</a> | <a href="https://www.studiologic-music.com/products/numaplayer/">studiologic-music.com</a></p>
+<br clear="all" />
+
 <h2>Expressive E Releases Zebra 3 Expressive Suite MPE Preset Collection</h2>
 <a name="story-31348"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fzebra3-expressive-suite-box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Expressive E has released the Zebra 3 Expressive Suite, 300 MPE presets for u-he's Zebra 3 modular synthesizer. Each preset maps pitch, pressure and timbre to selected parameters so individual notes evolve under expressive gestures. They were designed for Expressive E's Osmose keyboard but also work with other MPE controllers such as Ableton Push 3, ROLI Seaboard and LinnStrument.</p><p>The collection is split into three banks of 100 presets: Aeon (analog pads and leads using Zebra 3's filters and saturation), Oblivion (acoustic-like textures and percussive sounds built on physical modeling), and Ascend (orchestral and cinematic soundscapes). It is sold exclusively via Expressive E, bundled with Zebra 3 or standalone at €59.99 for existing owners, with a 30% introductory discount until 3 January 2027.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31186"><img src="https://wsrv.nl/?url=https%3A%2F%2Falt-gnome.wiki%2Flinux-sound-plugins%2Flinux-sound-plugins-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bedroom Producers Blog has compiled a roundup of eleven free audio plugins featuring native Linux support released or updated throughout 2026. The selection highlights instruments, equalizers, delays, and dynamic processors designed for native execution across multiple plugin formats such as VST3, CLAP, and LV2.</p><p>The curated list includes notable updates like Tokyo Dawn Labs bringing official Linux compatibility to TDR Nova, alongside open-source synths, tape echoes, and samplers. These releases expand native production options for Linux musicians seeking professional-grade tools without commercial licensing costs.</p>
 <p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/linux-plugins-2026/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>Noah-Benedikt Releases Free 1894 Salon Grand Piano Virtual Instrument</h2>
-<a name="story-31181"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRnG0Ol2jeHA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Noah-Benedikt has released a free virtual instrument plugin sampling a restored 1894 Blüthner Model 6 salon grand piano. The roughly six-gigabyte sample library features the instrument's characteristic Aliquot stringing and provides standalone, VST3, and AU plugin formats for Windows and macOS systems without requiring registration or license keys.</p><p>The instrument captures the warm, resonant tone of the century-old acoustic piano through detailed multi-velocity sampling. Producers and composers looking to expand their virtual studio palette can download the software directly from the developer's official website for use in major digital audio workstations without any complicated activation steps.</p>
-<p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/1894-salon-grand-piano/">bedroomproducersblog.com</a> | <a href="https://noah-benedikt.de/piano-vst">noah-benedikt.de</a></p>
 <br clear="all" />
 
 ---

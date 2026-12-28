@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia Reshuffles Chip-Testing Team Amid Complex GPU Designs</h2>
+<a name="story-31359"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2d3634616bd8d572a46092%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Nvidia has restructured its System Level Test organization, an engineering group responsible for evaluating chips under real-world operational conditions. The reorganization comes as the designs of the company's artificial intelligence graphics processing units become increasingly sophisticated, requiring expanded oversight and improved management of crucial post-manufacture testing procedures.</p><p>As part of the changes, Liang Xue was promoted to director to lead a product development engineering group within the testing division. The restructuring follows recent leadership turbulence at the tech giant, which has faced executive departures and subsequently implemented new compliance and employee retention measures.</p>
+<p>Dec 28 · <a href="https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12">businessinsider.com</a></p>
+<br clear="all" />
+
 <h2>METR and Apollo Compete with OpenAI and Anthropic for AI Safety Staff</h2>
 <a name="story-31347"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdnyuz.com%2Fwp-content%2Fuploads%2F2026%2F12%2F6b248eb7b3ef25437ed25831-1024x512.webp.webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI safety organizations like METR and Apollo are experiencing a surge in job applications amid rapid industry growth, yet they continue to face severe technical talent shortages. Despite offering high salaries reaching nearly $688,000, these nonprofits and firms struggle to recruit top-tier machine learning engineers against major players like OpenAI and Anthropic.</p><p>While tech giants hold a significant financial advantage, safety labs pitch independent research and public policy influence to attract talent. Organizations report turning away key projects and prioritizing critical tasks due to being intensely talent-constrained as the capabilities and threats of frontier artificial intelligence models rapidly advance.</p>
@@ -82,11 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>SoftBank Pauses SB Energy IPO Plans Amid Ohio Data Center Delays</h2>
 <p>SoftBank Group has reportedly paused plans to list its renewable energy and data center unit, SB Energy. The suspension comes as executives evaluate backup strategies for a massive $500 billion Ohio data center project, which faces potential scheduling delays amid broader market uncertainties surrounding infrastructure investments.</p><p>The stall in the IPO process complicates the financing structure required to fund the ambitious Ohio facility. While Masayoshi Son’s firm navigates shifting investor appetite for massive artificial intelligence infrastructure ventures, the developing contingency plans highlight the high financial stakes involved in meeting strict project timelines.</p>
 <p>Dec 25 · <a href="https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>ByteDance AI Head Wu Yonghui Leaves Company Following Leadership Restructuring</h2>
-<p>Wu Yonghui, the former Google DeepMind researcher who joined ByteDance in 2025 to lead its foundational AI research unit Seed, is leaving the company. His departure follows a recent leadership shakeup in which ByteDance CEO Liang Rubo took direct charge of the company's AI model division.</p><p>The leadership transition comes as ByteDance places increased emphasis on the commercialization and development of its proprietary Seed models. While CEO Liang now directly oversees the AI model division, Wu's exit highlights ongoing executive shifts within major Chinese technology firms navigating the competitive artificial intelligence landscape.</p>
-<p>Dec 24 · <a href="https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company">theinformation.com</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-28T15:14:00+00:00</updated>
+  <updated>2026-12-28T16:04:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia Reshuffles Chip-Testing Team Amid Complex GPU Designs</title>
+    <link href="https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12" rel="alternate" />
+    <id>https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12::v242</id>
+    <published>2026-12-28T16:04:00+00:00</published>
+    <updated>2026-12-28T16:04:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2d3634616bd8d572a46092%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12">businessinsider.com</a></small></p><hr/><p>Nvidia has restructured its System Level Test organization, an engineering group responsible for evaluating chips under real-world operational conditions. The reorganization comes as the designs of the company's artificial intelligence graphics processing units become increasingly sophisticated, requiring expanded oversight and improved management of crucial post-manufacture testing procedures.</p><p>As part of the changes, Liang Xue was promoted to director to lead a product development engineering group within the testing division. The restructuring follows recent leadership turbulence at the tech giant, which has faced executive departures and subsequently implemented new compliance and employee retention measures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2d3634616bd8d572a46092%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 22:03 UTC | #31359 | t11</small>]]></content>
+  </entry>
   <entry>
     <title>METR and Apollo Compete with OpenAI and Anthropic for AI Safety Staff</title>
     <link href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12" rel="alternate" />

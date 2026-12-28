@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-28T08:59:00+00:00</updated>
+  <updated>2026-12-28T16:49:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Studiologic Releases Numa Player 3 with New Sound Engine</title>
+    <link href="https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/::v242</id>
+    <published>2026-12-28T16:49:00+00:00</published>
+    <updated>2026-12-28T16:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.studiologic-music.com%2Fproducts%2Fnumaplayer%2Fp0-ipad.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/">bedroomproducersblog.com</a> | <a href="https://www.studiologic-music.com/products/numaplayer/">studiologic-music.com</a></small></p><hr/><p>Studiologic has released Numa Player 3, a free virtual instrument featuring a redesigned sound engine, an updated library browser, and 47 free sounds distributed across five downloadable libraries. The updated software streams large piano samples directly from disk to optimize RAM usage and improve performance.</p><p>The instrument provides essential bread-and-butter sounds including acoustic pianos, electric pianos, strings, organs, and pads. It operates as a standalone application and supports VST3, AU, and AUv3 formats across Windows, macOS, Linux, iOS, and Android platforms, with free sound libraries available via account registration.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.studiologic-music.com%2Fproducts%2Fnumaplayer%2Fp0-ipad.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 22:08 UTC | #31382</small>]]></content>
+  </entry>
   <entry>
     <title>Expressive E Releases Zebra 3 Expressive Suite MPE Preset Collection</title>
     <link href="https://www.kvraudio.com/news/expressive-e-releases-zebra-3-expressive-suite-70675?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70675" rel="alternate" />
