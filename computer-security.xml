@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-28T02:19:00+00:00</updated>
+  <updated>2026-12-28T10:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -56,9 +56,9 @@
     <link href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin" rel="alternate" />
     <id>https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin::v242</id>
     <published>2026-12-27T08:25:00+00:00</published>
-    <updated>2026-12-27T08:25:00+00:00</updated>
+    <updated>2026-12-28T10:07:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fx0.ifengimg.com%2Fucms%2F2026_01%2F477423F85778C7200BD93EA7450ED7D1893BE17C_size199_w732_h756.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">bloomberg.com</a></small></p><hr/><p>Hackers utilizing advanced artificial intelligence tools launched coordinated cyberattacks targeting settlement accounts linked to more than 50 third-party payment institutions across China around the Christmas Eve holiday. At least one affected company suffered severe financial losses, with several million yuan reportedly stolen during unauthorized funds transfers.</p><p>The security breaches exploited vulnerabilities within bank-enterprise direct-connection channels, raising serious concerns regarding the resilience of financial digital infrastructure. Industry observers noted that such sophisticated AI-assisted breaches represent an evolving threat vector for domestic financial systems, prompting heightened scrutiny from regulators and operators alike.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fx0.ifengimg.com%2Fucms%2F2026_01%2F477423F85778C7200BD93EA7450ED7D1893BE17C_size199_w732_h756.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 16:39 UTC | #31300 | t83</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">bloomberg.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yv3vcp/aipowered_cyberattacks_hit_more_than_50_chinese/">r/cybersecurity</a></small></p><hr/><p>Hackers utilizing advanced artificial intelligence tools launched coordinated cyberattacks targeting settlement accounts linked to more than 50 third-party payment institutions across China around the Christmas Eve holiday. At least one affected company suffered severe financial losses, with several million yuan reportedly stolen during unauthorized funds transfers.</p><p>The security breaches exploited vulnerabilities within bank-enterprise direct-connection channels, raising serious concerns regarding the resilience of financial digital infrastructure. Industry observers noted that such sophisticated AI-assisted breaches represent an evolving threat vector for domestic financial systems, prompting heightened scrutiny from regulators and operators alike.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fx0.ifengimg.com%2Fucms%2F2026_01%2F477423F85778C7200BD93EA7450ED7D1893BE17C_size199_w732_h756.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 16:39 UTC | #31300 | t83</small>]]></content>
   </entry>
   <entry>
     <title>Ralf Jung Removes DNSSEC from ralfj.de Following BIND Configuration Changes</title>

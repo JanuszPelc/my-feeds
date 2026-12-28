@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Caixin Reports AI-Assisted Cyberattacks on Chinese Payment Accounts</h2>
 <a name="story-31300"><img src="https://wsrv.nl/?url=https%3A%2F%2Fx0.ifengimg.com%2Fucms%2F2026_01%2F477423F85778C7200BD93EA7450ED7D1893BE17C_size199_w732_h756.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hackers utilizing advanced artificial intelligence tools launched coordinated cyberattacks targeting settlement accounts linked to more than 50 third-party payment institutions across China around the Christmas Eve holiday. At least one affected company suffered severe financial losses, with several million yuan reportedly stolen during unauthorized funds transfers.</p><p>The security breaches exploited vulnerabilities within bank-enterprise direct-connection channels, raising serious concerns regarding the resilience of financial digital infrastructure. Industry observers noted that such sophisticated AI-assisted breaches represent an evolving threat vector for domestic financial systems, prompting heightened scrutiny from regulators and operators alike.</p>
-<p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">bloomberg.com</a></p>
+<p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">bloomberg.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yv3vcp/aipowered_cyberattacks_hit_more_than_50_chinese/">r/cybersecurity</a></p>
 <br clear="all" />
 
 <h2>Ralf Jung Removes DNSSEC from ralfj.de Following BIND Configuration Changes</h2>
