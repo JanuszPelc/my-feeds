@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Ten Mobile Apps Recommended as Alternatives to Doomscrolling</h2>
+<a name="story-31326"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2026-12-24-at-12.48.05-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A compiled selection of mobile applications provides users with productive and engaging alternatives to curb excessive doomscrolling habits. The featured tools span microlearning platforms, self-care virtual pets, public library e-book readers, and global radio streaming services designed to redirect screen time into constructive activities.</p><p>Excessive social media consumption is widely associated with mental fatigue, anxiety, and disrupted sleep patterns. To counter these psychological impacts, the recommended applications offer brief, bite-sized tasks and interactive experiences that fit neatly into spare moments throughout the day without demanding prolonged attention spans.</p>
+<p>Dec 27 · <a href="https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Epoch AI Estimates Nvidia AI Chips Consume Growing Share of Global EUV Capacity</h2>
 <p>Epoch AI published an analysis estimating that Nvidia's flagship artificial intelligence chips consumed between six and nine percent of global extreme ultraviolet lithography capacity in 2026, representing a significant rise from approximately one percent at the beginning of 2023 based on wafer exposures.</p><p>Projections for the first half of 2027 indicate that this share could further expand to between 6.3 and 11 percent. The calculations combine wafer exposure estimates for logic dies and high-bandwidth memory with total global EUV scanner capacity across historical data and future forecasts.</p>
 <p>Dec 27 · <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">epoch.ai</a> | <a href="https://news.ycombinator.com/item?id=51073598">hacker news</a></p>
@@ -81,12 +87,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31173"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fzuck-glasses-2173579471-e1788354102893.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Dutch court in Amsterdam has banned the sale of Meta smart glasses across the Netherlands, citing severe public privacy risks. The ruling follows lawsuits from privacy groups highlighting instances where individuals were secretly recorded without consent and the resulting footage was widely shared online.</p><p>The court also prohibited Meta from using recordings of Dutch residents to train artificial intelligence models, warning of potential daily fines up to 100,000 euros for noncompliance. Meta stated it will appeal the decision, arguing that users bear sole responsibility for how they employ the hardware.</p>
 <p>Dec 24 · <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">techcrunch.com</a> | <a href="https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden">rechtspraak.nl</a> | <a href="https://www.reddit.com/r/technology/comments/1ysn2ax/offlimits_and_the_firewall_win_judge_bans_meta/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=51036098">hacker news</a></p>
-<br clear="all" />
-
-<h2>Amazon Drops Luca Guadagnino&#x27;s Sam Altman Biopic &#x27;Artificial&#x27;</h2>
-<a name="story-31157"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechiexpert.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fbiopic-artificial-amazon-mgm-drop.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon MGM Studios has dropped the release of Artificial, a $45 million biographical film directed by Luca Guadagnino that offers a critical portrayal of OpenAI Chief Executive Sam Altman. Following a viewing by Amazon CEO Andy Jassy and studio chief Mike Hopkins, the company decided against distributing the project.</p><p>The decision follows Amazon's substantial financial partnership and investment relationship with OpenAI. Although the unflattering depiction of Altman conflicted with these corporate ties, the feature was quickly picked up by a smaller independent studio to ensure its eventual theatrical and public release.</p>
-<p>Dec 24 · <a href="https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ysq84i/amazon_dropped_its_openai_film_after_jassy/">r/technology</a></p>
 <br clear="all" />
 
 ---
