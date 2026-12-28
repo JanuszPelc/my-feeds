@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Apple M4 Max Linux Port Achieves Up to 2.8x Battery Life Improvement</h2>
+<a name="story-31357"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.canbuyornot.com%2Fwp-content%2Fuploads%2F2023%2F02%2FApple_MacBook_Pro_14_2023-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A comprehensive benchmark report details power optimization work on a 16-inch MacBook Pro powered by an Apple M4 Max running Linux. Following eighteen targeted battery fixes affecting display handling, idle hardware states, graphics drivers, and background processes, total power consumption dropped by 32% to 64% across various workloads.</p><p>The improvements yield up to 2.8 times longer battery life during video playback and nearly triple endurance during continuous scrolling, matching or exceeding macOS idle metrics under identical screen brightness conditions. Peak three-dimensional graphics performance remains unaffected, while deeper sleep states and core steering significantly reduce background power draw.</p>
+<p>Dec 28 · <a href="https://axxzywastaken.github.io/aurora-feed/">axxzywastaken.github.io</a> | <a href="https://news.ycombinator.com/item?id=51080048">hacker news</a></p>
+<br clear="all" />
+
 <h2>Lingdong Huang Introduces Dither Programming Language for Creative Coding</h2>
 <a name="story-31343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbs.dreamstime.com%2Fz%2Fcreative-coding-html-language-wallpaper-web-developer-programming-concept-295462743.jpg%3Fw%3D992&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Lingdong Huang from the MIT Media Lab's Future Sketches Group has introduced Dither, a programming language designed specifically for creative coding across web and native platforms. The language features a choice of interpreted or compiled execution, automatic variable type inference, and built-in vector math.</p><p>Dither's standard libraries are focused on efficiently rendering pixels and audio, offering modular support for 2D drawing, 3D graphics, and GPU shader compilation. Developers can utilize an online block-based editor or test examples interactively through an in-browser development environment.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31287"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F69d6a5c69488d36345de9b19d600710f26f8b6bd%2F3-Figure1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>While hacking on math-oriented code, developer Nick Black discovered that the GNU C Library's double-precision cube root function (`cbrt`) violates mathematical monotonicity. Testing with closely valued inputs revealed that smaller numbers could yield larger cube roots due to lax accuracy requirements and rounding behaviors in legacy implementations.</p><p>The GNU C Library manual explicitly states that math functions do not guarantee monotonicity unless implied by accuracy goals. Although newer versions have integrated correctly rounded algorithms from the CORE-MATH project for other functions, double-precision `cbrt` has historically lacked these guarantees, though upcoming releases may resolve the issue.</p>
 <p>Dec 26 · <a href="https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic">nick-black.com</a> | <a href="https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51058956">hacker news</a></p>
-<br clear="all" />
-
-<h2>BART Go Package Documentation Details IP Routing Table Implementation</h2>
-<a name="story-31285"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2FComputer-Networks-Longest-Prefix-Matching-in-Routers.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>BART, or Balanced Routing Tables, is a Go package designed for storing millions of CIDR prefixes and performing rapid longest-prefix match lookups for IP addresses. Operating in 10 to 40 nanoseconds, the library aims to strike an efficient balance between fast lookup speed and low memory consumption.</p><p>Based on Donald Knuth's Allotment Routing Table data structure, BART implements performance optimizations including bitset tricks, popcount compression, and path compression. Benchmarked against full Internet routing tables, it achieves zero-allocation lookups while requiring approximately 19 to 29 bytes of memory per IPv4 prefix depending on the table configuration.</p>
-<p>Dec 26 · <a href="https://gaissmai.github.io/bart/">gaissmai.github.io</a> | <a href="https://lobste.rs/s/b4uvul/how_bart_works">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51062572">hacker news</a></p>
 <br clear="all" />
 
 ---
