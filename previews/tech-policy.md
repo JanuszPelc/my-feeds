@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Donald Trump Declines to Sign AI Chip Export Bill</h2>
 <a name="story-31328"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbi.im-g.pl%2Fim%2F2f%2Fa6%2F1f%2Fz33187887IH%2CDonald-Trump.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>President Donald Trump announced he will not sign a congressional bill restricting advanced AI chip exports to China and other adversaries, arguing the legislation is dangerous for national security and foreign relations. However, he will take no action, allowing the measure to become law automatically.</p><p>The bill passed unanimously in both chambers following a smuggling scandal involving Nvidia chips. Trump criticized the restrictions as harmful to American farmers, pharmaceutical manufacturers, and taxpayers, warning they could trigger a trade war and accelerate China’s domestic chipmaking efforts despite widespread support from lawmakers.</p>
-<p>Dec 27 · <a href="https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign">cnn.com</a></p>
+<p>Dec 27 · <a href="https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign">cnn.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yv8j5i/trump_says_he_wont_sign_chips_export_control_bill/">r/technology</a></p>
 <br clear="all" />
 
 <h2>Elizabeth Holmes Retains Kasowitz LLP as New Legal Counsel</h2>

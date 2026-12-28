@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Insecure RSA Keys Found in China&#x27;s Passport-Issuing Certificates</h2>
+<a name="story-31385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthedailycpec.com%2Fwp-content%2Fuploads%2F2025%2F04%2F640-9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Security researcher Hanno Böck discovered significant cryptographic vulnerabilities in the RSA keys used for China's passport-issuing certificates. Specifically, 20 certificates are vulnerable to Fermat factorization, while 38 certificates share prime factors identifiable via greatest common divisor calculations, allowing attackers to recover the private keys.</p><p>Böck additionally identified a North Korean passport certificate affected by the ROCA vulnerability and discovered broken certificate revocation list URLs on International Civil Aviation Organization servers. Following his disclosure, the international body added the compromised certificates to a revocation list, and the keys were published in a repository.</p>
+<p>Dec 28 · <a href="https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html">blog.hboeck.de</a> | <a href="https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51085553">hacker news</a></p>
+<br clear="all" />
+
 <h2>Mistral AI Reports November Cyberattack Affecting Sandbox Environments</h2>
 <a name="story-31329"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankvipai.com%2Fwp-content%2Fuploads%2F2026%2F05%2FMistral-Vibe-for-VS-Code-RankVipAI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>French artificial intelligence startup Mistral AI confirmed that it suffered a cybersecurity incident in November, revealing that an unauthorized third party gained access to a limited number of Vibe sandbox environments created on the third and fourth of that month.</p><p>The company stated that the intrusion was contained within hours by revoking compromised credentials and decommissioning all affected environments. Mistral began notifying impacted customers directly, warning them that session histories, uploaded files, and GitHub source code may have been exposed during the breach.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31220"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2F2K6P8WE%2Fkorean-peninsula-region-political-map-peninsular-region-korea-in-east-asia-divided-between-the-2-countries-north-and-south-korea-2K6P8WE.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Korea Customs Service announced that a suspected AI-powered cyberattack breached its online traveler declaration system, potentially exposing the personal data of approximately 860,000 individuals. The agency detected the abnormal access and blocked it, noting that the compromised records include accumulated data spanning roughly five years.</p><p>The incident highlights growing concerns over advanced cyber threats targeting government portals in South Korea. Officials are investigating the full scope of the breach to determine the exact extent of the leaked information, which includes names and partial passport numbers of affected travellers.</p>
 <p>Dec 25 · <a href="https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Calif Details Zero-Click AirDrop Exploit Chain Using TLS Flaw</h2>
-<a name="story-31228"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2023%2F06%2F2023-06-02-image-14.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security researchers at Calif demonstrated a five-stage zero-click exploit chain targeting iOS through AirDrop. By abusing a recently patched TLS certificate-conversion vulnerability in BoringSSL tracked as CVE-2026-114015, an attacker can bypass restrictions and impersonate a device owner even when AirDrop is set to contacts only.</p><p>The attack combines the TLS flaw with a malicious PDF document, a sandbox escape, and a kernel exploit to achieve complete device takeover without user interaction. Calif released technical details of the certificate validation discrepancy between BoringSSL and Apple Security alongside indicators of compromise for defenders.</p>
-<p>Dec 25 · <a href="https://calif.io/research/airdrop">calif.io</a> | <a href="https://lobste.rs/s/vzghrd/airdrop_me_if_you_can">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51043148">hacker news</a></p>
 <br clear="all" />
 
 ---

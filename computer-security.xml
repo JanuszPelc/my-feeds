@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-28T10:38:00+00:00</updated>
+  <updated>2026-12-28T11:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Insecure RSA Keys Found in China's Passport-Issuing Certificates</title>
+    <link href="https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html" rel="alternate" />
+    <id>https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html::v242</id>
+    <published>2026-12-28T11:09:00+00:00</published>
+    <updated>2026-12-28T11:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fthedailycpec.com%2Fwp-content%2Fuploads%2F2025%2F04%2F640-9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html">blog.hboeck.de</a> | <a href="https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51085553">hacker news</a></small></p><hr/><p>Security researcher Hanno Böck discovered significant cryptographic vulnerabilities in the RSA keys used for China's passport-issuing certificates. Specifically, 20 certificates are vulnerable to Fermat factorization, while 38 certificates share prime factors identifiable via greatest common divisor calculations, allowing attackers to recover the private keys.</p><p>Böck additionally identified a North Korean passport certificate affected by the ROCA vulnerability and discovered broken certificate revocation list URLs on International Civil Aviation Organization servers. Following his disclosure, the international body added the compromised certificates to a revocation list, and the keys were published in a repository.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fthedailycpec.com%2Fwp-content%2Fuploads%2F2025%2F04%2F640-9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 19:01 UTC | #31385</small>]]></content>
+  </entry>
   <entry>
     <title>Mistral AI Reports November Cyberattack Affecting Sandbox Environments</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says" rel="alternate" />
