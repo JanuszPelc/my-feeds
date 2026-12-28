@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Reverse-Engineering ARM Jazelle Hardware Java Extension on Raspberry Pi</title>
+    <link href="https://fractalfir.github.io/generated_html/jazelle.html" rel="alternate" />
+    <id>https://fractalfir.github.io/generated_html/jazelle.html::v242</id>
+    <published>2026-12-27T20:50:00+00:00</published>
+    <updated>2026-12-27T20:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Farduino.ua%2Fimages%2Fart%2F279%2Fimage001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fractalfir.github.io/generated_html/jazelle.html">fractalfir.github.io</a> | <a href="https://lobste.rs/s/vbndef/arming_java_digging_into_obscure">lobsters</a></small></p><hr/><p>Developer Michał Kostrubiec explores ARM's obscure Jazelle extension, a hardware feature designed to execute Java bytecode directly on resource-constrained processors around the turn of the millennium. The author builds a minimal Java virtual machine in Rust and tests it on a Raspberry Pi 1 Model B+.</p><p>Jazelle operated by executing supported instructions in hardware and falling back to software routines for complex opcodes. While the technology ultimately faded due to cheaper RAM, faster processors, and alternative runtime environments like Android's Dalvik, the project uncovers undocumented configuration registers and hardware-accelerated operations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Farduino.ua%2Fimages%2Fart%2F279%2Fimage001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 02:31 UTC | #31337</small>]]></content>
+  </entry>
+  <entry>
     <title>Friendlymatthew Details JSON Huang GPU JSON Parsing Algorithm</title>
     <link href="https://chunkofcoal.com/posts/gpu-json/" rel="alternate" />
     <id>https://chunkofcoal.com/posts/gpu-json/::v242</id>

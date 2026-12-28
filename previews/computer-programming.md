@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Reverse-Engineering ARM Jazelle Hardware Java Extension on Raspberry Pi</h2>
+<a name="story-31337"><img src="https://wsrv.nl/?url=https%3A%2F%2Farduino.ua%2Fimages%2Fart%2F279%2Fimage001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Michał Kostrubiec explores ARM's obscure Jazelle extension, a hardware feature designed to execute Java bytecode directly on resource-constrained processors around the turn of the millennium. The author builds a minimal Java virtual machine in Rust and tests it on a Raspberry Pi 1 Model B+.</p><p>Jazelle operated by executing supported instructions in hardware and falling back to software routines for complex opcodes. While the technology ultimately faded due to cheaper RAM, faster processors, and alternative runtime environments like Android's Dalvik, the project uncovers undocumented configuration registers and hardware-accelerated operations.</p>
+<p>Dec 27 · <a href="https://fractalfir.github.io/generated_html/jazelle.html">fractalfir.github.io</a> | <a href="https://lobste.rs/s/vbndef/arming_java_digging_into_obscure">lobsters</a></p>
+<br clear="all" />
+
 <h2>Friendlymatthew Details JSON Huang GPU JSON Parsing Algorithm</h2>
 <p>Developer Friendlymatthew has introduced JSON Huang, a multi-part blog series detailing an algorithm designed to parse JSON entirely on graphics processing units. By reducing sequential parsing tasks into parallel primitives like maps, monoids, and prefix scans, the approach aims to achieve high computational throughput and energy efficiency.</p><p>The first installment outlines background on single instruction, multiple threads execution models and demonstrates how to parallelize a finite state machine for string identification. Built using the custom Rust library Pleasant, the system compiles iterator chains into compute shaders while leveraging monoid composition to process independent bytes.</p>
 <p>Dec 27 · <a href="https://chunkofcoal.com/posts/gpu-json/">chunkofcoal.com</a> | <a href="https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51075712">hacker news</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31281"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F693894379%2Foriginal%2F79790e7022%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Carnegie Mellon University has released a draft syllabus for a new course titled Compilers for Machine Learning, scheduled for Spring 2027. Taught by George Hotz, the hands-on semester course requires students to build a modern machine learning compiler from scratch, progressing from basic elementwise programs to LLM-optimized GPU kernels.</p><p>The rigorous curriculum covers term rewriting, code generation, automatic differentiation, memory hierarchies, and flash attention without starter code or prewritten numerical libraries. Students are graded through weekly correctness tests, code style evaluations, performance benchmarking on NVIDIA GPUs, in-person quizzes, and a final project focusing on advanced compiler extensions.</p>
 <p>Dec 26 · <a href="https://10-411.com/">10-411.com</a> | <a href="https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning">lobsters</a></p>
-<br clear="all" />
-
-<h2>Sky Schubert Releases Purrblish Static Site Hosting Server</h2>
-<a name="story-31276"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fppji0va1dvvxps1hh6tn.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Sky Schubert has introduced Purrblish, a lightweight Rust-based web server designed to simplify both hosting and deploying static websites. The project features HTTP APIs for content deployment, removing the need for traditional remote access methods like rsync while allowing developers to manage custom redirects and response headers directly within their site configuration files.</p><p>Alongside the software release, Schubert launched purrblish.host, a curated hosting service aimed at individuals who cannot manage their own servers, particularly marginalized groups and beginners learning web development. The initiative builds on years of advocacy for static web architecture and provides an alternative to larger platforms like GitHub Pages and Netlify.</p>
-<p>Dec 26 · <a href="https://overengineer.dev/blog/2026/12/26/static-site-hosting/">overengineer.dev</a> | <a href="https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly">lobsters</a></p>
 <br clear="all" />
 
 ---
