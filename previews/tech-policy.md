@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Donald Trump Declines to Sign AI Chip Export Bill</h2>
+<a name="story-31328"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbi.im-g.pl%2Fim%2F2f%2Fa6%2F1f%2Fz33187887IH%2CDonald-Trump.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>President Donald Trump announced he will not sign a congressional bill restricting advanced AI chip exports to China and other adversaries, arguing the legislation is dangerous for national security and foreign relations. However, he will take no action, allowing the measure to become law automatically.</p><p>The bill passed unanimously in both chambers following a smuggling scandal involving Nvidia chips. Trump criticized the restrictions as harmful to American farmers, pharmaceutical manufacturers, and taxpayers, warning they could trigger a trade war and accelerate China’s domestic chipmaking efforts despite widespread support from lawmakers.</p>
+<p>Dec 27 · <a href="https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign">cnn.com</a></p>
+<br clear="all" />
+
 <h2>Elizabeth Holmes Retains Kasowitz LLP as New Legal Counsel</h2>
 <a name="story-31323"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2022%2F11%2Felizabeth-holmes-sentence-1.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elizabeth Holmes’ longtime legal counsel, the firm Williams &amp; Connolly, has formally withdrawn from representing her. A newly filed court document indicates that the Theranos founder will instead be represented by Kasowitz through the post-conviction phase of her ongoing legal challenges.</p><p>Holmes is currently attempting to overturn her 2022 fraud conviction, which resulted in an 11-year prison sentence. Her new legal team alleges that prosecutors suppressed critical evidence, including millions of files of blood-test and patient data discovered in a digital account earlier this year.</p>
@@ -84,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31152"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.wccftech.com%2Fwp-content%2Fuploads%2F2026%2F05%2FAMD-NVIDIA-China-AI-GPU-Market-Share-728x370.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New United States export controls on artificial intelligence chips have significantly reduced Nvidia Corporation's sales in China and Hong Kong. Company financial data shows that revenue from the region dropped to eight percent of total revenue during the first three quarters of fiscal year 2026, down from 19.2 percent in fiscal year 2025.</p><p>The decline underscores the mounting pressure from tightening trade restrictions implemented by Washington to curb Beijing's technological advancements. As regulatory hurdles increase, industry analysts expect Nvidia's footprint in the Chinese market to face further constraints, reshaping the semiconductor giant's global revenue distribution and long-term strategic outlook.</p>
 <p>Dec 24 · <a href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef">ft.com</a></p>
-<br clear="all" />
-
-<h2>United States and China Agree to Six-Month Extension of Trade Truce</h2>
-<p>The United States and China have agreed to a six-month extension of their 2025 trade truce, pushing the expiration date to July 10, 2027. The agreement continues to cap existing tariffs and maintains steady supplies of rare earths and other critical minerals from China to the American market.</p><p>Announced by the Trump administration following recent discussions between President Donald Trump and Chinese leaders, the extension averts immediate trade escalations. The move also accompanies temporary suspensions on certain stricter export rules concerning semiconductor components and corporate affiliates, easing near-term economic tensions.</p>
-<p>Dec 24 · <a href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/">reuters.com</a></p>
 <br clear="all" />
 
 ---
