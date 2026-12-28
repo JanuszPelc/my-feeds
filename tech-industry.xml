@@ -3,7 +3,7 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-28T01:31:00+00:00</updated>
+  <updated>2026-12-28T02:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
   <entry>
@@ -11,8 +11,8 @@
     <link href="https://epoch.ai/data-insights/nvidia-euv-capacity-share" rel="alternate" />
     <id>https://epoch.ai/data-insights/nvidia-euv-capacity-share::v242</id>
     <published>2026-12-27T18:46:00+00:00</published>
-    <updated>2026-12-27T18:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">epoch.ai</a> | <a href="https://news.ycombinator.com/item?id=51073598">hacker news</a></small></p><hr/><p>Epoch AI published an analysis estimating that Nvidia's flagship artificial intelligence chips consumed between six and nine percent of global extreme ultraviolet lithography capacity in 2026, representing a significant rise from approximately one percent at the beginning of 2023 based on wafer exposures.</p><p>Projections for the first half of 2027 indicate that this share could further expand to between 6.3 and 11 percent. The calculations combine wafer exposure estimates for logic dies and high-bandwidth memory with total global EUV scanner capacity across historical data and future forecasts.</p><hr/><small>28 Dec 2026, 00:17 UTC | #31331</small>]]></content>
+    <updated>2026-12-28T02:19:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">epoch.ai</a> | <a href="https://news.ycombinator.com/item?id=51073598">hacker news</a></small></p><hr/><p>Epoch AI published an analysis estimating that Nvidia's flagship artificial intelligence chips consumed between six and nine percent of global extreme ultraviolet lithography capacity in 2026, representing a significant rise from approximately one percent at the beginning of 2023 based on wafer exposures.</p><p>Projections for the first half of 2027 indicate that this share could further expand to between 6.3 and 11 percent. The calculations combine wafer exposure estimates for logic dies and high-bandwidth memory with total global EUV scanner capacity across historical data and future forecasts.</p><hr/><small>28 Dec 2026, 00:17 UTC | #31331 | h42</small>]]></content>
   </entry>
   <entry>
     <title>Sanseidō Selects Gyurareru as 2026 Word of the Year</title>
