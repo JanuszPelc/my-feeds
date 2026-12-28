@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Orlando Health Confirms IT Disruptions Caused by ARTEX Cyberattack</h2>
+<a name="story-31317"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fhl-images%2F2026%2F12%2F26%2Forlando-health.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Florida healthcare system Orlando Health confirmed that recent IT disruptions and system outages were caused by an AI-powered cyberattack utilizing the ARTEX penetration testing framework. The organization proactively took select technology systems offline on December 20 to protect patients and employees, forcing staff to rely on manual procedures.</p><p>While emergency rooms remain open and patient care continues, features like online appointment scheduling and bill payments are temporarily unavailable. Orlando Health announced that the cyberattack has been contained, though experts warn that recovery could take up to several weeks as security verifications and system restorations proceed.</p>
+<p>Dec 27 · <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">bleepingcomputer.com</a> | <a href="https://www.orlandohealth.com/updates">orlandohealth.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yv7f5x/orlando_health_confirms_disruption_caused_by/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Google Adds Guardrails to Prevent Gemini from Weakening Cryptography</h2>
 <a name="story-31319"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.googleapis.com%2Fgweb-uniblog-publish-prod%2Foriginal_images%2Fgemini_final_text_table_bigger_font_amendment_lines.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google is updating its Gemini AI models, starting with the Carbon and Neon releases, and revising its generative AI policies to explicitly prohibit using the software to weaken internet cryptography or break widely used cryptographic schemes, following extensive discussions with cybersecurity defenders and the U.S. government.</p><p>The move follows broader industry and government anxieties regarding potential AI-driven threats to digital encryption and recent research identifying latent vulnerabilities. While critics worry about tighter restrictions on AI research, Google stated that the new safeguards are narrowly tailored to minimize disruption to defensive security and educational work.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Google Security Discovers Backdoor in Anacron</h2>
 <p>Researchers at Google Security have discovered a covert backdoor affecting upstream anacron versions 2.3-46 through 2.3-53. Introduced through a Debian commit allegedly meant to implement hash-checking features, the malicious code enables an attacker to execute a specific 4-kilobyte payload with root privileges under certain conditions.</p><p>The vulnerability operates by checking for a temporary file matching an embedded base64-encoded hash and invoking it through a modified mailer command. The discoverers shared their findings with Debian security, and local testing confirms that a crafted trigger script successfully executes arbitrary commands as root on vulnerable installations.</p>
 <p>Dec 24 · <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">openwall.com</a> | <a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51041924">hacker news</a></p>
-<br clear="all" />
-
-<h2>Apple Patches MobileBackup Zero-Day Vulnerability in iOS and iPadOS</h2>
-<a name="story-31185"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fios-27-3-1-zero-day-mobilebackup-cve-2026-145459-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Apple has released urgent software updates, including iOS 27.3.1 and iPadOS 27.3.1, to address a critical zero-day vulnerability in MobileBackup. Tracked as CVE-2026-145459, the flaw allows arbitrary code execution when processing maliciously crafted SQLite databases and is suspected of active exploitation in targeted attacks.</p><p>The updates also fix a WebKit privacy leak affecting Private Relay users and a severe BoringSSL certificate validation flaw that could enable adversary-in-the-middle attacks. Following the disclosure, the U.S. Cybersecurity and Infrastructure Security Agency added the MobileBackup flaw to its Known Exploited Vulnerabilities catalog, urging immediate agency compliance.</p>
-<p>Dec 24 · <a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">thehackernews.com</a> | <a href="https://support.apple.com/en-us/150281">support.apple.com</a> | <a href="https://news.ycombinator.com/item?id=50997263">hacker news</a></p>
 <br clear="all" />
 
 ---
