@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Ukraine&#x27;s Scam Call Center Industry Estimated at $12 Billion</h2>
+<a name="story-31361"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHBncpBZWkAET7Dc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ukraine's illegal scam call center sector has ballooned into a sprawling shadow economy generating an estimated $12 billion annually. This massive underground industry employs up to 60,000 workers, predominantly young people who struggle to find remunerative employment amid the economic pressures of the ongoing war with Russia.</p><p>Operations rely on sophisticated deception techniques to target vulnerable victims across the European Union, the United States, and other international jurisdictions. The rapid proliferation of these fraudulent networks has triggered mounting alarms for both domestic and foreign law enforcement agencies attempting to dismantle entrenched criminal enterprises.</p>
+<p>Dec 28 · <a href="https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&sharetype=gift&token=6d884d70-8928-402a-a411-3bf943647982">ft.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia Reshuffles Chip-Testing Team Amid Complex GPU Designs</h2>
 <a name="story-31359"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2d3634616bd8d572a46092%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia has restructured its System Level Test organization, an engineering group responsible for evaluating chips under real-world operational conditions. The reorganization comes as the designs of the company's artificial intelligence graphics processing units become increasingly sophisticated, requiring expanded oversight and improved management of crucial post-manufacture testing procedures.</p><p>As part of the changes, Liang Xue was promoted to director to lead a product development engineering group within the testing division. The restructuring follows recent leadership turbulence at the tech giant, which has faced executive departures and subsequently implemented new compliance and employee retention measures.</p>
@@ -83,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>X Opens Article Publishing to All Users</h2>
 <p>The social media platform X has made its long-form article publishing feature available to all accounts, removing the previous requirement for a paid subscription. This platform update coincides with a redesigned article reader and editor rolling out on iOS, with an Android version planned for release soon.</p><p>Previously restricted to higher-tier subscribers, long-form writing tools can now be utilized by anyone. Although free accounts must still meet strict verification and engagement thresholds to earn creator payouts, the expansion allows a wider audience to produce extended content and potentially build up audience metrics over time.</p>
 <p>Dec 25 · <a href="https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/">digitaltrends.com</a></p>
-<br clear="all" />
-
-<h2>SoftBank Pauses SB Energy IPO Plans Amid Ohio Data Center Delays</h2>
-<p>SoftBank Group has reportedly paused plans to list its renewable energy and data center unit, SB Energy. The suspension comes as executives evaluate backup strategies for a massive $500 billion Ohio data center project, which faces potential scheduling delays amid broader market uncertainties surrounding infrastructure investments.</p><p>The stall in the IPO process complicates the financing structure required to fund the ambitious Ohio facility. While Masayoshi Son’s firm navigates shifting investor appetite for massive artificial intelligence infrastructure ventures, the developing contingency plans highlight the high financial stakes involved in meeting strict project timelines.</p>
-<p>Dec 25 · <a href="https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
