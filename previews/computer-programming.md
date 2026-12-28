@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Friendlymatthew Details JSON Huang GPU JSON Parsing Algorithm</h2>
+<p>Developer Friendlymatthew has introduced JSON Huang, a multi-part blog series detailing an algorithm designed to parse JSON entirely on graphics processing units. By reducing sequential parsing tasks into parallel primitives like maps, monoids, and prefix scans, the approach aims to achieve high computational throughput and energy efficiency.</p><p>The first installment outlines background on single instruction, multiple threads execution models and demonstrates how to parallelize a finite state machine for string identification. Built using the custom Rust library Pleasant, the system compiles iterator chains into compute shaders while leveraging monoid composition to process independent bytes.</p>
+<p>Dec 27 · <a href="https://chunkofcoal.com/posts/gpu-json/">chunkofcoal.com</a> | <a href="https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51075712">hacker news</a></p>
+<br clear="all" />
+
 <h2>Windows 3.1 Source Code Leaked on Internet Archive</h2>
 <a name="story-31330"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.design%2Fwp-content%2Fuploads%2F2023%2F12%2Fbanner3_ba834c9c6b-1536x863.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The source code for the IBM OS/2 version of Windows 3.1 has been leaked and published on the Internet Archive. This raw CD dump includes source files for both the operating system and associated applications from the historical era of joint development between Microsoft and IBM.</p><p>IBM's OS/2 operating system originally included a full copy of Windows 3.1 and MS-DOS to allow users to run multiple sessions concurrently. This unexpected release provides a rare look into that legacy code, potentially allowing enthusiasts to study or adapt the classic software for modern hardware.</p>
@@ -87,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31276"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia2.dev.to%2Fdynamic%2Fimage%2Fwidth%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fppji0va1dvvxps1hh6tn.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Sky Schubert has introduced Purrblish, a lightweight Rust-based web server designed to simplify both hosting and deploying static websites. The project features HTTP APIs for content deployment, removing the need for traditional remote access methods like rsync while allowing developers to manage custom redirects and response headers directly within their site configuration files.</p><p>Alongside the software release, Schubert launched purrblish.host, a curated hosting service aimed at individuals who cannot manage their own servers, particularly marginalized groups and beginners learning web development. The initiative builds on years of advocacy for static web architecture and provides an alternative to larger platforms like GitHub Pages and Netlify.</p>
 <p>Dec 26 · <a href="https://overengineer.dev/blog/2026/12/26/static-site-hosting/">overengineer.dev</a> | <a href="https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly">lobsters</a></p>
-<br clear="all" />
-
-<h2>C3 Programming Language Releases Version 0.8.7</h2>
-<p>The C3 programming language has released version 0.8.7, introducing an initial static analyzer pass, the $featdef keyword for explicit feature declarations, and parallel module splitting to accelerate debug builds. Slices are now universally passed as a separate pointer and length, altering the low-level calling convention.</p><p>Additional updates include expanded C backend support for MSVC and Tiny C Compiler, the removal of the deprecated float128 type, stricter switch evaluation checks, and numerous new standard library modules. The release additionally implements strict limits on generic instance expansion and improves executable dead-stripping mechanisms.</p>
-<p>Dec 26 · <a href="https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/">c3-lang.org</a> | <a href="https://lobste.rs/s/abnuoo/c3_0_8_7_released">lobsters</a></p>
 <br clear="all" />
 
 ---
