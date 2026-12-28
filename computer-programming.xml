@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-28T03:15:00+00:00</updated>
+  <updated>2026-12-28T03:41:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -29,8 +29,8 @@
     <link href="https://chunkofcoal.com/posts/gpu-json/" rel="alternate" />
     <id>https://chunkofcoal.com/posts/gpu-json/::v242</id>
     <published>2026-12-27T18:48:00+00:00</published>
-    <updated>2026-12-27T18:48:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://chunkofcoal.com/posts/gpu-json/">chunkofcoal.com</a> | <a href="https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51075712">hacker news</a></small></p><hr/><p>Developer Friendlymatthew has introduced JSON Huang, a multi-part blog series detailing an algorithm designed to parse JSON entirely on graphics processing units. By reducing sequential parsing tasks into parallel primitives like maps, monoids, and prefix scans, the approach aims to achieve high computational throughput and energy efficiency.</p><p>The first installment outlines background on single instruction, multiple threads execution models and demonstrates how to parallelize a finite state machine for string identification. Built using the custom Rust library Pleasant, the system compiles iterator chains into compute shaders while leveraging monoid composition to process independent bytes.</p><hr/><small>28 Dec 2026, 00:31 UTC | #31332</small>]]></content>
+    <updated>2026-12-28T03:41:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://chunkofcoal.com/posts/gpu-json/">chunkofcoal.com</a> | <a href="https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51075712">hacker news</a></small></p><hr/><p>Developer Friendlymatthew has introduced JSON Huang, a multi-part blog series detailing an algorithm designed to parse JSON entirely on graphics processing units. By reducing sequential parsing tasks into parallel primitives like maps, monoids, and prefix scans, the approach aims to achieve high computational throughput and energy efficiency.</p><p>The first installment outlines background on single instruction, multiple threads execution models and demonstrates how to parallelize a finite state machine for string identification. Built using the custom Rust library Pleasant, the system compiles iterator chains into compute shaders while leveraging monoid composition to process independent bytes.</p><hr/><small>28 Dec 2026, 00:31 UTC | #31332 | h62</small>]]></content>
   </entry>
   <entry>
     <title>Windows 3.1 Source Code Leaked on Internet Archive</title>
