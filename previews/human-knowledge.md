@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>YouGov Poll Finds Widespread Public Distrust of AI Across Western Nations</h2>
+<p>A December YouGov poll across six Western nations reveals that public sentiment toward artificial intelligence is overwhelmingly defined by pessimism, skepticism, and deep distrust. Across Denmark, France, Germany, Italy, the UK, and the US, pessimistic views on AI outnumber optimistic ones by roughly two to one.</p><p>Majorities ranging from sixty-two to eighty percent doubt tech companies will develop the technology responsibly, while similar shares express low confidence in government regulation. Consequently, most respondents advocate for slowing development and establishing stricter safety guardrails, rejecting the grandiose promises of industry executives regarding societal and democratic improvements.</p>
+<p>Dec 28 · <a href="https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yup18e/western_europeans_and_americans_are/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Fugitive Drug Lord Jos Leijdekkers Infiltrates Sierra Leone&#x27;s Cocaine Trade</h2>
 <a name="story-31335"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.sierraleonemonitor.com%2Fwp-content%2Fuploads%2F2026%2F06%2FBolle-Jos-.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dutch fugitive and international drug kingpin Jos Leijdekkers has allegedly established a massive cocaine trafficking hub in Sierra Leone, operating openly with high-level political protection. Over recent years, Leijdekkers transformed the West African nation into a major transit route for Colombian narcotics destined for Europe.</p><p>Operating under an alias, Leijdekkers reportedly funds state infrastructure, bribes officials, and maintains close ties to the country's political elite, including President Julius Maada Bio. While international authorities increase bounties and investigate the infiltration, local officials have largely avoided addressing the deep narco-capture of the state.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31177"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2605.07721v1%2Ffigures%2Fmethod-inference.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fermion Research has introduced Neutrino-2, a 26.4-billion-parameter looped reasoning model compressed elevenfold down to 4.8 gigabytes. The architecture retains 98.8 percent of the official release's accuracy across nine standard evaluation benchmarks while successfully executing all test prompts without triggering any repetition loops.</p><p>Built upon Thinking Machines Lab's Inkling-2-Mini, Neutrino-2 achieves high intelligence density and rapid inference speeds. It delivers over one hundred tokens per second on a fanless MacBook Air utilizing custom Metal 4 kernels and serves 2,073 tokens per second on an NVIDIA H100 hardware accelerator.</p>
 <p>Dec 24 · <a href="https://www.fermionresearch.com/research/neutrino-2/">fermionresearch.com</a> | <a href="https://news.ycombinator.com/item?id=51033885">hacker news</a></p>
-<br clear="all" />
-
-<h2>2026 Dinosaur Research Roundup: New Species, Cryptic Velociraptors and Claimed Fossilised Blood Cells</h2>
-<a name="story-31098"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.displate.com%2Fartwork%2F857x1200%2F2025-11-14%2Fc546a984-cc07-44c3-931d-fb7b4a0d77f6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Richard Butler's year-end review of 2026 dinosaur research covers 47 newly named dinosaur types, the scimitar-crested Spinosaurus mirabilis described by Paul Sereno's team from 95-million-year-old Niger rocks, and a Statistical skull-shape method by James Napoli that splits fossils long assigned to Velociraptor mongoliensis into four species, including the new genus Pterolestes fenex.</p><p>Also highlighted are Natural History Museum finds drawn from its own collection — the iguanodontian Paludohadros proudlovii from a 2001 Surrey brick pit, the Isle of Wight predator Invictibellatrix amberina, and a rare Antarctic titanosaur bone — plus an international team's claim in November 2026 to have found red blood cells in a Brazilian dinosaur's bones, and growing machine learning use in trackway identification, including the free DinoTracker app.</p>
-<p>Dec 23 · <a href="https://theconversation.com/dinosaurs-the-best-of-2026-research-299109">theconversation.com</a></p>
 <br clear="all" />
 
 ---
