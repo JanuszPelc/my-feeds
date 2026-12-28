@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>TinyApps.org Software Catalog and Archive</h2>
+<a name="story-31340"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftinyapps.org%2Fscreenshots%2Foffbyone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TinyApps.org functions as a long-running online repository and catalog dedicated to lightweight, compact software applications primarily designed for the Windows operating system. The platform organizes tools into various categories, including networking, text processing, graphics, system utilities, file management, and legacy Palm OS and macOS environments.</p><p>Originally established as a directory of minimalist programs, the site now operates primarily as an irregular technology blog and document vault. Visitors can navigate the extensive collection using an integrated search engine or browse specialized sections tailored to specific utility types and vintage computing platforms.</p>
+<p>Dec 27 · <a href="https://tinyapps.org/">tinyapps.org</a> | <a href="https://news.ycombinator.com/item?id=51073734">hacker news</a></p>
+<br clear="all" />
+
 <h2>Reverse-Engineering ARM Jazelle Hardware Java Extension on Raspberry Pi</h2>
 <a name="story-31337"><img src="https://wsrv.nl/?url=https%3A%2F%2Farduino.ua%2Fimages%2Fart%2F279%2Fimage001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Michał Kostrubiec explores ARM's obscure Jazelle extension, a hardware feature designed to execute Java bytecode directly on resource-constrained processors around the turn of the millennium. The author builds a minimal Java virtual machine in Rust and tests it on a Raspberry Pi 1 Model B+.</p><p>Jazelle operated by executing supported instructions in hardware and falling back to software routines for complex opcodes. While the technology ultimately faded due to cheaper RAM, faster processors, and alternative runtime environments like Android's Dalvik, the project uncovers undocumented configuration registers and hardware-accelerated operations.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Alex Chan Publishes Git Repositories With Static Site Generator</h2>
 <p>Developer Alex Chan details his migration away from GitHub to a self-hosted, static-site code browser. Utilizing a custom static site generator built with PyGit2, he converts local bare Git repositories into lightweight HTML pages, interactive file trees, and complete commit histories that are served directly via Caddy.</p><p>This architecture eliminates third-party dependencies, server-side overhead, and GitHub's collaborative features, which he does not use. Chan replaces automated cloud pipelines with local shell scripts and Git post-receive hooks, establishing a streamlined and secure workflow that integrates his personal code archives directly into his existing website.</p>
 <p>Dec 26 · <a href="https://alexwlchan.net/2026/static-git/">alexwlchan.net</a> | <a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site">lobsters</a></p>
-<br clear="all" />
-
-<h2>Carnegie Mellon University Publishes Syllabus for Compilers for Machine Learning Course</h2>
-<a name="story-31281"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-1-f.scribdassets.com%2Fimg%2Fdocument%2F693894379%2Foriginal%2F79790e7022%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Carnegie Mellon University has released a draft syllabus for a new course titled Compilers for Machine Learning, scheduled for Spring 2027. Taught by George Hotz, the hands-on semester course requires students to build a modern machine learning compiler from scratch, progressing from basic elementwise programs to LLM-optimized GPU kernels.</p><p>The rigorous curriculum covers term rewriting, code generation, automatic differentiation, memory hierarchies, and flash attention without starter code or prewritten numerical libraries. Students are graded through weekly correctness tests, code style evaluations, performance benchmarking on NVIDIA GPUs, in-person quizzes, and a final project focusing on advanced compiler extensions.</p>
-<p>Dec 26 · <a href="https://10-411.com/">10-411.com</a> | <a href="https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning">lobsters</a></p>
 <br clear="all" />
 
 ---
