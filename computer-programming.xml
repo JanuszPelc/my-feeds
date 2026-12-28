@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Algernon Plans to Leave Linux and FLOSS After Thirty Years</title>
+    <link href="https://chronicles.mad-scientist.club/tales/xxx/" rel="alternate" />
+    <id>https://chronicles.mad-scientist.club/tales/xxx/::v242</id>
+    <published>2026-12-28T05:03:00+00:00</published>
+    <updated>2026-12-28T05:03:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.netbsd.org%2Fimages%2Fgraphs%2Frelease-graph.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://chronicles.mad-scientist.club/tales/xxx/">chronicles.mad-scientist.club</a> | <a href="https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there">lobsters</a></small></p><hr/><p>Writing on the thirtieth anniversary of his first Linux install, Algernon announces he will migrate off Linux entirely during 2026, and off FLOSS licensing as well. The post frames the decision as mourning lost youthful optimism rather than celebrating three decades of Unix-like use, having run SuSE, Debian and now NixOS.</p><p>Short term, his fronting servers Eru and Oscar move to NetBSD — chosen for its anti-AI policy — while his homelab, desktop and his mother's machine stay on NixOS for declarative configuration. Long term he intends to write his own package manager and build a declarative, post-OSS distribution accepting ethically licensed, non-FLOSS code; ten years out, NetBSD or something like RedoxOS may underpin it.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netbsd.org%2Fimages%2Fgraphs%2Frelease-graph.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 13:39 UTC | #31363</small>]]></content>
+  </entry>
+  <entry>
     <title>Jean-Baptiste Kempf Examines Patent Status of MPEG-1, MPEG-2, and MPEG-4 Visual</title>
     <link href="https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/" rel="alternate" />
     <id>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/::v242</id>

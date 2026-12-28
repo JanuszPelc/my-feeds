@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Algernon Plans to Leave Linux and FLOSS After Thirty Years</h2>
+<a name="story-31363"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netbsd.org%2Fimages%2Fgraphs%2Frelease-graph.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Writing on the thirtieth anniversary of his first Linux install, Algernon announces he will migrate off Linux entirely during 2026, and off FLOSS licensing as well. The post frames the decision as mourning lost youthful optimism rather than celebrating three decades of Unix-like use, having run SuSE, Debian and now NixOS.</p><p>Short term, his fronting servers Eru and Oscar move to NetBSD — chosen for its anti-AI policy — while his homelab, desktop and his mother's machine stay on NixOS for declarative configuration. Long term he intends to write his own package manager and build a declarative, post-OSS distribution accepting ethically licensed, non-FLOSS code; ten years out, NetBSD or something like RedoxOS may underpin it.</p>
+<p>Dec 28 · <a href="https://chronicles.mad-scientist.club/tales/xxx/">chronicles.mad-scientist.club</a> | <a href="https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there">lobsters</a></p>
+<br clear="all" />
+
 <h2>Jean-Baptiste Kempf Examines Patent Status of MPEG-1, MPEG-2, and MPEG-4 Visual</h2>
 <a name="story-31358"><img src="https://wsrv.nl/?url=https%3A%2F%2Fitsfoss.com%2Fcontent%2Fimages%2F2026%2F07%2Fmpeg4-visual-patent-expiry-banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Open-source multimedia developer Jean-Baptiste Kempf has published an analysis examining the patent status of early multimedia standards. He concludes that MPEG-1, MPEG-2 video and systems, MPEG audio layers, and MPEG-4 Visual simple and advanced simple profiles are now entirely patent-free across the United States and Europe.</p><p>Kempf reviews patent pool documentation and expiration histories to track how utility patents and international filings have lapsed over time. While a few obscure patents linger in rare jurisdictions like Malaysia, the core technologies foundational to DVDs, early digital video, and MP3 files can now be implemented without royalties.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31289"><img src="https://wsrv.nl/?url=https%3A%2F%2Fforum.glyphsapp.com%2Fuploads%2Fdefault%2Foptimized%2F3X%2Ff%2Fe%2Ffebebaf7ce89dd364d38b9d6b2c7563af598d68f_2_690x542.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Moonotype is an experimental font that executes a subset of Lua code entirely through OpenType glyph substitution rules during browser text layout. Operating completely without JavaScript, the font processes typed text input and renders the program's computed output directly underneath the characters.</p><p>The project demonstrates complex applications embedded directly into typography, including interactive text-based raycasting simulations and classic snake games. By leveraging standard browser font rendering engines for computation, Moonotype highlights unconventional and creative uses of traditional text formatting specifications in modern web environments.</p>
 <p>Dec 26 · <a href="https://moonotype.jross.dev/">moonotype.jross.dev</a> | <a href="https://lobste.rs/s/ggkpun/moonotype_font_runs_lua">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51058779">hacker news</a></p>
-<br clear="all" />
-
-<h2>Nami Declarative Package Manager for Linux and macOS</h2>
-<a name="story-31288"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackernoon.imgix.net%2Fimages%2F7FKbIJ7MZERDfiA0iQ8dyLLIBn72-p92252s.png%3Fauto%3Dformat%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nami is a declarative package manager written in Rust that handles applications, dotfiles, environments, and services for Linux and macOS through a unified configuration file. The tool installs prebuilt packages from multiple sources, including nixpkgs, Flathub, Homebrew, and the AUR, operating independently of the Nix language.</p><p>Designed for both human users and automated agents, Nami provides atomic rollbacks, version constraints, project-specific environments, and single-file executable bundling. Configurations can be version-controlled in Git and synchronized across multiple hosts to maintain consistent system states and operational toolchains.</p>
-<p>Dec 26 · <a href="https://namios.dev/#">namios.dev</a> | <a href="https://news.ycombinator.com/item?id=51060641">hacker news</a></p>
 <br clear="all" />
 
 ---
