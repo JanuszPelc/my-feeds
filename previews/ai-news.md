@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Unsloth Dynamic v3.5 GGUFs and Desktop Update Released</h2>
+<p>Unsloth has released Dynamic v3.5 GGUFs alongside an extensive desktop application update featuring over one thousand reliability, user interface, speed, and training improvements. The update introduces dedicated pages for audio, images, and video, integrated local and cloud model options, and a live monitor for tracking GPU performance.</p><p>Additional enhancements include backup and restore capabilities for chats and settings, numbered source citations for file-based answers, and new network firewall controls. The update also delivers faster processing speeds for long prompts on NVIDIA GPUs, alongside comprehensive tools for managing local and cloud token limits.</p>
+<p>Dec 28 · <a href="https://unsloth.ai/docs/new/changelog#unsloth-dynamic-v3.5-ggufs">unsloth.ai</a> | <a href="https://github.com/unslothai/unsloth/releases">github.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI GPT-6 Astra Reaches Benchmark Milestones on ARC-AGI-3</h2>
 <p>OpenAI's GPT-6 Astra achieved significant progress on the ARC-AGI-3 benchmark, an interactive puzzle-style test created by researcher François Chollet to evaluate artificial intelligence problem-solving skills. High scores on the benchmark rose dramatically from 0.5 percent following its March launch to near-complete mastery upon the model's release.</p><p>The ARC-AGI-3 benchmark presents grid-based games without explicit instructions, rules, or stated goals, challenging systems to adapt dynamically. While these dramatic performance gains highlight rapid advancements in frontier reasoning capabilities, independent reviewers continue to debate the broader implications and limitations of such puzzle-based evaluations.</p>
 <p>Dec 27 · <a href="https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share">nytimes.com</a> | <a href="https://arcprize.org/blog/astra">arcprize.org</a></p>
@@ -88,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31135"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnews.sulat.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-5-6-structured-outputs-change.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has updated its Claude 5.6 model to eliminate guaranteed structured JSON outputs. Newer models may fail to match provided schemas, returning a schema enforcement error while still marking requests as successful, which forces developers to implement manual checks and increases the risk of application failures.</p><p>Additionally, customers are billed for failed schema responses and hidden tokens generated behind the scenes, effectively reducing available token limits. While Claude 5.6 removes older complexity restrictions and expands strict tool caps, the loss of reliable formatting requires teams to budget for higher token overhead.</p>
 <p>Dec 23 · <a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">notebookcheck.net</a> | <a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches">platform.claude.com</a> | <a href="https://news.ycombinator.com/item?id=51022703">hacker news</a></p>
-<br clear="all" />
-
-<h2>England and Wales Employment Tribunals Publish AI Prompts for Litigants in Person</h2>
-<p>The president of the Employment Tribunals (England and Wales) has issued Presidential Guidance on the use of artificial intelligence in proceedings, accompanied by a set of standardised AI prompts litigants can use to understand the law, draft claims and responses, build chronologies, prepare witness statements and handle interim relief and reconsideration applications.</p><p>The prompts are to be read alongside senior judiciary warnings that AI tools can invent false authorities, that parties remain responsible for everything they submit, and that confidential information should not be entered into public AI systems. The guidance says parties will not be penalised merely for using AI. It follows growing concern that judges are facing a surge of AI-assisted, often poorly pleaded, tribunal claims straining an already backlogged system.</p>
-<p>Dec 23 · <a href="https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43">ft.com</a> | <a href="https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/">judiciary.uk</a> | <a href="https://news.ycombinator.com/item?id=51028508">hacker news</a></p>
 <br clear="all" />
 
 ---
