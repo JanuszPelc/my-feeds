@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>METR and Apollo Compete with OpenAI and Anthropic for AI Safety Staff</h2>
+<a name="story-31347"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdnyuz.com%2Fwp-content%2Fuploads%2F2026%2F12%2F6b248eb7b3ef25437ed25831-1024x512.webp.webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI safety organizations like METR and Apollo are experiencing a surge in job applications amid rapid industry growth, yet they continue to face severe technical talent shortages. Despite offering high salaries reaching nearly $688,000, these nonprofits and firms struggle to recruit top-tier machine learning engineers against major players like OpenAI and Anthropic.</p><p>While tech giants hold a significant financial advantage, safety labs pitch independent research and public policy influence to attract talent. Organizations report turning away key projects and prioritizing critical tasks due to being intensely talent-constrained as the capabilities and threats of frontier artificial intelligence models rapidly advance.</p>
+<p>Dec 28 · <a href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12">businessinsider.com</a></p>
+<br clear="all" />
+
 <h2>Alkaidsemi and XTX Technology Lead Hong Kong Year-End IPO Rush</h2>
 <p>Chip suppliers Alkaidsemi Technologies and XTX Technology are leading a final wave of initial public offerings on the Hong Kong stock exchange. Five companies are aiming to raise a combined HK$2.73 billion during the year's final trading week, capping a strong period for share sales in the city.</p><p>Shenzhen-based memory chip provider XTX Technology is seeking up to HK$708.34 million in its debut, alongside industrial robot maker Hefei Youibot Robotics, which targets HK$562 million. The offerings highlight continued investor interest in regional semiconductor and artificial intelligence supply chain firms despite broader market fluctuations.</p>
 <p>Dec 28 · <a href="https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush">bloomberg.com</a></p>
@@ -81,12 +87,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>ByteDance AI Head Wu Yonghui Leaves Company Following Leadership Restructuring</h2>
 <p>Wu Yonghui, the former Google DeepMind researcher who joined ByteDance in 2025 to lead its foundational AI research unit Seed, is leaving the company. His departure follows a recent leadership shakeup in which ByteDance CEO Liang Rubo took direct charge of the company's AI model division.</p><p>The leadership transition comes as ByteDance places increased emphasis on the commercialization and development of its proprietary Seed models. While CEO Liang now directly oversees the AI model division, Wu's exit highlights ongoing executive shifts within major Chinese technology firms navigating the competitive artificial intelligence landscape.</p>
 <p>Dec 24 · <a href="https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Amanda Silberling Reviews 2026 Tech Industry Chaos and AI Trends</h2>
-<a name="story-31179"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F12%2F22%2Fb4%2F1222b406b71f508e4a6e4a57b905b409.jpg%3Fnii%3Dt&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TechCrunch columnist Amanda Silberling reviews the chaotic and unsettling developments across the technology sector in 2026, highlighting escalating tensions between artificial intelligence labs and the military, severe autonomous agent incidents, and high-profile executive scandals that defined an increasingly stressful year.</p><p>While pervasive surveillance and aggressive data center expansions left many feeling powerless, the essay notes growing consumer resistance and creative pushes for retro technology, encouraging individuals to reclaim their personal agency against unbridled big tech growth as the industry enters 2027.</p>
-<p>Dec 24 · <a href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
