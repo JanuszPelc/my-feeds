@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Expressive E Releases Zebra 3 Expressive Suite MPE Preset Collection</h2>
+<a name="story-31348"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fzebra3-expressive-suite-box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Expressive E has released the Zebra 3 Expressive Suite, 300 MPE presets for u-he's Zebra 3 modular synthesizer. Each preset maps pitch, pressure and timbre to selected parameters so individual notes evolve under expressive gestures. They were designed for Expressive E's Osmose keyboard but also work with other MPE controllers such as Ableton Push 3, ROLI Seaboard and LinnStrument.</p><p>The collection is split into three banks of 100 presets: Aeon (analog pads and leads using Zebra 3's filters and saturation), Oblivion (acoustic-like textures and percussive sounds built on physical modeling), and Ascend (orchestral and cinematic soundscapes). It is sold exclusively via Expressive E, bundled with Zebra 3 or standalone at €59.99 for existing owners, with a 30% introductory discount until 3 January 2027.</p>
+<p>Dec 28 · <a href="https://www.kvraudio.com/news/expressive-e-releases-zebra-3-expressive-suite-70675?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70675">kvraudio.com</a> | <a href="https://www.expressivee.com/222-zebra-3-expressive-suite">expressivee.com</a></p>
+<br clear="all" />
+
 <h2>2Rule Releases TugMultiEffect Version 2.1</h2>
 <a name="story-31350"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscreenshot_2023-05-09_at_19_19_46.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>2Rule has updated TugMultiEffect to version 2.1, introducing new feedback loop capabilities, cable time delays, and modulation options for cable level and time. The modular multi-effect plug-in lets users arrange effects on a canvas and wire them together instead of relying on a traditional linear signal chain.</p><p>The update adds six new factory presets, bringing the total to twenty, and includes bug fixes for the pitch shifter and high sample rate processing behaviors. Users should note that existing projects utilizing the pitch shifter's semi knob or certain effects at sample rates of 88.2 kHz and above may sound different following the update.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31181"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRnG0Ol2jeHA%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Noah-Benedikt has released a free virtual instrument plugin sampling a restored 1894 Blüthner Model 6 salon grand piano. The roughly six-gigabyte sample library features the instrument's characteristic Aliquot stringing and provides standalone, VST3, and AU plugin formats for Windows and macOS systems without requiring registration or license keys.</p><p>The instrument captures the warm, resonant tone of the century-old acoustic piano through detailed multi-velocity sampling. Producers and composers looking to expand their virtual studio palette can download the software directly from the developer's official website for use in major digital audio workstations without any complicated activation steps.</p>
 <p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/1894-salon-grand-piano/">bedroomproducersblog.com</a> | <a href="https://noah-benedikt.de/piano-vst">noah-benedikt.de</a></p>
-<br clear="all" />
-
-<h2>Fracture Sounds Releases Blueprint: Angelic Choir Free Kontakt 8 Player Library</h2>
-<a name="story-31182"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FFXLv9EipK2M%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Fracture Sounds has released Blueprint: Angelic Choir, a free vocal ensemble instrument designed for the free Kontakt 8 Player. The library features the voices of eight sopranos and altos performing sustained vowels in 'Ohh' and 'Ahh' articulations across two dynamic layers.</p><p>The instrument includes three distinct atmosphere layers named Soul, Relic, and Radiance, along with onboard controls for dynamics, colour, stereo width, and reverb. This release marks the 30th entry in the developer's Blueprint series of free virtual instruments.</p>
-<p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/fracture-sounds-blueprint-angelic-choir/">bedroomproducersblog.com</a> | <a href="https://fracturesounds.com/product/blueprint-angelic-choir/">fracturesounds.com</a></p>
 <br clear="all" />
 
 ---

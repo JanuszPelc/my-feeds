@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>ByteDance Targets Global Microdrama Market With PineDrama App</h2>
+<a name="story-31341"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.invisioncic.com%2Fy329496%2Fmonthly_2026_01%2FTikTok-PineDrama-Standalone-Micro-Mini-Vertical-Drama-App-Streaming-1.thumb.jpg.490608b4649fbb655c5c8cc22e0a9480.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>ByteDance is expanding its short-form video footprint globally by targeting the booming microdrama market with its standalone app, PineDrama. According to data from Sensor Tower cited in a recent report, the application has accumulated 144 million downloads and reached 50 million monthly active users since its launch.</p><p>The platform's rapid growth highlights ByteDance's efforts to replicate the immense popularity of vertical, bite-sized episodic dramas that originated in China. As competition in the overseas streaming sector intensifies, the company relies heavily on ad-supported models and content ecosystems to capture international audiences seeking quick entertainment.</p>
+<p>Dec 28 · <a href="https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Ten Mobile Apps Recommended as Alternatives to Doomscrolling</h2>
 <a name="story-31326"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2026-12-24-at-12.48.05-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A compiled selection of mobile applications provides users with productive and engaging alternatives to curb excessive doomscrolling habits. The featured tools span microlearning platforms, self-care virtual pets, public library e-book readers, and global radio streaming services designed to redirect screen time into constructive activities.</p><p>Excessive social media consumption is widely associated with mental fatigue, anxiety, and disrupted sleep patterns. To counter these psychological impacts, the recommended applications offer brief, bite-sized tasks and interactive experiences that fit neatly into spare moments throughout the day without demanding prolonged attention spans.</p>
@@ -81,12 +87,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Meta AI Video Tool Sparks Viral Advertising Campaign Debate</h2>
 <p>AI-generated marketing videos created using Meta's Muse Video 2 tool recently went viral across social media platforms, highlighting a growing trend of synthetic advertisements. Marketer Mukund Kapoor produced the clips to demonstrate how easily hyper-targeted, demographic-specific content can be generated from simple text prompts without any human actors.</p><p>The videos circulated through a circular loop of reposts, moving from X to Instagram and back again as users reacted to the synthetic content as either a warning or a deliberate campaign. This phenomenon illustrates how social media companies are vertically integrating generative AI into ad networks, enabling automated, deeply personalized advertising at scale.</p>
 <p>Dec 24 · <a href="https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=51040212">hacker news</a></p>
-<br clear="all" />
-
-<h2>Dutch Court Bans Sale of Meta Smart Glasses Citing Privacy Risks</h2>
-<a name="story-31173"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F09%2Fzuck-glasses-2173579471-e1788354102893.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A Dutch court in Amsterdam has banned the sale of Meta smart glasses across the Netherlands, citing severe public privacy risks. The ruling follows lawsuits from privacy groups highlighting instances where individuals were secretly recorded without consent and the resulting footage was widely shared online.</p><p>The court also prohibited Meta from using recordings of Dutch residents to train artificial intelligence models, warning of potential daily fines up to 100,000 euros for noncompliance. Meta stated it will appeal the decision, arguing that users bear sole responsibility for how they employ the hardware.</p>
-<p>Dec 24 · <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">techcrunch.com</a> | <a href="https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden">rechtspraak.nl</a> | <a href="https://www.reddit.com/r/technology/comments/1ysn2ax/offlimits_and_the_firewall_win_judge_bans_meta/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=51036098">hacker news</a></p>
 <br clear="all" />
 
 ---
