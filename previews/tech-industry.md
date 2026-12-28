@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>University of Sydney Report Outlines Four AI Predictions for 2027</h2>
+<a name="story-31387"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai-2027.com%2Fopengraph.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Following rapid adoption and widespread integration throughout 2026, artificial intelligence faces critical operational shifts in 2027. Researchers analyzing extensive business publications predict that institutional focus will move away from raw capability toward accountability, escalating deployment costs, workplace restructuring, and the management of autonomous AI agents.</p><p>Key challenges include increased review burdens for senior staff, a rise in autonomous cyberattacks, token-based economic inequalities among corporate users, and intense competition among major tech providers to control user workbenches. Experts advise organizations to prioritize practical, regulated use cases and robust training for junior employees.</p>
+<p>Dec 28 · <a href="https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Faces Financial and Strategic Hurdles Ahead of Planned 2027 IPO</h2>
 <a name="story-31362"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff5eaf63f-e49d-4806-8d6a-3bffb1fd6569.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI is facing mounting pressure to cut spending, improve operational efficiency, and accelerate revenue growth as it prepares for an initial public offering in the first half of 2027. The company's recent model releases have underperformed, leading to slowing revenue growth and investor skepticism over its lofty valuation targets.</p><p>To counter these challenges, leadership has prioritized top-line revenue over user growth, exploring expanded advertising, enterprise subscriptions, and custom chip development. However, high infrastructure commitments and fierce competition from rivals like Anthropic continue to strain financial resources, posing significant hurdles for the $1 trillion-plus market debut.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31242"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7lRxKNNy39I%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYACxgWKAgwIABABGEEgSyh_MA8%3D%26rs%3DAOn4CLBbIoHR133ozbFlJfPZnsWkx38zpA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Throughout 2026, at least 16 researchers and engineers resigned or were dismissed from prominent artificial intelligence labs like OpenAI and Anthropic. These departures were driven by mounting concerns that commercial competition and profit motives are pushing AI development past safe control thresholds.</p><p>Many departing insiders are transitioning to independent safety evaluation groups or shaping legislative proposals to mandate compute caps and third-party testing. This trend underscores a broader shift turning AI development pacing from a technical challenge into an urgent political and regulatory debate.</p>
 <p>Dec 25 · <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>China Humanoid Robot Industry Shows Bubble Signs Amid Firm Closures and Growing Shipments</h2>
-<p>China's humanoid robot sector is showing signs of a market bubble, with nearly thirty embodied-intelligence companies closing over the past two years amid intense competition and high capital burn. Despite these closures, the industry is experiencing rapid growth, driven by aggressive production targets and rising commercial interest.</p><p>Analysts project that shipments will exceed 50,000 units in 2026, fueled by optimistic forecasts from financial institutions like Morgan Stanley. However, the high failure rate among startups highlights a looming shakeout as smaller players struggle to sustain operations in a crowded market heavily dominated by prominent frontrunners.</p>
-<p>Dec 25 · <a href="https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4">ft.com</a></p>
 <br clear="all" />
 
 ---
