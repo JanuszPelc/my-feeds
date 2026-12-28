@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Jean-Baptiste Kempf Examines Patent Status of MPEG-1, MPEG-2, and MPEG-4 Visual</title>
+    <link href="https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/" rel="alternate" />
+    <id>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/::v242</id>
+    <published>2026-12-28T00:59:00+00:00</published>
+    <updated>2026-12-28T00:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fitsfoss.com%2Fcontent%2Fimages%2F2026%2F07%2Fmpeg4-visual-patent-expiry-banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/">jbkempf.com</a> | <a href="https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51076992">hacker news</a></small></p><hr/><p>Open-source multimedia developer Jean-Baptiste Kempf has published an analysis examining the patent status of early multimedia standards. He concludes that MPEG-1, MPEG-2 video and systems, MPEG audio layers, and MPEG-4 Visual simple and advanced simple profiles are now entirely patent-free across the United States and Europe.</p><p>Kempf reviews patent pool documentation and expiration histories to track how utility patents and international filings have lapsed over time. While a few obscure patents linger in rare jurisdictions like Malaysia, the core technologies foundational to DVDs, early digital video, and MP3 files can now be implemented without royalties.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fitsfoss.com%2Fcontent%2Fimages%2F2026%2F07%2Fmpeg4-visual-patent-expiry-banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 11:49 UTC | #31358</small>]]></content>
+  </entry>
+  <entry>
     <title>Apple M4 Max Linux Port Achieves Up to 2.8x Battery Life Improvement</title>
     <link href="https://axxzywastaken.github.io/aurora-feed/" rel="alternate" />
     <id>https://axxzywastaken.github.io/aurora-feed/::v242</id>

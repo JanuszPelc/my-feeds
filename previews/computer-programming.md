@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Jean-Baptiste Kempf Examines Patent Status of MPEG-1, MPEG-2, and MPEG-4 Visual</h2>
+<a name="story-31358"><img src="https://wsrv.nl/?url=https%3A%2F%2Fitsfoss.com%2Fcontent%2Fimages%2F2026%2F07%2Fmpeg4-visual-patent-expiry-banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Open-source multimedia developer Jean-Baptiste Kempf has published an analysis examining the patent status of early multimedia standards. He concludes that MPEG-1, MPEG-2 video and systems, MPEG audio layers, and MPEG-4 Visual simple and advanced simple profiles are now entirely patent-free across the United States and Europe.</p><p>Kempf reviews patent pool documentation and expiration histories to track how utility patents and international filings have lapsed over time. While a few obscure patents linger in rare jurisdictions like Malaysia, the core technologies foundational to DVDs, early digital video, and MP3 files can now be implemented without royalties.</p>
+<p>Dec 28 · <a href="https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/">jbkempf.com</a> | <a href="https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51076992">hacker news</a></p>
+<br clear="all" />
+
 <h2>Apple M4 Max Linux Port Achieves Up to 2.8x Battery Life Improvement</h2>
 <a name="story-31357"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.canbuyornot.com%2Fwp-content%2Fuploads%2F2023%2F02%2FApple_MacBook_Pro_14_2023-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A comprehensive benchmark report details power optimization work on a 16-inch MacBook Pro powered by an Apple M4 Max running Linux. Following eighteen targeted battery fixes affecting display handling, idle hardware states, graphics drivers, and background processes, total power consumption dropped by 32% to 64% across various workloads.</p><p>The improvements yield up to 2.8 times longer battery life during video playback and nearly triple endurance during continuous scrolling, matching or exceeding macOS idle metrics under identical screen brightness conditions. Peak three-dimensional graphics performance remains unaffected, while deeper sleep states and core steering significantly reduce background power draw.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31288"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhackernoon.imgix.net%2Fimages%2F7FKbIJ7MZERDfiA0iQ8dyLLIBn72-p92252s.png%3Fauto%3Dformat%26fit%3Dmax%26w%3D3840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nami is a declarative package manager written in Rust that handles applications, dotfiles, environments, and services for Linux and macOS through a unified configuration file. The tool installs prebuilt packages from multiple sources, including nixpkgs, Flathub, Homebrew, and the AUR, operating independently of the Nix language.</p><p>Designed for both human users and automated agents, Nami provides atomic rollbacks, version constraints, project-specific environments, and single-file executable bundling. Configurations can be version-controlled in Git and synchronized across multiple hosts to maintain consistent system states and operational toolchains.</p>
 <p>Dec 26 · <a href="https://namios.dev/#">namios.dev</a> | <a href="https://news.ycombinator.com/item?id=51060641">hacker news</a></p>
-<br clear="all" />
-
-<h2>Glibc cbrt Function Is Not Monotonic</h2>
-<a name="story-31287"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffigures.semanticscholar.org%2F69d6a5c69488d36345de9b19d600710f26f8b6bd%2F3-Figure1-1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>While hacking on math-oriented code, developer Nick Black discovered that the GNU C Library's double-precision cube root function (`cbrt`) violates mathematical monotonicity. Testing with closely valued inputs revealed that smaller numbers could yield larger cube roots due to lax accuracy requirements and rounding behaviors in legacy implementations.</p><p>The GNU C Library manual explicitly states that math functions do not guarantee monotonicity unless implied by accuracy goals. Although newer versions have integrated correctly rounded algorithms from the CORE-MATH project for other functions, double-precision `cbrt` has historically lacked these guarantees, though upcoming releases may resolve the issue.</p>
-<p>Dec 26 · <a href="https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic">nick-black.com</a> | <a href="https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51058956">hacker news</a></p>
 <br clear="all" />
 
 ---
