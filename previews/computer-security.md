@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Mistral AI Reports November Cyberattack Affecting Sandbox Environments</h2>
+<a name="story-31329"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankvipai.com%2Fwp-content%2Fuploads%2F2026%2F05%2FMistral-Vibe-for-VS-Code-RankVipAI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>French artificial intelligence startup Mistral AI confirmed that it suffered a cybersecurity incident in November, revealing that an unauthorized third party gained access to a limited number of Vibe sandbox environments created on the third and fourth of that month.</p><p>The company stated that the intrusion was contained within hours by revoking compromised credentials and decommissioning all affected environments. Mistral began notifying impacted customers directly, warning them that session histories, uploaded files, and GitHub source code may have been exposed during the breach.</p>
+<p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Orlando Health Confirms IT Disruptions Caused by ARTEX Cyberattack</h2>
 <a name="story-31317"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fhl-images%2F2026%2F12%2F26%2Forlando-health.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Florida healthcare system Orlando Health confirmed that recent IT disruptions and system outages were caused by an AI-powered cyberattack utilizing the ARTEX penetration testing framework. The organization proactively took select technology systems offline on December 20 to protect patients and employees, forcing staff to rely on manual procedures.</p><p>While emergency rooms remain open and patient care continues, features like online appointment scheduling and bill payments are temporarily unavailable. Orlando Health announced that the cyberattack has been contained, though experts warn that recovery could take up to several weeks as security verifications and system restorations proceed.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31228"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fbigimage%2F2023%2F06%2F2023-06-02-image-14.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researchers at Calif demonstrated a five-stage zero-click exploit chain targeting iOS through AirDrop. By abusing a recently patched TLS certificate-conversion vulnerability in BoringSSL tracked as CVE-2026-114015, an attacker can bypass restrictions and impersonate a device owner even when AirDrop is set to contacts only.</p><p>The attack combines the TLS flaw with a malicious PDF document, a sandbox escape, and a kernel exploit to achieve complete device takeover without user interaction. Calif released technical details of the certificate validation discrepancy between BoringSSL and Apple Security alongside indicators of compromise for defenders.</p>
 <p>Dec 25 · <a href="https://calif.io/research/airdrop">calif.io</a> | <a href="https://lobste.rs/s/vzghrd/airdrop_me_if_you_can">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51043148">hacker news</a></p>
-<br clear="all" />
-
-<h2>Google Security Discovers Backdoor in Anacron</h2>
-<p>Researchers at Google Security have discovered a covert backdoor affecting upstream anacron versions 2.3-46 through 2.3-53. Introduced through a Debian commit allegedly meant to implement hash-checking features, the malicious code enables an attacker to execute a specific 4-kilobyte payload with root privileges under certain conditions.</p><p>The vulnerability operates by checking for a temporary file matching an embedded base64-encoded hash and invoking it through a modified mailer command. The discoverers shared their findings with Debian security, and local testing confirms that a crafted trigger script successfully executes arbitrary commands as root on vulnerable installations.</p>
-<p>Dec 24 · <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">openwall.com</a> | <a href="https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51041924">hacker news</a></p>
 <br clear="all" />
 
 ---
