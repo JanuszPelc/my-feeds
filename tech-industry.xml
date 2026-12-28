@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-28T08:14:00+00:00</updated>
+  <updated>2026-12-28T15:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Alkaidsemi and XTX Technology Lead Hong Kong Year-End IPO Rush</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush::v242</id>
+    <published>2026-12-28T09:01:00+00:00</published>
+    <updated>2026-12-28T15:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush">bloomberg.com</a></small></p><hr/><p>Chip suppliers Alkaidsemi Technologies and XTX Technology are leading a final wave of initial public offerings on the Hong Kong stock exchange. Five companies are aiming to raise a combined HK$2.73 billion during the year's final trading week, capping a strong period for share sales in the city.</p><p>Shenzhen-based memory chip provider XTX Technology is seeking up to HK$708.34 million in its debut, alongside industrial robot maker Hefei Youibot Robotics, which targets HK$562 million. The offerings highlight continued investor interest in regional semiconductor and artificial intelligence supply chain firms despite broader market fluctuations.</p><hr/><small>28 Dec 2026, 15:14 UTC | #31344 | t72</small>]]></content>
+  </entry>
   <entry>
     <title>ByteDance Targets Global Microdrama Market With PineDrama App</title>
     <link href="https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit" rel="alternate" />

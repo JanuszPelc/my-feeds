@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Alkaidsemi and XTX Technology Lead Hong Kong Year-End IPO Rush</h2>
+<p>Chip suppliers Alkaidsemi Technologies and XTX Technology are leading a final wave of initial public offerings on the Hong Kong stock exchange. Five companies are aiming to raise a combined HK$2.73 billion during the year's final trading week, capping a strong period for share sales in the city.</p><p>Shenzhen-based memory chip provider XTX Technology is seeking up to HK$708.34 million in its debut, alongside industrial robot maker Hefei Youibot Robotics, which targets HK$562 million. The offerings highlight continued investor interest in regional semiconductor and artificial intelligence supply chain firms despite broader market fluctuations.</p>
+<p>Dec 28 · <a href="https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>ByteDance Targets Global Microdrama Market With PineDrama App</h2>
 <a name="story-31341"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.invisioncic.com%2Fy329496%2Fmonthly_2026_01%2FTikTok-PineDrama-Standalone-Micro-Mini-Vertical-Drama-App-Streaming-1.thumb.jpg.490608b4649fbb655c5c8cc22e0a9480.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>ByteDance is expanding its short-form video footprint globally by targeting the booming microdrama market with its standalone app, PineDrama. According to data from Sensor Tower cited in a recent report, the application has accumulated 144 million downloads and reached 50 million monthly active users since its launch.</p><p>The platform's rapid growth highlights ByteDance's efforts to replicate the immense popularity of vertical, bite-sized episodic dramas that originated in China. As competition in the overseas streaming sector intensifies, the company relies heavily on ad-supported models and content ecosystems to capture international audiences seeking quick entertainment.</p>
@@ -82,11 +87,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31179"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F12%2F22%2Fb4%2F1222b406b71f508e4a6e4a57b905b409.jpg%3Fnii%3Dt&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch columnist Amanda Silberling reviews the chaotic and unsettling developments across the technology sector in 2026, highlighting escalating tensions between artificial intelligence labs and the military, severe autonomous agent incidents, and high-profile executive scandals that defined an increasingly stressful year.</p><p>While pervasive surveillance and aggressive data center expansions left many feeling powerless, the essay notes growing consumer resistance and creative pushes for retro technology, encouraging individuals to reclaim their personal agency against unbridled big tech growth as the industry enters 2027.</p>
 <p>Dec 24 · <a href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Meta AI Video Tool Sparks Viral Advertising Campaign Debate</h2>
-<p>AI-generated marketing videos created using Meta's Muse Video 2 tool recently went viral across social media platforms, highlighting a growing trend of synthetic advertisements. Marketer Mukund Kapoor produced the clips to demonstrate how easily hyper-targeted, demographic-specific content can be generated from simple text prompts without any human actors.</p><p>The videos circulated through a circular loop of reposts, moving from X to Instagram and back again as users reacted to the synthetic content as either a warning or a deliberate campaign. This phenomenon illustrates how social media companies are vertically integrating generative AI into ad networks, enabling automated, deeply personalized advertising at scale.</p>
-<p>Dec 24 · <a href="https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=51040212">hacker news</a></p>
 <br clear="all" />
 
 ---
