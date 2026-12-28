@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Evan Barger Releases Orange FM Radio Cartridge for Game Boy</title>
+    <link href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html" rel="alternate" />
+    <id>https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html::v242</id>
+    <published>2026-12-28T06:21:00+00:00</published>
+    <updated>2026-12-28T06:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fepbarger.github.io%2Fassets%2Forangefm_box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">epbarger.github.io</a> | <a href="https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51081936">hacker news</a></small></p><hr/><p>Developer Evan Barger has introduced Orange FM, a fully controllable FM radio cartridge designed for the Nintendo Game Boy. Unlike previous accessories, it routes radio audio directly into the console's speaker via the cartridge bus, utilizing an ATmega328 microcontroller and a Silicon Labs SI4705 radio chip.</p><p>Developing the hardware required seven circuit board revisions over nearly two years to ensure optimal FM performance and compact packaging. The cartridge features an internal trace antenna, support for external antennas or headphones, and an onboard stereo headphone amplifier, with global production and sales handled by insideGadgets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fepbarger.github.io%2Fassets%2Forangefm_box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 13:51 UTC | #31364</small>]]></content>
+  </entry>
+  <entry>
     <title>Algernon Plans to Leave Linux and FLOSS After Thirty Years</title>
     <link href="https://chronicles.mad-scientist.club/tales/xxx/" rel="alternate" />
     <id>https://chronicles.mad-scientist.club/tales/xxx/::v242</id>

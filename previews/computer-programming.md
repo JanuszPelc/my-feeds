@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Evan Barger Releases Orange FM Radio Cartridge for Game Boy</h2>
+<a name="story-31364"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepbarger.github.io%2Fassets%2Forangefm_box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Evan Barger has introduced Orange FM, a fully controllable FM radio cartridge designed for the Nintendo Game Boy. Unlike previous accessories, it routes radio audio directly into the console's speaker via the cartridge bus, utilizing an ATmega328 microcontroller and a Silicon Labs SI4705 radio chip.</p><p>Developing the hardware required seven circuit board revisions over nearly two years to ensure optimal FM performance and compact packaging. The cartridge features an internal trace antenna, support for external antennas or headphones, and an onboard stereo headphone amplifier, with global production and sales handled by insideGadgets.</p>
+<p>Dec 28 · <a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">epbarger.github.io</a> | <a href="https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51081936">hacker news</a></p>
+<br clear="all" />
+
 <h2>Algernon Plans to Leave Linux and FLOSS After Thirty Years</h2>
 <a name="story-31363"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netbsd.org%2Fimages%2Fgraphs%2Frelease-graph.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Writing on the thirtieth anniversary of his first Linux install, Algernon announces he will migrate off Linux entirely during 2026, and off FLOSS licensing as well. The post frames the decision as mourning lost youthful optimism rather than celebrating three decades of Unix-like use, having run SuSE, Debian and now NixOS.</p><p>Short term, his fronting servers Eru and Oscar move to NetBSD — chosen for its anti-AI policy — while his homelab, desktop and his mother's machine stay on NixOS for declarative configuration. Long term he intends to write his own package manager and build a declarative, post-OSS distribution accepting ethically licensed, non-FLOSS code; ten years out, NetBSD or something like RedoxOS may underpin it.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31294"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdam-prod.media.mit.edu%2Fthumb%2F2026%2F07%2F20%2FScreenshot%25202026-07-20%2520at%25209.39.54PM%2520copy.png.1400x1400.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at the MIT Media Lab have introduced a novel computer graphics algorithm that automatically fills arbitrary shapes and typography with interlocking, procedurally generated floral patterns. The method ensures high spatial frequency, planarity, and organic distributions without unwanted component overlaps, tackling classic challenges in ornamental design.</p><p>The system utilizes Poisson disk sampling and Voronoi diagrams to establish geometric scaffolding for vines, leaves, and flowers. Implemented in a custom creative coding language, the program can dynamically decorate custom fonts and render complex video sequences while maintaining natural aesthetic properties.</p>
 <p>Dec 26 · <a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">media.mit.edu</a> | <a href="https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51065904">hacker news</a></p>
-<br clear="all" />
-
-<h2>Moonotype Font Executes Lua Code via Glyph Substitution Without JavaScript</h2>
-<a name="story-31289"><img src="https://wsrv.nl/?url=https%3A%2F%2Fforum.glyphsapp.com%2Fuploads%2Fdefault%2Foptimized%2F3X%2Ff%2Fe%2Ffebebaf7ce89dd364d38b9d6b2c7563af598d68f_2_690x542.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Moonotype is an experimental font that executes a subset of Lua code entirely through OpenType glyph substitution rules during browser text layout. Operating completely without JavaScript, the font processes typed text input and renders the program's computed output directly underneath the characters.</p><p>The project demonstrates complex applications embedded directly into typography, including interactive text-based raycasting simulations and classic snake games. By leveraging standard browser font rendering engines for computation, Moonotype highlights unconventional and creative uses of traditional text formatting specifications in modern web environments.</p>
-<p>Dec 26 · <a href="https://moonotype.jross.dev/">moonotype.jross.dev</a> | <a href="https://lobste.rs/s/ggkpun/moonotype_font_runs_lua">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51058779">hacker news</a></p>
 <br clear="all" />
 
 ---
