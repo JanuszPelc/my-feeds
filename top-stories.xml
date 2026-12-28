@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-28T20:08:00+00:00</updated>
+  <updated>2026-12-28T23:33:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>OpenAI Faces Financial and Strategic Hurdles Ahead of Planned 2027 IPO</title>
+    <link href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&amp;sharetype=gift&amp;token=eb633f90-86cf-4368-ad49-0d7955a5122a&amp;syn-25a6b1a6=1" rel="alternate" />
+    <id>https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&amp;sharetype=gift&amp;token=eb633f90-86cf-4368-ad49-0d7955a5122a&amp;syn-25a6b1a6=1::v242</id>
+    <published>2026-12-28T23:33:00+00:00</published>
+    <updated>2026-12-28T23:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff5eaf63f-e49d-4806-8d6a-3bffb1fd6569.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1">ft.com</a></small></p><hr/><p>OpenAI is facing mounting pressure to cut spending, improve operational efficiency, and accelerate revenue growth as it prepares for an initial public offering in the first half of 2027. The company's recent model releases have underperformed, leading to slowing revenue growth and investor skepticism over its lofty valuation targets.</p><p>To counter these challenges, leadership has prioritized top-line revenue over user growth, exploring expanded advertising, enterprise subscriptions, and custom chip development. However, high infrastructure commitments and fierce competition from rivals like Anthropic continue to strain financial resources, posing significant hurdles for the $1 trillion-plus market debut.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff5eaf63f-e49d-4806-8d6a-3bffb1fd6569.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 23:33 UTC | #31362 | t88</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Disables Claude Desktop Device-Inspection Test After User Backlash</title>
     <link href="https://x.com/addyosmani/status/2137276318526148657" rel="alternate" />

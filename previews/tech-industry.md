@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>OpenAI Faces Financial and Strategic Hurdles Ahead of Planned 2027 IPO</h2>
+<a name="story-31362"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff5eaf63f-e49d-4806-8d6a-3bffb1fd6569.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI is facing mounting pressure to cut spending, improve operational efficiency, and accelerate revenue growth as it prepares for an initial public offering in the first half of 2027. The company's recent model releases have underperformed, leading to slowing revenue growth and investor skepticism over its lofty valuation targets.</p><p>To counter these challenges, leadership has prioritized top-line revenue over user growth, exploring expanded advertising, enterprise subscriptions, and custom chip development. However, high infrastructure commitments and fierce competition from rivals like Anthropic continue to strain financial resources, posing significant hurdles for the $1 trillion-plus market debut.</p>
+<p>Dec 28 · <a href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1">ft.com</a></p>
+<br clear="all" />
+
 <h2>Ukraine&#x27;s Scam Call Center Industry Estimated at $12 Billion</h2>
 <a name="story-31361"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHBncpBZWkAET7Dc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ukraine's illegal scam call center sector has ballooned into a sprawling shadow economy generating an estimated $12 billion annually. This massive underground industry employs up to 60,000 workers, predominantly young people who struggle to find remunerative employment amid the economic pressures of the ongoing war with Russia.</p><p>Operations rely on sophisticated deception techniques to target vulnerable victims across the European Union, the United States, and other international jurisdictions. The rapid proliferation of these fraudulent networks has triggered mounting alarms for both domestic and foreign law enforcement agencies attempting to dismantle entrenched criminal enterprises.</p>
@@ -84,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>China Humanoid Robot Industry Shows Bubble Signs Amid Firm Closures and Growing Shipments</h2>
 <p>China's humanoid robot sector is showing signs of a market bubble, with nearly thirty embodied-intelligence companies closing over the past two years amid intense competition and high capital burn. Despite these closures, the industry is experiencing rapid growth, driven by aggressive production targets and rising commercial interest.</p><p>Analysts project that shipments will exceed 50,000 units in 2026, fueled by optimistic forecasts from financial institutions like Morgan Stanley. However, the high failure rate among startups highlights a looming shakeout as smaller players struggle to sustain operations in a crowded market heavily dominated by prominent frontrunners.</p>
 <p>Dec 25 · <a href="https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4">ft.com</a></p>
-<br clear="all" />
-
-<h2>X Opens Article Publishing to All Users</h2>
-<p>The social media platform X has made its long-form article publishing feature available to all accounts, removing the previous requirement for a paid subscription. This platform update coincides with a redesigned article reader and editor rolling out on iOS, with an Android version planned for release soon.</p><p>Previously restricted to higher-tier subscribers, long-form writing tools can now be utilized by anyone. Although free accounts must still meet strict verification and engagement thresholds to earn creator payouts, the expansion allows a wider audience to produce extended content and potentially build up audience metrics over time.</p>
-<p>Dec 25 · <a href="https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/">digitaltrends.com</a></p>
 <br clear="all" />
 
 ---
