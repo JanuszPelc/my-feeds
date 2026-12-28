@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Windows 3.1 Source Code Leaked on Internet Archive</h2>
 <a name="story-31330"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.design%2Fwp-content%2Fuploads%2F2023%2F12%2Fbanner3_ba834c9c6b-1536x863.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The source code for the IBM OS/2 version of Windows 3.1 has been leaked and published on the Internet Archive. This raw CD dump includes source files for both the operating system and associated applications from the historical era of joint development between Microsoft and IBM.</p><p>IBM's OS/2 operating system originally included a full copy of Windows 3.1 and MS-DOS to allow users to run multiple sessions concurrently. This unexpected release provides a rare look into that legacy code, potentially allowing enthusiasts to study or adapt the classic software for modern hardware.</p>
-<p>Dec 27 · <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">osnews.com</a> | <a href="https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code">archive.org</a> | <a href="https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked">lobsters</a></p>
+<p>Dec 27 · <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">osnews.com</a> | <a href="https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code">archive.org</a> | <a href="https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51046210">hacker news</a></p>
 <br clear="all" />
 
 <h2>Terence Eden Details Thames-Side &#x27;Funeral for Coding&#x27; Ceremony</h2>
