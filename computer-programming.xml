@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Windows 3.1 Source Code Leaked on Internet Archive</title>
+    <link href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/" rel="alternate" />
+    <id>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/::v242</id>
+    <published>2026-12-27T18:44:00+00:00</published>
+    <updated>2026-12-27T18:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.design%2Fwp-content%2Fuploads%2F2023%2F12%2Fbanner3_ba834c9c6b-1536x863.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">osnews.com</a> | <a href="https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code">archive.org</a> | <a href="https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked">lobsters</a></small></p><hr/><p>The source code for the IBM OS/2 version of Windows 3.1 has been leaked and published on the Internet Archive. This raw CD dump includes source files for both the operating system and associated applications from the historical era of joint development between Microsoft and IBM.</p><p>IBM's OS/2 operating system originally included a full copy of Windows 3.1 and MS-DOS to allow users to run multiple sessions concurrently. This unexpected release provides a rare look into that legacy code, potentially allowing enthusiasts to study or adapt the classic software for modern hardware.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.design%2Fwp-content%2Fuploads%2F2023%2F12%2Fbanner3_ba834c9c6b-1536x863.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 00:04 UTC | #31330</small>]]></content>
+  </entry>
+  <entry>
     <title>Terence Eden Details Thames-Side 'Funeral for Coding' Ceremony</title>
     <link href="https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/" rel="alternate" />
     <id>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/::v242</id>
@@ -410,23 +419,5 @@
     <published>2026-12-23T00:08:00+00:00</published>
     <updated>2026-12-23T00:08:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html">futhark-lang.org</a> | <a href="https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with">lobsters</a></small></p><hr/><p>Futhark's size-dependent types permit array dimensions to be derived from expression products, but silent integer overflows can cause dimension calculations to mismatch actual array sizes. Specifically, unflattening a singleton array produced via an overflowed size expression can yield type signatures requiring astronomical element counts.</p><p>To resolve this, the compiler now enforces that an array's total primitive element count must fit within a 64-bit integer. Dynamic runtime checks are inserted into operations like unflatten, array literals, maps, and concatenation, ensuring safety against galactically-sized type signatures without impacting performance on practical workloads.</p><hr/><small>23 Dec 2026, 09:47 UTC | #31081</small>]]></content>
-  </entry>
-  <entry>
-    <title>Aurora Silicon Platform Brings Linux and Windows Support to Apple Silicon Macs</title>
-    <link href="https://aurorasilicon.org/" rel="alternate" />
-    <id>https://aurorasilicon.org/::v242</id>
-    <published>2026-12-23T00:04:00+00:00</published>
-    <updated>2026-12-24T12:00:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Faurorasilicon.org%2Fbrand%2Faurora-silicon-mark.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://aurorasilicon.org/">aurorasilicon.org</a> | <a href="https://news.ycombinator.com/item?id=51006486">hacker news</a></small></p><hr/><p>Aurora Silicon is an open-source project that develops Linux installers and kernel adaptations for Apple Silicon Macs. The platform supports various Linux distributions including Fedora, Debian, NixOS, and its flagship desktop Omarchy, enabling users to utilize native hardware features like displays, speakers, and Wi-Fi.</p><p>In addition to its current Linux distribution capabilities, the project is actively developing specialized drivers to enable direct Windows booting on Apple Silicon hardware. Building upon upstream work, the initiative aims to provide broader alternative operating system support across Mac models ranging from the M1 generation onward.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Faurorasilicon.org%2Fbrand%2Faurora-silicon-mark.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 09:14 UTC | #31078 | h50</small>]]></content>
-  </entry>
-  <entry>
-    <title>Spritely Institute Releases Goblins v0.19.0 with End-to-End Encrypted Relays</title>
-    <link href="https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html" rel="alternate" />
-    <id>https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html::v242</id>
-    <published>2026-12-22T23:55:00+00:00</published>
-    <updated>2026-12-22T23:55:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.collidu.com%2Fmedia%2Fcatalog%2Fproduct%2Fimg1%2F5%2Fb%2F5b2eb9eff7870e8b418d1a0bc79271df940a28bec37ba256e1b28251c92a2655%2Fend-to-end-encryption-slide1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html">spritely.institute</a> | <a href="https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted">lobsters</a></small></p><hr/><p>The Spritely Institute has released version 0.19.0 of its Goblins programming environment, introducing the first usable implementation of a federated, end-to-end encrypted relay network for OCapN. Funded by an NLnet grant, the new relay system utilizes the Noise Protocol to ensure messages remain completely secure from interception or tampering by intermediate relay servers.</p><p>The update also brings significant OCapN protocol updates, a new command-line tool named goblins for easier relay administration, and critical bug fixes. Because the protocol changes are breaking updates, Guile Goblins and Racket Goblins will temporarily fail to interoperate until the Racket implementation is updated to match the latest specifications.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.collidu.com%2Fmedia%2Fcatalog%2Fproduct%2Fimg1%2F5%2Fb%2F5b2eb9eff7870e8b418d1a0bc79271df940a28bec37ba256e1b28251c92a2655%2Fend-to-end-encryption-slide1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 06:50 UTC | #31073</small>]]></content>
   </entry>
 </feed>

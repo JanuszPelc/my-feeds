@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Windows 3.1 Source Code Leaked on Internet Archive</h2>
+<a name="story-31330"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.design%2Fwp-content%2Fuploads%2F2023%2F12%2Fbanner3_ba834c9c6b-1536x863.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The source code for the IBM OS/2 version of Windows 3.1 has been leaked and published on the Internet Archive. This raw CD dump includes source files for both the operating system and associated applications from the historical era of joint development between Microsoft and IBM.</p><p>IBM's OS/2 operating system originally included a full copy of Windows 3.1 and MS-DOS to allow users to run multiple sessions concurrently. This unexpected release provides a rare look into that legacy code, potentially allowing enthusiasts to study or adapt the classic software for modern hardware.</p>
+<p>Dec 27 · <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">osnews.com</a> | <a href="https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code">archive.org</a> | <a href="https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked">lobsters</a></p>
+<br clear="all" />
+
 <h2>Terence Eden Details Thames-Side &#x27;Funeral for Coding&#x27; Ceremony</h2>
 <a name="story-31325"><img src="https://wsrv.nl/?url=https%3A%2F%2Fshkspr.mobi%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2FMourners-Gathered-Salman.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Terence Eden recounts attending a ceremonial funeral for coding held on the banks of the River Thames. Participants gathered to mourn the shifting nature of software development, share personal reflections, and process anxieties regarding the evolving future of technology and their professional identities.</p><p>The event featured traditional elements including a choir, poetry readings, and the dissolution of printed source code into the water. Eden reflects on the lack of formal rituals in the programming community and argues that public ceremonies help workers process professional disruption and technological change.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>C3 Programming Language Releases Version 0.8.7</h2>
 <p>The C3 programming language has released version 0.8.7, introducing an initial static analyzer pass, the $featdef keyword for explicit feature declarations, and parallel module splitting to accelerate debug builds. Slices are now universally passed as a separate pointer and length, altering the low-level calling convention.</p><p>Additional updates include expanded C backend support for MSVC and Tiny C Compiler, the removal of the deprecated float128 type, stricter switch evaluation checks, and numerous new standard library modules. The release additionally implements strict limits on generic instance expansion and improves executable dead-stripping mechanisms.</p>
 <p>Dec 26 · <a href="https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/">c3-lang.org</a> | <a href="https://lobste.rs/s/abnuoo/c3_0_8_7_released">lobsters</a></p>
-<br clear="all" />
-
-<h2>Arjun Hamra Examines the Definition of Quantum Programming Languages</h2>
-<a name="story-31273"><img src="https://wsrv.nl/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F1808.02449%2Fassets%2Ffig%2Fprogramming_model.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Arjun Hamra explores the conceptual boundaries that separate true quantum programming languages from embedded domain-specific languages and standard quantum circuit libraries. Focusing on popular Python-based frameworks like Qwerty, Qrisp, and Qiskit, the essay questions whether specific tools offer a genuine language-level abstraction or merely function as higher-level API wrappers.</p><p>The discussion highlights the practical necessity of hybrid quantum-classical computing, where classical scaffolding controls unitary operations and conditional workflows. While the precise distinction between a language, eDSL, and library remains blurry, the author emphasizes that developing effective computational abstractions matters more than rigid nomenclature for future applications.</p>
-<p>Dec 26 · <a href="https://abhamra.com/blog/what-makes-a-quantum-pl/">abhamra.com</a> | <a href="https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51052017">hacker news</a></p>
 <br clear="all" />
 
 ---
