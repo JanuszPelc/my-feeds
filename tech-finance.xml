@@ -3,9 +3,18 @@
   <title>tech-finance</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml</id>
-  <updated>2026-12-27T08:23:00+00:00</updated>
+  <updated>2026-12-27T22:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
+  <entry>
+    <title>Oracle, Meta, and Nvidia Bond Default Insurance Costs Reach Record Highs</title>
+    <link href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de" rel="alternate" />
+    <id>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de::v242</id>
+    <published>2026-12-27T22:21:00+00:00</published>
+    <updated>2026-12-27T22:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.gulf-times.com%2Fgulftimes%2Fuploads%2Fimages%2F2026%2F05%2F24%2F449570.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de">ft.com</a> | <a href="https://news.ycombinator.com/item?id=51077249">hacker news</a></small></p><hr/><p>The cost of credit default swaps protecting against bond defaults by major technology companies, including Oracle, Meta, and Nvidia, reached record highs in December. This surge reflects mounting investor anxiety regarding the heavy debt burdens and massive capital expenditures required to fund the artificial intelligence infrastructure boom.</p><p>According to Morgan Stanley data cited by the Financial Times, trading volumes in such default insurance expanded more than sixfold over the course of 2026. The dramatic increase highlights growing market hedging activity as hyperscalers issue record volumes of corporate debt to finance unprecedented data center expansions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gulf-times.com%2Fgulftimes%2Fuploads%2Fimages%2F2026%2F05%2F24%2F449570.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 06:28 UTC | #31322 | t53</small>]]></content>
+  </entry>
   <entry>
     <title>Circle Partners With Variational Research in $300 Million Deal</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-22/hyperliquid-rival-teams-up-with-circle-in-300-million-deal" rel="alternate" />
@@ -164,13 +173,5 @@
     <updated>2026-12-21T11:34:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FDN6TMD%2Flos-angeles-california-usa-4th-dec-2013-co-founder-justin-mateen-of-DN6TMD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.forbes.com/sites/aliciapark/2026/12/14/how-tinder-cofounder-justin-mateen-became-silicon-valleys-secret-billionaire-kingmaker/">forbes.com</a></small></p><hr/><p>Documents indicate Tinder co-founder Justin Mateen has accumulated a net worth exceeding one billion dollars, driven largely by early-stage seed investments in more than 130 startups. His portfolio includes high-profile companies such as prediction market Kalshi, payroll platform Deel, and e-commerce firm Whop.</p><p>Operating primarily through his vehicle Jam Fund, Mateen has built a network of prominent tech confidants while maintaining a low profile compared to traditional Silicon Valley venture capitalists. His early bets on disruptive technology and fintech ventures have positioned him as a major behind-the-scenes financial force in the industry.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FDN6TMD%2Flos-angeles-california-usa-4th-dec-2013-co-founder-justin-mateen-of-DN6TMD.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 17:38 UTC | #30879 | t11</small>]]></content>
-  </entry>
-  <entry>
-    <title>ORCA Computing Raises £32M Series B to Expand Photonic Quantum Accelerators in Data Centres</title>
-    <link href="https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/" rel="alternate" />
-    <id>https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/::v242</id>
-    <published>2026-12-21T10:29:00+00:00</published>
-    <updated>2026-12-21T10:29:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/">eu-startups.com</a> | <a href="https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/">orcacomputing.com</a></small></p><hr/><p>London photonic quantum computing firm ORCA Computing has raised £32 million (€38.22 million) in a Series B led by Quantonation and Moulton Goodies, with participation from the National Security Strategic Investment Fund, Verve Ventures, Paeonia and TISI. The company plans to use the capital to deploy more of its PT-3 systems in enterprise data centres.</p><p>The Oxford spinout, founded in 2019, says it has deployed 12 systems worldwide with over 35 enterprise and public sector partners, and launched the PT-3 in October 2026 — the first unit is running alongside NVIDIA systems in London's Digital Realty Innovation Lab. It also recently won a £11.8m UK government ProQure contract and appointed former Sharp Devices Europe MD Graham Cairns as CTO.</p><hr/><small>21 Dec 2026, 16:52 UTC | #30877 | t11</small>]]></content>
   </entry>
 </feed>

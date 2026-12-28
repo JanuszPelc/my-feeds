@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Oracle, Meta, and Nvidia Bond Default Insurance Costs Reach Record Highs</h2>
+<a name="story-31322"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gulf-times.com%2Fgulftimes%2Fuploads%2Fimages%2F2026%2F05%2F24%2F449570.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The cost of credit default swaps protecting against bond defaults by major technology companies, including Oracle, Meta, and Nvidia, reached record highs in December. This surge reflects mounting investor anxiety regarding the heavy debt burdens and massive capital expenditures required to fund the artificial intelligence infrastructure boom.</p><p>According to Morgan Stanley data cited by the Financial Times, trading volumes in such default insurance expanded more than sixfold over the course of 2026. The dramatic increase highlights growing market hedging activity as hyperscalers issue record volumes of corporate debt to finance unprecedented data center expansions.</p>
+<p>Dec 27 · <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de">ft.com</a> | <a href="https://news.ycombinator.com/item?id=51077249">hacker news</a></p>
+<br clear="all" />
+
 <h2>Circle Partners With Variational Research in $300 Million Deal</h2>
 <p>Stablecoin issuer Circle Internet Group is committing $300 million to a strategic partnership with derivatives platform Variational Research. The deal includes a $100 million initial investment in Variational's Series B funding round and will integrate its Omni trading platform onto Circle's Arc blockchain.</p><p>The collaboration aims to establish Omni as the flagship retail venue on the Arc network. Both companies also plan to develop an institutional trading platform next year, expanding their footprint in decentralized finance and competing directly with platforms like Hyperliquid.</p>
 <p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-22/hyperliquid-rival-teams-up-with-circle-in-300-million-deal">bloomberg.com</a> | <a href="https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc">businesswire.com</a></p>
@@ -82,11 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Desert Ant Labs Raises $23 Million in Seed Funding for On-Device AI Models</h2>
 <p>Amsterdam-based startup Desert Ant Labs has raised €21 million, approximately $23 million, in a seed round co-led by Plural and Relentless. The company develops compact, specialized artificial intelligence models designed to run locally on personal devices like phones and laptops rather than relying on cloud data centers.</p><p>Spun out from video editing software maker Detail Technologies, Desert Ant offers eighteen specialized models and its proprietary Ant Kernels execution engine. The startup plans to use the funding to expand its engineering team, increase computing capacity, and scale its device-based flat-fee pricing model for developers.</p>
 <p>Dec 21 · <a href="https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/">fortune.com</a></p>
-<br clear="all" />
-
-<h2>Capital One Agrees to Acquire Cars.com for $993 Million</h2>
-<p>Capital One has agreed to acquire online automotive marketplace Cars.com in an all-cash transaction valued at approximately $993 million, or $17 per share. The acquisition aims to expand Capital One's automotive portfolio, which currently features digital tools like Auto Navigator and Dealer Navigator for car buyers and dealerships.</p><p>Cars.com connects roughly 24 million monthly users with nearly 20,000 dealerships. Following the transaction, CEO Tobi Hartmann is expected to continue leading the platform. The deal, which triggered a significant surge in Cars.com shares, remains subject to customary closing conditions and is anticipated to finalize in early 2027.</p>
-<p>Dec 21 · <a href="https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html">cnbc.com</a> | <a href="https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom">investor.capitalone.com</a></p>
 <br clear="all" />
 
 ---
