@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Slowing and Reversing Heart Aging Through Lifestyle Interventions</h2>
+<a name="story-31373"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F775204%2Foriginal%2Ffile-20261201-62-xkxxng.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Geroscientist Paul D. Chantler examines the biological mechanisms of aging and argues that cardiovascular aging can be slowed or partially reversed. While chronological age indicates time passed, biological age reflects organ health, with arterial stiffening and cardiac thickening serving as early markers of physical decline.</p><p>Although genetics accounts for roughly half of human lifespan variation, lifestyle factors like regular aerobic exercise, proper sleep, and stress management significantly impact healthspan. Cardiorespiratory fitness remains a strong predictor of life expectancy, helping mitigate age-related organ deterioration and reduce the risk of heart failure.</p>
+<p>Dec 28 · <a href="https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117">theconversation.com</a></p>
+<br clear="all" />
+
+<h2>Mathias Klang Examines How Fitness Trackers Substitute Scores for Health Goals</h2>
+<a name="story-31374"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778512%2Foriginal%2Ffile-20261214-62-xe4m28.jpeg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Fitness trackers increasingly replace actual health and well-being goals with quantified metrics like sleep scores, step counts, and recovery indicators. Writing for The Conversation, researcher Mathias Klang argues that these precise numbers create arbitrary pass-fail tests that cause technostress and erode users' trust in their own bodies.</p><p>While wearable devices can initially motivate users to increase physical activity, engagement-driven software relies on streaks and scores to maintain daily usage. This dynamic can lead to obsessive tracking behaviors known as orthosomnia, where individuals prioritize device metrics over personal rest, bodily intuition, and social experiences.</p>
+<p>Dec 28 · <a href="https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>American Historical Association Essay Explores How Writing Leads to Thinking</h2>
 <a name="story-31378"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fengaging-traditional-art-writing-historical-manuscripts-by-candlelight-using-quill-pen-aig58_31965-591980.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An essay published in the American Historical Association’s Perspectives explores the relationship between writing and historical research, arguing that writing is not merely the transcription of preexisting thoughts. Instead, the physical process of drafting prose acts as a cognitive catalyst that generates new insights and crystallizes half-formed ideas.</p><p>The author offers practical guidance for overcoming writer's block during historical projects, advising scholars to avoid excessive note-rereading and focus on steady page generation. Emphasizing that revision and authenticity are central to scholarship, the text calls for greater institutional attention to writing instruction in graduate programs.</p>
@@ -81,17 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31264"><img src="https://wsrv.nl/?url=https%3A%2F%2Fforum.gizadeathstar.com%2Fuploads%2Fdefault%2Foriginal%2F3X%2F6%2Ff%2F6ff65bc465162b7ec6b254c22b53d63f23cbf9cf.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent scientific roundup examines several notable studies, including the discovery of an ultra-large cosmic ring structure, radiocarbon dating that resolves the closure timeline of China's Dunhuang Library Cave, a rise in AI-hallucinated scientific citations, and material analysis of King Tutankhamun's royal chariots.</p><p>These findings leverage advanced technologies such as spectroscopic observations, large language model audits, and non-invasive material testing. Together, they offer new historical chronologies, expose persistent data reliability issues in academic publishing, and present potential challenges to standard cosmological models of the universe.</p>
 <p>Dec 26 · <a href="https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Anthropic&#x27;s Opus 5.6 Used to Spot Nuclear Test Flash in 1968 Apollo 8 Photo</h2>
-<p>Anthropic researcher Nitarshan Rajkumar used the Claude Opus 5.6 artificial intelligence model to examine historical space imagery, identifying what appears to be a Chinese nuclear test flash in a 1968 Apollo 8 photograph. The sequence of frames shows a bright spot near Lop Nur dimming over consecutive images captured from lunar orbit.</p><p>While outside experts have not yet formally reviewed the hypothesis, independent follow-up analysis places the detected flash near the site of China's 1968 hydrogen bomb test. The finding suggests historical archives may contain rare orbital documentation of terrestrial atomic testing, though space agencies have not officially verified the observation.</p>
-<p>Dec 25 · <a href="https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>The Chemistry of Christmas Ham</h2>
-<a name="story-31191"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778586%2Foriginal%2Ffile-20261215-62-7kpp8g.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Preparing a traditional Christmas ham involves a series of chemical transformations driven by salts, smoke, spices, and heat. These processes alter the meat's structure, preserve it against bacterial growth, and create its characteristic flavor profile and pink color through specific compounds.</p><p>Table salt swells protein fibers to produce a juicy texture, whereas sodium nitrite reacts with myoglobin to maintain a pink hue. Additionally, studding the fat cap with clove-derived eugenol and applying sugar-based glazes encourages Maillard reactions and caramelization during baking.</p>
-<p>Dec 24 · <a href="https://theconversation.com/why-is-it-pink-and-why-does-it-smell-like-that-the-chemistry-of-christmas-ham-298875">theconversation.com</a></p>
 <br clear="all" />
 
 ---
