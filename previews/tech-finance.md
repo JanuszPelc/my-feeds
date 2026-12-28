@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>CoinDesk Profile Examines Erik Voorhees&#x27;s Venice AI Platform</h2>
+<p>Bitcoin pioneer Erik Voorhees's privacy-focused artificial intelligence platform, Venice AI, achieved a one-billion-dollar valuation following a July funding round. The platform provides users with access to over two hundred different AI models while emphasizing data privacy and unmonitored digital interactions.</p><p>Venice AI reported substantial revenue growth toward the end of the year, driven by increasing demand for private alternatives to mainstream chatbots. The company distinguishes itself by avoiding data retention on user prompts, positioning the service as a secure option in the rapidly expanding artificial intelligence sector.</p>
+<p>Dec 28 · <a href="https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company">coindesk.com</a></p>
+<br clear="all" />
+
 <h2>Oracle, Meta, and Nvidia Bond Default Insurance Costs Reach Record Highs</h2>
 <a name="story-31322"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gulf-times.com%2Fgulftimes%2Fuploads%2Fimages%2F2026%2F05%2F24%2F449570.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The cost of credit default swaps protecting against bond defaults by major technology companies, including Oracle, Meta, and Nvidia, reached record highs in December. This surge reflects mounting investor anxiety regarding the heavy debt burdens and massive capital expenditures required to fund the artificial intelligence infrastructure boom.</p><p>According to Morgan Stanley data cited by the Financial Times, trading volumes in such default insurance expanded more than sixfold over the course of 2026. The dramatic increase highlights growing market hedging activity as hyperscalers issue record volumes of corporate debt to finance unprecedented data center expansions.</p>
@@ -83,11 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Anthropic Stock Falls in First Nasdaq 100 Session</h2>
 <p>Anthropic shares fell sharply during the company's first trading session as an official member of the Nasdaq 100 Index. The artificial intelligence lab's stock retreated significantly, snapping a robust six-day winning streak that had driven substantial gains in the weeks following its public debut.</p><p>The shares dropped as much as 11% to $138.35, marking their largest intraday decline since late November and potentially setting the worst trading day since the company's initial public offering. Despite the pullback, the stock remains substantially higher overall following recent optimism surrounding upcoming artificial intelligence models.</p>
 <p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Desert Ant Labs Raises $23 Million in Seed Funding for On-Device AI Models</h2>
-<p>Amsterdam-based startup Desert Ant Labs has raised €21 million, approximately $23 million, in a seed round co-led by Plural and Relentless. The company develops compact, specialized artificial intelligence models designed to run locally on personal devices like phones and laptops rather than relying on cloud data centers.</p><p>Spun out from video editing software maker Detail Technologies, Desert Ant offers eighteen specialized models and its proprietary Ant Kernels execution engine. The startup plans to use the funding to expand its engineering team, increase computing capacity, and scale its device-based flat-fee pricing model for developers.</p>
-<p>Dec 21 · <a href="https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/">fortune.com</a></p>
 <br clear="all" />
 
 ---
