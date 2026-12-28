@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-28T07:32:00+00:00</updated>
+  <updated>2026-12-28T09:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>American Historical Association Essay Explores How Writing Leads to Thinking</title>
+    <link href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/" rel="alternate" />
+    <id>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/::v242</id>
+    <published>2026-12-28T09:09:00+00:00</published>
+    <updated>2026-12-28T09:09:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fengaging-traditional-art-writing-historical-manuscripts-by-candlelight-using-quill-pen-aig58_31965-591980.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/">historians.org</a> | <a href="https://news.ycombinator.com/item?id=51081074">hacker news</a></small></p><hr/><p>An essay published in the American Historical Association’s Perspectives explores the relationship between writing and historical research, arguing that writing is not merely the transcription of preexisting thoughts. Instead, the physical process of drafting prose acts as a cognitive catalyst that generates new insights and crystallizes half-formed ideas.</p><p>The author offers practical guidance for overcoming writer's block during historical projects, advising scholars to avoid excessive note-rereading and focus on steady page generation. Emphasizing that revision and authenticity are central to scholarship, the text calls for greater institutional attention to writing instruction in graduate programs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fengaging-traditional-art-writing-historical-manuscripts-by-candlelight-using-quill-pen-aig58_31965-591980.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 17:59 UTC | #31378 | h55</small>]]></content>
+  </entry>
   <entry>
     <title>YouGov Poll Finds Widespread Public Distrust of AI Across Western Nations</title>
     <link href="https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds" rel="alternate" />
@@ -171,14 +180,5 @@
     <updated>2026-12-22T14:01:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2023%2F08%2F404-joseph-01-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/please-stop-talking-to-me-with-ai/">404media.co</a> | <a href="https://news.ycombinator.com/item?id=51006986">hacker news</a></small></p><hr/><p>Joseph Cox, a journalist at 404 Media, details how sources and acquaintances have increasingly sent him AI-generated messages and news tips over secure messaging apps like Signal. He notes that these communications are easily recognizable by their robotic phrasing, distinctive emdashes, and overly formal templates.</p><p>Cox argues that using artificial intelligence to communicate in personal messaging spaces feels dismissive and damages human connection. Although individuals might turn to chatbots out of intimidation or uncertainty, the practice alienates recipients and degrades platforms that were previously free from automated outreach.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2023%2F08%2F404-joseph-01-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 19:13 UTC | #31011</small>]]></content>
-  </entry>
-  <entry>
-    <title>Kirill Bobrov on Filtering Out Tech Industry Hype and Trend-Chasing</title>
-    <link href="https://luminousmen.com/post/the-joy-of-missing-out/" rel="alternate" />
-    <id>https://luminousmen.com/post/the-joy-of-missing-out/::v242</id>
-    <published>2026-12-22T05:43:00+00:00</published>
-    <updated>2026-12-22T05:43:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.thefinancialbrand.com%2Fuploads%2F2024%2F12%2Fhype-cycle-for-artificial-intelligence-2024-620x588.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://luminousmen.com/post/the-joy-of-missing-out/">luminousmen.com</a> | <a href="https://lobste.rs/s/givqzm/joy_missing_out">lobsters</a></small></p><hr/><p>Software engineer Kirill Bobrov argues that constant trend-chasing and consuming online tech content distracts professionals and reduces productivity. He critiques the low signal-to-noise ratio in modern technical media, which is increasingly saturated with rushed commentary, vendor marketing, and low-quality AI-generated spam that quickly becomes outdated.</p><p>Bobrov advises developers to aggressively prune their news feeds, wait weeks before adopting new tools, and rely on personal testing rather than unverified benchmarks. Building technical confidence through direct experimentation helps engineers develop genuine expertise instead of depending on borrowed opinions and social media hype.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.thefinancialbrand.com%2Fuploads%2F2024%2F12%2Fhype-cycle-for-artificial-intelligence-2024-620x588.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 15:59 UTC | #31019</small>]]></content>
   </entry>
 </feed>
