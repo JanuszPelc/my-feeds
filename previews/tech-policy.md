@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Elizabeth Holmes Retains Kasowitz LLP as New Legal Counsel</h2>
+<a name="story-31323"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2022%2F11%2Felizabeth-holmes-sentence-1.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Elizabeth Holmes’ longtime legal counsel, the firm Williams &amp; Connolly, has formally withdrawn from representing her. A newly filed court document indicates that the Theranos founder will instead be represented by Kasowitz through the post-conviction phase of her ongoing legal challenges.</p><p>Holmes is currently attempting to overturn her 2022 fraud conviction, which resulted in an 11-year prison sentence. Her new legal team alleges that prosecutors suppressed critical evidence, including millions of files of blood-test and patient data discovered in a digital account earlier this year.</p>
+<p>Dec 27 · <a href="https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Persian Gulf Nations Face Tighter U.S. AI Chip Controls and Security Challenges</h2>
 <p>Persian Gulf nations are revising their artificial intelligence infrastructure plans following recent regional conflicts, exploring underground data centers and advanced anti-drone defenses. These security measures coincide with tightening United States export controls on advanced semiconductors, which threaten the region's long-term technology ambitions.</p><p>The United Arab Emirates and other regional powers had previously sought expanded access to cutting-edge U.S. processors to build out massive data center projects. However, shifting American regulatory frameworks and heightened geopolitical tensions are complicating hardware procurement and forcing a strategic reassessment of their digital growth.</p>
 <p>Dec 27 · <a href="https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share">nytimes.com</a></p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>United States and China Agree to Six-Month Extension of Trade Truce</h2>
 <p>The United States and China have agreed to a six-month extension of their 2025 trade truce, pushing the expiration date to July 10, 2027. The agreement continues to cap existing tariffs and maintains steady supplies of rare earths and other critical minerals from China to the American market.</p><p>Announced by the Trump administration following recent discussions between President Donald Trump and Chinese leaders, the extension averts immediate trade escalations. The move also accompanies temporary suspensions on certain stricter export rules concerning semiconductor components and corporate affiliates, easing near-term economic tensions.</p>
 <p>Dec 24 · <a href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Texas Attorney General Ken Paxton Announces $125.5 Million Settlements With Roblox and General Motors</h2>
-<a name="story-31136"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.pockettactics.com%2Fwp-content%2Fsites%2Fpockettactics%2F2020%2F10%2Froblox-logo-e1646306978838.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Texas Attorney General Ken Paxton announced $125.5 million in privacy and safety settlements with Roblox and General Motors. Roblox agreed to pay $75 million and implement stricter child safety controls, while General Motors will pay $52.5 million to resolve allegations of unlawfully collecting and selling drivers' personal data.</p><p>The agreements arrive shortly before Paxton leaves office following his Senate election defeat. The Roblox accord addresses lawsuits accusing the platform of exposing children to explicit content, and the General Motors settlement targets invasive vehicle tracking technology. Both companies must significantly reform their operational practices under the terms.</p>
-<p>Dec 24 · <a href="https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/">texastribune.org</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Fugitive Drug Lord Jos Leijdekkers Infiltrates Sierra Leone&#x27;s Cocaine Trade</h2>
+<a name="story-31335"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.sierraleonemonitor.com%2Fwp-content%2Fuploads%2F2026%2F06%2FBolle-Jos-.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Dutch fugitive and international drug kingpin Jos Leijdekkers has allegedly established a massive cocaine trafficking hub in Sierra Leone, operating openly with high-level political protection. Over recent years, Leijdekkers transformed the West African nation into a major transit route for Colombian narcotics destined for Europe.</p><p>Operating under an alias, Leijdekkers reportedly funds state infrastructure, bribes officials, and maintains close ties to the country's political elite, including President Julius Maada Bio. While international authorities increase bounties and investigate the infiltration, local officials have largely avoided addressing the deep narco-capture of the state.</p>
+<p>Dec 27 · <a href="https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country">pulitzercenter.org</a> | <a href="https://news.ycombinator.com/item?id=51072509">hacker news</a></p>
+<br clear="all" />
+
 <h2>Josh Strange Examines Anti-Competitive Restrictions on Frontier AI Models</h2>
 <a name="story-31334"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a recent essay, writer Josh Strange examines how major artificial intelligence labs like Anthropic and OpenAI are implementing restrictive usage policies under the guise of safety. These new rules explicitly ban users from employing frontier models for pre-training or building competing alternatives, effectively pulling up the ladder behind them.</p><p>Strange argues that such anti-competitive measures exacerbate societal divides by concentrating powerful capabilities exclusively within large tech companies and elite partners. He warns that restricting access to advanced language models threatens technological innovation, fosters corporate and government surveillance, and ultimately endangers open-weight models as the last bastion of digital freedom.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31098"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.displate.com%2Fartwork%2F857x1200%2F2025-11-14%2Fc546a984-cc07-44c3-931d-fb7b4a0d77f6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Richard Butler's year-end review of 2026 dinosaur research covers 47 newly named dinosaur types, the scimitar-crested Spinosaurus mirabilis described by Paul Sereno's team from 95-million-year-old Niger rocks, and a Statistical skull-shape method by James Napoli that splits fossils long assigned to Velociraptor mongoliensis into four species, including the new genus Pterolestes fenex.</p><p>Also highlighted are Natural History Museum finds drawn from its own collection — the iguanodontian Paludohadros proudlovii from a 2001 Surrey brick pit, the Isle of Wight predator Invictibellatrix amberina, and a rare Antarctic titanosaur bone — plus an international team's claim in November 2026 to have found red blood cells in a Brazilian dinosaur's bones, and growing machine learning use in trackway identification, including the free DinoTracker app.</p>
 <p>Dec 23 · <a href="https://theconversation.com/dinosaurs-the-best-of-2026-research-299109">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Global Life Sciences Equipment Makers Gain $270 Billion in Market Value Amid AI Drug Discovery Boom</h2>
-<a name="story-31074"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fddc%2Fddc-04-00009%2Farticle_deploy%2Fhtml%2Fimages%2Fddc-04-00009-g003.png%3F1741221389&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Financial Times analysis reveals that 115 global life sciences equipment makers added approximately $270 billion in market value between early April and mid-December. This substantial financial surge was driven primarily by heightened investor enthusiasm surrounding artificial intelligence applications in pharmaceutical research and drug discovery.</p><p>Companies manufacturing essential laboratory instruments, including genetic sequencers and molecular devices, experienced significant valuation growth during this period. This market movement highlights how broader financial enthusiasm for artificial intelligence technologies has expanded deeply into the physical infrastructure supporting biotechnology and advanced medical development.</p>
-<p>Dec 23 · <a href="https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded">ft.com</a></p>
 <br clear="all" />
 
 ---
