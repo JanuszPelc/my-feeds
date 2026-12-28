@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>2Rule Releases TugMultiEffect Version 2.1</h2>
+<a name="story-31350"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscreenshot_2023-05-09_at_19_19_46.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>2Rule has updated TugMultiEffect to version 2.1, introducing new feedback loop capabilities, cable time delays, and modulation options for cable level and time. The modular multi-effect plug-in lets users arrange effects on a canvas and wire them together instead of relying on a traditional linear signal chain.</p><p>The update adds six new factory presets, bringing the total to twenty, and includes bug fixes for the pitch shifter and high sample rate processing behaviors. Users should note that existing projects utilizing the pitch shifter's semi knob or certain effects at sample rates of 88.2 kHz and above may sound different following the update.</p>
+<p>Dec 27 · <a href="https://www.kvraudio.com/news/2rule-updates-tugmultieffect-to-v2-1-70859?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70859">kvraudio.com</a> | <a href="https://tugrulakyuz.gumroad.com/l/vppufb">tugrulakyuz.gumroad.com</a></p>
+<br clear="all" />
+
 <h2>HoRNet Releases RhyGenerator One MK2 Free MIDI Rhythm Generator</h2>
 <a name="story-31269"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhornet-rhygenerator-one-mk2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>HoRNet Plugins has released RhyGenerator One MK2, a permanently free MIDI rhythm generator and sequencer plugin. The software allows users to configure steps and hits to produce even Euclidean patterns, shift cycles, or manually edit individual steps and accents using a custom mode.</p><p>The application supports note, controller, arpeggio, and chord outputs, operating on a single MIDI channel synchronized with the host transport. Available in VST3, AU, and AAX formats, version 2.0.0 is compatible with Windows 10 and macOS 10.15 or later, including standalone operation options.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31182"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FFXLv9EipK2M%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fracture Sounds has released Blueprint: Angelic Choir, a free vocal ensemble instrument designed for the free Kontakt 8 Player. The library features the voices of eight sopranos and altos performing sustained vowels in 'Ohh' and 'Ahh' articulations across two dynamic layers.</p><p>The instrument includes three distinct atmosphere layers named Soul, Relic, and Radiance, along with onboard controls for dynamics, colour, stereo width, and reverb. This release marks the 30th entry in the developer's Blueprint series of free virtual instruments.</p>
 <p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/fracture-sounds-blueprint-angelic-choir/">bedroomproducersblog.com</a> | <a href="https://fracturesounds.com/product/blueprint-angelic-choir/">fracturesounds.com</a></p>
-<br clear="all" />
-
-<h2>Karanyi Sounds Offers Polyscape Analogue MK2 Free for Limited Time</h2>
-<a name="story-31183"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdawplugins.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fpolyscape-analogue-mk2.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Karanyi Sounds is currently offering its Polyscape Analogue MK2 virtual synthesizer plugin for free for a limited time. Normally retailing for a fee, the instrument can be obtained at no cost by applying a specific promotional discount code during checkout on the developer's official online store.</p><p>Polyscape Analogue MK2 is designed for creating lush pads, keys, basses, and cinematic soundscapes by layering rare analog and modular hardware synth sources. The plugin features multiple synth modules, a dedicated sub layer, vintage DSP effects, a preset browser with tags, and a fully resizable user interface.</p>
-<p>Dec 24 · <a href="https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/">bedroomproducersblog.com</a> | <a href="https://karanyisounds.com/products/polyscape-analogue-mk2">karanyisounds.com</a></p>
 <br clear="all" />
 
 ---
