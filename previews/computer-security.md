@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Chinese State-Owned Banks Plan 2027 Cybersecurity Budget Increases to Counter AI Hacking</h2>
+<a name="story-31353"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.penligent.ai%2Fhackinglabs%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage-197.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>China's largest state-owned banks plan to raise their cybersecurity budgets by 10% to 15% for the year 2027. These funding increases aim to defend core financial infrastructure against sophisticated AI-assisted hacking techniques, overhaul existing encryption standards, and upgrade overall digital defense capabilities across the banking sector.</p><p>The budget expansions reflect mounting concerns within the financial industry regarding automated cyber threats and advanced digital attacks. Major institutions are prioritizing advanced technological defenses to secure their proprietary networks and customer data heading toward the upcoming operational period amid rising global risks.</p>
+<p>Dec 28 · <a href="https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Global Energy Storage Market Experiences Record Growth in 2026</h2>
 <a name="story-31367"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.shutterstock.com%2Fshutterstock%2Fphotos%2F1992470396%2Fdisplay_1500%2Fstock-photo-periodic-table-of-element-sodium-1992470396.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The global energy storage sector experienced record expansion in 2026, with installations projected to reach nearly 500 gigawatt-hours. Although lithium-ion batteries continue to dominate over ninety percent of the market, alternative long-duration chemistries are beginning to emerge and scale up for commercial deployment.</p><p>New technologies such as sodium-ion, iron-air, flow batteries, and thermal storage are addressing lithium-ion's duration limitations by providing power for dozens or hundreds of hours. These alternatives aim to support data centers, heavy industry, and high-penetration renewable grids as demand surges toward the end of the decade.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Freenet Project Releases Version 1.0</h2>
 <p>The Freenet project has released version 1.0 of its decentralized network, designed as a serverless replacement for the World Wide Web. Operating through a collective of user nodes that provide bandwidth and storage, the platform enables developers to deploy real-time applications whose capacity scales with network demand.</p><p>Following a year of live testing, bug fixes, and performance tuning, the 1.0 release establishes a formal commitment to application backwards compatibility. Various community-built applications, including group chats, forums, and games, are currently active on the network, with discovery facilitated through the Atlas directory service.</p>
 <p>Dec 25 · <a href="https://freenet.org/about/news/freenet-1-0/">freenet.org</a> | <a href="https://news.ycombinator.com/item?id=51052051">hacker news</a></p>
-<br clear="all" />
-
-<h2>Coinbase Confirms Deposit Processing Bug and Corporate Fund Theft on Christmas Day</h2>
-<a name="story-31225"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Farticle-covers%2F2026%2F12%2F01MAPMW810E87ATTZJXF30J2Y0%2Fafa89c28-d78f-4b02-a8bd-21a62952a294.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Coinbase confirmed that attackers exploited a deposit processing bug on Christmas Day, resulting in the theft of corporate cash. The cryptocurrency exchange stated that the vulnerability has already been patched and emphasized that customer accounts and internal systems remained completely unaffected throughout the incident.</p><p>The confirmation followed blockchain tracking data highlighting approximately $80 million in withdrawals from the exchange, predominantly in stablecoins and wrapped bitcoin. Analysts noted that the drained funds were subsequently converted into Ether and Dai across multiple blockchain transactions shortly after the exploit.</p>
-<p>Dec 25 · <a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe">cointelegraph.com</a> | <a href="https://x.com/CoinbaseSupport/status/2136434487609184487">x.com</a> | <a href="https://news.ycombinator.com/item?id=51049880">hacker news</a></p>
 <br clear="all" />
 
 ---
