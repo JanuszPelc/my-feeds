@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Global Energy Storage Market Experiences Record Growth in 2026</h2>
+<a name="story-31367"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.shutterstock.com%2Fshutterstock%2Fphotos%2F1992470396%2Fdisplay_1500%2Fstock-photo-periodic-table-of-element-sodium-1992470396.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The global energy storage sector experienced record expansion in 2026, with installations projected to reach nearly 500 gigawatt-hours. Although lithium-ion batteries continue to dominate over ninety percent of the market, alternative long-duration chemistries are beginning to emerge and scale up for commercial deployment.</p><p>New technologies such as sodium-ion, iron-air, flow batteries, and thermal storage are addressing lithium-ion's duration limitations by providing power for dozens or hundreds of hours. These alternatives aim to support data centers, heavy industry, and high-penetration renewable grids as demand surges toward the end of the decade.</p>
+<p>Dec 28 · <a href="https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Insecure RSA Keys Found in China&#x27;s Passport-Issuing Certificates</h2>
 <a name="story-31385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthedailycpec.com%2Fwp-content%2Fuploads%2F2025%2F04%2F640-9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Hanno Böck discovered significant cryptographic vulnerabilities in the RSA keys used for China's passport-issuing certificates. Specifically, 20 certificates are vulnerable to Fermat factorization, while 38 certificates share prime factors identifiable via greatest common divisor calculations, allowing attackers to recover the private keys.</p><p>Böck additionally identified a North Korean passport certificate affected by the ROCA vulnerability and discovered broken certificate revocation list URLs on International Civil Aviation Organization servers. Following his disclosure, the international body added the compromised certificates to a revocation list, and the keys were published in a repository.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31225"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3-images.ctmedia.io%2Fmedia%2Farticle-covers%2F2026%2F12%2F01MAPMW810E87ATTZJXF30J2Y0%2Fafa89c28-d78f-4b02-a8bd-21a62952a294.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Coinbase confirmed that attackers exploited a deposit processing bug on Christmas Day, resulting in the theft of corporate cash. The cryptocurrency exchange stated that the vulnerability has already been patched and emphasized that customer accounts and internal systems remained completely unaffected throughout the incident.</p><p>The confirmation followed blockchain tracking data highlighting approximately $80 million in withdrawals from the exchange, predominantly in stablecoins and wrapped bitcoin. Analysts noted that the drained funds were subsequently converted into Ether and Dai across multiple blockchain transactions shortly after the exploit.</p>
 <p>Dec 25 · <a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe">cointelegraph.com</a> | <a href="https://x.com/CoinbaseSupport/status/2136434487609184487">x.com</a> | <a href="https://news.ycombinator.com/item?id=51049880">hacker news</a></p>
-<br clear="all" />
-
-<h2>Korea Customs Service Reports Suspected AI Hack Exposing Traveler Data</h2>
-<a name="story-31220"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2F2K6P8WE%2Fkorean-peninsula-region-political-map-peninsular-region-korea-in-east-asia-divided-between-the-2-countries-north-and-south-korea-2K6P8WE.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Korea Customs Service announced that a suspected AI-powered cyberattack breached its online traveler declaration system, potentially exposing the personal data of approximately 860,000 individuals. The agency detected the abnormal access and blocked it, noting that the compromised records include accumulated data spanning roughly five years.</p><p>The incident highlights growing concerns over advanced cyber threats targeting government portals in South Korea. Officials are investigating the full scope of the breach to determine the exact extent of the leaked information, which includes names and partial passport numbers of affected travellers.</p>
-<p>Dec 25 · <a href="https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/">reuters.com</a></p>
 <br clear="all" />
 
 ---

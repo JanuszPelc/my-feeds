@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>404 Media Documents Riso Printing Process Behind Its ICE Surveillance Zine</h2>
+<a name="story-31365"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FCleanShot-2026-12-27-at-7.58.20-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>404 Media cofounder Jason Koebler published a short documentary showing how the outlet's first print product — a zine about the surveillance technology powering ICE's mass deportation campaign — was produced on a risograph printer. Karina Richardson of Punch Kiss Press in Los Angeles printed, assembled, stapled, and folded roughly 3,700 copies over several weeks.</p><p>The piece also explains riso printing: Riso Kagaku duplicators lay one soy-based ink color per pass, allowing screen-printing-style color layering, with semi-transparent inks that produce deliberate-looking misregistration and smudges, making every copy slightly different. Richardson says the process attracts an "anti-AI" crowd. The print run sold out; a digital version remains free, and Koebler says he wants more in-person reporting, video, and print in 2027.</p>
+<p>Dec 28 · <a href="https://www.404media.co/how-we-made-a-riso-printed-zine/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Game of Trees Moved to OpenBSD Base System</h2>
 <a name="story-31379"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.redd.it%2Fl440euw9oofx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Game of Trees, a version control system prioritizing simplicity and ease of use over flexibility, has been imported into the OpenBSD base system. Following suggestions from core developers, all client and server programs are now built by default as part of the operating system core.</p><p>With this integration, the standalone devel/got port and its packages are being removed from the ports tree. Future development will occur directly within the OpenBSD CVS repository, with changes subsequently synced to the official got.git project for upstream releases and ports.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31309"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffastly.jsdelivr.net%2Fgh%2Fbucketio%2Fimg1%40main%2F2026%2F05%2F22%2F1779441295473-36a6a650-abc4-4ff2-997e-21bdb828bd61.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In an analytical essay, author Grey Fon argues that the Rust programming language project's official LLM usage policy fails to resolve underlying community conflicts or effectively manage artificial intelligence-generated contributions. Fon contends that the policy merely codifies existing informal practices without changing the reality of low-effort LLM code submissions or easing the burden on maintainers.</p><p>The article explores how committee-designed rules and policy gaps lead to operational inconsistencies. It notes that while broad policy declarations struggle to curb unprompted LLM contributions, repository-level configurations like agent instruction files can successfully encourage developers to reconsider automated tool usage and engage directly with the project.</p>
 <p>Dec 27 · <a href="https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/">txt.ltdk.xyz</a> | <a href="https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51074176">hacker news</a></p>
-<br clear="all" />
-
-<h2>Steve Krouse Introduces Fabric Protocol for Malleable Software</h2>
-<a name="story-31307"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstevekrouse.com%2Fimages%2Ffabric-features-4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer Steve Krouse has introduced Fabric, an experimental open-source protocol and runtime designed for collaborative, malleable web applications. The system enables users to view, edit, version-control, and fork web pages directly within the browser while maintaining sandboxed security and supporting automated agent interactions.</p><p>Fabric features a minimalist core and a pluggable architecture supporting features like real-time comments, undo history, and pull requests managed by artificial intelligence agents. Krouse migrated multiple personal apps and websites to the protocol, allowing external users and autonomous agents to propose changes safely via structured endpoints.</p>
-<p>Dec 27 · <a href="https://stevekrouse.com/fabric">stevekrouse.com</a> | <a href="https://lobste.rs/s/qfjprq/protocol_for_malleable_software">lobsters</a></p>
 <br clear="all" />
 
 ---
