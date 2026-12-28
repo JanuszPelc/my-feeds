@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
   <entry>
+    <title>Josh Strange Examines Anti-Competitive Restrictions on Frontier AI Models</title>
+    <link href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/" rel="alternate" />
+    <id>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/::v242</id>
+    <published>2026-12-27T19:35:00+00:00</published>
+    <updated>2026-12-27T19:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">joshstrange.com</a> | <a href="https://news.ycombinator.com/item?id=51074546">hacker news</a></small></p><hr/><p>In a recent essay, writer Josh Strange examines how major artificial intelligence labs like Anthropic and OpenAI are implementing restrictive usage policies under the guise of safety. These new rules explicitly ban users from employing frontier models for pre-training or building competing alternatives, effectively pulling up the ladder behind them.</p><p>Strange argues that such anti-competitive measures exacerbate societal divides by concentrating powerful capabilities exclusively within large tech companies and elite partners. He warns that restricting access to advanced language models threatens technological innovation, fosters corporate and government surveillance, and ultimately endangers open-weight models as the last bastion of digital freedom.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 01:30 UTC | #31334</small>]]></content>
+  </entry>
+  <entry>
     <title>Gamay Rangers and Scientists Collaborate on Marine Research in Sydney</title>
     <link href="https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923" rel="alternate" />
     <id>https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923::v242</id>
@@ -172,14 +181,5 @@
     <updated>2026-12-22T10:52:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsimmsreeve.com%2Fjoe-reeve.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://simmsreeve.com/blog/lucky/">simmsreeve.com</a> | <a href="https://news.ycombinator.com/item?id=50991352">hacker news</a></small></p><hr/><p>Joe Reeve’s essay reflects on the historical contingencies and public funding structures that enabled the development of large language models and artificial intelligence. He argues that humanity is fortunate that decades of technological, legal, and cultural milestones aligned to make thinking computers possible.</p><p>The author highlights critical factors such as public scientific research sharing, GPU advancements driven by computer games, and open-source collaboration. He concludes by expressing concern over potential industry decisions that could jeopardize future progress.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsimmsreeve.com%2Fjoe-reeve.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 02:10 UTC | #30966 | h75</small>]]></content>
-  </entry>
-  <entry>
-    <title>Stacey Henderson Analyzes Prospects for New Zealand National Astronaut Program</title>
-    <link href="https://theconversation.com/kiwis-in-space-is-it-time-new-zealand-had-its-own-astronauts-297388" rel="alternate" />
-    <id>https://theconversation.com/kiwis-in-space-is-it-time-new-zealand-had-its-own-astronauts-297388::v242</id>
-    <published>2026-12-21T19:13:00+00:00</published>
-    <updated>2026-12-21T19:13:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fkete-ta-rnz.vercel.app%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--w3H3rZKR--%2F4KSYPTU_NZ_team_launch_jpg%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/kiwis-in-space-is-it-time-new-zealand-had-its-own-astronauts-297388">theconversation.com</a></small></p><hr/><p>Legal scholar Stacey Henderson examines whether New Zealand should establish a national astronaut program as commercial human spaceflight expands. While private space companies provide new pathways to orbit, the author argues that sending nationally sponsored astronauts requires clear scientific objectives rather than serving merely as expensive national branding.</p><p>The piece highlights significant financial hurdles, strict medical and technical requirements, and gaps in New Zealand's legal framework regarding human spaceflight. Henderson suggests the government commission a feasibility study to determine if crewed missions deliver superior outcomes compared to satellites or Earth-based research before committing public funds.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fkete-ta-rnz.vercel.app%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--w3H3rZKR--%2F4KSYPTU_NZ_team_launch_jpg%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>22 Dec 2026, 00:36 UTC | #30946</small>]]></content>
   </entry>
 </feed>

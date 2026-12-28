@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Josh Strange Examines Anti-Competitive Restrictions on Frontier AI Models</h2>
+<a name="story-31334"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a recent essay, writer Josh Strange examines how major artificial intelligence labs like Anthropic and OpenAI are implementing restrictive usage policies under the guise of safety. These new rules explicitly ban users from employing frontier models for pre-training or building competing alternatives, effectively pulling up the ladder behind them.</p><p>Strange argues that such anti-competitive measures exacerbate societal divides by concentrating powerful capabilities exclusively within large tech companies and elite partners. He warns that restricting access to advanced language models threatens technological innovation, fosters corporate and government surveillance, and ultimately endangers open-weight models as the last bastion of digital freedom.</p>
+<p>Dec 27 · <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">joshstrange.com</a> | <a href="https://news.ycombinator.com/item?id=51074546">hacker news</a></p>
+<br clear="all" />
+
 <h2>Gamay Rangers and Scientists Collaborate on Marine Research in Sydney</h2>
 <a name="story-31318"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776142%2Foriginal%2Ffile-20261204-62-del8vt.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Indigenous Gamay Rangers and university scientists are conducting joint marine research off the coast of Sydney, collecting seawater samples near Brown's Mountain. The team uses environmental DNA (eDNA) sampling to detect local marine biodiversity, tracking species like humpback whales and dolphins without needing direct visual sightings.</p><p>This ongoing collaboration supports long-term marine conservation and provides hands-on research experience for the Gamay Ranger team. Integrating traditional Indigenous knowledge systems with modern scientific methods helps communities manage Sea Country, inform policy decisions, and better understand how coastal ecosystems respond to environmental pressures like climate change.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31074"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fddc%2Fddc-04-00009%2Farticle_deploy%2Fhtml%2Fimages%2Fddc-04-00009-g003.png%3F1741221389&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Financial Times analysis reveals that 115 global life sciences equipment makers added approximately $270 billion in market value between early April and mid-December. This substantial financial surge was driven primarily by heightened investor enthusiasm surrounding artificial intelligence applications in pharmaceutical research and drug discovery.</p><p>Companies manufacturing essential laboratory instruments, including genetic sequencers and molecular devices, experienced significant valuation growth during this period. This market movement highlights how broader financial enthusiasm for artificial intelligence technologies has expanded deeply into the physical infrastructure supporting biotechnology and advanced medical development.</p>
 <p>Dec 23 · <a href="https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded">ft.com</a></p>
-<br clear="all" />
-
-<h2>SpaceX Recovers Starship Booster and Spacecraft Together for First Time</h2>
-<p>SpaceX successfully recovered both the Super Heavy booster and the Starship spacecraft during its sixteenth test flight, marking the first time the company has retrieved both components of the launch system together. The booster was caught by the launch tower in Texas, while the upper stage returned after an orbital flight.</p><p>The milestone advances SpaceX’s objective of achieving full and rapid reusability to drastically reduce spaceflight costs. However, achieving operational reusability will require demonstrating that previously flown vehicles can launch again with minimal refurbishment, alongside verifying the spacecraft's payload capacity for future commercial and lunar missions.</p>
-<p>Dec 22 · <a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/">techcrunch.com</a> | <a href="https://www.spacex.com/launches/starship-flight-16">spacex.com</a> | <a href="https://news.ycombinator.com/item?id=51012156">hacker news</a></p>
 <br clear="all" />
 
 ---
