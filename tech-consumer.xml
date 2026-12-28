@@ -3,9 +3,17 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-27T08:09:00+00:00</updated>
+  <updated>2026-12-28T09:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Love and Deepspace Surpasses One Billion Dollars in Player Spending</title>
+    <link href="https://www.bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE4OTI0NSwiZXhwIjoxNzk4Nzk0MDQ1LCJhcnRpY2xlSWQiOiJUUUg0NFRLR1pBSk0wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.DxPZhQgHiIbc8SmE1bAlDFDQKTrgJO2oCcEj_P1MvSE&amp;utm_source=reddit&amp;utm_medium=social&amp;utm_content=business&amp;utm_campaign=giftlink" rel="alternate" />
+    <id>https://www.bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE4OTI0NSwiZXhwIjoxNzk4Nzk0MDQ1LCJhcnRpY2xlSWQiOiJUUUg0NFRLR1pBSk0wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.DxPZhQgHiIbc8SmE1bAlDFDQKTrgJO2oCcEj_P1MvSE&amp;utm_source=reddit&amp;utm_medium=social&amp;utm_content=business&amp;utm_campaign=giftlink::v242</id>
+    <published>2026-12-28T09:06:00+00:00</published>
+    <updated>2026-12-28T09:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE4OTI0NSwiZXhwIjoxNzk4Nzk0MDQ1LCJhcnRpY2xlSWQiOiJUUUg0NFRLR1pBSk0wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.DxPZhQgHiIbc8SmE1bAlDFDQKTrgJO2oCcEj_P1MvSE&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink">bloomberg.com</a></small></p><hr/><p>AppMagic estimates that players of the Chinese otome romance game Love and Deepspace have surpassed one billion dollars in total spending. The mobile title has achieved massive financial success alongside a growing cultural trend where users transform fictional game characters into customized artificial intelligence chatbots.</p><p>These virtual romantic companions provide women with emotional connection and intimacy without the friction and compromises of real-life relationships. This phenomenon highlights a broader shift in technology, showing how consumers increasingly turn to generative artificial intelligence for personalized companionship and interactive digital experiences.</p><hr/><small>28 Dec 2026, 16:17 UTC | #31346 | t11</small>]]></content>
+  </entry>
   <entry>
     <title>Research Examines How Open-Ended Play Helps Stressed Adults Turn to Toys</title>
     <link href="https://theconversation.com/stressed-adults-are-turning-to-toys-heres-the-type-of-play-that-actually-helps-according-to-research-298667" rel="alternate" />
@@ -171,14 +179,5 @@
     <published>2026-12-21T01:05:00+00:00</published>
     <updated>2026-12-21T01:05:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.youtube.com/watch?v=vgLJN18-FWI">youtube.com</a> | <a href="https://spectralorbit.com/blog/satelital_game_engine">spectralorbit.com</a> | <a href="https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my">lobsters</a></small></p><hr/><p>Solo developer Miguel Dorta details the seven-year process of building a custom C++ game engine from scratch for his rule-discovery puzzle game, Satelital. Driven by a desire to understand computer graphics and game technology fundamentals, he constructed his own platform layer, integrated OpenGL and Vulkan, and developed custom level editors.</p><p>Throughout development, Dorta replaced standard library components to improve compile times, implemented live shader reloading to accelerate iteration, and utilized ray marching to achieve a 3D aesthetic using 2D assets. Facing hardware compatibility challenges and performance bottlenecks on integrated GPUs, he optimized his shaders to target the Steam Deck at stable frame rates.</p><hr/><small>21 Dec 2026, 08:03 UTC | #30880</small>]]></content>
-  </entry>
-  <entry>
-    <title>AlphaTheta HDJ-F9 Headphones Reviewed</title>
-    <link href="https://musictech.com/reviews/dj/alphatheta-hdj-f9-headphones/" rel="alternate" />
-    <id>https://musictech.com/reviews/dj/alphatheta-hdj-f9-headphones/::v242</id>
-    <published>2026-12-20T21:09:00+00:00</published>
-    <updated>2026-12-20T21:09:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Falphatheta-hdj-f9-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://musictech.com/reviews/dj/alphatheta-hdj-f9-headphones/">musictech.com</a> | <a href="https://alphatheta.com/en/information/hdj-f9-professional-on-ear-wireless-dj-headphones/">alphatheta.com</a></small></p><hr/><p>The AlphaTheta HDJ-F9 headphones combine professional performance with lifestyle features, retailing for £329. Built around low-latency SonicLink wireless technology and Bluetooth, they offer robust aluminium and silicone construction, fast charging, and powerful 40mm drivers designed for energetic, punchy monitoring in busy club environments.</p><p>However, drawbacks include a lack of active noise cancellation, limited earcup flexibility, and a 2.5mm wired connection. Furthermore, users lacking native SonicLink gear must purchase a separate transmitter, making an already expensive system difficult to recommend universally until compatibility widens and prices decrease.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmusictech.com%2Fwp-content%2Fuploads%2F2026%2F12%2Falphatheta-hdj-f9-hero%402000x1500.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>21 Dec 2026, 02:21 UTC | #30846</small>]]></content>
   </entry>
 </feed>
