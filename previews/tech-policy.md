@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Anthropic Disables Claude Desktop Device-Inspection Test After User Backlash</h2>
+<a name="story-31351"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdevio2024-media.developers.io%2Fimage%2Fupload%2Ff_auto%2Fq_auto%2Fv1776066284%2F2026%2F04%2F13%2Fexgz2fmglwki5h4e4622.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic has disabled a hidden device-inspection module in the Claude Desktop application following user discoveries and criticism regarding data collection. The company stated that the component, known internally as Umber Finch, was deployed as a temporary test aimed at identifying account farms and unauthorized service resellers.</p><p>Security researchers previously found that the bundled module was capable of scanning numerous system details, sparking intense privacy backlash and malware comparisons. Anthropic clarified that the mechanism did not read user chat logs, and the company has since removed the controversial code from recent application builds.</p>
+<p>Dec 28 · <a href="https://x.com/addyosmani/status/2137276318526148657">x.com</a></p>
+<br clear="all" />
+
 <h2>United States Launches Military Strikes Against Cuba</h2>
 <p>The United States military launched precision airstrikes against targets in Havana, Cuba, focusing on military facilities and naval infrastructure associated with the nation's drone and missile programs. President Donald Trump described the military operation as a complete success, while Cuban authorities condemned the action as an unprovoked escalation.</p><p>The strikes mark a dramatic escalation in geopolitical tensions between Washington and Havana following weeks of mounting military pressure. Lawmakers offered mixed reactions in Congress, and international observers expressed concern over potential further armed conflicts as the administration signaled that additional operations remain possible.</p>
 <p>Dec 28 · <a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51084326">hacker news</a></p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Governor Kathy Hochul Signs Responsible Data Center Development Act in New York</h2>
 <p>New York Governor Kathy Hochul has signed the Responsible Data Center Development Act, establishing some of the strictest regulations in the nation for large-scale data centers. The new law imposes an extended moratorium through 2027 on hyperscale facilities while creating rigorous oversight to manage surging electricity demands from artificial intelligence technology.</p><p>Under the legislation, developers must cover the costs associated with their heavy energy consumption, utilize renewable power sources, and provide financial contributions to host communities. The agreement balances economic growth with environmental protections, ensuring that local municipalities retain a voice in approving massive digital infrastructure projects across the state.</p>
 <p>Dec 24 · <a href="https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html">nytimes.com</a> | <a href="https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law">governor.ny.gov</a></p>
-<br clear="all" />
-
-<h2>Pentagon Releases New Cyber Strategy Emphasizing Offensive Operations and Private Contractors</h2>
-<a name="story-31188"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.c4isrnet.com%2Fresizer%2Fv2%2FR5ZRKE3IEJBCRBDNEPEAOOED2Y.jpg%3Fauth%3Df35276a45914098c236f7938dceef03f22df9b018a1ac0f908d8eae1e4c59ec9%26width%3D3694%26height%3D2463&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Pentagon released a new cyber strategy aiming to more aggressively leverage digital weapons and integrate private contractors more deeply into offensive operations. The framework introduces procurement models like “Cyber Effects as a Service” to buy specific mission outcomes rather than relying solely on traditional military equipment.</p><p>The strategy reflects an evolving approach to modern warfare, treating cyberspace as an active warfighting domain where commercial capabilities play a central role. Officials emphasize building stronger public-private partnerships to counter sophisticated adversaries, while navigating complex policy questions regarding operational oversight and accountability in military campaigns.</p>
-<p>Dec 24 · <a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share">nytimes.com</a> | <a href="https://media.defense.gov/2026/Dec/24/2004050210/-1/-1/1/2026-CYBER-STRATEGY-UNCLASSIFIED-SUMMARY.PDF">media.defense.gov</a></p>
 <br clear="all" />
 
 ---
