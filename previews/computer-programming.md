@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Meli Terminal Email Client Details Git Patch Workflows</h2>
+<a name="story-31436"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmeli-email.org%2Fimages%2Fposts%2F2026-12-28-Patch-workflow%2Fbat_highlight.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Meli version 0.9.0 introduces several configuration and command tips for handling git email patch workflows directly inside the terminal email client. Users can apply patches using git am without leaving the application, syntax highlight diffs with external pagers like bat, and distinguish mailing list threads where they are copied.</p><p>Additional features include customizing subject prefix highlighting in mailbox listings and importing single emails or entire threads directly from public-inbox servers like lore.kernel.org using built-in commands or the meli command-line interface tools. These enhancements streamline patch-based development workflows within terminal environments, reducing friction for developers managing email-centric projects.</p>
+<p>Dec 29 · <a href="https://meli-email.org/posts/2026-12-28-Patch-workflow.html">meli-email.org</a> | <a href="https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli">lobsters</a></p>
+<br clear="all" />
+
 <h2>Syntax Simplified HTML Cheat Sheet</h2>
 <a name="story-31422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb3%2Ffa%2F72%2Fb3fa729f2820e18ee419b6cc0a22011c.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>This HTML reference guide outlines essential elements for web development, spanning layout structures, head tags, text formatting, lists, tables, and form inputs. It covers media elements like audio and video, scripting support, and the Document Object Model tree structure.</p><p>Additional sections detail metadata attributes, http-equiv directives, Open Graph tags, and comprehensive lists of global and element-specific attributes with their accepted values. The resource serves as a quick-reference tool for developers looking up syntax and tags.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbs.dreamstime.com%2Fz%2Fcreative-coding-html-language-wallpaper-web-developer-programming-concept-295462743.jpg%3Fw%3D992&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Lingdong Huang from the MIT Media Lab's Future Sketches Group has introduced Dither, a programming language designed specifically for creative coding across web and native platforms. The language features a choice of interpreted or compiled execution, automatic variable type inference, and built-in vector math.</p><p>Dither's standard libraries are focused on efficiently rendering pixels and audio, offering modular support for 2D drawing, 3D graphics, and GPU shader compilation. Developers can utilize an online block-based editor or test examples interactively through an in-browser development environment.</p>
 <p>Dec 27 · <a href="https://dither-lang.netlify.app/">dither-lang.netlify.app</a> | <a href="https://lobste.rs/s/8skmvv/dither_programming_language">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51070142">hacker news</a></p>
-<br clear="all" />
-
-<h2>TinyApps.org Software Catalog and Archive</h2>
-<a name="story-31340"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftinyapps.org%2Fscreenshots%2Foffbyone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TinyApps.org functions as a long-running online repository and catalog dedicated to lightweight, compact software applications primarily designed for the Windows operating system. The platform organizes tools into various categories, including networking, text processing, graphics, system utilities, file management, and legacy Palm OS and macOS environments.</p><p>Originally established as a directory of minimalist programs, the site now operates primarily as an irregular technology blog and document vault. Visitors can navigate the extensive collection using an integrated search engine or browse specialized sections tailored to specific utility types and vintage computing platforms.</p>
-<p>Dec 27 · <a href="https://tinyapps.org/">tinyapps.org</a> | <a href="https://news.ycombinator.com/item?id=51073734">hacker news</a></p>
 <br clear="all" />
 
 ---

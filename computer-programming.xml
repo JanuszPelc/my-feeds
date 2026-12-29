@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Meli Terminal Email Client Details Git Patch Workflows</title>
+    <link href="https://meli-email.org/posts/2026-12-28-Patch-workflow.html" rel="alternate" />
+    <id>https://meli-email.org/posts/2026-12-28-Patch-workflow.html::v242</id>
+    <published>2026-12-29T08:44:00+00:00</published>
+    <updated>2026-12-29T08:44:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmeli-email.org%2Fimages%2Fposts%2F2026-12-28-Patch-workflow%2Fbat_highlight.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://meli-email.org/posts/2026-12-28-Patch-workflow.html">meli-email.org</a> | <a href="https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli">lobsters</a></small></p><hr/><p>Meli version 0.9.0 introduces several configuration and command tips for handling git email patch workflows directly inside the terminal email client. Users can apply patches using git am without leaving the application, syntax highlight diffs with external pagers like bat, and distinguish mailing list threads where they are copied.</p><p>Additional features include customizing subject prefix highlighting in mailbox listings and importing single emails or entire threads directly from public-inbox servers like lore.kernel.org using built-in commands or the meli command-line interface tools. These enhancements streamline patch-based development workflows within terminal environments, reducing friction for developers managing email-centric projects.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmeli-email.org%2Fimages%2Fposts%2F2026-12-28-Patch-workflow%2Fbat_highlight.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 17:05 UTC | #31436</small>]]></content>
+  </entry>
+  <entry>
     <title>Syntax Simplified HTML Cheat Sheet</title>
     <link href="https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html" rel="alternate" />
     <id>https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html::v242</id>
