@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Sergey Tselovalnikov: The Next Wave of Software Innovation Will Come from Removing Layers</title>
+    <link href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers" rel="alternate" />
+    <id>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers::v242</id>
+    <published>2026-12-29T16:23:00+00:00</published>
+    <updated>2026-12-29T16:23:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b9982e-e864-463b-8f63-ac370aeffbfa_1600x887.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers">serce.me</a> | <a href="https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51105149">hacker news</a></small></p><hr/><p>Software development has historically relied on piling on layers of abstraction to manage growing complexity and system scale. However, the rise of artificial intelligence agents now makes it cost-effective to skip these heavy layers or build custom, lower-level implementations tailored directly to specific project needs.</p><p>Industry projects are already beginning to shed complex abstractions, such as runtime layers and large libraries, in favor of streamlined code or lower-level optimizations. As compute costs rise, this trend is expected to accelerate, pushing engineers to rethink traditional architectures and drive a new wave of software performance and innovation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b9982e-e864-463b-8f63-ac370aeffbfa_1600x887.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 23:33 UTC | #31454</small>]]></content>
+  </entry>
+  <entry>
     <title>Peter Saxton Details Development of Statically Typed Shell for EYG</title>
     <link href="https://crowdhailer.me/2026-12-29/statically-typed-shell/" rel="alternate" />
     <id>https://crowdhailer.me/2026-12-29/statically-typed-shell/::v242</id>
@@ -426,21 +435,5 @@
     <published>2026-12-25T08:14:00+00:00</published>
     <updated>2026-12-25T08:14:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://ircdocs.horse/">ircdocs.horse</a> | <a href="https://lobste.rs/s/zkkjzg/irc_docs_links">lobsters</a></small></p><hr/><p>Ircdocs.horse is a specialized online platform dedicated to creating, collecting, and presenting comprehensive information and documentation regarding the Internet Relay Chat protocol. The site serves as a centralized hub for developers and administrators seeking accurate technical references for network communication standards.</p><p>The platform features multiple distinct sections, including modern base specifications, definitions for numerics and modes, real-world statistics on IRC protocol support, and documentation detailing outdated or misleading standards. These resources aim to clarify protocol implementation details and track software compatibility across different network deployments.</p><hr/><small>25 Dec 2026, 15:41 UTC | #31226</small>]]></content>
-  </entry>
-  <entry>
-    <title>David Thompson Details HTML Rendering with SXML and GNU Guile</title>
-    <link href="https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html" rel="alternate" />
-    <id>https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html::v242</id>
-    <published>2026-12-24T23:24:00+00:00</published>
-    <updated>2026-12-24T23:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html">dthompson.dev</a> | <a href="https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015">lobsters</a></small></p><hr/><p>David Thompson's 2015 blog post examines limitations in GNU Guile's SXML modules when handling HTML documents. While SXML effectively represents XML as s-expressions, its standard sxml-&gt;xml procedure mishandles HTML void elements like script tags and fails to properly escape special character entities like copyright symbols.</p><p>To resolve these discrepancies, the post introduces a custom sxml-&gt;html procedure designed specifically for HTML syntax rules. The complete source code for the (sxml html) module is provided, offering native support for doctypes, raw HTML strings, entity escaping maps, and void elements requiring Guile 2.0.11 or later.</p><hr/><small>25 Dec 2026, 09:34 UTC | #31216</small>]]></content>
-  </entry>
-  <entry>
-    <title>Jeff Geerling Runs macOS on System76 Thelio Astra with Custom AMD GPU Metal Driver</title>
-    <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" rel="alternate" />
-    <id>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/::v242</id>
-    <published>2026-12-24T23:20:00+00:00</published>
-    <updated>2026-12-26T13:56:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">jeffgeerling.com</a> | <a href="https://news.ycombinator.com/item?id=51039008">hacker news</a></small></p><hr/><p>Jeff Geerling successfully booted macOS natively on a System76 Thelio Astra workstation powered by a 128-core Ampere Altra Max CPU and on a Raspberry Pi 5. By developing a native Arm Metal driver named Windfall, he enabled hardware-accelerated discrete AMD GPUs, achieving significant performance in compute and AI workloads.</p><p>Overcoming Apple's hardcoded 64-core limit required XNU kernel modifications to utilize 126 cores on the Astra. While the setup presents rendering bugs and lacks official support, it offers a functional Hackintosh configuration on Arm hardware with high-bandwidth PCIe expansion and potential applications for isolated continuous integration environments.</p><hr/><small>25 Dec 2026, 08:12 UTC | #31210 | h50</small>]]></content>
   </entry>
 </feed>

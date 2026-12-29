@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Sergey Tselovalnikov: The Next Wave of Software Innovation Will Come from Removing Layers</h2>
+<a name="story-31454"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b9982e-e864-463b-8f63-ac370aeffbfa_1600x887.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software development has historically relied on piling on layers of abstraction to manage growing complexity and system scale. However, the rise of artificial intelligence agents now makes it cost-effective to skip these heavy layers or build custom, lower-level implementations tailored directly to specific project needs.</p><p>Industry projects are already beginning to shed complex abstractions, such as runtime layers and large libraries, in favor of streamlined code or lower-level optimizations. As compute costs rise, this trend is expected to accelerate, pushing engineers to rethink traditional architectures and drive a new wave of software performance and innovation.</p>
+<p>Dec 29 · <a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers">serce.me</a> | <a href="https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51105149">hacker news</a></p>
+<br clear="all" />
+
 <h2>Peter Saxton Details Development of Statically Typed Shell for EYG</h2>
 <a name="story-31446"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcrowdhailer.me%2F2026-12-29%2Fstatically-typed-shell%2Fshare.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Peter Saxton is building a statically typed, structurally edited shell for the experimental programming language EYG. He argues that traditional shell environments frequently lack tests and execute destructive actions, making static typing, real-time type-checking, and robust autocomplete vital for everyday reliability.</p><p>Unlike standard languages that type-check entire applications at once, the EYG shell handles persistent scope by reusing values from previous executions. Utilizing structural typing and extensible tagged unions, the environment dynamically narrows types and infers fields without requiring cumbersome explicit annotations from the programmer.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31363"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netbsd.org%2Fimages%2Fgraphs%2Frelease-graph.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Writing on the thirtieth anniversary of his first Linux install, Algernon announces he will migrate off Linux entirely during 2026, and off FLOSS licensing as well. The post frames the decision as mourning lost youthful optimism rather than celebrating three decades of Unix-like use, having run SuSE, Debian and now NixOS.</p><p>Short term, his fronting servers Eru and Oscar move to NetBSD — chosen for its anti-AI policy — while his homelab, desktop and his mother's machine stay on NixOS for declarative configuration. Long term he intends to write his own package manager and build a declarative, post-OSS distribution accepting ethically licensed, non-FLOSS code; ten years out, NetBSD or something like RedoxOS may underpin it.</p>
 <p>Dec 28 · <a href="https://chronicles.mad-scientist.club/tales/xxx/">chronicles.mad-scientist.club</a> | <a href="https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there">lobsters</a></p>
-<br clear="all" />
-
-<h2>Jean-Baptiste Kempf Examines Patent Status of MPEG-1, MPEG-2, and MPEG-4 Visual</h2>
-<a name="story-31358"><img src="https://wsrv.nl/?url=https%3A%2F%2Fitsfoss.com%2Fcontent%2Fimages%2F2026%2F07%2Fmpeg4-visual-patent-expiry-banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Open-source multimedia developer Jean-Baptiste Kempf has published an analysis examining the patent status of early multimedia standards. He concludes that MPEG-1, MPEG-2 video and systems, MPEG audio layers, and MPEG-4 Visual simple and advanced simple profiles are now entirely patent-free across the United States and Europe.</p><p>Kempf reviews patent pool documentation and expiration histories to track how utility patents and international filings have lapsed over time. While a few obscure patents linger in rare jurisdictions like Malaysia, the core technologies foundational to DVDs, early digital video, and MP3 files can now be implemented without royalties.</p>
-<p>Dec 28 · <a href="https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/">jbkempf.com</a> | <a href="https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51076992">hacker news</a></p>
 <br clear="all" />
 
 ---
