@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-28T22:39:00+00:00</updated>
+  <updated>2026-12-28T22:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>DeClaude Independent Community Tracker Documents User Boycott and Migration From Anthropic Claude</title>
+    <link href="https://de-claude.net/" rel="alternate" />
+    <id>https://de-claude.net/::v242</id>
+    <published>2026-12-28T22:46:00+00:00</published>
+    <updated>2026-12-28T22:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.al.com%2Fresizer%2Fv2%2F6P3O3CI2W5HVJE43AHTBYERXJI.jpg%3Fauth%3D263bf93d7c14faafe0d319f3ecf23607c109761f39291f5388f2f0dae42bb644%26width%3D1280%26smart%3Dtrue%26quality%3D90&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://de-claude.net/">de-claude.net</a> | <a href="https://news.ycombinator.com/item?id=51093837">hacker news</a></small></p><hr/><p>DeClaude is an independent community tracker documenting a growing user boycott and migration away from Anthropic’s Claude AI services. The portal aggregates user reports, subscription cancellations, and alternative tool comparisons following recent controversies surrounding Anthropic's pretraining research restrictions, API updates, and safety classifiers.</p><p>The tracker highlights how developers and researchers are shifting workloads to alternative platforms like Gemini, Codex, and Qwen. It provides practical resources for data exports, subscription cancellations, and team migrations, reflecting deeper industry friction over proprietary platform policies, restrictive safety classifiers, and model governance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.al.com%2Fresizer%2Fv2%2F6P3O3CI2W5HVJE43AHTBYERXJI.jpg%3Fauth%3D263bf93d7c14faafe0d319f3ecf23607c109761f39291f5388f2f0dae42bb644%26width%3D1280%26smart%3Dtrue%26quality%3D90&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 07:24 UTC | #31411</small>]]></content>
+  </entry>
   <entry>
     <title>OpenAI Adds Live iPhone and iPad App Previews to Codex Cloud</title>
     <link href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/" rel="alternate" />
@@ -171,14 +180,5 @@
     <published>2026-12-23T14:32:00+00:00</published>
     <updated>2026-12-24T08:24:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43">ft.com</a> | <a href="https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/">judiciary.uk</a> | <a href="https://news.ycombinator.com/item?id=51028508">hacker news</a></small></p><hr/><p>The president of the Employment Tribunals (England and Wales) has issued Presidential Guidance on the use of artificial intelligence in proceedings, accompanied by a set of standardised AI prompts litigants can use to understand the law, draft claims and responses, build chronologies, prepare witness statements and handle interim relief and reconsideration applications.</p><p>The prompts are to be read alongside senior judiciary warnings that AI tools can invent false authorities, that parties remain responsible for everything they submit, and that confidential information should not be entered into public AI systems. The guidance says parties will not be penalised merely for using AI. It follows growing concern that judges are facing a surge of AI-assisted, often poorly pleaded, tribunal claims straining an already backlogged system.</p><hr/><small>23 Dec 2026, 20:02 UTC | #31082 | t12</small>]]></content>
-  </entry>
-  <entry>
-    <title>OpenAI and Anthropic Models Refute Computer Science's Exponential Time Hypothesis</title>
-    <link href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/" rel="alternate" />
-    <id>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/::v242</id>
-    <published>2026-12-23T12:38:00+00:00</published>
-    <updated>2026-12-23T12:38:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.quantamagazine.org%2Fwp-content%2Fuploads%2F2026%2F12%2FRyanWilliams-cr.KatherineTaylor-Window-scaled.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/">quantamagazine.org</a> | <a href="https://openai.com/index/building-scientific-understanding-with-academic-communities/">openai.com</a> | <a href="https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51018481">hacker news</a></small></p><hr/><p>OpenAI and Anthropic independently developed advanced algorithms that solve the 3SAT problem in subexponential time, successfully refuting the long-standing exponential time hypothesis (ETH). For decades, theoretical computer scientists relied on ETH as a foundational pillar regarding the inherent hardness of fundamental computational problems across various disciplines.</p><p>The unexpected disproof disrupts established complexity theory, throwing the hardness of hundreds of dependent problems and cryptographic protocols into question. Researchers are now actively reevaluating core assumptions and exploring faster algorithmic techniques, prompting a widespread reassessment of theoretical computer science foundations and standard security guarantees.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.quantamagazine.org%2Fwp-content%2Fuploads%2F2026%2F12%2FRyanWilliams-cr.KatherineTaylor-Window-scaled.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 19:39 UTC | #31126</small>]]></content>
   </entry>
 </feed>
