@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Amazon Echo Show 16 Reviewed: A Touch-First Smart Display</h2>
+<a name="story-31375"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FLR6B7319.jpeg%3Fquality%3D90%26strip%3Dall%26crop%3D16.666666666667%252C0%252C66.666666666667%252C100%26w%3D2400&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Amazon’s Echo Show 16 shifts away from a voice-first design toward a touch-friendly family computer meant for the kitchen. Priced at $499.99, the 16-inch smart display features a responsive touchscreen, built-in Fire TV, upgraded audio, and a redesigned interface with customizable screen styles for calendars and smart home controls.</p><p>While the device offers a large, anti-glare display and improved integration with Alexa Plus, its high cost and massive footprint limit practical counter placement. Additionally, default display ads require manual configuration changes to disable, and certain features like comprehensive grocery and meal planning remain restricted.</p>
+<p>Dec 28 · <a href="https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display">theverge.com</a> | <a href="https://www.aboutamazon.com/news/devices/echo-show-16-smart-display">aboutamazon.com</a></p>
+<br clear="all" />
+
 <h2>Six Dictation Gadgets for Voice-to-Text, From Earbuds to Smart Rings</h2>
 <a name="story-31390"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSubtle-voicebuds.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch rounds up six dedicated dictation devices that let users transcribe speech privately via whisper: Subtle's $249 Voicebuds earbuds, the Sandbar Stream ring from $249, Aina's $399 ring with a screen and joystick, the $289 OASIS 1 ring using Wispr Flow, Relay's $99–$150 Q handheld mic, and Genspark's $119 Voicepad keypad. Most capture quiet speech better than phone or laptop microphones.</p><p>Subtle's Voicebuds are shipping in the U.S.; the Sandbar Stream, Aina, OASIS and Relay Q are slated to ship in January, with OASIS's first batch already sold out. Subscription terms vary widely, from free tiers to $14.99–$17 monthly plans for unlimited dictation, AI-tool connections and memory features, and several devices offer privacy modes that delete audio after processing.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-31094"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd16f573ilcot6q.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F02%2F1771047748393.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ars Technica's editors have published their annual list of the year's best games, led by Rockstar's Grand Theft Auto VI, which launched after a 13-year gap and a reported $1 billion development budget. Other picks include Ace Combat 8: Wings of Theve, Big Walk, Control Resonant, and a Balatro-like called Dicevaders.</p><p>The list also features Final Fantasy Resonance, a turn-based throwback adapted from a gacha mobile game, and a Legend of Zelda: Ocarina of Time remake. Reviews praise Big Walk's spatial voice chat as a core co-op puzzle mechanic and Control Resonant's shift to melee combat across a fractured New York. Each entry is written by a named Ars staffer.</p>
 <p>Dec 23 · <a href="https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/">arstechnica.com</a></p>
-<br clear="all" />
-
-<h2>Clint Eastwood Dies at 96</h2>
-<a name="story-31102"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.terazmuzyka.pl%2Fwp-content%2Fuploads%2F2026%2F12%2Fclint-eastwood-e1798005995596.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Actor and filmmaker Clint Eastwood has died at the age of 96 at his home in Carmel, California. A towering figure in American cinema for over seven decades, he achieved international fame starring in gritty Westerns and the Dirty Harry franchise before establishing himself as an acclaimed Academy Award-winning director.</p><p>Transitioning from iconic screen antihero to master storyteller, Eastwood earned four Academy Awards, including two for best director for Unforgiven and Million Dollar Baby. His prolific late-career output continued well into his nineties, cementing his enduring legacy as one of the most influential and durable artists in modern moviemaking history.</p>
-<p>Dec 23 · <a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51017091">hacker news</a></p>
 <br clear="all" />
 
 ---
