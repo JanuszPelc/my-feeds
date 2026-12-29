@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-29T10:48:00+00:00</updated>
+  <updated>2026-12-29T16:19:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Nuclear Startups Increase Small Modular Reactor Sizes to Improve Economics</title>
+    <link href="https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/::v242</id>
+    <published>2026-12-29T16:19:00+00:00</published>
+    <updated>2026-12-29T16:19:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcarboncredits.com%2Fwp-content%2Fuploads%2F2025%2F02%2FNuScale-SMR-power-plant-view-1024x637.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/">techcrunch.com</a></small></p><hr/><p>Nuclear startups are increasingly scaling up the capacity of their small modular reactors, driven by the physical advantages of larger systems and specific demands from energy-intensive users like data centers. Companies such as Oklo, Holtec, NuScale, and X-energy have all expanded their planned reactor outputs since initial designs.</p><p>While the original premise of small modular reactors relied on factory mass manufacturing to lower costs, developers are discovering that larger designs and multi-reactor facilities reduce infrastructure and staffing expenses per megawatt. This trend mirrors historical shifts in the nuclear industry, raising questions about whether SMRs can maintain their projected economic advantages.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcarboncredits.com%2Fwp-content%2Fuploads%2F2025%2F02%2FNuScale-SMR-power-plant-view-1024x637.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 21:29 UTC | #31431</small>]]></content>
+  </entry>
   <entry>
     <title>DeepSeek Engineer Liu Shengyu Reflects on AI Kernel Development and Future</title>
     <link href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" rel="alternate" />
