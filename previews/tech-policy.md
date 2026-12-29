@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>US Removes CXMT From Pentagon Chinese Military Companies List</h2>
+<p>The United States has removed Chinese memory chipmaker ChangXin Memory Technologies (CXMT) from the Pentagon's list of companies allegedly aiding Beijing's military. The decision follows an August appeals court ruling and comes after CXMT initiated legal action against its designation earlier in the year.</p><p>Inclusion on the Section 1260H roster restricts targeted firms from various commercial pathways and signals national security risks to institutional investors. This removal marks a notable development in ongoing trade and technology disputes between Washington and Beijing regarding advanced semiconductor manufacturing capabilities.</p>
+<p>Dec 28 · <a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>China&#x27;s National People&#x27;s Congress Reviews Draft AI Law</h2>
 <p>China's National People's Congress Standing Committee is reviewing a draft national artificial intelligence law at its year-end session, running December 28–31. Per the briefing, the bill establishes tiered governance based on risk levels and imposes liability on companies that fail to meet safety obligations. The State Council submitted the proposal for deliberation, announced by the legislature's Council of Chairpersons session chaired by Zhao Leji.</p><p>Coverage of the first reading describes an 81-article draft and framing the legislation as a vehicle for both steering AI development and strengthening safety governance. It follows an earlier, narrower step in October 2025, when a draft cybersecurity law amendment added a dedicated article on AI safety and development. Separately, a Zhejiang University scholars' academic draft proposes tiered liability for developers, providers and deployers with stricter rules for high-risk uses.</p>
 <p>Dec 28 · <a href="https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law">theinformation.com</a></p>
@@ -85,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Supermicro Faces Scrutiny Over Allegations of Facilitating China Chip Smuggling</h2>
 <p>Super Micro Computer, a long-standing partner and customer of Nvidia, has faced mounting legal and regulatory challenges following United States accusations that it facilitated the smuggling of restricted Nvidia artificial intelligence chips to China. Federal prosecutors have charged individuals linked to the company, including a co-founder, in connection with the unauthorized diversion of servers.</p><p>The investigation highlights the complexities and vulnerabilities in export controls surrounding advanced hardware essential for AI development. As scrutiny intensifies, Supermicro has increased its lobbying efforts and faced questions regarding oversight and internal warnings about export compliance.</p>
 <p>Dec 25 · <a href="https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share">nytimes.com</a> | <a href="https://www.justice.gov/">justice.gov</a></p>
-<br clear="all" />
-
-<h2>Meta Employees Warned AI Answers Would Drive Traffic Away from Publishers, Filing Shows</h2>
-<p>An unredacted court filing in Entrepreneur magazine’s copyright lawsuit against Meta reveals internal employee discussions acknowledging that their AI models disintermediate websites and divert traffic away from publishers. Workers noted that Meta benefits from publisher content without sharing financial rewards, adding that user value directly opposes publisher value.</p><p>The lawsuit alleges Meta used hundreds of thousands of pages to train its Llama model and intentionally limited external citations in AI responses. Entrepreneur claims this traffic reduction severely harmed its book sales after Llama 3 debuted, while also detailing Meta's involvement in sharing large amounts of pirated data.</p>
-<p>Dec 25 · <a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes">theverge.com</a> | <a href="https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/">courtlistener.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yt99nr/meta_is_spending_somewhere_north_of_100_million_a/">r/technology</a></p>
 <br clear="all" />
 
 ---
