@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-29T07:51:00+00:00</updated>
+  <updated>2026-12-29T08:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -11,9 +11,9 @@
     <link href="https://github.com/LayoutXML/Umber-Finch-check" rel="alternate" />
     <id>https://github.com/LayoutXML/Umber-Finch-check::v242</id>
     <published>2026-12-28T22:48:00+00:00</published>
-    <updated>2026-12-29T07:51:00+00:00</updated>
+    <updated>2026-12-29T08:02:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fclaude-desktop-controllo-nascosto-pc-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/LayoutXML/Umber-Finch-check">github.com</a> | <a href="https://news.ycombinator.com/item?id=51093851">hacker news</a></small></p><hr/><p>Umber-Finch-check is an open-source Python utility designed to examine local records and logs left by Claude Desktop. It determines whether a hidden, encrypted system-scanning module known as Umber Finch executed on a user's computer, tracking its progression from initial startup through activation and final server reporting.</p><p>Anthropic removed the controversial component after security researchers discovered it inside several desktop application versions distributed in December 2026. Although company engineers stated the test aimed to curb account fraud, the open-source audit tool helps users inspect their local machines for any traces of execution.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fclaude-desktop-controllo-nascosto-pc-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 07:40 UTC | #31413 | h64</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/LayoutXML/Umber-Finch-check">github.com</a> | <a href="https://news.ycombinator.com/item?id=51093851">hacker news</a></small></p><hr/><p>Umber-Finch-check is an open-source Python utility designed to examine local records and logs left by Claude Desktop. It determines whether a hidden, encrypted system-scanning module known as Umber Finch executed on a user's computer, tracking its progression from initial startup through activation and final server reporting.</p><p>Anthropic removed the controversial component after security researchers discovered it inside several desktop application versions distributed in December 2026. Although company engineers stated the test aimed to curb account fraud, the open-source audit tool helps users inspect their local machines for any traces of execution.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fclaude-desktop-controllo-nascosto-pc-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 07:40 UTC | #31413 | h65</small>]]></content>
   </entry>
   <entry>
     <title>Lava Security Discovers Zero-Day Breach Affecting Ansible Galaxy Registry</title>
