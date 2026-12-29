@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Syntax Simplified HTML Cheat Sheet</title>
+    <link href="https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html" rel="alternate" />
+    <id>https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html::v242</id>
+    <published>2026-12-29T05:59:00+00:00</published>
+    <updated>2026-12-29T05:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb3%2Ffa%2F72%2Fb3fa729f2820e18ee419b6cc0a22011c.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html">syntaxsimplified.com</a> | <a href="https://lobste.rs/s/jqfali/html_cheat_sheet">lobsters</a></small></p><hr/><p>This HTML reference guide outlines essential elements for web development, spanning layout structures, head tags, text formatting, lists, tables, and form inputs. It covers media elements like audio and video, scripting support, and the Document Object Model tree structure.</p><p>Additional sections detail metadata attributes, http-equiv directives, Open Graph tags, and comprehensive lists of global and element-specific attributes with their accepted values. The resource serves as a quick-reference tool for developers looking up syntax and tags.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb3%2Ffa%2F72%2Fb3fa729f2820e18ee419b6cc0a22011c.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 14:50 UTC | #31422</small>]]></content>
+  </entry>
+  <entry>
     <title>Stratosphere Lab Researcher Recovers Original Morris Worm Source Code After 38 Years</title>
     <link href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm" rel="alternate" />
     <id>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm::v242</id>

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Syntax Simplified HTML Cheat Sheet</h2>
+<a name="story-31422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb3%2Ffa%2F72%2Fb3fa729f2820e18ee419b6cc0a22011c.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>This HTML reference guide outlines essential elements for web development, spanning layout structures, head tags, text formatting, lists, tables, and form inputs. It covers media elements like audio and video, scripting support, and the Document Object Model tree structure.</p><p>Additional sections detail metadata attributes, http-equiv directives, Open Graph tags, and comprehensive lists of global and element-specific attributes with their accepted values. The resource serves as a quick-reference tool for developers looking up syntax and tags.</p>
+<p>Dec 29 · <a href="https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html">syntaxsimplified.com</a> | <a href="https://lobste.rs/s/jqfali/html_cheat_sheet">lobsters</a></p>
+<br clear="all" />
+
 <h2>Stratosphere Lab Researcher Recovers Original Morris Worm Source Code After 38 Years</h2>
 <a name="story-31416"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.iflscience.com%2Fassets%2FarticleNo%2F69171%2FiImg%2F68275%2Fthe%2Bmorris%2Bworm.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sebastian Garcia of Stratosphere Laboratory spent two years searching for the Morris Worm's original source code and obtained it from copies of magnetic tapes preserved with material from Robert Morris's trial. The package held roughly 300 files: six tar backups spanning 15 October to 2 November 1988, original binaries, and previously unseen files such as the Makefile and mkwds.c.</p><p>Until now, all knowledge of the worm came from a single censored decompilation on Purdue's CERIAS FTP site, with stripped functions, missing passwords and a broken sendmail attack. Garcia's findings include the worm's first fingerd buffer overflow (fhack.c, 7 October 1988), six XOR-obfuscated self-replicating binaries hidden in Berkeley's memory dumps, and stylistic evidence hinting at a second author of one crypt() function. His simulation shows the 1-in-7 reinfection ratio was not what caused the outage: the worm kept attacking while marked for death, losing the race against new infections.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31340"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftinyapps.org%2Fscreenshots%2Foffbyone.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TinyApps.org functions as a long-running online repository and catalog dedicated to lightweight, compact software applications primarily designed for the Windows operating system. The platform organizes tools into various categories, including networking, text processing, graphics, system utilities, file management, and legacy Palm OS and macOS environments.</p><p>Originally established as a directory of minimalist programs, the site now operates primarily as an irregular technology blog and document vault. Visitors can navigate the extensive collection using an integrated search engine or browse specialized sections tailored to specific utility types and vintage computing platforms.</p>
 <p>Dec 27 · <a href="https://tinyapps.org/">tinyapps.org</a> | <a href="https://news.ycombinator.com/item?id=51073734">hacker news</a></p>
-<br clear="all" />
-
-<h2>Reverse-Engineering ARM Jazelle Hardware Java Extension on Raspberry Pi</h2>
-<a name="story-31337"><img src="https://wsrv.nl/?url=https%3A%2F%2Farduino.ua%2Fimages%2Fart%2F279%2Fimage001.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Michał Kostrubiec explores ARM's obscure Jazelle extension, a hardware feature designed to execute Java bytecode directly on resource-constrained processors around the turn of the millennium. The author builds a minimal Java virtual machine in Rust and tests it on a Raspberry Pi 1 Model B+.</p><p>Jazelle operated by executing supported instructions in hardware and falling back to software routines for complex opcodes. While the technology ultimately faded due to cheaper RAM, faster processors, and alternative runtime environments like Android's Dalvik, the project uncovers undocumented configuration registers and hardware-accelerated operations.</p>
-<p>Dec 27 · <a href="https://fractalfir.github.io/generated_html/jazelle.html">fractalfir.github.io</a> | <a href="https://lobste.rs/s/vbndef/arming_java_digging_into_obscure">lobsters</a></p>
 <br clear="all" />
 
 ---
