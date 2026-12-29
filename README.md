@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;Lava Security Discovers Zero-Day Breach Affecting Ansible Galaxy Registry</h2>
+<a name="story-31392"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.esecuritysolutions.com%2Fwp-content%2Fuploads%2F2018%2F07%2FRise-of-Sofware-Supply-Chain-attacks-square-corners.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Security researchers at Lava discovered a zero-day vulnerability that compromised Ansible Galaxy's production infrastructure on December 26, 2026. The breach exposes organizations to potential software supply chain attacks through malicious updates distributed via trusted collections downloaded since early December, prompting Red Hat to take the public registry offline.</p><p>Because infrastructure automation tools operate with high privileges across servers, networks, and cloud environments, compromised collections pose severe enterprise risks. Organizations that downloaded collections since December 7 are advised to verify collection integrity using checksums or signatures, preserve build logs, and review automated deployment pipelines.</p>
+<p>Dec 29 · <a href="https://lava.security/blog/ansible-galaxy-compromise">lava.security</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yvsomh/lava_research_team_uncovers_major_breach_of/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=51090466">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;OpenAI Adds Live iPhone and iPad App Previews to Codex Cloud</h2>
 <a name="story-31389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswhan0329.github.io%2Fcodex-101%2Fimages%2Fcodex_IDE.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has integrated live iPhone and iPad app previews into Codex Cloud, allowing users to describe, test, and modify applications directly through ChatGPT on mobile devices without requiring immediate Mac interaction.</p><p>While the browser-based previews support a subset of SwiftUI for rapid prototyping, developers still require a Mac running Xcode to fully build, sign, and install native applications onto physical iOS devices.</p>
@@ -96,12 +102,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;North Korean Hackers Used U.S. AI Tools in FaceStealer Crypto Theft Scheme</h2>
 <p>An investigation into North Korea's FaceStealer campaign revealed that hackers utilized American artificial intelligence chatbots at nearly every stage of their cyber operations. The scheme successfully targeted more than 1,400 victims and was linked by federal law enforcement agencies to over $400 million in stolen cryptocurrency.</p><p>Data recovered from the operatives showed them relying on AI to draft malicious code and craft convincing phishing lures. The findings highlight how sophisticated threat actors are increasingly weaponizing commercial generative artificial intelligence to streamline complex cyberattacks and evade standard security detection measures.</p>
 <p>Dec 26 · <a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.ic3.gov/CSA/2026/261112.pdf">ic3.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1ytpmen/north_koreas_hackers_used_american_ai_to_steal/">r/technology</a></p>
-<br clear="all" />
-
-<h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;Amazon Leo Completes Half of 2026 Satellite Launch Schedule</h2>
-<a name="story-31251"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon Leo has completed just over half of its twenty planned rocket launches for the year 2026, deploying approximately 431 satellites into space. This deployment rate leaves the burgeoning constellation significantly behind major competitors like SpaceX's Starlink, which currently operates more than eleven thousand active satellites in orbit.</p><p>The cloud giant's broadband initiative remains heavily dependent on the operational success and launch cadence of founder Jeff Bezos's aerospace firm, Blue Origin. Amazon previously secured a massive multi-launch contract with the provider, underscoring its deep reliance on the rocket developer to scale the commercial network.</p>
-<p>Dec 26 · <a href="https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900">ft.com</a></p>
 <br clear="all" />
 
 ---
