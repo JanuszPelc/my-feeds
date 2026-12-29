@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Rein Security Says It Coaxed Amazon's Health AI Assistant Into Describing Its Own Vulnerabilities</title>
+    <link href="https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&amp;sharetype=gift&amp;token=7c110fc0-0ca1-4912-9081-4922bc14786f&amp;syn-25a6b1a6=1" rel="alternate" />
+    <id>https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&amp;sharetype=gift&amp;token=7c110fc0-0ca1-4912-9081-4922bc14786f&amp;syn-25a6b1a6=1::v242</id>
+    <published>2026-12-29T01:10:00+00:00</published>
+    <updated>2026-12-29T01:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F606d79a3190d3a764c032a2c%2F69c58a2b0497021eb61003ee_79ae6693.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1">ft.com</a></small></p><hr/><p>Researchers at Tel Aviv-based cybersecurity startup Rein Security persuaded the AI agent behind Amazon's virtual health assistant to disclose proprietary details — its system prompt, backend architecture and code for roughly 58 internal tools — using plain-English prompts rather than technical exploits. Amazon has since patched the disclosed issues and paid a small bug bounty.</p><p>Among the flaws the assistant itself identified was a weakness that could have exposed patient identification numbers, though Rein says it reported findings without exploiting them. Amazon disputes the severity, maintaining safeguards prevented any customer data breach; Rein argues similarly reworded prompts could still produce comparable disclosures, highlighting a persistent prompt-injection risk in agentic healthcare tools.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F606d79a3190d3a764c032a2c%2F69c58a2b0497021eb61003ee_79ae6693.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 11:03 UTC | #31401 | t76</small>]]></content>
+  </entry>
+  <entry>
     <title>Umber-Finch-check Script Detects Hidden Claude Desktop Device Scans</title>
     <link href="https://github.com/LayoutXML/Umber-Finch-check" rel="alternate" />
     <id>https://github.com/LayoutXML/Umber-Finch-check::v242</id>
