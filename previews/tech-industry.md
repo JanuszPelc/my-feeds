@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Hinge Adopts Cautious Approach to AI to Appeal to Gen Z Users</h2>
+<p>Hinge CEO Jackie Jantos discusses how the dating app is addressing user resistance to artificial intelligence among Gen Z. While rival platforms embrace AI for automated matchmaking, Hinge limits the technology to recommendation systems and safety features, noting that younger users experience widespread distrust and fatigue regarding automated tools.</p><p>Despite broader revenue declines across the dating app market, Hinge has continued to grow its monthly active users and expand internationally. The company tailors safety features for specific regions, such as implementing strict waitlists and block lists in India, and recently introduced a lower-priced subscription tier called HingeOne.</p>
+<p>Dec 28 · <a href="https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>University of Sydney Report Outlines Four AI Predictions for 2027</h2>
 <a name="story-31387"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai-2027.com%2Fopengraph.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following rapid adoption and widespread integration throughout 2026, artificial intelligence faces critical operational shifts in 2027. Researchers analyzing extensive business publications predict that institutional focus will move away from raw capability toward accountability, escalating deployment costs, workplace restructuring, and the management of autonomous AI agents.</p><p>Key challenges include increased review burdens for senior staff, a rise in autonomous cyberattacks, token-based economic inequalities among corporate users, and intense competition among major tech providers to control user workbenches. Experts advise organizations to prioritize practical, regulated use cases and robust training for junior employees.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>The Financial Realities of Mid-Tier Content Creators Examined by The Cut</h2>
 <p>A feature article by Angelina Chapin examines the severe financial instability currently facing mid-tier content creators. Despite maintaining glamorous online personas, many full-time influencers with hundreds of thousands of followers struggle to cover basic living expenses amid oversaturated digital markets and shifting brand spending priorities.</p><p>Interviewed creators describe taking on credit card debt, draining retirement accounts, moving back with parents, and performing unpaid labor for luxury brands. As algorithms prioritize engagement over follower counts and companies favor microinfluencers or user-generated content, creators report working grueling hours while making significantly less income.</p>
 <p>Dec 26 · <a href="https://www.thecut.com/article/confessions-broke-influencer-class.html">thecut.com</a></p>
-<br clear="all" />
-
-<h2>AI Safety Resignations Surge Across Major Tech Labs in 2026</h2>
-<a name="story-31242"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7lRxKNNy39I%2Fmaxresdefault.jpg%3Fsqp%3D-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYACxgWKAgwIABABGEEgSyh_MA8%3D%26rs%3DAOn4CLBbIoHR133ozbFlJfPZnsWkx38zpA&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Throughout 2026, at least 16 researchers and engineers resigned or were dismissed from prominent artificial intelligence labs like OpenAI and Anthropic. These departures were driven by mounting concerns that commercial competition and profit motives are pushing AI development past safe control thresholds.</p><p>Many departing insiders are transitioning to independent safety evaluation groups or shaping legislative proposals to mandate compute caps and third-party testing. This trend underscores a broader shift turning AI development pacing from a technical challenge into an urgent political and regulatory debate.</p>
-<p>Dec 25 · <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
