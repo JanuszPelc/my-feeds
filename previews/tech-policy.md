@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 
 <h2>US Removes CXMT From Pentagon Chinese Military Companies List</h2>
 <p>The United States has removed Chinese memory chipmaker ChangXin Memory Technologies (CXMT) from the Pentagon's list of companies allegedly aiding Beijing's military. The decision follows an August appeals court ruling and comes after CXMT initiated legal action against its designation earlier in the year.</p><p>Inclusion on the Section 1260H roster restricts targeted firms from various commercial pathways and signals national security risks to institutional investors. This removal marks a notable development in ongoing trade and technology disputes between Washington and Beijing regarding advanced semiconductor manufacturing capabilities.</p>
-<p>Dec 28 · <a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">reuters.com</a></p>
+<p>Dec 28 · <a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yw4bck/reuters_us_removes_cxmt_from_pentagons_list_of/">r/technology</a></p>
 <br clear="all" />
 
 <h2>China&#x27;s National People&#x27;s Congress Reviews Draft AI Law</h2>
