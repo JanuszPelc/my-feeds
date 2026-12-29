@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Ant Group-Backed Robotics Startup Robbyant Raises $840 Million in Series A</h2>
+<a name="story-31406"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image_scmp_generic%2Fpublic%2Fd8%2Fimages%2Fcanvas%2F2026%2F07%2F07%2F8288fa1b-cb36-421f-80f6-bce7f9a06388_dcd8527d.jpg%3Fitok%3DKkvPqRY2%26v%3D1783423830&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese humanoid robotics startup Robbyant, founded by Ant Group in 2024, has raised 6 billion yuan, approximately $840 million, in a Series A financing round. The company plans to use the capital to accelerate the research and development of its embodied foundation models and drive commercialization.</p><p>The massive funding round highlights strong investor interest in artificial intelligence and robotics hardware in China. Robbyant intends to focus on building advanced general-purpose cognitive systems for robots, positioning itself as a major competitor in the rapidly growing embodied intelligence sector backed by major corporate technology players.</p>
+<p>Dec 29 · <a href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>AI Impact on Junior Developer Hiring and Cybersecurity Vulnerabilities Explored</h2>
 <a name="story-31398"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gamdala.com%2Fassets%2Fimg%2Fblog-openai-google-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Recent research and data from 2026 show that the adoption of artificial intelligence tools has noticeably reduced hiring demand for junior programmers, while senior hiring and infrastructure-maintenance roles have remained stable. At the same time, the volume of identified software vulnerabilities has surged significantly, driven in part by AI-assisted discovery and attacks.</p><p>The U.S. National Vulnerability Database recorded over 107,000 software flaws between January and November, more than double the total for all of 2025. This proliferation of security holes has forced security teams into rapid panic patching, while long-term employment projections from the Bureau of Labor Statistics indicate strong growth for information security professionals over the coming decade.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Kawasaki Heavy Industries CEO Calls Humanoids &#x27;Almost Meaningless&#x27; for Mass Production</h2>
 <p>Kawasaki Heavy Industries chief executive Yasuhiko Hashimoto has dismissed humanoid robots as nearly meaningless for industrial mass production tasks. In a recent interview, he argued that general-purpose humanoid designs cannot outperform specialized hardware optimized for specific factory environments, casting doubt on the ongoing US-China humanoid robotics race.</p><p>Hashimoto warned that humanoids risk becoming jacks of all trades while failing to master any single function efficiently. Despite developing its own ninth-generation Kaleido humanoid, Kawasaki continues to prioritize non-humanoid and specialized industrial solutions, emphasizing that there are still no viable examples of humanoids performing real mass-production work.</p>
 <p>Dec 27 · <a href="https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160">ft.com</a></p>
-<br clear="all" />
-
-<h2>SK Hynix Begins Mass Production of HBM4E Memory Ahead of Schedule</h2>
-<p>SK Hynix has reportedly commenced mass production of an eight-layer, 32GB version of its next-generation HBM4E high-bandwidth memory ahead of schedule. The move comes as competition in the advanced memory sector intensifies among major semiconductor manufacturers aiming to meet surging demand for artificial intelligence hardware applications.</p><p>The acceleration highlights aggressive scheduling across the industry, following previous sample shipments of 12-layer variants to major tech customers. Companies are rapidly scaling up production capabilities to secure market share and maintain supply chain dominance in the fast-evolving artificial intelligence infrastructure market.</p>
-<p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
