@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Anthropic Disables Claude Desktop Device-Inspection Test After User Backlash</h2>
 <a name="story-31351"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdevio2024-media.developers.io%2Fimage%2Fupload%2Ff_auto%2Fq_auto%2Fv1776066284%2F2026%2F04%2F13%2Fexgz2fmglwki5h4e4622.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic has disabled a hidden device-inspection module in the Claude Desktop application following user discoveries and criticism regarding data collection. The company stated that the component, known internally as Umber Finch, was deployed as a temporary test aimed at identifying account farms and unauthorized service resellers.</p><p>Security researchers previously found that the bundled module was capable of scanning numerous system details, sparking intense privacy backlash and malware comparisons. Anthropic clarified that the mechanism did not read user chat logs, and the company has since removed the controversial code from recent application builds.</p>
-<p>Dec 28 · <a href="https://x.com/addyosmani/status/2137276318526148657">x.com</a></p>
+<p>Dec 28 · <a href="https://x.com/addyosmani/status/2137276318526148657">x.com</a> | <a href="https://news.ycombinator.com/item?id=51097445">hacker news</a></p>
 <br clear="all" />
 
 <h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;Singapore Charges Megaspeed in Nvidia Chip Smuggling Scandal</h2>
