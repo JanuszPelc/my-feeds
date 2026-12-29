@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-29T06:40:00+00:00</updated>
+  <updated>2026-12-29T07:40:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>DeClaude Independent Community Tracker Documents User Boycott and Migration From Anthropic Claude</title>
+    <link href="https://de-claude.net/" rel="alternate" />
+    <id>https://de-claude.net/::v242</id>
+    <published>2026-12-29T07:34:00+00:00</published>
+    <updated>2026-12-29T07:40:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.al.com%2Fresizer%2Fv2%2F6P3O3CI2W5HVJE43AHTBYERXJI.jpg%3Fauth%3D263bf93d7c14faafe0d319f3ecf23607c109761f39291f5388f2f0dae42bb644%26width%3D1280%26smart%3Dtrue%26quality%3D90&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://de-claude.net/">de-claude.net</a> | <a href="https://news.ycombinator.com/item?id=51093837">hacker news</a></small></p><hr/><p>DeClaude is an independent community tracker documenting a growing user boycott and migration away from Anthropic’s Claude AI services. The portal aggregates user reports, subscription cancellations, and alternative tool comparisons following recent controversies surrounding Anthropic's pretraining research restrictions, API updates, and safety classifiers.</p><p>The tracker highlights how developers and researchers are shifting workloads to alternative platforms like Gemini, Codex, and Qwen. It provides practical resources for data exports, subscription cancellations, and team migrations, reflecting deeper industry friction over proprietary platform policies, restrictive safety classifiers, and model governance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.al.com%2Fresizer%2Fv2%2F6P3O3CI2W5HVJE43AHTBYERXJI.jpg%3Fauth%3D263bf93d7c14faafe0d319f3ecf23607c109761f39291f5388f2f0dae42bb644%26width%3D1280%26smart%3Dtrue%26quality%3D90&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 07:24 UTC | #31411 | h82</small>]]></content>
+  </entry>
   <entry>
     <title>Lava Security Discovers Zero-Day Breach Affecting Ansible Galaxy Registry</title>
     <link href="https://lava.security/blog/ansible-galaxy-compromise" rel="alternate" />

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Umber-Finch-check Script Detects Hidden Claude Desktop Device Scans</h2>
+<a name="story-31413"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fclaude-desktop-controllo-nascosto-pc-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Umber-Finch-check is an open-source Python utility designed to examine local records and logs left by Claude Desktop. It determines whether a hidden, encrypted system-scanning module known as Umber Finch executed on a user's computer, tracking its progression from initial startup through activation and final server reporting.</p><p>Anthropic removed the controversial component after security researchers discovered it inside several desktop application versions distributed in December 2026. Although company engineers stated the test aimed to curb account fraud, the open-source audit tool helps users inspect their local machines for any traces of execution.</p>
+<p>Dec 28 · <a href="https://github.com/LayoutXML/Umber-Finch-check">github.com</a> | <a href="https://news.ycombinator.com/item?id=51093851">hacker news</a></p>
+<br clear="all" />
+
 <h2>Lava Security Discovers Zero-Day Breach Affecting Ansible Galaxy Registry</h2>
 <a name="story-31392"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.esecuritysolutions.com%2Fwp-content%2Fuploads%2F2018%2F07%2FRise-of-Sofware-Supply-Chain-attacks-square-corners.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researchers at Lava discovered a zero-day vulnerability that compromised Ansible Galaxy's production infrastructure on December 26, 2026. The breach exposes organizations to potential software supply chain attacks through malicious updates distributed via trusted collections downloaded since early December, prompting Red Hat to take the public registry offline.</p><p>Because infrastructure automation tools operate with high privileges across servers, networks, and cloud environments, compromised collections pose severe enterprise risks. Organizations that downloaded collections since December 7 are advised to verify collection integrity using checksums or signatures, preserve build logs, and review automated deployment pipelines.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31291"><img src="https://wsrv.nl/?url=https%3A%2F%2Fshaunc.com%2Fblog%2Farticle-images%2FaEpnuMVvmPF7%2Fdnsviz1.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Ralf Jung removed DNSSEC from his domain after a BIND server upgrade broke validation. Transitioning from the deprecated auto-dnssec directive to the new dnssec-policy default configuration caused BIND to silently generate new zone keys that mismatched those registered with his domain registrar.</p><p>Jung criticized the lack of prominent warnings and clear migration documentation for users with static signing keys. Because automated key rotation assumes automatic updates to parent zones, the abrupt default change disrupted small deployments, prompting a call for better open-source deprecation workflows and hand-holding.</p>
 <p>Dec 26 · <a href="https://www.ralfj.de/blog/2026/12/22/dnssec.html">ralfj.de</a> | <a href="https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51063338">hacker news</a></p>
-<br clear="all" />
-
-<h2>Wall Street Journal Examines Growth of Global Online Scam Industry</h2>
-<a name="story-31255"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHCjx3zYawAQDUta.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Online scams have evolved into a $500 billion annual global crime industry, surpassing traditional illicit markets like drug trafficking. Cyber fraud syndicates operate from hubs in Southeast Asia, Russia, Africa, South America, and the United States, utilizing digital messaging and emerging technologies to target victims worldwide.</p><p>Investigators note that artificial intelligence and sophisticated communication tools have amplified the risks and scale of these operations. Law enforcement agencies face significant challenges in dismantling transnational networks, which often rely on coerced labor and adapt quickly to international enforcement actions.</p>
-<p>Dec 26 · <a href="https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ytgywk/how_online_scams_grew_into_the_worlds_most/">r/technology</a></p>
 <br clear="all" />
 
 ---
