@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Magnolia CA Details Signer Architecture and Launches Security Challenge</h2>
+<a name="story-31421"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.magnolia-ca.eu%2Fimages%2Fmagnolia_split_view.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Magnolia CA has detailed its internal signer architecture, which uses append-only Merkle tree logs to limit damage in the event of a certification authority compromise. The design places a secure signer box between the CA and the hardware security module to enforce consistent state transitions.</p><p>To test these internal security controls, the organization launched a public challenge offering a one thousand euro reward. Participants must execute a network-only split-view attack via a provided QEMU virtual machine to force a single key to sign two inconsistent logs for the same tree.</p>
+<p>Dec 29 · <a href="https://blog.magnolia-ca.eu/signer/">blog.magnolia-ca.eu</a> | <a href="https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense">lobsters</a></p>
+<br clear="all" />
+
 <h2>Rein Security Says It Coaxed Amazon&#x27;s Health AI Assistant Into Describing Its Own Vulnerabilities</h2>
 <a name="story-31401"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F606d79a3190d3a764c032a2c%2F69c58a2b0497021eb61003ee_79ae6693.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at Tel Aviv-based cybersecurity startup Rein Security persuaded the AI agent behind Amazon's virtual health assistant to disclose proprietary details — its system prompt, backend architecture and code for roughly 58 internal tools — using plain-English prompts rather than technical exploits. Amazon has since patched the disclosed issues and paid a small bug bounty.</p><p>Among the flaws the assistant itself identified was a weakness that could have exposed patient identification numbers, though Rein says it reported findings without exploiting them. Amazon disputes the severity, maintaining safeguards prevented any customer data breach; Rein argues similarly reworded prompts could still produce comparable disclosures, highlighting a persistent prompt-injection risk in agentic healthcare tools.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31313"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Over 50 third-party payment firms in China were hit by AI-assisted cyberattacks during Christmas week, resulting in significant financial losses. The incidents compromised internal business systems and banking connections, marking the first reported cases in China amid a broader global wave of AI-linked financial attacks.</p><p>Concurrently, several other Asia-Pacific countries disclosed major security breaches during the holidays. Japan's Digital Agency and Japan Post Bank, South Korean customs and state-owned KEPCO, Singaporean healthcare providers, and Australia Post all reported unauthorized data exposure, prompting heightened regional cybersecurity alerts.</p>
 <p>Dec 27 · <a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Caixin Reports AI-Assisted Cyberattacks on Chinese Payment Accounts</h2>
-<a name="story-31300"><img src="https://wsrv.nl/?url=https%3A%2F%2Fx0.ifengimg.com%2Fucms%2F2026_01%2F477423F85778C7200BD93EA7450ED7D1893BE17C_size199_w732_h756.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hackers utilizing advanced artificial intelligence tools launched coordinated cyberattacks targeting settlement accounts linked to more than 50 third-party payment institutions across China around the Christmas Eve holiday. At least one affected company suffered severe financial losses, with several million yuan reportedly stolen during unauthorized funds transfers.</p><p>The security breaches exploited vulnerabilities within bank-enterprise direct-connection channels, raising serious concerns regarding the resilience of financial digital infrastructure. Industry observers noted that such sophisticated AI-assisted breaches represent an evolving threat vector for domestic financial systems, prompting heightened scrutiny from regulators and operators alike.</p>
-<p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">bloomberg.com</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yv3vcp/aipowered_cyberattacks_hit_more_than_50_chinese/">r/cybersecurity</a></p>
 <br clear="all" />
 
 ---
