@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Peter Saxton Details Development of Statically Typed Shell for EYG</h2>
+<a name="story-31446"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcrowdhailer.me%2F2026-12-29%2Fstatically-typed-shell%2Fshare.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developer Peter Saxton is building a statically typed, structurally edited shell for the experimental programming language EYG. He argues that traditional shell environments frequently lack tests and execute destructive actions, making static typing, real-time type-checking, and robust autocomplete vital for everyday reliability.</p><p>Unlike standard languages that type-check entire applications at once, the EYG shell handles persistent scope by reusing values from previous executions. Utilizing structural typing and extensible tagged unions, the environment dynamically narrows types and infers fields without requiring cumbersome explicit annotations from the programmer.</p>
+<p>Dec 29 · <a href="https://crowdhailer.me/2026-12-29/statically-typed-shell/">crowdhailer.me</a> | <a href="https://lobste.rs/s/dcizs5/building_statically_typed_shell">lobsters</a></p>
+<br clear="all" />
+
 <h2>Lite XL Playground: Try the Lightweight Text Editor in Your Browser</h2>
 <a name="story-31439"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F75035219%2F212910620-deb73827-725f-4dbd-900e-fc05972aff2e.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The page is Lite XL's official in-browser playground, which loads the editor directly in a web page rather than requiring a desktop install. Visitors see a "Loading Lite XL..." message while the editor initializes in the browser environment.</p><p>If the page stalls, the site directs users to check the browser console (F12 or Ctrl+Shift+I) for errors, and offers a separate advanced page with steps for clearing cached data. The browser build is maintained in the lite-xl/playground GitHub repository, whose aim is to improve on the shell file shipped with Lite XL for a more useful web experience.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31358"><img src="https://wsrv.nl/?url=https%3A%2F%2Fitsfoss.com%2Fcontent%2Fimages%2F2026%2F07%2Fmpeg4-visual-patent-expiry-banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Open-source multimedia developer Jean-Baptiste Kempf has published an analysis examining the patent status of early multimedia standards. He concludes that MPEG-1, MPEG-2 video and systems, MPEG audio layers, and MPEG-4 Visual simple and advanced simple profiles are now entirely patent-free across the United States and Europe.</p><p>Kempf reviews patent pool documentation and expiration histories to track how utility patents and international filings have lapsed over time. While a few obscure patents linger in rare jurisdictions like Malaysia, the core technologies foundational to DVDs, early digital video, and MP3 files can now be implemented without royalties.</p>
 <p>Dec 28 · <a href="https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/">jbkempf.com</a> | <a href="https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51076992">hacker news</a></p>
-<br clear="all" />
-
-<h2>Apple M4 Max Linux Port Achieves Up to 2.8x Battery Life Improvement</h2>
-<a name="story-31357"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.canbuyornot.com%2Fwp-content%2Fuploads%2F2023%2F02%2FApple_MacBook_Pro_14_2023-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A comprehensive benchmark report details power optimization work on a 16-inch MacBook Pro powered by an Apple M4 Max running Linux. Following eighteen targeted battery fixes affecting display handling, idle hardware states, graphics drivers, and background processes, total power consumption dropped by 32% to 64% across various workloads.</p><p>The improvements yield up to 2.8 times longer battery life during video playback and nearly triple endurance during continuous scrolling, matching or exceeding macOS idle metrics under identical screen brightness conditions. Peak three-dimensional graphics performance remains unaffected, while deeper sleep states and core steering significantly reduce background power draw.</p>
-<p>Dec 28 · <a href="https://axxzywastaken.github.io/aurora-feed/">axxzywastaken.github.io</a> | <a href="https://news.ycombinator.com/item?id=51080048">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-29T15:46:00+00:00</updated>
+  <updated>2026-12-29T16:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Nvidia's Major AI and Robotics Startup Investments Since 2023</title>
+    <link href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/::v242</id>
+    <published>2026-12-29T16:07:00+00:00</published>
+    <updated>2026-12-29T16:07:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/">techcrunch.com</a></small></p><hr/><p>Nvidia has actively invested in numerous artificial intelligence, robotics, and infrastructure startups since 2023, participating in dozens of venture and corporate deals annually. Despite recent corporate challenges and leadership scrutiny, the chipmaker's financial backing has significantly shaped the broader technology sector through extensive multi-billion-dollar commitments.</p><p>The expanding portfolio includes prominent funding rounds and acquisitions across foundational AI labs, coding assistants, humanoid robotics manufacturers, and massive data center developers. Companies backed by the chipmaker range from industry giants like OpenAI and Anthropic to autonomous driving and robotics firms like Wayve and Figure AI.</p><hr/><small>29 Dec 2026, 21:13 UTC | #31428</small>]]></content>
+  </entry>
   <entry>
     <title>AI Usage Costs Projected to Fall While Infrastructure Expenses Rise in 2027</title>
     <link href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/" rel="alternate" />

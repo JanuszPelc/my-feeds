@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nvidia&#x27;s Major AI and Robotics Startup Investments Since 2023</h2>
+<p>Nvidia has actively invested in numerous artificial intelligence, robotics, and infrastructure startups since 2023, participating in dozens of venture and corporate deals annually. Despite recent corporate challenges and leadership scrutiny, the chipmaker's financial backing has significantly shaped the broader technology sector through extensive multi-billion-dollar commitments.</p><p>The expanding portfolio includes prominent funding rounds and acquisitions across foundational AI labs, coding assistants, humanoid robotics manufacturers, and massive data center developers. Companies backed by the chipmaker range from industry giants like OpenAI and Anthropic to autonomous driving and robotics firms like Wayve and Figure AI.</p>
+<p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>AI Usage Costs Projected to Fall While Infrastructure Expenses Rise in 2027</h2>
 <p>A TechCrunch analysis examines shifting artificial intelligence economics for 2027, projecting that increasingly efficient open-weight models will drive down the cost of intelligence while infrastructure buildout expenses continue to escalate. Despite surging token consumption, overall spending remains flat as affordability pressures mount across the sector.</p><p>Industry experts anticipate a cooling market for closed-source frontier models as enterprises embrace cheaper alternatives. Simultaneously, rising GPU prices, power constraints, and financing challenges threaten debt-financed neoclouds, prompting expectations of industry consolidation and a strategic shift toward application distribution and system-level optimization.</p>
 <p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">techcrunch.com</a></p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31341"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.invisioncic.com%2Fy329496%2Fmonthly_2026_01%2FTikTok-PineDrama-Standalone-Micro-Mini-Vertical-Drama-App-Streaming-1.thumb.jpg.490608b4649fbb655c5c8cc22e0a9480.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>ByteDance is expanding its short-form video footprint globally by targeting the booming microdrama market with its standalone app, PineDrama. According to data from Sensor Tower cited in a recent report, the application has accumulated 144 million downloads and reached 50 million monthly active users since its launch.</p><p>The platform's rapid growth highlights ByteDance's efforts to replicate the immense popularity of vertical, bite-sized episodic dramas that originated in China. As competition in the overseas streaming sector intensifies, the company relies heavily on ad-supported models and content ecosystems to capture international audiences seeking quick entertainment.</p>
 <p>Dec 28 · <a href="https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Ten Mobile Apps Recommended as Alternatives to Doomscrolling</h2>
-<a name="story-31326"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2026-12-24-at-12.48.05-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A compiled selection of mobile applications provides users with productive and engaging alternatives to curb excessive doomscrolling habits. The featured tools span microlearning platforms, self-care virtual pets, public library e-book readers, and global radio streaming services designed to redirect screen time into constructive activities.</p><p>Excessive social media consumption is widely associated with mental fatigue, anxiety, and disrupted sleep patterns. To counter these psychological impacts, the recommended applications offer brief, bite-sized tasks and interactive experiences that fit neatly into spare moments throughout the day without demanding prolonged attention spans.</p>
-<p>Dec 27 · <a href="https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

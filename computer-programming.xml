@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Peter Saxton Details Development of Statically Typed Shell for EYG</title>
+    <link href="https://crowdhailer.me/2026-12-29/statically-typed-shell/" rel="alternate" />
+    <id>https://crowdhailer.me/2026-12-29/statically-typed-shell/::v242</id>
+    <published>2026-12-29T15:48:00+00:00</published>
+    <updated>2026-12-29T15:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcrowdhailer.me%2F2026-12-29%2Fstatically-typed-shell%2Fshare.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://crowdhailer.me/2026-12-29/statically-typed-shell/">crowdhailer.me</a> | <a href="https://lobste.rs/s/dcizs5/building_statically_typed_shell">lobsters</a></small></p><hr/><p>Software developer Peter Saxton is building a statically typed, structurally edited shell for the experimental programming language EYG. He argues that traditional shell environments frequently lack tests and execute destructive actions, making static typing, real-time type-checking, and robust autocomplete vital for everyday reliability.</p><p>Unlike standard languages that type-check entire applications at once, the EYG shell handles persistent scope by reusing values from previous executions. Utilizing structural typing and extensible tagged unions, the environment dynamically narrows types and infers fields without requiring cumbersome explicit annotations from the programmer.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcrowdhailer.me%2F2026-12-29%2Fstatically-typed-shell%2Fshare.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 21:06 UTC | #31446</small>]]></content>
+  </entry>
+  <entry>
     <title>Lite XL Playground: Try the Lightweight Text Editor in Your Browser</title>
     <link href="https://lite-xl.com/playground/" rel="alternate" />
     <id>https://lite-xl.com/playground/::v242</id>
