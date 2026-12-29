@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-29T08:23:00+00:00</updated>
+  <updated>2026-12-29T09:52:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -20,9 +20,9 @@
     <link href="https://github.com/fournarin/claymation" rel="alternate" />
     <id>https://github.com/fournarin/claymation::v242</id>
     <published>2026-12-28T22:41:00+00:00</published>
-    <updated>2026-12-29T06:26:00+00:00</updated>
+    <updated>2026-12-29T09:52:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffiverr-res.cloudinary.com%2Fimages%2Ft_main1%2Cq_auto%2Cf_auto%2Cq_auto%2Cf_auto%2Fgigs%2F462029032%2Foriginal%2F7a2e332b5b4882b7096673248939277c1a4bd322%2Fmodel-charcater-in-clay-3d-clay-3d-animation-claymation-stop-motion.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/fournarin/claymation">github.com</a> | <a href="https://news.ycombinator.com/item?id=51090336">hacker news</a></small></p><hr/><p>Claymation is an open-source stop-motion clay animation kit designed for Three.js and coding agents. Created by fournarin, the tool allows developers and users to generate fully coded 3D clay scenes, animations, loops, and video renders entirely in code without relying on downloaded 3D assets or video generation artificial intelligence models.</p><p>The project features a browser-based drawing demo and an agent skill compatible with development environments like Claude Code and Cursor. Operating locally via Node.js and FFmpeg, the kit builds procedural shapes with custom wax textures, macro lens lighting effects, and frame-by-frame updates that mimic traditional physical stop-motion animation workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiverr-res.cloudinary.com%2Fimages%2Ft_main1%2Cq_auto%2Cf_auto%2Cq_auto%2Cf_auto%2Fgigs%2F462029032%2Foriginal%2F7a2e332b5b4882b7096673248939277c1a4bd322%2Fmodel-charcater-in-clay-3d-clay-3d-animation-claymation-stop-motion.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 05:32 UTC | #31409 | h50</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/fournarin/claymation">github.com</a> | <a href="https://news.ycombinator.com/item?id=51090336">hacker news</a></small></p><hr/><p>Claymation is an open-source stop-motion clay animation kit designed for Three.js and coding agents. Created by fournarin, the tool allows developers and users to generate fully coded 3D clay scenes, animations, loops, and video renders entirely in code without relying on downloaded 3D assets or video generation artificial intelligence models.</p><p>The project features a browser-based drawing demo and an agent skill compatible with development environments like Claude Code and Cursor. Operating locally via Node.js and FFmpeg, the kit builds procedural shapes with custom wax textures, macro lens lighting effects, and frame-by-frame updates that mimic traditional physical stop-motion animation workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiverr-res.cloudinary.com%2Fimages%2Ft_main1%2Cq_auto%2Cf_auto%2Cq_auto%2Cf_auto%2Fgigs%2F462029032%2Foriginal%2F7a2e332b5b4882b7096673248939277c1a4bd322%2Fmodel-charcater-in-clay-3d-clay-3d-animation-claymation-stop-motion.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 05:32 UTC | #31409 | h55</small>]]></content>
   </entry>
   <entry>
     <title>Why Running Newer Operating Systems on Mobile Devices Remains Difficult</title>
