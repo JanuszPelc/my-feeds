@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Lite XL Playground: Try the Lightweight Text Editor in Your Browser</title>
+    <link href="https://lite-xl.com/playground/" rel="alternate" />
+    <id>https://lite-xl.com/playground/::v242</id>
+    <published>2026-12-29T10:46:00+00:00</published>
+    <updated>2026-12-29T10:46:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F75035219%2F212910620-deb73827-725f-4dbd-900e-fc05972aff2e.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lite-xl.com/playground/">lite-xl.com</a> | <a href="https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly">lobsters</a></small></p><hr/><p>The page is Lite XL's official in-browser playground, which loads the editor directly in a web page rather than requiring a desktop install. Visitors see a "Loading Lite XL..." message while the editor initializes in the browser environment.</p><p>If the page stalls, the site directs users to check the browser console (F12 or Ctrl+Shift+I) for errors, and offers a separate advanced page with steps for clearing cached data. The browser build is maintained in the lite-xl/playground GitHub repository, whose aim is to improve on the shell file shipped with Lite XL for a more useful web experience.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F75035219%2F212910620-deb73827-725f-4dbd-900e-fc05972aff2e.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 18:46 UTC | #31439</small>]]></content>
+  </entry>
+  <entry>
     <title>Meli Terminal Email Client Details Git Patch Workflows</title>
     <link href="https://meli-email.org/posts/2026-12-28-Patch-workflow.html" rel="alternate" />
     <id>https://meli-email.org/posts/2026-12-28-Patch-workflow.html::v242</id>

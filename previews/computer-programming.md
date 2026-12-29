@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Lite XL Playground: Try the Lightweight Text Editor in Your Browser</h2>
+<a name="story-31439"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F75035219%2F212910620-deb73827-725f-4dbd-900e-fc05972aff2e.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The page is Lite XL's official in-browser playground, which loads the editor directly in a web page rather than requiring a desktop install. Visitors see a "Loading Lite XL..." message while the editor initializes in the browser environment.</p><p>If the page stalls, the site directs users to check the browser console (F12 or Ctrl+Shift+I) for errors, and offers a separate advanced page with steps for clearing cached data. The browser build is maintained in the lite-xl/playground GitHub repository, whose aim is to improve on the shell file shipped with Lite XL for a more useful web experience.</p>
+<p>Dec 29 · <a href="https://lite-xl.com/playground/">lite-xl.com</a> | <a href="https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly">lobsters</a></p>
+<br clear="all" />
+
 <h2>Meli Terminal Email Client Details Git Patch Workflows</h2>
 <a name="story-31436"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmeli-email.org%2Fimages%2Fposts%2F2026-12-28-Patch-workflow%2Fbat_highlight.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meli version 0.9.0 introduces several configuration and command tips for handling git email patch workflows directly inside the terminal email client. Users can apply patches using git am without leaving the application, syntax highlight diffs with external pagers like bat, and distinguish mailing list threads where they are copied.</p><p>Additional features include customizing subject prefix highlighting in mailbox listings and importing single emails or entire threads directly from public-inbox servers like lore.kernel.org using built-in commands or the meli command-line interface tools. These enhancements streamline patch-based development workflows within terminal environments, reducing friction for developers managing email-centric projects.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31357"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.canbuyornot.com%2Fwp-content%2Fuploads%2F2023%2F02%2FApple_MacBook_Pro_14_2023-1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A comprehensive benchmark report details power optimization work on a 16-inch MacBook Pro powered by an Apple M4 Max running Linux. Following eighteen targeted battery fixes affecting display handling, idle hardware states, graphics drivers, and background processes, total power consumption dropped by 32% to 64% across various workloads.</p><p>The improvements yield up to 2.8 times longer battery life during video playback and nearly triple endurance during continuous scrolling, matching or exceeding macOS idle metrics under identical screen brightness conditions. Peak three-dimensional graphics performance remains unaffected, while deeper sleep states and core steering significantly reduce background power draw.</p>
 <p>Dec 28 · <a href="https://axxzywastaken.github.io/aurora-feed/">axxzywastaken.github.io</a> | <a href="https://news.ycombinator.com/item?id=51080048">hacker news</a></p>
-<br clear="all" />
-
-<h2>Lingdong Huang Introduces Dither Programming Language for Creative Coding</h2>
-<a name="story-31343"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthumbs.dreamstime.com%2Fz%2Fcreative-coding-html-language-wallpaper-web-developer-programming-concept-295462743.jpg%3Fw%3D992&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Lingdong Huang from the MIT Media Lab's Future Sketches Group has introduced Dither, a programming language designed specifically for creative coding across web and native platforms. The language features a choice of interpreted or compiled execution, automatic variable type inference, and built-in vector math.</p><p>Dither's standard libraries are focused on efficiently rendering pixels and audio, offering modular support for 2D drawing, 3D graphics, and GPU shader compilation. Developers can utilize an online block-based editor or test examples interactively through an in-browser development environment.</p>
-<p>Dec 27 · <a href="https://dither-lang.netlify.app/">dither-lang.netlify.app</a> | <a href="https://lobste.rs/s/8skmvv/dither_programming_language">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51070142">hacker news</a></p>
 <br clear="all" />
 
 ---
