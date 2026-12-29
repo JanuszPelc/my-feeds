@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>China Seeks Commercial Robots for Military Use Based on Procurement Records</h2>
+<a name="story-31368"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdbi08h1l6ojmx.cloudfront.net%2FUnitree-lede-image_2025-07-15-210200_sgqo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese military procurement records reveal that the country's armed forces are actively seeking robots from commercial technology firms, including Unitree and Deep Robotics. This push reflects an accelerating effort to integrate advanced automation into military operations and enhance battlefield readiness across various strategic branches.</p><p>The country is increasingly harnessing its domestic commercial expertise as it experiments with robotic systems across a diverse range of potential applications. Analysts note that these developments highlight a growing competitive edge in military robotics research and deployment compared with Western counterparts.</p>
+<p>Dec 28 · <a href="https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?st=hXiDQX">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Hinge Adopts Cautious Approach to AI to Appeal to Gen Z Users</h2>
 <p>Hinge CEO Jackie Jantos discusses how the dating app is addressing user resistance to artificial intelligence among Gen Z. While rival platforms embrace AI for automated matchmaking, Hinge limits the technology to recommendation systems and safety features, noting that younger users experience widespread distrust and fatigue regarding automated tools.</p><p>Despite broader revenue declines across the dating app market, Hinge has continued to grow its monthly active users and expand internationally. The company tailors safety features for specific regions, such as implementing strict waitlists and block lists in India, and recently introduced a lower-priced subscription tier called HingeOne.</p>
 <p>Dec 28 · <a href="https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/">techcrunch.com</a></p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31293"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.tradersunion.com%2Fimages%2Fregional-news%2Fcustom-by-date%2F2026%2F12%2F26%2Fsmall%2F4867703_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Driven by US infrastructure spending, Mexican server-related hardware exports have surged past traditional vehicle shipments. This boom is centered around growing technology manufacturing clusters, particularly in western regions where operations focus on advanced chip design and testing activities to supply booming data center supply chains across North America.</p><p>Despite record-breaking export volumes fueled heavily by imported components, the country faces economic and structural challenges in capturing a larger share of high-value rewards. Policymakers and industry leaders are actively working to expand local semiconductor capabilities and infrastructure parks to transition from assembly into deeper regional integration.</p>
 <p>Dec 27 · <a href="https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?accessToken=zwAAAaKxYBFUkc8HdlypHzpKEtO-UHgrhMqQbg.MEUCIQD-U4KZOIdj-moZEtoRA19845DnBLWiy42AVwHI78vkoQIgUGnsWN0twpHchYkKbq2lBGVycFYJkL32Vq4qdB6e31s&sharetype=gift&token=2847cd9a-592b-48b1-8aa1-4db23ccc55e3">ft.com</a></p>
-<br clear="all" />
-
-<h2>The Financial Realities of Mid-Tier Content Creators Examined by The Cut</h2>
-<p>A feature article by Angelina Chapin examines the severe financial instability currently facing mid-tier content creators. Despite maintaining glamorous online personas, many full-time influencers with hundreds of thousands of followers struggle to cover basic living expenses amid oversaturated digital markets and shifting brand spending priorities.</p><p>Interviewed creators describe taking on credit card debt, draining retirement accounts, moving back with parents, and performing unpaid labor for luxury brands. As algorithms prioritize engagement over follower counts and companies favor microinfluencers or user-generated content, creators report working grueling hours while making significantly less income.</p>
-<p>Dec 26 · <a href="https://www.thecut.com/article/confessions-broke-influencer-class.html">thecut.com</a></p>
 <br clear="all" />
 
 ---
