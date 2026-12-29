@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Liberty Global Agrees to Sell Wyre Stake to Ardian</h2>
+<a name="story-31419"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.libertyglobal.com%2Fwp-content%2Fuploads%2F2024%2F11%2FWyre-1-year-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Liberty Global has agreed to sell a 56.8 percent stake in its Belgian broadband joint venture, Wyre, to the French private equity firm Ardian for €711 million. Sources indicate the transaction values the network infrastructure company at approximately €4 billion, including debt, and is expected to close in mid-2027.</p><p>The sale involves shares held by both Telenet and Liberty Global, leaving Ardian with a majority interest alongside partner Fluvius, while Liberty Global retains a 10 percent share. The divestment forms part of Liberty Global’s broader strategy to reduce leverage and restructure assets ahead of a planned public listing.</p>
+<p>Dec 29 · <a href="https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84">ft.com</a> | <a href="https://www.libertyglobal.com/liberty-global-sale-stake-wyre/">libertyglobal.com</a></p>
+<br clear="all" />
+
 <h2>CoinDesk Profile Examines Erik Voorhees&#x27;s Venice AI Platform</h2>
 <p>Bitcoin pioneer Erik Voorhees's privacy-focused artificial intelligence platform, Venice AI, achieved a one-billion-dollar valuation following a July funding round. The platform provides users with access to over two hundred different AI models while emphasizing data privacy and unmonitored digital interactions.</p><p>Venice AI reported substantial revenue growth toward the end of the year, driven by increasing demand for private alternatives to mainstream chatbots. The company distinguishes itself by avoiding data retention on user prompts, positioning the service as a secure option in the rapidly expanding artificial intelligence sector.</p>
 <p>Dec 28 · <a href="https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company">coindesk.com</a></p>
@@ -83,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Prozo Raises Rs 330 Crore in Series C Funding Led by L Catterton</h2>
 <p>Gurugram-based supply chain and logistics startup Prozo has raised Rs 330 crore in a Series C funding round led by global consumer-focused investment firm L Catterton, with participation from Oister Global. The company plans to use the fresh capital to expand its operations and strengthen its integrated fulfillment solutions.</p><p>Founded by Ashvini Jakhar, Prozo operates a network of over 70 fulfillment centers across India, offering warehousing, inventory management, and logistics aggregation through a proprietary full-stack platform. The investment highlights growing demand among consumer brands and retailers for omnichannel distribution and third-party fulfillment services.</p>
 <p>Dec 21 · <a href="https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489">entrackr.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Stock Falls in First Nasdaq 100 Session</h2>
-<p>Anthropic shares fell sharply during the company's first trading session as an official member of the Nasdaq 100 Index. The artificial intelligence lab's stock retreated significantly, snapping a robust six-day winning streak that had driven substantial gains in the weeks following its public debut.</p><p>The shares dropped as much as 11% to $138.35, marking their largest intraday decline since late November and potentially setting the worst trading day since the company's initial public offering. Despite the pullback, the stock remains substantially higher overall following recent optimism surrounding upcoming artificial intelligence models.</p>
-<p>Dec 21 · <a href="https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
