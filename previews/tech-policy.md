@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Israel Announces New Robotics Force and Plans for One Million Drones by 2028</h2>
+<a name="story-31418"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2024%2F06%2F1200%2F675%2FGettyImages-1950052002.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Israel Defense Forces has established a new unmanned systems and artificial intelligence branch as its fourth military branch. The newly formed robotics force aims to field up to one million drones, alongside thousands of ground and naval autonomous vehicles, by the end of 2028 to reduce troop strain.</p><p>The ambitious push toward automated warfare follows the extensive deployment of robotic systems in recent regional conflicts across Gaza and Lebanon. Military leadership intends for these autonomous platforms to significantly bolster operational capabilities across air, land, and maritime domains while minimizing frontline risks to human personnel.</p>
+<p>Dec 29 · <a href="https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>U.S. Defense Tech Startups Face Consolidation Risks Amid Slow Pentagon Spending</h2>
 <a name="story-31377"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2F4UTRWKE364I6RBB3G3QXP4YIDQ.jpg%26w%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>U.S. defense technology startups and venture investors are bracing for potential closures and industry consolidation as they compete for limited Pentagon contracts. Despite a massive defense budget, venture-backed companies face slow capital disbursement and bureaucratic rules that heavily favor traditional defense incumbents, threatening smaller firms with collapse.</p><p>The anticipated market shakeout comes as industry leaders navigate shifting political landscapes and constrained funding flows. Pentagon officials have suggested that limiting contract accessibility to force consolidation is intentional, raising concerns among Silicon Valley-backed startups that expected immediate financial windfalls under the incoming administration.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31219"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyprus-mail.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fleo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Pope Leo XIV used his Christmas Day homily to warn against the growing risks of artificial intelligence, cautioning that technological progress must not subjugate human life to economic interests and the pursuit of power. Speaking in St. Peter's Basilica, he highlighted the complex challenges posed by modern technology.</p><p>The remarks build on the pontiff's ongoing commentary regarding technology ethics, following his recent appeals for binding international regulations on military artificial intelligence and greater oversight of major technology companies. The Vatican continues to emphasize the need for ethical guardrails to ensure technological advancement serves human dignity and peace.</p>
 <p>Dec 25 · <a href="https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/">reuters.com</a> | <a href="https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html">vatican.va</a></p>
-<br clear="all" />
-
-<h2>Alexander Stubb: Object Shot Down by Finland Highly Likely Russian Cruise Missile</h2>
-<a name="story-31235"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.img-cdn.yle.fi%2Fcrop_extract%2Cw_5357%2Ch_3013%2Cx_9%2Cy_0%2Fcrop_fill%2Cw_767%2Ch_431%2Car_16%3A9%2Cdpr_1%2Ff_auto%2F39-17579676b2e4cef26cc6%2F1798196676&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Finnish President Alexander Stubb announced that an aerial object shot down by the Finnish Air Force over the Ostrobothnia region was highly likely a Russian Kh-101 cruise missile. Speaking on Christmas Day, Stubb stated that the missile crossed the border from the southeast before being intercepted by F-18 fighter jets.</p><p>Stubb emphasized that despite the explosives contained within the missile, there is no indication the act was intentionally directed at Finland or that the country faces a direct military threat. However, he warned that Russia's ongoing war in Ukraine is spilling over into Finnish territory and urged European unity.</p>
-<p>Dec 25 · <a href="https://yle.fi/a/74-20264001">yle.fi</a> | <a href="https://news.ycombinator.com/item?id=51048515">hacker news</a></p>
 <br clear="all" />
 
 ---
