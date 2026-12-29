@@ -19,6 +19,12 @@ it into your RSS reader.
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;OpenAI Adds Live iPhone and iPad App Previews to Codex Cloud</h2>
+<a name="story-31389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswhan0329.github.io%2Fcodex-101%2Fimages%2Fcodex_IDE.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI has integrated live iPhone and iPad app previews into Codex Cloud, allowing users to describe, test, and modify applications directly through ChatGPT on mobile devices without requiring immediate Mac interaction.</p><p>While the browser-based previews support a subset of SwiftUI for rapid prototyping, developers still require a Mac running Xcode to fully build, sign, and install native applications onto physical iOS devices.</p>
+<p>Dec 29 · <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">9to5mac.com</a> | <a href="https://help.openai.com/en/articles/20001545-using-codex-cloud">help.openai.com</a></p>
+<br clear="all" />
+
 <h2><img src="images/tech-policy.png" width="28" align="texttop" /> &nbsp;United States Launches Military Strikes Against Cuba</h2>
 <p>The United States military launched precision airstrikes against targets in Havana, Cuba, focusing on military facilities and naval infrastructure associated with the nation's drone and missile programs. President Donald Trump described the military operation as a complete success, while Cuban authorities condemned the action as an unprovoked escalation.</p><p>The strikes mark a dramatic escalation in geopolitical tensions between Washington and Havana following weeks of mounting military pressure. Lawmakers offered mixed reactions in Congress, and international observers expressed concern over potential further armed conflicts as the administration signaled that additional operations remain possible.</p>
 <p>Dec 29 · <a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51084326">hacker news</a></p>
@@ -96,11 +102,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-31251"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon Leo has completed just over half of its twenty planned rocket launches for the year 2026, deploying approximately 431 satellites into space. This deployment rate leaves the burgeoning constellation significantly behind major competitors like SpaceX's Starlink, which currently operates more than eleven thousand active satellites in orbit.</p><p>The cloud giant's broadband initiative remains heavily dependent on the operational success and launch cadence of founder Jeff Bezos's aerospace firm, Blue Origin. Amazon previously secured a massive multi-launch contract with the provider, underscoring its deep reliance on the rocket developer to scale the commercial network.</p>
 <p>Dec 26 · <a href="https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900">ft.com</a></p>
-<br clear="all" />
-
-<h2><img src="images/computer-security.png" width="28" align="texttop" /> &nbsp;Freenet Project Releases Version 1.0</h2>
-<p>The Freenet project has released version 1.0 of its decentralized network, designed as a serverless replacement for the World Wide Web. Operating through a collective of user nodes that provide bandwidth and storage, the platform enables developers to deploy real-time applications whose capacity scales with network demand.</p><p>Following a year of live testing, bug fixes, and performance tuning, the 1.0 release establishes a formal commitment to application backwards compatibility. Various community-built applications, including group chats, forums, and games, are currently active on the network, with discovery facilitated through the Atlas directory service.</p>
-<p>Dec 26 · <a href="https://freenet.org/about/news/freenet-1-0/">freenet.org</a> | <a href="https://news.ycombinator.com/item?id=51052051">hacker news</a></p>
 <br clear="all" />
 
 ---
