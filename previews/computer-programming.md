@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Alejandro Colomar Suspends Linux Man-Pages Maintenance Due to Funding Shortages</h2>
+<a name="story-31410"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ictbroadcast.com%2Fwp-content%2Fuploads%2F2023%2F07%2FLinux.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Alejandro Colomar has announced that he is temporarily and indefinitely halting his maintenance work on both the Linux man-pages and shadow projects. He stated that a reduction in sponsors from five to three, stagnant financial support, and ongoing inflation have made the position economically unsustainable.</p><p>This suspension follows a two-year sponsorship agreement established after a previous funding crisis in late 2024. Colomar explained that annual renewals remain uncertain, requests to entities like the Sovereign Tech Agency went unanswered, and he is once again seeking corporate offers to resume the work.</p>
+<p>Dec 28 · <a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">lwn.net</a> | <a href="https://news.ycombinator.com/item?id=51093501">hacker news</a></p>
+<br clear="all" />
+
 <h2>Claymation Three.js Stop-Motion Kit and Coding Agent Skill Released</h2>
 <a name="story-31409"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiverr-res.cloudinary.com%2Fimages%2Ft_main1%2Cq_auto%2Cf_auto%2Cq_auto%2Cf_auto%2Fgigs%2F462029032%2Foriginal%2F7a2e332b5b4882b7096673248939277c1a4bd322%2Fmodel-charcater-in-clay-3d-clay-3d-animation-claymation-stop-motion.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Claymation is an open-source stop-motion clay animation kit designed for Three.js and coding agents. Created by fournarin, the tool allows developers and users to generate fully coded 3D clay scenes, animations, loops, and video renders entirely in code without relying on downloaded 3D assets or video generation artificial intelligence models.</p><p>The project features a browser-based drawing demo and an agent skill compatible with development environments like Claude Code and Cursor. Operating locally via Node.js and FFmpeg, the kit builds procedural shapes with custom wax textures, macro lens lighting effects, and frame-by-frame updates that mimic traditional physical stop-motion animation workflows.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Friendlymatthew Details JSON Huang GPU JSON Parsing Algorithm</h2>
 <p>Developer Friendlymatthew has introduced JSON Huang, a multi-part blog series detailing an algorithm designed to parse JSON entirely on graphics processing units. By reducing sequential parsing tasks into parallel primitives like maps, monoids, and prefix scans, the approach aims to achieve high computational throughput and energy efficiency.</p><p>The first installment outlines background on single instruction, multiple threads execution models and demonstrates how to parallelize a finite state machine for string identification. Built using the custom Rust library Pleasant, the system compiles iterator chains into compute shaders while leveraging monoid composition to process independent bytes.</p>
 <p>Dec 27 · <a href="https://chunkofcoal.com/posts/gpu-json/">chunkofcoal.com</a> | <a href="https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51075712">hacker news</a></p>
-<br clear="all" />
-
-<h2>Windows 3.1 Source Code Leaked on Internet Archive</h2>
-<a name="story-31330"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicrosoft.design%2Fwp-content%2Fuploads%2F2023%2F12%2Fbanner3_ba834c9c6b-1536x863.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The source code for the IBM OS/2 version of Windows 3.1 has been leaked and published on the Internet Archive. This raw CD dump includes source files for both the operating system and associated applications from the historical era of joint development between Microsoft and IBM.</p><p>IBM's OS/2 operating system originally included a full copy of Windows 3.1 and MS-DOS to allow users to run multiple sessions concurrently. This unexpected release provides a rare look into that legacy code, potentially allowing enthusiasts to study or adapt the classic software for modern hardware.</p>
-<p>Dec 27 · <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">osnews.com</a> | <a href="https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code">archive.org</a> | <a href="https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51046210">hacker news</a></p>
 <br clear="all" />
 
 ---
