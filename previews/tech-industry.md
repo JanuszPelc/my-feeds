@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>AI Impact on Junior Developer Hiring and Cybersecurity Vulnerabilities Explored</h2>
+<a name="story-31398"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gamdala.com%2Fassets%2Fimg%2Fblog-openai-google-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Recent research and data from 2026 show that the adoption of artificial intelligence tools has noticeably reduced hiring demand for junior programmers, while senior hiring and infrastructure-maintenance roles have remained stable. At the same time, the volume of identified software vulnerabilities has surged significantly, driven in part by AI-assisted discovery and attacks.</p><p>The U.S. National Vulnerability Database recorded over 107,000 software flaws between January and November, more than double the total for all of 2025. This proliferation of security holes has forced security teams into rapid panic patching, while long-term employment projections from the Bureau of Labor Statistics indicate strong growth for information security professionals over the coming decade.</p>
+<p>Dec 28 · <a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>China Seeks Commercial Robots for Military Use Based on Procurement Records</h2>
 <a name="story-31368"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdbi08h1l6ojmx.cloudfront.net%2FUnitree-lede-image_2025-07-15-210200_sgqo.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese military procurement records reveal that the country's armed forces are actively seeking robots from commercial technology firms, including Unitree and Deep Robotics. This push reflects an accelerating effort to integrate advanced automation into military operations and enhance battlefield readiness across various strategic branches.</p><p>The country is increasingly harnessing its domestic commercial expertise as it experiments with robotic systems across a diverse range of potential applications. Analysts note that these developments highlight a growing competitive edge in military robotics research and deployment compared with Western counterparts.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>SK Hynix Begins Mass Production of HBM4E Memory Ahead of Schedule</h2>
 <p>SK Hynix has reportedly commenced mass production of an eight-layer, 32GB version of its next-generation HBM4E high-bandwidth memory ahead of schedule. The move comes as competition in the advanced memory sector intensifies among major semiconductor manufacturers aiming to meet surging demand for artificial intelligence hardware applications.</p><p>The acceleration highlights aggressive scheduling across the industry, following previous sample shipments of 12-layer variants to major tech customers. Companies are rapidly scaling up production capabilities to secure market share and maintain supply chain dominance in the fast-evolving artificial intelligence infrastructure market.</p>
 <p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Mexican Server and Chip Design Operations Expand Amid Export Surge</h2>
-<a name="story-31293"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.tradersunion.com%2Fimages%2Fregional-news%2Fcustom-by-date%2F2026%2F12%2F26%2Fsmall%2F4867703_768.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Driven by US infrastructure spending, Mexican server-related hardware exports have surged past traditional vehicle shipments. This boom is centered around growing technology manufacturing clusters, particularly in western regions where operations focus on advanced chip design and testing activities to supply booming data center supply chains across North America.</p><p>Despite record-breaking export volumes fueled heavily by imported components, the country faces economic and structural challenges in capturing a larger share of high-value rewards. Policymakers and industry leaders are actively working to expand local semiconductor capabilities and infrastructure parks to transition from assembly into deeper regional integration.</p>
-<p>Dec 27 · <a href="https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?accessToken=zwAAAaKxYBFUkc8HdlypHzpKEtO-UHgrhMqQbg.MEUCIQD-U4KZOIdj-moZEtoRA19845DnBLWiy42AVwHI78vkoQIgUGnsWN0twpHchYkKbq2lBGVycFYJkL32Vq4qdB6e31s&sharetype=gift&token=2847cd9a-592b-48b1-8aa1-4db23ccc55e3">ft.com</a></p>
 <br clear="all" />
 
 ---
