@@ -3,9 +3,26 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-29T14:23:00+00:00</updated>
+  <updated>2026-12-29T15:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>AI Usage Costs Projected to Fall While Infrastructure Expenses Rise in 2027</title>
+    <link href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/::v242</id>
+    <published>2026-12-29T15:46:00+00:00</published>
+    <updated>2026-12-29T15:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">techcrunch.com</a></small></p><hr/><p>A TechCrunch analysis examines shifting artificial intelligence economics for 2027, projecting that increasingly efficient open-weight models will drive down the cost of intelligence while infrastructure buildout expenses continue to escalate. Despite surging token consumption, overall spending remains flat as affordability pressures mount across the sector.</p><p>Industry experts anticipate a cooling market for closed-source frontier models as enterprises embrace cheaper alternatives. Simultaneously, rising GPU prices, power constraints, and financing challenges threaten debt-financed neoclouds, prompting expectations of industry consolidation and a strategic shift toward application distribution and system-level optimization.</p><hr/><small>29 Dec 2026, 20:55 UTC | #31426</small>]]></content>
+  </entry>
+  <entry>
+    <title>Chinese AI Companion App Tipsy Chat Reaches $1 Billion Valuation Following Funding Round</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value::v242</id>
+    <published>2026-12-29T15:02:00+00:00</published>
+    <updated>2026-12-29T15:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.louhu.com%2F5iujaw01000dad5w0yn74cymsfjmtnfl.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value">bloomberg.com</a></small></p><hr/><p>Chinese AI companion app Tipsy Chat has reportedly raised approximately $30 million in a funding round led by 5Y Capital, doubling its valuation to over $1 billion. The two-year-old platform has achieved unicorn status despite facing major distribution setbacks in the mobile market.</p><p>Apple removed Tipsy Chat from its App Store in October due to concerns regarding sexually suggestive content. Despite the ban, the application continues to secure substantial venture backing as demand for specialized artificial intelligence roleplay and companion services expands globally.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.louhu.com%2F5iujaw01000dad5w0yn74cymsfjmtnfl.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 20:50 UTC | #31417 | t53</small>]]></content>
+  </entry>
   <entry>
     <title>Why Is Everyone Excited to Be Unemployed? Class Consciousness in the Age of AI</title>
     <link href="https://foal.neocities.org/post/llm_programming" rel="alternate" />

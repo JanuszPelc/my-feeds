@@ -8,6 +8,17 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>AI Usage Costs Projected to Fall While Infrastructure Expenses Rise in 2027</h2>
+<p>A TechCrunch analysis examines shifting artificial intelligence economics for 2027, projecting that increasingly efficient open-weight models will drive down the cost of intelligence while infrastructure buildout expenses continue to escalate. Despite surging token consumption, overall spending remains flat as affordability pressures mount across the sector.</p><p>Industry experts anticipate a cooling market for closed-source frontier models as enterprises embrace cheaper alternatives. Simultaneously, rising GPU prices, power constraints, and financing challenges threaten debt-financed neoclouds, prompting expectations of industry consolidation and a strategic shift toward application distribution and system-level optimization.</p>
+<p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">techcrunch.com</a></p>
+<br clear="all" />
+
+<h2>Chinese AI Companion App Tipsy Chat Reaches $1 Billion Valuation Following Funding Round</h2>
+<a name="story-31417"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.louhu.com%2F5iujaw01000dad5w0yn74cymsfjmtnfl.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese AI companion app Tipsy Chat has reportedly raised approximately $30 million in a funding round led by 5Y Capital, doubling its valuation to over $1 billion. The two-year-old platform has achieved unicorn status despite facing major distribution setbacks in the mobile market.</p><p>Apple removed Tipsy Chat from its App Store in October due to concerns regarding sexually suggestive content. Despite the ban, the application continues to secure substantial venture backing as demand for specialized artificial intelligence roleplay and companion services expands globally.</p>
+<p>Dec 29 · <a href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Why Is Everyone Excited to Be Unemployed? Class Consciousness in the Age of AI</h2>
 <a name="story-31438"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-images-1.medium.com%2Fmax%2F1600%2F0%2AfZUw5AxzCFPil3Ip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developers have historically commanded high salaries and perks because of labor scarcity and massive software profit margins, but employers have maintained control by preventing collective organization. Companies are now weaponizing LLM-generated code and agentic development workflows to erode developer leverage and pursue a lights-out software factory.</p><p>Many tech workers and observers enthusiastically promote these tools despite standing to gain nothing from the success of AI companies. This phenomenon reflects a broader systemic trap where workers accept the illusion of control and productivity gains while capitalists systematically dismantle the remaining foundations of labor power.</p>
@@ -82,17 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31326"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2026-12-24-at-12.48.05-PM.png%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A compiled selection of mobile applications provides users with productive and engaging alternatives to curb excessive doomscrolling habits. The featured tools span microlearning platforms, self-care virtual pets, public library e-book readers, and global radio streaming services designed to redirect screen time into constructive activities.</p><p>Excessive social media consumption is widely associated with mental fatigue, anxiety, and disrupted sleep patterns. To counter these psychological impacts, the recommended applications offer brief, bite-sized tasks and interactive experiences that fit neatly into spare moments throughout the day without demanding prolonged attention spans.</p>
 <p>Dec 27 · <a href="https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Epoch AI Estimates Nvidia AI Chips Consume Growing Share of Global EUV Capacity</h2>
-<p>Epoch AI published an analysis estimating that Nvidia's flagship artificial intelligence chips consumed between six and nine percent of global extreme ultraviolet lithography capacity in 2026, representing a significant rise from approximately one percent at the beginning of 2023 based on wafer exposures.</p><p>Projections for the first half of 2027 indicate that this share could further expand to between 6.3 and 11 percent. The calculations combine wafer exposure estimates for logic dies and high-bandwidth memory with total global EUV scanner capacity across historical data and future forecasts.</p>
-<p>Dec 27 · <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">epoch.ai</a> | <a href="https://news.ycombinator.com/item?id=51073598">hacker news</a></p>
-<br clear="all" />
-
-<h2>Sanseidō Selects Gyurareru as 2026 Word of the Year</h2>
-<a name="story-31316"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnippon.ismcdn.jp%2Fmwimgs%2F8%2Fa%2F619m%2Fimg_8a9115d69b6eb76b7b960276761550d1181633.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Japanese dictionary publisher Sanseidō has selected gyurareru as its word of the year for 2026. The internet slang verb describes being outdone, overtaken, or rendered obsolete by advancing artificial intelligence, combining a truncation of singularity with a passive Japanese verb suffix.</p><p>The selection highlights growing societal anxiety over artificial intelligence displacing human workers, even among lexicographers evaluating language trends. Meanwhile, rival publisher Shōgakukan chose suffix fatigue as its top term, reflecting widespread weariness from screen overload and digital tools during a period of rapid technological disruption.</p>
-<p>Dec 27 · <a href="https://www.nippon.com/en/articles/-/58275">nippon.com</a> | <a href="https://news.ycombinator.com/item?id=51072023">hacker news</a></p>
 <br clear="all" />
 
 ---
