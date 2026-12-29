@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Why Is Everyone Excited to Be Unemployed? Class Consciousness in the Age of AI</h2>
+<a name="story-31438"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-images-1.medium.com%2Fmax%2F1600%2F0%2AfZUw5AxzCFPil3Ip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developers have historically commanded high salaries and perks because of labor scarcity and massive software profit margins, but employers have maintained control by preventing collective organization. Companies are now weaponizing LLM-generated code and agentic development workflows to erode developer leverage and pursue a lights-out software factory.</p><p>Many tech workers and observers enthusiastically promote these tools despite standing to gain nothing from the success of AI companies. This phenomenon reflects a broader systemic trap where workers accept the illusion of control and productivity gains while capitalists systematically dismantle the remaining foundations of labor power.</p>
+<p>Dec 29 · <a href="https://foal.neocities.org/post/llm_programming">foal.neocities.org</a> | <a href="https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51092087">hacker news</a></p>
+<br clear="all" />
+
 <h2>Ant Group-Backed Robotics Startup Robbyant Raises $840 Million in Series A</h2>
 <a name="story-31406"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image_scmp_generic%2Fpublic%2Fd8%2Fimages%2Fcanvas%2F2026%2F07%2F07%2F8288fa1b-cb36-421f-80f6-bce7f9a06388_dcd8527d.jpg%3Fitok%3DKkvPqRY2%26v%3D1783423830&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese humanoid robotics startup Robbyant, founded by Ant Group in 2024, has raised 6 billion yuan, approximately $840 million, in a Series A financing round. The company plans to use the capital to accelerate the research and development of its embodied foundation models and drive commercialization.</p><p>The massive funding round highlights strong investor interest in artificial intelligence and robotics hardware in China. Robbyant intends to focus on building advanced general-purpose cognitive systems for robots, positioning itself as a major competitor in the rapidly growing embodied intelligence sector backed by major corporate technology players.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31316"><img src="https://wsrv.nl/?url=https%3A%2F%2Fnippon.ismcdn.jp%2Fmwimgs%2F8%2Fa%2F619m%2Fimg_8a9115d69b6eb76b7b960276761550d1181633.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Japanese dictionary publisher Sanseidō has selected gyurareru as its word of the year for 2026. The internet slang verb describes being outdone, overtaken, or rendered obsolete by advancing artificial intelligence, combining a truncation of singularity with a passive Japanese verb suffix.</p><p>The selection highlights growing societal anxiety over artificial intelligence displacing human workers, even among lexicographers evaluating language trends. Meanwhile, rival publisher Shōgakukan chose suffix fatigue as its top term, reflecting widespread weariness from screen overload and digital tools during a period of rapid technological disruption.</p>
 <p>Dec 27 · <a href="https://www.nippon.com/en/articles/-/58275">nippon.com</a> | <a href="https://news.ycombinator.com/item?id=51072023">hacker news</a></p>
-<br clear="all" />
-
-<h2>Kawasaki Heavy Industries CEO Calls Humanoids &#x27;Almost Meaningless&#x27; for Mass Production</h2>
-<p>Kawasaki Heavy Industries chief executive Yasuhiko Hashimoto has dismissed humanoid robots as nearly meaningless for industrial mass production tasks. In a recent interview, he argued that general-purpose humanoid designs cannot outperform specialized hardware optimized for specific factory environments, casting doubt on the ongoing US-China humanoid robotics race.</p><p>Hashimoto warned that humanoids risk becoming jacks of all trades while failing to master any single function efficiently. Despite developing its own ninth-generation Kaleido humanoid, Kawasaki continues to prioritize non-humanoid and specialized industrial solutions, emphasizing that there are still no viable examples of humanoids performing real mass-production work.</p>
-<p>Dec 27 · <a href="https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160">ft.com</a></p>
 <br clear="all" />
 
 ---
