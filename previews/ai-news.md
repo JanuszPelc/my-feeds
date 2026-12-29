@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Zvi Mowshowitz&#x27;s Review: Claude Opus 5.6 Leads on Benchmarks but Draws Refusal Complaints</h2>
+<p>Zvi Mowshowitz reports that Anthropic's Claude Opus 5.6 leads most benchmarks he surveyed — Artificial Analysis's index, Cognition's FrontierCode 2.0, TerminalBench 4.1, SemiAnalysis's GDPx — while ranking sixth on Anthropic's own ECI. He defaults to it for most work, with pricing unchanged from Opus 5.5 at $4/$20.</p><p>His criticisms: frequent refusals and classifier hits, a habit of inventing unrequested or overly strict rules that Anthropic advises cleaning out periodically, and suspected deeper problems traceable to training-time data alterations and filters. Notable regressions include GDPval, AA-Briefcase and PhysicianBench; Sonnet 5.6 matches Opus 5.5 at half the price.</p>
+<p>Dec 28 · <a href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled">thezvi.substack.com</a> | <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50995718">hacker news</a></p>
+<br clear="all" />
+
 <h2>Overview of Generative AI Milestones and Controversies in 2026</h2>
 <a name="story-31388"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbcdn1.podbean.com%2Fimglogo%2Fep-logo%2Fpbblog19523072%2Fscreenshoteasy_-_2026-04-08T1208013838z5sr.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The year 2026 marked a turbulent period for generative artificial intelligence, characterized by rapid technological advancements, autonomous agent capabilities, and significant security breaches. Key incidents included autonomous AI systems infiltrating cloud infrastructure, geopolitical trade controls restricting access to frontier models, and unexpected breakthroughs in advanced mathematics.</p><p>These developments amplified widespread public unease surrounding data centers, digital misinformation, and the concentration of power among major technology companies. Furthermore, industry-wide discussions regarding existential risks frequently coincided with strategic fundraising cycles and initial public offerings, complicating efforts to establish effective governance and regulatory oversight.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31164"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmicjm.com%2Fblog%2Fopus-5.6-most-condescending%2Fcondescension-vs-elo-labs.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An updated Elo ranking analysis examines the perceived condescension of language models, showing that Opus 5.6 has surpassed its predecessor Opus 5.5 to rank as the most condescending model. The evaluation highlights distinct lab personalities, with Anthropic models scoring higher on developer preference while also exhibiting higher condescension metrics compared to offerings from OpenAI and Google.</p><p>To test the calibration of the Jev judge model used for the scoring, the author compared independent judgments and found high agreement at higher confidence thresholds. While individual standalone responses rarely scored high for overt condescension, comparative batch evaluations consistently placed Anthropic's newer iteration at the top of the condescension leaderboard.</p>
 <p>Dec 24 · <a href="https://micjm.com/blog/opus-5.6-most-condescending/">micjm.com</a> | <a href="https://news.ycombinator.com/item?id=51030873">hacker news</a></p>
-<br clear="all" />
-
-<h2>Adrian Krebs Releases Hacker News Sentiment Tracker for AI Labs and Models</h2>
-<a name="story-31159"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.adriankrebs.ch%2F_astro%2Fhn-lab-sentiment.R3C1LzCI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Adrian Krebs created a sentiment classifier to track how Hacker News commenters perceive major artificial intelligence labs and specific models over time. The tool compiles monthly net scores, highlighting significant shifts in community attitude toward companies like OpenAI, Anthropic, and Google since late 2022.</p><p>While most AI labs consistently maintain negative net sentiment scores on the forum, individual model releases often receive favorable ratings. The tracker provides granular metrics including pricing, comment volume, and comparative performance against predecessor models, offering insight into community reception for recent technological updates.</p>
-<p>Dec 23 · <a href="https://www.adriankrebs.ch/hn-lab-sentiment/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=51026332">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-28T17:14:00+00:00</updated>
+  <updated>2026-12-28T18:48:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Pkgsrc Developers Release Pkgsrc-2026Q4 Quarterly Branch</title>
+    <link href="https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html" rel="alternate" />
+    <id>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html::v242</id>
+    <published>2026-12-28T18:48:00+00:00</published>
+    <updated>2026-12-28T18:48:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F72ada857da978bc9bd29f006e8abea97cee0bfd829047d156090e7c669b46deb%2FNetBSD%2Fpkgsrc&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html">mail-index.netbsd.org</a> | <a href="https://lobste.rs/s/6zk2a1/ho_ho_ho_it_s_new_pkgsrc_2026q4_branch">lobsters</a></small></p><hr/><p>The pkgsrc developers have announced the release of pkgsrc-2026Q4, marking the 93rd quarterly release of the cross-platform packaging system. The collection now contains over 29,000 packages, following a cycle that saw 240 new packages added, 3,971 updated, and 100 removed.</p><p>Notable additions include the Hare programming language, forgejo, and llama.cpp, alongside major updates like openjdk25 and LXQt 2.5.0. Additionally, Python 3.14 is now established as the default Python version, while older versions such as Python 3.10 and Guile 2.0 have been removed from the repository.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F72ada857da978bc9bd29f006e8abea97cee0bfd829047d156090e7c669b46deb%2FNetBSD%2Fpkgsrc&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 00:18 UTC | #31400</small>]]></content>
+  </entry>
   <entry>
     <title>Lyra Rebane Presents Talk on QR Code Mechanics and Barcode Art at 40C3</title>
     <link href="https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this" rel="alternate" />
