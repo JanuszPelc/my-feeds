@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Jucheware Analyzes Everyday Software Used by North Korean IT Workers</title>
+    <link href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers" rel="alternate" />
+    <id>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers::v242</id>
+    <published>2026-12-28T22:36:00+00:00</published>
+    <updated>2026-12-28T22:36:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fimages%2Fnews%2Fu%2F1220909%2F2024%2FAndroid%2F22%2Foverview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers">media.ccc.de</a> | <a href="https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51075346">hacker news</a></small></p><hr/><p>Researchers Peter Kálnai and Ettore Bordoni introduced "Jucheware," an ecosystem of non-adversarial corporate tools used by North Korean IT workers operating abroad. The software includes time-tracking utilities, communication applications, and VPNs that have surfaced in foreign security telemetry through the expansion of illicit employment schemes.</p><p>Analyzing binaries within these applications reveals bizarre artifacts, silent persistence mechanisms, and a lack of standard end-user license agreements. These domestic corporate tools offer a rare technical window into North Korean software engineering practices and the operational environment of state-backed remote workers evading international sanctions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fimages%2Fnews%2Fu%2F1220909%2F2024%2FAndroid%2F22%2Foverview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 04:23 UTC | #31407</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenSSH 10.7 Released with Numerous Security Fixes and Deprecations</title>
     <link href="https://www.openssh.org/releasenotes.html" rel="alternate" />
     <id>https://www.openssh.org/releasenotes.html::v242</id>

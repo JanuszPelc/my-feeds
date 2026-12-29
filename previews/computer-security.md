@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Jucheware Analyzes Everyday Software Used by North Korean IT Workers</h2>
+<a name="story-31407"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fimages%2Fnews%2Fu%2F1220909%2F2024%2FAndroid%2F22%2Foverview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researchers Peter Kálnai and Ettore Bordoni introduced "Jucheware," an ecosystem of non-adversarial corporate tools used by North Korean IT workers operating abroad. The software includes time-tracking utilities, communication applications, and VPNs that have surfaced in foreign security telemetry through the expansion of illicit employment schemes.</p><p>Analyzing binaries within these applications reveals bizarre artifacts, silent persistence mechanisms, and a lack of standard end-user license agreements. These domestic corporate tools offer a rare technical window into North Korean software engineering practices and the operational environment of state-backed remote workers evading international sanctions.</p>
+<p>Dec 28 · <a href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers">media.ccc.de</a> | <a href="https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51075346">hacker news</a></p>
+<br clear="all" />
+
 <h2>OpenSSH 10.7 Released with Numerous Security Fixes and Deprecations</h2>
 <a name="story-31402"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shortpixel.ai%2Fspai%2Fq_lossy%2Bret_img%2Bto_auto%2Flinuxiac.com%2Fwp-content%2Fuploads%2F2024%2F07%2Fopenssh-redhat-cve.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenSSH 10.7 has been released, introducing a high volume of bug fixes and security updates resulting from community reports and automated AI-assisted scanning. The update addresses several vulnerabilities, including a remotely exploitable client-side use-after-free bug in proxy multiplexing mode and potential Kerberos authentication flaws.</p><p>The project announced plans for more frequent releases to deliver security patches more rapidly. Furthermore, version 10.7 begins deprecating protocol compression support and classical key agreement schemes to accelerate the ongoing transition toward post-quantum cryptography while mitigating lingering cryptographic vulnerabilities.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31254"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cnn.com%2Fapi%2Fv1%2Fimages%2Fstellar%2Fprod%2F180601190628-worlds-most-expensive-superyachts-2018-5.jpg%3Fq%3Dx_2%2Cy_114%2Ch_1228%2Cw_2182%2Cc_crop%2Fw_800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Legal advisers and marine insurers are warning of an increasing frequency of sophisticated cyberattacks targeting luxury yachts worldwide. Incidents range from malicious actors hijacking onboard navigation and control technologies to breaching closed-circuit television systems to extort and blackmail vessel owners and high-profile guests.</p><p>These security vulnerabilities largely stem from expanded satellite connectivity, including Starlink, which keeps vessels continuously online without adequate network segmentation. Furthermore, standard marine insurance policies frequently exclude digital exposures, leaving high-net-worth owners severely exposed to significant financial risks and ransom demands.</p>
 <p>Dec 26 · <a href="https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c">ft.com</a></p>
-<br clear="all" />
-
-<h2>Amazon Leo Completes Half of 2026 Satellite Launch Schedule</h2>
-<a name="story-31251"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Amazon Leo has completed just over half of its twenty planned rocket launches for the year 2026, deploying approximately 431 satellites into space. This deployment rate leaves the burgeoning constellation significantly behind major competitors like SpaceX's Starlink, which currently operates more than eleven thousand active satellites in orbit.</p><p>The cloud giant's broadband initiative remains heavily dependent on the operational success and launch cadence of founder Jeff Bezos's aerospace firm, Blue Origin. Amazon previously secured a massive multi-launch contract with the provider, underscoring its deep reliance on the rocket developer to scale the commercial network.</p>
-<p>Dec 26 · <a href="https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900">ft.com</a></p>
 <br clear="all" />
 
 ---
