@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Why Running Newer Operating Systems on Mobile Devices Remains Difficult</title>
+    <link href="https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/" rel="alternate" />
+    <id>https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/::v242</id>
+    <published>2026-12-28T22:34:00+00:00</published>
+    <updated>2026-12-28T22:34:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fembedded-systems%2Fandroid-device-tree-firmware-fstab-nodes.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/">sporks.space</a> | <a href="https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone">lobsters</a></small></p><hr/><p>The author examines why installing newer operating systems or alternative distributions on mobile devices remains exceptionally difficult compared to personal computers. Unlike PCs that leverage standardized firmware like UEFI and ACPI, embedded mobile devices rely heavily on custom device trees and vendor-specific kernel forks to describe hardware configurations.</p><p>While initiatives like Android's Project Treble and Generic Kernel Images attempt to modularize components, low-level hardware fragmentation continues to hinder third-party software support. The piece explores how PC standardization evolved, contrasts it with mobile architectures, and expresses skepticism regarding whether regulatory interventions can effectively resolve these deep-seated platform barriers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fembedded-systems%2Fandroid-device-tree-firmware-fstab-nodes.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 03:57 UTC | #31405</small>]]></content>
+  </entry>
+  <entry>
     <title>Pkgsrc Developers Release Pkgsrc-2026Q4 Quarterly Branch</title>
     <link href="https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html" rel="alternate" />
     <id>https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html::v242</id>

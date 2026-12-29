@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Why Running Newer Operating Systems on Mobile Devices Remains Difficult</h2>
+<a name="story-31405"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fembedded-systems%2Fandroid-device-tree-firmware-fstab-nodes.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The author examines why installing newer operating systems or alternative distributions on mobile devices remains exceptionally difficult compared to personal computers. Unlike PCs that leverage standardized firmware like UEFI and ACPI, embedded mobile devices rely heavily on custom device trees and vendor-specific kernel forks to describe hardware configurations.</p><p>While initiatives like Android's Project Treble and Generic Kernel Images attempt to modularize components, low-level hardware fragmentation continues to hinder third-party software support. The piece explores how PC standardization evolved, contrasts it with mobile architectures, and expresses skepticism regarding whether regulatory interventions can effectively resolve these deep-seated platform barriers.</p>
+<p>Dec 28 · <a href="https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/">sporks.space</a> | <a href="https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone">lobsters</a></p>
+<br clear="all" />
+
 <h2>Pkgsrc Developers Release Pkgsrc-2026Q4 Quarterly Branch</h2>
 <a name="story-31400"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F72ada857da978bc9bd29f006e8abea97cee0bfd829047d156090e7c669b46deb%2FNetBSD%2Fpkgsrc&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The pkgsrc developers have announced the release of pkgsrc-2026Q4, marking the 93rd quarterly release of the cross-platform packaging system. The collection now contains over 29,000 packages, following a cycle that saw 240 new packages added, 3,971 updated, and 100 removed.</p><p>Notable additions include the Hare programming language, forgejo, and llama.cpp, alongside major updates like openjdk25 and LXQt 2.5.0. Additionally, Python 3.14 is now established as the default Python version, while older versions such as Python 3.10 and Guile 2.0 have been removed from the repository.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31325"><img src="https://wsrv.nl/?url=https%3A%2F%2Fshkspr.mobi%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2FMourners-Gathered-Salman.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Terence Eden recounts attending a ceremonial funeral for coding held on the banks of the River Thames. Participants gathered to mourn the shifting nature of software development, share personal reflections, and process anxieties regarding the evolving future of technology and their professional identities.</p><p>The event featured traditional elements including a choir, poetry readings, and the dissolution of printed source code into the water. Eden reflects on the lack of formal rituals in the programming community and argues that public ceremonies help workers process professional disruption and technological change.</p>
 <p>Dec 27 · <a href="https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/">shkspr.mobi</a> | <a href="https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51073170">hacker news</a></p>
-<br clear="all" />
-
-<h2>Chaos Communication Congress 40C3 Launches Live Streaming Portal</h2>
-<p>The Chaos Computer Club launched the live-streaming index for the 40th Chaos Communication Congress, known as 40C3. The official streaming portal broadcasts ongoing and upcoming lectures, workshops, and events spanning technology, society, politics, and digital culture directly from the multi-day conference venue in Germany.</p><p>Remote participants and attendees can track real-time schedule updates across multiple simultaneous video and audio streams. Featured conference presentations address diverse themes ranging from historical political activism and textile crafts to critical examinations of artificial intelligence and modern technology grief.</p>
-<p>Dec 27 · <a href="https://streaming.media.ccc.de/40c3">streaming.media.ccc.de</a> | <a href="https://media.ccc.de/c/40c3">media.ccc.de</a> | <a href="https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming">lobsters</a></p>
 <br clear="all" />
 
 ---
