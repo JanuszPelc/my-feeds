@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Ohio State University Launches AI-First Curriculum and Fluency Initiative</h2>
+<a name="story-31412"><img src="https://wsrv.nl/?url=https%3A%2F%2Foaa.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fmax_640x640%2Fpublic%2Fimages%2Fnowatohiostate_ai01_nessshroffbio.jpg%3Fitok%3DS4RaVVHS&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ohio State University has launched an institution-wide "AI-first" curriculum initiative designed to embed artificial intelligence into teaching and learning across every major. The program introduces specialized AI classes, faculty training modules, and updated freshman launch seminars focused on generative AI and ethics.</p><p>The initiative aims to ensure undergraduates build practical AI skills as part of their standard academic requirements. University officials position the sweeping curriculum shift as a necessary step to keep students competitive and adapt higher education to rapidly evolving technological landscapes.</p>
+<p>Dec 29 · <a href="https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://news.osu.edu/ohio-state-launches-bold-ai-fluency-initiative-to-redefine-learning-and-innovation/">news.osu.edu</a></p>
+<br clear="all" />
+
 <h2>DeClaude Independent Community Tracker Documents User Boycott and Migration From Anthropic Claude</h2>
 <a name="story-31411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.al.com%2Fresizer%2Fv2%2F6P3O3CI2W5HVJE43AHTBYERXJI.jpg%3Fauth%3D263bf93d7c14faafe0d319f3ecf23607c109761f39291f5388f2f0dae42bb644%26width%3D1280%26smart%3Dtrue%26quality%3D90&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>DeClaude is an independent community tracker documenting a growing user boycott and migration away from Anthropic’s Claude AI services. The portal aggregates user reports, subscription cancellations, and alternative tool comparisons following recent controversies surrounding Anthropic's pretraining research restrictions, API updates, and safety classifiers.</p><p>The tracker highlights how developers and researchers are shifting workloads to alternative platforms like Gemini, Codex, and Qwen. It provides practical resources for data exports, subscription cancellations, and team migrations, reflecting deeper industry friction over proprietary platform policies, restrictive safety classifiers, and model governance.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31193"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-96665832%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nvidia CEO Jensen Huang announced that the company is transitioning into a frontier AI model developer across multiple sectors, including physical AI, robotics, biology, and transportation. Speaking on the No Priors podcast, he emphasized that Nvidia aims to define technological standards outside of general-purpose language models.</p><p>Huang outlined Nvidia's open-model strategy, noting collaborations with firms like Mistral and Perplexity via the Nemotron architecture. Additionally, he discussed plans for hardware rental models to maintain supply chain oversight, enhanced national security compliance measures, and updated executive succession planning following his return to leadership.</p>
 <p>Dec 24 · <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">vectorwire.ai</a> | <a href="https://news.ycombinator.com/item?id=51036170">hacker news</a></p>
-<br clear="all" />
-
-<h2>Cultured Code Updates Things App with Model Context Protocol Support</h2>
-<a name="story-31176"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.igeeksblog.com%2Fwp-content%2Fuploads%2F2022%2F05%2FThings-3-to-do-app-for-iPhone-iPad-Mac-and-Apple-Watch.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Cultured Code has released Things version 3.26, introducing public beta support for the Model Context Protocol. The update enables users to connect external AI assistants like ChatGPT, Claude, and Grok directly to the task management application for task creation, project organization, and data querying.</p><p>The rollout includes two distinct servers: a local Mac server offering full data access and a cloud-based server enabling mobile data entry. This integration joins a growing trend among productivity platforms adopting standardized protocols to allow third-party AI agents to manage workflows across devices.</p>
-<p>Dec 24 · <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">techcrunch.com</a> | <a href="https://culturedcode.com/things/blog/2026/12/hi-there-mcp/">culturedcode.com</a></p>
 <br clear="all" />
 
 ---

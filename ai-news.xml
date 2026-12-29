@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Ohio State University Launches AI-First Curriculum and Fluency Initiative</title>
+    <link href="https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&amp;reflink=desktopwebshare_permalink::v242</id>
+    <published>2026-12-29T08:45:00+00:00</published>
+    <updated>2026-12-29T08:45:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Foaa.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fmax_640x640%2Fpublic%2Fimages%2Fnowatohiostate_ai01_nessshroffbio.jpg%3Fitok%3DS4RaVVHS&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://news.osu.edu/ohio-state-launches-bold-ai-fluency-initiative-to-redefine-learning-and-innovation/">news.osu.edu</a></small></p><hr/><p>Ohio State University has launched an institution-wide "AI-first" curriculum initiative designed to embed artificial intelligence into teaching and learning across every major. The program introduces specialized AI classes, faculty training modules, and updated freshman launch seminars focused on generative AI and ethics.</p><p>The initiative aims to ensure undergraduates build practical AI skills as part of their standard academic requirements. University officials position the sweeping curriculum shift as a necessary step to keep students competitive and adapt higher education to rapidly evolving technological landscapes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Foaa.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fmax_640x640%2Fpublic%2Fimages%2Fnowatohiostate_ai01_nessshroffbio.jpg%3Fitok%3DS4RaVVHS&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 17:20 UTC | #31412 | t61</small>]]></content>
+  </entry>
+  <entry>
     <title>DeClaude Independent Community Tracker Documents User Boycott and Migration From Anthropic Claude</title>
     <link href="https://de-claude.net/" rel="alternate" />
     <id>https://de-claude.net/::v242</id>
@@ -172,13 +181,5 @@
     <updated>2026-12-25T09:56:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnews.sulat.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-5-6-structured-outputs-change.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">notebookcheck.net</a> | <a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches">platform.claude.com</a> | <a href="https://news.ycombinator.com/item?id=51022703">hacker news</a></small></p><hr/><p>Anthropic has updated its Claude 5.6 model to eliminate guaranteed structured JSON outputs. Newer models may fail to match provided schemas, returning a schema enforcement error while still marking requests as successful, which forces developers to implement manual checks and increases the risk of application failures.</p><p>Additionally, customers are billed for failed schema responses and hidden tokens generated behind the scenes, effectively reducing available token limits. While Claude 5.6 removes older complexity restrictions and expands strict tool caps, the loss of reliable formatting requires teams to budget for higher token overhead.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnews.sulat.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-5-6-structured-outputs-change.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 01:05 UTC | #31135 | h55</small>]]></content>
-  </entry>
-  <entry>
-    <title>England and Wales Employment Tribunals Publish AI Prompts for Litigants in Person</title>
-    <link href="https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43" rel="alternate" />
-    <id>https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43::v242</id>
-    <published>2026-12-23T14:32:00+00:00</published>
-    <updated>2026-12-24T08:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43">ft.com</a> | <a href="https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/">judiciary.uk</a> | <a href="https://news.ycombinator.com/item?id=51028508">hacker news</a></small></p><hr/><p>The president of the Employment Tribunals (England and Wales) has issued Presidential Guidance on the use of artificial intelligence in proceedings, accompanied by a set of standardised AI prompts litigants can use to understand the law, draft claims and responses, build chronologies, prepare witness statements and handle interim relief and reconsideration applications.</p><p>The prompts are to be read alongside senior judiciary warnings that AI tools can invent false authorities, that parties remain responsible for everything they submit, and that confidential information should not be entered into public AI systems. The guidance says parties will not be penalised merely for using AI. It follows growing concern that judges are facing a surge of AI-assisted, often poorly pleaded, tribunal claims straining an already backlogged system.</p><hr/><small>23 Dec 2026, 20:02 UTC | #31082 | t12</small>]]></content>
   </entry>
 </feed>
