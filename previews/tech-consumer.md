@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Six Dictation Gadgets for Voice-to-Text, From Earbuds to Smart Rings</h2>
+<a name="story-31390"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FSubtle-voicebuds.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TechCrunch rounds up six dedicated dictation devices that let users transcribe speech privately via whisper: Subtle's $249 Voicebuds earbuds, the Sandbar Stream ring from $249, Aina's $399 ring with a screen and joystick, the $289 OASIS 1 ring using Wispr Flow, Relay's $99–$150 Q handheld mic, and Genspark's $119 Voicepad keypad. Most capture quiet speech better than phone or laptop microphones.</p><p>Subtle's Voicebuds are shipping in the U.S.; the Sandbar Stream, Aina, OASIS and Relay Q are slated to ship in January, with OASIS's first batch already sold out. Subscription terms vary widely, from free tiers to $14.99–$17 monthly plans for unlimited dictation, AI-tool connections and memory features, and several devices offer privacy modes that delete audio after processing.</p>
+<p>Dec 28 · <a href="https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>New York Times Games Launches Crossplay Standalone Multiplayer App</h2>
 <a name="story-31376"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.invisioncic.com%2Fy329496%2Fmonthly_2025_12%2FNew-York-Times-Games-NYT-Crossplay-Multiplayer-Word-Game-Scrabble-1.jpg.aeed0d830b130e31b6e18c6f0f3f3917.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>New York Times Games released Crossplay, marking the organization's first standalone mobile application and initial foray into multiplayer word games. Unlike previous puzzle offerings bundled within a single platform, this dedicated app introduces asynchronous player-versus-player competition where participants build words sequentially in a distraction-free environment.</p><p>Developers explain that the asynchronous gameplay mechanics, specialized matchmaking brackets, and unique notification requirements demanded a separate storefront. By utilizing skill-based brackets and practice modes against computer opponents, the team aimed to foster daily engagement routines while expanding the publisher's casual gaming audience through dedicated digital positioning.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-31102"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.terazmuzyka.pl%2Fwp-content%2Fuploads%2F2026%2F12%2Fclint-eastwood-e1798005995596.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Actor and filmmaker Clint Eastwood has died at the age of 96 at his home in Carmel, California. A towering figure in American cinema for over seven decades, he achieved international fame starring in gritty Westerns and the Dirty Harry franchise before establishing himself as an acclaimed Academy Award-winning director.</p><p>Transitioning from iconic screen antihero to master storyteller, Eastwood earned four Academy Awards, including two for best director for Unforgiven and Million Dollar Baby. His prolific late-career output continued well into his nineties, cementing his enduring legacy as one of the most influential and durable artists in modern moviemaking history.</p>
 <p>Dec 23 · <a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51017091">hacker news</a></p>
-<br clear="all" />
-
-<h2>Farewell - ETAOIN SHRDLU 1978 Documentary Released in HD</h2>
-<p>Carl Schlesinger and David Loeb Weiss's 1978 documentary Farewell - ETAOIN SHRDLU has been made available in high definition for the first time from the original 16mm master film. The short film documents the final day of hot metal typesetting at The New York Times, showcasing the entire traditional production process alongside the introduction of new photographic methods.</p><p>The feature includes worker interviews reflecting both support and resistance toward the technological shift, highlighting a typesetter who chose retirement over learning the new systems. The digital release provides viewers with a restored look at a major turning point in newspaper history and print journalism technology.</p>
-<p>Dec 23 · <a href="https://vimeo.com/127605643">vimeo.com</a> | <a href="https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal">lobsters</a></p>
 <br clear="all" />
 
 ---
