@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>DeepSeek Engineer Liu Shengyu Reflects on AI Kernel Development and Future</h2>
+<a name="story-31440"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHSOcGEub0AAbMcT%3Fformat%3Dwebp%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>DeepSeek kernel optimization researcher Liu Shengyu published a year-end reflection examining how rapidly advancing artificial intelligence is transforming his work. He discusses the paradoxical reality of training AI to write kernels, automating his own specialized role, while warning of geopolitical risks and corporate monopolies shaping the global AI landscape.</p><p>Liu rejects the fatalistic "Big Sleep Theory," arguing that active human participation remains necessary to drive foundation models forward. Choosing to stay at DeepSeek, he emphasizes his hope that open-source AI improvements will genuinely elevate ordinary living standards rather than centralize unchecked power among closed-source Western competitors.</p>
+<p>Dec 29 · <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">fredgao.com</a> | <a href="https://news.ycombinator.com/item?id=51093131">hacker news</a></p>
+<br clear="all" />
+
 <h2>Lobsters Community Meetup Scheduled for 40th Chaos Communication Congress</h2>
 <a name="story-31403"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F03%2F268393_Clawcon_HField_0001.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100%26w%3D1440&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The 40th Chaos Communication Congress is hosting a dedicated meetup for users, developers, and enthusiasts of Lobsters, the computing-focused link-sharing and discussion community. Scheduled for December 2026, the session aims to bring together community members to discuss the platform and share viewpoints.</p><p>Taking place at the Milliways Dome, the self-organized gathering will be led by community participants felixs and foxboron. The event offers an informal space for individuals interested in the site's governance, development, and collaborative culture to connect in person during the conference.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31295"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.slidesharecdn.com%2Faibiology-240318024835-987a9d2d%2F75%2FArtificial-Intelligence-in-Biology-Research-and-Instruction-9-2048.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Aaron Feller’s essay argues that scaling machine learning through raw compute, famously known as Rich Sutton’s "The Bitter Lesson," ultimately fails when applied to biology. Unlike chess or natural language processing, biological systems lack clear rules, comprehensive datasets, and scalable simulation environments, making physical wet-lab experimentation entirely indispensable today.</p><p>The author contends that recent predictions claiming artificial intelligence will compress a century of biological research into a single decade ignore fundamental gaps in human knowledge, including thousands of uncharacterized genes and complex cellular contexts. Consequently, accelerating real progress requires careful data curation alongside physics rather than raw compute alone.</p>
 <p>Dec 26 · <a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology">aaronfeller.substack.com</a> | <a href="https://news.ycombinator.com/item?id=51061657">hacker news</a></p>
-<br clear="all" />
-
-<h2>Small Businesses Turn to AI for Promotional Materials Despite Consumer Backlash</h2>
-<a name="story-31279"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic-cse.canva.com%2Fblob%2F937648%2FVisual_worksuite_banner_alt.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Small businesses are increasingly using generative artificial intelligence tools to create promotional materials and marketing content. However, a study by Canva indicates that 74% of consumers lose interest in brands whose visuals feel overly AI-generated, highlighting a growing disconnect between business efficiency and consumer preferences.</p><p>While automated tools lower the barrier to producing advertising content, the resulting standardization risks alienating customers who favor authenticity. The backlash suggests that heavy reliance on artificial intelligence could undermine brand trust and prompt a return to human-crafted or imperfect design choices.</p>
-<p>Dec 26 · <a href="https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e">ft.com</a></p>
 <br clear="all" />
 
 ---
