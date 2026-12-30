@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Alibaba Releases Qwen-Image-3.5 Image Generation and Editing Model</title>
+    <link href="https://qwen.ai/blog?id=qwen-image-3.5" rel="alternate" />
+    <id>https://qwen.ai/blog?id=qwen-image-3.5::v242</id>
+    <published>2026-12-30T17:10:00+00:00</published>
+    <updated>2026-12-30T17:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2603.03143v1%2Fx3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://qwen.ai/blog?id=qwen-image-3.5">qwen.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yx5ha6/introducing_qwen_image_35/">r/singularity</a></small></p><hr/><p>Alibaba has introduced Qwen-Image-3.5, an advanced model designed for both image generation and multi-turn editing. The system seamlessly integrates text-to-image and image-to-image capabilities into a single framework, aiming to streamline creative workflows and complex manipulation tasks for digital creators and developers.</p><p>According to the development team, the model maintains high detail stability across more than one hundred continuous editing operations. Additionally, it natively supports the generation of images with transparent backgrounds, outputting RGBA formats directly without requiring supplementary background removal processing tools.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2603.03143v1%2Fx3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 22:44 UTC | #31493 | t11</small>]]></content>
+  </entry>
+  <entry>
     <title>Redwood Research Analyzes Threat of Chinese IP Theft to US AI Lead</title>
     <link href="https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the" rel="alternate" />
     <id>https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the::v242</id>
@@ -171,14 +180,5 @@
     <updated>2026-12-26T17:52:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpirouter.ai%2Fblog%2Fimages%2Fopenai-codex-sound-plugin-midi-refusal-architecture-drift-anatomy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/openai/codex/issues/70477">github.com</a> | <a href="https://news.ycombinator.com/item?id=51042083">hacker news</a></small></p><hr/><p>A third-party developer has raised concerns on GitHub regarding recent changes to OpenAI Codex, which now reportedly restricts models from directly composing original MIDI or musical notation. The update forces requests through a sound generation plugin instead of permitting direct symbolic music creation within professional music production workflows.</p><p>The restriction impacts Ascolta, a toolkit designed to integrate multimodal large language models directly into digital audio workstations like REAPER. Developers argue that rendered audio files lack the granular editability of MIDI, hindering collaborative workflows, music education, and algorithmic composition while urging OpenAI to restore direct symbolic output capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpirouter.ai%2Fblog%2Fimages%2Fopenai-codex-sound-plugin-midi-refusal-architecture-drift-anatomy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 04:57 UTC | #31205 | h50</small>]]></content>
-  </entry>
-  <entry>
-    <title>Pangram Labs Releases Pangram 4.2 AI Detection Model</title>
-    <link href="https://www.pangram.com/research/model-card/pangram-4-2" rel="alternate" />
-    <id>https://www.pangram.com/research/model-card/pangram-4-2::v242</id>
-    <published>2026-12-24T16:04:00+00:00</published>
-    <updated>2026-12-24T16:04:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.netinfluencer.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage-20260722_101049-4c4fd7-1024x685.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.pangram.com/research/model-card/pangram-4-2">pangram.com</a></small></p><hr/><p>Pangram Labs has released Pangram 4.2, an updated AI text detection model that retains its predecessor's architecture while augmenting its synthetic training dataset with generations from the latest frontier models. The update introduces minor bug fixes, enhanced preprocessing robustness, and improved detection capabilities across multiple languages and formats.</p><p>The model card reports a headline false positive rate of 0.0107% on English FineWeb documents and significant reductions in false negative rates for challenging tasks, such as long-form creative writing and advanced frontier models like GPT-6.3 Astra. Pangram 4.2 evaluates natural language prose of 50 words or more.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netinfluencer.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage-20260722_101049-4c4fd7-1024x685.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 21:27 UTC | #31163</small>]]></content>
   </entry>
 </feed>

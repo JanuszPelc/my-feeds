@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Gleam Releases Version 1.20.0 with Semantic Version Verification and Security Auditing</h2>
+<a name="story-31527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.devopsschool.com%2Fblog%2Fwp-content%2Fuploads%2F2023%2F09%2Fimage-223.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Gleam programming language team has released version 1.20.0, introducing mandatory semantic version verification and removing support for publishing initial development version-zero packages. The update aims to ensure proper versioning discipline, prevent human error during library updates, and maintain compatibility across the package ecosystem.</p><p>Additional updates include native Erlang debugger support through integration with the edb tool, automated security advisory notifications via the Erlang Ecosystem Foundation, and numerous language server enhancements alongside compiler performance optimizations designed to significantly streamline the daily developer workflow.</p>
+<p>Dec 30 · <a href="https://gleam.run/news/banning-zerover-and-verifying-semver/">gleam.run</a> | <a href="https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam">lobsters</a></p>
+<br clear="all" />
+
 <h2>How to Support Someone&#x27;s Goals Without Nagging, a Business Communication Teacher Says</h2>
 <a name="story-31507"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.livewellwithsharonmartin.com%2Fwp-content%2Fuploads%2F2021%2F11%2FHow-to-respond-to-unsolicited-advice-1-1024x1024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Carnegie Mellon University business communication instructor argues that support often curdles into supervision when people treat a shared goal as an open invitation for commentary. She suggests asking whether someone wants listening, feedback, or space, offering specific suggestions instead of vague ones, and revisiting whether check-ins still help.</p><p>The essay draws on research showing that unsolicited advice and controlling language trigger resistance, while advice perceived as respectful and useful predicts follow-through. It also gives scripts for recipients who feel monitored — and for advice-givers asked to back off, who are urged to accept a "no" and follow through.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31400"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F72ada857da978bc9bd29f006e8abea97cee0bfd829047d156090e7c669b46deb%2FNetBSD%2Fpkgsrc&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The pkgsrc developers have announced the release of pkgsrc-2026Q4, marking the 93rd quarterly release of the cross-platform packaging system. The collection now contains over 29,000 packages, following a cycle that saw 240 new packages added, 3,971 updated, and 100 removed.</p><p>Notable additions include the Hare programming language, forgejo, and llama.cpp, alongside major updates like openjdk25 and LXQt 2.5.0. Additionally, Python 3.14 is now established as the default Python version, while older versions such as Python 3.10 and Guile 2.0 have been removed from the repository.</p>
 <p>Dec 28 · <a href="https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html">mail-index.netbsd.org</a> | <a href="https://lobste.rs/s/6zk2a1/ho_ho_ho_it_s_new_pkgsrc_2026q4_branch">lobsters</a></p>
-<br clear="all" />
-
-<h2>Lyra Rebane Presents Talk on QR Code Mechanics and Barcode Art at 40C3</h2>
-<p>At the 40C3 conference, Lyra Rebane delivered a presentation exploring the technical mechanics behind QR codes, including how they are generated, error-corrected, and scanned. The talk focused on manipulating these elements to create unconventional barcode art that remains scannable while avoiding generative AI methods.</p><p>The session provided visual explanations of QR code quirks and practical advice for creating custom designs. The presentation was also interpreted into German Sign Language, with documentation and recordings hosted on the media.ccc.de platform under a Creative Commons attribution license.</p>
-<p>Dec 28 · <a href="https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this">media.ccc.de</a> | <a href="https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this">lobsters</a></p>
 <br clear="all" />
 
 ---
