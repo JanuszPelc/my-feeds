@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>SK Hynix Plans $7 Billion ASML DUV Equipment Purchase</h2>
+<a name="story-31486"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fts3_thumbs%2F2024%2F01%2F2024-01-03-ts3_thumbs-8ae.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SK Hynix has disclosed plans to spend approximately $7 billion on advanced deep ultraviolet lithography equipment from ASML Holding over a two-year period. The substantial investment aims to significantly boost the memory maker's artificial intelligence chip production capacity starting in 2027.</p><p>The regulatory filing indicates the South Korean semiconductor giant will acquire the DUV scanners incrementally, paying per machine as deliveries occur through 2028. This move follows previous high-value equipment agreements and underscores the industry-wide rush to secure essential manufacturing hardware to meet soaring AI hardware demands.</p>
+<p>Dec 30 · <a href="https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Amazon, Alphabet, Meta, Microsoft, and Oracle Projected to Reach $1.2 Trillion in 2027 Capex</h2>
 <a name="story-31481"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKjXiC4bAAA1vF9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Visible Alpha consensus estimates indicate that Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2 trillion on capital expenditures in 2027. This projected figure surpasses the total capital spending of all other S&amp;P 500 companies combined, driven by massive investments in artificial intelligence infrastructure.</p><p>The unprecedented spending surge underscores the aggressive infrastructure buildout required to support generative artificial intelligence workloads. Analysts note that such capital allocation levels highlight both the high stakes of the ongoing technology arms race and the growing financial pressure on major hyperscalers' balance sheets and cash flows.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Hinge Adopts Cautious Approach to AI to Appeal to Gen Z Users</h2>
 <p>Hinge CEO Jackie Jantos discusses how the dating app is addressing user resistance to artificial intelligence among Gen Z. While rival platforms embrace AI for automated matchmaking, Hinge limits the technology to recommendation systems and safety features, noting that younger users experience widespread distrust and fatigue regarding automated tools.</p><p>Despite broader revenue declines across the dating app market, Hinge has continued to grow its monthly active users and expand internationally. The company tailors safety features for specific regions, such as implementing strict waitlists and block lists in India, and recently introduced a lower-priced subscription tier called HingeOne.</p>
 <p>Dec 28 · <a href="https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>University of Sydney Report Outlines Four AI Predictions for 2027</h2>
-<a name="story-31387"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai-2027.com%2Fopengraph.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Following rapid adoption and widespread integration throughout 2026, artificial intelligence faces critical operational shifts in 2027. Researchers analyzing extensive business publications predict that institutional focus will move away from raw capability toward accountability, escalating deployment costs, workplace restructuring, and the management of autonomous AI agents.</p><p>Key challenges include increased review burdens for senior staff, a rise in autonomous cyberattacks, token-based economic inequalities among corporate users, and intense competition among major tech providers to control user workbenches. Experts advise organizations to prioritize practical, regulated use cases and robust training for junior employees.</p>
-<p>Dec 28 · <a href="https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501">theconversation.com</a></p>
 <br clear="all" />
 
 ---
