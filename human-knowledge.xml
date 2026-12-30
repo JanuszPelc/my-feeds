@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-30T10:59:00+00:00</updated>
+  <updated>2026-12-30T14:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Cellular Mechanisms of Immortal Jellyfish Aging Reversal Mapped in New Study</title>
+    <link href="https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/" rel="alternate" />
+    <id>https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/::v242</id>
+    <published>2026-12-30T14:01:00+00:00</published>
+    <updated>2026-12-30T14:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-a49868ca-6550-4c6d-af2b-6a3f374c228e-1-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/">404media.co</a> | <a href="https://www.cell.com/cell/fulltext/S0092-8674(26)01341-3">cell.com</a></small></p><hr/><p>Scientists have mapped the cellular and genomic mechanisms that allow the immortal jellyfish, Turritopsis dohrnii, to reverse its life cycle from an adult medusa back to a juvenile polyp when stressed. Through a process called reverse organismal transmorphosis, somatic cells differentiate into novel cell types to reboot development.</p><p>Researchers identified key genomic innovations driving this rare capability, including heavily amplified GTPase RAS gene families, Wnt11 genes linked to regeneration, and mobile transposable elements. Understanding these unique genetic pathways could offer new perspectives for regenerative medicine and aging research in humans, though broader biological triggers remain partially unmapped.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-a49868ca-6550-4c6d-af2b-6a3f374c228e-1-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 19:10 UTC | #31501</small>]]></content>
+  </entry>
   <entry>
     <title>AI-Assisted Proof Claiming Major Advance on Langlands Program Published on GitHub</title>
     <link href="https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/" rel="alternate" />
