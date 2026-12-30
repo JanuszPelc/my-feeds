@@ -3,7 +3,7 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-30T08:31:00+00:00</updated>
+  <updated>2026-12-30T11:47:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
   <entry>
@@ -64,9 +64,9 @@
     <link href="https://lava.security/blog/ansible-galaxy-compromise" rel="alternate" />
     <id>https://lava.security/blog/ansible-galaxy-compromise::v242</id>
     <published>2026-12-29T06:40:00+00:00</published>
-    <updated>2026-12-29T14:51:00+00:00</updated>
+    <updated>2026-12-30T11:47:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.esecuritysolutions.com%2Fwp-content%2Fuploads%2F2018%2F07%2FRise-of-Sofware-Supply-Chain-attacks-square-corners.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://lava.security/blog/ansible-galaxy-compromise">lava.security</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yvsomh/lava_research_team_uncovers_major_breach_of/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=51090466">hacker news</a></small></p><hr/><p>Security researchers at Lava discovered a zero-day vulnerability that compromised Ansible Galaxy's production infrastructure on December 26, 2026. The breach exposes organizations to potential software supply chain attacks through malicious updates distributed via trusted collections downloaded since early December, prompting Red Hat to take the public registry offline.</p><p>Because infrastructure automation tools operate with high privileges across servers, networks, and cloud environments, compromised collections pose severe enterprise risks. Organizations that downloaded collections since December 7 are advised to verify collection integrity using checksums or signatures, preserve build logs, and review automated deployment pipelines.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.esecuritysolutions.com%2Fwp-content%2Fuploads%2F2018%2F07%2FRise-of-Sofware-Supply-Chain-attacks-square-corners.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 06:40 UTC | #31392 | h35,t87</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lava.security/blog/ansible-galaxy-compromise">lava.security</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yvsomh/lava_research_team_uncovers_major_breach_of/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=51090466">hacker news</a></small></p><hr/><p>Security researchers at Lava discovered a zero-day vulnerability that compromised Ansible Galaxy's production infrastructure on December 26, 2026. The breach exposes organizations to potential software supply chain attacks through malicious updates distributed via trusted collections downloaded since early December, prompting Red Hat to take the public registry offline.</p><p>Because infrastructure automation tools operate with high privileges across servers, networks, and cloud environments, compromised collections pose severe enterprise risks. Organizations that downloaded collections since December 7 are advised to verify collection integrity using checksums or signatures, preserve build logs, and review automated deployment pipelines.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.esecuritysolutions.com%2Fwp-content%2Fuploads%2F2018%2F07%2FRise-of-Sofware-Supply-Chain-attacks-square-corners.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 06:40 UTC | #31392 | h40,t87</small>]]></content>
   </entry>
   <entry>
     <title>OpenAI Adds Live iPhone and iPad App Previews to Codex Cloud</title>
