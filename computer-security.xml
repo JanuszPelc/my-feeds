@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Linux Kernel CVE-2026-157840 Memory Corruption Flaw Discovered</title>
+    <link href="https://www.openwall.com/lists/oss-security/2026/12/29/9" rel="alternate" />
+    <id>https://www.openwall.com/lists/oss-security/2026/12/29/9::v242</id>
+    <published>2026-12-30T00:22:00+00:00</published>
+    <updated>2026-12-30T00:22:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcoreupdate.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fschema-confusedtcp-en-1024x646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">openwall.com</a> | <a href="https://agus.red/ConfusedTCP">agus.red</a> | <a href="https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51109304">hacker news</a></small></p><hr/><p>A type confusion flaw in the Linux IP/TCP stack, dubbed "ConfusedTCP" (CVE-2026-157840), allows remote unauthenticated attackers to trigger kernel memory corruption. The vulnerability exists in versions v3.6 through v7.4 and can lead to a kernel panic or remote code execution under specific conditions.</p><p>The flaw arises because the kernel fails to verify if a socket is communicating over IPv6 while processing IPv4 ICMP errors. Attackers can exploit this via hash collisions, SYN cookie guesses, or L2TP tunnels. Patches are available for stable branches 7.3.11 and 6.18.71.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcoreupdate.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fschema-confusedtcp-en-1024x646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 10:33 UTC | #31487</small>]]></content>
+  </entry>
+  <entry>
     <title>Wakefield Discloses 26-Year-Old Local Privilege Escalation Vulnerability in glibc</title>
     <link href="https://wakefield.co/research/glibc-local-privilege-escalation" rel="alternate" />
     <id>https://wakefield.co/research/glibc-local-privilege-escalation::v242</id>

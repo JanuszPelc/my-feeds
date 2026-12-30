@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Linux Kernel CVE-2026-157840 Memory Corruption Flaw Discovered</h2>
+<a name="story-31487"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcoreupdate.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fschema-confusedtcp-en-1024x646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A type confusion flaw in the Linux IP/TCP stack, dubbed "ConfusedTCP" (CVE-2026-157840), allows remote unauthenticated attackers to trigger kernel memory corruption. The vulnerability exists in versions v3.6 through v7.4 and can lead to a kernel panic or remote code execution under specific conditions.</p><p>The flaw arises because the kernel fails to verify if a socket is communicating over IPv6 while processing IPv4 ICMP errors. Attackers can exploit this via hash collisions, SYN cookie guesses, or L2TP tunnels. Patches are available for stable branches 7.3.11 and 6.18.71.</p>
+<p>Dec 30 · <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">openwall.com</a> | <a href="https://agus.red/ConfusedTCP">agus.red</a> | <a href="https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51109304">hacker news</a></p>
+<br clear="all" />
+
 <h2>Wakefield Discloses 26-Year-Old Local Privilege Escalation Vulnerability in glibc</h2>
 <a name="story-31472"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcve.now%2Fog%2FCVE-2026-136270%3Fv%3D03773d99eb5a&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers at Wakefield discovered a 26-year-old vulnerability in the GNU C Library (glibc) affecting setuid programs like su. By manipulating the OUTPUT_CHARSET environment variable alongside an unterminated UTF-7 translation, unprivileged users could exploit a format string bug to obtain a root shell without a password.</p><p>Tracked as CVE-2026-136270, the flaw originated from code introduced in 1999 that failed to sanitize OUTPUT_CHARSET in secure execution mode, compounded by parser changes introduced in 2020. Major Linux distributions and the glibc security team released backported patches on December 8, 2026, to ensure secure execution environments properly ignore the variable.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthedailycpec.com%2Fwp-content%2Fuploads%2F2025%2F04%2F640-9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Hanno Böck discovered significant cryptographic vulnerabilities in the RSA keys used for China's passport-issuing certificates. Specifically, 20 certificates are vulnerable to Fermat factorization, while 38 certificates share prime factors identifiable via greatest common divisor calculations, allowing attackers to recover the private keys.</p><p>Böck additionally identified a North Korean passport certificate affected by the ROCA vulnerability and discovered broken certificate revocation list URLs on International Civil Aviation Organization servers. Following his disclosure, the international body added the compromised certificates to a revocation list, and the keys were published in a repository.</p>
 <p>Dec 28 · <a href="https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html">blog.hboeck.de</a> | <a href="https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51085553">hacker news</a></p>
-<br clear="all" />
-
-<h2>Mistral AI Reports November Cyberattack Affecting Sandbox Environments</h2>
-<a name="story-31329"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankvipai.com%2Fwp-content%2Fuploads%2F2026%2F05%2FMistral-Vibe-for-VS-Code-RankVipAI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>French artificial intelligence startup Mistral AI confirmed that it suffered a cybersecurity incident in November, revealing that an unauthorized third party gained access to a limited number of Vibe sandbox environments created on the third and fourth of that month.</p><p>The company stated that the intrusion was contained within hours by revoking compromised credentials and decommissioning all affected environments. Mistral began notifying impacted customers directly, warning them that session histories, uploaded files, and GitHub source code may have been exposed during the breach.</p>
-<p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
