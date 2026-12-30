@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Peter Saxton Details Development of Statically Typed Shell for EYG</h2>
 <a name="story-31446"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcrowdhailer.me%2F2026-12-29%2Fstatically-typed-shell%2Fshare.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Peter Saxton is building a statically typed, structurally edited shell for the experimental programming language EYG. He argues that traditional shell environments frequently lack tests and execute destructive actions, making static typing, real-time type-checking, and robust autocomplete vital for everyday reliability.</p><p>Unlike standard languages that type-check entire applications at once, the EYG shell handles persistent scope by reusing values from previous executions. Utilizing structural typing and extensible tagged unions, the environment dynamically narrows types and infers fields without requiring cumbersome explicit annotations from the programmer.</p>
-<p>Dec 29 · <a href="https://crowdhailer.me/2026-12-29/statically-typed-shell/">crowdhailer.me</a> | <a href="https://lobste.rs/s/dcizs5/building_statically_typed_shell">lobsters</a></p>
+<p>Dec 29 · <a href="https://crowdhailer.me/2026-12-29/statically-typed-shell/">crowdhailer.me</a> | <a href="https://lobste.rs/s/dcizs5/building_statically_typed_shell">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51103200">hacker news</a></p>
 <br clear="all" />
 
 <h2>Lite XL Playground: Try the Lightweight Text Editor in Your Browser</h2>
