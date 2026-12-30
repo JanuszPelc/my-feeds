@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Future Ventures Closes Fifth Fund at $275 Million</h2>
+<p>Venture capital firm Future Ventures has closed its fifth fund with $275 million in capital commitments following high investor demand. Co-founders Steve Jurvetson and Maryanna Saenko have maintained their strategy of raising modest-sized vehicles while backing frontier technology startups.</p><p>The firm's strong returns have been driven largely by early investments in SpaceX and subsequent stakes in companies like xAI. Future Ventures continues to lead seed and Series A rounds in sectors ranging from next-generation lithography with Lace Lithography to universal influenza vaccines with Centivax.</p>
+<p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Liberty Global Agrees to Sell Wyre Stake to Ardian</h2>
 <a name="story-31419"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.libertyglobal.com%2Fwp-content%2Fuploads%2F2024%2F11%2FWyre-1-year-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Liberty Global has agreed to sell a 56.8 percent stake in its Belgian broadband joint venture, Wyre, to the French private equity firm Ardian for €711 million. Sources indicate the transaction values the network infrastructure company at approximately €4 billion, including debt, and is expected to close in mid-2027.</p><p>The sale involves shares held by both Telenet and Liberty Global, leaving Ardian with a majority interest alongside partner Fluvius, while Liberty Global retains a 10 percent share. The divestment forms part of Liberty Global’s broader strategy to reduce leverage and restructure assets ahead of a planned public listing.</p>
@@ -84,11 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Micro1 Acquires Coding Company OpenHands for $100 Million</h2>
 <p>Micro1 is acquiring open-source coding agent startup OpenHands for more than $100 million, primarily through stock that values Micro1 at $8 billion. The transaction integrates OpenHands' coding tools with Micro1's data sales operations to supply valuable training data to frontier artificial intelligence developers.</p><p>Co-founded in 2024, OpenHands will offer subsidized or free access to its coding products and tokens for users who opt in to sharing their interaction data. OpenHands co-founders Robert Brennan and Graham Neubig will join Micro1 following the acquisition, which includes retention packages and performance bonuses.</p>
 <p>Dec 21 · <a href="https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12">businessinsider.com</a></p>
-<br clear="all" />
-
-<h2>Prozo Raises Rs 330 Crore in Series C Funding Led by L Catterton</h2>
-<p>Gurugram-based supply chain and logistics startup Prozo has raised Rs 330 crore in a Series C funding round led by global consumer-focused investment firm L Catterton, with participation from Oister Global. The company plans to use the fresh capital to expand its operations and strengthen its integrated fulfillment solutions.</p><p>Founded by Ashvini Jakhar, Prozo operates a network of over 70 fulfillment centers across India, offering warehousing, inventory management, and logistics aggregation through a proprietary full-stack platform. The investment highlights growing demand among consumer brands and retailers for omnichannel distribution and third-party fulfillment services.</p>
-<p>Dec 21 · <a href="https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489">entrackr.com</a></p>
 <br clear="all" />
 
 ---
