@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Mustafa Suleyman Outlines 15 AI Predictions for 2027</h2>
+<p>Microsoft AI CEO Mustafa Suleyman published a list of 15 predictions for AI in 2027, headlined by the claim that frontier labs will pull ahead with roughly 100x more compute than rivals, that recursive self-improvement could trigger an "intelligence takeoff," and that open-weight models will fall behind. Coverage of the post says the list also forecasts AI surpassing every human by the end of 2027.</p><p>Elsewhere in the list, Suleyman predicts AI could automate most digital knowledge-worker tasks by August 2027, more than 100,000 humanoid robots shipping that year, and frontier training runs costing tens of billions, possibly $100 billion. Other items include AI beating doctors at diagnosis, an industry slowdown, agents running companies, difficulty switching systems off, and a push for AI rights.</p>
+<p>Dec 30 · <a href="https://x.com/mustafasuleyman/status/2137942334503370810">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yx4tsu/mustafa_suleyman_microsoft_ai_15_predictions_for/">r/singularity</a></p>
+<br clear="all" />
+
 <h2>Blog Post Traces Wave of Similar AI-Made Browser Games to Expiring Model Quotas</h2>
 <a name="story-31514"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhkattelu.com%2Fimages%2Fmirage%2Fshuto-edenfall.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A December 2026 blog analysis argues the surge of near-identical browser games on social feeds stems from the sunk-cost incentive to burn expiring AI subscription quota, not renewed interest in games. The author compared prompts and screenshots from X posts and agentprompt galleries, finding duplicated 23-word prompt strings and matched cyberpunk racing games, and a pair of games both named Fall Line.</p><p>The wave coincides with OpenAI's December 11 GPT-6.3 Astra launch (3x usage) and Anthropic's December 21 Opus 5.6/Sonnet 5.6 release with a holiday promotion doubling usage through January 3. The post catalogs name collisions (Frostline, Low Sun, Dusk Patrol, Neon Breaker, Emberdeep, Mothlight), identical HUD layouts, and the repeated "no game engine" marketing phrase, drawing on 43 prompt entries and 903 pairwise comparisons.</p>
@@ -87,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31230"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdailyasianage.com%2Flibrary%2F1798137079_7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>404 Media published a Christmas open thread inviting readers to share how their relatives are incorporating artificial intelligence into holiday gatherings. The discussion asks participants to detail unexpected or unusual ways family members are utilizing AI tools during festive visits.</p><p>The publication asked contributors to exclude names and identifying information from their submissions. Editors plan to review the anecdotes and may compile them into a follow-up feature on the technology news website.</p>
 <p>Dec 25 · <a href="https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/">404media.co</a></p>
-<br clear="all" />
-
-<h2>METR Researcher Ajeya Cotra Says AI Industry Produces Risk Faster Than It Can Be Assessed</h2>
-<p>METR researcher Ajeya Cotra reflected on leading the writing for the organization's recent independent alignment assessment report on Anthropic. She stated that her primary takeaway from the experience is that the artificial intelligence industry is currently producing safety risks faster than researchers can adequately assess them.</p><p>The reflection accompanies METR's independent evaluation analyzing internal agent control and monitoring systems. The findings highlight significant challenges in keeping pace with advanced model behaviors, raising questions about the industry's ability to thoroughly monitor rapidly evolving deployment strategies.</p>
-<p>Dec 24 · <a href="https://x.com/ajeya_cotra/status/2135506377087070252">x.com</a> | <a href="https://metr.org/anthropic-control-assessment-dec-2026.pdf">metr.org</a></p>
 <br clear="all" />
 
 ---

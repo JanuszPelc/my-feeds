@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>How to Support Someone&#x27;s Goals Without Nagging, a Business Communication Teacher Says</h2>
+<a name="story-31507"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.livewellwithsharonmartin.com%2Fwp-content%2Fuploads%2F2021%2F11%2FHow-to-respond-to-unsolicited-advice-1-1024x1024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A Carnegie Mellon University business communication instructor argues that support often curdles into supervision when people treat a shared goal as an open invitation for commentary. She suggests asking whether someone wants listening, feedback, or space, offering specific suggestions instead of vague ones, and revisiting whether check-ins still help.</p><p>The essay draws on research showing that unsolicited advice and controlling language trigger resistance, while advice perceived as respectful and useful predicts follow-through. It also gives scripts for recipients who feel monitored — and for advice-givers asked to back off, who are urged to accept a "no" and follow through.</p>
+<p>Dec 30 · <a href="https://theconversation.com/are-you-cheering-them-on-or-driving-them-crazy-how-to-support-someones-goals-without-becoming-the-person-they-avoid-297476">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>An Evaluation of the Julia Programming Language for Scientific Computing</h2>
 <a name="story-31519"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.ofdisorder.de%2Fblogs%2F006-001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An experienced developer shares seven key reasons for adopting the Julia programming language, highlighting its code clarity, robust package management, and superior suitability for scientific computing tasks compared to traditional alternatives like C++, Python, R, and MATLAB. The author emphasizes how these features solve common workflow frustrations found in other languages.</p><p>The post explores Julia's LLVM-based performance, native multithreading, GPU parallelism, and convenience for inline command-line scripting. It notes that while proper type specification and code precompilation are necessary to minimize compilation delays, these optimization mechanisms ultimately enable execution speeds comparable to traditional low-level languages.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Lyra Rebane Presents Talk on QR Code Mechanics and Barcode Art at 40C3</h2>
 <p>At the 40C3 conference, Lyra Rebane delivered a presentation exploring the technical mechanics behind QR codes, including how they are generated, error-corrected, and scanned. The talk focused on manipulating these elements to create unconventional barcode art that remains scannable while avoiding generative AI methods.</p><p>The session provided visual explanations of QR code quirks and practical advice for creating custom designs. The presentation was also interpreted into German Sign Language, with documentation and recordings hosted on the media.ccc.de platform under a Creative Commons attribution license.</p>
 <p>Dec 28 · <a href="https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this">media.ccc.de</a> | <a href="https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this">lobsters</a></p>
-<br clear="all" />
-
-<h2>404 Media Documents Riso Printing Process Behind Its ICE Surveillance Zine</h2>
-<a name="story-31365"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FCleanShot-2026-12-27-at-7.58.20-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>404 Media cofounder Jason Koebler published a short documentary showing how the outlet's first print product — a zine about the surveillance technology powering ICE's mass deportation campaign — was produced on a risograph printer. Karina Richardson of Punch Kiss Press in Los Angeles printed, assembled, stapled, and folded roughly 3,700 copies over several weeks.</p><p>The piece also explains riso printing: Riso Kagaku duplicators lay one soy-based ink color per pass, allowing screen-printing-style color layering, with semi-transparent inks that produce deliberate-looking misregistration and smudges, making every copy slightly different. Richardson says the process attracts an "anti-AI" crowd. The print run sold out; a digital version remains free, and Koebler says he wants more in-person reporting, video, and print in 2027.</p>
-<p>Dec 28 · <a href="https://www.404media.co/how-we-made-a-riso-printed-zine/">404media.co</a></p>
 <br clear="all" />
 
 ---

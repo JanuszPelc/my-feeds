@@ -3,9 +3,17 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-30T18:36:00+00:00</updated>
+  <updated>2026-12-30T19:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Mustafa Suleyman Outlines 15 AI Predictions for 2027</title>
+    <link href="https://x.com/mustafasuleyman/status/2137942334503370810" rel="alternate" />
+    <id>https://x.com/mustafasuleyman/status/2137942334503370810::v242</id>
+    <published>2026-12-30T19:29:00+00:00</published>
+    <updated>2026-12-30T19:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://x.com/mustafasuleyman/status/2137942334503370810">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yx4tsu/mustafa_suleyman_microsoft_ai_15_predictions_for/">r/singularity</a></small></p><hr/><p>Microsoft AI CEO Mustafa Suleyman published a list of 15 predictions for AI in 2027, headlined by the claim that frontier labs will pull ahead with roughly 100x more compute than rivals, that recursive self-improvement could trigger an "intelligence takeoff," and that open-weight models will fall behind. Coverage of the post says the list also forecasts AI surpassing every human by the end of 2027.</p><p>Elsewhere in the list, Suleyman predicts AI could automate most digital knowledge-worker tasks by August 2027, more than 100,000 humanoid robots shipping that year, and frontier training runs costing tens of billions, possibly $100 billion. Other items include AI beating doctors at diagnosis, an industry slowdown, agents running companies, difficulty switching systems off, and a push for AI rights.</p><hr/><small>30 Dec 2026, 19:29 UTC | #31485 | t88</small>]]></content>
+  </entry>
   <entry>
     <title>Oracle Arranges Up to $15.7B Loan From Broadcom to Buy OpenAI's Jalapeño Chips</title>
     <link href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips" rel="alternate" />
