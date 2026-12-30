@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-29T14:51:00+00:00</updated>
+  <updated>2026-12-29T16:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>MiniMax Overhauls Cybersecurity Infrastructure After AI Penetration Tests</title>
+    <link href="https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences" rel="alternate" />
+    <id>https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences::v242</id>
+    <published>2026-12-29T16:29:00+00:00</published>
+    <updated>2026-12-29T16:29:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimg2.helpnetsecurity.com%2Fposts2023%2Fpacific_northwest_nl-20022023.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences">scmp.com</a></small></p><hr/><p>Chinese artificial intelligence developer MiniMax overhauled its cybersecurity infrastructure following internal testing that revealed automated artificial intelligence systems were capable of repeatedly penetrating its internal network at speeds that far exceeded the security team's initial expectations, prompting a major operational reassessment.</p><p>The Shanghai-based company disclosed these findings in a WeChat post, stating that traditional defense mechanisms and historical experience are no longer sufficient against advanced automated threats. The development underscores the escalating challenges faced by organizations in securing internal networks against increasingly autonomous artificial intelligence capabilities.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg2.helpnetsecurity.com%2Fposts2023%2Fpacific_northwest_nl-20022023.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 00:26 UTC | #31420 | t11</small>]]></content>
+  </entry>
   <entry>
     <title>Magnolia CA Details Signer Architecture and Launches Security Challenge</title>
     <link href="https://blog.magnolia-ca.eu/signer/" rel="alternate" />

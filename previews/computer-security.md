@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>MiniMax Overhauls Cybersecurity Infrastructure After AI Penetration Tests</h2>
+<a name="story-31420"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg2.helpnetsecurity.com%2Fposts2023%2Fpacific_northwest_nl-20022023.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese artificial intelligence developer MiniMax overhauled its cybersecurity infrastructure following internal testing that revealed automated artificial intelligence systems were capable of repeatedly penetrating its internal network at speeds that far exceeded the security team's initial expectations, prompting a major operational reassessment.</p><p>The Shanghai-based company disclosed these findings in a WeChat post, stating that traditional defense mechanisms and historical experience are no longer sufficient against advanced automated threats. The development underscores the escalating challenges faced by organizations in securing internal networks against increasingly autonomous artificial intelligence capabilities.</p>
+<p>Dec 29 · <a href="https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences">scmp.com</a></p>
+<br clear="all" />
+
 <h2>Magnolia CA Details Signer Architecture and Launches Security Challenge</h2>
 <a name="story-31421"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.magnolia-ca.eu%2Fimages%2Fmagnolia_split_view.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Magnolia CA has detailed its internal signer architecture, which uses append-only Merkle tree logs to limit damage in the event of a certification authority compromise. The design places a secure signer box between the CA and the hardware security module to enforce consistent state transitions.</p><p>To test these internal security controls, the organization launched a public challenge offering a one thousand euro reward. Participants must execute a network-only split-view attack via a provided QEMU virtual machine to force a single key to sign two inconsistent logs for the same tree.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31314"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdailydarkweb.net%2Fwp-content%2Fuploads%2F2025%2F06%2Fvodafone-scaled.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mobile carrier Vodafone disclosed that a cyberattack on December 22 compromised limited information belonging to fewer than 25,000 customers. The company stated that it detected unauthorized access, directly notified affected individuals, and informed relevant law enforcement and regulatory authorities about the security incident.</p><p>The breach follows a series of recent cybersecurity concerns and AI-driven cyberattack warnings across the United Kingdom and the broader Asia-Pacific region. Vodafone reported no further suspicious activity on its network since detecting and responding to the unauthorized access attempt.</p>
 <p>Dec 27 · <a href="https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Asia-Pacific Faces Wave of Cyberattacks Affecting Financial and Government Systems</h2>
-<a name="story-31313"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmy.funnelpages.com%2Fuser-data%2Fgallery%2F74%2F684a241e69e76.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Over 50 third-party payment firms in China were hit by AI-assisted cyberattacks during Christmas week, resulting in significant financial losses. The incidents compromised internal business systems and banking connections, marking the first reported cases in China amid a broader global wave of AI-linked financial attacks.</p><p>Concurrently, several other Asia-Pacific countries disclosed major security breaches during the holidays. Japan's Digital Agency and Japan Post Bank, South Korean customs and state-owned KEPCO, Singaporean healthcare providers, and Australia Post all reported unauthorized data exposure, prompting heightened regional cybersecurity alerts.</p>
-<p>Dec 27 · <a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
