@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>TechCrunch Publishes Year-End Roundup of 2026 Scoops and Investigations</h2>
+<a name="story-31455"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Fcd9416d7ec6296327445558993baf45bf488ba66d35eddada297879f61a1e95a%2Flightyear_networkapi%2Fresizefill_w976%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftechcrunch_finance_785%2F4010cb255d4ad84cd3626a704a297131&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TechCrunch has published a year-end review highlighting its top investigative stories and scoops from 2026. The selection spans cybersecurity, artificial intelligence, autonomous vehicles, venture capital, and climate tech, showcasing original reporting derived from public records, documents, and confidential sources.</p><p>Notable reports featured in the roundup include investigations into a defense contractor leaking hacking tools to Russia, U.S. banks sharing sensitive Social Security numbers with online advertisers, and corporate governance disputes at major firms like Automattic and Allstate, detailing the internal dynamics behind significant breaking news.</p>
+<p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>House Energy and Commerce Committee Schedules AI Safety Hearing With Tech Executives</h2>
 <p>The House Energy and Commerce Committee announced that top executives from leading artificial intelligence companies, including OpenAI, Anthropic, Meta, Google, and SpaceX, have agreed to testify at a safety hearing on February 9. Lawmakers are preparing to question the leaders as public and political anxiety surrounding artificial intelligence grows.</p><p>This upcoming session represents a major oversight effort by the newly led committee. Lawmakers intend to press the tech leaders on safety protocols, regulatory compliance, and the broader societal risks associated with rapid advancements in generative technology, highlighting increasing legislative scrutiny over the industry's future development.</p>
 <p>Dec 29 · <a href="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?unlocked_article_code=1.blE.qIo_.0vIxBxT5zDO0&smid=nytcore-ios-share">nytimes.com</a> | <a href="https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos">democrats-energycommerce.house.gov</a></p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31250"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftermly.io%2Fwp-content%2Fuploads%2FIs-AI-Model-Training-Compliant-With-Data-Privacy-Laws-01-500x300.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>China's National Data Administration plans to accelerate the implementation of new regulations designed to support the use of legally obtained data for artificial intelligence training and inference. State media reports indicate the initiative aims to expand the supply and commercialization of high-quality datasets for domestic technology development.</p><p>The proposed measures are part of a broader national blueprint to refine data rules and empower artificial intelligence innovation. By establishing clearer frameworks for data property rights and authorized usage, policymakers seek to encourage lawful data commercialization while addressing emerging compliance requirements in advanced technology sectors.</p>
 <p>Dec 26 · <a href="https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Frontier Model Forum Coordinates Compliance With Trump AI Safety Accord</h2>
-<p>The Frontier Model Forum is reportedly coordinating artificial intelligence companies' compliance with the Trump administration's voluntary safety accord. To formalize this work, the industry group has retained outside legal counsel, stepping into a role previously envisioned for a dedicated self-regulatory organization backed by the White House.</p><p>The initiative follows a voluntary pact signed by major tech executives committing to internal safety controls and independent audits. By centering standards work on the forum rather than a government-backed body, participating companies are taking a leading hand in shaping their own regulatory framework and oversight mechanisms.</p>
-<p>Dec 25 · <a href="https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house">theinformation.com</a></p>
 <br clear="all" />
 
 ---
