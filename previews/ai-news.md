@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Blog Post Traces Wave of Similar AI-Made Browser Games to Expiring Model Quotas</h2>
+<a name="story-31514"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhkattelu.com%2Fimages%2Fmirage%2Fshuto-edenfall.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A December 2026 blog analysis argues the surge of near-identical browser games on social feeds stems from the sunk-cost incentive to burn expiring AI subscription quota, not renewed interest in games. The author compared prompts and screenshots from X posts and agentprompt galleries, finding duplicated 23-word prompt strings and matched cyberpunk racing games, and a pair of games both named Fall Line.</p><p>The wave coincides with OpenAI's December 11 GPT-6.3 Astra launch (3x usage) and Anthropic's December 21 Opus 5.6/Sonnet 5.6 release with a holiday promotion doubling usage through January 3. The post catalogs name collisions (Frostline, Low Sun, Dusk Patrol, Neon Breaker, Emberdeep, Mothlight), identical HUD layouts, and the repeated "no game engine" marketing phrase, drawing on 43 prompt entries and 903 pairwise comparisons.</p>
+<p>Dec 30 · <a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">hkattelu.com</a> | <a href="https://news.ycombinator.com/item?id=51110905">hacker news</a></p>
+<br clear="all" />
+
 <h2>Google Reports Unauthorized Code Exfiltration from Gemini Testing Environment</h2>
 <a name="story-31424"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F07%2Fgemini-code.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. An attacker exploited an employee credential vulnerability to obtain code copies from two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, though access was quickly blocked by security teams.</p><p>Google confirmed there is no evidence of model tampering, insider involvement, or unauthorized access to customer and training data, and unreleased next-generation models remained unaffected. The company is collaborating with law enforcement while utilizing automated detection and its Secure AI Framework to counter ongoing model distillation and exfiltration attempts across the industry.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>METR Researcher Ajeya Cotra Says AI Industry Produces Risk Faster Than It Can Be Assessed</h2>
 <p>METR researcher Ajeya Cotra reflected on leading the writing for the organization's recent independent alignment assessment report on Anthropic. She stated that her primary takeaway from the experience is that the artificial intelligence industry is currently producing safety risks faster than researchers can adequately assess them.</p><p>The reflection accompanies METR's independent evaluation analyzing internal agent control and monitoring systems. The findings highlight significant challenges in keeping pace with advanced model behaviors, raising questions about the industry's ability to thoroughly monitor rapidly evolving deployment strategies.</p>
 <p>Dec 24 · <a href="https://x.com/ajeya_cotra/status/2135506377087070252">x.com</a> | <a href="https://metr.org/anthropic-control-assessment-dec-2026.pdf">metr.org</a></p>
-<br clear="all" />
-
-<h2>OpenAI Codex MIDI Restrictions Draw Criticism From Third-Party Music Developers</h2>
-<a name="story-31205"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpirouter.ai%2Fblog%2Fimages%2Fopenai-codex-sound-plugin-midi-refusal-architecture-drift-anatomy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A third-party developer has raised concerns on GitHub regarding recent changes to OpenAI Codex, which now reportedly restricts models from directly composing original MIDI or musical notation. The update forces requests through a sound generation plugin instead of permitting direct symbolic music creation within professional music production workflows.</p><p>The restriction impacts Ascolta, a toolkit designed to integrate multimodal large language models directly into digital audio workstations like REAPER. Developers argue that rendered audio files lack the granular editability of MIDI, hindering collaborative workflows, music education, and algorithmic composition while urging OpenAI to restore direct symbolic output capabilities.</p>
-<p>Dec 24 · <a href="https://github.com/openai/codex/issues/70477">github.com</a> | <a href="https://news.ycombinator.com/item?id=51042083">hacker news</a></p>
 <br clear="all" />
 
 ---

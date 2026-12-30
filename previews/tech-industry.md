@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Oracle Arranges Up to $15.7B Loan From Broadcom to Buy OpenAI&#x27;s Jalapeño Chips</h2>
+<p>Oracle has arranged a secured delayed-draw term loan of up to $15.7 billion from Broadcom, per regulatory filings, with the borrowing intended to fund purchases of OpenAI's custom-designed Jalapeño data center chips developed jointly with Broadcom. The filing does not name the lender; The Information's sources identify Broadcom and the intended chip purchase.</p><p>The loan agreement carries aggregate commitments drawable through March 2029 at a fixed 5.50% rate, and nothing was drawn as of quarter-end. The structure adds to concerns about circular financing across the AI buildout, with the Wall Street Journal reporting Broadcom has sought over $50 billion in financing for custom OpenAI chips.</p>
+<p>Dec 30 · <a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Foundation Meets $1B Grant Commitment Goal Early</h2>
 <a name="story-31474"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd1xnx6yazzuqs5.cloudfront.net%2F_1200x630_crop_center-center_none%2F106626%2FPeople-First-AI-Fund-grantees-announcement.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The OpenAI Foundation achieved its strategic target of committing one billion dollars across more than two hundred organizations by December, reaching the milestone three months ahead of schedule. The organization has successfully disbursed approximately one-third of these pledged funds to various philanthropic causes so far.</p><p>These financial disbursements support a broad range of initiatives focusing on critical areas such as healthcare, artificial intelligence safety, and digital education. As a major philanthropic effort in the technology sector, the foundation aims to address societal impacts and foster responsible technological development globally.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31361"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHBncpBZWkAET7Dc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ukraine's illegal scam call center sector has ballooned into a sprawling shadow economy generating an estimated $12 billion annually. This massive underground industry employs up to 60,000 workers, predominantly young people who struggle to find remunerative employment amid the economic pressures of the ongoing war with Russia.</p><p>Operations rely on sophisticated deception techniques to target vulnerable victims across the European Union, the United States, and other international jurisdictions. The rapid proliferation of these fraudulent networks has triggered mounting alarms for both domestic and foreign law enforcement agencies attempting to dismantle entrenched criminal enterprises.</p>
 <p>Dec 28 · <a href="https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&sharetype=gift&token=6d884d70-8928-402a-a411-3bf943647982">ft.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia Reshuffles Chip-Testing Team Amid Complex GPU Designs</h2>
-<a name="story-31359"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.insider.com%2F6b2d3634616bd8d572a46092%3Fwidth%3D700&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia has restructured its System Level Test organization, an engineering group responsible for evaluating chips under real-world operational conditions. The reorganization comes as the designs of the company's artificial intelligence graphics processing units become increasingly sophisticated, requiring expanded oversight and improved management of crucial post-manufacture testing procedures.</p><p>As part of the changes, Liang Xue was promoted to director to lead a product development engineering group within the testing division. The restructuring follows recent leadership turbulence at the tech giant, which has faced executive departures and subsequently implemented new compliance and employee retention measures.</p>
-<p>Dec 28 · <a href="https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12">businessinsider.com</a></p>
 <br clear="all" />
 
 ---

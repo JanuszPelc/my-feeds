@@ -3,9 +3,17 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-30T13:38:00+00:00</updated>
+  <updated>2026-12-30T16:20:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Oracle Arranges Up to $15.7B Loan From Broadcom to Buy OpenAI's Jalapeño Chips</title>
+    <link href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips" rel="alternate" />
+    <id>https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips::v242</id>
+    <published>2026-12-30T16:20:00+00:00</published>
+    <updated>2026-12-30T16:20:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips">theinformation.com</a></small></p><hr/><p>Oracle has arranged a secured delayed-draw term loan of up to $15.7 billion from Broadcom, per regulatory filings, with the borrowing intended to fund purchases of OpenAI's custom-designed Jalapeño data center chips developed jointly with Broadcom. The filing does not name the lender; The Information's sources identify Broadcom and the intended chip purchase.</p><p>The loan agreement carries aggregate commitments drawable through March 2029 at a fixed 5.50% rate, and nothing was drawn as of quarter-end. The structure adds to concerns about circular financing across the AI buildout, with the Wall Street Journal reporting Broadcom has sought over $50 billion in financing for custom OpenAI chips.</p><hr/><small>30 Dec 2026, 16:20 UTC | #31475 | t87</small>]]></content>
+  </entry>
   <entry>
     <title>Meta Chief AI Officer Alexandr Wang's Leaked Audio Reveals Pessimistic Private Views on AI</title>
     <link href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" rel="alternate" />
