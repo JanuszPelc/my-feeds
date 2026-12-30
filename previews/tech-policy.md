@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Report Details Methods Used to Smuggle Restricted Nvidia Chips into China</h2>
+<a name="story-31461"><img src="https://wsrv.nl/?url=https%3A%2F%2Fetimg.etb2bimg.com%2Fthumb%2Fmsid-130957243%2Cimgsize-66990%2Cwidth-1200%2Cheight%3D627%2Coverlay-ettelecom%2Cresizemode-75%2Fdevices%2Fus-investigates-nvidia-chip-smuggling-to-china-via-thailands-obon-corp.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A recent report details various illicit schemes used by smugglers to bypass U.S. export controls and route restricted Nvidia AI chips into China. Methods include disguising high-end servers as broken electronic waste and installing hardware locally to pass vendor inspections despite international restrictions.</p><p>Accounts from multiple chip smugglers highlight extreme proposals, such as an overseas seller's pitch to fake a data center fire in South Korea to write off the hardware as destroyed. These operations demonstrate the growing complexity and black-market scale of circumventing global semiconductor restrictions.</p>
+<p>Dec 30 · <a href="https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>US Judge Blocks CFTC Approval of Single-Stock Perpetuals on Kalshi, Coinbase and Bitnomial</h2>
 <p>A federal judge in Manhattan on Tuesday blocked the CFTC's November decision allowing Kalshi, Bitnomial and Coinbase to list perpetual contracts tied to individual stocks. U.S. District Judge Lorna Schofield of the Southern District of New York granted a preliminary injunction, giving the agency seven days to comply and barring it from giving the approvals further effect.</p><p>The court found the contracts are likely security-based swaps falling under SEC jurisdiction rather than futures, meaning the CFTC probably lacked authority to approve them and unlawfully departed from its earlier treatment of perpetuals. The plaintiff was a Wall Street group including Cboe and Citadel Securities. An earlier November ruling from the same judge questioned CFTC overreach but allowed trading to continue.</p>
 <p>Dec 30 · <a href="https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/">reuters.com</a></p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Persian Gulf Nations Face Tighter U.S. AI Chip Controls and Security Challenges</h2>
 <p>Persian Gulf nations are revising their artificial intelligence infrastructure plans following recent regional conflicts, exploring underground data centers and advanced anti-drone defenses. These security measures coincide with tightening United States export controls on advanced semiconductors, which threaten the region's long-term technology ambitions.</p><p>The United Arab Emirates and other regional powers had previously sought expanded access to cutting-edge U.S. processors to build out massive data center projects. However, shifting American regulatory frameworks and heightened geopolitical tensions are complicating hardware procurement and forcing a strategic reassessment of their digital growth.</p>
 <p>Dec 27 · <a href="https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share">nytimes.com</a></p>
-<br clear="all" />
-
-<h2>USPTO Policy Changes Under Howard Lutnick Benefit Family Firm&#x27;s Patent Litigation</h2>
-<a name="story-31298"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.gettyimages.com%2Fid%2F2175799906%2Fphoto%2Fcantor-fitzgerald-ceo-howard-lutnick.jpg%3Fs%3D1024x1024%26w%3Dgi%26k%3D20%26c%3DojdkYlWGW2yfndtlOlvNwmpPhrur0quwP1erF0zxiY8%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Under U.S. Secretary of Commerce Howard Lutnick, the Patent and Trademark Office has altered procedures to make challenging bad patents through inter partes review more difficult. Meanwhile, financial-services firm Cantor Fitzgerald, now run by Lutnick's children, has initiated new patent infringement lawsuits utilizing patents tied to Lutnick.</p><p>Legal experts and industry critics argue that these administrative policy adjustments create a clear conflict of interest, directly benefiting the family firm's ongoing litigation efforts. Companies targeted by these lawsuits, such as DraftKings, are actively seeking to invalidate the asserted patents through the restricted review channels.</p>
-<p>Dec 27 · <a href="https://www.techdirt.com/2026/12/23/lutnicks-patent-office-is-making-bad-patents-harder-to-challenge-his-kids-firm-is-suing-with-his-patents/">techdirt.com</a> | <a href="https://www.bloomberg.com/features/2026-lutnick-patent-office-overhaul/">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
