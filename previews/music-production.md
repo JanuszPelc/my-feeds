@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Mercuriall Audio Updates Ampbox With Distortus Maximus and Reverb Next</h2>
+<a name="story-31495"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fny2026-new-pedals2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Mercuriall Audio has released a holiday update for its Ampbox platform, introducing two free effects modules named Distortus Maximus and Reverb Next. Distortus Maximus functions as a high-gain distortion pedal built for rhythm and lead guitar tones, while Reverb Next provides a stereo reverb effect designed for spatial depth and studio ambience.</p><p>Both new effects are available immediately within the Ampbox platform for Windows and macOS users. They support VST2, VST3, AU, and AAX plugin formats, and the software can also run as a standalone application.</p>
+<p>Dec 30 · <a href="https://www.kvraudio.com/news/mercuriall-audio-updates-ampbox-with-two-free-effects-distortus-maximus-and-reverb-next-70896?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70896">kvraudio.com</a> | <a href="https://mercuriall.com/cms/details_ampbox">mercuriall.com</a></p>
+<br clear="all" />
+
 <h2>Venus Theory Releases Forms:Tines Free Edition for Decent Sampler</h2>
 <a name="story-31494"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcydAQ7eYQPs%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Venus Theory has released a free edition of forms:tines, a sample-based instrument library created for the free Decent Sampler plugin. The library features recordings of a kalimba and a sansula combined with atmospheric layers processed through granular synthesis and loop pedals.</p><p>Designed with a dual-layer architecture, users can blend and morph between two distinct audio layers, each equipped with independent pitch, panning, and filter controls. The free edition includes eight factory presets, built-in drive, chorus, delay, and convolution reverb effects, alongside a paid version containing thirty presets.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31277"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffreqtiktapestopui.1795436329.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>FreQtik has released Tape Stop, a free VST3 audio effect plugin for Windows that combines traditional tape slowdowns with modern modulation features. The software incorporates sidechain control, tempo-synchronized rhythmic patterns, a manual stop trigger, and a continuous drift motor for organic pitch variations.</p><p>Incoming audio signals can dynamically drive tape-speed movements using level-following or transient-triggered behaviors, enabling custom rhythmic phrases and experimental transitions. Designed for drums, synthesizers, and full mixes, the effect requires no installer, user account, or license activation to run.</p>
 <p>Dec 26 · <a href="https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70081">kvraudio.com</a> | <a href="https://freqtik.com/tape-stop.html">freqtik.com</a></p>
-<br clear="all" />
-
-<h2>Carbonated Audio Releases Carbonator 3 Saturation Plugin</h2>
-<a name="story-31278"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcarbonator-3-ui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Carbonated Audio has released version 3 of Carbonator, its saturation plugin for macOS and Windows. The update introduces a redesigned interface with a resizable window, a new mix control for blending dry and wet signals, and improved adjustments for its signature fizz parameter across all operating modes.</p><p>The plugin features five distinct analog-inspired saturation flavors named Cola, Cherry, Grape, Lemon-Lime, and Orange Cream. Priced at $20, Carbonator 3 is available in VST3, AU, and AAX formats, requiring a one-time license key activation per computer with a free demo version offered.</p>
-<p>Dec 26 · <a href="https://www.kvraudio.com/news/carbonated-audio-releases-carbonator-3-70829?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70829">kvraudio.com</a> | <a href="https://carbonatedaudio.com/carbonator">carbonatedaudio.com</a></p>
 <br clear="all" />
 
 ---

@@ -238,12 +238,4 @@
     <updated>2026-12-27T00:59:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://www.ic3.gov/CSA/2026/261112.pdf">ic3.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1ytpmen/north_koreas_hackers_used_american_ai_to_steal/">r/technology</a></small></p><hr/><p>An investigation into North Korea's FaceStealer campaign revealed that hackers utilized American artificial intelligence chatbots at nearly every stage of their cyber operations. The scheme successfully targeted more than 1,400 victims and was linked by federal law enforcement agencies to over $400 million in stolen cryptocurrency.</p><p>Data recovered from the operatives showed them relying on AI to draft malicious code and craft convincing phishing lures. The findings highlight how sophisticated threat actors are increasingly weaponizing commercial generative artificial intelligence to streamline complex cyberattacks and evade standard security detection measures.</p><hr/><small>26 Dec 2026, 13:02 UTC | #31247 | t90</small>]]></content>
   </entry>
-  <entry>
-    <title>Freenet Project Releases Version 1.0</title>
-    <link href="https://freenet.org/about/news/freenet-1-0/" rel="alternate" />
-    <id>https://freenet.org/about/news/freenet-1-0/::v242</id>
-    <published>2026-12-25T18:02:00+00:00</published>
-    <updated>2026-12-27T07:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://freenet.org/about/news/freenet-1-0/">freenet.org</a> | <a href="https://news.ycombinator.com/item?id=51052051">hacker news</a></small></p><hr/><p>The Freenet project has released version 1.0 of its decentralized network, designed as a serverless replacement for the World Wide Web. Operating through a collective of user nodes that provide bandwidth and storage, the platform enables developers to deploy real-time applications whose capacity scales with network demand.</p><p>Following a year of live testing, bug fixes, and performance tuning, the 1.0 release establishes a formal commitment to application backwards compatibility. Various community-built applications, including group chats, forums, and games, are currently active on the network, with discovery facilitated through the Atlas directory service.</p><hr/><small>26 Dec 2026, 03:06 UTC | #31248 | h85</small>]]></content>
-  </entry>
 </feed>
