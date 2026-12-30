@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Chris Curry, Acorn Computers Co-founder Behind the BBC Micro, Dies Aged 80</h2>
+<a name="story-31496"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.computinghistory.org.uk%2Fuserdata%2Fimages%2Flarge%2F31%2F50%2Fproduct-73150.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chris Curry, the businessman and computing pioneer who co-founded Acorn Computers and won the 1979 BBC contract to build the BBC Micro, has died aged 80. Acorn sold 1.5m Micros to schools, colleges and homes, and his deeper legacy is the ARM processor developed at Acorn, now central to smartphones, cloud servers and Nvidia's AI data-centre hardware.</p><p>Curry worked at Sinclair Radionics from 1966, helping develop the Sinclair Executive slimline calculator before co-founding Cambridge Processor Unit in 1978 with Hermann Hauser and Andy Hopper. Acorn's 1990 joint venture with Apple and VLSI Technology became Arm Holdings, valued around $170bn; Martin Freeman played him in the 2009 TV film Micro Men.</p>
+<p>Dec 30 · <a href="https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary">theguardian.com</a> | <a href="https://en.wikipedia.org/wiki/Christopher_Curry_(businessman)">en.wikipedia.org</a></p>
+<br clear="all" />
+
 <h2>Gleam Releases Version 1.20.0 with Semantic Version Verification and Security Auditing</h2>
 <a name="story-31527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.devopsschool.com%2Fblog%2Fwp-content%2Fuploads%2F2023%2F09%2Fimage-223.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Gleam programming language team has released version 1.20.0, introducing mandatory semantic version verification and removing support for publishing initial development version-zero packages. The update aims to ensure proper versioning discipline, prevent human error during library updates, and maintain compatibility across the package ecosystem.</p><p>Additional updates include native Erlang debugger support through integration with the edb tool, automated security advisory notifications via the Erlang Ecosystem Foundation, and numerous language server enhancements alongside compiler performance optimizations designed to significantly streamline the daily developer workflow.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31405"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.wasilzafar.com%2Fimages%2Fseries%2Fembedded-systems%2Fandroid-device-tree-firmware-fstab-nodes.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The author examines why installing newer operating systems or alternative distributions on mobile devices remains exceptionally difficult compared to personal computers. Unlike PCs that leverage standardized firmware like UEFI and ACPI, embedded mobile devices rely heavily on custom device trees and vendor-specific kernel forks to describe hardware configurations.</p><p>While initiatives like Android's Project Treble and Generic Kernel Images attempt to modularize components, low-level hardware fragmentation continues to hinder third-party software support. The piece explores how PC standardization evolved, contrasts it with mobile architectures, and expresses skepticism regarding whether regulatory interventions can effectively resolve these deep-seated platform barriers.</p>
 <p>Dec 28 · <a href="https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/">sporks.space</a> | <a href="https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone">lobsters</a></p>
-<br clear="all" />
-
-<h2>Pkgsrc Developers Release Pkgsrc-2026Q4 Quarterly Branch</h2>
-<a name="story-31400"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F72ada857da978bc9bd29f006e8abea97cee0bfd829047d156090e7c669b46deb%2FNetBSD%2Fpkgsrc&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The pkgsrc developers have announced the release of pkgsrc-2026Q4, marking the 93rd quarterly release of the cross-platform packaging system. The collection now contains over 29,000 packages, following a cycle that saw 240 new packages added, 3,971 updated, and 100 removed.</p><p>Notable additions include the Hare programming language, forgejo, and llama.cpp, alongside major updates like openjdk25 and LXQt 2.5.0. Additionally, Python 3.14 is now established as the default Python version, while older versions such as Python 3.10 and Guile 2.0 have been removed from the repository.</p>
-<p>Dec 28 · <a href="https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html">mail-index.netbsd.org</a> | <a href="https://lobste.rs/s/6zk2a1/ho_ho_ho_it_s_new_pkgsrc_2026q4_branch">lobsters</a></p>
 <br clear="all" />
 
 ---

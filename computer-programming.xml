@@ -3,9 +3,18 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-30T17:11:00+00:00</updated>
+  <updated>2026-12-30T17:47:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Chris Curry, Acorn Computers Co-founder Behind the BBC Micro, Dies Aged 80</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary" rel="alternate" />
+    <id>https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary::v242</id>
+    <published>2026-12-30T17:47:00+00:00</published>
+    <updated>2026-12-30T17:47:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.computinghistory.org.uk%2Fuserdata%2Fimages%2Flarge%2F31%2F50%2Fproduct-73150.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary">theguardian.com</a> | <a href="https://en.wikipedia.org/wiki/Christopher_Curry_(businessman)">en.wikipedia.org</a></small></p><hr/><p>Chris Curry, the businessman and computing pioneer who co-founded Acorn Computers and won the 1979 BBC contract to build the BBC Micro, has died aged 80. Acorn sold 1.5m Micros to schools, colleges and homes, and his deeper legacy is the ARM processor developed at Acorn, now central to smartphones, cloud servers and Nvidia's AI data-centre hardware.</p><p>Curry worked at Sinclair Radionics from 1966, helping develop the Sinclair Executive slimline calculator before co-founding Cambridge Processor Unit in 1978 with Hermann Hauser and Andy Hopper. Acorn's 1990 joint venture with Apple and VLSI Technology became Arm Holdings, valued around $170bn; Martin Freeman played him in the 2009 TV film Micro Men.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.computinghistory.org.uk%2Fuserdata%2Fimages%2Flarge%2F31%2F50%2Fproduct-73150.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 23:22 UTC | #31496</small>]]></content>
+  </entry>
   <entry>
     <title>Gleam Releases Version 1.20.0 with Semantic Version Verification and Security Auditing</title>
     <link href="https://gleam.run/news/banning-zerover-and-verifying-semver/" rel="alternate" />
