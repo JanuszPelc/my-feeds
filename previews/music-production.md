@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>APU Software Updates Loudness Series to Version 7.0.1</h2>
+<a name="story-31473"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdemo-compressor-720p.1798122933.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>APU Software has released version 7.0.1 of its comprehensive Loudness Series, encompassing plugins like Loudness Sync, Loudness Leveler, TrueGain, and Loudness Limiter. This update introduces numerous bug fixes, performance improvements, and workflow enhancements across both standalone applications and ARA-compatible plugin versions.</p><p>Key updates feature a completely redesigned user interface with new light and dark themes, sharper histograms, and flexible preset management. Additionally, the release addresses ARA processing stability, enables faster source reads, improves Ableton Live 13 Beta support, and adds safer batch export options with duplicate checking.</p>
+<p>Dec 30 · <a href="https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v7-0-1-70901?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70901">kvraudio.com</a> | <a href="https://apu.software/release-notes/">apu.software</a></p>
+<br clear="all" />
+
 <h2>rncbc.org Releases Qtractor v1.7.2 for Linux</h2>
 <a name="story-31444"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fl1_sQM7JtQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>rncbc.org has released Qtractor version 1.7.2, an open-source audio and MIDI multi-track sequencer for GNU/Linux systems. The update introduces a custom theme preset manager for bundling color palettes, widget styles, and icon themes, alongside real-time multi-note highlighting in the piano-roll editor.</p><p>Additional improvements address playback stability and editing reliability. The release fixes an issue where MIDI Bank MSB select modes were ignored during playback, resolves MP3 seek positioning errors, and patches crashes related to maximizing audio clip editor windows and zooming in on short audio files.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31258"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrRLDlvqzb3w%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SoundMorph has launched its annual Christmas promotion, allowing customers to claim one of four distinct sound effects libraries completely free of charge. The promotion runs through December 28, 2026, and provides a selection that includes Tension, Sinematic Worldized, Modular UI, and Solar Sky.</p><p>Each library provides 24-bit and 96 kHz WAV audio files suitable for commercial music production and sound design projects. Additionally, a forty-nine dollar coupon can be applied toward other sound libraries, with the offer limited to one free selection per customer account.</p>
 <p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/">bedroomproducersblog.com</a> | <a href="https://soundmorph.com/?bg_ref=fvWnrn5Igq">soundmorph.com</a></p>
-<br clear="all" />
-
-<h2>Excite Audio Bloom Ensemble Strings Lite Available for Free at Plugin Boutique</h2>
-<a name="story-31259"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FD7tTzU-t74c%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Excite Audio’s Bloom Ensemble Strings Lite orchestral plugin is currently available for free at Plugin Boutique using the holiday coupon code XMAS26. Normally priced at $29, the instrument features 56 samples including violins, violas, cellos, and double basses, alongside 75 presets for solo and ensemble arrangements.</p><p>The software runs standalone and supports major plugin formats on 64-bit Windows and macOS systems, including native Apple Silicon. It offers tempo-synced performance features, allowing users to trigger different samples, reverse playback, adjust speed, and play built-in sequences using standard MIDI keyboard controls.</p>
-<p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/">bedroomproducersblog.com</a> | <a href="https://www.pluginboutique.com/products/17039-Bloom-Ensemble-Strings-Lite">pluginboutique.com</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Wakefield Discloses 26-Year-Old Local Privilege Escalation Vulnerability in glibc</h2>
+<a name="story-31472"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcve.now%2Fog%2FCVE-2026-136270%3Fv%3D03773d99eb5a&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Researchers at Wakefield discovered a 26-year-old vulnerability in the GNU C Library (glibc) affecting setuid programs like su. By manipulating the OUTPUT_CHARSET environment variable alongside an unterminated UTF-7 translation, unprivileged users could exploit a format string bug to obtain a root shell without a password.</p><p>Tracked as CVE-2026-136270, the flaw originated from code introduced in 1999 that failed to sanitize OUTPUT_CHARSET in secure execution mode, compounded by parser changes introduced in 2020. Major Linux distributions and the glibc security team released backported patches on December 8, 2026, to ensure secure execution environments properly ignore the variable.</p>
+<p>Dec 30 · <a href="https://wakefield.co/research/glibc-local-privilege-escalation">wakefield.co</a> | <a href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51109070">hacker news</a></p>
+<br clear="all" />
+
 <h2>380kv.eu Provides Live European Electricity Generation Data by Country</h2>
 <p>380kv.eu is an independent online platform that provides live tracking of electricity generation and grid data across European countries. The website monitors high-voltage transmission networks, although real-time coverage remains unavailable for several nations, including Ukraine, Switzerland, Ireland, and various Balkan states awaiting integration.</p><p>Operating entirely independently from official grid operators, the project actively invites visitor inquiries and contributions to help expand its real-time monitoring network. Similar to other regional energy visibility tools, the site strives to offer transparent, country-specific insights into the continent's complex and evolving power infrastructure.</p>
 <p>Dec 29 · <a href="https://380kv.eu/">380kv.eu</a> | <a href="https://news.ycombinator.com/item?id=51106419">hacker news</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31329"><img src="https://wsrv.nl/?url=https%3A%2F%2Frankvipai.com%2Fwp-content%2Fuploads%2F2026%2F05%2FMistral-Vibe-for-VS-Code-RankVipAI.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>French artificial intelligence startup Mistral AI confirmed that it suffered a cybersecurity incident in November, revealing that an unauthorized third party gained access to a limited number of Vibe sandbox environments created on the third and fourth of that month.</p><p>The company stated that the intrusion was contained within hours by revoking compromised credentials and decommissioning all affected environments. Mistral began notifying impacted customers directly, warning them that session histories, uploaded files, and GitHub source code may have been exposed during the breach.</p>
 <p>Dec 27 · <a href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Orlando Health Confirms IT Disruptions Caused by ARTEX Cyberattack</h2>
-<a name="story-31317"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fcontent%2Fhl-images%2F2026%2F12%2F26%2Forlando-health.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Florida healthcare system Orlando Health confirmed that recent IT disruptions and system outages were caused by an AI-powered cyberattack utilizing the ARTEX penetration testing framework. The organization proactively took select technology systems offline on December 20 to protect patients and employees, forcing staff to rely on manual procedures.</p><p>While emergency rooms remain open and patient care continues, features like online appointment scheduling and bill payments are temporarily unavailable. Orlando Health announced that the cyberattack has been contained, though experts warn that recovery could take up to several weeks as security verifications and system restorations proceed.</p>
-<p>Dec 27 · <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">bleepingcomputer.com</a> | <a href="https://www.orlandohealth.com/updates">orlandohealth.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yv7f5x/orlando_health_confirms_disruption_caused_by/">r/technology</a></p>
 <br clear="all" />
 
 ---
