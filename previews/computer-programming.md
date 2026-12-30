@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>An Evaluation of the Julia Programming Language for Scientific Computing</h2>
+<a name="story-31519"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.ofdisorder.de%2Fblogs%2F006-001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An experienced developer shares seven key reasons for adopting the Julia programming language, highlighting its code clarity, robust package management, and superior suitability for scientific computing tasks compared to traditional alternatives like C++, Python, R, and MATLAB. The author emphasizes how these features solve common workflow frustrations found in other languages.</p><p>The post explores Julia's LLVM-based performance, native multithreading, GPU parallelism, and convenience for inline command-line scripting. It notes that while proper type specification and code precompilation are necessary to minimize compilation delays, these optimization mechanisms ultimately enable execution speeds comparable to traditional low-level languages.</p>
+<p>Dec 30 · <a href="https://blog.ofdisorder.de/blogs/006.html">blog.ofdisorder.de</a> | <a href="https://lobste.rs/s/hmqabp/why_i_love_julia">lobsters</a></p>
+<br clear="all" />
+
 <h2>Matthew Sanabria Moves Personal Projects Off GitHub</h2>
 <a name="story-31506"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8aevphvgewt8%2F5IdZ8KizWhMOGixAmVSw0g%2Ff81f5f263a88eabe5d3e102300d44a88%2Fgithub-copilot-social-img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Matthew Sanabria has announced that he will stop using GitHub for all personal software projects starting January 1, 2027, transitioning instead to the decentralized alternative platform Tangled. He will, however, continue utilizing GitHub exclusively for professional work required by his current employer.</p><p>Sanabria cites long-term platform stagnation, declining service availability, reliability issues, and conflicting architectural personas as primary reasons for his departure from the ecosystem. Furthermore, he outlines specific operational frustrations regarding slow pull request review speeds, restrictive issue-tracking workflows tied strictly to individual repositories, and inflexible comment structures.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31365"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2FCleanShot-2026-12-27-at-7.58.20-AM.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>404 Media cofounder Jason Koebler published a short documentary showing how the outlet's first print product — a zine about the surveillance technology powering ICE's mass deportation campaign — was produced on a risograph printer. Karina Richardson of Punch Kiss Press in Los Angeles printed, assembled, stapled, and folded roughly 3,700 copies over several weeks.</p><p>The piece also explains riso printing: Riso Kagaku duplicators lay one soy-based ink color per pass, allowing screen-printing-style color layering, with semi-transparent inks that produce deliberate-looking misregistration and smudges, making every copy slightly different. Richardson says the process attracts an "anti-AI" crowd. The print run sold out; a digital version remains free, and Koebler says he wants more in-person reporting, video, and print in 2027.</p>
 <p>Dec 28 · <a href="https://www.404media.co/how-we-made-a-riso-printed-zine/">404media.co</a></p>
-<br clear="all" />
-
-<h2>Game of Trees Moved to OpenBSD Base System</h2>
-<a name="story-31379"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.redd.it%2Fl440euw9oofx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Game of Trees, a version control system prioritizing simplicity and ease of use over flexibility, has been imported into the OpenBSD base system. Following suggestions from core developers, all client and server programs are now built by default as part of the operating system core.</p><p>With this integration, the standalone devel/got port and its packages are being removed from the ports tree. Future development will occur directly within the OpenBSD CVS repository, with changes subsequently synced to the official got.git project for upstream releases and ports.</p>
-<p>Dec 28 · <a href="https://www.undeadly.org/cgi?action=article;sid=20261227194742">undeadly.org</a> | <a href="https://mail-archive.com/source-changes@openbsd.org/msg166867.html">mail-archive.com</a> | <a href="https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port">lobsters</a></p>
 <br clear="all" />
 
 ---

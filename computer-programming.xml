@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>An Evaluation of the Julia Programming Language for Scientific Computing</title>
+    <link href="https://blog.ofdisorder.de/blogs/006.html" rel="alternate" />
+    <id>https://blog.ofdisorder.de/blogs/006.html::v242</id>
+    <published>2026-12-30T13:10:00+00:00</published>
+    <updated>2026-12-30T13:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog.ofdisorder.de%2Fblogs%2F006-001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.ofdisorder.de/blogs/006.html">blog.ofdisorder.de</a> | <a href="https://lobste.rs/s/hmqabp/why_i_love_julia">lobsters</a></small></p><hr/><p>An experienced developer shares seven key reasons for adopting the Julia programming language, highlighting its code clarity, robust package management, and superior suitability for scientific computing tasks compared to traditional alternatives like C++, Python, R, and MATLAB. The author emphasizes how these features solve common workflow frustrations found in other languages.</p><p>The post explores Julia's LLVM-based performance, native multithreading, GPU parallelism, and convenience for inline command-line scripting. It notes that while proper type specification and code precompilation are necessary to minimize compilation delays, these optimization mechanisms ultimately enable execution speeds comparable to traditional low-level languages.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.ofdisorder.de%2Fblogs%2F006-001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 18:23 UTC | #31519</small>]]></content>
+  </entry>
+  <entry>
     <title>Matthew Sanabria Moves Personal Projects Off GitHub</title>
     <link href="https://matthewsanabria.com/posts/leaving-github-personally/" rel="alternate" />
     <id>https://matthewsanabria.com/posts/leaving-github-personally/::v242</id>
