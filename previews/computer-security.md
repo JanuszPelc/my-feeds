@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Magnolia CA Details Signer Architecture and Launches Security Challenge</h2>
 <a name="story-31421"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.magnolia-ca.eu%2Fimages%2Fmagnolia_split_view.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Magnolia CA has detailed its internal signer architecture, which uses append-only Merkle tree logs to limit damage in the event of a certification authority compromise. The design places a secure signer box between the CA and the hardware security module to enforce consistent state transitions.</p><p>To test these internal security controls, the organization launched a public challenge offering a one thousand euro reward. Participants must execute a network-only split-view attack via a provided QEMU virtual machine to force a single key to sign two inconsistent logs for the same tree.</p>
-<p>Dec 29 · <a href="https://blog.magnolia-ca.eu/signer/">blog.magnolia-ca.eu</a> | <a href="https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense">lobsters</a></p>
+<p>Dec 29 · <a href="https://blog.magnolia-ca.eu/signer/">blog.magnolia-ca.eu</a> | <a href="https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51098273">hacker news</a></p>
 <br clear="all" />
 
 <h2>Rein Security Says It Coaxed Amazon&#x27;s Health AI Assistant Into Describing Its Own Vulnerabilities</h2>
