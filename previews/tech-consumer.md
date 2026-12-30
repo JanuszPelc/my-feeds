@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Oura Ring 5 and RingConn Gen 3 Smart Rings Compared</h2>
+<a name="story-31511"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwearablexp.com%2Fwp-content%2Fuploads%2F2026%2F01%2FRingConn-Gen-3-vs-Oura-Ring-4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Oura Ring 5 and RingConn Gen 3 offer distinct feature sets for buyers seeking health and sleep tracking. Testing reveals key differences across physical comfort, aesthetics, battery endurance, and companion app organization that dictate which device suits specific daily lifestyles.</p><p>The RingConn Gen 3 provides longer battery life up to fourteen days, vibration alerts, a bundled charging case, and no recurring subscription fees starting at $349. Conversely, the $399 Oura Ring 5 delivers a sleeker jewelry-like design, advanced sleep insights, and live activity tracking, though it requires a monthly membership.</p>
+<p>Dec 30 · <a href="https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Admer456 Details BurekTech Quake 3 Engine Fork in Retrospective</h2>
 <a name="story-31477"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F0e58db5c5a0106d9e47748bca3b9b04780b9239b65fc685c88582b4b11603aa2%2FAdmer456%2Fioq3-burek&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Admer456 reflects on BurekTech, a Quake 3-based engine fork originally created as a high-school graduation thesis and a local game development contest entry. Set in a fictional 2033 Bosnia, the project aimed to merge idTech 3 networking with mapping workflows inspired by Half-Life and idTech 4.</p><p>The retrospective details the transition from an initial Doom 3 prototype to an ioquake3 foundation converted to C++. The developer examines practical challenges encountered while establishing custom entity systems, utilizing legacy level editing tools, and navigating the difficult animated model pipeline inherent in older idTech engines.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-31184"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fmaven-homepage-timeline.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch reviewer Ram Iyer tested Maven Pet, a small rectangular sensor worn under a dog or cat's collar that records heart rate, respiration, drinking, activity, licking, scratching, and head shaking. The app builds a seven-day baseline, flags deviations with AI-generated alerts, logs vet visits and medications, and can generate a three-month health report.</p><p>Pricing is $168 per year including the sensor, which charges weekly. It stores data locally and uploads only over previously connected WiFi, and has no GPS, limiting real-time visibility. The beta AI chatbot "Companion" made date errors and hallucinations, but the elevated respiration alert during a boarding stay prompted a useful check on his senior dog.</p>
 <p>Dec 24 · <a href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Game Developer Podcast Explores New York Times&#x27; Crossplay and Wordle Development</h2>
-<a name="story-30718"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblta120712b4d060815%2F6b257f2abcb6ea62faeb12b7%2F12_15_B_Crossplay.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Game Developer Podcast recently featured New York Times engineers discussing the creation of Crossplay, the company's first standalone multiplayer mobile game. Guests Shafiq Quoraishee and Amra Khullar explained how lessons learned from viral hits like Wordle informed the technological and social infrastructure required for the new puzzle game.</p><p>Unlike previous web-based puzzle offerings, Crossplay required unprecedented backend engineering to support a multiplayer environment with built-in chat features and social graphs. The developers detailed the unique challenges of expanding the Times' digital gaming portfolio beyond single-player browser experiences into dedicated mobile applications.</p>
-<p>Dec 24 · <a href="https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay">gamedeveloper.com</a></p>
 <br clear="all" />
 
 ---
