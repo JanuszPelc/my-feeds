@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>China Accuses Taiwan of Betraying Interests Over US Chip Bill</h2>
+<a name="story-31479"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2F8q3Vu9N7usYiqd7gy82hs4-2000-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>China accused Taiwan's leadership of betraying local interests by aligning with a United States export-control bill designed to restrict Beijing's access to advanced artificial intelligence semiconductors. Beijing explicitly warned that compliance with Washington's aggressive legislation would ultimately damage Taiwan's critical technology supply chain.</p><p>The diplomatic rebuke follows heightened tensions surrounding international semiconductor restrictions and trade policies involving the United States, China, and Taiwan. Beijing consistently maintains that these export controls disrupt global manufacturing networks and threaten regional economic stability amid ongoing geopolitical disputes regarding advanced technology development.</p>
+<p>Dec 30 · <a href="https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Federal Judge Rules Trump Media Truth Social Preferential Access Service Unconstitutional</h2>
 <p>A federal judge denied Trump Media &amp; Technology Group's motion to dismiss a lawsuit challenging its Truth API service, ruling that the $100,000 monthly program providing real-time access to Truth Social posts likely violates the First and Fifth Amendments by granting preferential access to official government statements.</p><p>Filed by media and transparency groups, the lawsuit argues the paid service constitutes unconstitutional government speech restrictions and self-dealing. While the judge found the plaintiffs likely to succeed on their constitutional claims, a definitive injunction barring the service requires further legal briefing on its precise scope.</p>
 <p>Dec 30 · <a href="https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/">variety.com</a></p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31328"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbi.im-g.pl%2Fim%2F2f%2Fa6%2F1f%2Fz33187887IH%2CDonald-Trump.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>President Donald Trump announced he will not sign a congressional bill restricting advanced AI chip exports to China and other adversaries, arguing the legislation is dangerous for national security and foreign relations. However, he will take no action, allowing the measure to become law automatically.</p><p>The bill passed unanimously in both chambers following a smuggling scandal involving Nvidia chips. Trump criticized the restrictions as harmful to American farmers, pharmaceutical manufacturers, and taxpayers, warning they could trigger a trade war and accelerate China’s domestic chipmaking efforts despite widespread support from lawmakers.</p>
 <p>Dec 27 · <a href="https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign">cnn.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yv8j5i/trump_says_he_wont_sign_chips_export_control_bill/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Elizabeth Holmes Retains Kasowitz LLP as New Legal Counsel</h2>
-<a name="story-31323"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2022%2F11%2Felizabeth-holmes-sentence-1.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Elizabeth Holmes’ longtime legal counsel, the firm Williams &amp; Connolly, has formally withdrawn from representing her. A newly filed court document indicates that the Theranos founder will instead be represented by Kasowitz through the post-conviction phase of her ongoing legal challenges.</p><p>Holmes is currently attempting to overturn her 2022 fraud conviction, which resulted in an 11-year prison sentence. Her new legal team alleges that prosecutors suppressed critical evidence, including millions of files of blood-test and patient data discovered in a digital account earlier this year.</p>
-<p>Dec 27 · <a href="https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
