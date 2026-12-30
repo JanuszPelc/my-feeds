@@ -3,9 +3,18 @@
   <title>tech-consumer</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml</id>
-  <updated>2026-12-29T19:49:00+00:00</updated>
+  <updated>2026-12-29T20:52:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
+  <entry>
+    <title>Game Developer Retrospective Examines Major Events Shaping Video Game Industry in 2026</title>
+    <link href="https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up" rel="alternate" />
+    <id>https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up::v242</id>
+    <published>2026-12-29T20:52:00+00:00</published>
+    <updated>2026-12-29T20:52:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FUMKODWQKEBMQBABQCVVUVIJAKQ.jpg%3Fauth%3D2fcdceaffa9f3e874f2943fe0896383af2b3772cdb0c30735d2f73e9debacb43%26width%3D1920%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up">gamedeveloper.com</a></small></p><hr/><p>Game Developer's annual industry review outlines five major developments that defined the video game sector in 2026, including Valve's mixed hardware rollout, the finalization of Electronic Arts' acquisition by a Saudi-led consortium, and Microsoft's extensive corporate restructuring and studio layoffs across its Xbox division.</p><p>The retrospective also examines the platform moderation challenges triggered by an influx of generative AI releases on Steam, contrasted against the massive commercial launch of Rockstar Games' Grand Theft Auto VI. Together, these milestones underscore how macroeconomic pressures and new technologies shaped a turbulent year for developers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FUMKODWQKEBMQBABQCVVUVIJAKQ.jpg%3Fauth%3D2fcdceaffa9f3e874f2943fe0896383af2b3772cdb0c30735d2f73e9debacb43%26width%3D1920%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 02:08 UTC | #31447</small>]]></content>
+  </entry>
   <entry>
     <title>Sony Updates PlayStation Privacy Policy to Include AI Training</title>
     <link href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html" rel="alternate" />
@@ -171,14 +180,5 @@
     <published>2026-12-23T00:00:00+00:00</published>
     <updated>2026-12-23T00:00:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://vimeo.com/127605643">vimeo.com</a> | <a href="https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal">lobsters</a></small></p><hr/><p>Carl Schlesinger and David Loeb Weiss's 1978 documentary Farewell - ETAOIN SHRDLU has been made available in high definition for the first time from the original 16mm master film. The short film documents the final day of hot metal typesetting at The New York Times, showcasing the entire traditional production process alongside the introduction of new photographic methods.</p><p>The feature includes worker interviews reflecting both support and resistance toward the technological shift, highlighting a typesetter who chose retirement over learning the new systems. The digital release provides viewers with a restored look at a major turning point in newspaper history and print journalism technology.</p><hr/><small>23 Dec 2026, 08:21 UTC | #31076</small>]]></content>
-  </entry>
-  <entry>
-    <title>Valve Tightens Steam Rules for Third-Party Events and Blocks Next Fest Replacements</title>
-    <link href="https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements" rel="alternate" />
-    <id>https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements::v242</id>
-    <published>2026-12-22T23:46:00+00:00</published>
-    <updated>2026-12-22T23:46:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt91768c3aee8ad175%2F69b1932cfd0e3ca077f3f689%2FSteam_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements">gamedeveloper.com</a> | <a href="https://steamcommunity.com/groups/steamworks/announcements/detail/689776572217952830">steamcommunity.com</a></small></p><hr/><p>Valve has announced it will reject third-party event submissions attempting to replace the cancelled February 2027 Steam Next Fest. According to a Steamworks blog post, these proposed demo events suffer from the same pipeline overcrowding and supervision delays that forced Valve to scrap its official event.</p><p>The updated guidelines require third-party organizers to feature narrow, well-defined themes so that events integrate properly with Steam's algorithmic discovery features. Valve states these adjustments support ongoing improvements to build review timings and partner onboarding amid a continuing surge of game submissions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblt91768c3aee8ad175%2F69b1932cfd0e3ca077f3f689%2FSteam_Header.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 04:52 UTC | #31057</small>]]></content>
   </entry>
 </feed>

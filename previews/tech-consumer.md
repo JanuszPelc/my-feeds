@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Game Developer Retrospective Examines Major Events Shaping Video Game Industry in 2026</h2>
+<a name="story-31447"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FUMKODWQKEBMQBABQCVVUVIJAKQ.jpg%3Fauth%3D2fcdceaffa9f3e874f2943fe0896383af2b3772cdb0c30735d2f73e9debacb43%26width%3D1920%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Game Developer's annual industry review outlines five major developments that defined the video game sector in 2026, including Valve's mixed hardware rollout, the finalization of Electronic Arts' acquisition by a Saudi-led consortium, and Microsoft's extensive corporate restructuring and studio layoffs across its Xbox division.</p><p>The retrospective also examines the platform moderation challenges triggered by an influx of generative AI releases on Steam, contrasted against the massive commercial launch of Rockstar Games' Grand Theft Auto VI. Together, these milestones underscore how macroeconomic pressures and new technologies shaped a turbulent year for developers.</p>
+<p>Dec 29 · <a href="https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>Sony Updates PlayStation Privacy Policy to Include AI Training</h2>
 <a name="story-31462"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpisces.bbystatic.com%2Fimage2%2FBestBuy_US%2Fimages%2Fproducts%2F6523%2F6523167_bd.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sony Interactive Entertainment has updated its PlayStation Privacy Policy to allow the use of players' personal information for training artificial intelligence and machine learning models. The revised terms took effect in late September 2026, though users were only notified via email nearly three months later in December.</p><p>The updated policy merges several regional documents into a single global standard. While the document broadly covers personal data such as messages, recordings, and gameplay actions, it lacks a dedicated opt-out mechanism for users wishing to exclude their information from AI training models and leaves future usage specifications unclear.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-31125"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.fightweek.com%2Fwp-content%2Fgallery%2Fpress-conference-notes-dazn-and-top-rank-sign-multi-year-rights-deal%2FTR-DAZN8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sports streaming platform DAZN is exploring strategic options including a potential sale, merger, or initial public offering, according to people familiar with the matter. Additionally, the company is engaged in commercial partnership discussions with entertainment giant Disney as it evaluates its future trajectory.</p><p>Backed by British-American billionaire Len Blavatnik, sports streaming platform DAZN achieved a £16 billion valuation earlier this year. Despite this high standing, the company has incurred substantial financial losses, prompting leadership to weigh major structural alternatives to sustain its broadcast operations.</p>
 <p>Dec 23 · <a href="https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Streamer xQc Faces Backlash After AI-Cloning Indie Game Basement to the Sky</h2>
-<a name="story-31107"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassetsio.gnwcdn.com%2Fbasement-to-the-sky-screen-1.jpg%3Fwidth%3D570%26quality%3D85%26format%3Djpg%26dpr%3D3%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Streamer Félix "xQc" Lengyel faced significant backlash after using generative AI to create a clone of the unreleased indie game Basement to the Sky during a live broadcast. The developer of the physics-based rocket-building project expressed stress and concern that mass-market copycats could ruin the unreleased game's release window.</p><p>The incident highlights a growing trend where solo developers withhold demos or gameplay footage due to fears of rapid AI cloning. Industry figures criticized the stream's encouragement of content theft, while critics note that platform holders like Valve place the responsibility onto creators to protect their games from automated replication.</p>
-<p>Dec 23 · <a href="https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky">eurogamer.net</a> | <a href="https://www.reddit.com/r/IndieDev/comments/1yqw4m0/xqc_played_my_unreleased_games_demo_and_now_he/">reddit.com</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Artyom Bologov Examines Minimalist Plaintext Formats</title>
+    <link href="https://aartaka.me/plaintext-formats.html" rel="alternate" />
+    <id>https://aartaka.me/plaintext-formats.html::v242</id>
+    <published>2026-12-29T20:20:00+00:00</published>
+    <updated>2026-12-29T20:20:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Faartaka.me%2Fassets%2Fplaintext-formats.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://aartaka.me/plaintext-formats.html">aartaka.me</a> | <a href="https://lobste.rs/s/c8ufwt/nice_plaintext_formats">lobsters</a></small></p><hr/><p>Software developer Artyom Bologov explores his favorite minimalist plaintext formats, highlighting their striking elegance and structural simplicity. The essay examines how stripped-down ASCII designs can effectively handle complex computing and configuration tasks without the overhead of modern bloated markup languages or data formats.</p><p>Specific formats analyzed include Nebu, a minimalist spreadsheet editor utilizing TSV files and twelve simple operators, alongside INI files for configuration management. Bologov also touches on Brainfuck as an ultra-simple programming language, while dismissing popular formats like JSON, YAML, and Markdown as overly complex or noisy.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Faartaka.me%2Fassets%2Fplaintext-formats.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 02:03 UTC | #31465</small>]]></content>
+  </entry>
+  <entry>
     <title>Sergey Tselovalnikov: The Next Wave of Software Innovation Will Come from Removing Layers</title>
     <link href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers" rel="alternate" />
     <id>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers::v242</id>

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Artyom Bologov Examines Minimalist Plaintext Formats</h2>
+<a name="story-31465"><img src="https://wsrv.nl/?url=https%3A%2F%2Faartaka.me%2Fassets%2Fplaintext-formats.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developer Artyom Bologov explores his favorite minimalist plaintext formats, highlighting their striking elegance and structural simplicity. The essay examines how stripped-down ASCII designs can effectively handle complex computing and configuration tasks without the overhead of modern bloated markup languages or data formats.</p><p>Specific formats analyzed include Nebu, a minimalist spreadsheet editor utilizing TSV files and twelve simple operators, alongside INI files for configuration management. Bologov also touches on Brainfuck as an ultra-simple programming language, while dismissing popular formats like JSON, YAML, and Markdown as overly complex or noisy.</p>
+<p>Dec 29 · <a href="https://aartaka.me/plaintext-formats.html">aartaka.me</a> | <a href="https://lobste.rs/s/c8ufwt/nice_plaintext_formats">lobsters</a></p>
+<br clear="all" />
+
 <h2>Sergey Tselovalnikov: The Next Wave of Software Innovation Will Come from Removing Layers</h2>
 <a name="story-31454"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b9982e-e864-463b-8f63-ac370aeffbfa_1600x887.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software development has historically relied on piling on layers of abstraction to manage growing complexity and system scale. However, the rise of artificial intelligence agents now makes it cost-effective to skip these heavy layers or build custom, lower-level implementations tailored directly to specific project needs.</p><p>Industry projects are already beginning to shed complex abstractions, such as runtime layers and large libraries, in favor of streamlined code or lower-level optimizations. As compute costs rise, this trend is expected to accelerate, pushing engineers to rethink traditional architectures and drive a new wave of software performance and innovation.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31364"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepbarger.github.io%2Fassets%2Forangefm_box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Developer Evan Barger has introduced Orange FM, a fully controllable FM radio cartridge designed for the Nintendo Game Boy. Unlike previous accessories, it routes radio audio directly into the console's speaker via the cartridge bus, utilizing an ATmega328 microcontroller and a Silicon Labs SI4705 radio chip.</p><p>Developing the hardware required seven circuit board revisions over nearly two years to ensure optimal FM performance and compact packaging. The cartridge features an internal trace antenna, support for external antennas or headphones, and an onboard stereo headphone amplifier, with global production and sales handled by insideGadgets.</p>
 <p>Dec 28 · <a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">epbarger.github.io</a> | <a href="https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51081936">hacker news</a></p>
-<br clear="all" />
-
-<h2>Algernon Plans to Leave Linux and FLOSS After Thirty Years</h2>
-<a name="story-31363"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netbsd.org%2Fimages%2Fgraphs%2Frelease-graph.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Writing on the thirtieth anniversary of his first Linux install, Algernon announces he will migrate off Linux entirely during 2026, and off FLOSS licensing as well. The post frames the decision as mourning lost youthful optimism rather than celebrating three decades of Unix-like use, having run SuSE, Debian and now NixOS.</p><p>Short term, his fronting servers Eru and Oscar move to NetBSD — chosen for its anti-AI policy — while his homelab, desktop and his mother's machine stay on NixOS for declarative configuration. Long term he intends to write his own package manager and build a declarative, post-OSS distribution accepting ethically licensed, non-FLOSS code; ten years out, NetBSD or something like RedoxOS may underpin it.</p>
-<p>Dec 28 · <a href="https://chronicles.mad-scientist.club/tales/xxx/">chronicles.mad-scientist.club</a> | <a href="https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there">lobsters</a></p>
 <br clear="all" />
 
 ---
