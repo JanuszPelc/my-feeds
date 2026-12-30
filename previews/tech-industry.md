@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Google Expected to Match Nvidia AI Chip Volumes by 2027</h2>
+<a name="story-31480"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.trendforce.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2F30112907%2FGoogle-TPU-shipments-vs.-NVIDIA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Industry projections indicate Google expects to match Nvidia in artificial intelligence chip production volumes by 2027 at contract manufacturers like TSMC. This shift comes as customers become increasingly open to alternative suppliers, challenging Nvidia's long-standing dominance in the specialized hardware market.</p><p>Analysts report that Google's production plans could scale up significantly toward 2028, potentially rivaling total accelerator shipments. Capacity bottlenecks at primary foundries are also pushing major technology firms to explore alternative semiconductor foundries, opening new competitive opportunities across the industry.</p>
+<p>Dec 30 · <a href="https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>Oracle Arranges Up to $15.7B Loan From Broadcom to Buy OpenAI&#x27;s Jalapeño Chips</h2>
 <p>Oracle has arranged a secured delayed-draw term loan of up to $15.7 billion from Broadcom, per regulatory filings, with the borrowing intended to fund purchases of OpenAI's custom-designed Jalapeño data center chips developed jointly with Broadcom. The filing does not name the lender; The Information's sources identify Broadcom and the intended chip purchase.</p><p>The loan agreement carries aggregate commitments drawable through March 2029 at a fixed 5.50% rate, and nothing was drawn as of quarter-end. The structure adds to concerns about circular financing across the AI buildout, with the Wall Street Journal reporting Broadcom has sought over $50 billion in financing for custom OpenAI chips.</p>
 <p>Dec 30 · <a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips">theinformation.com</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31362"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff5eaf63f-e49d-4806-8d6a-3bffb1fd6569.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI is facing mounting pressure to cut spending, improve operational efficiency, and accelerate revenue growth as it prepares for an initial public offering in the first half of 2027. The company's recent model releases have underperformed, leading to slowing revenue growth and investor skepticism over its lofty valuation targets.</p><p>To counter these challenges, leadership has prioritized top-line revenue over user growth, exploring expanded advertising, enterprise subscriptions, and custom chip development. However, high infrastructure commitments and fierce competition from rivals like Anthropic continue to strain financial resources, posing significant hurdles for the $1 trillion-plus market debut.</p>
 <p>Dec 28 · <a href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1">ft.com</a></p>
-<br clear="all" />
-
-<h2>Ukraine&#x27;s Scam Call Center Industry Estimated at $12 Billion</h2>
-<a name="story-31361"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHBncpBZWkAET7Dc.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ukraine's illegal scam call center sector has ballooned into a sprawling shadow economy generating an estimated $12 billion annually. This massive underground industry employs up to 60,000 workers, predominantly young people who struggle to find remunerative employment amid the economic pressures of the ongoing war with Russia.</p><p>Operations rely on sophisticated deception techniques to target vulnerable victims across the European Union, the United States, and other international jurisdictions. The rapid proliferation of these fraudulent networks has triggered mounting alarms for both domestic and foreign law enforcement agencies attempting to dismantle entrenched criminal enterprises.</p>
-<p>Dec 28 · <a href="https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&sharetype=gift&token=6d884d70-8928-402a-a411-3bf943647982">ft.com</a></p>
 <br clear="all" />
 
 ---
