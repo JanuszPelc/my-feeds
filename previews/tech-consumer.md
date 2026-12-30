@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Admer456 Details BurekTech Quake 3 Engine Fork in Retrospective</h2>
+<a name="story-31477"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F0e58db5c5a0106d9e47748bca3b9b04780b9239b65fc685c88582b4b11603aa2%2FAdmer456%2Fioq3-burek&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Admer456 reflects on BurekTech, a Quake 3-based engine fork originally created as a high-school graduation thesis and a local game development contest entry. Set in a fictional 2033 Bosnia, the project aimed to merge idTech 3 networking with mapping workflows inspired by Half-Life and idTech 4.</p><p>The retrospective details the transition from an initial Doom 3 prototype to an ioquake3 foundation converted to C++. The developer examines practical challenges encountered while establishing custom entity systems, utilizing legacy level editing tools, and navigating the difficult animated model pipeline inherent in older idTech engines.</p>
+<p>Dec 30 · <a href="https://microfox.dev/blog/12-09-btx">microfox.dev</a> | <a href="https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life">lobsters</a></p>
+<br clear="all" />
+
 <h2>Game Developer Retrospective Examines Major Events Shaping Video Game Industry in 2026</h2>
 <a name="story-31447"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FUMKODWQKEBMQBABQCVVUVIJAKQ.jpg%3Fauth%3D2fcdceaffa9f3e874f2943fe0896383af2b3772cdb0c30735d2f73e9debacb43%26width%3D1920%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Game Developer's annual industry review outlines five major developments that defined the video game sector in 2026, including Valve's mixed hardware rollout, the finalization of Electronic Arts' acquisition by a Saudi-led consortium, and Microsoft's extensive corporate restructuring and studio layoffs across its Xbox division.</p><p>The retrospective also examines the platform moderation challenges triggered by an influx of generative AI releases on Steam, contrasted against the massive commercial launch of Rockstar Games' Grand Theft Auto VI. Together, these milestones underscore how macroeconomic pressures and new technologies shaped a turbulent year for developers.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-30718"><img src="https://wsrv.nl/?url=https%3A%2F%2Feu-images.contentstack.com%2Fv3%2Fassets%2Fblt740a130ae3c5d529%2Fblta120712b4d060815%2F6b257f2abcb6ea62faeb12b7%2F12_15_B_Crossplay.png%3Fwidth%3D720%26quality%3D80%26disable%3Dupscale&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Game Developer Podcast recently featured New York Times engineers discussing the creation of Crossplay, the company's first standalone multiplayer mobile game. Guests Shafiq Quoraishee and Amra Khullar explained how lessons learned from viral hits like Wordle informed the technological and social infrastructure required for the new puzzle game.</p><p>Unlike previous web-based puzzle offerings, Crossplay required unprecedented backend engineering to support a multiplayer environment with built-in chat features and social graphs. The developers detailed the unique challenges of expanding the Times' digital gaming portfolio beyond single-player browser experiences into dedicated mobile applications.</p>
 <p>Dec 24 · <a href="https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay">gamedeveloper.com</a></p>
-<br clear="all" />
-
-<h2>DAZN Explores Sale, Merger, or IPO Amid Strategic Review</h2>
-<a name="story-31125"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.fightweek.com%2Fwp-content%2Fgallery%2Fpress-conference-notes-dazn-and-top-rank-sign-multi-year-rights-deal%2FTR-DAZN8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sports streaming platform DAZN is exploring strategic options including a potential sale, merger, or initial public offering, according to people familiar with the matter. Additionally, the company is engaged in commercial partnership discussions with entertainment giant Disney as it evaluates its future trajectory.</p><p>Backed by British-American billionaire Len Blavatnik, sports streaming platform DAZN achieved a £16 billion valuation earlier this year. Despite this high standing, the company has incurred substantial financial losses, prompting leadership to weigh major structural alternatives to sustain its broadcast operations.</p>
-<p>Dec 23 · <a href="https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/">reuters.com</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-consumer.png?v=260-75-50</logo>
   <entry>
+    <title>Admer456 Details BurekTech Quake 3 Engine Fork in Retrospective</title>
+    <link href="https://microfox.dev/blog/12-09-btx" rel="alternate" />
+    <id>https://microfox.dev/blog/12-09-btx::v242</id>
+    <published>2026-12-30T00:11:00+00:00</published>
+    <updated>2026-12-30T00:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F0e58db5c5a0106d9e47748bca3b9b04780b9239b65fc685c88582b4b11603aa2%2FAdmer456%2Fioq3-burek&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://microfox.dev/blog/12-09-btx">microfox.dev</a> | <a href="https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life">lobsters</a></small></p><hr/><p>Developer Admer456 reflects on BurekTech, a Quake 3-based engine fork originally created as a high-school graduation thesis and a local game development contest entry. Set in a fictional 2033 Bosnia, the project aimed to merge idTech 3 networking with mapping workflows inspired by Half-Life and idTech 4.</p><p>The retrospective details the transition from an initial Doom 3 prototype to an ioquake3 foundation converted to C++. The developer examines practical challenges encountered while establishing custom entity systems, utilizing legacy level editing tools, and navigating the difficult animated model pipeline inherent in older idTech engines.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F0e58db5c5a0106d9e47748bca3b9b04780b9239b65fc685c88582b4b11603aa2%2FAdmer456%2Fioq3-burek&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 06:40 UTC | #31477</small>]]></content>
+  </entry>
+  <entry>
     <title>Game Developer Retrospective Examines Major Events Shaping Video Game Industry in 2026</title>
     <link href="https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up" rel="alternate" />
     <id>https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up::v242</id>
@@ -172,13 +181,5 @@
     <updated>2026-12-24T20:57:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.terazmuzyka.pl%2Fwp-content%2Fuploads%2F2026%2F12%2Fclint-eastwood-e1798005995596.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51017091">hacker news</a></small></p><hr/><p>Actor and filmmaker Clint Eastwood has died at the age of 96 at his home in Carmel, California. A towering figure in American cinema for over seven decades, he achieved international fame starring in gritty Westerns and the Dirty Harry franchise before establishing himself as an acclaimed Academy Award-winning director.</p><p>Transitioning from iconic screen antihero to master storyteller, Eastwood earned four Academy Awards, including two for best director for Unforgiven and Million Dollar Baby. His prolific late-career output continued well into his nineties, cementing his enduring legacy as one of the most influential and durable artists in modern moviemaking history.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.terazmuzyka.pl%2Fwp-content%2Fuploads%2F2026%2F12%2Fclint-eastwood-e1798005995596.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>23 Dec 2026, 13:24 UTC | #31102 | h60</small>]]></content>
-  </entry>
-  <entry>
-    <title>Farewell - ETAOIN SHRDLU 1978 Documentary Released in HD</title>
-    <link href="https://vimeo.com/127605643" rel="alternate" />
-    <id>https://vimeo.com/127605643::v242</id>
-    <published>2026-12-23T00:00:00+00:00</published>
-    <updated>2026-12-23T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://vimeo.com/127605643">vimeo.com</a> | <a href="https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal">lobsters</a></small></p><hr/><p>Carl Schlesinger and David Loeb Weiss's 1978 documentary Farewell - ETAOIN SHRDLU has been made available in high definition for the first time from the original 16mm master film. The short film documents the final day of hot metal typesetting at The New York Times, showcasing the entire traditional production process alongside the introduction of new photographic methods.</p><p>The feature includes worker interviews reflecting both support and resistance toward the technological shift, highlighting a typesetter who chose retirement over learning the new systems. The digital release provides viewers with a restored look at a major turning point in newspaper history and print journalism technology.</p><hr/><small>23 Dec 2026, 08:21 UTC | #31076</small>]]></content>
   </entry>
 </feed>
