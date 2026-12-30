@@ -437,12 +437,4 @@
     <updated>2026-12-25T23:05:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style">phoronix.com</a> | <a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/">thelibre.news</a> | <a href="https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51046184">hacker news</a></small></p><hr/><p>KDE developer Niccolò Vé has introduced a comprehensive new visual style called Tokamak for KDE Plasma and associated applications. The proposal features a distinct aesthetic overhaul encompassing custom materials, updated iconography, and spring-based animations designed to modernize the desktop user interface.</p><p>The developer has published a detailed design breakdown alongside a test ISO and custom code branches to gather feedback from the community. These modifications have not yet been submitted to upstream KDE projects, leaving future community adoption and official integration pending further evaluation.</p><hr/><small>25 Dec 2026, 19:02 UTC | #31233</small>]]></content>
   </entry>
-  <entry>
-    <title>Ircdocs.horse Documentation Platform Provides Comprehensive IRC Protocol Resources</title>
-    <link href="https://ircdocs.horse/" rel="alternate" />
-    <id>https://ircdocs.horse/::v242</id>
-    <published>2026-12-25T08:14:00+00:00</published>
-    <updated>2026-12-25T08:14:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://ircdocs.horse/">ircdocs.horse</a> | <a href="https://lobste.rs/s/zkkjzg/irc_docs_links">lobsters</a></small></p><hr/><p>Ircdocs.horse is a specialized online platform dedicated to creating, collecting, and presenting comprehensive information and documentation regarding the Internet Relay Chat protocol. The site serves as a centralized hub for developers and administrators seeking accurate technical references for network communication standards.</p><p>The platform features multiple distinct sections, including modern base specifications, definitions for numerics and modes, real-world statistics on IRC protocol support, and documentation detailing outdated or misleading standards. These resources aim to clarify protocol implementation details and track software compatibility across different network deployments.</p><hr/><small>25 Dec 2026, 15:41 UTC | #31226</small>]]></content>
-  </entry>
 </feed>
