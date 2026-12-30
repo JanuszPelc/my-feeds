@@ -3,9 +3,17 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-30T14:01:00+00:00</updated>
+  <updated>2026-12-30T16:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Geothermal Energy Expected to Begin Reshaping Electrical Grid in 2027</title>
+    <link href="https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/::v242</id>
+    <published>2026-12-30T16:46:00+00:00</published>
+    <updated>2026-12-30T16:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/">techcrunch.com</a></small></p><hr/><p>Geothermal energy is positioned for a breakout year in 2027 as startups leverage advanced drilling techniques to tap massive subterranean heat resources. Driven by surging electricity demand from artificial intelligence data centers, companies are unlocking gigawatts of clean, continuous power across the United States.</p><p>Industry leaders like Fervo Energy are expanding project pipelines and securing major commercial orders, while early-stage developers test laser and millimeter-wave technologies to reach super-hot rock formations. Overcoming technical hurdles such as water loss and high drilling costs remains critical to realizing the sector's multi-terawatt potential.</p><hr/><small>30 Dec 2026, 21:56 UTC | #31516</small>]]></content>
+  </entry>
   <entry>
     <title>Cellular Mechanisms of Immortal Jellyfish Aging Reversal Mapped in New Study</title>
     <link href="https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/" rel="alternate" />

@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Geothermal Energy Expected to Begin Reshaping Electrical Grid in 2027</h2>
+<p>Geothermal energy is positioned for a breakout year in 2027 as startups leverage advanced drilling techniques to tap massive subterranean heat resources. Driven by surging electricity demand from artificial intelligence data centers, companies are unlocking gigawatts of clean, continuous power across the United States.</p><p>Industry leaders like Fervo Energy are expanding project pipelines and securing major commercial orders, while early-stage developers test laser and millimeter-wave technologies to reach super-hot rock formations. Overcoming technical hurdles such as water loss and high drilling costs remains critical to realizing the sector's multi-terawatt potential.</p>
+<p>Dec 30 · <a href="https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Cellular Mechanisms of Immortal Jellyfish Aging Reversal Mapped in New Study</h2>
 <a name="story-31501"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-a49868ca-6550-4c6d-af2b-6a3f374c228e-1-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Scientists have mapped the cellular and genomic mechanisms that allow the immortal jellyfish, Turritopsis dohrnii, to reverse its life cycle from an adult medusa back to a juvenile polyp when stressed. Through a process called reverse organismal transmorphosis, somatic cells differentiate into novel cell types to reboot development.</p><p>Researchers identified key genomic innovations driving this rare capability, including heavily amplified GTPase RAS gene families, Wnt11 genes linked to regeneration, and mobile transposable elements. Understanding these unique genetic pathways could offer new perspectives for regenerative medicine and aging research in humans, though broader biological triggers remain partially unmapped.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31334"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a recent essay, writer Josh Strange examines how major artificial intelligence labs like Anthropic and OpenAI are implementing restrictive usage policies under the guise of safety. These new rules explicitly ban users from employing frontier models for pre-training or building competing alternatives, effectively pulling up the ladder behind them.</p><p>Strange argues that such anti-competitive measures exacerbate societal divides by concentrating powerful capabilities exclusively within large tech companies and elite partners. He warns that restricting access to advanced language models threatens technological innovation, fosters corporate and government surveillance, and ultimately endangers open-weight models as the last bastion of digital freedom.</p>
 <p>Dec 27 · <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">joshstrange.com</a> | <a href="https://news.ycombinator.com/item?id=51074546">hacker news</a></p>
-<br clear="all" />
-
-<h2>Gamay Rangers and Scientists Collaborate on Marine Research in Sydney</h2>
-<a name="story-31318"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776142%2Foriginal%2Ffile-20261204-62-del8vt.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Indigenous Gamay Rangers and university scientists are conducting joint marine research off the coast of Sydney, collecting seawater samples near Brown's Mountain. The team uses environmental DNA (eDNA) sampling to detect local marine biodiversity, tracking species like humpback whales and dolphins without needing direct visual sightings.</p><p>This ongoing collaboration supports long-term marine conservation and provides hands-on research experience for the Gamay Ranger team. Integrating traditional Indigenous knowledge systems with modern scientific methods helps communities manage Sea Country, inform policy decisions, and better understand how coastal ecosystems respond to environmental pressures like climate change.</p>
-<p>Dec 27 · <a href="https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923">theconversation.com</a></p>
 <br clear="all" />
 
 ---
