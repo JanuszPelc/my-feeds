@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Redwood Research Analyzes Threat of Chinese IP Theft to US AI Lead</title>
+    <link href="https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the" rel="alternate" />
+    <id>https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the::v242</id>
+    <published>2026-12-30T17:08:00+00:00</published>
+    <updated>2026-12-30T17:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.redwoodresearch.org%2Fblog%2Fcould-chinese-ip-theft-destroy-the%2F01-c4e643d1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the">redwoodresearch.org</a></small></p><hr/><p>Redwood Research investigates how quickly Chinese AI projects could catch up to the United States frontier if they stole non-weight intellectual property, such as code, data pipelines, and algorithmic secrets. The analysis evaluates catch-up times and steady-state lag across different severities of network access and data leakage.</p><p>The report concludes that full network access could enable China to catch up within a few months with minimal steady-state lag, while even limited verbal leaks would sustain only a brief lag. These findings suggest that failing to secure proprietary intellectual property undermines the durability of the US AI advantage.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.redwoodresearch.org%2Fblog%2Fcould-chinese-ip-theft-destroy-the%2F01-c4e643d1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 22:29 UTC | #31492 | t11</small>]]></content>
+  </entry>
+  <entry>
     <title>How to Turn Off Gemini AI Features in Google Docs</title>
     <link href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/::v242</id>
@@ -171,14 +180,5 @@
     <updated>2026-12-24T16:04:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.netinfluencer.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage-20260722_101049-4c4fd7-1024x685.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.pangram.com/research/model-card/pangram-4-2">pangram.com</a></small></p><hr/><p>Pangram Labs has released Pangram 4.2, an updated AI text detection model that retains its predecessor's architecture while augmenting its synthetic training dataset with generations from the latest frontier models. The update introduces minor bug fixes, enhanced preprocessing robustness, and improved detection capabilities across multiple languages and formats.</p><p>The model card reports a headline false positive rate of 0.0107% on English FineWeb documents and significant reductions in false negative rates for challenging tasks, such as long-form creative writing and advanced frontier models like GPT-6.3 Astra. Pangram 4.2 evaluates natural language prose of 50 words or more.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netinfluencer.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage-20260722_101049-4c4fd7-1024x685.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 21:27 UTC | #31163</small>]]></content>
-  </entry>
-  <entry>
-    <title>Jensen Huang States Nvidia Will Expand into Frontier AI Models</title>
-    <link href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" rel="alternate" />
-    <id>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda::v242</id>
-    <published>2026-12-24T15:06:00+00:00</published>
-    <updated>2026-12-26T07:53:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-96665832%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">vectorwire.ai</a> | <a href="https://news.ycombinator.com/item?id=51036170">hacker news</a></small></p><hr/><p>Nvidia CEO Jensen Huang announced that the company is transitioning into a frontier AI model developer across multiple sectors, including physical AI, robotics, biology, and transportation. Speaking on the No Priors podcast, he emphasized that Nvidia aims to define technological standards outside of general-purpose language models.</p><p>Huang outlined Nvidia's open-model strategy, noting collaborations with firms like Mistral and Perplexity via the Nemotron architecture. Additionally, he discussed plans for hardware rental models to maintain supply chain oversight, enhanced national security compliance measures, and updated executive succession planning following his return to leadership.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-96665832%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 20:50 UTC | #31193 | h85</small>]]></content>
   </entry>
 </feed>

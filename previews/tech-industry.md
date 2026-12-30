@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 
 <h2>Oracle Arranges Up to $15.7B Loan From Broadcom to Buy OpenAI&#x27;s Jalapeño Chips</h2>
 <p>Oracle has arranged a secured delayed-draw term loan of up to $15.7 billion from Broadcom, per regulatory filings, with the borrowing intended to fund purchases of OpenAI's custom-designed Jalapeño data center chips developed jointly with Broadcom. The filing does not name the lender; The Information's sources identify Broadcom and the intended chip purchase.</p><p>The loan agreement carries aggregate commitments drawable through March 2029 at a fixed 5.50% rate, and nothing was drawn as of quarter-end. The structure adds to concerns about circular financing across the AI buildout, with the Wall Street Journal reporting Broadcom has sought over $50 billion in financing for custom OpenAI chips.</p>
-<p>Dec 30 · <a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips">theinformation.com</a></p>
+<p>Dec 30 · <a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips">theinformation.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yx5l7l/oracle_lines_up_to_157_billion_from_broadcom_for/">r/technology</a></p>
 <br clear="all" />
 
 <h2>OpenAI Foundation Meets $1B Grant Commitment Goal Early</h2>
