@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Melatonin Releases Sine Machine v28 and iPad Version</h2>
+<a name="story-31499"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F03-themes.1798631017.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Melatonin has released version 28 of its additive synthesizer, Sine Machine, introducing major digital signal processing upgrades, workflow enhancements, and a new iPad edition. The update brings 86 new factory presets alongside specialized sound design tools like a pitch ratio editor and trem sweep filtering.</p><p>The iPad version supports AUv3 hosting, multi-touch harmonic controls, and MPE pitch grids, with an introductory price running until January 15th. On desktop and tablet alike, version 28 also includes expanded browser organization, BPM-synced envelope steps, and custom tuning options designed for microtonal production.</p>
+<p>Dec 30 · <a href="https://www.kvraudio.com/news/melatonin-releases-sine-machine-v28-now-also-on-ipad-70910?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70910">kvraudio.com</a> | <a href="https://melatonin.dev/manuals/sine-machine/installation/whats-new-in-v28/">melatonin.dev</a></p>
+<br clear="all" />
+
 <h2>APU Software Updates Loudness Series to Version 7.0.1</h2>
 <a name="story-31473"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdemo-compressor-720p.1798122933.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>APU Software has released version 7.0.1 of its comprehensive Loudness Series, encompassing plugins like Loudness Sync, Loudness Leveler, TrueGain, and Loudness Limiter. This update introduces numerous bug fixes, performance improvements, and workflow enhancements across both standalone applications and ARA-compatible plugin versions.</p><p>Key updates feature a completely redesigned user interface with new light and dark themes, sharper histograms, and flexible preset management. Additionally, the release addresses ARA processing stability, enables faster source reads, improves Ableton Live 13 Beta support, and adds safer batch export options with duplicate checking.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>Loopmasters Offers Early 90s Ambient Techno Sample Pack for Free</h2>
 <p>Loopmasters is currently offering its Early 90s Ambient Techno sample pack as a free download until January 3, 2027. Music producers can acquire the 556-megabyte collection by applying a specific promotional coupon code during the checkout process on the company's official online digital audio marketplace.</p><p>The royalty-free sound library features vintage electronic instruments, including classic Roland synthesizers and drum machines like the TB-303, Juno-60, and TR-808. It includes dozens of individual loops, pads, basslines, and rhythm grooves designed specifically for producers crafting authentic retro electronic music tracks.</p>
 <p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/">bedroomproducersblog.com</a> | <a href="https://www.loopmasters.com/products/19846">loopmasters.com</a></p>
-<br clear="all" />
-
-<h2>SoundMorph Launches Christmas 2026 Free Sound Effects Library Promotion</h2>
-<a name="story-31258"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrRLDlvqzb3w%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>SoundMorph has launched its annual Christmas promotion, allowing customers to claim one of four distinct sound effects libraries completely free of charge. The promotion runs through December 28, 2026, and provides a selection that includes Tension, Sinematic Worldized, Modular UI, and Solar Sky.</p><p>Each library provides 24-bit and 96 kHz WAV audio files suitable for commercial music production and sound design projects. Additionally, a forty-nine dollar coupon can be applied toward other sound libraries, with the offer limited to one free selection per customer account.</p>
-<p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/">bedroomproducersblog.com</a> | <a href="https://soundmorph.com/?bg_ref=fvWnrn5Igq">soundmorph.com</a></p>
 <br clear="all" />
 
 ---
