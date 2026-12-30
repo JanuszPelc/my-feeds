@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-30T17:47:00+00:00</updated>
+  <updated>2026-12-30T23:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -65,9 +65,9 @@
     <link href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers" rel="alternate" />
     <id>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers::v242</id>
     <published>2026-12-29T16:23:00+00:00</published>
-    <updated>2026-12-29T16:23:00+00:00</updated>
+    <updated>2026-12-30T23:38:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b9982e-e864-463b-8f63-ac370aeffbfa_1600x887.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers">serce.me</a> | <a href="https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51105149">hacker news</a></small></p><hr/><p>Software development has historically relied on piling on layers of abstraction to manage growing complexity and system scale. However, the rise of artificial intelligence agents now makes it cost-effective to skip these heavy layers or build custom, lower-level implementations tailored directly to specific project needs.</p><p>Industry projects are already beginning to shed complex abstractions, such as runtime layers and large libraries, in favor of streamlined code or lower-level optimizations. As compute costs rise, this trend is expected to accelerate, pushing engineers to rethink traditional architectures and drive a new wave of software performance and innovation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b9982e-e864-463b-8f63-ac370aeffbfa_1600x887.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 23:33 UTC | #31454</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers">serce.me</a> | <a href="https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51105149">hacker news</a></small></p><hr/><p>Software development has historically relied on piling on layers of abstraction to manage growing complexity and system scale. However, the rise of artificial intelligence agents now makes it cost-effective to skip these heavy layers or build custom, lower-level implementations tailored directly to specific project needs.</p><p>Industry projects are already beginning to shed complex abstractions, such as runtime layers and large libraries, in favor of streamlined code or lower-level optimizations. As compute costs rise, this trend is expected to accelerate, pushing engineers to rethink traditional architectures and drive a new wave of software performance and innovation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b9982e-e864-463b-8f63-ac370aeffbfa_1600x887.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 23:33 UTC | #31454 | h20</small>]]></content>
   </entry>
   <entry>
     <title>Peter Saxton Details Development of Statically Typed Shell for EYG</title>
