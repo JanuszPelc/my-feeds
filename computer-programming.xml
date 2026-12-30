@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Matthew Sanabria Moves Personal Projects Off GitHub</title>
+    <link href="https://matthewsanabria.com/posts/leaving-github-personally/" rel="alternate" />
+    <id>https://matthewsanabria.com/posts/leaving-github-personally/::v242</id>
+    <published>2026-12-30T02:25:00+00:00</published>
+    <updated>2026-12-30T02:25:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8aevphvgewt8%2F5IdZ8KizWhMOGixAmVSw0g%2Ff81f5f263a88eabe5d3e102300d44a88%2Fgithub-copilot-social-img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://matthewsanabria.com/posts/leaving-github-personally/">matthewsanabria.com</a> | <a href="https://lobste.rs/s/yyyevd/i_m_leaving_github_personally">lobsters</a></small></p><hr/><p>Software developer Matthew Sanabria has announced that he will stop using GitHub for all personal software projects starting January 1, 2027, transitioning instead to the decentralized alternative platform Tangled. He will, however, continue utilizing GitHub exclusively for professional work required by his current employer.</p><p>Sanabria cites long-term platform stagnation, declining service availability, reliability issues, and conflicting architectural personas as primary reasons for his departure from the ecosystem. Furthermore, he outlines specific operational frustrations regarding slow pull request review speeds, restrictive issue-tracking workflows tied strictly to individual repositories, and inflexible comment structures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8aevphvgewt8%2F5IdZ8KizWhMOGixAmVSw0g%2Ff81f5f263a88eabe5d3e102300d44a88%2Fgithub-copilot-social-img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 15:03 UTC | #31506</small>]]></content>
+  </entry>
+  <entry>
     <title>Artyom Bologov Examines Minimalist Plaintext Formats</title>
     <link href="https://aartaka.me/plaintext-formats.html" rel="alternate" />
     <id>https://aartaka.me/plaintext-formats.html::v242</id>

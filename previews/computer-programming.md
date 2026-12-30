@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Matthew Sanabria Moves Personal Projects Off GitHub</h2>
+<a name="story-31506"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8aevphvgewt8%2F5IdZ8KizWhMOGixAmVSw0g%2Ff81f5f263a88eabe5d3e102300d44a88%2Fgithub-copilot-social-img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developer Matthew Sanabria has announced that he will stop using GitHub for all personal software projects starting January 1, 2027, transitioning instead to the decentralized alternative platform Tangled. He will, however, continue utilizing GitHub exclusively for professional work required by his current employer.</p><p>Sanabria cites long-term platform stagnation, declining service availability, reliability issues, and conflicting architectural personas as primary reasons for his departure from the ecosystem. Furthermore, he outlines specific operational frustrations regarding slow pull request review speeds, restrictive issue-tracking workflows tied strictly to individual repositories, and inflexible comment structures.</p>
+<p>Dec 30 · <a href="https://matthewsanabria.com/posts/leaving-github-personally/">matthewsanabria.com</a> | <a href="https://lobste.rs/s/yyyevd/i_m_leaving_github_personally">lobsters</a></p>
+<br clear="all" />
+
 <h2>Artyom Bologov Examines Minimalist Plaintext Formats</h2>
 <a name="story-31465"><img src="https://wsrv.nl/?url=https%3A%2F%2Faartaka.me%2Fassets%2Fplaintext-formats.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Artyom Bologov explores his favorite minimalist plaintext formats, highlighting their striking elegance and structural simplicity. The essay examines how stripped-down ASCII designs can effectively handle complex computing and configuration tasks without the overhead of modern bloated markup languages or data formats.</p><p>Specific formats analyzed include Nebu, a minimalist spreadsheet editor utilizing TSV files and twelve simple operators, alongside INI files for configuration management. Bologov also touches on Brainfuck as an ultra-simple programming language, while dismissing popular formats like JSON, YAML, and Markdown as overly complex or noisy.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31379"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.redd.it%2Fl440euw9oofx.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Game of Trees, a version control system prioritizing simplicity and ease of use over flexibility, has been imported into the OpenBSD base system. Following suggestions from core developers, all client and server programs are now built by default as part of the operating system core.</p><p>With this integration, the standalone devel/got port and its packages are being removed from the ports tree. Future development will occur directly within the OpenBSD CVS repository, with changes subsequently synced to the official got.git project for upstream releases and ports.</p>
 <p>Dec 28 · <a href="https://www.undeadly.org/cgi?action=article;sid=20261227194742">undeadly.org</a> | <a href="https://mail-archive.com/source-changes@openbsd.org/msg166867.html">mail-archive.com</a> | <a href="https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port">lobsters</a></p>
-<br clear="all" />
-
-<h2>Evan Barger Releases Orange FM Radio Cartridge for Game Boy</h2>
-<a name="story-31364"><img src="https://wsrv.nl/?url=https%3A%2F%2Fepbarger.github.io%2Fassets%2Forangefm_box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Developer Evan Barger has introduced Orange FM, a fully controllable FM radio cartridge designed for the Nintendo Game Boy. Unlike previous accessories, it routes radio audio directly into the console's speaker via the cartridge bus, utilizing an ATmega328 microcontroller and a Silicon Labs SI4705 radio chip.</p><p>Developing the hardware required seven circuit board revisions over nearly two years to ensure optimal FM performance and compact packaging. The cartridge features an internal trace antenna, support for external antennas or headphones, and an onboard stereo headphone amplifier, with global production and sales handled by insideGadgets.</p>
-<p>Dec 28 · <a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">epbarger.github.io</a> | <a href="https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51081936">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Entrust Acquires Cybersecurity Startup PlainID for $250 Million</h2>
+<a name="story-31469"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsecnews.co.uk%2Fwp-content%2Fuploads%2F2026%2F12%2Fentrust-buys-plainid-ai-agent-authorisation-inline.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Identity-centric security firm Entrust has acquired Israeli enterprise authorization management company PlainID for an estimated $250 million. The transaction brings approximately 100 PlainID employees into Entrust, where they will form and lead a new business unit focused on providing real-time security infrastructure for autonomous AI agents.</p><p>Founded in 2014, PlainID previously raised about $100 million from backers including Insight Partners, Viola Ventures, and SAP. Its platform uses Policy-Based Access Control to enforce zero-standing privileges and govern what enterprise users and AI agents can access in real-time, helping organizations manage risks in regulated environments.</p>
+<p>Dec 30 · <a href="https://www.calcalistech.com/ctechnews/article/rk00igvbmxl">calcalistech.com</a> | <a href="https://www.entrust.com/company/newsroom/entrust-acquires-plainid">entrust.com</a></p>
+<br clear="all" />
+
 <h2>Future Ventures Closes Fifth Fund at $275 Million</h2>
 <p>Venture capital firm Future Ventures has closed its fifth fund with $275 million in capital commitments following high investor demand. Co-founders Steve Jurvetson and Maryanna Saenko have maintained their strategy of raising modest-sized vehicles while backing frontier technology startups.</p><p>The firm's strong returns have been driven largely by early investments in SpaceX and subsequent stakes in companies like xAI. Future Ventures continues to lead seed and Series A rounds in sectors ranging from next-generation lithography with Lace Lithography to universal influenza vaccines with Centivax.</p>
 <p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/">techcrunch.com</a></p>
@@ -84,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <a name="story-30962"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD4E10AQH_NHXGR01N7g%2Fimage-shrink_800%2FB4EZvcXphVHoAg-%2F0%2F1768928745892%3Fe%3D2147483647%26v%3Dbeta%26t%3DDRfyHRY9X4gQAbgJhrjhYZIxv3O91KBXSEP_A-fYFIk&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Apkudo has raised $105 million in new funding anchored by MUFG and Grotech Ventures to expand its artificial intelligence capabilities and scale its Device Passport platform. The Baltimore-based company tests, grades, and tracks used smartphones and connected devices through trade-in, refurbishment, insurance, and recycling programs.</p><p>The financing follows growing global demand for used electronics, driven by high smartphone prices and memory chip shortages. Apkudo's AI models, trained on data from over 80 million devices, help partners recover maximum value during trade-in processing. The company previously raised a $37.5 million Series C round in 2023.</p>
 <p>Dec 22 · <a href="https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech">thenextweb.com</a> | <a href="https://www.prnewswire.com/news-releases/apkudo-raises-105-million-to-accelerate-ai-innovation-and-scale-its-device-passport-platform-302972881.html">prnewswire.com</a></p>
-<br clear="all" />
-
-<h2>Micro1 Acquires Coding Company OpenHands for $100 Million</h2>
-<p>Micro1 is acquiring open-source coding agent startup OpenHands for more than $100 million, primarily through stock that values Micro1 at $8 billion. The transaction integrates OpenHands' coding tools with Micro1's data sales operations to supply valuable training data to frontier artificial intelligence developers.</p><p>Co-founded in 2024, OpenHands will offer subsidized or free access to its coding products and tokens for users who opt in to sharing their interaction data. OpenHands co-founders Robert Brennan and Graham Neubig will join Micro1 following the acquisition, which includes retention packages and performance bonuses.</p>
-<p>Dec 21 · <a href="https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12">businessinsider.com</a></p>
 <br clear="all" />
 
 ---
