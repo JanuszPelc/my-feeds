@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>House Energy and Commerce Committee Schedules AI Safety Hearing With Tech Executives</h2>
+<p>The House Energy and Commerce Committee announced that top executives from leading artificial intelligence companies, including OpenAI, Anthropic, Meta, Google, and SpaceX, have agreed to testify at a safety hearing on February 9. Lawmakers are preparing to question the leaders as public and political anxiety surrounding artificial intelligence grows.</p><p>This upcoming session represents a major oversight effort by the newly led committee. Lawmakers intend to press the tech leaders on safety protocols, regulatory compliance, and the broader societal risks associated with rapid advancements in generative technology, highlighting increasing legislative scrutiny over the industry's future development.</p>
+<p>Dec 29 · <a href="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?unlocked_article_code=1.blE.qIo_.0vIxBxT5zDO0&smid=nytcore-ios-share">nytimes.com</a> | <a href="https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos">democrats-energycommerce.house.gov</a></p>
+<br clear="all" />
+
 <h2>Israel Announces New Robotics Force and Plans for One Million Drones by 2028</h2>
 <a name="story-31418"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2024%2F06%2F1200%2F675%2FGettyImages-1950052002.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Israel Defense Forces has established a new unmanned systems and artificial intelligence branch as its fourth military branch. The newly formed robotics force aims to field up to one million drones, alongside thousands of ground and naval autonomous vehicles, by the end of 2028 to reduce troop strain.</p><p>The ambitious push toward automated warfare follows the extensive deployment of robotic systems in recent regional conflicts across Gaza and Lebanon. Military leadership intends for these autonomous platforms to significantly bolster operational capabilities across air, land, and maritime domains while minimizing frontline risks to human personnel.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>Frontier Model Forum Coordinates Compliance With Trump AI Safety Accord</h2>
 <p>The Frontier Model Forum is reportedly coordinating artificial intelligence companies' compliance with the Trump administration's voluntary safety accord. To formalize this work, the industry group has retained outside legal counsel, stepping into a role previously envisioned for a dedicated self-regulatory organization backed by the White House.</p><p>The initiative follows a voluntary pact signed by major tech executives committing to internal safety controls and independent audits. By centering standards work on the forum rather than a government-backed body, participating companies are taking a leading hand in shaping their own regulatory framework and oversight mechanisms.</p>
 <p>Dec 25 · <a href="https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house">theinformation.com</a></p>
-<br clear="all" />
-
-<h2>Pope Leo XIV Warns of Artificial Intelligence Risks in Christmas Sermon</h2>
-<a name="story-31219"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcyprus-mail.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fleo.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Pope Leo XIV used his Christmas Day homily to warn against the growing risks of artificial intelligence, cautioning that technological progress must not subjugate human life to economic interests and the pursuit of power. Speaking in St. Peter's Basilica, he highlighted the complex challenges posed by modern technology.</p><p>The remarks build on the pontiff's ongoing commentary regarding technology ethics, following his recent appeals for binding international regulations on military artificial intelligence and greater oversight of major technology companies. The Vatican continues to emphasize the need for ethical guardrails to ensure technological advancement serves human dignity and peace.</p>
-<p>Dec 25 · <a href="https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/">reuters.com</a> | <a href="https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html">vatican.va</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-29T16:07:00+00:00</updated>
+  <updated>2026-12-29T20:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>XPeng CEO Predicts Humanoid Robots Will Surpass Car Profits</title>
+    <link href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/::v242</id>
+    <published>2026-12-29T20:16:00+00:00</published>
+    <updated>2026-12-29T20:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fev-database.org%2Fimg%2Fauto%2FXPENG_P7%2FXPENG_P7-01%402x.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">techcrunch.com</a></small></p><hr/><p>XPeng founder and CEO Xiaopeng He stated in an exclusive interview that the company's humanoid robotics business could generate more profit than its automotive operations within three to four years. The Chinese electric vehicle manufacturer plans to begin mass production of its IRON humanoid robot in January 2027.</p><p>The company intends to target business customers first for applications such as retail assistance and museum guidance before expanding to consumers. XPeng shares approximately 75 percent of its underlying autonomous driving technologies, including AI chips and vision-language-action systems, between its vehicle and robotics platforms.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fev-database.org%2Fimg%2Fauto%2FXPENG_P7%2FXPENG_P7-01%402x.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 01:38 UTC | #31445</small>]]></content>
+  </entry>
   <entry>
     <title>Nvidia's Major AI and Robotics Startup Investments Since 2023</title>
     <link href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" rel="alternate" />

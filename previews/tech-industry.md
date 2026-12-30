@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>XPeng CEO Predicts Humanoid Robots Will Surpass Car Profits</h2>
+<a name="story-31445"><img src="https://wsrv.nl/?url=https%3A%2F%2Fev-database.org%2Fimg%2Fauto%2FXPENG_P7%2FXPENG_P7-01%402x.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>XPeng founder and CEO Xiaopeng He stated in an exclusive interview that the company's humanoid robotics business could generate more profit than its automotive operations within three to four years. The Chinese electric vehicle manufacturer plans to begin mass production of its IRON humanoid robot in January 2027.</p><p>The company intends to target business customers first for applications such as retail assistance and museum guidance before expanding to consumers. XPeng shares approximately 75 percent of its underlying autonomous driving technologies, including AI chips and vision-language-action systems, between its vehicle and robotics platforms.</p>
+<p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Nvidia&#x27;s Major AI and Robotics Startup Investments Since 2023</h2>
 <p>Nvidia has actively invested in numerous artificial intelligence, robotics, and infrastructure startups since 2023, participating in dozens of venture and corporate deals annually. Despite recent corporate challenges and leadership scrutiny, the chipmaker's financial backing has significantly shaped the broader technology sector through extensive multi-billion-dollar commitments.</p><p>The expanding portfolio includes prominent funding rounds and acquisitions across foundational AI labs, coding assistants, humanoid robotics manufacturers, and massive data center developers. Companies backed by the chipmaker range from industry giants like OpenAI and Anthropic to autonomous driving and robotics firms like Wayve and Figure AI.</p>
 <p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/">techcrunch.com</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Alkaidsemi and XTX Technology Lead Hong Kong Year-End IPO Rush</h2>
 <p>Chip suppliers Alkaidsemi Technologies and XTX Technology are leading a final wave of initial public offerings on the Hong Kong stock exchange. Five companies are aiming to raise a combined HK$2.73 billion during the year's final trading week, capping a strong period for share sales in the city.</p><p>Shenzhen-based memory chip provider XTX Technology is seeking up to HK$708.34 million in its debut, alongside industrial robot maker Hefei Youibot Robotics, which targets HK$562 million. The offerings highlight continued investor interest in regional semiconductor and artificial intelligence supply chain firms despite broader market fluctuations.</p>
 <p>Dec 28 · <a href="https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>ByteDance Targets Global Microdrama Market With PineDrama App</h2>
-<a name="story-31341"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.invisioncic.com%2Fy329496%2Fmonthly_2026_01%2FTikTok-PineDrama-Standalone-Micro-Mini-Vertical-Drama-App-Streaming-1.thumb.jpg.490608b4649fbb655c5c8cc22e0a9480.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>ByteDance is expanding its short-form video footprint globally by targeting the booming microdrama market with its standalone app, PineDrama. According to data from Sensor Tower cited in a recent report, the application has accumulated 144 million downloads and reached 50 million monthly active users since its launch.</p><p>The platform's rapid growth highlights ByteDance's efforts to replicate the immense popularity of vertical, bite-sized episodic dramas that originated in China. As competition in the overseas streaming sector intensifies, the company relies heavily on ad-supported models and content ecosystems to capture international audiences seeking quick entertainment.</p>
-<p>Dec 28 · <a href="https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit">theinformation.com</a></p>
 <br clear="all" />
 
 ---
