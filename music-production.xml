@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-30T10:52:00+00:00</updated>
+  <updated>2026-12-30T12:08:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Venus Theory Releases Forms:Tines Free Edition for Decent Sampler</title>
+    <link href="https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/" rel="alternate" />
+    <id>https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/::v242</id>
+    <published>2026-12-30T12:08:00+00:00</published>
+    <updated>2026-12-30T12:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcydAQ7eYQPs%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/">bedroomproducersblog.com</a> | <a href="https://venustheory.gumroad.com/l/formstinesfree">venustheory.gumroad.com</a></small></p><hr/><p>Developer Venus Theory has released a free edition of forms:tines, a sample-based instrument library created for the free Decent Sampler plugin. The library features recordings of a kalimba and a sansula combined with atmospheric layers processed through granular synthesis and loop pedals.</p><p>Designed with a dual-layer architecture, users can blend and morph between two distinct audio layers, each equipped with independent pitch, panning, and filter controls. The free edition includes eight factory presets, built-in drive, chorus, delay, and convolution reverb effects, alongside a paid version containing thirty presets.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcydAQ7eYQPs%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 17:38 UTC | #31494</small>]]></content>
+  </entry>
   <entry>
     <title>Melatonin Releases Sine Machine v28 and iPad Version</title>
     <link href="https://www.kvraudio.com/news/melatonin-releases-sine-machine-v28-now-also-on-ipad-70910?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70910" rel="alternate" />
@@ -173,13 +182,5 @@
     <updated>2026-12-25T08:04:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJRCG600nqWk%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/">bedroomproducersblog.com</a> | <a href="https://store.filipeleitao.com/product/evolving-string-chords">store.filipeleitao.com</a></small></p><hr/><p>Filipe Leitão has released Evolving String Chords, a free sample library designed for the free Kontakt Player. The instrument allows users to trigger lush string chords using a single finger, while utilizing the mod wheel to control dynamic volume swells and shape evolving cinematic textures.</p><p>Operating within Kontakt 8 Player, the 502-megabyte library features major, minor, suspended, augmented, and diminished chord types across all twelve keys. Playing notes in different octaves changes the chord inversions, enabling smooth bassline movements. The royalty-free instrument requires checkout via Pulse and Native Access activation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJRCG600nqWk%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>25 Dec 2026, 13:15 UTC | #31211</small>]]></content>
-  </entry>
-  <entry>
-    <title>BandLab Studio Drops Free Plan and Requires Paid Subscription</title>
-    <link href="https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/" rel="alternate" />
-    <id>https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/::v242</id>
-    <published>2026-12-25T07:59:00+00:00</published>
-    <updated>2026-12-25T07:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/">bedroomproducersblog.com</a> | <a href="https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan">help.bandlab.com</a></small></p><hr/><p>BandLab Studio is removing its digital audio workstation from the platform's free tier, requiring users to purchase a Pro or Max subscription to access browser and mobile tools or open existing projects. The policy update is rolling out globally following initial regional tests.</p><p>Although creators can still download free mixdowns and audio stems for existing files, the transition disrupts a popular recommendation for beginner producers. Subscriptions cost $14.99 monthly or include introductory annual rates, prompting musicians to explore alternative free music production software.</p><hr/><small>25 Dec 2026, 13:04 UTC | #31212</small>]]></content>
   </entry>
 </feed>

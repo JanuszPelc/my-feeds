@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2026-12-30T11:00:00+00:00</updated>
+  <updated>2026-12-30T11:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Amazon, Alphabet, Meta, Microsoft, and Oracle Projected to Reach $1.2 Trillion in 2027 Capex</title>
+    <link href="https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55" rel="alternate" />
+    <id>https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55::v242</id>
+    <published>2026-12-30T11:01:00+00:00</published>
+    <updated>2026-12-30T11:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKjXiC4bAAA1vF9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55">ft.com</a></small></p><hr/><p>Visible Alpha consensus estimates indicate that Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2 trillion on capital expenditures in 2027. This projected figure surpasses the total capital spending of all other S&amp;P 500 companies combined, driven by massive investments in artificial intelligence infrastructure.</p><p>The unprecedented spending surge underscores the aggressive infrastructure buildout required to support generative artificial intelligence workloads. Analysts note that such capital allocation levels highlight both the high stakes of the ongoing technology arms race and the growing financial pressure on major hyperscalers' balance sheets and cash flows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKjXiC4bAAA1vF9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 17:29 UTC | #31481 | t59</small>]]></content>
+  </entry>
   <entry>
     <title>Google Expected to Match Nvidia AI Chip Volumes by 2027</title>
     <link href="https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/" rel="alternate" />

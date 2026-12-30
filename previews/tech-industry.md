@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Amazon, Alphabet, Meta, Microsoft, and Oracle Projected to Reach $1.2 Trillion in 2027 Capex</h2>
+<a name="story-31481"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKjXiC4bAAA1vF9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Visible Alpha consensus estimates indicate that Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2 trillion on capital expenditures in 2027. This projected figure surpasses the total capital spending of all other S&amp;P 500 companies combined, driven by massive investments in artificial intelligence infrastructure.</p><p>The unprecedented spending surge underscores the aggressive infrastructure buildout required to support generative artificial intelligence workloads. Analysts note that such capital allocation levels highlight both the high stakes of the ongoing technology arms race and the growing financial pressure on major hyperscalers' balance sheets and cash flows.</p>
+<p>Dec 30 · <a href="https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55">ft.com</a></p>
+<br clear="all" />
+
 <h2>Google Expected to Match Nvidia AI Chip Volumes by 2027</h2>
 <a name="story-31480"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.trendforce.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2F30112907%2FGoogle-TPU-shipments-vs.-NVIDIA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Industry projections indicate Google expects to match Nvidia in artificial intelligence chip production volumes by 2027 at contract manufacturers like TSMC. This shift comes as customers become increasingly open to alternative suppliers, challenging Nvidia's long-standing dominance in the specialized hardware market.</p><p>Analysts report that Google's production plans could scale up significantly toward 2028, potentially rivaling total accelerator shipments. Capacity bottlenecks at primary foundries are also pushing major technology firms to explore alternative semiconductor foundries, opening new competitive opportunities across the industry.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31387"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai-2027.com%2Fopengraph.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following rapid adoption and widespread integration throughout 2026, artificial intelligence faces critical operational shifts in 2027. Researchers analyzing extensive business publications predict that institutional focus will move away from raw capability toward accountability, escalating deployment costs, workplace restructuring, and the management of autonomous AI agents.</p><p>Key challenges include increased review burdens for senior staff, a rise in autonomous cyberattacks, token-based economic inequalities among corporate users, and intense competition among major tech providers to control user workbenches. Experts advise organizations to prioritize practical, regulated use cases and robust training for junior employees.</p>
 <p>Dec 28 · <a href="https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI Faces Financial and Strategic Hurdles Ahead of Planned 2027 IPO</h2>
-<a name="story-31362"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff5eaf63f-e49d-4806-8d6a-3bffb1fd6569.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI is facing mounting pressure to cut spending, improve operational efficiency, and accelerate revenue growth as it prepares for an initial public offering in the first half of 2027. The company's recent model releases have underperformed, leading to slowing revenue growth and investor skepticism over its lofty valuation targets.</p><p>To counter these challenges, leadership has prioritized top-line revenue over user growth, exploring expanded advertising, enterprise subscriptions, and custom chip development. However, high infrastructure commitments and fierce competition from rivals like Anthropic continue to strain financial resources, posing significant hurdles for the $1 trillion-plus market debut.</p>
-<p>Dec 28 · <a href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1">ft.com</a></p>
 <br clear="all" />
 
 ---

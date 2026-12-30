@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-finance.png?v=260-75-50</logo>
   <entry>
+    <title>Wall Street Journal Investigation Details Kalshi Data Feeds and Market-Maker Advantages</title>
+    <link href="https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?st=q55kgo&amp;reflink=desktopwebshare_permalink" rel="alternate" />
+    <id>https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?st=q55kgo&amp;reflink=desktopwebshare_permalink::v242</id>
+    <published>2026-12-30T11:02:00+00:00</published>
+    <updated>2026-12-30T11:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fathletic%2Fuploads%2Fwp%2F2026%2F03%2F03105953%2FGettyImages-2260403010-1024x683.jpg%3Fwidth%3D1920%26quality%3D70%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?st=q55kgo&reflink=desktopwebshare_permalink">wsj.com</a></small></p><hr/><p>A Wall Street Journal investigation reveals that prediction market platform Kalshi provided its largest institutional traders with free, high-speed data feeds and specialized trading tools. These advantages allowed major market-makers to gain split-second execution edges over retail participants while avoiding competition against sophisticated professional bettors.</p><p>The findings highlight structural market disparities within fast-growing event contract exchanges. Although Kalshi has positioned itself as an accessible venue for everyday speculators, internal practices reportedly stretched definitions of institutional clientele, raising regulatory and fairness questions regarding how retail users trade alongside high-frequency financial professionals.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic01.nyt.com%2Fathletic%2Fuploads%2Fwp%2F2026%2F03%2F03105953%2FGettyImages-2260403010-1024x683.jpg%3Fwidth%3D1920%26quality%3D70%26auto%3Dwebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 17:34 UTC | #31482 | t78</small>]]></content>
+  </entry>
+  <entry>
     <title>South Korea's FTC Blocks Naver's Acquisition of Crypto Exchange Dunamu</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange" rel="alternate" />
     <id>https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange::v242</id>
@@ -166,13 +175,5 @@
     <published>2026-12-21T20:17:00+00:00</published>
     <updated>2026-12-21T20:17:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak">bloomberg.com</a></small></p><hr/><p>Anthropic shares fell sharply during the company's first trading session as an official member of the Nasdaq 100 Index. The artificial intelligence lab's stock retreated significantly, snapping a robust six-day winning streak that had driven substantial gains in the weeks following its public debut.</p><p>The shares dropped as much as 11% to $138.35, marking their largest intraday decline since late November and potentially setting the worst trading day since the company's initial public offering. Despite the pullback, the stock remains substantially higher overall following recent optimism surrounding upcoming artificial intelligence models.</p><hr/><small>22 Dec 2026, 01:57 UTC | #30921 | t11</small>]]></content>
-  </entry>
-  <entry>
-    <title>Desert Ant Labs Raises $23 Million in Seed Funding for On-Device AI Models</title>
-    <link href="https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/" rel="alternate" />
-    <id>https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/::v242</id>
-    <published>2026-12-21T20:16:00+00:00</published>
-    <updated>2026-12-21T20:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/">fortune.com</a></small></p><hr/><p>Amsterdam-based startup Desert Ant Labs has raised €21 million, approximately $23 million, in a seed round co-led by Plural and Relentless. The company develops compact, specialized artificial intelligence models designed to run locally on personal devices like phones and laptops rather than relying on cloud data centers.</p><p>Spun out from video editing software maker Detail Technologies, Desert Ant offers eighteen specialized models and its proprietary Ant Kernels execution engine. The startup plans to use the funding to expand its engineering team, increase computing capacity, and scale its device-based flat-fee pricing model for developers.</p><hr/><small>22 Dec 2026, 01:45 UTC | #30918 | t11</small>]]></content>
   </entry>
 </feed>

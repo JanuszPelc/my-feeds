@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Venus Theory Releases Forms:Tines Free Edition for Decent Sampler</h2>
+<a name="story-31494"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcydAQ7eYQPs%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Developer Venus Theory has released a free edition of forms:tines, a sample-based instrument library created for the free Decent Sampler plugin. The library features recordings of a kalimba and a sansula combined with atmospheric layers processed through granular synthesis and loop pedals.</p><p>Designed with a dual-layer architecture, users can blend and morph between two distinct audio layers, each equipped with independent pitch, panning, and filter controls. The free edition includes eight factory presets, built-in drive, chorus, delay, and convolution reverb effects, alongside a paid version containing thirty presets.</p>
+<p>Dec 30 · <a href="https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/">bedroomproducersblog.com</a> | <a href="https://venustheory.gumroad.com/l/formstinesfree">venustheory.gumroad.com</a></p>
+<br clear="all" />
+
 <h2>Melatonin Releases Sine Machine v28 and iPad Version</h2>
 <a name="story-31499"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2F03-themes.1798631017.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Melatonin has released version 28 of its additive synthesizer, Sine Machine, introducing major digital signal processing upgrades, workflow enhancements, and a new iPad edition. The update brings 86 new factory presets alongside specialized sound design tools like a pitch ratio editor and trem sweep filtering.</p><p>The iPad version supports AUv3 hosting, multi-touch harmonic controls, and MPE pitch grids, with an introductory price running until January 15th. On desktop and tablet alike, version 28 also includes expanded browser organization, BPM-synced envelope steps, and custom tuning options designed for microtonal production.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31278"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fcarbonator-3-ui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Carbonated Audio has released version 3 of Carbonator, its saturation plugin for macOS and Windows. The update introduces a redesigned interface with a resizable window, a new mix control for blending dry and wet signals, and improved adjustments for its signature fizz parameter across all operating modes.</p><p>The plugin features five distinct analog-inspired saturation flavors named Cola, Cherry, Grape, Lemon-Lime, and Orange Cream. Priced at $20, Carbonator 3 is available in VST3, AU, and AAX formats, requiring a one-time license key activation per computer with a free demo version offered.</p>
 <p>Dec 26 · <a href="https://www.kvraudio.com/news/carbonated-audio-releases-carbonator-3-70829?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70829">kvraudio.com</a> | <a href="https://carbonatedaudio.com/carbonator">carbonatedaudio.com</a></p>
-<br clear="all" />
-
-<h2>Loopmasters Offers Early 90s Ambient Techno Sample Pack for Free</h2>
-<p>Loopmasters is currently offering its Early 90s Ambient Techno sample pack as a free download until January 3, 2027. Music producers can acquire the 556-megabyte collection by applying a specific promotional coupon code during the checkout process on the company's official online digital audio marketplace.</p><p>The royalty-free sound library features vintage electronic instruments, including classic Roland synthesizers and drum machines like the TB-303, Juno-60, and TR-808. It includes dozens of individual loops, pads, basslines, and rhythm grooves designed specifically for producers crafting authentic retro electronic music tracks.</p>
-<p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/">bedroomproducersblog.com</a> | <a href="https://www.loopmasters.com/products/19846">loopmasters.com</a></p>
 <br clear="all" />
 
 ---
