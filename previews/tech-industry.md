@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Moore Threads Unveils MTT S180 GPU with 96GB of VRAM</h2>
+<p>Chinese GPU developer Moore Threads has introduced its new high-end MTT S180 graphics card at the MDC 2026 event in Beijing. The desktop card features an extensive 96GB of VRAM, offering high memory capacity designed to handle both demanding local artificial intelligence tasks and modern gaming workloads.</p><p>The hardware delivers 57.6 FP32 TFLOPS of compute performance alongside a memory bandwidth of 920GB/s. While the company highlights significant architectural leaps and versatility across applications, pricing, specific performance benchmarks, and international release plans have not yet been detailed.</p>
+<p>Dec 30 · <a href="https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai">tomshardware.com</a></p>
+<br clear="all" />
+
 <h2>XPeng CEO Predicts Humanoid Robots Will Surpass Car Profits</h2>
 <a name="story-31445"><img src="https://wsrv.nl/?url=https%3A%2F%2Fev-database.org%2Fimg%2Fauto%2FXPENG_P7%2FXPENG_P7-01%402x.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>XPeng founder and CEO Xiaopeng He stated in an exclusive interview that the company's humanoid robotics business could generate more profit than its automotive operations within three to four years. The Chinese electric vehicle manufacturer plans to begin mass production of its IRON humanoid robot in January 2027.</p><p>The company intends to target business customers first for applications such as retail assistance and museum guidance before expanding to consumers. XPeng shares approximately 75 percent of its underlying autonomous driving technologies, including AI chips and vision-language-action systems, between its vehicle and robotics platforms.</p>
@@ -87,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31347"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdnyuz.com%2Fwp-content%2Fuploads%2F2026%2F12%2F6b248eb7b3ef25437ed25831-1024x512.webp.webp.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI safety organizations like METR and Apollo are experiencing a surge in job applications amid rapid industry growth, yet they continue to face severe technical talent shortages. Despite offering high salaries reaching nearly $688,000, these nonprofits and firms struggle to recruit top-tier machine learning engineers against major players like OpenAI and Anthropic.</p><p>While tech giants hold a significant financial advantage, safety labs pitch independent research and public policy influence to attract talent. Organizations report turning away key projects and prioritizing critical tasks due to being intensely talent-constrained as the capabilities and threats of frontier artificial intelligence models rapidly advance.</p>
 <p>Dec 28 · <a href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12">businessinsider.com</a></p>
-<br clear="all" />
-
-<h2>Alkaidsemi and XTX Technology Lead Hong Kong Year-End IPO Rush</h2>
-<p>Chip suppliers Alkaidsemi Technologies and XTX Technology are leading a final wave of initial public offerings on the Hong Kong stock exchange. Five companies are aiming to raise a combined HK$2.73 billion during the year's final trading week, capping a strong period for share sales in the city.</p><p>Shenzhen-based memory chip provider XTX Technology is seeking up to HK$708.34 million in its debut, alongside industrial robot maker Hefei Youibot Robotics, which targets HK$562 million. The offerings highlight continued investor interest in regional semiconductor and artificial intelligence supply chain firms despite broader market fluctuations.</p>
-<p>Dec 28 · <a href="https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
