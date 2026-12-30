@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Federal Judge Rules Trump Media Truth Social Preferential Access Service Unconstitutional</h2>
+<p>A federal judge denied Trump Media &amp; Technology Group's motion to dismiss a lawsuit challenging its Truth API service, ruling that the $100,000 monthly program providing real-time access to Truth Social posts likely violates the First and Fifth Amendments by granting preferential access to official government statements.</p><p>Filed by media and transparency groups, the lawsuit argues the paid service constitutes unconstitutional government speech restrictions and self-dealing. While the judge found the plaintiffs likely to succeed on their constitutional claims, a definitive injunction barring the service requires further legal briefing on its precise scope.</p>
+<p>Dec 30 · <a href="https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/">variety.com</a></p>
+<br clear="all" />
+
 <h2>Report Details Methods Used to Smuggle Restricted Nvidia Chips into China</h2>
 <a name="story-31461"><img src="https://wsrv.nl/?url=https%3A%2F%2Fetimg.etb2bimg.com%2Fthumb%2Fmsid-130957243%2Cimgsize-66990%2Cwidth-1200%2Cheight%3D627%2Coverlay-ettelecom%2Cresizemode-75%2Fdevices%2Fus-investigates-nvidia-chip-smuggling-to-china-via-thailands-obon-corp.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A recent report details various illicit schemes used by smugglers to bypass U.S. export controls and route restricted Nvidia AI chips into China. Methods include disguising high-end servers as broken electronic waste and installing hardware locally to pass vendor inspections despite international restrictions.</p><p>Accounts from multiple chip smugglers highlight extreme proposals, such as an overseas seller's pitch to fake a data center fire in South Korea to write off the hardware as destroyed. These operations demonstrate the growing complexity and black-market scale of circumventing global semiconductor restrictions.</p>
@@ -85,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31323"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2022%2F11%2Felizabeth-holmes-sentence-1.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Elizabeth Holmes’ longtime legal counsel, the firm Williams &amp; Connolly, has formally withdrawn from representing her. A newly filed court document indicates that the Theranos founder will instead be represented by Kasowitz through the post-conviction phase of her ongoing legal challenges.</p><p>Holmes is currently attempting to overturn her 2022 fraud conviction, which resulted in an 11-year prison sentence. Her new legal team alleges that prosecutors suppressed critical evidence, including millions of files of blood-test and patient data discovered in a digital account earlier this year.</p>
 <p>Dec 27 · <a href="https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Persian Gulf Nations Face Tighter U.S. AI Chip Controls and Security Challenges</h2>
-<p>Persian Gulf nations are revising their artificial intelligence infrastructure plans following recent regional conflicts, exploring underground data centers and advanced anti-drone defenses. These security measures coincide with tightening United States export controls on advanced semiconductors, which threaten the region's long-term technology ambitions.</p><p>The United Arab Emirates and other regional powers had previously sought expanded access to cutting-edge U.S. processors to build out massive data center projects. However, shifting American regulatory frameworks and heightened geopolitical tensions are complicating hardware procurement and forcing a strategic reassessment of their digital growth.</p>
-<p>Dec 27 · <a href="https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share">nytimes.com</a></p>
 <br clear="all" />
 
 ---
