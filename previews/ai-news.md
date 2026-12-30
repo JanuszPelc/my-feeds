@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenUncensored Launches OpenAI-Compatible API Router for Uncensored LLMs</h2>
+<a name="story-31456"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopenuncensored.com%2Fdesktop-agent.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenUncensored provides an OpenAI-compatible API router dedicated entirely to abliterated and uncensored artificial intelligence models. The platform offers direct GPU inference for various open-weight models, featuring zero markup pricing where users pay the serving provider's exact per-token cost without any additional platform fees, monthly subscriptions, or required account registrations.</p><p>To evaluate model reliability beyond standard benchmarks, the service introduces a proprietary leaderboard tracking intelligence, agentic task completion, and behavioral drift. Additionally, OpenUncensored provides desktop applications for macOS and Windows, integrating local coding agent capabilities with private key management and completely anonymous, prepaid access.</p>
+<p>Dec 29 · <a href="https://openuncensored.com">openuncensored.com</a> | <a href="https://news.ycombinator.com/item?id=51097527">hacker news</a></p>
+<br clear="all" />
+
 <h2>Ohio State University Launches AI-First Curriculum and Fluency Initiative</h2>
 <a name="story-31412"><img src="https://wsrv.nl/?url=https%3A%2F%2Foaa.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fmax_640x640%2Fpublic%2Fimages%2Fnowatohiostate_ai01_nessshroffbio.jpg%3Fitok%3DS4RaVVHS&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ohio State University has launched an institution-wide "AI-first" curriculum initiative designed to embed artificial intelligence into teaching and learning across every major. The program introduces specialized AI classes, faculty training modules, and updated freshman launch seminars focused on generative AI and ethics.</p><p>The initiative aims to ensure undergraduates build practical AI skills as part of their standard academic requirements. University officials position the sweeping curriculum shift as a necessary step to keep students competitive and adapt higher education to rapidly evolving technological landscapes.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31163"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netinfluencer.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage-20260722_101049-4c4fd7-1024x685.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Pangram Labs has released Pangram 4.2, an updated AI text detection model that retains its predecessor's architecture while augmenting its synthetic training dataset with generations from the latest frontier models. The update introduces minor bug fixes, enhanced preprocessing robustness, and improved detection capabilities across multiple languages and formats.</p><p>The model card reports a headline false positive rate of 0.0107% on English FineWeb documents and significant reductions in false negative rates for challenging tasks, such as long-form creative writing and advanced frontier models like GPT-6.3 Astra. Pangram 4.2 evaluates natural language prose of 50 words or more.</p>
 <p>Dec 24 · <a href="https://www.pangram.com/research/model-card/pangram-4-2">pangram.com</a></p>
-<br clear="all" />
-
-<h2>Jensen Huang States Nvidia Will Expand into Frontier AI Models</h2>
-<a name="story-31193"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-96665832%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Nvidia CEO Jensen Huang announced that the company is transitioning into a frontier AI model developer across multiple sectors, including physical AI, robotics, biology, and transportation. Speaking on the No Priors podcast, he emphasized that Nvidia aims to define technological standards outside of general-purpose language models.</p><p>Huang outlined Nvidia's open-model strategy, noting collaborations with firms like Mistral and Perplexity via the Nemotron architecture. Additionally, he discussed plans for hardware rental models to maintain supply chain oversight, enhanced national security compliance measures, and updated executive succession planning following his return to leadership.</p>
-<p>Dec 24 · <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">vectorwire.ai</a> | <a href="https://news.ycombinator.com/item?id=51036170">hacker news</a></p>
 <br clear="all" />
 
 ---
