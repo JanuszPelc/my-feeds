@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>TechCrunch Examines the Major Cyberattacks and Data Breaches of 2026</h2>
+<a name="story-31517"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcnews24.ru%2Fuploads%2F657%2F6576ff3add1a7c5cc06d3fe2fa9e56986c60fb48.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TechCrunch's 2026 review highlights a severe year in cybersecurity marked by AI-driven hacking tools, state-sponsored attacks, and high-profile data breaches. The report details escalating digital warfare, including Iranian retaliation against Western infrastructure, massive U.S. government data compromises, and historic cryptocurrency thefts by North Korean operatives.</p><p>Key incidents include a record $6.3 billion cryptocurrency heist at Binance, the exposure of over 150 million driver's licenses via IDScan, and security lapses at federal agencies following internal staff reductions. Experts warn that aging technical infrastructure and automated threats will continue testing global cybersecurity defenses into the coming year.</p>
+<p>Dec 30 · <a href="https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/">techcrunch.com</a></p>
+<br clear="all" />
+
+<h2>Hugo van Kemenade Outlines Process for Upgrading SSH Keys</h2>
+<a name="story-31525"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzW3OKIq7LYQ%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hugo van Kemenade outlines the practical process of upgrading legacy SSH keys to stronger cryptographic standards, such as ECDSA P-384 or RSA-4096, in preparation for emerging post-quantum security requirements. The article details methods for identifying outdated keys across local machines and developer platforms like GitHub.</p><p>Although P-384 is currently recommended, ongoing compatibility limitations with tools like 1Password often require falling back to RSA-4096 keys. The guide provides step-by-step instructions for generating secure replacements, updating remote service configurations, and safely removing deprecated credentials from both local environments and remote hosting platforms.</p>
+<p>Dec 30 · <a href="https://hugovk.dev/blog/2026/upgrading-ssh-keys/">hugovk.dev</a> | <a href="https://lobste.rs/s/cyikc0/upgrading_ssh_keys">lobsters</a></p>
+<br clear="all" />
+
 <h2>Linux Kernel CVE-2026-157840 Memory Corruption Flaw Discovered</h2>
 <a name="story-31487"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcoreupdate.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fschema-confusedtcp-en-1024x646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A type confusion flaw in the Linux IP/TCP stack, dubbed "ConfusedTCP" (CVE-2026-157840), allows remote unauthenticated attackers to trigger kernel memory corruption. The vulnerability exists in versions v3.6 through v7.4 and can lead to a kernel panic or remote code execution under specific conditions.</p><p>The flaw arises because the kernel fails to verify if a socket is communicating over IPv6 while processing IPv4 ICMP errors. Attackers can exploit this via hash collisions, SYN cookie guesses, or L2TP tunnels. Patches are available for stable branches 7.3.11 and 6.18.71.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31353"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.penligent.ai%2Fhackinglabs%2Fwp-content%2Fuploads%2F2026%2F02%2Fimage-197.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>China's largest state-owned banks plan to raise their cybersecurity budgets by 10% to 15% for the year 2027. These funding increases aim to defend core financial infrastructure against sophisticated AI-assisted hacking techniques, overhaul existing encryption standards, and upgrade overall digital defense capabilities across the banking sector.</p><p>The budget expansions reflect mounting concerns within the financial industry regarding automated cyber threats and advanced digital attacks. Major institutions are prioritizing advanced technological defenses to secure their proprietary networks and customer data heading toward the upcoming operational period amid rising global risks.</p>
 <p>Dec 28 · <a href="https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Global Energy Storage Market Experiences Record Growth in 2026</h2>
-<a name="story-31367"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.shutterstock.com%2Fshutterstock%2Fphotos%2F1992470396%2Fdisplay_1500%2Fstock-photo-periodic-table-of-element-sodium-1992470396.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The global energy storage sector experienced record expansion in 2026, with installations projected to reach nearly 500 gigawatt-hours. Although lithium-ion batteries continue to dominate over ninety percent of the market, alternative long-duration chemistries are beginning to emerge and scale up for commercial deployment.</p><p>New technologies such as sodium-ion, iron-air, flow batteries, and thermal storage are addressing lithium-ion's duration limitations by providing power for dozens or hundreds of hours. These alternatives aim to support data centers, heavy industry, and high-penetration renewable grids as demand surges toward the end of the decade.</p>
-<p>Dec 28 · <a href="https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Insecure RSA Keys Found in China&#x27;s Passport-Issuing Certificates</h2>
-<a name="story-31385"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthedailycpec.com%2Fwp-content%2Fuploads%2F2025%2F04%2F640-9.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security researcher Hanno Böck discovered significant cryptographic vulnerabilities in the RSA keys used for China's passport-issuing certificates. Specifically, 20 certificates are vulnerable to Fermat factorization, while 38 certificates share prime factors identifiable via greatest common divisor calculations, allowing attackers to recover the private keys.</p><p>Böck additionally identified a North Korean passport certificate affected by the ROCA vulnerability and discovered broken certificate revocation list URLs on International Civil Aviation Organization servers. Following his disclosure, the international body added the compromised certificates to a revocation list, and the keys were published in a repository.</p>
-<p>Dec 28 · <a href="https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html">blog.hboeck.de</a> | <a href="https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51085553">hacker news</a></p>
 <br clear="all" />
 
 ---
