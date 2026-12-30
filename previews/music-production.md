@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Plugin Alliance Offers $25 Voucher for Completing Five-Minute Customer Survey</h2>
+<a name="story-31520"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.elephorm.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image%2Fpublic%2Fcovers-formations-video%2FAlliance%2Ben%2B2026%281920x1080%29_0.jpg%3Fitok%3D2nImTqbP&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Plugin Alliance is running a customer feedback survey that takes about five minutes and rewards completion with a $25 voucher. The voucher can bring individual plugins such as Unfiltered Audio's Battalion or Three-Body Technology's Kirchhoff-EQ down to $24.99 before tax, making them among the cheapest prices for those titles.</p><p>The voucher cannot be combined with other discounts, so buyers with multi-plugin cart deals may find existing sale pricing cheaper; Plugin Alliance vouchers have historically carried minimum order values and expiration terms. The tip reached Bedroom Producers Blog via a reader in its Deals &amp; Freebies thread.</p>
+<p>Dec 30 · <a href="https://bedroomproducersblog.com/2026/12/30/plugin-alliance-five-minute-survey/">bedroomproducersblog.com</a> | <a href="https://www.plugin-alliance.com/pages/customer-journey-survey">plugin-alliance.com</a></p>
+<br clear="all" />
+
 <h2>Atix Universe Releases Rotofield Orbital Panorama Modulation Plugin</h2>
 <a name="story-31497"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frotofield_main_banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Atix Universe has released Rotofield, an orbital panorama modulation plugin designed for Windows VST3 hosts. The software moves beyond traditional left-and-right auto-panning by incorporating a radar-guided rotation core that generates controlled, three-dimensional spatial trajectories for various audio sources, adding unique movement to mixes.</p><p>Priced at $66, the plugin features independent amplitude and frequency modulation depths, per-stage phase offsets, and switchable tempo synchronization or free-running Hertz control. These parameters allow producers to introduce complex spatial breathing and ambient textures without muddying dense arrangements.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31350"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fscreenshot_2023-05-09_at_19_19_46.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>2Rule has updated TugMultiEffect to version 2.1, introducing new feedback loop capabilities, cable time delays, and modulation options for cable level and time. The modular multi-effect plug-in lets users arrange effects on a canvas and wire them together instead of relying on a traditional linear signal chain.</p><p>The update adds six new factory presets, bringing the total to twenty, and includes bug fixes for the pitch shifter and high sample rate processing behaviors. Users should note that existing projects utilizing the pitch shifter's semi knob or certain effects at sample rates of 88.2 kHz and above may sound different following the update.</p>
 <p>Dec 27 · <a href="https://www.kvraudio.com/news/2rule-updates-tugmultieffect-to-v2-1-70859?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70859">kvraudio.com</a> | <a href="https://tugrulakyuz.gumroad.com/l/vppufb">tugrulakyuz.gumroad.com</a></p>
-<br clear="all" />
-
-<h2>HoRNet Releases RhyGenerator One MK2 Free MIDI Rhythm Generator</h2>
-<a name="story-31269"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhornet-rhygenerator-one-mk2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>HoRNet Plugins has released RhyGenerator One MK2, a permanently free MIDI rhythm generator and sequencer plugin. The software allows users to configure steps and hits to produce even Euclidean patterns, shift cycles, or manually edit individual steps and accents using a custom mode.</p><p>The application supports note, controller, arpeggio, and chord outputs, operating on a single MIDI channel synchronized with the host transport. Available in VST3, AU, and AAX formats, version 2.0.0 is compatible with Windows 10 and macOS 10.15 or later, including standalone operation options.</p>
-<p>Dec 26 · <a href="https://www.kvraudio.com/news/hornet-rhygenerator-one-mk2-released---free-midi-rhythm-generator-70824?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70824">kvraudio.com</a> | <a href="https://www.hornetplugins.com/plugins/hornet-rhygenerator-one-mk2/">hornetplugins.com</a></p>
 <br clear="all" />
 
 ---
