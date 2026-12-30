@@ -3,9 +3,27 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-30T13:07:00+00:00</updated>
+  <updated>2026-12-30T13:22:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Atix Universe Releases Rotofield Orbital Panorama Modulation Plugin</title>
+    <link href="https://www.kvraudio.com/news/atix-universe-releases-rotofield-orbital-panorama-modulation-plugin-70909?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70909" rel="alternate" />
+    <id>https://www.kvraudio.com/news/atix-universe-releases-rotofield-orbital-panorama-modulation-plugin-70909?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70909::v242</id>
+    <published>2026-12-30T13:22:00+00:00</published>
+    <updated>2026-12-30T13:22:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frotofield_main_banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/atix-universe-releases-rotofield-orbital-panorama-modulation-plugin-70909?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70909">kvraudio.com</a> | <a href="https://www.atixuniverse.com/ROTOFIELD.html">atixuniverse.com</a></small></p><hr/><p>Atix Universe has released Rotofield, an orbital panorama modulation plugin designed for Windows VST3 hosts. The software moves beyond traditional left-and-right auto-panning by incorporating a radar-guided rotation core that generates controlled, three-dimensional spatial trajectories for various audio sources, adding unique movement to mixes.</p><p>Priced at $66, the plugin features independent amplitude and frequency modulation depths, per-stage phase offsets, and switchable tempo synchronization or free-running Hertz control. These parameters allow producers to introduce complex spatial breathing and ambient textures without muddying dense arrangements.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frotofield_main_banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 18:36 UTC | #31497</small>]]></content>
+  </entry>
+  <entry>
+    <title>Swivel Audio Releases Sum1 Console and Tape Plug-in</title>
+    <link href="https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70908" rel="alternate" />
+    <id>https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70908::v242</id>
+    <published>2026-12-30T13:21:00+00:00</published>
+    <updated>2026-12-30T13:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsum1-main-gui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70908">kvraudio.com</a> | <a href="https://swivel-audio.com/products/sum1">swivel-audio.com</a></small></p><hr/><p>Swivel Audio has released Sum1, an audio plug-in designed to emulate analog recording and mixing equipment across a digital audio workstation session. The software features dedicated modes for individual channels, submix buses, and master outputs, applying modeled tape saturation and console circuitry throughout the entire signal path.</p><p>The plug-in introduces randomized calibration variations across instances to prevent identical processing behavior on different tracks, with settings saved directly into project files. Available for macOS and Windows in multiple plugin formats, Sum1 is offered as a free download with a perpetual license for a limited time.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsum1-main-gui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 18:35 UTC | #31498</small>]]></content>
+  </entry>
   <entry>
     <title>Mercuriall Audio Updates Ampbox With Distortus Maximus and Reverb Next</title>
     <link href="https://www.kvraudio.com/news/mercuriall-audio-updates-ampbox-with-two-free-effects-distortus-maximus-and-reverb-next-70896?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70896" rel="alternate" />
@@ -174,13 +192,5 @@
     <updated>2026-12-26T10:20:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FD7tTzU-t74c%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/">bedroomproducersblog.com</a> | <a href="https://www.pluginboutique.com/products/17039-Bloom-Ensemble-Strings-Lite">pluginboutique.com</a></small></p><hr/><p>Excite Audio’s Bloom Ensemble Strings Lite orchestral plugin is currently available for free at Plugin Boutique using the holiday coupon code XMAS26. Normally priced at $29, the instrument features 56 samples including violins, violas, cellos, and double basses, alongside 75 presets for solo and ensemble arrangements.</p><p>The software runs standalone and supports major plugin formats on 64-bit Windows and macOS systems, including native Apple Silicon. It offers tempo-synced performance features, allowing users to trigger different samples, reverse playback, adjust speed, and play built-in sequences using standard MIDI keyboard controls.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FD7tTzU-t74c%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 15:28 UTC | #31259</small>]]></content>
-  </entry>
-  <entry>
-    <title>Pointless Audio Releases DustGlass, a Free Granular Delay Plugin</title>
-    <link href="https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/" rel="alternate" />
-    <id>https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/::v242</id>
-    <published>2026-12-25T08:09:00+00:00</published>
-    <updated>2026-12-25T08:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/">bedroomproducersblog.com</a> | <a href="https://pointlessaudio.studio/plugins/dustglass/">pointlessaudio.studio</a></small></p><hr/><p>Pointless Audio has released DustGlass, a free delay plugin that dissolves repeating echoes into granular textures, built on modified grain and reverb code from Mutable Instruments' Beads. The article highlights a Hold function that freezes a fading chord's echoes into a loopable pad, suiting ambient work and overdubbing melodies over sustained washes.</p><p>DustGlass offers one to four taps sharing a single buffer, echoing the AMS DMX 15-80S, with a bit-reduction converter in the feedback path so each repeat degrades further. It runs as VST3, AU, CLAP and AAX on Windows, macOS and Linux (beta), available free via Pointless Audio's store.</p><hr/><small>25 Dec 2026, 13:17 UTC | #31215</small>]]></content>
   </entry>
 </feed>

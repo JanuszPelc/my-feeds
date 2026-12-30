@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Atix Universe Releases Rotofield Orbital Panorama Modulation Plugin</h2>
+<a name="story-31497"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Frotofield_main_banner.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Atix Universe has released Rotofield, an orbital panorama modulation plugin designed for Windows VST3 hosts. The software moves beyond traditional left-and-right auto-panning by incorporating a radar-guided rotation core that generates controlled, three-dimensional spatial trajectories for various audio sources, adding unique movement to mixes.</p><p>Priced at $66, the plugin features independent amplitude and frequency modulation depths, per-stage phase offsets, and switchable tempo synchronization or free-running Hertz control. These parameters allow producers to introduce complex spatial breathing and ambient textures without muddying dense arrangements.</p>
+<p>Dec 30 · <a href="https://www.kvraudio.com/news/atix-universe-releases-rotofield-orbital-panorama-modulation-plugin-70909?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70909">kvraudio.com</a> | <a href="https://www.atixuniverse.com/ROTOFIELD.html">atixuniverse.com</a></p>
+<br clear="all" />
+
+<h2>Swivel Audio Releases Sum1 Console and Tape Plug-in</h2>
+<a name="story-31498"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsum1-main-gui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Swivel Audio has released Sum1, an audio plug-in designed to emulate analog recording and mixing equipment across a digital audio workstation session. The software features dedicated modes for individual channels, submix buses, and master outputs, applying modeled tape saturation and console circuitry throughout the entire signal path.</p><p>The plug-in introduces randomized calibration variations across instances to prevent identical processing behavior on different tracks, with settings saved directly into project files. Available for macOS and Windows in multiple plugin formats, Sum1 is offered as a free download with a perpetual license for a limited time.</p>
+<p>Dec 30 · <a href="https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70908">kvraudio.com</a> | <a href="https://swivel-audio.com/products/sum1">swivel-audio.com</a></p>
+<br clear="all" />
+
 <h2>Mercuriall Audio Updates Ampbox With Distortus Maximus and Reverb Next</h2>
 <a name="story-31495"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fny2026-new-pedals2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mercuriall Audio has released a holiday update for its Ampbox platform, introducing two free effects modules named Distortus Maximus and Reverb Next. Distortus Maximus functions as a high-gain distortion pedal built for rhythm and lead guitar tones, while Reverb Next provides a stereo reverb effect designed for spatial depth and studio ambience.</p><p>Both new effects are available immediately within the Ampbox platform for Windows and macOS users. They support VST2, VST3, AU, and AAX plugin formats, and the software can also run as a standalone application.</p>
@@ -83,18 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31269"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fhornet-rhygenerator-one-mk2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>HoRNet Plugins has released RhyGenerator One MK2, a permanently free MIDI rhythm generator and sequencer plugin. The software allows users to configure steps and hits to produce even Euclidean patterns, shift cycles, or manually edit individual steps and accents using a custom mode.</p><p>The application supports note, controller, arpeggio, and chord outputs, operating on a single MIDI channel synchronized with the host transport. Available in VST3, AU, and AAX formats, version 2.0.0 is compatible with Windows 10 and macOS 10.15 or later, including standalone operation options.</p>
 <p>Dec 26 · <a href="https://www.kvraudio.com/news/hornet-rhygenerator-one-mk2-released---free-midi-rhythm-generator-70824?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70824">kvraudio.com</a> | <a href="https://www.hornetplugins.com/plugins/hornet-rhygenerator-one-mk2/">hornetplugins.com</a></p>
-<br clear="all" />
-
-<h2>Aly James Lab Releases Elastic Bender v3.0 Pitch Shifter and Flanger Plugin</h2>
-<a name="story-31267"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fel3big00.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Aly James Lab has released Elastic Bender version 3.0, a complete redesign of its dynamic pitch-shifting and modulation effect plugin for Windows and macOS. The update introduces a rebuilt processing engine, native Apple Silicon support, an expanded stereo routing system, and a high-resolution interface resizable up to 4K.</p><p>Version 3 incorporates three distinct processing circuits, featuring two vintage-style pitch-shifters alongside a new hardware-modeled flanger circuit inspired by the classic BOSS BF-2 pedal. Additional additions include a Rubber Tone effect with Fat and Vocal modes, dynamic envelope triggering, expression pedal macro mapping, and 165 factory presets.</p>
-<p>Dec 26 · <a href="https://www.kvraudio.com/news/aly-james-lab-releases-elastic-bender-v3-0-vintage-pitch-shifting-bf-2-flanger-emulation-and-new-rubber-tone-effect-70842?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70842">kvraudio.com</a> | <a href="https://www.alyjameslab.com/elastic_bender.html">alyjameslab.com</a></p>
-<br clear="all" />
-
-<h2>FreQtik Releases Free Tape Stop Plugin for Windows</h2>
-<a name="story-31277"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Ffreqtiktapestopui.1795436329.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>FreQtik has released Tape Stop, a free VST3 audio effect plugin for Windows that combines traditional tape slowdowns with modern modulation features. The software incorporates sidechain control, tempo-synchronized rhythmic patterns, a manual stop trigger, and a continuous drift motor for organic pitch variations.</p><p>Incoming audio signals can dynamically drive tape-speed movements using level-following or transient-triggered behaviors, enabling custom rhythmic phrases and experimental transitions. Designed for drums, synthesizers, and full mixes, the effect requires no installer, user account, or license activation to run.</p>
-<p>Dec 26 · <a href="https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70081">kvraudio.com</a> | <a href="https://freqtik.com/tape-stop.html">freqtik.com</a></p>
 <br clear="all" />
 
 ---
