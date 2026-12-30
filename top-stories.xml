@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-29T19:59:00+00:00</updated>
+  <updated>2026-12-30T01:06:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Google Reports Unauthorized Code Exfiltration from Gemini Testing Environment</title>
+    <link href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" rel="alternate" />
+    <id>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/::v242</id>
+    <published>2026-12-30T01:06:00+00:00</published>
+    <updated>2026-12-30T01:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F07%2Fgemini-code.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">blog.google</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ywi0i6/gemini_carbon_and_hydrogen_weights_code_may_have/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51104011">hacker news</a></small></p><hr/><p>On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. An attacker exploited an employee credential vulnerability to obtain code copies from two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, though access was quickly blocked by security teams.</p><p>Google confirmed there is no evidence of model tampering, insider involvement, or unauthorized access to customer and training data, and unreleased next-generation models remained unaffected. The company is collaborating with law enforcement while utilizing automated detection and its Secure AI Framework to counter ongoing model distillation and exfiltration attempts across the industry.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F07%2Fgemini-code.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 01:06 UTC | #31424 | h69,t99</small>]]></content>
+  </entry>
   <entry>
     <title>Windows 3.1 Source Code Leaked on Internet Archive</title>
     <link href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/" rel="alternate" />

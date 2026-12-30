@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>rncbc.org Releases Qtractor v1.7.2 for Linux</h2>
+<a name="story-31444"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fl1_sQM7JtQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>rncbc.org has released Qtractor version 1.7.2, an open-source audio and MIDI multi-track sequencer for GNU/Linux systems. The update introduces a custom theme preset manager for bundling color palettes, widget styles, and icon themes, alongside real-time multi-note highlighting in the piano-roll editor.</p><p>Additional improvements address playback stability and editing reliability. The release fixes an issue where MIDI Bank MSB select modes were ignored during playback, resolves MP3 seek positioning errors, and patches crashes related to maximizing audio clip editor windows and zooming in on short audio files.</p>
+<p>Dec 29 · <a href="https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-2-for-linux-70894?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70894">kvraudio.com</a> | <a href="https://www.rncbc.org/drupal/node/3005">rncbc.org</a></p>
+<br clear="all" />
+
 <h2>Morphoice Releases Polymorph Polivoks Synthesizer Emulation</h2>
 <a name="story-31380"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.mydealz.de%2Fthreads%2Fraw%2FtOsp5%2F2902440_1%2Fre%2F768x768%2Fqt%2F60%2F2902440_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Morphoice has released Polymorph, a circuit-modeled virtual analog emulation of the Soviet Formanta Polivoks synthesizer. The plugin is available for free through December 31 through Gumroad by entering zero for the price, after which it will cost €49. It captures the raw characteristics and unique filter design of the original hardware.</p><p>Polymorph functions as a monosynth or in duophonic mode, offering both low-pass and band-pass filter modes alongside 96 factory presets with Russian interface labeling. Compatible with 64-bit Windows, macOS, and Linux systems, the plugin requires downloading the software separately from the developer's website and activating it using an emailed serial number.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31259"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FD7tTzU-t74c%2Fhqdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Excite Audio’s Bloom Ensemble Strings Lite orchestral plugin is currently available for free at Plugin Boutique using the holiday coupon code XMAS26. Normally priced at $29, the instrument features 56 samples including violins, violas, cellos, and double basses, alongside 75 presets for solo and ensemble arrangements.</p><p>The software runs standalone and supports major plugin formats on 64-bit Windows and macOS systems, including native Apple Silicon. It offers tempo-synced performance features, allowing users to trigger different samples, reverse playback, adjust speed, and play built-in sequences using standard MIDI keyboard controls.</p>
 <p>Dec 26 · <a href="https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/">bedroomproducersblog.com</a> | <a href="https://www.pluginboutique.com/products/17039-Bloom-Ensemble-Strings-Lite">pluginboutique.com</a></p>
-<br clear="all" />
-
-<h2>Pointless Audio Releases DustGlass, a Free Granular Delay Plugin</h2>
-<p>Pointless Audio has released DustGlass, a free delay plugin that dissolves repeating echoes into granular textures, built on modified grain and reverb code from Mutable Instruments' Beads. The article highlights a Hold function that freezes a fading chord's echoes into a loopable pad, suiting ambient work and overdubbing melodies over sustained washes.</p><p>DustGlass offers one to four taps sharing a single buffer, echoing the AMS DMX 15-80S, with a bit-reduction converter in the feedback path so each repeat degrades further. It runs as VST3, AU, CLAP and AAX on Windows, macOS and Linux (beta), available free via Pointless Audio's store.</p>
-<p>Dec 25 · <a href="https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/">bedroomproducersblog.com</a> | <a href="https://pointlessaudio.studio/plugins/dustglass/">pointlessaudio.studio</a></p>
 <br clear="all" />
 
 ---

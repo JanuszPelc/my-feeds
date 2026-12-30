@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Google Reports Unauthorized Code Exfiltration from Gemini Testing Environment</h2>
+<a name="story-31424"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F07%2Fgemini-code.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. An attacker exploited an employee credential vulnerability to obtain code copies from two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, though access was quickly blocked by security teams.</p><p>Google confirmed there is no evidence of model tampering, insider involvement, or unauthorized access to customer and training data, and unreleased next-generation models remained unaffected. The company is collaborating with law enforcement while utilizing automated detection and its Secure AI Framework to counter ongoing model distillation and exfiltration attempts across the industry.</p>
+<p>Dec 29 · <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">blog.google</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ywi0i6/gemini_carbon_and_hydrogen_weights_code_may_have/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51104011">hacker news</a></p>
+<br clear="all" />
+
 <h2>OpenUncensored Launches OpenAI-Compatible API Router for Uncensored LLMs</h2>
 <a name="story-31456"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopenuncensored.com%2Fdesktop-agent.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenUncensored provides an OpenAI-compatible API router dedicated entirely to abliterated and uncensored artificial intelligence models. The platform offers direct GPU inference for various open-weight models, featuring zero markup pricing where users pay the serving provider's exact per-token cost without any additional platform fees, monthly subscriptions, or required account registrations.</p><p>To evaluate model reliability beyond standard benchmarks, the service introduces a proprietary leaderboard tracking intelligence, agentic task completion, and behavioral drift. Additionally, OpenUncensored provides desktop applications for macOS and Windows, integrating local coding agent capabilities with private key management and completely anonymous, prepaid access.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31205"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpirouter.ai%2Fblog%2Fimages%2Fopenai-codex-sound-plugin-midi-refusal-architecture-drift-anatomy.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A third-party developer has raised concerns on GitHub regarding recent changes to OpenAI Codex, which now reportedly restricts models from directly composing original MIDI or musical notation. The update forces requests through a sound generation plugin instead of permitting direct symbolic music creation within professional music production workflows.</p><p>The restriction impacts Ascolta, a toolkit designed to integrate multimodal large language models directly into digital audio workstations like REAPER. Developers argue that rendered audio files lack the granular editability of MIDI, hindering collaborative workflows, music education, and algorithmic composition while urging OpenAI to restore direct symbolic output capabilities.</p>
 <p>Dec 24 · <a href="https://github.com/openai/codex/issues/70477">github.com</a> | <a href="https://news.ycombinator.com/item?id=51042083">hacker news</a></p>
-<br clear="all" />
-
-<h2>Pangram Labs Releases Pangram 4.2 AI Detection Model</h2>
-<a name="story-31163"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.netinfluencer.com%2Fwp-content%2Fuploads%2F2026%2F07%2Fimage-20260722_101049-4c4fd7-1024x685.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Pangram Labs has released Pangram 4.2, an updated AI text detection model that retains its predecessor's architecture while augmenting its synthetic training dataset with generations from the latest frontier models. The update introduces minor bug fixes, enhanced preprocessing robustness, and improved detection capabilities across multiple languages and formats.</p><p>The model card reports a headline false positive rate of 0.0107% on English FineWeb documents and significant reductions in false negative rates for challenging tasks, such as long-form creative writing and advanced frontier models like GPT-6.3 Astra. Pangram 4.2 evaluates natural language prose of 50 words or more.</p>
-<p>Dec 24 · <a href="https://www.pangram.com/research/model-card/pangram-4-2">pangram.com</a></p>
 <br clear="all" />
 
 ---
