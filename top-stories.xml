@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-30T03:35:00+00:00</updated>
+  <updated>2026-12-30T04:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>Umber-Finch-check Script Detects Hidden Claude Desktop Device Scans</title>
+    <link href="https://github.com/LayoutXML/Umber-Finch-check" rel="alternate" />
+    <id>https://github.com/LayoutXML/Umber-Finch-check::v242</id>
+    <published>2026-12-30T04:15:00+00:00</published>
+    <updated>2026-12-30T04:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fclaude-desktop-controllo-nascosto-pc-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://github.com/LayoutXML/Umber-Finch-check">github.com</a> | <a href="https://news.ycombinator.com/item?id=51093851">hacker news</a></small></p><hr/><p>Umber-Finch-check is an open-source Python utility designed to examine local records and logs left by Claude Desktop. It determines whether a hidden, encrypted system-scanning module known as Umber Finch executed on a user's computer, tracking its progression from initial startup through activation and final server reporting.</p><p>Anthropic removed the controversial component after security researchers discovered it inside several desktop application versions distributed in December 2026. Although company engineers stated the test aimed to curb account fraud, the open-source audit tool helps users inspect their local machines for any traces of execution.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fclaude-desktop-controllo-nascosto-pc-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>29 Dec 2026, 07:40 UTC | #31413 | h75</small>]]></content>
+  </entry>
   <entry>
     <title>Sony Updates PlayStation Privacy Policy to Include AI Training</title>
     <link href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html" rel="alternate" />
@@ -239,13 +248,5 @@
     <published>2026-12-25T04:42:00+00:00</published>
     <updated>2026-12-25T04:42:00+00:00</updated>
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312">nbcnews.com</a></small></p><hr/><p>President Donald Trump announced he will sign the Export Controls Modernization Act into law despite expressing strong reservations. Passed unanimously by Congress, the sweeping legislation implements stricter rules on semiconductor chip exports. Trump warned that the package could disrupt the tech-reliant U.S. economy and potentially trigger a trade war.</p><p>The chip industry and major international allies have fiercely criticized the legislation for imposing American export restrictions globally. Meanwhile, China's foreign ministry threatened resolute countermeasures, creating fresh geopolitical tensions. The development follows a recent U.S.-China trade truce extension that had aimed to keep tariffs and tech restrictions paused.</p><hr/><small>25 Dec 2026, 04:42 UTC | #31187 | t99</small>]]></content>
-  </entry>
-  <entry>
-    <title>Open-Source AI Advocates Organize Lobbying Coalition in Washington</title>
-    <link href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" rel="alternate" />
-    <id>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight::v242</id>
-    <published>2026-12-25T04:18:00+00:00</published>
-    <updated>2026-12-25T18:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">semafor.com</a> | <a href="https://news.ycombinator.com/item?id=51027595">hacker news</a></small></p><hr/><p>A coalition of open-source AI advocates, researchers, and tech companies is organizing in Washington to educate incoming lawmakers, counter heavily funded frontier labs, and oppose restrictive legislation. The group aims to present policy alternatives and bring researcher voices directly to Capitol Hill.</p><p>Central participants include the Finney Foundation, Hugging Face, and Mozilla. Organizers are targeting bills like the TRACE Act, which would mandate user identity verification for specific model downloads, while facing regulatory hurdles over industry acquisitions and distractions impacting key ally Nvidia.</p><hr/><small>24 Dec 2026, 01:56 UTC | #31112 | h90,t11</small>]]></content>
   </entry>
 </feed>
