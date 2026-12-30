@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>How to Turn Off Gemini AI Features in Google Docs</h2>
+<a name="story-31509"><img src="https://wsrv.nl/?url=https%3A%2F%2Fb2b-contenthub.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fgemini-gems-01-docs-sidebar-default.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Users looking to remove persistent Gemini artificial intelligence prompts and pop-ups within Google Docs can disable the features through specific application settings. The bottom bar containing the writing assistant can be easily hidden by accessing preferences in the top menu bar of any active document.</p><p>Disabling broader artificial intelligence integrations across the Google ecosystem requires navigating workspace settings through Gmail to toggle off smart features. Alternatively, users can utilize third-party browser extensions designed to mask interface elements across multiple Google applications if built-in options prove insufficient for their needs.</p>
+<p>Dec 30 · <a href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Mustafa Suleyman Outlines 15 AI Predictions for 2027</h2>
 <p>Microsoft AI CEO Mustafa Suleyman published a list of 15 predictions for AI in 2027, headlined by the claim that frontier labs will pull ahead with roughly 100x more compute than rivals, that recursive self-improvement could trigger an "intelligence takeoff," and that open-weight models will fall behind. Coverage of the post says the list also forecasts AI surpassing every human by the end of 2027.</p><p>Elsewhere in the list, Suleyman predicts AI could automate most digital knowledge-worker tasks by August 2027, more than 100,000 humanoid robots shipping that year, and frontier training runs costing tens of billions, possibly $100 billion. Other items include AI beating doctors at diagnosis, an industry slowdown, agents running companies, difficulty switching systems off, and a push for AI rights.</p>
 <p>Dec 30 · <a href="https://x.com/mustafasuleyman/status/2137942334503370810">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yx4tsu/mustafa_suleyman_microsoft_ai_15_predictions_for/">r/singularity</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31227"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.barchart.com%2Fcontributors-admin%2Fcommon-images%2Fimages%2FS%26P%2B500%2BCompanies%2FTechnology%2B%28names%2BA%2B-%2BI%29%2FAmazon%2B-%2BImage%2Bby%2Bbluestork%2Bvia%2BShutterstock.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Amazon is reportedly in discussions to integrate OpenAI and Meta AI agents into its ecosystem, while simultaneously partnering with the independent AI assistant Instinct to recommend store products. Executives are navigating these potential collaborations cautiously, particularly regarding Meta's data sharing and potential commission fees.</p><p>These agentic commerce discussions highlight Amazon's evolving strategy to capture traffic from external AI platforms while maintaining strict control over its checkout process and customer data. Although Amazon previously blocked Meta's Muse agent, the company continues exploring broad integrations to position its retail store within emerging AI-driven shopping environments.</p>
 <p>Dec 25 · <a href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367">ft.com</a></p>
-<br clear="all" />
-
-<h2>404 Media Hosts Christmas Open Thread on Family AI Usage</h2>
-<a name="story-31230"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdailyasianage.com%2Flibrary%2F1798137079_7.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>404 Media published a Christmas open thread inviting readers to share how their relatives are incorporating artificial intelligence into holiday gatherings. The discussion asks participants to detail unexpected or unusual ways family members are utilizing AI tools during festive visits.</p><p>The publication asked contributors to exclude names and identifying information from their submissions. Editors plan to review the anecdotes and may compile them into a follow-up feature on the technology news website.</p>
-<p>Dec 25 · <a href="https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/">404media.co</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>How to Turn Off Gemini AI Features in Google Docs</title>
+    <link href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/::v242</id>
+    <published>2026-12-30T15:28:00+00:00</published>
+    <updated>2026-12-30T15:28:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fb2b-contenthub.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fgemini-gems-01-docs-sidebar-default.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/">techcrunch.com</a></small></p><hr/><p>Users looking to remove persistent Gemini artificial intelligence prompts and pop-ups within Google Docs can disable the features through specific application settings. The bottom bar containing the writing assistant can be easily hidden by accessing preferences in the top menu bar of any active document.</p><p>Disabling broader artificial intelligence integrations across the Google ecosystem requires navigating workspace settings through Gmail to toggle off smart features. Alternatively, users can utilize third-party browser extensions designed to mask interface elements across multiple Google applications if built-in options prove insufficient for their needs.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fb2b-contenthub.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fgemini-gems-01-docs-sidebar-default.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 20:45 UTC | #31509</small>]]></content>
+  </entry>
+  <entry>
     <title>Mustafa Suleyman Outlines 15 AI Predictions for 2027</title>
     <link href="https://x.com/mustafasuleyman/status/2137942334503370810" rel="alternate" />
     <id>https://x.com/mustafasuleyman/status/2137942334503370810::v242</id>
@@ -171,14 +180,5 @@
     <updated>2026-12-26T07:53:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-96665832%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">vectorwire.ai</a> | <a href="https://news.ycombinator.com/item?id=51036170">hacker news</a></small></p><hr/><p>Nvidia CEO Jensen Huang announced that the company is transitioning into a frontier AI model developer across multiple sectors, including physical AI, robotics, biology, and transportation. Speaking on the No Priors podcast, he emphasized that Nvidia aims to define technological standards outside of general-purpose language models.</p><p>Huang outlined Nvidia's open-model strategy, noting collaborations with firms like Mistral and Perplexity via the Nemotron architecture. Additionally, he discussed plans for hardware rental models to maintain supply chain oversight, enhanced national security compliance measures, and updated executive succession planning following his return to leadership.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.mktw.net%2Fim-96665832%3Fwidth%3D1260%26height%3D840&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 20:50 UTC | #31193 | h85</small>]]></content>
-  </entry>
-  <entry>
-    <title>Cultured Code Updates Things App with Model Context Protocol Support</title>
-    <link href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" rel="alternate" />
-    <id>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/::v242</id>
-    <published>2026-12-24T15:01:00+00:00</published>
-    <updated>2026-12-24T15:01:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.igeeksblog.com%2Fwp-content%2Fuploads%2F2022%2F05%2FThings-3-to-do-app-for-iPhone-iPad-Mac-and-Apple-Watch.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">techcrunch.com</a> | <a href="https://culturedcode.com/things/blog/2026/12/hi-there-mcp/">culturedcode.com</a></small></p><hr/><p>Cultured Code has released Things version 3.26, introducing public beta support for the Model Context Protocol. The update enables users to connect external AI assistants like ChatGPT, Claude, and Grok directly to the task management application for task creation, project organization, and data querying.</p><p>The rollout includes two distinct servers: a local Mac server offering full data access and a cloud-based server enabling mobile data entry. This integration joins a growing trend among productivity platforms adopting standardized protocols to allow third-party AI agents to manage workflows across devices.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.igeeksblog.com%2Fwp-content%2Fuploads%2F2022%2F05%2FThings-3-to-do-app-for-iPhone-iPad-Mac-and-Apple-Watch.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>24 Dec 2026, 20:08 UTC | #31176</small>]]></content>
   </entry>
 </feed>
