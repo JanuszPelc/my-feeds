@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>SpaceX Seeks FCC Approval for Lunarlink, a 605-Satellite Network Around the Moon</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications::v242</id>
+    <published>2026-12-29T20:57:00+00:00</published>
+    <updated>2026-12-29T20:57:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fnewsfile.moomoo.com%2Fnews-thumbnail%2F20260813%2Fpublic%2F17865557886369849090110-news-thumbnail%2F20260813%2Fpublic%2F17865557886348797229181.png.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications">bloomberg.com</a> | <a href="https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/3866ecc03ba957507491fcc964e45a2c">api-prod.fcc.gov</a></small></p><hr/><p>SpaceX has filed an application with the FCC to launch and operate Lunarlink, a proposed constellation of 605 satellites providing communications for operations on and near the Moon. The system calls for 288 satellites in circular lunar orbit for surface coverage and 317 in cislunar space to serve crews aboard Starship and other spacecraft traveling between Earth and the Moon.</p><p>The December 28, 2026 filing gives the first public view of how SpaceX intends to extend Starlink beyond Earth, with traffic backhauled mainly via optical links to the Starlink network and radio-frequency links for telemetry. It requests spectrum in the S-, Ku- and Ka-bands plus positioning, navigation and timing services, along with waivers still subject to ITU coordination; no deployment schedule or cost is stated.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fnewsfile.moomoo.com%2Fnews-thumbnail%2F20260813%2Fpublic%2F17865557886369849090110-news-thumbnail%2F20260813%2Fpublic%2F17865557886348797229181.png.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 03:54 UTC | #31437 | t11</small>]]></content>
+  </entry>
+  <entry>
     <title>MiniMax Overhauls Cybersecurity Infrastructure After AI Penetration Tests</title>
     <link href="https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences" rel="alternate" />
     <id>https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences::v242</id>
