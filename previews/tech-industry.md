@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Car Buyers Increasingly Use CarEdge AI Agents to Negotiate with Car Dealers</h2>
+<a name="story-31565"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2bq9obxtvkjtt.cloudfront.net%2Fastro-blogs-images%2F2025-car-buying-ai-trends%2FCarEdge-AI-tools-survey-1024x579.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Car buyers are increasingly utilizing artificial intelligence agents, such as those developed by CarEdge, to handle price negotiations with car dealerships. These digital bots communicate via email, text, and web forms to secure favorable out-the-door vehicle pricing without succumbing to traditional dealership sales pressure.</p><p>Dealership sales staff report that standard high-pressure tactics and protracted showroom negotiations are ineffective against automated agents. This technological shift alters the traditional dynamics of car purchasing by replacing emotional human haggling with persistent, data-driven digital interactions that save buyers time and money.</p>
+<p>Dec 31 · <a href="https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Nearly 190 New Startups Achieved Unicorn Status in 2026</h2>
 <a name="story-31568"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechtrends.tech%2Fwp-content%2Fuploads%2F2026%2F03%2Fmost-valuable-unicorns-2026-876x1200.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch tracked data from Crunchbase and PitchBook to identify U.S. venture-backed startups that reached valuations exceeding $1 billion in 2026. The analysis reveals that at least 185 new unicorns were minted during the year, driven heavily by an ongoing investor frenzy in artificial intelligence.</p><p>Most of these newly minted billion-dollar companies operate in AI-related sectors, spanning model development, native applications, and specialized hardware. The list includes notable high-valuation entries across late-stage funding rounds and emerging stealth startups achieving massive initial valuations throughout the year.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31474"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd1xnx6yazzuqs5.cloudfront.net%2F_1200x630_crop_center-center_none%2F106626%2FPeople-First-AI-Fund-grantees-announcement.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The OpenAI Foundation achieved its strategic target of committing one billion dollars across more than two hundred organizations by December, reaching the milestone three months ahead of schedule. The organization has successfully disbursed approximately one-third of these pledged funds to various philanthropic causes so far.</p><p>These financial disbursements support a broad range of initiatives focusing on critical areas such as healthcare, artificial intelligence safety, and digital education. As a major philanthropic effort in the technology sector, the foundation aims to address societal impacts and foster responsible technological development globally.</p>
 <p>Dec 30 · <a href="https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080">ft.com</a> | <a href="https://openai.com/index/update-on-the-openai-foundation/">openai.com</a></p>
-<br clear="all" />
-
-<h2>Moore Threads Unveils MTT S180 GPU with 96GB of VRAM</h2>
-<p>Chinese GPU developer Moore Threads has introduced its new high-end MTT S180 graphics card at the MDC 2026 event in Beijing. The desktop card features an extensive 96GB of VRAM, offering high memory capacity designed to handle both demanding local artificial intelligence tasks and modern gaming workloads.</p><p>The hardware delivers 57.6 FP32 TFLOPS of compute performance alongside a memory bandwidth of 920GB/s. While the company highlights significant architectural leaps and versatility across applications, pricing, specific performance benchmarks, and international release plans have not yet been detailed.</p>
-<p>Dec 30 · <a href="https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai">tomshardware.com</a></p>
 <br clear="all" />
 
 ---
