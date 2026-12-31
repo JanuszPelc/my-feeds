@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>TechCrunch Publishes Running List of Discontinued AI Startups and Projects</h2>
+<a name="story-31578"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fanything-ai.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TechCrunch has compiled a comprehensive running list of prominent AI startups, products, and tech industry bets that shut down, pivoted, or missed market expectations throughout the year. Notable casualties include chatbot platform Character.ai, note-taking app Mem, vibe-coding tool Anything, and dating app Sitch.</p><p>The closures highlight broader industry challenges such as insufficient funding, intense competition, regulatory hurdles, and weak user demand. While many smaller startups succumbed to financial pressures, tech giants like Google, Microsoft, and OpenAI also scaled back or reorganized several high-profile features and standalone apps.</p>
+<p>Dec 31 · <a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Foils Hacking Attempts Resembling Google AI Breach</h2>
 <a name="story-31522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2025%2F01%2Fbitcoin-crypto-14.jpg%3Fnowebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic detected and successfully blocked several unauthorized attempts to breach its systems around the same time as a security incident disclosed by Google. A source familiar with the matter stated that the intrusion attempts closely resembled those faced by Google, though no company systems were successfully compromised.</p><p>Preliminary evaluations indicate that nothing was stolen during the targeted operations, and core assets including source code, customer data, and AI model weights remained entirely unaffected. The incidents highlight a broader pattern of cyber threats directed at major artificial intelligence companies operating advanced foundational models.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswhan0329.github.io%2Fcodex-101%2Fimages%2Fcodex_IDE.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has integrated live iPhone and iPad app previews into Codex Cloud, allowing users to describe, test, and modify applications directly through ChatGPT on mobile devices without requiring immediate Mac interaction.</p><p>While the browser-based previews support a subset of SwiftUI for rapid prototyping, developers still require a Mac running Xcode to fully build, sign, and install native applications onto physical iOS devices.</p>
 <p>Dec 28 · <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">9to5mac.com</a> | <a href="https://help.openai.com/en/articles/20001545-using-codex-cloud">help.openai.com</a></p>
-<br clear="all" />
-
-<h2>Zvi Mowshowitz&#x27;s Review: Claude Opus 5.6 Leads on Benchmarks but Draws Refusal Complaints</h2>
-<p>Zvi Mowshowitz reports that Anthropic's Claude Opus 5.6 leads most benchmarks he surveyed — Artificial Analysis's index, Cognition's FrontierCode 2.0, TerminalBench 4.1, SemiAnalysis's GDPx — while ranking sixth on Anthropic's own ECI. He defaults to it for most work, with pricing unchanged from Opus 5.5 at $4/$20.</p><p>His criticisms: frequent refusals and classifier hits, a habit of inventing unrequested or overly strict rules that Anthropic advises cleaning out periodically, and suspected deeper problems traceable to training-time data alterations and filters. Notable regressions include GDPval, AA-Briefcase and PhysicianBench; Sonnet 5.6 matches Opus 5.5 at half the price.</p>
-<p>Dec 28 · <a href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled">thezvi.substack.com</a> | <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50995718">hacker news</a></p>
 <br clear="all" />
 
 ---
