@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Intel Discusses Technology Access and Investment with Startup RosaicLabs</h2>
+<a name="story-31505"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FTJLI5SNDBFOJPDT4FMK2F4MZJ4.jpg%3Fauth%3D29e00a6b299464ba96a6dda697f2d722cd78c5b89fb2ba5cdd132abfbc1dfc52%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Intel has discussed investing in data center CPU startup RosaicLabs and plans to provide the firm with access to proprietary chip technology. The move is intended to assist the early-stage developer with its custom processor design efforts.</p><p>The arrangement involves sharing Atom-class x86 processor technology and RTL code to help the startup build custom chips. The partnership connects Intel CEO Lip-Bu Tan with a venture tied to a frequent co-investor, raising questions regarding governance and oversight.</p>
+<p>Dec 30 · <a href="https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>SEC 2020 Rule Change on Customer Disclosures Obscures AI Financial Risks</h2>
 <p>A 2020 Securities and Exchange Commission rule change removed the requirement for public companies to name customers accounting for 10% or more of their revenue. Wall Street Journal columnist Jonathan Weil argues this deregulation creates blind spots, making it difficult for investors to evaluate AI-related circular financing and customer concentration risks.</p><p>Without mandatory disclosures identifying major revenue sources, market participants must guess at underlying business relationships. This lack of regulatory transparency severely complicates scrutiny of technology firms and semiconductor manufacturers whose reported growth may heavily rely on intertwined transactions among closely linked industry partners.</p>
 <p>Dec 30 · <a href="https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink">wsj.com</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31406"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image_scmp_generic%2Fpublic%2Fd8%2Fimages%2Fcanvas%2F2026%2F07%2F07%2F8288fa1b-cb36-421f-80f6-bce7f9a06388_dcd8527d.jpg%3Fitok%3DKkvPqRY2%26v%3D1783423830&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese humanoid robotics startup Robbyant, founded by Ant Group in 2024, has raised 6 billion yuan, approximately $840 million, in a Series A financing round. The company plans to use the capital to accelerate the research and development of its embodied foundation models and drive commercialization.</p><p>The massive funding round highlights strong investor interest in artificial intelligence and robotics hardware in China. Robbyant intends to focus on building advanced general-purpose cognitive systems for robots, positioning itself as a major competitor in the rapidly growing embodied intelligence sector backed by major corporate technology players.</p>
 <p>Dec 29 · <a href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>AI Impact on Junior Developer Hiring and Cybersecurity Vulnerabilities Explored</h2>
-<a name="story-31398"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.gamdala.com%2Fassets%2Fimg%2Fblog-openai-google-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Recent research and data from 2026 show that the adoption of artificial intelligence tools has noticeably reduced hiring demand for junior programmers, while senior hiring and infrastructure-maintenance roles have remained stable. At the same time, the volume of identified software vulnerabilities has surged significantly, driven in part by AI-assisted discovery and attacks.</p><p>The U.S. National Vulnerability Database recorded over 107,000 software flaws between January and November, more than double the total for all of 2025. This proliferation of security holes has forced security teams into rapid panic patching, while long-term employment projections from the Bureau of Labor Statistics indicate strong growth for information security professionals over the coming decade.</p>
-<p>Dec 28 · <a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
