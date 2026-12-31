@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Documents Show Chinese Chipmakers Rely on Foreign Machinery and Expertise</h2>
+<a name="story-31547"><img src="https://wsrv.nl/?url=https%3A%2F%2Fedge.sitecorecloud.io%2Fasmlnetherlaaea-asmlcom-prd-5369%2Fmedia%2Fproject%2Fasmlcom%2Fasmlcom%2Fasml%2Fimages%2Fnews%2Fstories%2F2023%2Fduv-immersion%2Fimmersion_553.jpg%3Fh%3D1080%26iar%3D0%26w%3D1920&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Corporate records indicate that Chinese semiconductor manufacturers continue to depend heavily on foreign machinery and technical expertise. According to a report by SemiAnalysis, domestic production of immersion deep ultraviolet lithography machines remains severely limited, with China projected to produce only five such systems in 2026.</p><p>This heavy reliance on international supply chains persists despite ongoing efforts by Beijing to foster domestic alternatives amid tightening United States export controls. Component shortages, particularly for critical elements like lenses and image sensors, have stalled production timelines for local toolmakers like Yuliangsheng, leaving them far behind established foreign competitors like ASML.</p>
+<p>Dec 31 · <a href="https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>US Federal Judge Rejects Tech Companies&#x27; Bid to Block California Youth Social Media Law</h2>
 <a name="story-31531"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fmedia.mediapost.com%2Fdam%2Fcropped%2F2025%2F01%2F03%2Fcopy-of-mpcharttemp-14_hJrkVe2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A federal judge denied requests by Google, Meta, and TikTok to block a California law that restricts addictive features and personalized feeds for users under the age of 16. The ruling allows the legislation to move forward as scheduled, rejecting arguments from major technology companies seeking an injunction.</p><p>The law is designed to curb potentially harmful social media designs targeting minors, prompting intense legal battles over free speech and platform regulation. Major tech firms have challenged the state's authority to enforce such restrictions, while child safety advocates and state officials support the measures to protect young users online.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31445"><img src="https://wsrv.nl/?url=https%3A%2F%2Fev-database.org%2Fimg%2Fauto%2FXPENG_P7%2FXPENG_P7-01%402x.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>XPeng founder and CEO Xiaopeng He stated in an exclusive interview that the company's humanoid robotics business could generate more profit than its automotive operations within three to four years. The Chinese electric vehicle manufacturer plans to begin mass production of its IRON humanoid robot in January 2027.</p><p>The company intends to target business customers first for applications such as retail assistance and museum guidance before expanding to consumers. XPeng shares approximately 75 percent of its underlying autonomous driving technologies, including AI chips and vision-language-action systems, between its vehicle and robotics platforms.</p>
 <p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Nvidia&#x27;s Major AI and Robotics Startup Investments Since 2023</h2>
-<p>Nvidia has actively invested in numerous artificial intelligence, robotics, and infrastructure startups since 2023, participating in dozens of venture and corporate deals annually. Despite recent corporate challenges and leadership scrutiny, the chipmaker's financial backing has significantly shaped the broader technology sector through extensive multi-billion-dollar commitments.</p><p>The expanding portfolio includes prominent funding rounds and acquisitions across foundational AI labs, coding assistants, humanoid robotics manufacturers, and massive data center developers. Companies backed by the chipmaker range from industry giants like OpenAI and Anthropic to autonomous driving and robotics firms like Wayve and Figure AI.</p>
-<p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
