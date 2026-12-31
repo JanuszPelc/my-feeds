@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>XTX and CVA Innovation Surge in Hong Kong Stock Debuts</h2>
+<a name="story-31524"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.communicationstoday.co.in%2Fwp-content%2Fuploads%2F2026%2F12%2FChinese-chip-designers-CVA-Innovation-XTX-Technology-surge-in-Hong-Kong-debuts-766x414.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese memory chipmaker XTX Technology surged 114 percent and AI chip designer CVA Innovation climbed 110 percent during their respective trading debuts in Hong Kong. The two blockbuster market entries successfully capped the city's strongest and most active year for initial public offerings since 2010.</p><p>The strong listings underscore investor appetite for domestic semiconductor firms amid ongoing technological competition. Both offerings highlighted robust demand for specialized hardware, driven by expanding applications in edge artificial intelligence and memory technologies within the broader regional market.</p>
+<p>Dec 30 · <a href="https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Mozilla Firefox Generates Nearly $800 Million in Revenue Driven by EU Competition Rules</h2>
 <p>Mozilla CEO Anthony Enzor-DeMeo stated that the Firefox browser has driven an $800 million business, gaining over 8 million users in Europe due to the European Union’s Digital Markets Act. The regulation mandates browser choice screens, enabling users to bypass default tech monopoly options.</p><p>While facing market declines and aggressive default practices in regions lacking similar choice mandates, Firefox maintains 205 million monthly active users globally. The platform emphasizes privacy controls, a built-in virtual private network, and modular artificial intelligence features to sustain its competitive boutique status.</p>
 <p>Dec 30 · <a href="https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/">fortune.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ywgdox/firefox_the_little_browser_that_could_now_drives/">r/technology</a></p>
@@ -83,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>AI Usage Costs Projected to Fall While Infrastructure Expenses Rise in 2027</h2>
 <p>A TechCrunch analysis examines shifting artificial intelligence economics for 2027, projecting that increasingly efficient open-weight models will drive down the cost of intelligence while infrastructure buildout expenses continue to escalate. Despite surging token consumption, overall spending remains flat as affordability pressures mount across the sector.</p><p>Industry experts anticipate a cooling market for closed-source frontier models as enterprises embrace cheaper alternatives. Simultaneously, rising GPU prices, power constraints, and financing challenges threaten debt-financed neoclouds, prompting expectations of industry consolidation and a strategic shift toward application distribution and system-level optimization.</p>
 <p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Chinese AI Companion App Tipsy Chat Reaches $1 Billion Valuation Following Funding Round</h2>
-<a name="story-31417"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.louhu.com%2F5iujaw01000dad5w0yn74cymsfjmtnfl.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese AI companion app Tipsy Chat has reportedly raised approximately $30 million in a funding round led by 5Y Capital, doubling its valuation to over $1 billion. The two-year-old platform has achieved unicorn status despite facing major distribution setbacks in the mobile market.</p><p>Apple removed Tipsy Chat from its App Store in October due to concerns regarding sexually suggestive content. Despite the ban, the application continues to secure substantial venture backing as demand for specialized artificial intelligence roleplay and companion services expands globally.</p>
-<p>Dec 29 · <a href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
