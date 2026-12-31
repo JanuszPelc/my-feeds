@@ -3,17 +3,25 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-31T05:11:00+00:00</updated>
+  <updated>2026-12-31T05:58:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Techiavellian Explores Security Risks of OpenType Font Substitution and Clipboard Spoofing</title>
+    <link href="https://techiavellian.com/fonts-can-do-what/" rel="alternate" />
+    <id>https://techiavellian.com/fonts-can-do-what/::v242</id>
+    <published>2026-12-30T19:14:00+00:00</published>
+    <updated>2026-12-30T19:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techiavellian.com/fonts-can-do-what/">techiavellian.com</a> | <a href="https://lobste.rs/s/fzmi8w/fonts_can_do_what">lobsters</a></small></p><hr/><p>OpenType font features allow embedded substitution rules that change displayed text without altering the underlying data. While recent projects utilize this capability for privacy features like PII redaction, it also enables malicious clipboard spoofing, where copied text differs from what users see on screen.</p><p>To demonstrate these security risks, a developer created a client-side WebAssembly tool called ttf.wtf to patch fonts and swap targeted strings or regular expressions. The article notes that AI coding assistants readily helped build the tool, and advises users to carefully verify text before copying and pasting.</p><hr/><small>31 Dec 2026, 05:57 UTC | #31544</small>]]></content>
+  </entry>
   <entry>
     <title>Adrian Krebs Compiles List of Websites Offline During Holiday Season</title>
     <link href="https://www.adriankrebs.ch/blog/holiday-shutdowns/" rel="alternate" />
     <id>https://www.adriankrebs.ch/blog/holiday-shutdowns/::v242</id>
     <published>2026-12-30T19:07:00+00:00</published>
-    <updated>2026-12-30T19:07:00+00:00</updated>
+    <updated>2026-12-31T05:58:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbravertechnology.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHoliday-cybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=51117176">hacker news</a></small></p><hr/><p>Adrian Krebs has compiled a running list detailing approximately 140 organizations across 18 countries that deliberately took their online services offline or restricted access during the December 2026 and January 2027 holiday period. The shutdowns affected government portals, financial institutions, universities, and corporate websites worldwide.</p><p>While some institutions acted out of caution to protect systems against potential cyberattacks amid reduced holiday staffing, others were actively recovering from unexpected security incidents. Major disruptions included outages at the French National Assembly, various Australian government agencies, and multiple European financial service providers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbravertechnology.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHoliday-cybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 03:21 UTC | #31538</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=51117176">hacker news</a></small></p><hr/><p>Adrian Krebs has compiled a running list detailing approximately 140 organizations across 18 countries that deliberately took their online services offline or restricted access during the December 2026 and January 2027 holiday period. The shutdowns affected government portals, financial institutions, universities, and corporate websites worldwide.</p><p>While some institutions acted out of caution to protect systems against potential cyberattacks amid reduced holiday staffing, others were actively recovering from unexpected security incidents. Major disruptions included outages at the French National Assembly, various Australian government agencies, and multiple European financial service providers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbravertechnology.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHoliday-cybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 03:21 UTC | #31538 | h22</small>]]></content>
   </entry>
   <entry>
     <title>Boppreh Examines Security and Data Risks of String Manipulation</title>

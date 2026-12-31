@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Techiavellian Explores Security Risks of OpenType Font Substitution and Clipboard Spoofing</h2>
+<p>OpenType font features allow embedded substitution rules that change displayed text without altering the underlying data. While recent projects utilize this capability for privacy features like PII redaction, it also enables malicious clipboard spoofing, where copied text differs from what users see on screen.</p><p>To demonstrate these security risks, a developer created a client-side WebAssembly tool called ttf.wtf to patch fonts and swap targeted strings or regular expressions. The article notes that AI coding assistants readily helped build the tool, and advises users to carefully verify text before copying and pasting.</p>
+<p>Dec 30 · <a href="https://techiavellian.com/fonts-can-do-what/">techiavellian.com</a> | <a href="https://lobste.rs/s/fzmi8w/fonts_can_do_what">lobsters</a></p>
+<br clear="all" />
+
 <h2>Adrian Krebs Compiles List of Websites Offline During Holiday Season</h2>
 <a name="story-31538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbravertechnology.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHoliday-cybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Adrian Krebs has compiled a running list detailing approximately 140 organizations across 18 countries that deliberately took their online services offline or restricted access during the December 2026 and January 2027 holiday period. The shutdowns affected government portals, financial institutions, universities, and corporate websites worldwide.</p><p>While some institutions acted out of caution to protect systems against potential cyberattacks amid reduced holiday staffing, others were actively recovering from unexpected security incidents. Major disruptions included outages at the French National Assembly, various Australian government agencies, and multiple European financial service providers.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31407"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fimages%2Fnews%2Fu%2F1220909%2F2024%2FAndroid%2F22%2Foverview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers Peter Kálnai and Ettore Bordoni introduced "Jucheware," an ecosystem of non-adversarial corporate tools used by North Korean IT workers operating abroad. The software includes time-tracking utilities, communication applications, and VPNs that have surfaced in foreign security telemetry through the expansion of illicit employment schemes.</p><p>Analyzing binaries within these applications reveals bizarre artifacts, silent persistence mechanisms, and a lack of standard end-user license agreements. These domestic corporate tools offer a rare technical window into North Korean software engineering practices and the operational environment of state-backed remote workers evading international sanctions.</p>
 <p>Dec 28 · <a href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers">media.ccc.de</a> | <a href="https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51075346">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenSSH 10.7 Released with Numerous Security Fixes and Deprecations</h2>
-<a name="story-31402"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.shortpixel.ai%2Fspai%2Fq_lossy%2Bret_img%2Bto_auto%2Flinuxiac.com%2Fwp-content%2Fuploads%2F2024%2F07%2Fopenssh-redhat-cve.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenSSH 10.7 has been released, introducing a high volume of bug fixes and security updates resulting from community reports and automated AI-assisted scanning. The update addresses several vulnerabilities, including a remotely exploitable client-side use-after-free bug in proxy multiplexing mode and potential Kerberos authentication flaws.</p><p>The project announced plans for more frequent releases to deliver security patches more rapidly. Furthermore, version 10.7 begins deprecating protocol compression support and classical key agreement schemes to accelerate the ongoing transition toward post-quantum cryptography while mitigating lingering cryptographic vulnerabilities.</p>
-<p>Dec 28 · <a href="https://www.openssh.org/releasenotes.html">openssh.org</a> | <a href="https://lobste.rs/s/igzc2t/openssh_10_7">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51087429">hacker news</a></p>
 <br clear="all" />
 
 ---
