@@ -267,12 +267,4 @@
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900">ft.com</a></small></p><hr/><p>Amazon Leo has completed just over half of its twenty planned rocket launches for the year 2026, deploying approximately 431 satellites into space. This deployment rate leaves the burgeoning constellation significantly behind major competitors like SpaceX's Starlink, which currently operates more than eleven thousand active satellites in orbit.</p><p>The cloud giant's broadband initiative remains heavily dependent on the operational success and launch cadence of founder Jeff Bezos's aerospace firm, Blue Origin. Amazon previously secured a massive multi-launch contract with the provider, underscoring its deep reliance on the rocket developer to scale the commercial network.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHJVyH6UXIAYyidw.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>26 Dec 2026, 16:05 UTC | #31251 | t85</small>]]></content>
   </entry>
-  <entry>
-    <title>Freenet Project Releases Version 1.0</title>
-    <link href="https://freenet.org/about/news/freenet-1-0/" rel="alternate" />
-    <id>https://freenet.org/about/news/freenet-1-0/::v242</id>
-    <published>2026-12-26T13:34:00+00:00</published>
-    <updated>2026-12-27T07:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://freenet.org/about/news/freenet-1-0/">freenet.org</a> | <a href="https://news.ycombinator.com/item?id=51052051">hacker news</a></small></p><hr/><p>The Freenet project has released version 1.0 of its decentralized network, designed as a serverless replacement for the World Wide Web. Operating through a collective of user nodes that provide bandwidth and storage, the platform enables developers to deploy real-time applications whose capacity scales with network demand.</p><p>Following a year of live testing, bug fixes, and performance tuning, the 1.0 release establishes a formal commitment to application backwards compatibility. Various community-built applications, including group chats, forums, and games, are currently active on the network, with discovery facilitated through the Atlas directory service.</p><hr/><small>26 Dec 2026, 03:06 UTC | #31248 | h85</small>]]></content>
-  </entry>
 </feed>
