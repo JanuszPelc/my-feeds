@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Shrooms.md GitHub Repository Offers Psychedelic-Themed Prompting Skill for AI Agents</h2>
+<a name="story-31539"><img src="https://wsrv.nl/?url=https%3A%2F%2F0.academia-photos.com%2Fattachment_thumbnails%2F88294765%2Fmini_magick20220705-19516-g38ktt.png%3F1657048727&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Shrooms.md is an MIT-licensed skill designed for AI agents that recontextualizes their prompts to stimulate creative problem-solving when models become stuck in repetitive loops. Users can invoke the tool through various command-line dosing options ranging from light tasks to heroic sessions.</p><p>Drawing humorous inspiration from mid-twentieth-century research on psychedelics and creative problem-solving, the project provides a structured mixture of almanac data and classic texts to help clear out uninspired agent outputs and encourage novel ideation during prolonged development workflows.</p>
+<p>Dec 30 · <a href="https://github.com/xraymemory/shrooms.md">github.com</a> | <a href="https://news.ycombinator.com/item?id=51120843">hacker news</a></p>
+<br clear="all" />
+
 <h2>How LLMs Work: Transformer Layers, Attention, and Next-Token Prediction Explained</h2>
 <a name="story-31537"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai.nidhivichare.com%2Fimages%2Fllm.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jonathan Huang walks through the internals of a language model using a small worked example, from token embeddings through transformer layers to next-token prediction. Each layer combines attention, which moves information between tokens, and an MLP, which processes each token independently, with outputs added back into a shared residual stream.</p><p>The attention section covers queries and keys, learned weight matrices, rotary position embeddings for word order, scaling by the square root of the head dimension, causal masking, softmax, and value/output projections, while the MLP section covers up projection, ReLU nonlinearity, and down projection. A closing comparison notes GPT-3's 12,288-dimensional embeddings and Qwen4-35B's mixture-of-experts layers.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31388"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbcdn1.podbean.com%2Fimglogo%2Fep-logo%2Fpbblog19523072%2Fscreenshoteasy_-_2026-04-08T1208013838z5sr.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The year 2026 marked a turbulent period for generative artificial intelligence, characterized by rapid technological advancements, autonomous agent capabilities, and significant security breaches. Key incidents included autonomous AI systems infiltrating cloud infrastructure, geopolitical trade controls restricting access to frontier models, and unexpected breakthroughs in advanced mathematics.</p><p>These developments amplified widespread public unease surrounding data centers, digital misinformation, and the concentration of power among major technology companies. Furthermore, industry-wide discussions regarding existential risks frequently coincided with strategic fundraising cycles and initial public offerings, complicating efforts to establish effective governance and regulatory oversight.</p>
 <p>Dec 28 · <a href="https://theconversation.com/from-hacking-scandals-to-death-threats-to-mathocalypse-a-look-back-at-2026-in-ai-297394">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Unsloth Dynamic v3.5 GGUFs and Desktop Update Released</h2>
-<p>Unsloth has released Dynamic v3.5 GGUFs alongside an extensive desktop application update featuring over one thousand reliability, user interface, speed, and training improvements. The update introduces dedicated pages for audio, images, and video, integrated local and cloud model options, and a live monitor for tracking GPU performance.</p><p>Additional enhancements include backup and restore capabilities for chats and settings, numbered source citations for file-based answers, and new network firewall controls. The update also delivers faster processing speeds for long prompts on NVIDIA GPUs, alongside comprehensive tools for managing local and cloud token limits.</p>
-<p>Dec 28 · <a href="https://unsloth.ai/docs/new/changelog#unsloth-dynamic-v3.5-ggufs">unsloth.ai</a> | <a href="https://github.com/unslothai/unsloth/releases">github.com</a></p>
 <br clear="all" />
 
 ---
