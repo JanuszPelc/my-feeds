@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-31T07:21:00+00:00</updated>
+  <updated>2026-12-31T16:16:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Leejo Examines Payment Authentication Protocols, Liability Shifts, and Data Privacy</title>
+    <link href="https://leejo.github.io/2026/12/31/liability/" rel="alternate" />
+    <id>https://leejo.github.io/2026/12/31/liability/::v242</id>
+    <published>2026-12-31T16:16:00+00:00</published>
+    <updated>2026-12-31T16:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdocumentation.mercanet.bnpparibas.net%2Fresources%2Fimages%2Fen%2F3-d-secure%2Fliability-shift-3d-CIT.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://leejo.github.io/2026/12/31/liability/">leejo.github.io</a> | <a href="https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51132243">hacker news</a></small></p><hr/><p>In a personal essay reflecting on software design and digital security, developer Leejo examines the friction of modern hotel automation and the historical implementation of 3-D Secure payment authentication protocols. He argues that excessive data collection and poorly designed verification systems shift undue liability onto consumers.</p><p>Drawing on his past experience maintaining payment gateway integrations, the author critiques how multiple verification domains and inconsistent backend responses created consumer friction and high transaction abandonments. He contends that regulatory frameworks like GDPR should penalize unnecessary data harvesting rather than merely focusing on data protection compliance.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdocumentation.mercanet.bnpparibas.net%2Fresources%2Fimages%2Fen%2F3-d-secure%2Fliability-shift-3d-CIT.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 22:27 UTC | #31595</small>]]></content>
+  </entry>
   <entry>
     <title>China Market Regulator Issues Ten Rules to Curb Food Delivery Subsidy Competition</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition" rel="alternate" />

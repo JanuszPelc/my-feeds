@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Leejo Examines Payment Authentication Protocols, Liability Shifts, and Data Privacy</h2>
+<a name="story-31595"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdocumentation.mercanet.bnpparibas.net%2Fresources%2Fimages%2Fen%2F3-d-secure%2Fliability-shift-3d-CIT.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a personal essay reflecting on software design and digital security, developer Leejo examines the friction of modern hotel automation and the historical implementation of 3-D Secure payment authentication protocols. He argues that excessive data collection and poorly designed verification systems shift undue liability onto consumers.</p><p>Drawing on his past experience maintaining payment gateway integrations, the author critiques how multiple verification domains and inconsistent backend responses created consumer friction and high transaction abandonments. He contends that regulatory frameworks like GDPR should penalize unnecessary data harvesting rather than merely focusing on data protection compliance.</p>
+<p>Dec 31 · <a href="https://leejo.github.io/2026/12/31/liability/">leejo.github.io</a> | <a href="https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51132243">hacker news</a></p>
+<br clear="all" />
+
 <h2>China Market Regulator Issues Ten Rules to Curb Food Delivery Subsidy Competition</h2>
 <a name="story-31543"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FMZN6AQV5KBLYTDDSTQII63O5RU.jpg%3Fauth%3D39706575094962f3283203f25e9423343c1bb7297401e9bd08778bc18adbe4f8%26width%3D1920%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Following a regulatory probe, China’s State Administration for Market Regulation issued ten new provisions targeting major food delivery platforms. The regulations explicitly prohibit destructive subsidy wars, price undercutting below cost, and traffic manipulation designed to disrupt normal market pricing while harming couriers and consumers alike.</p><p>These measures aim to end prolonged and irrational competition among dominant delivery giants. By restricting aggressive discounting practices, regulators seek to restore fair market order, protect labor standards, and address corporate behaviors that severely squeeze restaurant merchants and frontline delivery workers across the country.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31377"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2F4UTRWKE364I6RBB3G3QXP4YIDQ.jpg%26w%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>U.S. defense technology startups and venture investors are bracing for potential closures and industry consolidation as they compete for limited Pentagon contracts. Despite a massive defense budget, venture-backed companies face slow capital disbursement and bureaucratic rules that heavily favor traditional defense incumbents, threatening smaller firms with collapse.</p><p>The anticipated market shakeout comes as industry leaders navigate shifting political landscapes and constrained funding flows. Pentagon officials have suggested that limiting contract accessibility to force consolidation is intentional, raising concerns among Silicon Valley-backed startups that expected immediate financial windfalls under the incoming administration.</p>
 <p>Dec 28 · <a href="https://www.politico.com/news/2026/12/27/defense-industry-fears-01227551">politico.com</a></p>
-<br clear="all" />
-
-<h2>US Removes CXMT From Pentagon Chinese Military Companies List</h2>
-<p>The United States has removed Chinese memory chipmaker ChangXin Memory Technologies (CXMT) from the Pentagon's list of companies allegedly aiding Beijing's military. The decision follows an August appeals court ruling and comes after CXMT initiated legal action against its designation earlier in the year.</p><p>Inclusion on the Section 1260H roster restricts targeted firms from various commercial pathways and signals national security risks to institutional investors. This removal marks a notable development in ongoing trade and technology disputes between Washington and Beijing regarding advanced semiconductor manufacturing capabilities.</p>
-<p>Dec 28 · <a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yw4bck/reuters_us_removes_cxmt_from_pentagons_list_of/">r/technology</a></p>
 <br clear="all" />
 
 ---
