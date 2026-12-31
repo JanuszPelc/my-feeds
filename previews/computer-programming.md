@@ -34,7 +34,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>An Evaluation of the Julia Programming Language for Scientific Computing</h2>
 <a name="story-31519"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.ofdisorder.de%2Fblogs%2F006-001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An experienced developer shares seven key reasons for adopting the Julia programming language, highlighting its code clarity, robust package management, and superior suitability for scientific computing tasks compared to traditional alternatives like C++, Python, R, and MATLAB. The author emphasizes how these features solve common workflow frustrations found in other languages.</p><p>The post explores Julia's LLVM-based performance, native multithreading, GPU parallelism, and convenience for inline command-line scripting. It notes that while proper type specification and code precompilation are necessary to minimize compilation delays, these optimization mechanisms ultimately enable execution speeds comparable to traditional low-level languages.</p>
-<p>Dec 30 · <a href="https://blog.ofdisorder.de/blogs/006.html">blog.ofdisorder.de</a> | <a href="https://lobste.rs/s/hmqabp/why_i_love_julia">lobsters</a></p>
+<p>Dec 30 · <a href="https://blog.ofdisorder.de/blogs/006.html">blog.ofdisorder.de</a> | <a href="https://lobste.rs/s/hmqabp/why_i_love_julia">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51116563">hacker news</a></p>
 <br clear="all" />
 
 <h2>Matthew Sanabria Moves Personal Projects Off GitHub</h2>
