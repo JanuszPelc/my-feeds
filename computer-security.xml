@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Adrian Krebs Compiles List of Websites Offline During Holiday Season</title>
+    <link href="https://www.adriankrebs.ch/blog/holiday-shutdowns/" rel="alternate" />
+    <id>https://www.adriankrebs.ch/blog/holiday-shutdowns/::v242</id>
+    <published>2026-12-30T19:07:00+00:00</published>
+    <updated>2026-12-30T19:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbravertechnology.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHoliday-cybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=51117176">hacker news</a></small></p><hr/><p>Adrian Krebs has compiled a running list detailing approximately 140 organizations across 18 countries that deliberately took their online services offline or restricted access during the December 2026 and January 2027 holiday period. The shutdowns affected government portals, financial institutions, universities, and corporate websites worldwide.</p><p>While some institutions acted out of caution to protect systems against potential cyberattacks amid reduced holiday staffing, others were actively recovering from unexpected security incidents. Major disruptions included outages at the French National Assembly, various Australian government agencies, and multiple European financial service providers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbravertechnology.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHoliday-cybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 03:21 UTC | #31538</small>]]></content>
+  </entry>
+  <entry>
     <title>Boppreh Examines Security and Data Risks of String Manipulation</title>
     <link href="https://boppreh.com/strings" rel="alternate" />
     <id>https://boppreh.com/strings::v242</id>

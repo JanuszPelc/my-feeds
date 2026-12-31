@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>How LLMs Work: Transformer Layers, Attention, and Next-Token Prediction Explained</h2>
+<a name="story-31537"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai.nidhivichare.com%2Fimages%2Fllm.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Jonathan Huang walks through the internals of a language model using a small worked example, from token embeddings through transformer layers to next-token prediction. Each layer combines attention, which moves information between tokens, and an MLP, which processes each token independently, with outputs added back into a shared residual stream.</p><p>The attention section covers queries and keys, learned weight matrices, rotary position embeddings for word order, scaling by the square root of the head dimension, causal masking, softmax, and value/output projections, while the MLP section covers up projection, ReLU nonlinearity, and down projection. A closing comparison notes GPT-3's 12,288-dimensional embeddings and Qwen4-35B's mixture-of-experts layers.</p>
+<p>Dec 30 · <a href="https://www.jonathanlhuang.com/llms/">jonathanlhuang.com</a> | <a href="https://news.ycombinator.com/item?id=51120884">hacker news</a></p>
+<br clear="all" />
+
 <h2>SpaceX Used Anthropic Models to Train Grok Chatbot</h2>
 <a name="story-31513"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.numerama.com%2Fwp-content%2Fuploads%2F2026%2F05%2F1-8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Engineers at SpaceX covertly used artificial intelligence models developed by Anthropic to train the Grok chatbot for over a year. After discovering the unauthorized use, Anthropic raised the issue with leadership and cut off access to the technology for employees at both SpaceX and Tesla.</p><p>The dispute follows earlier tensions regarding computing-lease agreements and infrastructure sharing between the companies. This revelation highlights intense competition and friction within the artificial intelligence sector, as major developers increasingly scrutinize how competitors acquire data and training resources to build advanced conversational systems.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Unsloth Dynamic v3.5 GGUFs and Desktop Update Released</h2>
 <p>Unsloth has released Dynamic v3.5 GGUFs alongside an extensive desktop application update featuring over one thousand reliability, user interface, speed, and training improvements. The update introduces dedicated pages for audio, images, and video, integrated local and cloud model options, and a live monitor for tracking GPU performance.</p><p>Additional enhancements include backup and restore capabilities for chats and settings, numbered source citations for file-based answers, and new network firewall controls. The update also delivers faster processing speeds for long prompts on NVIDIA GPUs, alongside comprehensive tools for managing local and cloud token limits.</p>
 <p>Dec 28 · <a href="https://unsloth.ai/docs/new/changelog#unsloth-dynamic-v3.5-ggufs">unsloth.ai</a> | <a href="https://github.com/unslothai/unsloth/releases">github.com</a></p>
-<br clear="all" />
-
-<h2>OpenAI GPT-6 Astra Reaches Benchmark Milestones on ARC-AGI-3</h2>
-<p>OpenAI's GPT-6 Astra achieved significant progress on the ARC-AGI-3 benchmark, an interactive puzzle-style test created by researcher François Chollet to evaluate artificial intelligence problem-solving skills. High scores on the benchmark rose dramatically from 0.5 percent following its March launch to near-complete mastery upon the model's release.</p><p>The ARC-AGI-3 benchmark presents grid-based games without explicit instructions, rules, or stated goals, challenging systems to adapt dynamically. While these dramatic performance gains highlight rapid advancements in frontier reasoning capabilities, independent reviewers continue to debate the broader implications and limitations of such puzzle-based evaluations.</p>
-<p>Dec 27 · <a href="https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share">nytimes.com</a> | <a href="https://arcprize.org/blog/astra">arcprize.org</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Donald Trump Signs Legislation Banning Prediction Market Death Bets</h2>
+<a name="story-31518"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdzilla.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fimage-200-683x1024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>President Donald Trump signed bipartisan legislation banning prediction markets from offering financial contracts tied to terrorism, assassination, war, U.S. military operations, or an individual's death. The measure passed both the House and Senate unanimously, aiming to prevent individuals from profiting off tragedies or utilizing classified information.</p><p>Formally designated as the DEATH BETS Act, the law prohibits entities registered with the Commodity Futures Trading Commission from listing such wagers. While the agency previously possessed broad authority to restrict controversial contracts, the legislation codifies these limits and adds a specific statutory ban on death-related speculation.</p>
+<p>Dec 30 · <a href="https://www.politico.com/news/2026/12/30/trump-signs-ban-on-prediction-market-death-bets-01231024">politico.com</a></p>
+<br clear="all" />
+
 <h2>Russia Warns Elon Musk Over SpaceX Starlink Use in Ukraine</h2>
 <a name="story-31490"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cnn.com%2Fapi%2Fv1%2Fimages%2Fstellar%2Fprod%2F240325200900-npw-musk-starlink-russia.jpg%3Fc%3D16x9%26q%3Dw_1280%2Cc_fill&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Russia warned SpaceX founder Elon Musk in late summer that the company's Starlink satellites would become legitimate military targets if Ukraine continued using them for offensive strikes behind front lines. The warning highlights the growing geopolitical influence and vulnerability of commercial satellite networks in modern warfare.</p><p>As the dominant provider of satellite internet, SpaceX has frequently navigated complex diplomatic and military pressures since the war began. Musk has occasionally clashed with the Pentagon and world leaders while maintaining vital communication infrastructure for Ukrainian forces across the conflict zone.</p>
@@ -84,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>United States Launches Military Strikes Against Cuba</h2>
 <p>The United States military launched precision airstrikes against targets in Havana, Cuba, focusing on military facilities and naval infrastructure associated with the nation's drone and missile programs. President Donald Trump described the military operation as a complete success, while Cuban authorities condemned the action as an unprovoked escalation.</p><p>The strikes mark a dramatic escalation in geopolitical tensions between Washington and Havana following weeks of mounting military pressure. Lawmakers offered mixed reactions in Congress, and international observers expressed concern over potential further armed conflicts as the administration signaled that additional operations remain possible.</p>
 <p>Dec 28 · <a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51084326">hacker news</a></p>
-<br clear="all" />
-
-<h2>China Cuts Thousands of Arts Degrees in Shift Toward Artificial Intelligence and Tech Majors</h2>
-<a name="story-31342"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2024%2F09%2F1200%2F675%2Fus-china.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>China’s Ministry of Education has phased out more than 12,000 university degrees over the past five years, disproportionately cutting arts, humanities, and foreign language programs. The sweeping higher education overhaul aims to redirect student enrollment toward artificial intelligence, robotics, quantum computing, and advanced manufacturing to support national strategic priorities.</p><p>While policymakers view the top-down restructuring as essential for competing in the global technology race and boosting economic growth, critics and educators warn the narrow focus risks undermining critical thinking and cultural heritage. Universities are rapidly introducing interdisciplinary AI majors, even as youth unemployment remains high and questions persist about job absorption.</p>
-<p>Dec 28 · <a href="https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk">cnn.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yuhgnz/if_you_fear_ai_will_kill_arts_degrees_youll_hate/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=51070001">hacker news</a></p>
 <br clear="all" />
 
 ---
