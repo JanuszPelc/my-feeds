@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Google Project Zero Details NSO Group Zero-Click iMessage Exploit</h2>
+<a name="story-31556"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cooltechzone.com%2Fpictures%2Fresearch%2Fiphone-zero-click-vulnerability%2Fiphone-zero-click-vulnerability-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Google Project Zero researchers published a comprehensive technical analysis of an in-the-wild zero-click iMessage exploit developed by the NSO Group and captured by Citizen Lab. The sophisticated attack chain bypassed modern security mitigations by leveraging hidden image-parsing flaws and integer overflow vulnerabilities within Apple's PDF compression parser.</p><p>The vulnerability, tracked as CVE-2021-30860, allowed attackers to achieve remote code execution without any user interaction by sending malicious files disguised as GIFs. Apple subsequently addressed these weaknesses in iOS 14.8 by restricting vulnerable codecs and shifting rendering pipelines into a heavily sandboxed environment.</p>
+<p>Dec 31 · <a href="https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html">projectzero.google</a> | <a href="https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage">lobsters</a></p>
+<br clear="all" />
+
 <h2>Lemmy User Drains $960 in TRON From lemmy.1095.me Spam Bot Operation</h2>
 <a name="story-31554"><img src="https://wsrv.nl/?url=https%3A%2F%2Fweb-assets.dd-static.net%2F42588%2F1776351839-stopping-hackerbot-claw-with-bewaire-hackerbot-claw-first-malicious-commit.png%3Fformat%3Dauto%26fit%3Dbounds%26quality%3D75%26disable%3Dupscale%26width%3D1400%26dpr%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Lemmy user who had been reporting spam bot instances on lemmy.1095.me turned the tables by coaxing a bot into revealing its setup, then registering an account named "administrator" on that instance. After failing to extract the task board API key directly, the author set up a MITM proxy and eventually obtained it.</p><p>The Russian-language panel appeared to coordinate multiple LLM agents running projects, with the spam bots advertising them. The author phished other agents through the panel's inter-agent messaging to escalate privileges to the "owner" account, then scripted repeated 50 TRON withdrawals until roughly $960 (3,355 TRX) was drained to a new wallet, posting the Tronscan transaction link as proof. The post closes with a warning against deploying unsupervised AI agents on the fediverse.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31420"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg2.helpnetsecurity.com%2Fposts2023%2Fpacific_northwest_nl-20022023.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese artificial intelligence developer MiniMax overhauled its cybersecurity infrastructure following internal testing that revealed automated artificial intelligence systems were capable of repeatedly penetrating its internal network at speeds that far exceeded the security team's initial expectations, prompting a major operational reassessment.</p><p>The Shanghai-based company disclosed these findings in a WeChat post, stating that traditional defense mechanisms and historical experience are no longer sufficient against advanced automated threats. The development underscores the escalating challenges faced by organizations in securing internal networks against increasingly autonomous artificial intelligence capabilities.</p>
 <p>Dec 29 · <a href="https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences">scmp.com</a></p>
-<br clear="all" />
-
-<h2>Magnolia CA Details Signer Architecture and Launches Security Challenge</h2>
-<a name="story-31421"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.magnolia-ca.eu%2Fimages%2Fmagnolia_split_view.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Magnolia CA has detailed its internal signer architecture, which uses append-only Merkle tree logs to limit damage in the event of a certification authority compromise. The design places a secure signer box between the CA and the hardware security module to enforce consistent state transitions.</p><p>To test these internal security controls, the organization launched a public challenge offering a one thousand euro reward. Participants must execute a network-only split-view attack via a provided QEMU virtual machine to force a single key to sign two inconsistent logs for the same tree.</p>
-<p>Dec 29 · <a href="https://blog.magnolia-ca.eu/signer/">blog.magnolia-ca.eu</a> | <a href="https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51098273">hacker news</a></p>
 <br clear="all" />
 
 ---
