@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/computer-programming.png" width="28" align="texttop" /> &nbsp;Ladybird Web Browser Releases Windows Alpha</h2>
+<a name="story-31535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpiunikaweb.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fladybird-browser-mac-photo.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Ladybird web browser project has released its alpha version for Windows, starting with version 2026.53.0. This native x64 build features Direct3D rendering, GPU-accelerated video decoding, a sandboxed web content environment, and integration with Windows services like spell checking and media controls.</p><p>While originally planned for a later date, user demand prompted the developers to prioritize the Windows port alongside existing macOS and Linux builds. Because it is the newest version, developers expect unique bugs and encourage users to submit crash reports and broken-site notifications through the browser's built-in reporting tools.</p>
+<p>Dec 31 · <a href="https://ladybird.org/posts/windows-alpha/">ladybird.org</a> | <a href="https://news.ycombinator.com/item?id=51120999">hacker news</a></p>
+<br clear="all" />
+
 <h2><img src="../images/computer-security.png" width="28" align="texttop" /> &nbsp;NSA Identifies Cryptographic Algorithms Vulnerable to AI-Assisted Discoveries</h2>
 <a name="story-31528"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-4-carbon-neon-cryptanalysis-safeguards-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. National Security Agency publicly identified specific cryptographic algorithms it considers vulnerable to emerging AI-assisted cryptanalysis threats, explicitly targeting widely used curves like P-256 and Ed25519, while urging national security system owners to accelerate their transition to modern post-quantum cryptography standards.</p><p>This advisory follows weeks of industry speculation regarding how advanced computational techniques might undermine standard encryption methods currently deployed across global digital infrastructure. Officials emphasize that inventorying systems and phasing out legacy choices remain critical to securing sensitive data against sophisticated future adversaries.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-31392"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.esecuritysolutions.com%2Fwp-content%2Fuploads%2F2018%2F07%2FRise-of-Sofware-Supply-Chain-attacks-square-corners.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researchers at Lava discovered a zero-day vulnerability that compromised Ansible Galaxy's production infrastructure on December 26, 2026. The breach exposes organizations to potential software supply chain attacks through malicious updates distributed via trusted collections downloaded since early December, prompting Red Hat to take the public registry offline.</p><p>Because infrastructure automation tools operate with high privileges across servers, networks, and cloud environments, compromised collections pose severe enterprise risks. Organizations that downloaded collections since December 7 are advised to verify collection integrity using checksums or signatures, preserve build logs, and review automated deployment pipelines.</p>
 <p>Dec 29 · <a href="https://lava.security/blog/ansible-galaxy-compromise">lava.security</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yvsomh/lava_research_team_uncovers_major_breach_of/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=51090466">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;OpenAI Adds Live iPhone and iPad App Previews to Codex Cloud</h2>
-<a name="story-31389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswhan0329.github.io%2Fcodex-101%2Fimages%2Fcodex_IDE.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has integrated live iPhone and iPad app previews into Codex Cloud, allowing users to describe, test, and modify applications directly through ChatGPT on mobile devices without requiring immediate Mac interaction.</p><p>While the browser-based previews support a subset of SwiftUI for rapid prototyping, developers still require a Mac running Xcode to fully build, sign, and install native applications onto physical iOS devices.</p>
-<p>Dec 29 · <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">9to5mac.com</a> | <a href="https://help.openai.com/en/articles/20001545-using-codex-cloud">help.openai.com</a></p>
 <br clear="all" />
 
 ---
