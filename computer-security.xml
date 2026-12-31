@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Woolworths Reports $1bn in Lost Sales Following Cyber Attacks</title>
+    <link href="https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks" rel="alternate" />
+    <id>https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks::v242</id>
+    <published>2026-12-31T04:16:00+00:00</published>
+    <updated>2026-12-31T04:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F40fe377a233d24e51a9ea1e7ef0a5ce7%3Fimpolicy%3Dwcms_watermark_news%26cropH%3D2081%26cropW%3D3700%26xPos%3D0%26yPos%3D193%26width%3D862%26height%3D485%26imformat%3Dgeneric&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks">theguardian.com</a></small></p><hr/><p>Woolworths announced that two recent cyber-attacks resulted in approximately $1 billion in lost sales between 8 and 30 December. The incidents compromised customer databases, forced online shopping services offline, disrupted internal distribution systems, and led to the temporary suspension of a facial recognition trial across its network.</p><p>Concurrently, department store David Jones temporarily paused gift card and reward point redemptions following suspected fraudulent activity involving unauthorized third-party sales. Additionally, Equifax Australia investigated an unauthorized access incident affecting individual credit files using stolen credentials assigned to a lending customer, prompting increased security warnings.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F40fe377a233d24e51a9ea1e7ef0a5ce7%3Fimpolicy%3Dwcms_watermark_news%26cropH%3D2081%26cropW%3D3700%26xPos%3D0%26yPos%3D193%26width%3D862%26height%3D485%26imformat%3Dgeneric&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 14:24 UTC | #31541 | t77</small>]]></content>
+  </entry>
+  <entry>
     <title>Google Project Zero Details NSO Group Zero-Click iMessage Exploit</title>
     <link href="https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html" rel="alternate" />
     <id>https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html::v242</id>
