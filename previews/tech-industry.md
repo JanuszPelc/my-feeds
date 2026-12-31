@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Snap Inc. Reaches Settlement With State Attorneys General Over Teen Safety</h2>
+<p>Snap Inc. agreed to a settlement with a bipartisan coalition of state attorneys general to resolve a child safety lawsuit. The company will pay hundreds of millions of dollars over eight years and implement stricter product safeguards, including enhanced parental controls, time limits, and default quiet hours for teen accounts.</p><p>The agreement follows a massive settlement by Meta earlier in the year and marks a turning point for social media platforms facing regulatory scrutiny over youth mental health. Snap's deal includes specific messaging changes, such as a default seven-day chat retention period for minors, while other tech companies face similar pending litigation.</p>
+<p>Dec 30 · <a href="https://www.axios.com/2026/12/30/snap-meta-social-media-settlement">axios.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>Intel Discusses Technology Access and Investment with Startup RosaicLabs</h2>
 <a name="story-31505"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FTJLI5SNDBFOJPDT4FMK2F4MZJ4.jpg%3Fauth%3D29e00a6b299464ba96a6dda697f2d722cd78c5b89fb2ba5cdd132abfbc1dfc52%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Intel has discussed investing in data center CPU startup RosaicLabs and plans to provide the firm with access to proprietary chip technology. The move is intended to assist the early-stage developer with its custom processor design efforts.</p><p>The arrangement involves sharing Atom-class x86 processor technology and RTL code to help the startup build custom chips. The partnership connects Intel CEO Lip-Bu Tan with a venture tied to a frequent co-investor, raising questions regarding governance and oversight.</p>
@@ -85,12 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31438"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-images-1.medium.com%2Fmax%2F1600%2F0%2AfZUw5AxzCFPil3Ip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developers have historically commanded high salaries and perks because of labor scarcity and massive software profit margins, but employers have maintained control by preventing collective organization. Companies are now weaponizing LLM-generated code and agentic development workflows to erode developer leverage and pursue a lights-out software factory.</p><p>Many tech workers and observers enthusiastically promote these tools despite standing to gain nothing from the success of AI companies. This phenomenon reflects a broader systemic trap where workers accept the illusion of control and productivity gains while capitalists systematically dismantle the remaining foundations of labor power.</p>
 <p>Dec 29 · <a href="https://foal.neocities.org/post/llm_programming">foal.neocities.org</a> | <a href="https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51092087">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ant Group-Backed Robotics Startup Robbyant Raises $840 Million in Series A</h2>
-<a name="story-31406"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.i-scmp.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fog_image_scmp_generic%2Fpublic%2Fd8%2Fimages%2Fcanvas%2F2026%2F07%2F07%2F8288fa1b-cb36-421f-80f6-bce7f9a06388_dcd8527d.jpg%3Fitok%3DKkvPqRY2%26v%3D1783423830&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chinese humanoid robotics startup Robbyant, founded by Ant Group in 2024, has raised 6 billion yuan, approximately $840 million, in a Series A financing round. The company plans to use the capital to accelerate the research and development of its embodied foundation models and drive commercialization.</p><p>The massive funding round highlights strong investor interest in artificial intelligence and robotics hardware in China. Robbyant intends to focus on building advanced general-purpose cognitive systems for robots, positioning itself as a major competitor in the rapidly growing embodied intelligence sector backed by major corporate technology players.</p>
-<p>Dec 29 · <a href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/">reuters.com</a></p>
 <br clear="all" />
 
 ---

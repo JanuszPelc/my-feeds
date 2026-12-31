@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Josef Bacik Proposes Seals for Linux File Descriptors</title>
+    <link href="https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/" rel="alternate" />
+    <id>https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/::v242</id>
+    <published>2026-12-30T18:55:00+00:00</published>
+    <updated>2026-12-30T18:55:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lwn.net/ml/all/20261218-b4-ofd-seals-v3-0-93593b025d9b@bacik.io">lwn.net</a> | <a href="https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached">lobsters</a></small></p><hr/><p>Josef Bacik has proposed a new Linux kernel mechanism allowing processes to attach security seals to file descriptors. These seals restrict subsequent actions such as reopening files via proc, modifying access flags, running certain ioctl calls, or altering socket connections, thereby preventing unintended privilege escalation when descriptors are passed between processes.</p><p>The feature complements Bacik’s container cells proposal. While earlier iterations utilized a dedicated fcntl operation, the third version integrates seal requests directly into the openat2 system call via an expanded open_how structure. Although the proposal remains under active discussion and faces minor overhead concerns, it has garnered generally supportive community feedback.</p><hr/><small>31 Dec 2026, 00:49 UTC | #31532</small>]]></content>
+  </entry>
+  <entry>
     <title>Chris Curry, Acorn Computers Co-founder Behind the BBC Micro, Dies Aged 80</title>
     <link href="https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary" rel="alternate" />
     <id>https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary::v242</id>
