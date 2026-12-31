@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-31T10:24:00+00:00</updated>
+  <updated>2026-12-31T12:01:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Fujian Normal University Researchers Reconstruct 500 Years of Earth Rotation Using Tree Rings</title>
+    <link href="https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/" rel="alternate" />
+    <id>https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/::v242</id>
+    <published>2026-12-31T12:01:00+00:00</published>
+    <updated>2026-12-31T12:01:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fatmosphere%2Fatmosphere-11-01082%2Farticle_deploy%2Fhtml%2Fimages%2Fatmosphere-11-01082-g002.png%3F1602402145&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/">404media.co</a> | <a href="https://www.sciencedirect.com/science/article/pii/S0921818126005254">sciencedirect.com</a></small></p><hr/><p>Researchers from Fujian Normal University analyzed global tree rings dating back 500 years to reconstruct historical variations in Earth’s rotation rate. The study reveals an unprecedented increase in rotational instability and seasonal length-of-day fluctuations, particularly since the late twentieth century, linking these shifts to accelerated climate change.</p><p>Vegetation cover affects surface roughness and atmospheric momentum, allowing tree rings from wind-dominated regions to serve as indirect proxies for planetary spin. Extreme climate events like El Niño and long-term warming trends align with widening seasonal gaps, posing potential challenges for modern precision timekeeping and navigation systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fatmosphere%2Fatmosphere-11-01082%2Farticle_deploy%2Fhtml%2Fimages%2Fatmosphere-11-01082-g002.png%3F1602402145&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 17:07 UTC | #31564</small>]]></content>
+  </entry>
   <entry>
     <title>How Animals Use Natural Antifreeze Proteins to Survive Extreme Cold</title>
     <link href="https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883" rel="alternate" />
