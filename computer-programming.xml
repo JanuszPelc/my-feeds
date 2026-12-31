@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Doug Moen on Open Source Limitations, Curv, and STEPS</title>
+    <link href="https://alexalejandre.com/interviews/doug-moen/" rel="alternate" />
+    <id>https://alexalejandre.com/interviews/doug-moen/::v242</id>
+    <published>2026-12-31T14:13:00+00:00</published>
+    <updated>2026-12-31T14:13:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://alexalejandre.com/interviews/doug-moen/">alexalejandre.com</a> | <a href="https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen">lobsters</a></small></p><hr/><p>In an interview with Alex Alejandre, programmer Doug Moen discusses the limitations of open source software, arguing that modern codebases are too complex for individual users to fully comprehend or modify. He shares his vision for a simplified, document-oriented personal computing environment inspired by Alan Kay’s STEPS project.</p><p>Moen also created Curv, a programming language for generating mathematical art and 3D-printable models using ideas from APL and K. Beyond computing, he explores consciousness and mental self-regulation through Buddhist jhana meditation techniques, drawing parallels between reprogramming one's brain and controlling software operating systems.</p><hr/><small>31 Dec 2026, 19:52 UTC | #31586</small>]]></content>
+  </entry>
+  <entry>
     <title>Hundred Rabbits Details Permacomputing Principles</title>
     <link href="https://100r.co/site/permacomputing_101.html" rel="alternate" />
     <id>https://100r.co/site/permacomputing_101.html::v242</id>

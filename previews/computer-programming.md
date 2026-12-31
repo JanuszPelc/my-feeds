@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Doug Moen on Open Source Limitations, Curv, and STEPS</h2>
+<p>In an interview with Alex Alejandre, programmer Doug Moen discusses the limitations of open source software, arguing that modern codebases are too complex for individual users to fully comprehend or modify. He shares his vision for a simplified, document-oriented personal computing environment inspired by Alan Kay’s STEPS project.</p><p>Moen also created Curv, a programming language for generating mathematical art and 3D-printable models using ideas from APL and K. Beyond computing, he explores consciousness and mental self-regulation through Buddhist jhana meditation techniques, drawing parallels between reprogramming one's brain and controlling software operating systems.</p>
+<p>Dec 31 · <a href="https://alexalejandre.com/interviews/doug-moen/">alexalejandre.com</a> | <a href="https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen">lobsters</a></p>
+<br clear="all" />
+
 <h2>Hundred Rabbits Details Permacomputing Principles</h2>
 <a name="story-31580"><img src="https://wsrv.nl/?url=https%3A%2F%2F100r.ca%2Fmedia%2Fcontent%2Fblog%2Fper101_063.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Devine of the Hundred Rabbits design studio details permacomputing principles in a talk transcript from Critical Signals 2025. Operating entirely from secondhand devices aboard an 1982 sailboat powered by solar panels, the studio explores how modern technology aggressively conflicts with sustainable nomadic living and ecological limits.</p><p>The framework divides permacomputing into three adaptation stages based on resource availability: frugal, salvage, and collapse computing. Emphasizing the value of absence, the presentation argues for eliminating inappropriate technologies, stopping the production of unrepairable hardware, and returning to tools that foster human independence rather than systemic dependence.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31454"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b9982e-e864-463b-8f63-ac370aeffbfa_1600x887.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software development has historically relied on piling on layers of abstraction to manage growing complexity and system scale. However, the rise of artificial intelligence agents now makes it cost-effective to skip these heavy layers or build custom, lower-level implementations tailored directly to specific project needs.</p><p>Industry projects are already beginning to shed complex abstractions, such as runtime layers and large libraries, in favor of streamlined code or lower-level optimizations. As compute costs rise, this trend is expected to accelerate, pushing engineers to rethink traditional architectures and drive a new wave of software performance and innovation.</p>
 <p>Dec 29 · <a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers">serce.me</a> | <a href="https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51105149">hacker news</a></p>
-<br clear="all" />
-
-<h2>Peter Saxton Details Development of Statically Typed Shell for EYG</h2>
-<a name="story-31446"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcrowdhailer.me%2F2026-12-29%2Fstatically-typed-shell%2Fshare.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer Peter Saxton is building a statically typed, structurally edited shell for the experimental programming language EYG. He argues that traditional shell environments frequently lack tests and execute destructive actions, making static typing, real-time type-checking, and robust autocomplete vital for everyday reliability.</p><p>Unlike standard languages that type-check entire applications at once, the EYG shell handles persistent scope by reusing values from previous executions. Utilizing structural typing and extensible tagged unions, the environment dynamically narrows types and infers fields without requiring cumbersome explicit annotations from the programmer.</p>
-<p>Dec 29 · <a href="https://crowdhailer.me/2026-12-29/statically-typed-shell/">crowdhailer.me</a> | <a href="https://lobste.rs/s/dcizs5/building_statically_typed_shell">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51103200">hacker news</a></p>
 <br clear="all" />
 
 ---
