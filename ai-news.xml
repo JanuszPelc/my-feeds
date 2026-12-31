@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2026-12-31T12:45:00+00:00</updated>
+  <updated>2026-12-31T12:56:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -29,9 +29,9 @@
     <link href="https://www.jonathanlhuang.com/llms/" rel="alternate" />
     <id>https://www.jonathanlhuang.com/llms/::v242</id>
     <published>2026-12-30T19:06:00+00:00</published>
-    <updated>2026-12-31T08:49:00+00:00</updated>
+    <updated>2026-12-31T12:56:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fai.nidhivichare.com%2Fimages%2Fllm.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.jonathanlhuang.com/llms/">jonathanlhuang.com</a> | <a href="https://news.ycombinator.com/item?id=51120884">hacker news</a></small></p><hr/><p>Jonathan Huang walks through the internals of a language model using a small worked example, from token embeddings through transformer layers to next-token prediction. Each layer combines attention, which moves information between tokens, and an MLP, which processes each token independently, with outputs added back into a shared residual stream.</p><p>The attention section covers queries and keys, learned weight matrices, rotary position embeddings for word order, scaling by the square root of the head dimension, causal masking, softmax, and value/output projections, while the MLP section covers up projection, ReLU nonlinearity, and down projection. A closing comparison notes GPT-3's 12,288-dimensional embeddings and Qwen4-35B's mixture-of-experts layers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fai.nidhivichare.com%2Fimages%2Fllm.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 03:17 UTC | #31537 | h65</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.jonathanlhuang.com/llms/">jonathanlhuang.com</a> | <a href="https://news.ycombinator.com/item?id=51120884">hacker news</a></small></p><hr/><p>Jonathan Huang walks through the internals of a language model using a small worked example, from token embeddings through transformer layers to next-token prediction. Each layer combines attention, which moves information between tokens, and an MLP, which processes each token independently, with outputs added back into a shared residual stream.</p><p>The attention section covers queries and keys, learned weight matrices, rotary position embeddings for word order, scaling by the square root of the head dimension, causal masking, softmax, and value/output projections, while the MLP section covers up projection, ReLU nonlinearity, and down projection. A closing comparison notes GPT-3's 12,288-dimensional embeddings and Qwen4-35B's mixture-of-experts layers.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fai.nidhivichare.com%2Fimages%2Fllm.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 03:17 UTC | #31537 | h70</small>]]></content>
   </entry>
   <entry>
     <title>SpaceX Used Anthropic Models to Train Grok Chatbot</title>
