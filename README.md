@@ -62,7 +62,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 
 <h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;Mustafa Suleyman Outlines 15 AI Predictions for 2027</h2>
 <p>Microsoft AI CEO Mustafa Suleyman published a list of 15 predictions for AI in 2027, headlined by the claim that frontier labs will pull ahead with roughly 100x more compute than rivals, that recursive self-improvement could trigger an "intelligence takeoff," and that open-weight models will fall behind. Coverage of the post says the list also forecasts AI surpassing every human by the end of 2027.</p><p>Elsewhere in the list, Suleyman predicts AI could automate most digital knowledge-worker tasks by August 2027, more than 100,000 humanoid robots shipping that year, and frontier training runs costing tens of billions, possibly $100 billion. Other items include AI beating doctors at diagnosis, an industry slowdown, agents running companies, difficulty switching systems off, and a push for AI rights.</p>
-<p>Dec 30 · <a href="https://x.com/mustafasuleyman/status/2137942334503370810">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yx4tsu/mustafa_suleyman_microsoft_ai_15_predictions_for/">r/singularity</a></p>
+<p>Dec 30 · <a href="https://x.com/mustafasuleyman/status/2137942334503370810">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yx4tsu/mustafa_suleyman_microsoft_ai_15_predictions_for/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=51135083">hacker news</a></p>
 <br clear="all" />
 
 <h2><img src="images/tech-industry.png" width="28" align="texttop" /> &nbsp;Oracle Arranges Up to $15.7B Loan From Broadcom to Buy OpenAI&#x27;s Jalapeño Chips</h2>
