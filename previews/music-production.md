@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Peter Semiletov Releases Drumlabooh v15.0 for Windows and Linux</h2>
+<a name="story-31573"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fv15.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Peter Semiletov has released version 15.0 of Drumlabooh, a free and open-source VST3 and LV2 drum machine plugin for Windows and Linux. The update introduces a new Tabla drumkit mapped for two-handed playing and replaces the previous velocity toggle with a continuous velocity sensitivity slider.</p><p>Additional improvements include drag-and-drop support for loading drumkit folders directly onto the plugin interface, a rewritten stereo mixer engine to match the multichannel version, and updated internal digital signal processing. The release also adds a graphical installer for Linux alongside configuration options for scanning Hydrogen and SFZ kits.</p>
+<p>Dec 31 · <a href="https://www.kvraudio.com/news/peter-semiletov-updates-drumlabooh-free-open-source-vst3-lv2-to-v15-0-for-windows-and-linux-70930?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70930">kvraudio.com</a> | <a href="https://psemiletov.github.io/drumlabooh/news.html">psemiletov.github.io</a></p>
+<br clear="all" />
+
 <h2>Soulless Music Data Shows Spotify AI Artists Lost 66% of Listeners in Six Months</h2>
 <a name="story-31550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.soullessmusic.com%2Fmedia%2Fartists%2Fmikeeysmind.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An analysis tracking nineteen prominent AI-generated music acts on Spotify reveals a combined sixty-six percent drop in monthly listeners between June and December 2026. Although several of these virtual projects achieved notable chart placements during the same period, overall audience engagement declined sharply across multiple genres.</p><p>The decline coincides with platform policy shifts, including Deezer deploying artificial intelligence filters and Spotify removing automated spam recommendations. Established acts relying on covers of familiar songs or prior commercial histories fared better than anonymous profiles, while industry critics continue raising concerns regarding fraudulent streaming and cultural representation.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <h2>iZotope Japan Offers Trash Distortion Plugin Free for Limited Time</h2>
 <p>iZotope Japan is offering its full desktop distortion plugin, Trash, as a free download for users in Japan. The promotion runs until January 3, 2027, or until the allotted license pool is exhausted, marking the first time the paid software has been made entirely free in the region.</p><p>Normally valued at around 16,200 yen, the software features multiple distortion types and an XY pad for creative sound mangling. This year-end campaign follows previous promotional giveaways by the developer, though earlier events typically focused on older iterations like Trash 2 or stripped-back free tiers.</p>
 <p>Dec 28 · <a href="https://bedroomproducersblog.com/2026/12/28/izotope-japan-trash-free/">bedroomproducersblog.com</a></p>
-<br clear="all" />
-
-<h2>Sergree Releases Matchering 2.1 Browser-Based Audio Mastering Tool</h2>
-<a name="story-31397"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FBenjamin-Rosseaux-launches-.masterknecht-a-free-browser-based-PWA-tool-for-automatic-audio-mastering-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sergree has released Matchering 2.1.0 and Matchering Web 1.0.0, introducing a free, open-source audio mastering tool that runs directly in desktop web browsers using WebAssembly. Users can drop an unmastered mix and up to three reference tracks into the browser interface, where the application automatically matches loudness, tonal balance, and stereo width.</p><p>The updated platform allows musicians to compare the original mix with the mastered output before downloading 16-bit or 24-bit WAV files. Version 2.1.0 also adds adjustable EQ strength, built-in command-line tools, and browser-saved reference profiles that streamline batch album mastering via local installations using uvx or Docker.</p>
-<p>Dec 28 · <a href="https://www.kvraudio.com/news/sergree-releases-matchering-2-1---free-audio-mastering-in-your-browser-70858?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70858">kvraudio.com</a> | <a href="https://sergree.github.io/matchering/">sergree.github.io</a></p>
 <br clear="all" />
 
 ---

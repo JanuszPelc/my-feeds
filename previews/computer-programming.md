@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Hundred Rabbits Details Permacomputing Principles</h2>
+<a name="story-31580"><img src="https://wsrv.nl/?url=https%3A%2F%2F100r.ca%2Fmedia%2Fcontent%2Fblog%2Fper101_063.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Devine of the Hundred Rabbits design studio details permacomputing principles in a talk transcript from Critical Signals 2025. Operating entirely from secondhand devices aboard an 1982 sailboat powered by solar panels, the studio explores how modern technology aggressively conflicts with sustainable nomadic living and ecological limits.</p><p>The framework divides permacomputing into three adaptation stages based on resource availability: frugal, salvage, and collapse computing. Emphasizing the value of absence, the presentation argues for eliminating inappropriate technologies, stopping the production of unrepairable hardware, and returning to tools that foster human independence rather than systemic dependence.</p>
+<p>Dec 31 · <a href="https://100r.co/site/permacomputing_101.html">100r.co</a> | <a href="https://lobste.rs/s/ousfca/permacomputing_101_2025">lobsters</a></p>
+<br clear="all" />
+
 <h2>Chuck Carroll Examines USB-C Compliance and Adapter Limitations</h2>
 <a name="story-31558"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchuck.is%2Fusb-c%2Fshit%2520switch.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tech blogger Chuck Carroll explores common pitfalls with USB-C implementation, highlighting issues caused by non-compliant accessories. He details a portable Ethernet switch lacking required 5.1 kΩ CC resistors that failed to power on with standard USB-C cables, requiring a USB-A connection instead.</p><p>The post also examines the specification violations of USB-C female to USB-A male adapters, which lack dual-orientation high-speed pins and can create dangerous A-to-A power loops. Additionally, Carroll notes that upgrading connections to USB 3 speeds can inadvertently trigger radio frequency interference with nearby 2.4 GHz wireless devices.</p>
@@ -76,7 +82,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Artyom Bologov Examines Minimalist Plaintext Formats</h2>
 <a name="story-31465"><img src="https://wsrv.nl/?url=https%3A%2F%2Faartaka.me%2Fassets%2Fplaintext-formats.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Artyom Bologov explores his favorite minimalist plaintext formats, highlighting their striking elegance and structural simplicity. The essay examines how stripped-down ASCII designs can effectively handle complex computing and configuration tasks without the overhead of modern bloated markup languages or data formats.</p><p>Specific formats analyzed include Nebu, a minimalist spreadsheet editor utilizing TSV files and twelve simple operators, alongside INI files for configuration management. Bologov also touches on Brainfuck as an ultra-simple programming language, while dismissing popular formats like JSON, YAML, and Markdown as overly complex or noisy.</p>
-<p>Dec 29 · <a href="https://aartaka.me/plaintext-formats.html">aartaka.me</a> | <a href="https://lobste.rs/s/c8ufwt/nice_plaintext_formats">lobsters</a></p>
+<p>Dec 29 · <a href="https://aartaka.me/plaintext-formats.html">aartaka.me</a> | <a href="https://lobste.rs/s/c8ufwt/nice_plaintext_formats">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51104900">hacker news</a></p>
 <br clear="all" />
 
 <h2>Sergey Tselovalnikov: The Next Wave of Software Innovation Will Come from Removing Layers</h2>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31446"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcrowdhailer.me%2F2026-12-29%2Fstatically-typed-shell%2Fshare.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Peter Saxton is building a statically typed, structurally edited shell for the experimental programming language EYG. He argues that traditional shell environments frequently lack tests and execute destructive actions, making static typing, real-time type-checking, and robust autocomplete vital for everyday reliability.</p><p>Unlike standard languages that type-check entire applications at once, the EYG shell handles persistent scope by reusing values from previous executions. Utilizing structural typing and extensible tagged unions, the environment dynamically narrows types and infers fields without requiring cumbersome explicit annotations from the programmer.</p>
 <p>Dec 29 · <a href="https://crowdhailer.me/2026-12-29/statically-typed-shell/">crowdhailer.me</a> | <a href="https://lobste.rs/s/dcizs5/building_statically_typed_shell">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51103200">hacker news</a></p>
-<br clear="all" />
-
-<h2>Lite XL Playground: Try the Lightweight Text Editor in Your Browser</h2>
-<a name="story-31439"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F75035219%2F212910620-deb73827-725f-4dbd-900e-fc05972aff2e.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The page is Lite XL's official in-browser playground, which loads the editor directly in a web page rather than requiring a desktop install. Visitors see a "Loading Lite XL..." message while the editor initializes in the browser environment.</p><p>If the page stalls, the site directs users to check the browser console (F12 or Ctrl+Shift+I) for errors, and offers a separate advanced page with steps for clearing cached data. The browser build is maintained in the lite-xl/playground GitHub repository, whose aim is to improve on the shell file shipped with Lite XL for a more useful web experience.</p>
-<p>Dec 29 · <a href="https://lite-xl.com/playground/">lite-xl.com</a> | <a href="https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly">lobsters</a></p>
 <br clear="all" />
 
 ---
