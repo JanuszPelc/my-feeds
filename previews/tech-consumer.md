@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Chinese Smartphone Makers Lose Market Share in Europe and UK, CCS Insight Data Shows</h2>
+<a name="story-31545"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ft.com%2F__origami%2Fservice%2Fimage%2Fv2%2Fimages%2Fraw%2Fhttp%3A%2F%2Fcom.ft.imagepublish.upp-prod-eu.s3.amazonaws.com%2F2bd37ddc-c2dc-11e7-b2bb-322b2cb39656%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Chinese smartphone manufacturers experienced a decline in market share across Europe and the UK in 2026, according to data from CCS Insight. Their share of the European market fell to 19 percent from 25 percent the previous year, while their UK share dropped from 16 percent to 12 percent.</p><p>The downturn was largely driven by rising memory chip prices, which disproportionately affected manufacturers operating in the low-cost handset sector. These pressures have allowed competitors like Apple and Samsung to strengthen their positions within the regional markets despite broader economic headwinds.</p>
+<p>Dec 31 · <a href="https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440">ft.com</a></p>
+<br clear="all" />
+
 <h2>Oura Ring 5 and RingConn Gen 3 Smart Rings Compared</h2>
 <a name="story-31511"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwearablexp.com%2Fwp-content%2Fuploads%2F2026%2F01%2FRingConn-Gen-3-vs-Oura-Ring-4.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Oura Ring 5 and RingConn Gen 3 offer distinct feature sets for buyers seeking health and sleep tracking. Testing reveals key differences across physical comfort, aesthetics, battery endurance, and companion app organization that dictate which device suits specific daily lifestyles.</p><p>The RingConn Gen 3 provides longer battery life up to fourteen days, vibration alerts, a bundled charging case, and no recurring subscription fees starting at $349. Conversely, the $399 Oura Ring 5 delivers a sleeker jewelry-like design, advanced sleep insights, and live activity tracking, though it requires a monthly membership.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <h2>mGBA 0.11.0 Released with Extended Lua Scripting and Rewritten Linking</h2>
 <p>The mGBA development team has released version 0.11.0 of the multi-platform emulator, featuring roughly 1,500 changes since the previous major version. Key updates include extended Lua scripting support with new image manipulation, canvas display, and system input capabilities, alongside customized desktop border options for games.</p><p>Additional enhancements comprise a rewritten GBA link play system designed to improve stability, a detailed memory access logger for debugging, and support for game forwarders on Nintendo 3DS and PlayStation Vita. The release also adds numerous bootleg mappers while laying groundwork for future features like netplay.</p>
 <p>Dec 24 · <a href="https://mgba.io/2026/12/23/mgba-0.11.0/">mgba.io</a> | <a href="https://lobste.rs/s/zofm3d/mgba_0_11_0">lobsters</a></p>
-<br clear="all" />
-
-<h2>Maven Pet&#x27;s Collar Sensor Tracks Dogs&#x27; Vitals, With an AI Companion to Interpret Them</h2>
-<a name="story-31184"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fmaven-homepage-timeline.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TechCrunch reviewer Ram Iyer tested Maven Pet, a small rectangular sensor worn under a dog or cat's collar that records heart rate, respiration, drinking, activity, licking, scratching, and head shaking. The app builds a seven-day baseline, flags deviations with AI-generated alerts, logs vet visits and medications, and can generate a three-month health report.</p><p>Pricing is $168 per year including the sensor, which charges weekly. It stores data locally and uploads only over previously connected WiFi, and has no GPS, limiting real-time visibility. The beta AI chatbot "Companion" made date errors and hallucinations, but the elevated respiration alert during a boarding stay prompted a useful check on his senior dog.</p>
-<p>Dec 24 · <a href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
