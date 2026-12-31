@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-31T05:58:00+00:00</updated>
+  <updated>2026-12-31T06:43:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -73,9 +73,9 @@
     <link href="https://wakefield.co/research/glibc-local-privilege-escalation" rel="alternate" />
     <id>https://wakefield.co/research/glibc-local-privilege-escalation::v242</id>
     <published>2026-12-30T00:08:00+00:00</published>
-    <updated>2026-12-30T23:38:00+00:00</updated>
+    <updated>2026-12-31T06:43:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcve.now%2Fog%2FCVE-2026-136270%3Fv%3D03773d99eb5a&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://wakefield.co/research/glibc-local-privilege-escalation">wakefield.co</a> | <a href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51109070">hacker news</a></small></p><hr/><p>Researchers at Wakefield discovered a 26-year-old vulnerability in the GNU C Library (glibc) affecting setuid programs like su. By manipulating the OUTPUT_CHARSET environment variable alongside an unterminated UTF-7 translation, unprivileged users could exploit a format string bug to obtain a root shell without a password.</p><p>Tracked as CVE-2026-136270, the flaw originated from code introduced in 1999 that failed to sanitize OUTPUT_CHARSET in secure execution mode, compounded by parser changes introduced in 2020. Major Linux distributions and the glibc security team released backported patches on December 8, 2026, to ensure secure execution environments properly ignore the variable.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcve.now%2Fog%2FCVE-2026-136270%3Fv%3D03773d99eb5a&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 06:09 UTC | #31472 | h75,t61</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://wakefield.co/research/glibc-local-privilege-escalation">wakefield.co</a> | <a href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51109070">hacker news</a></small></p><hr/><p>Researchers at Wakefield discovered a 26-year-old vulnerability in the GNU C Library (glibc) affecting setuid programs like su. By manipulating the OUTPUT_CHARSET environment variable alongside an unterminated UTF-7 translation, unprivileged users could exploit a format string bug to obtain a root shell without a password.</p><p>Tracked as CVE-2026-136270, the flaw originated from code introduced in 1999 that failed to sanitize OUTPUT_CHARSET in secure execution mode, compounded by parser changes introduced in 2020. Major Linux distributions and the glibc security team released backported patches on December 8, 2026, to ensure secure execution environments properly ignore the variable.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcve.now%2Fog%2FCVE-2026-136270%3Fv%3D03773d99eb5a&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>30 Dec 2026, 06:09 UTC | #31472 | h80,t61</small>]]></content>
   </entry>
   <entry>
     <title>380kv.eu Provides Live European Electricity Generation Data by Country</title>
