@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>US Federal Judge Rejects Tech Companies&#x27; Bid to Block California Youth Social Media Law</h2>
+<a name="story-31531"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs3.amazonaws.com%2Fmedia.mediapost.com%2Fdam%2Fcropped%2F2025%2F01%2F03%2Fcopy-of-mpcharttemp-14_hJrkVe2.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A federal judge denied requests by Google, Meta, and TikTok to block a California law that restricts addictive features and personalized feeds for users under the age of 16. The ruling allows the legislation to move forward as scheduled, rejecting arguments from major technology companies seeking an injunction.</p><p>The law is designed to curb potentially harmful social media designs targeting minors, prompting intense legal battles over free speech and platform regulation. Major tech firms have challenged the state's authority to enforce such restrictions, while child safety advocates and state officials support the measures to protect young users online.</p>
+<p>Dec 31 · <a href="https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/">reuters.com</a></p>
+<br clear="all" />
+
 <h2>XTX and CVA Innovation Surge in Hong Kong Stock Debuts</h2>
 <a name="story-31524"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.communicationstoday.co.in%2Fwp-content%2Fuploads%2F2026%2F12%2FChinese-chip-designers-CVA-Innovation-XTX-Technology-surge-in-Hong-Kong-debuts-766x414.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese memory chipmaker XTX Technology surged 114 percent and AI chip designer CVA Innovation climbed 110 percent during their respective trading debuts in Hong Kong. The two blockbuster market entries successfully capped the city's strongest and most active year for initial public offerings since 2010.</p><p>The strong listings underscore investor appetite for domestic semiconductor firms amid ongoing technological competition. Both offerings highlighted robust demand for specialized hardware, driven by expanding applications in edge artificial intelligence and memory technologies within the broader regional market.</p>
@@ -84,11 +90,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Nvidia&#x27;s Major AI and Robotics Startup Investments Since 2023</h2>
 <p>Nvidia has actively invested in numerous artificial intelligence, robotics, and infrastructure startups since 2023, participating in dozens of venture and corporate deals annually. Despite recent corporate challenges and leadership scrutiny, the chipmaker's financial backing has significantly shaped the broader technology sector through extensive multi-billion-dollar commitments.</p><p>The expanding portfolio includes prominent funding rounds and acquisitions across foundational AI labs, coding assistants, humanoid robotics manufacturers, and massive data center developers. Companies backed by the chipmaker range from industry giants like OpenAI and Anthropic to autonomous driving and robotics firms like Wayve and Figure AI.</p>
 <p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>AI Usage Costs Projected to Fall While Infrastructure Expenses Rise in 2027</h2>
-<p>A TechCrunch analysis examines shifting artificial intelligence economics for 2027, projecting that increasingly efficient open-weight models will drive down the cost of intelligence while infrastructure buildout expenses continue to escalate. Despite surging token consumption, overall spending remains flat as affordability pressures mount across the sector.</p><p>Industry experts anticipate a cooling market for closed-source frontier models as enterprises embrace cheaper alternatives. Simultaneously, rising GPU prices, power constraints, and financing challenges threaten debt-financed neoclouds, prompting expectations of industry consolidation and a strategic shift toward application distribution and system-level optimization.</p>
-<p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
