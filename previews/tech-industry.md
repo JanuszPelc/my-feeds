@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Nearly 190 New Startups Achieved Unicorn Status in 2026</h2>
+<a name="story-31568"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechtrends.tech%2Fwp-content%2Fuploads%2F2026%2F03%2Fmost-valuable-unicorns-2026-876x1200.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>TechCrunch tracked data from Crunchbase and PitchBook to identify U.S. venture-backed startups that reached valuations exceeding $1 billion in 2026. The analysis reveals that at least 185 new unicorns were minted during the year, driven heavily by an ongoing investor frenzy in artificial intelligence.</p><p>Most of these newly minted billion-dollar companies operate in AI-related sectors, spanning model development, native applications, and specialized hardware. The list includes notable high-valuation entries across late-stage funding rounds and emerging stealth startups achieving massive initial valuations throughout the year.</p>
+<p>Dec 31 · <a href="https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Documents Show Chinese Chipmakers Rely on Foreign Machinery and Expertise</h2>
 <a name="story-31547"><img src="https://wsrv.nl/?url=https%3A%2F%2Fedge.sitecorecloud.io%2Fasmlnetherlaaea-asmlcom-prd-5369%2Fmedia%2Fproject%2Fasmlcom%2Fasmlcom%2Fasml%2Fimages%2Fnews%2Fstories%2F2023%2Fduv-immersion%2Fimmersion_553.jpg%3Fh%3D1080%26iar%3D0%26w%3D1920&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Corporate records indicate that Chinese semiconductor manufacturers continue to depend heavily on foreign machinery and technical expertise. According to a report by SemiAnalysis, domestic production of immersion deep ultraviolet lithography machines remains severely limited, with China projected to produce only five such systems in 2026.</p><p>This heavy reliance on international supply chains persists despite ongoing efforts by Beijing to foster domestic alternatives amid tightening United States export controls. Component shortages, particularly for critical elements like lenses and image sensors, have stalled production timelines for local toolmakers like Yuliangsheng, leaving them far behind established foreign competitors like ASML.</p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Moore Threads Unveils MTT S180 GPU with 96GB of VRAM</h2>
 <p>Chinese GPU developer Moore Threads has introduced its new high-end MTT S180 graphics card at the MDC 2026 event in Beijing. The desktop card features an extensive 96GB of VRAM, offering high memory capacity designed to handle both demanding local artificial intelligence tasks and modern gaming workloads.</p><p>The hardware delivers 57.6 FP32 TFLOPS of compute performance alongside a memory bandwidth of 920GB/s. While the company highlights significant architectural leaps and versatility across applications, pricing, specific performance benchmarks, and international release plans have not yet been detailed.</p>
 <p>Dec 30 · <a href="https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai">tomshardware.com</a></p>
-<br clear="all" />
-
-<h2>XPeng CEO Predicts Humanoid Robots Will Surpass Car Profits</h2>
-<a name="story-31445"><img src="https://wsrv.nl/?url=https%3A%2F%2Fev-database.org%2Fimg%2Fauto%2FXPENG_P7%2FXPENG_P7-01%402x.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>XPeng founder and CEO Xiaopeng He stated in an exclusive interview that the company's humanoid robotics business could generate more profit than its automotive operations within three to four years. The Chinese electric vehicle manufacturer plans to begin mass production of its IRON humanoid robot in January 2027.</p><p>The company intends to target business customers first for applications such as retail assistance and museum guidance before expanding to consumers. XPeng shares approximately 75 percent of its underlying autonomous driving technologies, including AI chips and vision-language-action systems, between its vehicle and robotics platforms.</p>
-<p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
