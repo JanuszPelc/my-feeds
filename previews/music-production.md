@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Soulless Music Data Shows Spotify AI Artists Lost 66% of Listeners in Six Months</h2>
+<a name="story-31550"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.soullessmusic.com%2Fmedia%2Fartists%2Fmikeeysmind.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An analysis tracking nineteen prominent AI-generated music acts on Spotify reveals a combined sixty-six percent drop in monthly listeners between June and December 2026. Although several of these virtual projects achieved notable chart placements during the same period, overall audience engagement declined sharply across multiple genres.</p><p>The decline coincides with platform policy shifts, including Deezer deploying artificial intelligence filters and Spotify removing automated spam recommendations. Established acts relying on covers of familiar songs or prior commercial histories fared better than anonymous profiles, while industry critics continue raising concerns regarding fraudulent streaming and cultural representation.</p>
+<p>Dec 31 · <a href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026">soullessmusic.com</a> | <a href="https://news.ycombinator.com/item?id=51113632">hacker news</a></p>
+<br clear="all" />
+
 <h2>MIDIMood Updates Kameleono MIDI Plugin to Version 2.5</h2>
 <a name="story-31563"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkameleono-2_0-plugin.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>MIDIMood has released version 2.5 of Kameleono, its MIDI multi-effect plugin featuring an arpeggiator, sequencer, and chord player. The update introduces native Apple Silicon support, new triangle and pulse synth waves with pulse width control, and visual interface refinements for knobs and sliders.</p><p>Priced at $49, the update drops VST2 support in favor of VST3 and Audio Unit formats, while bundling version 2.4 for legacy operating systems. MIDIMood also provides an online conversion tool for migrating Ableton Live projects from VST2 to VST3 plugin formats.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31397"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.audiopluginguy.com%2Fwp-content%2Fuploads%2FBenjamin-Rosseaux-launches-.masterknecht-a-free-browser-based-PWA-tool-for-automatic-audio-mastering-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Sergree has released Matchering 2.1.0 and Matchering Web 1.0.0, introducing a free, open-source audio mastering tool that runs directly in desktop web browsers using WebAssembly. Users can drop an unmastered mix and up to three reference tracks into the browser interface, where the application automatically matches loudness, tonal balance, and stereo width.</p><p>The updated platform allows musicians to compare the original mix with the mastered output before downloading 16-bit or 24-bit WAV files. Version 2.1.0 also adds adjustable EQ strength, built-in command-line tools, and browser-saved reference profiles that streamline batch album mastering via local installations using uvx or Docker.</p>
 <p>Dec 28 · <a href="https://www.kvraudio.com/news/sergree-releases-matchering-2-1---free-audio-mastering-in-your-browser-70858?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70858">kvraudio.com</a> | <a href="https://sergree.github.io/matchering/">sergree.github.io</a></p>
-<br clear="all" />
-
-<h2>Dropshot Audio Releases Smackbox v2.0 Drum Synth and Sequencer</h2>
-<a name="story-31396"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsmackbox-2-0-crossbreed.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Dropshot Audio has launched Smackbox version 2.0, updating its 12-pad drum synthesizer and sequencer with a major new feature called Crossbreed. The update introduces a morphing fader system that blends synthesizer parameters between two different drum kits, allowing producers to seamlessly mix sounds or isolate individual elements.</p><p>The revised sequencer now supports recording knob movements for automated curve and loop length editing, alongside independent timing and velocity controls per pad. Priced at €79, the plugin includes a significantly expanded factory library featuring 50 kits and over 600 sounds across multiple plugin formats.</p>
-<p>Dec 28 · <a href="https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70672">kvraudio.com</a> | <a href="https://dropshotaudio.com/smackbox">dropshotaudio.com</a></p>
 <br clear="all" />
 
 ---
