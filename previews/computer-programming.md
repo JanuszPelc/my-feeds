@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Hugo Daniel Details Drawing 2D Signed Distance Fields as Vector Shapes</h2>
+<a name="story-31555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhabrastorage.org%2Fgetpro%2Fhabr%2Fpost_images%2F41b%2Fad6%2F4c8%2F41bad64c88d9a859d2ba0eb3b7b437bf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hugo Daniel demonstrates how to implement vector drawing application concepts, such as layer hierarchies, transformations, constructive solid geometry, and strokes, directly inside fragment shaders using 2D signed distance fields. By constructing custom structures and composable functions in WGSL, developers can manipulate complex shapes fluidly without relying on traditional vertex-based geometry primitives.</p><p>The technique translates classic vector workflows into shader code, enabling operations like drawing subtracted holes with borders, blending shapes into squircles, and masking complex landscapes. Practical examples illustrate how transform matrices and premultiplied alpha compositing simplify layered animations for demoscene productions, offering powerful control over interactive graphical elements.</p>
+<p>Dec 31 · <a href="https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/">hugodaniel.com</a> | <a href="https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector">lobsters</a></p>
+<br clear="all" />
+
 <h2>Installing Anubis on SteamOS Using Systemd System Extensions</h2>
 <a name="story-31553"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2013%2F12%2Fsteamos-terminal-1152x648.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Xe Iaso outlines a method for installing the Anubis scraper-bot reverse proxy onto SteamOS without breaking its immutable file system. Because SteamOS uses a read-only root partition, standard package managers fail or leave changes vulnerable to system updates, necessitating a different approach.</p><p>The guide demonstrates utilizing systemd system extensions to layer software modifications via OverlayFS, copying an EROFS filesystem image into extension directories. It also details configuring boot-time service startup, creating custom packaging workflows, and the broader implications for managing immutable Linux environments.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31436"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmeli-email.org%2Fimages%2Fposts%2F2026-12-28-Patch-workflow%2Fbat_highlight.svg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Meli version 0.9.0 introduces several configuration and command tips for handling git email patch workflows directly inside the terminal email client. Users can apply patches using git am without leaving the application, syntax highlight diffs with external pagers like bat, and distinguish mailing list threads where they are copied.</p><p>Additional features include customizing subject prefix highlighting in mailbox listings and importing single emails or entire threads directly from public-inbox servers like lore.kernel.org using built-in commands or the meli command-line interface tools. These enhancements streamline patch-based development workflows within terminal environments, reducing friction for developers managing email-centric projects.</p>
 <p>Dec 29 · <a href="https://meli-email.org/posts/2026-12-28-Patch-workflow.html">meli-email.org</a> | <a href="https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli">lobsters</a></p>
-<br clear="all" />
-
-<h2>Syntax Simplified HTML Cheat Sheet</h2>
-<a name="story-31422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb3%2Ffa%2F72%2Fb3fa729f2820e18ee419b6cc0a22011c.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>This HTML reference guide outlines essential elements for web development, spanning layout structures, head tags, text formatting, lists, tables, and form inputs. It covers media elements like audio and video, scripting support, and the Document Object Model tree structure.</p><p>Additional sections detail metadata attributes, http-equiv directives, Open Graph tags, and comprehensive lists of global and element-specific attributes with their accepted values. The resource serves as a quick-reference tool for developers looking up syntax and tags.</p>
-<p>Dec 29 · <a href="https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html">syntaxsimplified.com</a> | <a href="https://lobste.rs/s/jqfali/html_cheat_sheet">lobsters</a></p>
 <br clear="all" />
 
 ---

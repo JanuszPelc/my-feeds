@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Hugo Daniel Details Drawing 2D Signed Distance Fields as Vector Shapes</title>
+    <link href="https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/" rel="alternate" />
+    <id>https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/::v242</id>
+    <published>2026-12-31T00:12:00+00:00</published>
+    <updated>2026-12-31T00:12:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fhabrastorage.org%2Fgetpro%2Fhabr%2Fpost_images%2F41b%2Fad6%2F4c8%2F41bad64c88d9a859d2ba0eb3b7b437bf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/">hugodaniel.com</a> | <a href="https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector">lobsters</a></small></p><hr/><p>Hugo Daniel demonstrates how to implement vector drawing application concepts, such as layer hierarchies, transformations, constructive solid geometry, and strokes, directly inside fragment shaders using 2D signed distance fields. By constructing custom structures and composable functions in WGSL, developers can manipulate complex shapes fluidly without relying on traditional vertex-based geometry primitives.</p><p>The technique translates classic vector workflows into shader code, enabling operations like drawing subtracted holes with borders, blending shapes into squircles, and masking complex landscapes. Practical examples illustrate how transform matrices and premultiplied alpha compositing simplify layered animations for demoscene productions, offering powerful control over interactive graphical elements.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fhabrastorage.org%2Fgetpro%2Fhabr%2Fpost_images%2F41b%2Fad6%2F4c8%2F41bad64c88d9a859d2ba0eb3b7b437bf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 10:27 UTC | #31555</small>]]></content>
+  </entry>
+  <entry>
     <title>Installing Anubis on SteamOS Using Systemd System Extensions</title>
     <link href="https://xeiaso.net/blog/2026/anubis-steam-deck/" rel="alternate" />
     <id>https://xeiaso.net/blog/2026/anubis-steam-deck/::v242</id>
