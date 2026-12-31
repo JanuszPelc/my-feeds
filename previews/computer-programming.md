@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Installing Anubis on SteamOS Using Systemd System Extensions</h2>
+<a name="story-31553"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2013%2F12%2Fsteamos-terminal-1152x648.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Xe Iaso outlines a method for installing the Anubis scraper-bot reverse proxy onto SteamOS without breaking its immutable file system. Because SteamOS uses a read-only root partition, standard package managers fail or leave changes vulnerable to system updates, necessitating a different approach.</p><p>The guide demonstrates utilizing systemd system extensions to layer software modifications via OverlayFS, copying an EROFS filesystem image into extension directories. It also details configuring boot-time service startup, creating custom packaging workflows, and the broader implications for managing immutable Linux environments.</p>
+<p>Dec 30 · <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">xeiaso.net</a> | <a href="https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos">lobsters</a></p>
+<br clear="all" />
+
 <h2>RSS Evaluated as an Alternative Social Media Protocol for Mindful Reading</h2>
 <a name="story-31549"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.howtogeekimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F07%2Frss-social-media.jpg%3F%26fit%3Dcrop%26w%3D1600%26h%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A personal blog essay by Chrs56k argues that RSS functions as an ideal alternative social media platform, offering a slower, more deliberate pace compared to traditional corporate networks. The author contends that massive online town squares overwhelm human psychology, whereas decentralized, text-based feeds foster healthier engagement.</p><p>Highlighting RSS for its lack of intrusive notifications, real-time pings, and algorithmic acceleration, the piece compares it favorably to both mainstream corporate platforms and the Fediverse. By encouraging thoughtful responses on personal blogs rather than rapid-fire hot takes, the protocol revives an older, more intentional web culture.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31422"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb3%2Ffa%2F72%2Fb3fa729f2820e18ee419b6cc0a22011c.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>This HTML reference guide outlines essential elements for web development, spanning layout structures, head tags, text formatting, lists, tables, and form inputs. It covers media elements like audio and video, scripting support, and the Document Object Model tree structure.</p><p>Additional sections detail metadata attributes, http-equiv directives, Open Graph tags, and comprehensive lists of global and element-specific attributes with their accepted values. The resource serves as a quick-reference tool for developers looking up syntax and tags.</p>
 <p>Dec 29 · <a href="https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html">syntaxsimplified.com</a> | <a href="https://lobste.rs/s/jqfali/html_cheat_sheet">lobsters</a></p>
-<br clear="all" />
-
-<h2>Stratosphere Lab Researcher Recovers Original Morris Worm Source Code After 38 Years</h2>
-<a name="story-31416"><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.iflscience.com%2Fassets%2FarticleNo%2F69171%2FiImg%2F68275%2Fthe%2Bmorris%2Bworm.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Sebastian Garcia of Stratosphere Laboratory spent two years searching for the Morris Worm's original source code and obtained it from copies of magnetic tapes preserved with material from Robert Morris's trial. The package held roughly 300 files: six tar backups spanning 15 October to 2 November 1988, original binaries, and previously unseen files such as the Makefile and mkwds.c.</p><p>Until now, all knowledge of the worm came from a single censored decompilation on Purdue's CERIAS FTP site, with stripped functions, missing passwords and a broken sendmail attack. Garcia's findings include the worm's first fingerd buffer overflow (fhack.c, 7 October 1988), six XOR-obfuscated self-replicating binaries hidden in Berkeley's memory dumps, and stylistic evidence hinting at a second author of one crypt() function. His simulation shows the 1-in-7 reinfection ratio was not what caused the outage: the worm kept attacking while marked for death, losing the race against new infections.</p>
-<p>Dec 29 · <a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">stratosphereips.org</a> | <a href="https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51095312">hacker news</a></p>
 <br clear="all" />
 
 ---

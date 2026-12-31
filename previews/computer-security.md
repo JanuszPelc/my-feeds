@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>NIST Accelerates Post-Quantum Cryptography Migration Timelines</h2>
+<p>NIST has accelerated its migration timeline for post-quantum cryptography, establishing rigorous new deadlines to phase out quantum-vulnerable public-key algorithms. Citing recent cryptanalytic advances and Executive Order 14412, the updated guidelines supersede previous transition documents and urge organizations to quickly adopt approved post-quantum standards.</p><p>Under the revised schedule, elliptic-curve cryptography on curves smaller than 384 bits is already deprecated and will be disallowed after December 2027. Larger curves and RSA algorithms face deprecation at the end of 2028, with all quantum-vulnerable public-key algorithms planned for general disallowance by December 2032.</p>
+<p>Dec 30 · <a href="https://csrc.nist.gov/projects/crypto-transitions">csrc.nist.gov</a> | <a href="https://news.ycombinator.com/item?id=51125724">hacker news</a></p>
+<br clear="all" />
+
 <h2>Troomi Wireless Parent Portal API Flaws Exposed Sensitive Child Device Data</h2>
 <a name="story-31546"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpentester.ca%2Fassets%2Fimages%2Fblogs%2Ftroomi%2Fprivesc-roleid.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Kae disclosed severe broken object-level authorization vulnerabilities in the Troomi Wireless parent portal API. The systemic flaws allowed any authenticated user to access, modify, or control accounts and children's devices, including call logs, contacts, and real-time settings without ownership verification.</p><p>Additional vulnerabilities permitted privilege escalation to administrator roles, exfiltration of user data, and the potential distribution of malware by replacing system application binaries. Although Troomi addressed the authorization issues following disclosure, the company did not notify affected users or implement a formal bug bounty program.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31413"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fclaude-desktop-controllo-nascosto-pc-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Umber-Finch-check is an open-source Python utility designed to examine local records and logs left by Claude Desktop. It determines whether a hidden, encrypted system-scanning module known as Umber Finch executed on a user's computer, tracking its progression from initial startup through activation and final server reporting.</p><p>Anthropic removed the controversial component after security researchers discovered it inside several desktop application versions distributed in December 2026. Although company engineers stated the test aimed to curb account fraud, the open-source audit tool helps users inspect their local machines for any traces of execution.</p>
 <p>Dec 28 · <a href="https://github.com/LayoutXML/Umber-Finch-check">github.com</a> | <a href="https://news.ycombinator.com/item?id=51093851">hacker news</a></p>
-<br clear="all" />
-
-<h2>Lava Security Discovers Zero-Day Breach Affecting Ansible Galaxy Registry</h2>
-<a name="story-31392"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.esecuritysolutions.com%2Fwp-content%2Fuploads%2F2018%2F07%2FRise-of-Sofware-Supply-Chain-attacks-square-corners.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security researchers at Lava discovered a zero-day vulnerability that compromised Ansible Galaxy's production infrastructure on December 26, 2026. The breach exposes organizations to potential software supply chain attacks through malicious updates distributed via trusted collections downloaded since early December, prompting Red Hat to take the public registry offline.</p><p>Because infrastructure automation tools operate with high privileges across servers, networks, and cloud environments, compromised collections pose severe enterprise risks. Organizations that downloaded collections since December 7 are advised to verify collection integrity using checksums or signatures, preserve build logs, and review automated deployment pipelines.</p>
-<p>Dec 28 · <a href="https://lava.security/blog/ansible-galaxy-compromise">lava.security</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yvsomh/lava_research_team_uncovers_major_breach_of/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=51090466">hacker news</a></p>
 <br clear="all" />
 
 ---
