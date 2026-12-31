@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Elizabeth Holmes Seeks to Vacate Fraud Conviction Using New Theranos Data</h2>
+<a name="story-31577"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHolmes-at-prison.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Theranos founder Elizabeth Holmes has asked a federal judge to vacate her 2022 fraud conviction or grant an evidentiary hearing. Her legal team argues that newly obtained lab data containing millions of files shows the company's blood tests were accurate, and claims prosecutors improperly withheld the information from jurors.</p><p>Prosecutors maintain the motion simply repackages previously rejected arguments, and a federal judge made no immediate rulings following a recent hearing. While Holmes's legal representation recently shifted to a new firm, her scheduled release date remains in February 2030, with the next status conference set for February.</p>
+<p>Dec 31 · <a href="https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/">techcrunch.com</a></p>
+<br clear="all" />
+
 <h2>Leejo Examines Payment Authentication Protocols, Liability Shifts, and Data Privacy</h2>
 <a name="story-31595"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdocumentation.mercanet.bnpparibas.net%2Fresources%2Fimages%2Fen%2F3-d-secure%2Fliability-shift-3d-CIT.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a personal essay reflecting on software design and digital security, developer Leejo examines the friction of modern hotel automation and the historical implementation of 3-D Secure payment authentication protocols. He argues that excessive data collection and poorly designed verification systems shift undue liability onto consumers.</p><p>Drawing on his past experience maintaining payment gateway integrations, the author critiques how multiple verification domains and inconsistent backend responses created consumer friction and high transaction abandonments. He contends that regulatory frameworks like GDPR should penalize unnecessary data harvesting rather than merely focusing on data protection compliance.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31418"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2024%2F06%2F1200%2F675%2FGettyImages-1950052002.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Israel Defense Forces has established a new unmanned systems and artificial intelligence branch as its fourth military branch. The newly formed robotics force aims to field up to one million drones, alongside thousands of ground and naval autonomous vehicles, by the end of 2028 to reduce troop strain.</p><p>The ambitious push toward automated warfare follows the extensive deployment of robotic systems in recent regional conflicts across Gaza and Lebanon. Military leadership intends for these autonomous platforms to significantly bolster operational capabilities across air, land, and maritime domains while minimizing frontline risks to human personnel.</p>
 <p>Dec 29 · <a href="https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>U.S. Defense Tech Startups Face Consolidation Risks Amid Slow Pentagon Spending</h2>
-<a name="story-31377"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2F4UTRWKE364I6RBB3G3QXP4YIDQ.jpg%26w%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>U.S. defense technology startups and venture investors are bracing for potential closures and industry consolidation as they compete for limited Pentagon contracts. Despite a massive defense budget, venture-backed companies face slow capital disbursement and bureaucratic rules that heavily favor traditional defense incumbents, threatening smaller firms with collapse.</p><p>The anticipated market shakeout comes as industry leaders navigate shifting political landscapes and constrained funding flows. Pentagon officials have suggested that limiting contract accessibility to force consolidation is intentional, raising concerns among Silicon Valley-backed startups that expected immediate financial windfalls under the incoming administration.</p>
-<p>Dec 28 · <a href="https://www.politico.com/news/2026/12/27/defense-industry-fears-01227551">politico.com</a></p>
 <br clear="all" />
 
 ---

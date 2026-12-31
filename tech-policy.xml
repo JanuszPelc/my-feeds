@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-31T16:16:00+00:00</updated>
+  <updated>2026-12-31T18:14:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>Elizabeth Holmes Seeks to Vacate Fraud Conviction Using New Theranos Data</title>
+    <link href="https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/" rel="alternate" />
+    <id>https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/::v242</id>
+    <published>2026-12-31T18:14:00+00:00</published>
+    <updated>2026-12-31T18:14:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHolmes-at-prison.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/">techcrunch.com</a></small></p><hr/><p>Theranos founder Elizabeth Holmes has asked a federal judge to vacate her 2022 fraud conviction or grant an evidentiary hearing. Her legal team argues that newly obtained lab data containing millions of files shows the company's blood tests were accurate, and claims prosecutors improperly withheld the information from jurors.</p><p>Prosecutors maintain the motion simply repackages previously rejected arguments, and a federal judge made no immediate rulings following a recent hearing. While Holmes's legal representation recently shifted to a new firm, her scheduled release date remains in February 2030, with the next status conference set for February.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHolmes-at-prison.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 23:24 UTC | #31577</small>]]></content>
+  </entry>
   <entry>
     <title>Leejo Examines Payment Authentication Protocols, Liability Shifts, and Data Privacy</title>
     <link href="https://leejo.github.io/2026/12/31/liability/" rel="alternate" />
