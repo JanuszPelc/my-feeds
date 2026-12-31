@@ -3,9 +3,27 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-31T10:01:00+00:00</updated>
+  <updated>2026-12-31T10:24:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>How Animals Use Natural Antifreeze Proteins to Survive Extreme Cold</title>
+    <link href="https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883" rel="alternate" />
+    <id>https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883::v242</id>
+    <published>2026-12-31T10:24:00+00:00</published>
+    <updated>2026-12-31T10:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777726%2Foriginal%2Ffile-20261210-76-8rjbih.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883">theconversation.com</a></small></p><hr/><p>Certain cold-water fish and North American wood frogs survive extreme sub-zero temperatures using specialized antifreeze glycoproteins in their bodily fluids. These microscopic molecules and sugar chains bind to forming ice crystals, halting their growth and protecting cells and vital organs from freezing damage.</p><p>Researchers are actively studying these natural cryoprotectants to improve medical technologies, including organ cryopreservation and pharmaceutical drug stabilization. Furthermore, insights from these unique evolutionary adaptations inspire practical applications in food science, such as maintaining smooth textures in frozen treats like ice cream.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777726%2Foriginal%2Ffile-20261210-76-8rjbih.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 15:35 UTC | #31560</small>]]></content>
+  </entry>
+  <entry>
+    <title>Historical Dispute Over First Powered Flight Between Wright Brothers and Alberto Santos-Dumont</title>
+    <link href="https://theconversation.com/why-some-people-think-a-brazilian-made-the-first-powered-flight-instead-of-the-wright-brothers-298620" rel="alternate" />
+    <id>https://theconversation.com/why-some-people-think-a-brazilian-made-the-first-powered-flight-instead-of-the-wright-brothers-298620::v242</id>
+    <published>2026-12-31T10:23:00+00:00</published>
+    <updated>2026-12-31T10:23:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777206%2Foriginal%2Ffile-20261209-90-phryaw.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/why-some-people-think-a-brazilian-made-the-first-powered-flight-instead-of-the-wright-brothers-298620">theconversation.com</a></small></p><hr/><p>The historical debate over whether the Wright brothers or Brazilian aviator Alberto Santos-Dumont achieved the first powered flight persists, fueled by national pride and differing definitions of aviation milestones. While the Wrights flew in private in 1903, Santos-Dumont completed a publicly witnessed, officially recorded flight in Paris in 1906.</p><p>Supporters of the Brazilian claim emphasize that Santos-Dumont flew openly before official observers and later refused to patent his designs, unlike the secretive Wrights. Aviation analysts note that while Santos-Dumont secured early ratified records, the Wrights demonstrated superior steering and control, establishing key principles of sustained powered flight.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777206%2Foriginal%2Ffile-20261209-90-phryaw.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 15:35 UTC | #31559</small>]]></content>
+  </entry>
   <entry>
     <title>Geothermal Energy Expected to Begin Reshaping Electrical Grid in 2027</title>
     <link href="https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/" rel="alternate" />

@@ -8,6 +8,18 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>How Animals Use Natural Antifreeze Proteins to Survive Extreme Cold</h2>
+<a name="story-31560"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777726%2Foriginal%2Ffile-20261210-76-8rjbih.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Certain cold-water fish and North American wood frogs survive extreme sub-zero temperatures using specialized antifreeze glycoproteins in their bodily fluids. These microscopic molecules and sugar chains bind to forming ice crystals, halting their growth and protecting cells and vital organs from freezing damage.</p><p>Researchers are actively studying these natural cryoprotectants to improve medical technologies, including organ cryopreservation and pharmaceutical drug stabilization. Furthermore, insights from these unique evolutionary adaptations inspire practical applications in food science, such as maintaining smooth textures in frozen treats like ice cream.</p>
+<p>Dec 31 · <a href="https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883">theconversation.com</a></p>
+<br clear="all" />
+
+<h2>Historical Dispute Over First Powered Flight Between Wright Brothers and Alberto Santos-Dumont</h2>
+<a name="story-31559"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F777206%2Foriginal%2Ffile-20261209-90-phryaw.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The historical debate over whether the Wright brothers or Brazilian aviator Alberto Santos-Dumont achieved the first powered flight persists, fueled by national pride and differing definitions of aviation milestones. While the Wrights flew in private in 1903, Santos-Dumont completed a publicly witnessed, officially recorded flight in Paris in 1906.</p><p>Supporters of the Brazilian claim emphasize that Santos-Dumont flew openly before official observers and later refused to patent his designs, unlike the secretive Wrights. Aviation analysts note that while Santos-Dumont secured early ratified records, the Wrights demonstrated superior steering and control, establishing key principles of sustained powered flight.</p>
+<p>Dec 31 · <a href="https://theconversation.com/why-some-people-think-a-brazilian-made-the-first-powered-flight-instead-of-the-wright-brothers-298620">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Geothermal Energy Expected to Begin Reshaping Electrical Grid in 2027</h2>
 <p>Geothermal energy is positioned for a breakout year in 2027 as startups leverage advanced drilling techniques to tap massive subterranean heat resources. Driven by surging electricity demand from artificial intelligence data centers, companies are unlocking gigawatts of clean, continuous power across the United States.</p><p>Industry leaders like Fervo Energy are expanding project pipelines and securing major commercial orders, while early-stage developers test laser and millimeter-wave technologies to reach super-hot rock formations. Overcoming technical hurdles such as water loss and high drilling costs remains critical to realizing the sector's multi-terawatt potential.</p>
 <p>Dec 30 · <a href="https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/">techcrunch.com</a></p>
@@ -80,18 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <h2>YouGov Poll Finds Widespread Public Distrust of AI Across Western Nations</h2>
 <p>A December YouGov poll across six Western nations reveals that public sentiment toward artificial intelligence is overwhelmingly defined by pessimism, skepticism, and deep distrust. Across Denmark, France, Germany, Italy, the UK, and the US, pessimistic views on AI outnumber optimistic ones by roughly two to one.</p><p>Majorities ranging from sixty-two to eighty percent doubt tech companies will develop the technology responsibly, while similar shares express low confidence in government regulation. Consequently, most respondents advocate for slowing development and establishing stricter safety guardrails, rejecting the grandiose promises of industry executives regarding societal and democratic improvements.</p>
 <p>Dec 28 · <a href="https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds">theguardian.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yup18e/western_europeans_and_americans_are/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Fugitive Drug Lord Jos Leijdekkers Infiltrates Sierra Leone&#x27;s Cocaine Trade</h2>
-<a name="story-31335"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.sierraleonemonitor.com%2Fwp-content%2Fuploads%2F2026%2F06%2FBolle-Jos-.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Dutch fugitive and international drug kingpin Jos Leijdekkers has allegedly established a massive cocaine trafficking hub in Sierra Leone, operating openly with high-level political protection. Over recent years, Leijdekkers transformed the West African nation into a major transit route for Colombian narcotics destined for Europe.</p><p>Operating under an alias, Leijdekkers reportedly funds state infrastructure, bribes officials, and maintains close ties to the country's political elite, including President Julius Maada Bio. While international authorities increase bounties and investigate the infiltration, local officials have largely avoided addressing the deep narco-capture of the state.</p>
-<p>Dec 27 · <a href="https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country">pulitzercenter.org</a> | <a href="https://news.ycombinator.com/item?id=51072509">hacker news</a></p>
-<br clear="all" />
-
-<h2>Josh Strange Examines Anti-Competitive Restrictions on Frontier AI Models</h2>
-<a name="story-31334"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>In a recent essay, writer Josh Strange examines how major artificial intelligence labs like Anthropic and OpenAI are implementing restrictive usage policies under the guise of safety. These new rules explicitly ban users from employing frontier models for pre-training or building competing alternatives, effectively pulling up the ladder behind them.</p><p>Strange argues that such anti-competitive measures exacerbate societal divides by concentrating powerful capabilities exclusively within large tech companies and elite partners. He warns that restricting access to advanced language models threatens technological innovation, fosters corporate and government surveillance, and ultimately endangers open-weight models as the last bastion of digital freedom.</p>
-<p>Dec 27 · <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">joshstrange.com</a> | <a href="https://news.ycombinator.com/item?id=51074546">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -3,9 +3,18 @@
   <title>tech-policy</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml</id>
-  <updated>2026-12-31T07:20:00+00:00</updated>
+  <updated>2026-12-31T07:21:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
+  <entry>
+    <title>China Market Regulator Issues Ten Rules to Curb Food Delivery Subsidy Competition</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition::v242</id>
+    <published>2026-12-31T07:21:00+00:00</published>
+    <updated>2026-12-31T07:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FMZN6AQV5KBLYTDDSTQII63O5RU.jpg%3Fauth%3D39706575094962f3283203f25e9423343c1bb7297401e9bd08778bc18adbe4f8%26width%3D1920%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition">bloomberg.com</a></small></p><hr/><p>Following a regulatory probe, China’s State Administration for Market Regulation issued ten new provisions targeting major food delivery platforms. The regulations explicitly prohibit destructive subsidy wars, price undercutting below cost, and traffic manipulation designed to disrupt normal market pricing while harming couriers and consumers alike.</p><p>These measures aim to end prolonged and irrational competition among dominant delivery giants. By restricting aggressive discounting practices, regulators seek to restore fair market order, protect labor standards, and address corporate behaviors that severely squeeze restaurant merchants and frontline delivery workers across the country.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FMZN6AQV5KBLYTDDSTQII63O5RU.jpg%3Fauth%3D39706575094962f3283203f25e9423343c1bb7297401e9bd08778bc18adbe4f8%26width%3D1920%26quality%3D80&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 15:34 UTC | #31543 | t11</small>]]></content>
+  </entry>
   <entry>
     <title>GNU Project Asks Maintainers to Avoid LLM-Generated Code Pending Copyright Review</title>
     <link href="https://www.gnu.org/philosophy/tentative-no-llm-code.html" rel="alternate" />
