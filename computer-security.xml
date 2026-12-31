@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-31T13:06:00+00:00</updated>
+  <updated>2026-12-31T16:40:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -47,8 +47,8 @@
     <link href="https://csrc.nist.gov/projects/crypto-transitions" rel="alternate" />
     <id>https://csrc.nist.gov/projects/crypto-transitions::v242</id>
     <published>2026-12-30T22:48:00+00:00</published>
-    <updated>2026-12-31T12:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://csrc.nist.gov/projects/crypto-transitions">csrc.nist.gov</a> | <a href="https://news.ycombinator.com/item?id=51125724">hacker news</a></small></p><hr/><p>NIST has accelerated its migration timeline for post-quantum cryptography, establishing rigorous new deadlines to phase out quantum-vulnerable public-key algorithms. Citing recent cryptanalytic advances and Executive Order 14412, the updated guidelines supersede previous transition documents and urge organizations to quickly adopt approved post-quantum standards.</p><p>Under the revised schedule, elliptic-curve cryptography on curves smaller than 384 bits is already deprecated and will be disallowed after December 2027. Larger curves and RSA algorithms face deprecation at the end of 2028, with all quantum-vulnerable public-key algorithms planned for general disallowance by December 2032.</p><hr/><small>31 Dec 2026, 07:56 UTC | #31552 | h45</small>]]></content>
+    <updated>2026-12-31T16:40:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://csrc.nist.gov/projects/crypto-transitions">csrc.nist.gov</a> | <a href="https://news.ycombinator.com/item?id=51125724">hacker news</a></small></p><hr/><p>NIST has accelerated its migration timeline for post-quantum cryptography, establishing rigorous new deadlines to phase out quantum-vulnerable public-key algorithms. Citing recent cryptanalytic advances and Executive Order 14412, the updated guidelines supersede previous transition documents and urge organizations to quickly adopt approved post-quantum standards.</p><p>Under the revised schedule, elliptic-curve cryptography on curves smaller than 384 bits is already deprecated and will be disallowed after December 2027. Larger curves and RSA algorithms face deprecation at the end of 2028, with all quantum-vulnerable public-key algorithms planned for general disallowance by December 2032.</p><hr/><small>31 Dec 2026, 07:56 UTC | #31552 | h50</small>]]></content>
   </entry>
   <entry>
     <title>Troomi Wireless Parent Portal API Flaws Exposed Sensitive Child Device Data</title>

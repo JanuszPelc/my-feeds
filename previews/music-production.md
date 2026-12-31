@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>MIDIMood Updates Kameleono MIDI Plugin to Version 2.5</h2>
+<a name="story-31563"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fkameleono-2_0-plugin.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>MIDIMood has released version 2.5 of Kameleono, its MIDI multi-effect plugin featuring an arpeggiator, sequencer, and chord player. The update introduces native Apple Silicon support, new triangle and pulse synth waves with pulse width control, and visual interface refinements for knobs and sliders.</p><p>Priced at $49, the update drops VST2 support in favor of VST3 and Audio Unit formats, while bundling version 2.4 for legacy operating systems. MIDIMood also provides an online conversion tool for migrating Ableton Live projects from VST2 to VST3 plugin formats.</p>
+<p>Dec 31 · <a href="https://www.kvraudio.com/news/midimood-updates-kameleono-to-v2-5-with-native-apple-silicon-support-70915?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70915">kvraudio.com</a> | <a href="https://www.midimood.com/product/kameleono/">midimood.com</a></p>
+<br clear="all" />
+
 <h2>Bunker Samples Releases Three Soundbox Editions for Kontakt Libraries</h2>
 <a name="story-31570"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsticks-and-stones-for-soundbox-gui.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Bunker Samples has released Soundbox editions for three of its Kontakt instrument libraries: Sticks &amp; Stones, Dan T'rung, and Interlinked. These versions are designed to run inside Audiomodern's free customizable MPE sampler across Windows, macOS, Linux, and iOS platforms.</p><p>While the Soundbox versions maintain the identical velocity layers, round robins, and source material of the original Kontakt editions, they feature a single integrated mix microphone perspective instead of discrete microphone positions. Each title is priced at $29 with an introductory price of $19 available until January 10, 2027.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31396"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fsmackbox-2-0-crossbreed.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Dropshot Audio has launched Smackbox version 2.0, updating its 12-pad drum synthesizer and sequencer with a major new feature called Crossbreed. The update introduces a morphing fader system that blends synthesizer parameters between two different drum kits, allowing producers to seamlessly mix sounds or isolate individual elements.</p><p>The revised sequencer now supports recording knob movements for automated curve and loop length editing, alongside independent timing and velocity controls per pad. Priced at €79, the plugin includes a significantly expanded factory library featuring 50 kits and over 600 sounds across multiple plugin formats.</p>
 <p>Dec 28 · <a href="https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70672">kvraudio.com</a> | <a href="https://dropshotaudio.com/smackbox">dropshotaudio.com</a></p>
-<br clear="all" />
-
-<h2>Studiologic Releases Numa Player 3 with New Sound Engine</h2>
-<a name="story-31382"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.studiologic-music.com%2Fproducts%2Fnumaplayer%2Fp0-ipad.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Studiologic has released Numa Player 3, a free virtual instrument featuring a redesigned sound engine, an updated library browser, and 47 free sounds distributed across five downloadable libraries. The updated software streams large piano samples directly from disk to optimize RAM usage and improve performance.</p><p>The instrument provides essential bread-and-butter sounds including acoustic pianos, electric pianos, strings, organs, and pads. It operates as a standalone application and supports VST3, AU, and AUv3 formats across Windows, macOS, Linux, iOS, and Android platforms, with free sound libraries available via account registration.</p>
-<p>Dec 28 · <a href="https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/">bedroomproducersblog.com</a> | <a href="https://www.studiologic-music.com/products/numaplayer/">studiologic-music.com</a></p>
 <br clear="all" />
 
 ---

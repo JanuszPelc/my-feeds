@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 ```
 
+<h2>Hedge Funds Face Worst Year Since 2022 Following AI Trade Unwind</h2>
+<p>Hedge funds are heading toward their weakest annual performance since the 2022 tech stock downturn, driven by a sharp reversal in artificial intelligence and momentum trades during the second half of 2026. Data shows long-short equity strategies and systematic funds surrendered significant early-year gains as crowded positions unwound.</p><p>The sudden shift created severe correlation risks and underperformance relative to broader market indices like the S&amp;P 500. Analysts note that heavy reliance on a concentrated group of technology favorites left portfolios vulnerable when sentiment shifted, forcing automated and discretionary managers alike to scramble for exits.</p>
+<p>Dec 31 · <a href="https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?accessToken=zwAAAaLK16Q8kdOQdHU1xbRKgNOHH3kvTfVQZg.MEQCIDk-tyuZvvVsx_dUgEMMGepXei5iPxlI_8y-_trzQjKvAiB2eGquNgaYXANeCvWYs_Ng_8lB4seHdpq1YBK1qTAHRg&sharetype=gift&token=b358e486-2da8-4069-a3b0-47524225da53">ft.com</a></p>
+<br clear="all" />
+
 <h2>India Names CoinSwitch in $5 Billion Foreign Exchange Investigation</h2>
 <a name="story-31512"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bizblog.com%2Fwp-content%2Fuploads%2F2025%2F08%2Fgolden-coins-with-bitcoin-symbol-on-electronic-cir-2025-02-22-04-56-45-utc-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>India's Enforcement Directorate has accused local cryptocurrency exchange CoinSwitch of conducting approximately $5 billion in cross-border transactions without complying with national foreign exchange laws. The financial crimes agency's findings emerged from a parliamentary committee report detailing alleged regulatory evasions by the platform's operator, Bitcipher Labs.</p><p>The investigation highlights intensifying regulatory scrutiny over virtual digital assets in India, where authorities have increasingly flagged offshore flows as high risk. Meanwhile, CoinSwitch's operators have argued that existing foreign exchange regulations do not legally apply to cryptocurrencies, citing a prior Supreme Court precedent.</p>
@@ -83,12 +88,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-finance.xml
 <h2>Kalshi Touted Businesses That Deny Using Prediction Markets for Hedging</h2>
 <p>A Bloomberg investigation reveals that many businesses featured on a promotional map by prediction market platform Kalshi never actually used the service for commercial hedging. Kalshi promoted these companies to demonstrate that its markets serve broader risk-management purposes rather than just sports betting.</p><p>Following inquiries into the claims, Kalshi sharply reduced its promotional list from over 300 entries down to twenty-seven. The discrepancies highlight ongoing scrutiny over prediction markets attempting to rebrand as corporate risk-transfer tools while facing regulatory pressure and skepticism regarding their core trading volumes.</p>
 <p>Dec 23 · <a href="https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAzMjgyNiwiZXhwIjoxNzk4NjM3NjI2LCJhcnRpY2xlSWQiOiJUUUhWWDBOM04wOUUwMCIsImJjb25uZWN0SWQiOiIzN0RFRThFODYyNTc0QzBGQUY2NEU3OUM0QzdFNTk2NSJ9.cxEg5cSkKlmERweqIrXznljwgnCazJzKVbAXWXayXXQ&leadSource=article-gifting">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Emirati Royal Transfers 49% Stake in World Liberty Financial to US Trust</h2>
-<a name="story-31099"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.geo.tv%2Fassets%2Fuploads%2Fupdates%2F2026-02-02%2F648552_010910_updates.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An Emirati royal-linked firm has transferred its 49% stake in World Liberty Financial, a cryptocurrency venture connected to Donald Trump, to a United States trust overseen by a former Democratic senator. The transaction concludes a $500 million investment deal that faced impending congressional scrutiny.</p><p>United Arab Emirates officials stated that the government encouraged the divestment to mitigate potential conflicts of interest and looming legislative probes. Lawmakers from both parties had previously raised serious ethics concerns regarding foreign financial backing in the Trump family's business ventures.</p>
-<p>Dec 23 · <a href="https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?st=HaFMJu">wsj.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ys53nz/exclusive_emirati_royal_exits_trump_crypto/">r/technology</a></p>
 <br clear="all" />
 
 ---
