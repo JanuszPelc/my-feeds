@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Ariadne Publishes Essay Advocating Continued Use of RSA-4096</h2>
+<a name="story-31598"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jscape.com%2Fwp-content%2Fuploads%2F1_409620bit20key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An opinion essay published by Ariadne argues that system administrators should rely on RSA-4096 rather than deferring blindly to government cryptographic recommendations. The author contends that RSA is thoroughly analyzed over decades of public cryptanalysis and does not require trusting mysterious mathematical constants supplied by intelligence agencies.</p><p>The essay addresses common counterarguments concerning emerging quantum computing threats and strict compliance standards like FIPS. It asserts that quantum hardware capable of breaking RSA-4096 remains theoretical and distant, while bureaucratic compliance certifications do not substitute for rigorous threat modeling and independent security evaluations.</p>
+<p>Dec 31 · <a href="https://just-use-rsa-4096-and-stop-caring.com/">just-use-rsa-4096-and-stop-caring.com</a> | <a href="https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring">lobsters</a></p>
+<br clear="all" />
+
 <h2>37signals Discloses Data Breach Affecting 76,000 Accounts Across Basecamp and HEY</h2>
 <a name="story-31562"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarvel-b1-cdn.bc0a.com%2Ff00000000310757%2Fwww.fortinet.com%2Fcontent%2Fdam%2Ffortinet%2Fimages%2Fcyberglossary%2Fdata-breach.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>37signals revealed that an internal key mistakenly published in public code allowed unauthorized access to account details for approximately 76,000 users across Basecamp, HEY, Fizzy, and older products. The compromised data included names, email addresses, billing details, and partial credit card information, though passwords and full card numbers remained safe.</p><p>Although the exposure lasted for over a year, company logs only trace activity back about a month, leaving prior access unconfirmed. Impacted account holders are receiving notification emails, and 37signals has advised users to remain vigilant against potential phishing attempts leveraging the exposed contact information and account details.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31487"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcoreupdate.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fschema-confusedtcp-en-1024x646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A type confusion flaw in the Linux IP/TCP stack, dubbed "ConfusedTCP" (CVE-2026-157840), allows remote unauthenticated attackers to trigger kernel memory corruption. The vulnerability exists in versions v3.6 through v7.4 and can lead to a kernel panic or remote code execution under specific conditions.</p><p>The flaw arises because the kernel fails to verify if a socket is communicating over IPv6 while processing IPv4 ICMP errors. Attackers can exploit this via hash collisions, SYN cookie guesses, or L2TP tunnels. Patches are available for stable branches 7.3.11 and 6.18.71.</p>
 <p>Dec 30 · <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">openwall.com</a> | <a href="https://agus.red/ConfusedTCP">agus.red</a> | <a href="https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51109304">hacker news</a></p>
-<br clear="all" />
-
-<h2>Wakefield Discloses 26-Year-Old Local Privilege Escalation Vulnerability in glibc</h2>
-<a name="story-31472"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcve.now%2Fog%2FCVE-2026-136270%3Fv%3D03773d99eb5a&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers at Wakefield discovered a 26-year-old vulnerability in the GNU C Library (glibc) affecting setuid programs like su. By manipulating the OUTPUT_CHARSET environment variable alongside an unterminated UTF-7 translation, unprivileged users could exploit a format string bug to obtain a root shell without a password.</p><p>Tracked as CVE-2026-136270, the flaw originated from code introduced in 1999 that failed to sanitize OUTPUT_CHARSET in secure execution mode, compounded by parser changes introduced in 2020. Major Linux distributions and the glibc security team released backported patches on December 8, 2026, to ensure secure execution environments properly ignore the variable.</p>
-<p>Dec 30 · <a href="https://wakefield.co/research/glibc-local-privilege-escalation">wakefield.co</a> | <a href="https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51109070">hacker news</a></p>
 <br clear="all" />
 
 ---

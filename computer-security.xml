@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Ariadne Publishes Essay Advocating Continued Use of RSA-4096</title>
+    <link href="https://just-use-rsa-4096-and-stop-caring.com/" rel="alternate" />
+    <id>https://just-use-rsa-4096-and-stop-caring.com/::v242</id>
+    <published>2026-12-31T18:33:00+00:00</published>
+    <updated>2026-12-31T18:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.jscape.com%2Fwp-content%2Fuploads%2F1_409620bit20key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://just-use-rsa-4096-and-stop-caring.com/">just-use-rsa-4096-and-stop-caring.com</a> | <a href="https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring">lobsters</a></small></p><hr/><p>An opinion essay published by Ariadne argues that system administrators should rely on RSA-4096 rather than deferring blindly to government cryptographic recommendations. The author contends that RSA is thoroughly analyzed over decades of public cryptanalysis and does not require trusting mysterious mathematical constants supplied by intelligence agencies.</p><p>The essay addresses common counterarguments concerning emerging quantum computing threats and strict compliance standards like FIPS. It asserts that quantum hardware capable of breaking RSA-4096 remains theoretical and distant, while bureaucratic compliance certifications do not substitute for rigorous threat modeling and independent security evaluations.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jscape.com%2Fwp-content%2Fuploads%2F1_409620bit20key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 23:58 UTC | #31598</small>]]></content>
+  </entry>
+  <entry>
     <title>37signals Discloses Data Breach Affecting 76,000 Accounts Across Basecamp and HEY</title>
     <link href="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/" rel="alternate" />
     <id>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/::v242</id>
