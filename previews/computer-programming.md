@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Installing Anubis on SteamOS Using Systemd System Extensions</h2>
 <a name="story-31553"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2013%2F12%2Fsteamos-terminal-1152x648.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Xe Iaso outlines a method for installing the Anubis scraper-bot reverse proxy onto SteamOS without breaking its immutable file system. Because SteamOS uses a read-only root partition, standard package managers fail or leave changes vulnerable to system updates, necessitating a different approach.</p><p>The guide demonstrates utilizing systemd system extensions to layer software modifications via OverlayFS, copying an EROFS filesystem image into extension directories. It also details configuring boot-time service startup, creating custom packaging workflows, and the broader implications for managing immutable Linux environments.</p>
-<p>Dec 30 · <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">xeiaso.net</a> | <a href="https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos">lobsters</a></p>
+<p>Dec 30 · <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">xeiaso.net</a> | <a href="https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51125868">hacker news</a></p>
 <br clear="all" />
 
 <h2>RSS Evaluated as an Alternative Social Media Protocol for Mindful Reading</h2>
