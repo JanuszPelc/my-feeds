@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Mozilla Firefox Generates Nearly $800 Million in Revenue Driven by EU Competition Rules</h2>
+<p>Mozilla CEO Anthony Enzor-DeMeo stated that the Firefox browser has driven an $800 million business, gaining over 8 million users in Europe due to the European Union’s Digital Markets Act. The regulation mandates browser choice screens, enabling users to bypass default tech monopoly options.</p><p>While facing market declines and aggressive default practices in regions lacking similar choice mandates, Firefox maintains 205 million monthly active users globally. The platform emphasizes privacy controls, a built-in virtual private network, and modular artificial intelligence features to sustain its competitive boutique status.</p>
+<p>Dec 30 · <a href="https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/">fortune.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ywgdox/firefox_the_little_browser_that_could_now_drives/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Snap Inc. Reaches Settlement With State Attorneys General Over Teen Safety</h2>
 <p>Snap Inc. agreed to a settlement with a bipartisan coalition of state attorneys general to resolve a child safety lawsuit. The company will pay hundreds of millions of dollars over eight years and implement stricter product safeguards, including enhanced parental controls, time limits, and default quiet hours for teen accounts.</p><p>The agreement follows a massive settlement by Meta earlier in the year and marks a turning point for social media platforms facing regulatory scrutiny over youth mental health. Snap's deal includes specific messaging changes, such as a default seven-day chat retention period for minors, while other tech companies face similar pending litigation.</p>
 <p>Dec 30 · <a href="https://www.axios.com/2026/12/30/snap-meta-social-media-settlement">axios.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm">sec.gov</a></p>
@@ -84,12 +89,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31417"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.louhu.com%2F5iujaw01000dad5w0yn74cymsfjmtnfl.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese AI companion app Tipsy Chat has reportedly raised approximately $30 million in a funding round led by 5Y Capital, doubling its valuation to over $1 billion. The two-year-old platform has achieved unicorn status despite facing major distribution setbacks in the mobile market.</p><p>Apple removed Tipsy Chat from its App Store in October due to concerns regarding sexually suggestive content. Despite the ban, the application continues to secure substantial venture backing as demand for specialized artificial intelligence roleplay and companion services expands globally.</p>
 <p>Dec 29 · <a href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Why Is Everyone Excited to Be Unemployed? Class Consciousness in the Age of AI</h2>
-<a name="story-31438"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-images-1.medium.com%2Fmax%2F1600%2F0%2AfZUw5AxzCFPil3Ip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developers have historically commanded high salaries and perks because of labor scarcity and massive software profit margins, but employers have maintained control by preventing collective organization. Companies are now weaponizing LLM-generated code and agentic development workflows to erode developer leverage and pursue a lights-out software factory.</p><p>Many tech workers and observers enthusiastically promote these tools despite standing to gain nothing from the success of AI companies. This phenomenon reflects a broader systemic trap where workers accept the illusion of control and productivity gains while capitalists systematically dismantle the remaining foundations of labor power.</p>
-<p>Dec 29 · <a href="https://foal.neocities.org/post/llm_programming">foal.neocities.org</a> | <a href="https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51092087">hacker news</a></p>
 <br clear="all" />
 
 ---

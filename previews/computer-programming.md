@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Ladybird Web Browser Releases Windows Alpha</h2>
+<a name="story-31535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpiunikaweb.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fladybird-browser-mac-photo.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Ladybird web browser project has released its alpha version for Windows, starting with version 2026.53.0. This native x64 build features Direct3D rendering, GPU-accelerated video decoding, a sandboxed web content environment, and integration with Windows services like spell checking and media controls.</p><p>While originally planned for a later date, user demand prompted the developers to prioritize the Windows port alongside existing macOS and Linux builds. Because it is the newest version, developers expect unique bugs and encourage users to submit crash reports and broken-site notifications through the browser's built-in reporting tools.</p>
+<p>Dec 30 · <a href="https://ladybird.org/posts/windows-alpha/">ladybird.org</a> | <a href="https://news.ycombinator.com/item?id=51120999">hacker news</a></p>
+<br clear="all" />
+
 <h2>Josef Bacik Proposes Seals for Linux File Descriptors</h2>
 <p>Josef Bacik has proposed a new Linux kernel mechanism allowing processes to attach security seals to file descriptors. These seals restrict subsequent actions such as reopening files via proc, modifying access flags, running certain ioctl calls, or altering socket connections, thereby preventing unintended privilege escalation when descriptors are passed between processes.</p><p>The feature complements Bacik’s container cells proposal. While earlier iterations utilized a dedicated fcntl operation, the third version integrates seal requests directly into the openat2 system call via an expanded open_how structure. Although the proposal remains under active discussion and faces minor overhead concerns, it has garnered generally supportive community feedback.</p>
 <p>Dec 30 · <a href="https://lwn.net/ml/all/20261218-b4-ofd-seals-v3-0-93593b025d9b@bacik.io">lwn.net</a> | <a href="https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached">lobsters</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31410"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ictbroadcast.com%2Fwp-content%2Fuploads%2F2023%2F07%2FLinux.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alejandro Colomar has announced that he is temporarily and indefinitely halting his maintenance work on both the Linux man-pages and shadow projects. He stated that a reduction in sponsors from five to three, stagnant financial support, and ongoing inflation have made the position economically unsustainable.</p><p>This suspension follows a two-year sponsorship agreement established after a previous funding crisis in late 2024. Colomar explained that annual renewals remain uncertain, requests to entities like the Sovereign Tech Agency went unanswered, and he is once again seeking corporate offers to resume the work.</p>
 <p>Dec 28 · <a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">lwn.net</a> | <a href="https://news.ycombinator.com/item?id=51093501">hacker news</a></p>
-<br clear="all" />
-
-<h2>Claymation Three.js Stop-Motion Kit and Coding Agent Skill Released</h2>
-<a name="story-31409"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiverr-res.cloudinary.com%2Fimages%2Ft_main1%2Cq_auto%2Cf_auto%2Cq_auto%2Cf_auto%2Fgigs%2F462029032%2Foriginal%2F7a2e332b5b4882b7096673248939277c1a4bd322%2Fmodel-charcater-in-clay-3d-clay-3d-animation-claymation-stop-motion.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Claymation is an open-source stop-motion clay animation kit designed for Three.js and coding agents. Created by fournarin, the tool allows developers and users to generate fully coded 3D clay scenes, animations, loops, and video renders entirely in code without relying on downloaded 3D assets or video generation artificial intelligence models.</p><p>The project features a browser-based drawing demo and an agent skill compatible with development environments like Claude Code and Cursor. Operating locally via Node.js and FFmpeg, the kit builds procedural shapes with custom wax textures, macro lens lighting effects, and frame-by-frame updates that mimic traditional physical stop-motion animation workflows.</p>
-<p>Dec 28 · <a href="https://github.com/fournarin/claymation">github.com</a> | <a href="https://news.ycombinator.com/item?id=51090336">hacker news</a></p>
 <br clear="all" />
 
 ---
