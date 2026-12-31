@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/computer-security.png" width="28" align="texttop" /> &nbsp;NSA Identifies Cryptographic Algorithms Vulnerable to AI-Assisted Discoveries</h2>
+<a name="story-31528"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-4-carbon-neon-cryptanalysis-safeguards-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The U.S. National Security Agency publicly identified specific cryptographic algorithms it considers vulnerable to emerging AI-assisted cryptanalysis threats, explicitly targeting widely used curves like P-256 and Ed25519, while urging national security system owners to accelerate their transition to modern post-quantum cryptography standards.</p><p>This advisory follows weeks of industry speculation regarding how advanced computational techniques might undermine standard encryption methods currently deployed across global digital infrastructure. Officials emphasize that inventorying systems and phasing out legacy choices remain critical to securing sensitive data against sophisticated future adversaries.</p>
+<p>Dec 31 · <a href="https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/">reuters.com</a> | <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">media.defense.gov</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yxrl5j/us_government_nsa_issues_updated_pqc_migration/">r/cybersecurity</a></p>
+<br clear="all" />
+
 <h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;Anthropic Foils Hacking Attempts Resembling Google AI Breach</h2>
 <a name="story-31522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2025%2F01%2Fbitcoin-crypto-14.jpg%3Fnowebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic detected and successfully blocked several unauthorized attempts to breach its systems around the same time as a security incident disclosed by Google. A source familiar with the matter stated that the intrusion attempts closely resembled those faced by Google, though no company systems were successfully compromised.</p><p>Preliminary evaluations indicate that nothing was stolen during the targeted operations, and core assets including source code, customer data, and AI model weights remained entirely unaffected. The incidents highlight a broader pattern of cyber threats directed at major artificial intelligence companies operating advanced foundational models.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <a name="story-31389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswhan0329.github.io%2Fcodex-101%2Fimages%2Fcodex_IDE.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI has integrated live iPhone and iPad app previews into Codex Cloud, allowing users to describe, test, and modify applications directly through ChatGPT on mobile devices without requiring immediate Mac interaction.</p><p>While the browser-based previews support a subset of SwiftUI for rapid prototyping, developers still require a Mac running Xcode to fully build, sign, and install native applications onto physical iOS devices.</p>
 <p>Dec 29 · <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">9to5mac.com</a> | <a href="https://help.openai.com/en/articles/20001545-using-codex-cloud">help.openai.com</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;United States Launches Military Strikes Against Cuba</h2>
-<p>The United States military launched precision airstrikes against targets in Havana, Cuba, focusing on military facilities and naval infrastructure associated with the nation's drone and missile programs. President Donald Trump described the military operation as a complete success, while Cuban authorities condemned the action as an unprovoked escalation.</p><p>The strikes mark a dramatic escalation in geopolitical tensions between Washington and Havana following weeks of mounting military pressure. Lawmakers offered mixed reactions in Congress, and international observers expressed concern over potential further armed conflicts as the administration signaled that additional operations remain possible.</p>
-<p>Dec 29 · <a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51084326">hacker news</a></p>
 <br clear="all" />
 
 ---

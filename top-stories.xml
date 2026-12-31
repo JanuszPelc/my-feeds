@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2026-12-31T06:43:00+00:00</updated>
+  <updated>2026-12-31T08:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>NSA Identifies Cryptographic Algorithms Vulnerable to AI-Assisted Discoveries</title>
+    <link href="https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/" rel="alternate" />
+    <id>https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/::v242</id>
+    <published>2026-12-31T08:38:00+00:00</published>
+    <updated>2026-12-31T08:38:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-4-carbon-neon-cryptanalysis-safeguards-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/">reuters.com</a> | <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">media.defense.gov</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yxrl5j/us_government_nsa_issues_updated_pqc_migration/">r/cybersecurity</a></small></p><hr/><p>The U.S. National Security Agency publicly identified specific cryptographic algorithms it considers vulnerable to emerging AI-assisted cryptanalysis threats, explicitly targeting widely used curves like P-256 and Ed25519, while urging national security system owners to accelerate their transition to modern post-quantum cryptography standards.</p><p>This advisory follows weeks of industry speculation regarding how advanced computational techniques might undermine standard encryption methods currently deployed across global digital infrastructure. Officials emphasize that inventorying systems and phasing out legacy choices remain critical to securing sensitive data against sophisticated future adversaries.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcms.orcarouter.ai%2Fapi%2Fmedia%2Ffile%2Fgemini-4-carbon-neon-cryptanalysis-safeguards-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 08:38 UTC | #31528 | t99</small>]]></content>
+  </entry>
   <entry>
     <title>Anthropic Foils Hacking Attempts Resembling Google AI Breach</title>
     <link href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/" rel="alternate" />
