@@ -3,9 +3,18 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2026-12-30T23:38:00+00:00</updated>
+  <updated>2026-12-31T00:09:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
+  <entry>
+    <title>Boppreh Examines Security and Data Risks of String Manipulation</title>
+    <link href="https://boppreh.com/strings" rel="alternate" />
+    <id>https://boppreh.com/strings::v242</id>
+    <published>2026-12-30T17:50:00+00:00</published>
+    <updated>2026-12-30T17:50:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage4.slideserve.com%2F9127151%2Fexample-of-injection-vulnerabilities-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://boppreh.com/strings">boppreh.com</a> | <a href="https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51110347">hacker news</a></small></p><hr/><p>An essay by software developer boppreh argues that extensive string manipulation frequently introduces severe security vulnerabilities, data corruption, and parsing failures across programming languages. It highlights how treating strings as communication channels for in-band signaling invites injection bugs, path traversal errors, and brittle system automation.</p><p>The text details numerous complexities stemming from Unicode handling, such as confusables and right-to-left overrides, alongside nested escaping failures in shells and web protocols. To mitigate these risks, the author recommends parsing text into robust structured data early and restricting raw string operations strictly to encoding, decoding, and rendering.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage4.slideserve.com%2F9127151%2Fexample-of-injection-vulnerabilities-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 00:04 UTC | #31530</small>]]></content>
+  </entry>
   <entry>
     <title>TechCrunch Examines the Major Cyberattacks and Data Breaches of 2026</title>
     <link href="https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/" rel="alternate" />
@@ -47,8 +56,8 @@
     <link href="https://380kv.eu/" rel="alternate" />
     <id>https://380kv.eu/::v242</id>
     <published>2026-12-29T20:59:00+00:00</published>
-    <updated>2026-12-30T19:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://380kv.eu/">380kv.eu</a> | <a href="https://news.ycombinator.com/item?id=51106419">hacker news</a></small></p><hr/><p>380kv.eu is an independent online platform that provides live tracking of electricity generation and grid data across European countries. The website monitors high-voltage transmission networks, although real-time coverage remains unavailable for several nations, including Ukraine, Switzerland, Ireland, and various Balkan states awaiting integration.</p><p>Operating entirely independently from official grid operators, the project actively invites visitor inquiries and contributions to help expand its real-time monitoring network. Similar to other regional energy visibility tools, the site strives to offer transparent, country-specific insights into the continent's complex and evolving power infrastructure.</p><hr/><small>30 Dec 2026, 04:21 UTC | #31467 | h45</small>]]></content>
+    <updated>2026-12-31T00:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://380kv.eu/">380kv.eu</a> | <a href="https://news.ycombinator.com/item?id=51106419">hacker news</a></small></p><hr/><p>380kv.eu is an independent online platform that provides live tracking of electricity generation and grid data across European countries. The website monitors high-voltage transmission networks, although real-time coverage remains unavailable for several nations, including Ukraine, Switzerland, Ireland, and various Balkan states awaiting integration.</p><p>Operating entirely independently from official grid operators, the project actively invites visitor inquiries and contributions to help expand its real-time monitoring network. Similar to other regional energy visibility tools, the site strives to offer transparent, country-specific insights into the continent's complex and evolving power infrastructure.</p><hr/><small>30 Dec 2026, 04:21 UTC | #31467 | h50</small>]]></content>
   </entry>
   <entry>
     <title>SpaceX Seeks FCC Approval for Lunarlink, a 605-Satellite Network Around the Moon</title>
