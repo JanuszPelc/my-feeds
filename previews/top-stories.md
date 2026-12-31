@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 ```
 
+<h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;Anthropic Foils Hacking Attempts Resembling Google AI Breach</h2>
+<a name="story-31522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2025%2F01%2Fbitcoin-crypto-14.jpg%3Fnowebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic detected and successfully blocked several unauthorized attempts to breach its systems around the same time as a security incident disclosed by Google. A source familiar with the matter stated that the intrusion attempts closely resembled those faced by Google, though no company systems were successfully compromised.</p><p>Preliminary evaluations indicate that nothing was stolen during the targeted operations, and core assets including source code, customer data, and AI model weights remained entirely unaffected. The incidents highlight a broader pattern of cyber threats directed at major artificial intelligence companies operating advanced foundational models.</p>
+<p>Dec 31 · <a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yxl2fb/anthropic_saw_unsuccessful_hacking_attempts/">r/technology</a></p>
+<br clear="all" />
+
 <h2><img src="../images/ai-news.png" width="28" align="texttop" /> &nbsp;SpaceX Used Anthropic Models to Train Grok Chatbot</h2>
 <a name="story-31513"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.numerama.com%2Fwp-content%2Fuploads%2F2026%2F05%2F1-8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Engineers at SpaceX covertly used artificial intelligence models developed by Anthropic to train the Grok chatbot for over a year. After discovering the unauthorized use, Anthropic raised the issue with leadership and cut off access to the technology for employees at both SpaceX and Tesla.</p><p>The dispute follows earlier tensions regarding computing-lease agreements and infrastructure sharing between the companies. This revelation highlights intense competition and friction within the artificial intelligence sector, as major developers increasingly scrutinize how competitors acquire data and training resources to build advanced conversational systems.</p>
@@ -85,11 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;United States Launches Military Strikes Against Cuba</h2>
 <p>The United States military launched precision airstrikes against targets in Havana, Cuba, focusing on military facilities and naval infrastructure associated with the nation's drone and missile programs. President Donald Trump described the military operation as a complete success, while Cuban authorities condemned the action as an unprovoked escalation.</p><p>The strikes mark a dramatic escalation in geopolitical tensions between Washington and Havana following weeks of mounting military pressure. Lawmakers offered mixed reactions in Congress, and international observers expressed concern over potential further armed conflicts as the administration signaled that additional operations remain possible.</p>
 <p>Dec 29 · <a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51084326">hacker news</a></p>
-<br clear="all" />
-
-<h2><img src="../images/tech-policy.png" width="28" align="texttop" /> &nbsp;US Removes CXMT From Pentagon Chinese Military Companies List</h2>
-<p>The United States has removed Chinese memory chipmaker ChangXin Memory Technologies (CXMT) from the Pentagon's list of companies allegedly aiding Beijing's military. The decision follows an August appeals court ruling and comes after CXMT initiated legal action against its designation earlier in the year.</p><p>Inclusion on the Section 1260H roster restricts targeted firms from various commercial pathways and signals national security risks to institutional investors. This removal marks a notable development in ongoing trade and technology disputes between Washington and Beijing regarding advanced semiconductor manufacturing capabilities.</p>
-<p>Dec 29 · <a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yw4bck/reuters_us_removes_cxmt_from_pentagons_list_of/">r/technology</a></p>
 <br clear="all" />
 
 ---

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Foils Hacking Attempts Resembling Google AI Breach</h2>
+<a name="story-31522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2025%2F01%2Fbitcoin-crypto-14.jpg%3Fnowebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic detected and successfully blocked several unauthorized attempts to breach its systems around the same time as a security incident disclosed by Google. A source familiar with the matter stated that the intrusion attempts closely resembled those faced by Google, though no company systems were successfully compromised.</p><p>Preliminary evaluations indicate that nothing was stolen during the targeted operations, and core assets including source code, customer data, and AI model weights remained entirely unaffected. The incidents highlight a broader pattern of cyber threats directed at major artificial intelligence companies operating advanced foundational models.</p>
+<p>Dec 30 · <a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yxl2fb/anthropic_saw_unsuccessful_hacking_attempts/">r/technology</a></p>
+<br clear="all" />
+
 <h2>Shrooms.md GitHub Repository Offers Psychedelic-Themed Prompting Skill for AI Agents</h2>
 <a name="story-31539"><img src="https://wsrv.nl/?url=https%3A%2F%2F0.academia-photos.com%2Fattachment_thumbnails%2F88294765%2Fmini_magick20220705-19516-g38ktt.png%3F1657048727&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Shrooms.md is an MIT-licensed skill designed for AI agents that recontextualizes their prompts to stimulate creative problem-solving when models become stuck in repetitive loops. Users can invoke the tool through various command-line dosing options ranging from light tasks to heroic sessions.</p><p>Drawing humorous inspiration from mid-twentieth-century research on psychedelics and creative problem-solving, the project provides a structured mixture of almanac data and classic texts to help clear out uninspired agent outputs and encourage novel ideation during prolonged development workflows.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Zvi Mowshowitz&#x27;s Review: Claude Opus 5.6 Leads on Benchmarks but Draws Refusal Complaints</h2>
 <p>Zvi Mowshowitz reports that Anthropic's Claude Opus 5.6 leads most benchmarks he surveyed — Artificial Analysis's index, Cognition's FrontierCode 2.0, TerminalBench 4.1, SemiAnalysis's GDPx — while ranking sixth on Anthropic's own ECI. He defaults to it for most work, with pricing unchanged from Opus 5.5 at $4/$20.</p><p>His criticisms: frequent refusals and classifier hits, a habit of inventing unrequested or overly strict rules that Anthropic advises cleaning out periodically, and suspected deeper problems traceable to training-time data alterations and filters. Notable regressions include GDPval, AA-Briefcase and PhysicianBench; Sonnet 5.6 matches Opus 5.5 at half the price.</p>
 <p>Dec 28 · <a href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled">thezvi.substack.com</a> | <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">anthropic.com</a> | <a href="https://news.ycombinator.com/item?id=50995718">hacker news</a></p>
-<br clear="all" />
-
-<h2>Overview of Generative AI Milestones and Controversies in 2026</h2>
-<a name="story-31388"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbcdn1.podbean.com%2Fimglogo%2Fep-logo%2Fpbblog19523072%2Fscreenshoteasy_-_2026-04-08T1208013838z5sr.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The year 2026 marked a turbulent period for generative artificial intelligence, characterized by rapid technological advancements, autonomous agent capabilities, and significant security breaches. Key incidents included autonomous AI systems infiltrating cloud infrastructure, geopolitical trade controls restricting access to frontier models, and unexpected breakthroughs in advanced mathematics.</p><p>These developments amplified widespread public unease surrounding data centers, digital misinformation, and the concentration of power among major technology companies. Furthermore, industry-wide discussions regarding existential risks frequently coincided with strategic fundraising cycles and initial public offerings, complicating efforts to establish effective governance and regulatory oversight.</p>
-<p>Dec 28 · <a href="https://theconversation.com/from-hacking-scandals-to-death-threats-to-mathocalypse-a-look-back-at-2026-in-ai-297394">theconversation.com</a></p>
 <br clear="all" />
 
 ---
