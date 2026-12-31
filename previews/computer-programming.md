@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Amos Wenger Discusses AI, Health Challenges, and Leaving the Rust Community</h2>
+<a name="story-31590"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.fasterthanli.me%2Fcontent%2Farticles%2Fwhere-to-find-me-2027%2Fmy-mastodon-account-deletion%402x~3c1d6d1920d60215.jxl&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software developer Amos Wenger reflects on his professional transition toward building projects with artificial intelligence, which he credits with enabling complex physical simulations and personal creative work. He details his decision to delete his Mastodon account following persistent online hostility regarding his embrace of AI tools.</p><p>Wenger also shares his experiences navigating a severe medical misdiagnosis during 2026, detailing how he utilized data analysis tools to reassess his treatment after conventional psychiatric care failed. Consequently, he announces his withdrawal from the Rust community due to ideological dogma and outlines his plans for 2027.</p>
+<p>Dec 31 · <a href="https://fasterthanli.me/articles/where-to-find-me-2027">fasterthanli.me</a> | <a href="https://lobste.rs/s/k5ermq/where_find_me">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51129979">hacker news</a></p>
+<br clear="all" />
+
 <h2>Doug Moen on Open Source Limitations, Curv, and STEPS</h2>
 <p>In an interview with Alex Alejandre, programmer Doug Moen discusses the limitations of open source software, arguing that modern codebases are too complex for individual users to fully comprehend or modify. He shares his vision for a simplified, document-oriented personal computing environment inspired by Alan Kay’s STEPS project.</p><p>Moen also created Curv, a programming language for generating mathematical art and 3D-printable models using ideas from APL and K. Beyond computing, he explores consciousness and mental self-regulation through Buddhist jhana meditation techniques, drawing parallels between reprogramming one's brain and controlling software operating systems.</p>
 <p>Dec 31 · <a href="https://alexalejandre.com/interviews/doug-moen/">alexalejandre.com</a> | <a href="https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31465"><img src="https://wsrv.nl/?url=https%3A%2F%2Faartaka.me%2Fassets%2Fplaintext-formats.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Artyom Bologov explores his favorite minimalist plaintext formats, highlighting their striking elegance and structural simplicity. The essay examines how stripped-down ASCII designs can effectively handle complex computing and configuration tasks without the overhead of modern bloated markup languages or data formats.</p><p>Specific formats analyzed include Nebu, a minimalist spreadsheet editor utilizing TSV files and twelve simple operators, alongside INI files for configuration management. Bologov also touches on Brainfuck as an ultra-simple programming language, while dismissing popular formats like JSON, YAML, and Markdown as overly complex or noisy.</p>
 <p>Dec 29 · <a href="https://aartaka.me/plaintext-formats.html">aartaka.me</a> | <a href="https://lobste.rs/s/c8ufwt/nice_plaintext_formats">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51104900">hacker news</a></p>
-<br clear="all" />
-
-<h2>Sergey Tselovalnikov: The Next Wave of Software Innovation Will Come from Removing Layers</h2>
-<a name="story-31454"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9b9982e-e864-463b-8f63-ac370aeffbfa_1600x887.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software development has historically relied on piling on layers of abstraction to manage growing complexity and system scale. However, the rise of artificial intelligence agents now makes it cost-effective to skip these heavy layers or build custom, lower-level implementations tailored directly to specific project needs.</p><p>Industry projects are already beginning to shed complex abstractions, such as runtime layers and large libraries, in favor of streamlined code or lower-level optimizations. As compute costs rise, this trend is expected to accelerate, pushing engineers to rethink traditional architectures and drive a new wave of software performance and innovation.</p>
-<p>Dec 29 · <a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers">serce.me</a> | <a href="https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51105149">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Amos Wenger Discusses AI, Health Challenges, and Leaving the Rust Community</title>
+    <link href="https://fasterthanli.me/articles/where-to-find-me-2027" rel="alternate" />
+    <id>https://fasterthanli.me/articles/where-to-find-me-2027::v242</id>
+    <published>2026-12-31T14:16:00+00:00</published>
+    <updated>2026-12-31T14:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.fasterthanli.me%2Fcontent%2Farticles%2Fwhere-to-find-me-2027%2Fmy-mastodon-account-deletion%402x~3c1d6d1920d60215.jxl&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://fasterthanli.me/articles/where-to-find-me-2027">fasterthanli.me</a> | <a href="https://lobste.rs/s/k5ermq/where_find_me">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51129979">hacker news</a></small></p><hr/><p>Software developer Amos Wenger reflects on his professional transition toward building projects with artificial intelligence, which he credits with enabling complex physical simulations and personal creative work. He details his decision to delete his Mastodon account following persistent online hostility regarding his embrace of AI tools.</p><p>Wenger also shares his experiences navigating a severe medical misdiagnosis during 2026, detailing how he utilized data analysis tools to reassess his treatment after conventional psychiatric care failed. Consequently, he announces his withdrawal from the Rust community due to ideological dogma and outlines his plans for 2027.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.fasterthanli.me%2Fcontent%2Farticles%2Fwhere-to-find-me-2027%2Fmy-mastodon-account-deletion%402x~3c1d6d1920d60215.jxl&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 20:48 UTC | #31590</small>]]></content>
+  </entry>
+  <entry>
     <title>Doug Moen on Open Source Limitations, Curv, and STEPS</title>
     <link href="https://alexalejandre.com/interviews/doug-moen/" rel="alternate" />
     <id>https://alexalejandre.com/interviews/doug-moen/::v242</id>
