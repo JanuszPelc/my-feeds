@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Troomi Wireless Parent Portal API Flaws Exposed Sensitive Child Device Data</h2>
+<a name="story-31546"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpentester.ca%2Fassets%2Fimages%2Fblogs%2Ftroomi%2Fprivesc-roleid.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Security researcher Kae disclosed severe broken object-level authorization vulnerabilities in the Troomi Wireless parent portal API. The systemic flaws allowed any authenticated user to access, modify, or control accounts and children's devices, including call logs, contacts, and real-time settings without ownership verification.</p><p>Additional vulnerabilities permitted privilege escalation to administrator roles, exfiltration of user data, and the potential distribution of malware by replacing system application binaries. Although Troomi addressed the authorization issues following disclosure, the company did not notify affected users or implement a formal bug bounty program.</p>
+<p>Dec 30 · <a href="https://pentester.ca/blog/troomi">pentester.ca</a> | <a href="https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51108351">hacker news</a></p>
+<br clear="all" />
+
 <h2>Techiavellian Explores Security Risks of OpenType Font Substitution and Clipboard Spoofing</h2>
 <p>OpenType font features allow embedded substitution rules that change displayed text without altering the underlying data. While recent projects utilize this capability for privacy features like PII redaction, it also enables malicious clipboard spoofing, where copied text differs from what users see on screen.</p><p>To demonstrate these security risks, a developer created a client-side WebAssembly tool called ttf.wtf to patch fonts and swap targeted strings or regular expressions. The article notes that AI coding assistants readily helped build the tool, and advises users to carefully verify text before copying and pasting.</p>
 <p>Dec 30 · <a href="https://techiavellian.com/fonts-can-do-what/">techiavellian.com</a> | <a href="https://lobste.rs/s/fzmi8w/fonts_can_do_what">lobsters</a></p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31392"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.esecuritysolutions.com%2Fwp-content%2Fuploads%2F2018%2F07%2FRise-of-Sofware-Supply-Chain-attacks-square-corners.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researchers at Lava discovered a zero-day vulnerability that compromised Ansible Galaxy's production infrastructure on December 26, 2026. The breach exposes organizations to potential software supply chain attacks through malicious updates distributed via trusted collections downloaded since early December, prompting Red Hat to take the public registry offline.</p><p>Because infrastructure automation tools operate with high privileges across servers, networks, and cloud environments, compromised collections pose severe enterprise risks. Organizations that downloaded collections since December 7 are advised to verify collection integrity using checksums or signatures, preserve build logs, and review automated deployment pipelines.</p>
 <p>Dec 28 · <a href="https://lava.security/blog/ansible-galaxy-compromise">lava.security</a> | <a href="https://www.reddit.com/r/cybersecurity/comments/1yvsomh/lava_research_team_uncovers_major_breach_of/">r/cybersecurity</a> | <a href="https://news.ycombinator.com/item?id=51090466">hacker news</a></p>
-<br clear="all" />
-
-<h2>Jucheware Analyzes Everyday Software Used by North Korean IT Workers</h2>
-<a name="story-31407"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.bleepstatic.com%2Fimages%2Fnews%2Fu%2F1220909%2F2024%2FAndroid%2F22%2Foverview.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Researchers Peter Kálnai and Ettore Bordoni introduced "Jucheware," an ecosystem of non-adversarial corporate tools used by North Korean IT workers operating abroad. The software includes time-tracking utilities, communication applications, and VPNs that have surfaced in foreign security telemetry through the expansion of illicit employment schemes.</p><p>Analyzing binaries within these applications reveals bizarre artifacts, silent persistence mechanisms, and a lack of standard end-user license agreements. These domestic corporate tools offer a rare technical window into North Korean software engineering practices and the operational environment of state-backed remote workers evading international sanctions.</p>
-<p>Dec 28 · <a href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers">media.ccc.de</a> | <a href="https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51075346">hacker news</a></p>
 <br clear="all" />
 
 ---
