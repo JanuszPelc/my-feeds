@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>OpenAI, Apple, and Startups Plan New AI Devices for 2027 Launch</h2>
+<a name="story-31551"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffuturism.com%2Fwp-content%2Fuploads%2F2023%2F07%2Fopenai-google-self-regulate-ai.jpg%3Fquality%3D85%26w%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI, Apple, and various technology start-ups are reportedly preparing to unveil new AI-powered hardware devices in 2027. These forthcoming gadgets are designed to integrate artificial intelligence assistants directly into the physical world, marking a significant shift in how users interact with conversational and agentic software systems.</p><p>The wave of physical AI devices is expected to feature prominently at the CES 2027 trade show. Industry analysts note that companies are accelerating their hardware development timelines, seeking to translate software advancements into dedicated consumer electronics and mobile form factors over the coming years.</p>
+<p>Dec 31 · <a href="https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31">ft.com</a></p>
+<br clear="all" />
+
 <h2>Chinese Smartphone Makers Lose Market Share in Europe and UK, CCS Insight Data Shows</h2>
 <a name="story-31545"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.ft.com%2F__origami%2Fservice%2Fimage%2Fv2%2Fimages%2Fraw%2Fhttp%3A%2F%2Fcom.ft.imagepublish.upp-prod-eu.s3.amazonaws.com%2F2bd37ddc-c2dc-11e7-b2bb-322b2cb39656%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chinese smartphone manufacturers experienced a decline in market share across Europe and the UK in 2026, according to data from CCS Insight. Their share of the European market fell to 19 percent from 25 percent the previous year, while their UK share dropped from 16 percent to 12 percent.</p><p>The downturn was largely driven by rising memory chip prices, which disproportionately affected manufacturers operating in the low-cost handset sector. These pressures have allowed competitors like Apple and Samsung to strengthen their positions within the regional markets despite broader economic headwinds.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-31229"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatagubbe.se%2Femu1200%2Fpix%2F1200box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A reviewer tests Retro Games' THEA1200, a full-size replica of the Commodore Amiga 1200 released in late 2025. Evaluated from a productivity and power user perspective, the machine includes an authentic-feeling keyboard, a bundled mouse and gamepad, and dual emulation modes for gaming and Workbench desktop use.</p><p>The review highlights several drawbacks, including the omission of an AC adapter, a wobbly HDMI port, a weak selection of pre-installed games lacking Amiga 1200 blockbusters, and poor display scaling options that make native PAL resolutions blurry on modern monitors, resulting in a disappointing experience for extended productivity tasks.</p>
 <p>Dec 25 · <a href="https://datagubbe.se/emu1200/">datagubbe.se</a> | <a href="https://lobste.rs/s/de2kev/thea1200_from_power_user_s_perspective">lobsters</a></p>
-<br clear="all" />
-
-<h2>mGBA 0.11.0 Released with Extended Lua Scripting and Rewritten Linking</h2>
-<p>The mGBA development team has released version 0.11.0 of the multi-platform emulator, featuring roughly 1,500 changes since the previous major version. Key updates include extended Lua scripting support with new image manipulation, canvas display, and system input capabilities, alongside customized desktop border options for games.</p><p>Additional enhancements comprise a rewritten GBA link play system designed to improve stability, a detailed memory access logger for debugging, and support for game forwarders on Nintendo 3DS and PlayStation Vita. The release also adds numerous bootleg mappers while laying groundwork for future features like netplay.</p>
-<p>Dec 24 · <a href="https://mgba.io/2026/12/23/mgba-0.11.0/">mgba.io</a> | <a href="https://lobste.rs/s/zofm3d/mgba_0_11_0">lobsters</a></p>
 <br clear="all" />
 
 ---
